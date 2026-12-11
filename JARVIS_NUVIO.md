@@ -93,3 +93,13 @@ https://github.com/TomiKNS88/jarvis-nuvio/releases/latest/download/JarvisNuvio-u
 Install: open the Downloader app, enter the numeric code (registered at
 go.aftvnews.com, see release notes), download and install. Allow installs
 from Downloader if asked. The code itself is recorded here once registered.
+
+## Stream failover
+
+Auto-selected streams that fail or show no first frame within the startup
+timeout (default 15 s, adjustable 5–45 s) automatically fall back to the next
+matching source, up to 7 further sources by default (adjustable 1–10), with
+an on-screen "trying the next stream (n/total)" status. Enabled by default;
+toggle and sliders in Settings → Playback → Auto-play (fallback to next
+matching source). Manual stream selection is unchanged; the working source
+is cached for reuse and tried sources are skipped within the attempt.

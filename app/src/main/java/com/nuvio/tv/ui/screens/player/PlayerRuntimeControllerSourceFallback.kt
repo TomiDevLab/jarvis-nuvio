@@ -97,6 +97,11 @@ internal fun PlayerRuntimeController.tryFallbackToNextSourceAfterError(errorMess
 
     sourceFallbackJob = scope.launch {
         showRecoveryOverlay()
+        _uiState.update { it.copy(loadingMessage = context.getString(
+            R.string.jarvis_stream_trying_next,
+            sourceFallbackAttempts + 2,
+            streamAutoPlayFallbackMaxSources + 1
+        )) }
         // Joins the shared source search, so results the stream screen already found are reused.
         loadSourceStreams(forceRefresh = false)
         val settings = playerSettingsDataStore.playerSettings.first()
@@ -123,6 +128,11 @@ internal fun PlayerRuntimeController.tryFallbackToNextSourceAfterError(errorMess
             }
             sourceFallbackTriedKeys += next.sourceFallbackKey()
             sourceFallbackAttempts++
+            _uiState.update { it.copy(loadingMessage = context.getString(
+                R.string.jarvis_stream_trying_next,
+                sourceFallbackAttempts + 1,
+                streamAutoPlayFallbackMaxSources + 1
+            )) }
 
             val playable = (directDebridResolver.resolveToPlayableStream(next, season, episode)
                 as? DirectDebridPlayableResult.Success)?.stream

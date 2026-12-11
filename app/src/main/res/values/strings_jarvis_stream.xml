@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_stream_trying_next">Stream not responding, trying the next one (%1$d/%2$d)…</string>
+</resources>

@@ -74,6 +74,22 @@ internal fun LayoutHomeLayoutSection(
         }
     }
 
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var jarvisRowsOn by remember {
+            mutableStateOf(com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(ctx))
+        }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_home_rows_toggle),
+            subtitle = null,
+            checked = jarvisRowsOn,
+            onToggle = {
+                jarvisRowsOn = !jarvisRowsOn
+                com.nuvio.tv.jarvis.home.JarvisHomeRows.setEnabled(ctx, jarvisRowsOn)
+            }
+        )
+    }
+
     if (uiState.selectedLayout == HomeLayout.MODERN) {
         SettingsToggleRow(
             title = stringResource(R.string.layout_fullscreen_hero_backdrop),

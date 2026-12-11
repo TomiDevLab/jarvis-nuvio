@@ -789,6 +789,28 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                 add(HomeRow.CollectionRow(collection))
             }
         }
+        // Jarvis Nuvio: Netflix-style rows (coming soon / because you watched / recommended).
+        if (com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(appContext)) {
+            val watched = _uiState.value.continueWatchingItems.mapNotNull { item ->
+                when (item) {
+                    is ContinueWatchingItem.InProgress -> com.nuvio.tv.jarvis.home.JarvisHomeRows.Watched(
+                        item.progress.contentId, item.progress.name, item.genres
+                    )
+                    is ContinueWatchingItem.NextUp -> com.nuvio.tv.jarvis.home.JarvisHomeRows.Watched(
+                        item.info.contentId, item.info.name, emptyList()
+                    )
+                }
+            }
+            com.nuvio.tv.jarvis.home.JarvisHomeRows.build(
+                rows = displayRows,
+                watched = watched,
+                comingSoonTitle = appContext.getString(com.nuvio.tv.R.string.jarvis_home_coming_soon),
+                becauseYouWatchedTitle = { name ->
+                    appContext.getString(com.nuvio.tv.R.string.jarvis_home_because_watched, name)
+                },
+                recommendedTitle = appContext.getString(com.nuvio.tv.R.string.jarvis_home_recommended)
+            ).forEach { add(HomeRow.Catalog(it)) }
+        }
         val liveRowsSnapshot = liveRowsCache.toMap()
         val vodSnapshot = vodRowsCache
         val vodKeysSnapshot = vodRowKeys

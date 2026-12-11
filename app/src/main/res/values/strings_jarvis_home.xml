@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_home_coming_soon">Coming soon</string>
+    <string name="jarvis_home_because_watched">Because you watched %1$s</string>
+    <string name="jarvis_home_recommended">Recommended for you</string>
+    <string name="jarvis_home_rows_toggle">Netflix-style home rows</string>
+</resources>

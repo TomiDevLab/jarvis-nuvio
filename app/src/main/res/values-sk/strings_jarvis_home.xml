@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_home_coming_soon">Čoskoro</string>
+    <string name="jarvis_home_because_watched">Pretože si pozeral %1$s</string>
+    <string name="jarvis_home_recommended">Odporúčané pre teba</string>
+    <string name="jarvis_home_rows_toggle">Riadky ako Netflix na hlavnej obrazovke</string>
+</resources>

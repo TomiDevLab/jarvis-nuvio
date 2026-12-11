@@ -113,3 +113,13 @@ so Fire TV may fall back to the original). Toggle in Settings → Tracking
 (Trakt) → "Automaticky prekladať komentáre", default on. Translated comments
 show "Preložené · Zobraziť originál" to view the original. Translations are
 cached in memory per comment+language.
+
+## Netflix-style home rows
+
+Home shows (after Continue Watching) "Čoskoro" (future releases from loaded
+catalogs), "Pretože si pozeral …" (shared genres with recently watched) and
+"Odporúčané pre teba" (genre-weighted picks; top-rated fallback without
+history). Built from already-loaded addon catalogs + watch history, no new
+API/key. Toggle in Settings → Layout/Home → "Riadky ako Netflix…", default
+on. Limit: coming-soon only shows unreleased titles present in loaded
+catalogs (hidden if "hide unreleased" is on).

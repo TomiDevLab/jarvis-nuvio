@@ -204,7 +204,7 @@ internal fun LayoutHomeLayoutSection(
             }
         )
         SettingsActionRow(
-            title = stringResource(R.string.jarvis_share_muse), subtitle = null, value = null,
+            title = stringResource(R.string.jarvis_share_generic), subtitle = null, value = null,
             onClick = {
                 val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
                     type = "text/plain"

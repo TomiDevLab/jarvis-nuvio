@@ -3,4 +3,5 @@
     <string name="jarvis_assistant_provider">Jarvis asistent: open-source zdarma (výchozí)</string>
     <string name="jarvis_in_muse">Jarvis v Muse (otevřít)</string>
     <string name="jarvis_share_muse">Sdílet titul do Muse</string>
+    <string name="jarvis_share_generic">Sdílet / poslat do…</string>
 </resources>

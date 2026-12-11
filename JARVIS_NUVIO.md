@@ -183,3 +183,14 @@ remain the TV default. Muse itself cannot be embedded (no public API for
 this personal agent; personal data must not enter the app): "Jarvis v Muse"
 opens muse.ai and share actions send title+question via the Android share
 sheet; if Meta/Muse offers an official API later it plugs in as a provider.
+
+## Sharing from TV/phone
+
+Share is a generic Android chooser (Muse, WhatsApp, Telegram, e-mail, notes,
+any installed app); Jarvis in Muse is one option, not the only route. On TV,
+share shows a QR code encoding the prepared text directly (no account, no
+personal data beyond title/question); scanning with the phone opens the text
+there for the normal share chooser. Example (sk): "Ahoj Jarvis, čo mi vieš
+povedať o filme <Názov> (<rok>)? Oplatí sa pozrieť a kde ho nájdem s českým/
+slovenským dabingom alebo titulkami?" Preview/edit before sending; last
+destination remembered by Android chooser.

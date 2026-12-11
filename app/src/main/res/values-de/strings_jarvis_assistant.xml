@@ -3,4 +3,5 @@
     <string name="jarvis_assistant_provider">Jarvis-Assistent: Open Source kostenlos (Standard)</string>
     <string name="jarvis_in_muse">Jarvis in Muse (öffnen)</string>
     <string name="jarvis_share_muse">Titel an Muse teilen</string>
+    <string name="jarvis_share_generic">Teilen / senden an…</string>
 </resources>

@@ -84,3 +84,12 @@ and English. Parser lives in `jarvis/voice/VoiceCommandParser.kt` with unit
 tests; on each upstream sync, translate new strings into values-sk/cs/de
 and extend the phrase tables if new sections appear. Recognition needs the
 device speech service, usually with internet.
+
+## Downloader code (Fire TV / Android TV)
+
+Stable APK URL (always newest build):
+https://github.com/TomiKNS88/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk
+
+Install: open the Downloader app, enter the numeric code (registered at
+go.aftvnews.com, see release notes), download and install. Allow installs
+from Downloader if asked. The code itself is recorded here once registered.

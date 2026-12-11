@@ -613,17 +613,6 @@ private fun CommentCard(
                         maxLines = 1
                     )
                 }
-                if (translatedOverlay != null) {
-                    Text(
-                        text = stringResource(
-                            if (showOriginalOverlay) R.string.jarvis_show_translation
-                            else R.string.jarvis_translated_show_original
-                        ),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = Color.White.copy(alpha = 0.62f),
-                        modifier = Modifier.clickable { showOriginalOverlay = !showOriginalOverlay }
-                    )
-                }
                 Text(
                     text = stringResource(R.string.detail_comments_likes, review.likes),
                     style = MaterialTheme.typography.labelMedium,
@@ -1056,6 +1045,17 @@ private fun CommentOverlayContent(
             Column(
                 verticalArrangement = Arrangement.spacedBy(6.dp)
             ) {
+                if (translatedOverlay != null) {
+                    Text(
+                        text = stringResource(
+                            if (showOriginalOverlay) R.string.jarvis_show_translation
+                            else R.string.jarvis_translated_show_original
+                        ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White.copy(alpha = 0.62f),
+                        modifier = Modifier.clickable { showOriginalOverlay = !showOriginalOverlay }
+                    )
+                }
                 Text(
                     text = stringResource(R.string.detail_comments_likes, review.likes),
                     style = MaterialTheme.typography.bodyMedium,

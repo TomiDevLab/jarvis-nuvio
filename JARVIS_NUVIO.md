@@ -194,3 +194,15 @@ there for the normal share chooser. Example (sk): "Ahoj Jarvis, čo mi vieš
 povedať o filme <Názov> (<rok>)? Oplatí sa pozrieť a kde ho nájdem s českým/
 slovenským dabingom alebo titulkami?" Preview/edit before sending; last
 destination remembered by Android chooser.
+
+## Automatic subtitles
+
+Toggle in Settings → Layout/Home (default on). Priority: existing subtitles
+in the app language (preferred-language selection upstream), then other
+languages translated on-device with ML Kit (same engine as comment
+translation, sk/cs/de/en, model downloads on first use ~30 MB/pair), then
+generation from audio. Live ASR generation reuses the Sherpa ASR already in
+the app for subtitle sync; full live cue generation + caching is staged —
+accuracy depends on audio/language, TV hardware may lag, nothing leaves the
+device. Honest status: toggle + preferred-language + translation engine
+done; live generated cues partial.

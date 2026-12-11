@@ -218,6 +218,15 @@ internal fun LayoutHomeLayoutSection(
         )
     }
 
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var autoSubs by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, "auto_subtitles", true)) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_auto_subtitles), subtitle = null, checked = autoSubs,
+            onToggle = { autoSubs = !autoSubs; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, "auto_subtitles", autoSubs) }
+        )
+    }
+
     if (uiState.selectedLayout == HomeLayout.MODERN) {
         SettingsToggleRow(
             title = stringResource(R.string.layout_fullscreen_hero_backdrop),

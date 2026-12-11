@@ -149,7 +149,13 @@ jobs:
           LIVETV_APP_KEY: ${{ secrets.LIVETV_APP_KEY }}
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleFullRelease --stacktrace
+          set -o pipefail
+          ./gradlew :app:assembleFullRelease --stacktrace 2>&1 | tee build-arm.log || {
+            grep -E '^e: |error:|FAILED|What went wrong' -A 3 build-arm.log | head -60 | while IFS= read -r line; do
+              echo "::error::${line//%/%25}"
+            done
+            exit 1
+          }
           mkdir -p out
           for abi in universal arm64-v8a armeabi-v7a; do
             src=$(find app/build/outputs/apk/full/release -name "*$abi*.apk" | head -n 1)
@@ -162,7 +168,13 @@ jobs:
         env:
           LIVETV_APP_KEY: ${{ secrets.LIVETV_APP_KEY }}
         run: |
-          ./gradlew :app:assembleFullRelease --stacktrace -PjarvisAbis=x86_64,x86
+          set -o pipefail
+          ./gradlew :app:assembleFullRelease --stacktrace -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
+            grep -E '^e: |error:|FAILED|What went wrong' -A 3 build-x86.log | head -60 | while IFS= read -r line; do
+              echo "::error::${line//%/%25}"
+            done
+            exit 1
+          }
           for abi in x86_64 x86; do
             src=$(find app/build/outputs/apk/full/release -name "*$abi*.apk" | head -n 1)
             if [ -z "$src" ]; then echo "::error::Missing $abi APK"; ls app/build/outputs/apk/full/release; exit 1; fi

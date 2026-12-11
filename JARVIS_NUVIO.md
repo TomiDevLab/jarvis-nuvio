@@ -157,3 +157,14 @@ only), watch-together needs a relay server (protocol: invite code + play/pause/
 seek events over WebSocket; hosting decision pending), Chromecast sender not
 added (format limits), cinema lights need user HA address/token entry UI,
 subscription reminders need expiry-date entry UI. None bought/hosted.
+
+## Privacy (Jarvis assistant and all Jarvis features)
+
+No personal data (name, family, email, accounts, playlists, credentials,
+tokens, location, identity-tied watch history) is hardcoded in the repo/app
+or sent to any AI backend or third party by default. Voice commands and
+comment translation run on-device. Any future cloud assistant backend is
+OFF until the user explicitly opts in per backend; then only the minimum
+anonymized request text is sent, shown to the user first. No telemetry or
+analytics added. Watch history/recommendations stay on device and in the
+user's existing Nuvio/Trakt accounts. Test data is generated only.

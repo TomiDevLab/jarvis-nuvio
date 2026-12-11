@@ -325,7 +325,11 @@ android {
             reset()
             // Live TV fork: TV boxes are all ARM. The x86 copies (for PC emulators) only made
             // the all-in-one APK, the one most people install, far bigger.
-            include("armeabi-v7a", "arm64-v8a")
+            // Jarvis Nuvio fork: -PjarvisAbis=x86_64,x86 builds the extra splits for
+            // Chromebooks and emulators in a separate pass, so the universal APK stays ARM-sized.
+            val jarvisAbis = (findProperty("jarvisAbis") as String?)
+                ?.split(",")?.map { it.trim() }?.filter { it.isNotEmpty() }
+            include(*(jarvisAbis?.toTypedArray() ?: arrayOf("armeabi-v7a", "arm64-v8a")))
             isUniversalApk = true
         }
     }

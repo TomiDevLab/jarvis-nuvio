@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.livetv.record
 
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.background
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.foundation.border

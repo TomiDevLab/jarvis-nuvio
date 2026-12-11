@@ -88,7 +88,7 @@ device speech service, usually with internet.
 ## Downloader code (Fire TV / Android TV)
 
 Stable APK URL (always newest build):
-https://github.com/TomiKNS88/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk
+https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk
 
 Install: open the Downloader app, enter the numeric code (registered at
 go.aftvnews.com, see release notes), download and install. Allow installs
@@ -130,7 +130,7 @@ Already upstream (kept): skip intro/recap segments + next-episode autoplay,
 downloads page + VOD download service, multiple profiles with PIN lock and
 per-profile history/settings, Nuvio profile settings sync, night mode audio,
 subtitle preferred-language (device/app language), in-app updater (now
-pointed at TomiKNS88/jarvis-nuvio releases), stream quality/language badges,
+pointed at TomiDevLab/jarvis-nuvio releases), stream quality/language badges,
 adaptive buffering/backup watchdog.
 
 Jarvis additions: stream failover (default on, torrent included), Trakt

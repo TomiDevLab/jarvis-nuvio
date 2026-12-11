@@ -48,7 +48,7 @@ internal fun PlayerRuntimeController.restartSourceFallback(
 ) {
     sourceFallbackJob?.cancel()
     autoSelectedSourceUrl = playbackUrl.takeIf { url ->
-        autoSelection != null && url.isNotBlank() && !url.startsWith("torrent://")
+        autoSelection != null && url.isNotBlank()
     }
     sourceFallbackAttempts = autoSelection?.attempts ?: 0
     sourceFallbackTriedKeys.clear()
@@ -129,9 +129,10 @@ internal fun PlayerRuntimeController.tryFallbackToNextSourceAfterError(errorMess
             sourceFallbackTriedKeys += next.sourceFallbackKey()
             sourceFallbackAttempts++
             _uiState.update { it.copy(loadingMessage = context.getString(
-                R.string.jarvis_stream_trying_next,
+                R.string.jarvis_stream_trying_next_type,
                 sourceFallbackAttempts + 1,
-                streamAutoPlayFallbackMaxSources + 1
+                streamAutoPlayFallbackMaxSources + 1,
+                context.getString(if (next.isTorrent()) R.string.jarvis_stream_type_torrent else R.string.jarvis_stream_type_direct)
             )) }
 
             val playable = (directDebridResolver.resolveToPlayableStream(next, season, episode)

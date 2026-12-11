@@ -286,7 +286,7 @@ class PlayerRuntimeController(
 
     /** URL picked by auto source selection; only this source falls back to the next match on failure. */
     internal var autoSelectedSourceUrl: String? = currentStreamUrl.takeIf {
-        navigationArgs.autoPlayNav && it.isNotBlank() && !it.startsWith("torrent://")
+        navigationArgs.autoPlayNav && it.isNotBlank()
     }
 
     /** The sources the stream screen tried before this one, so the fallback goes on from them. */

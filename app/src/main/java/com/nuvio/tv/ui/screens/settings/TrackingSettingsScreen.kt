@@ -713,6 +713,24 @@ internal fun TrackingSettingsOverview(
                                 },
                                 modifier = Modifier.testTag(TrackingSettingsTestTags.COMMENTS)
                             )
+                            run {
+                                val ctx = androidx.compose.ui.platform.LocalContext.current
+                                var translateOn by androidx.compose.runtime.remember {
+                                    androidx.compose.runtime.mutableStateOf(
+                                        com.nuvio.tv.jarvis.translate.CommentTranslator.isEnabled(ctx)
+                                    )
+                                }
+                                SettingsToggleRow(
+                                    title = stringResource(R.string.jarvis_translate_comments),
+                                    subtitle = null,
+                                    checked = translateOn,
+                                    enabled = true,
+                                    onToggle = {
+                                        translateOn = !translateOn
+                                        com.nuvio.tv.jarvis.translate.CommentTranslator.setEnabled(ctx, translateOn)
+                                    }
+                                )
+                            }
                         }
                     }
                 }

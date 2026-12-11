@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_translate_comments">Kommentare automatisch übersetzen</string>
+    <string name="jarvis_translated_show_original">Übersetzt · Original anzeigen</string>
+    <string name="jarvis_show_translation">Übersetzung anzeigen</string>
+</resources>

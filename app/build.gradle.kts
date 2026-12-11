@@ -584,6 +584,8 @@ dependencies {
 
     baselineProfile(project(":baselineprofile"))
     implementation(libs.androidx.core.ktx)
+    implementation("com.google.mlkit:translate:17.0.3")
+    implementation("com.google.mlkit:language-id:17.0.6")
     implementation("androidx.core:core-splashscreen:1.0.1")
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.profileinstaller)

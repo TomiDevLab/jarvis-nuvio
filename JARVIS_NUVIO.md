@@ -103,3 +103,13 @@ an on-screen "trying the next stream (n/total)" status. Enabled by default;
 toggle and sliders in Settings → Playback → Auto-play (fallback to next
 matching source). Manual stream selection is unchanged; the working source
 is cached for reuse and tried sources are skipped within the attempt.
+
+## Trakt comment translation
+
+Trakt comments are auto-translated into the selected app language
+(sk/cs/de/en) on-device with ML Kit (free, no key; language model downloads
+on first use, ~30 MB per pair, then offline; needs Google Play services,
+so Fire TV may fall back to the original). Toggle in Settings → Tracking
+(Trakt) → "Automaticky prekladať komentáre", default on. Translated comments
+show "Preložené · Zobraziť originál" to view the original. Translations are
+cached in memory per comment+language.

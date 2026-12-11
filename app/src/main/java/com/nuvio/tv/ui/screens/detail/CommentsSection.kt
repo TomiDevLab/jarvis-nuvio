@@ -12,6 +12,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
@@ -529,8 +530,12 @@ private fun CommentCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val translatedComment = com.nuvio.tv.jarvis.translate.rememberTranslatedComment(review.comment)
+    var showOriginalComment by remember(review.id) { mutableStateOf(false) }
     val bodyText = if (review.hasSpoilerContent) {
         stringResource(R.string.detail_comments_spoiler_hidden)
+    } else if (translatedComment != null && !showOriginalComment) {
+        translatedComment
     } else {
         review.comment
     }
@@ -587,6 +592,18 @@ private fun CommentCard(
                 modifier = Modifier.weight(1f, fill = false)
             )
 
+            if (translatedComment != null && !review.hasSpoilerContent) {
+                Text(
+                    text = stringResource(
+                        if (showOriginalComment) R.string.jarvis_show_translation
+                        else R.string.jarvis_translated_show_original
+                    ),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = NuvioTheme.colors.TextTertiary,
+                    modifier = Modifier.clickable { showOriginalComment = !showOriginalComment }
+                )
+            }
+
             Row(horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)) {
                 review.rating?.let { rating ->
                     Text(
@@ -594,6 +611,17 @@ private fun CommentCard(
                         style = MaterialTheme.typography.labelMedium,
                         color = NuvioTheme.colors.TextTertiary,
                         maxLines = 1
+                    )
+                }
+                if (translatedOverlay != null) {
+                    Text(
+                        text = stringResource(
+                            if (showOriginalOverlay) R.string.jarvis_show_translation
+                            else R.string.jarvis_translated_show_original
+                        ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White.copy(alpha = 0.62f),
+                        modifier = Modifier.clickable { showOriginalOverlay = !showOriginalOverlay }
                     )
                 }
                 Text(
@@ -906,8 +934,12 @@ private fun CommentOverlayContent(
     val commentScrollState = rememberScrollState()
     val coroutineScope = rememberCoroutineScope()
     var isSpoilerRevealed by rememberSaveable(review.id) { mutableStateOf(!review.hasSpoilerContent) }
+    val translatedOverlay = com.nuvio.tv.jarvis.translate.rememberTranslatedComment(review.comment)
+    var showOriginalOverlay by remember(review.id) { mutableStateOf(false) }
     val commentText = if (review.hasSpoilerContent && !isSpoilerRevealed) {
         stringResource(R.string.detail_comments_spoiler_hidden)
+    } else if (translatedOverlay != null && !showOriginalOverlay) {
+        translatedOverlay
     } else {
         review.comment
     }

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_translate_comments">Automaticky prekladať komentáre</string>
+    <string name="jarvis_translated_show_original">Preložené · Zobraziť originál</string>
+    <string name="jarvis_show_translation">Zobraziť preklad</string>
+</resources>

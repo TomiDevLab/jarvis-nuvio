@@ -218,6 +218,20 @@ fun SearchScreen(
     val buildRecognizeIntent: () -> Intent = {
         Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
             putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            // Jarvis Nuvio: dictate in the app's selected language (sk-SK / cs-CZ
+            // explicitly), falling back to the device locale when none is selected.
+            val selectedTag = com.nuvio.tv.LocaleCache.localeTag
+                .takeIf { it.isNotBlank() && it != com.nuvio.tv.LocaleCache.UNSET }
+            val voiceLanguage = when (selectedTag?.substringBefore('-')?.lowercase()) {
+                "sk" -> "sk-SK"
+                "cs" -> "cs-CZ"
+                null -> null
+                else -> selectedTag
+            }
+            if (voiceLanguage != null) {
+                putExtra(RecognizerIntent.EXTRA_LANGUAGE, voiceLanguage)
+                putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, voiceLanguage)
+            }
             putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1)
             putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, context.packageName)

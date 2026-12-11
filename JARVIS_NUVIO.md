@@ -123,3 +123,24 @@ history). Built from already-loaded addon catalogs + watch history, no new
 API/key. Toggle in Settings → Layout/Home → "Riadky ako Netflix…", default
 on. Limit: coming-soon only shows unreleased titles present in loaded
 catalogs (hidden if "hide unreleased" is on).
+
+## Feature waves status
+
+Already upstream (kept): skip intro/recap segments + next-episode autoplay,
+downloads page + VOD download service, multiple profiles with PIN lock and
+per-profile history/settings, Nuvio profile settings sync, night mode audio,
+subtitle preferred-language (device/app language), in-app updater (now
+pointed at TomiKNS88/jarvis-nuvio releases), stream quality/language badges,
+adaptive buffering/backup watchdog.
+
+Jarvis additions: stream failover (default on, torrent included), Trakt
+comment auto-translation (ML Kit), Netflix-style home rows, kids mode filter
+(family/animation rows), large text, phone-as-remote LAN web remote with
+pairing code (Settings → Layout/Home), speed test + diagnostics, PiP on
+phone, voice control sk/cs/de/en.
+
+Partial/limits: subtitle auto-translation of cues not yet (preferred-language
+subtitles auto-selected; comment translation done); premiere/new-episode
+push notifications not yet (calendar + coming-soon rows exist); smart
+quality uses upstream adaptive buffering + failover rather than a bitrate
+cap; kids mode filters Jarvis rows, full profile PIN is upstream profile lock.

@@ -801,8 +801,16 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                     )
                 }
             }
+            val jarvisRowsSource = if (com.nuvio.tv.jarvis.features.JarvisPrefs.get(
+                    appContext, com.nuvio.tv.jarvis.features.JarvisPrefs.KIDS_MODE
+                )
+            ) displayRows.map { row ->
+                row.copy(items = row.items.filter { item ->
+                    item.genres.any { g -> g.equals("Family", true) || g.equals("Animation", true) || g.equals("Kids", true) }
+                })
+            } else displayRows
             com.nuvio.tv.jarvis.home.JarvisHomeRows.build(
-                rows = displayRows,
+                rows = jarvisRowsSource,
                 watched = watched,
                 comingSoonTitle = appContext.getString(com.nuvio.tv.R.string.jarvis_home_coming_soon),
                 becauseYouWatchedTitle = { name ->

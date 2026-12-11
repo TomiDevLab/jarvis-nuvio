@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_kids_mode">Kindermodus (nur Familientitel)</string>
+    <string name="jarvis_large_text">Großer Text</string>
+    <string name="jarvis_phone_remote">Handy als Fernbedienung (gleiches WLAN)</string>
+    <string name="jarvis_diagnostics">Geschwindigkeitstest und Diagnose</string>
+    <string name="jarvis_speed_running">Geschwindigkeitstest läuft…</string>
+    <string name="jarvis_speed_result">Geschwindigkeit: %1$.1f Mbps</string>
+</resources>

@@ -450,6 +450,10 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
             Locale.setDefault(locale)
             val config = Configuration(newBase.resources.configuration)
             config.setLocale(locale)
+            if (com.nuvio.tv.jarvis.features.JarvisPrefs.get(
+                    newBase, com.nuvio.tv.jarvis.features.JarvisPrefs.LARGE_TEXT
+                )
+            ) config.fontScale = (config.fontScale * 1.3f).coerceAtMost(2f)
             super.attachBaseContext(newBase.createConfigurationContext(config))
         } else {
             // Cache not ready yet (very early cold start) — use system locale
@@ -460,9 +464,28 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
     }
 
     @OptIn(ExperimentalFoundationApi::class)
+    override fun onUserLeaveHint() {
+        super.onUserLeaveHint()
+        // Jarvis Nuvio: picture-in-picture on phone when leaving during playback.
+        if (android.os.Build.VERSION.SDK_INT >= 26) {
+            runCatching {
+                enterPictureInPictureMode(
+                    android.app.PictureInPictureParams.Builder()
+                        .setAspectRatio(android.util.Rational(16, 9)).build()
+                )
+            }
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
+        com.nuvio.tv.jarvis.features.JarvisRemoteServer.activityRef =
+            java.lang.ref.WeakReference(this)
+        if (com.nuvio.tv.jarvis.features.JarvisPrefs.get(
+                this, com.nuvio.tv.jarvis.features.JarvisPrefs.REMOTE
+            )
+        ) com.nuvio.tv.jarvis.features.JarvisRemoteServer.start(this)
         // Live TV fork: a fresh open of the app (not a rebuild of the same screen), so "Start in
         // Full Screen" runs again even if Android kept the app running in the background.
         if (savedInstanceState == null) com.nuvio.tv.livetv.ui.LiveTvAppOpens.count++

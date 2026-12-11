@@ -43,6 +43,7 @@ import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.R
+import kotlinx.coroutines.launch
 import com.nuvio.tv.domain.model.DiscoverLocation
 import com.nuvio.tv.domain.model.HomeImdbRatingsVisibility
 import com.nuvio.tv.domain.model.HomeLayout
@@ -86,6 +87,49 @@ internal fun LayoutHomeLayoutSection(
             onToggle = {
                 jarvisRowsOn = !jarvisRowsOn
                 com.nuvio.tv.jarvis.home.JarvisHomeRows.setEnabled(ctx, jarvisRowsOn)
+            }
+        )
+    }
+
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var kidsOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.KIDS_MODE)) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_kids_mode), subtitle = null, checked = kidsOn,
+            onToggle = { kidsOn = !kidsOn; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.KIDS_MODE, kidsOn) }
+        )
+        var largeOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.LARGE_TEXT)) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_large_text), subtitle = null, checked = largeOn,
+            onToggle = { largeOn = !largeOn; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.LARGE_TEXT, largeOn) }
+        )
+        var remoteOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.REMOTE)) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_phone_remote),
+            subtitle = if (remoteOn) "http://${com.nuvio.tv.jarvis.features.JarvisRemoteServer.localIp()}:${com.nuvio.tv.jarvis.features.JarvisRemoteServer.PORT} · ${com.nuvio.tv.jarvis.features.JarvisRemoteServer.pairingCode}" else null,
+            checked = remoteOn,
+            onToggle = {
+                remoteOn = !remoteOn
+                com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, com.nuvio.tv.jarvis.features.JarvisPrefs.REMOTE, remoteOn)
+                if (remoteOn) com.nuvio.tv.jarvis.features.JarvisRemoteServer.start(ctx)
+            }
+        )
+        var diagText by remember { mutableStateOf<String?>(null) }
+        val scope = androidx.compose.runtime.rememberCoroutineScope()
+        val runningLabel = stringResource(R.string.jarvis_speed_running)
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_diagnostics),
+            subtitle = diagText,
+            value = null,
+            onClick = {
+                diagText = runningLabel
+                scope.launch {
+                    val mbps = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                        runCatching { com.nuvio.tv.jarvis.features.JarvisDiagnostics.speedTestMbps() }.getOrDefault(0.0)
+                    }
+                    diagText = ctx.getString(R.string.jarvis_speed_result, mbps) + " · " +
+                        com.nuvio.tv.jarvis.features.JarvisDiagnostics.deviceInfo()
+                }
             }
         )
     }

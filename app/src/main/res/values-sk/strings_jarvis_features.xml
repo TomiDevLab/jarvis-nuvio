@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_kids_mode">Detský režim (len rodinné tituly)</string>
+    <string name="jarvis_large_text">Veľký text</string>
+    <string name="jarvis_phone_remote">Telefón ako diaľkový ovládač (rovnaká Wi-Fi)</string>
+    <string name="jarvis_diagnostics">Test rýchlosti a diagnostika</string>
+    <string name="jarvis_speed_running">Beží test rýchlosti…</string>
+    <string name="jarvis_speed_result">Rýchlosť: %1$.1f Mbps</string>
+</resources>

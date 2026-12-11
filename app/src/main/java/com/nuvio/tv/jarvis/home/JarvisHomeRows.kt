@@ -32,6 +32,7 @@ object JarvisHomeRows {
         becauseYouWatchedTitle: (String) -> String,
         recommendedTitle: String,
     ): List<CatalogRow> {
+        val kidsMode = false // filtered by caller via rows when enabled
         val all = rows.flatMap { it.items }.distinctBy { it.id }
         if (all.isEmpty()) return emptyList()
         val watchedIds = watched.map { it.id }.toSet()

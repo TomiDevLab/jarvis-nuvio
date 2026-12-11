@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_kids_mode">Kids mode (family titles only)</string>
+    <string name="jarvis_large_text">Large text</string>
+    <string name="jarvis_phone_remote">Phone as remote (same Wi-Fi)</string>
+    <string name="jarvis_diagnostics">Speed test and diagnostics</string>
+    <string name="jarvis_speed_running">Running speed test…</string>
+    <string name="jarvis_speed_result">Speed: %1$.1f Mbps</string>
+</resources>

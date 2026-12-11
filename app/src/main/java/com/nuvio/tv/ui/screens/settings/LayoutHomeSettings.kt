@@ -174,6 +174,50 @@ internal fun LayoutHomeLayoutSection(
         )
     }
 
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var provider by remember { mutableStateOf(
+            ctx.getSharedPreferences("jarvis_assistant", android.content.Context.MODE_PRIVATE)
+                .getString("provider", "open_source") ?: "open_source"
+        ) }
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_assistant_provider),
+            subtitle = provider, value = null,
+            onClick = {
+                provider = when (provider) {
+                    "open_source" -> "own_ai_agent"
+                    "own_ai_agent" -> "ollama_local"
+                    else -> "open_source"
+                }
+                ctx.getSharedPreferences("jarvis_assistant", android.content.Context.MODE_PRIVATE)
+                    .edit().putString("provider", provider).apply()
+            }
+        )
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_in_muse), subtitle = "muse.ai", value = null,
+            onClick = {
+                runCatching {
+                    ctx.startActivity(android.content.Intent(
+                        android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://muse.ai")
+                    ).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+                }
+            }
+        )
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_share_muse), subtitle = null, value = null,
+            onClick = {
+                val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+                    type = "text/plain"
+                    putExtra(android.content.Intent.EXTRA_TEXT, "Jarvis Nuvio")
+                }
+                runCatching {
+                    ctx.startActivity(android.content.Intent.createChooser(send, null)
+                        .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+                }
+            }
+        )
+    }
+
     if (uiState.selectedLayout == HomeLayout.MODERN) {
         SettingsToggleRow(
             title = stringResource(R.string.layout_fullscreen_hero_backdrop),

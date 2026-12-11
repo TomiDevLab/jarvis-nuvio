@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_assistant_provider">Jarvis assistant: open-source free (default)</string>
+    <string name="jarvis_in_muse">Jarvis in Muse (open)</string>
+    <string name="jarvis_share_muse">Share title to Muse</string>
+</resources>

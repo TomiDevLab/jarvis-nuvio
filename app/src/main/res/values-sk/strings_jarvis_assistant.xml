@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_assistant_provider">Jarvis asistent: open-source zadarmo (predvolené)</string>
+    <string name="jarvis_in_muse">Jarvis v Muse (otvoriť)</string>
+    <string name="jarvis_share_muse">Zdieľať titul do Muse</string>
+</resources>

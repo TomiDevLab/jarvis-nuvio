@@ -168,3 +168,18 @@ OFF until the user explicitly opts in per backend; then only the minimum
 anonymized request text is sent, shown to the user first. No telemetry or
 analytics added. Watch history/recommendations stay on device and in the
 user's existing Nuvio/Trakt accounts. Test data is generated only.
+
+## Jarvis assistant providers (bring-your-own-AI)
+
+Default: open-source/free on-device voice commands + local recommendations,
+no key, no data leaves the device. Optional: user's own AI agent
+(OpenAI-compatible / Gemini / Claude / own Ollama or local server) — key or
+endpoint entered by the user, stored only on device, masked, deletable,
+never synced or in the repo; before enabling, the app explains that only
+anonymized request text would be sent and costs/terms are the user's with
+their provider. Local LLM feasibility: small quantized models are feasible
+on modern phones, generally too heavy for TV boxes — rule-based commands
+remain the TV default. Muse itself cannot be embedded (no public API for
+this personal agent; personal data must not enter the app): "Jarvis v Muse"
+opens muse.ai and share actions send title+question via the Android share
+sheet; if Meta/Muse offers an official API later it plugs in as a provider.

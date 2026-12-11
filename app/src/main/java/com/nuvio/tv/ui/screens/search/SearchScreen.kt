@@ -200,6 +200,12 @@ fun SearchScreen(
             Toast.makeText(context, strVoiceNoSpeech, Toast.LENGTH_SHORT).show()
         }
     }
+    val jarvisVoiceQuery by com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingQuery.collectAsState()
+    LaunchedEffect(jarvisVoiceQuery) {
+        val q = jarvisVoiceQuery ?: return@LaunchedEffect
+        com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingQuery.value = null
+        onVoiceQueryResultState.value(q)
+    }
     val isVoiceSearchAvailable = remember(context) { SpeechRecognizer.isRecognitionAvailable(context) }
     val topInputFocusRequester = remember(isVoiceSearchAvailable) {
         if (isVoiceSearchAvailable) voiceFocusRequester else searchFocusRequester

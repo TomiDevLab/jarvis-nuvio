@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_voice_title">Sprachsteuerung</string>
+    <string name="jarvis_voice_heard">Verstanden: %1$s</string>
+    <string name="jarvis_voice_unknown">Nicht verstanden: %1$s</string>
+    <string name="jarvis_voice_unavailable">Spracherkennung ist auf diesem Gerät nicht verfügbar.</string>
+    <string name="jarvis_voice_close">Schließen</string>
+    <string name="jarvis_voice_help">Tippe auf das Mikrofon und sage einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp\n• nächster / vorheriger\n• 10 Sekunden zurück / 10 Sekunden vorwärts\n• lauter / leiser / stumm\n• öffne Startseite, Live TV, Sport, Kalender, On Demand, Aufnahmen, Downloads, Einstellungen, Suche\n• suche &lt;Titel&gt;\n• zurück\n\nDie Erkennung nutzt die App-Sprache (Einstellungen → Aussehen → Sprache) und braucht den Sprachdienst des Geräts, meist mit Internet.</string>
+</resources>

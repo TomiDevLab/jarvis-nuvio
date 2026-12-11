@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_voice_title">Voice control</string>
+    <string name="jarvis_voice_heard">Heard: %1$s</string>
+    <string name="jarvis_voice_unknown">Not understood: %1$s</string>
+    <string name="jarvis_voice_unavailable">Voice recognition is not available on this device.</string>
+    <string name="jarvis_voice_close">Close</string>
+    <string name="jarvis_voice_help">Tap the microphone and say a command, for example:\n• play / pause / resume / stop\n• next / previous\n• back 10 seconds / forward 10 seconds\n• volume up / volume down / mute\n• open Home, Live TV, Sports, Calendar, On Demand, Recordings, Downloads, Settings, Search\n• search &lt;title&gt;\n• back\n\nRecognition uses the app language (Settings → Appearance → Language) and needs the device speech service, usually with internet.</string>
+</resources>

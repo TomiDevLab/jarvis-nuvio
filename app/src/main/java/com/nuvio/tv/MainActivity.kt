@@ -1539,6 +1539,13 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 }
                             }
 
+                            com.nuvio.tv.jarvis.voice.JarvisVoiceHost(
+                                currentRoute = currentRoute,
+                                onNavigateRoute = { route -> navigateToDrawerRoute(navController, currentRoute, route) },
+                                onBack = { navController.popBackStack() },
+                                modifier = Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 96.dp)
+                            )
+
                             val autoNextOverlay by externalPlaybackTracker.autoNextOverlay.collectAsState()
                             autoNextOverlay?.let { ov ->
                                 com.nuvio.tv.ui.screens.player.LoadingOverlay(

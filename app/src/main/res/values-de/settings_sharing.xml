@@ -679,4 +679,19 @@
         <item quantity="one">%d Einstellung</item>
         <item quantity="other">%d Einstellungen</item>
     </plurals>
+    <string name="live_sync_shortcut_off">Sync ist aus</string>
+    <string name="live_sync_shortcut_on">Sync ist an</string>
+    <string name="live_sync_shortcut_opens">Öffnet Einstellungen › Profile &amp; Sync</string>
+    <string name="live_sync_shortcut_title">Sync &amp; Backups</string>
+    <string name="sharing_copy_choose_label">Zu kopierende Einstellungen</string>
+    <string name="sharing_drive_disconnect">Google Drive nicht mehr verwenden</string>
+    <string name="sharing_google_drive">Google Drive</string>
+    <string name="sharing_manage_profiles_summary">Profile hinzufügen, bearbeiten, löschen und sperren.</string>
+    <string name="sharing_more">Mehr</string>
+    <string name="sharing_page_subtitle">Profile auf diesem TV, Synchronisierung mit Ihren anderen Geräten und Backups – alles an einem Ort.</string>
+    <string name="sharing_section_backups">Backups</string>
+    <string name="sharing_section_choices">Optionen für jede Einstellung</string>
+    <string name="sharing_section_choices_summary">Welche Einstellungen Profile teilen und welche synchronisiert werden</string>
+    <string name="sharing_section_profiles">Profile</string>
+    <string name="sharing_section_profiles_summary">Profile verwalten und Einstellungen zwischen ihnen kopieren</string>
 </resources>

@@ -65,3 +65,22 @@ Sync the fork with `homelessbrian/NuvioPlusIPTV:dev` (GitHub "Sync fork", or
 merge `upstream/dev` locally), resolve conflicts keeping the small Jarvis
 changes (this file, the build workflow, the `jarvisAbis` splits property),
 then push to `dev` — the build workflow produces fresh APKs automatically.
+
+## Languages and voice control (Jarvis additions)
+
+First-class languages: Slovak, Czech, German, English. UI string coverage:
+7032/7032 keys in each of `values-sk`, `values-cs`, `values-de` (English is
+the base `values`). Choose the main language in Settings → Appearance →
+App Language (Slovenčina / Čeština / Deutsch / English / system default);
+it persists across restarts and applies immediately (activity recreates).
+
+Voice control: floating microphone button (bottom end) on phone and TV.
+Tap to speak in the selected app language (sk-SK / cs-CZ / de-DE / en-US);
+long-press shows example commands. Commands: play/pause/resume/stop,
+next/previous, seek back/forward, volume up/down/mute, navigation
+(Home, Live TV, Sports, Calendar, On Demand, Recordings, Downloads,
+Settings, Search), "search <title>" and back — in Slovak, Czech, German
+and English. Parser lives in `jarvis/voice/VoiceCommandParser.kt` with unit
+tests; on each upstream sync, translate new strings into values-sk/cs/de
+and extend the phrase tables if new sections appear. Recognition needs the
+device speech service, usually with internet.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_voice_title">Hlasové ovládání</string>
+    <string name="jarvis_voice_heard">Rozuměl jsem: %1$s</string>
+    <string name="jarvis_voice_unknown">Nerozuměl jsem: %1$s</string>
+    <string name="jarvis_voice_unavailable">Rozpoznávání hlasu není na tomto zařízení dostupné.</string>
+    <string name="jarvis_voice_close">Zavřít</string>
+    <string name="jarvis_voice_help">Klepni na mikrofon a řekni příkaz, například:\n• přehraj / pauza / pokračuj / stop\n• další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund\n• hlasitěji / tišeji / ztišit\n• otevři Domů, Live TV, Sport, Kalendář, On Demand, Nahrávky, Stažené, Nastavení, Hledání\n• najdi &lt;název&gt;\n• zpět\n\nRozpoznávání používá jazyk aplikace (Nastavení → Vzhled → Jazyk) a potřebuje hlasovou službu zařízení, obvykle s internetem.</string>
+</resources>

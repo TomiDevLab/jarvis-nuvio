@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.ondemand
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import android.content.Context
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Spacer
@@ -84,8 +88,8 @@ fun OnDemandVersionPicker(
 ) {
     val first = remember { FocusRequester() }
     LiveDialog(onDismiss = onDismiss, width = 560.dp) {
-        LiveText("Choose a version", size = 20.sp, weight = FontWeight.Bold)
-        LiveText("Your provider has this title more than once.", color = NuvioTheme.colors.TextSecondary, size = 13.sp)
+        LiveText(stringResource(R.string.jarvis_hardcoded_choose_a_version_bd007d), size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_your_provider_has_this_title_more_than_once_7e9282), color = NuvioTheme.colors.TextSecondary, size = 13.sp)
         Spacer(Modifier.height(12.dp))
         LazyColumn(modifier = Modifier.heightIn(max = 320.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             items(versions, key = { it.item.uid }) { v ->

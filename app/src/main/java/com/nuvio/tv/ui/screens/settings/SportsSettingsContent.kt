@@ -436,7 +436,7 @@ fun SportsSettingsContent(
         "clear" -> {
             val first = remember { FocusRequester() }
             LiveDialog(onDismiss = close, width = 480.dp) {
-                LiveText("Forget your channel fixes?", size = 20.sp, weight = FontWeight.Bold)
+                LiveText(stringResource(R.string.jarvis_hardcoded_forget_your_channel_fixes_986869), size = 20.sp, weight = FontWeight.Bold)
                 LiveText(
                     "Sports goes back to finding channels by itself. Your teams and settings stay.",
                     color = NuvioTheme.colors.TextSecondary, size = 13.sp, maxLines = 3
@@ -455,7 +455,7 @@ private fun LeaguesDialog(s: SportsSettings, onToggle: (League) -> Unit, onDismi
     val first = remember { FocusRequester() }
     val leagues = remember(s.region) { SportsCatalog.ordered(s) }
     LiveDialog(onDismiss = onDismiss, width = 620.dp) {
-        LiveText("Leagues on the Sports page", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_leagues_on_the_sports_page_6747cb), size = 20.sp, weight = FontWeight.Bold)
         LiveText(
             "OK turns one on or off. Leagues you follow a team in always show.",
             color = NuvioTheme.colors.TextSecondary, size = 13.sp
@@ -497,13 +497,13 @@ private fun GroupsDialog(viewModel: SportsViewModel, chosen: Set<String>, onTogg
             .map { it.key to it.value }
     }
     LiveDialog(onDismiss = onDismiss, width = 620.dp) {
-        LiveText("Preferred channel groups", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_preferred_channel_groups_5d3f6d), size = 20.sp, weight = FontWeight.Bold)
         LiveText(
             "OK ticks a group. Its channels go to the top of each game's list, above channels from elsewhere. Channels you picked with Fix Channel still come first.",
             color = NuvioTheme.colors.TextSecondary, size = 13.sp, maxLines = 3
         )
         Spacer(Modifier.height(10.dp))
-        if (groups.isEmpty()) LiveText("No channel groups yet. Add a playlist in Live TV first.", color = NuvioTheme.colors.TextSecondary, size = 13.sp)
+        if (groups.isEmpty()) LiveText(stringResource(R.string.jarvis_hardcoded_no_channel_groups_yet_add_a_playlist_in_live_tv_cf66fd), color = NuvioTheme.colors.TextSecondary, size = 13.sp)
         LazyColumn(Modifier.heightIn(max = 420.dp)) {
             items(groups, key = { it.first }) { (g, n) ->
                 val on = g.lowercase().trim() in chosen
@@ -530,7 +530,7 @@ private fun LinksDialog(s: SportsSettings, viewModel: SportsViewModel, onForgetA
     // Where focus goes after a removal (the row that took its place), or -1 on opening.
     var focusAt by remember { mutableStateOf(-1) }
     LiveDialog(onDismiss = onDismiss, width = 620.dp) {
-        LiveText("Your channel links", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_your_channel_links_1301bb), size = 20.sp, weight = FontWeight.Bold)
         LiveText(
             "OK removes a link. Its games go back to finding their channel by themselves.",
             color = NuvioTheme.colors.TextSecondary, size = 13.sp, maxLines = 2

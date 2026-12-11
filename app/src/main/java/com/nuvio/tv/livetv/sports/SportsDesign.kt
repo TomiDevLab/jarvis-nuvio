@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -225,7 +229,7 @@ internal fun EventMark(ev: SportsEvent, league: League?, size: Dp) {
             Modifier.size(size).clip(RoundedCornerShape(size * 0.22f)).background(Color(0xFF111111))
                 .border(1.dp, Color(0xFFF2D06B).copy(alpha = 0.6f), RoundedCornerShape(size * 0.22f)),
             contentAlignment = Alignment.Center
-        ) { LiveText("NXT", color = Color(0xFFF2D06B), size = (size.value * 0.3f).sp, weight = FontWeight.Black) }
+        ) { LiveText(stringResource(R.string.jarvis_hardcoded_nxt_8d6f74), color = Color(0xFFF2D06B), size = (size.value * 0.3f).sp, weight = FontWeight.Black) }
         return
     }
     LeagueMark(league, size)
@@ -1102,7 +1106,7 @@ internal fun SportsChannelRow(
                     }
                     if (best && !down) {
                         Spacer(Modifier.width(7.dp))
-                        LiveText("BEST", color = accent, size = 9.sp, weight = FontWeight.Black)
+                        LiveText(stringResource(R.string.jarvis_hardcoded_best_7c1120), color = accent, size = 9.sp, weight = FontWeight.Black)
                     }
                 }
                 Spacer(Modifier.height(2.dp))

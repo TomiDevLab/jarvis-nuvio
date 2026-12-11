@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
@@ -199,7 +203,7 @@ internal fun LeagueNetworksPage(
     chooseFrom?.let { list ->
         val first = remember { FocusRequester() }
         SportsDialog(onDismiss = { chooseFrom = null }, width = 460.dp) {
-            LiveText("Choose a channel for…", size = 18.sp, weight = FontWeight.Bold)
+            LiveText(stringResource(R.string.jarvis_hardcoded_choose_a_channel_for_2922a1), size = 18.sp, weight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
             list.forEachIndexed { i, net ->
                 SportsMenuRow(net.name, if (i == 0) Modifier.focusRequester(first) else Modifier) { chooseFrom = null; pickFor = net }
@@ -405,7 +409,7 @@ private fun NetworkMenu(
         "copies" -> {
             SportsDialog(onDismiss = { mode = "menu" }, width = 560.dp) {
                 LiveText("Other copies of ${net.name}", size = 18.sp, weight = FontWeight.Bold, maxLines = 2)
-                LiveText("OK uses that copy.", color = SportsLook.Dim, size = 12.sp)
+                LiveText(stringResource(R.string.jarvis_hardcoded_ok_uses_that_copy_ba243a), color = SportsLook.Dim, size = 12.sp)
                 Spacer(Modifier.height(8.dp))
                 val list = listOf(lead) + tile.others
                 LazyColumn(Modifier.heightIn(max = 330.dp).keepFocusWhileHeld(horizontal = false), verticalArrangement = Arrangement.spacedBy(2.dp)) {

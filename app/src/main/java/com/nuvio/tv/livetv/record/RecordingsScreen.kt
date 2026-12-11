@@ -725,7 +725,7 @@ fun RecordingsScreen(
                 // Recordings settings; Up or Left from the page reaches it, the page keeps the first highlight.
                 RecordingsGearButton(onClick = onOpenSettings)
                 Spacer(Modifier.width(14.dp))
-                LiveText("Recordings", size = 30.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                LiveText(stringResource(R.string.jarvis_hardcoded_recordings_38adb0), size = 30.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
                 val free = storage.freeBytes
                 if (free != Long.MAX_VALUE) LiveText(
                     "${sizeLabel(free)} free",
@@ -747,7 +747,7 @@ fun RecordingsScreen(
             if (recordings.isEmpty() && schedules.isEmpty() && seriesRules.isEmpty() && repeatRules.isEmpty()) {
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        LiveText("No recordings yet", size = 20.sp, weight = FontWeight.SemiBold)
+                        LiveText(stringResource(R.string.jarvis_hardcoded_no_recordings_yet_a0b831), size = 20.sp, weight = FontWeight.SemiBold)
                         Spacer(Modifier.height(8.dp))
                         LiveText(
                             "In the Live TV guide, hold OK on a show and choose Record or Record Series. Use + New Recording to schedule by time or keyword.",
@@ -945,7 +945,7 @@ fun RecordingsScreen(
                 LiveText(state.title, size = 13.sp, color = colors.TextSecondary)
                 LiveText(state.message + (state.progress?.let { " · $it%" } ?: ""), size = 12.sp, color = colors.TextTertiary)
                 state.progress?.let { ProgressLine(it / 100f, colors.Secondary, Modifier.fillMaxWidth()) }
-                if (state.cancellable) LiveText("To cancel, hold OK on this recording", size = 12.sp, color = colors.TextTertiary)
+                if (state.cancellable) LiveText(stringResource(R.string.jarvis_hardcoded_to_cancel_hold_ok_on_this_recording_3829c3), size = 12.sp, color = colors.TextTertiary)
             }
         }
         // A move between drives: what's moving and how far along.
@@ -1412,7 +1412,7 @@ private fun RecTag() {
             .background(LIVE_RED)
             .padding(horizontal = 7.dp, vertical = 2.dp)
     ) {
-        LiveText("REC", size = 12.sp, weight = FontWeight.Bold, color = Color.White)
+        LiveText(stringResource(R.string.jarvis_hardcoded_rec_09ebb9), size = 12.sp, weight = FontWeight.Bold, color = Color.White)
     }
 }
 

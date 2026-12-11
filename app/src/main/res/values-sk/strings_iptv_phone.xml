@@ -37,4 +37,10 @@
     <string name="iptv_phone_inclusion_missing">Zapnite TV kanály alebo filmy a seriály.</string>
     <string name="iptv_phone_epg_missing">Vložte odkaz na EPG.</string>
     <string name="iptv_phone_kind_missing">Vyberte, čo pridať.</string>
+    <string name="iptv_phone_brand_name">Nuvio + IPTV</string>
+    <string name="iptv_phone_epg_placeholder">http://…/epg.xml.gz</string>
+    <string name="iptv_phone_playlist_placeholder">http://…/playlist.m3u</string>
+    <string name="iptv_phone_server_placeholder">http://host:port</string>
+    <string name="iptv_phone_stalker_tab">Stalker</string>
+    <string name="iptv_phone_xtream_tab">Xtream</string>
 </resources>

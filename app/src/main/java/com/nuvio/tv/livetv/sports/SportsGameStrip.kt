@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -341,7 +345,7 @@ internal fun SportsGameStrip(
             if (streamsOpen) {
                 Column(Modifier.widthIn(max = 180.dp)) {
                     LiveText(streamGame?.event?.title ?: "Streams", size = 9.sp, color = NuvioTheme.colors.TextSecondary)
-                    LiveText("Other streams", size = 13.sp, weight = FontWeight.Bold)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_other_streams_e466b8), size = 13.sp, weight = FontWeight.Bold)
                 }
             } else {
                 Column(Modifier.widthIn(max = 180.dp)) {
@@ -355,7 +359,7 @@ internal fun SportsGameStrip(
                 key(control.id) {
                     if (control.id == "pane0") {
                         Spacer(Modifier.width(5.dp))
-                        LiveText("Pane", size = 11.sp, color = NuvioTheme.colors.TextSecondary)
+                        LiveText(stringResource(R.string.jarvis_hardcoded_pane_3ee955), size = 11.sp, color = NuvioTheme.colors.TextSecondary)
                     }
                     if (control.id == "channels" || (control.id == "close" && onChannels == null)) Spacer(Modifier.weight(1f))
                     StripButton(
@@ -400,7 +404,7 @@ internal fun SportsGameStrip(
         if (streamsOpen) {
             if (streamGame == null || streams.isEmpty()) {
                 Column(Modifier.fillMaxWidth().weight(1f), verticalArrangement = Arrangement.Center) {
-                    LiveText("No streams available", size = 16.sp, weight = FontWeight.SemiBold)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_no_streams_available_db798a), size = 16.sp, weight = FontWeight.SemiBold)
                     LiveText(if (streamGame == null) "Choose a game for this pane first."
                         else "No matched streams remain for ${streamGame.event.title}.",
                         size = 12.sp, color = NuvioTheme.colors.TextSecondary)
@@ -454,8 +458,8 @@ internal fun SportsGameStrip(
             }
         } else if (rowGames.isEmpty()) {
             Column(Modifier.fillMaxWidth().weight(1f), verticalArrangement = Arrangement.Center) {
-                LiveText("No live games available", size = 16.sp, weight = FontWeight.SemiBold)
-                LiveText("Your Sports games appear here when they are live or about to start.",
+                LiveText(stringResource(R.string.jarvis_hardcoded_no_live_games_available_392d5d), size = 16.sp, weight = FontWeight.SemiBold)
+                LiveText(stringResource(R.string.jarvis_hardcoded_your_sports_games_appear_here_when_they_are_live_f787aa),
                     size = 12.sp, color = NuvioTheme.colors.TextSecondary)
             }
         } else {

@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -110,9 +114,9 @@ internal fun RecordDialog(
     val startAt = if (live) System.currentTimeMillis() else ev.startMs - early
     val endAt = ev.startMs + minutes * 60_000L + postMin * 60_000L
     SportsDialog(onDismiss = onDismiss, width = 560.dp, header = { GameHeaderBands(ev, hideScores) }) {
-        LiveText("Record", color = Color.White, size = 18.sp, weight = FontWeight.Black)
+        LiveText(stringResource(R.string.jarvis_hardcoded_record_1c5413), color = Color.White, size = 18.sp, weight = FontWeight.Black)
         Spacer(Modifier.height(10.dp))
-        LiveText("CHANNEL", color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black)
+        LiveText(stringResource(R.string.jarvis_hardcoded_channel_f19470), color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black)
         Spacer(Modifier.height(4.dp))
         LazyColumn(Modifier.heightIn(max = 210.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             itemsIndexed(channels, key = { _, m -> m.channel.key }) { i, m ->
@@ -171,7 +175,7 @@ private fun LengthPicker(minutes: Int, onChange: (Int) -> Unit) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         val ink = Color.White
-        LiveText("Record for", color = ink, size = 15.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
+        LiveText(stringResource(R.string.jarvis_hardcoded_record_for_b2058a), color = ink, size = 15.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
         LiveText("◂", color = if (focused) ink else SportsLook.Dim, size = 15.sp, weight = FontWeight.Black)
         Spacer(Modifier.width(10.dp))
         LiveText(SportsRecordings.label(minutes), color = ink, size = 16.sp, weight = FontWeight.Black)

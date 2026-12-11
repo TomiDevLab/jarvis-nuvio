@@ -197,7 +197,7 @@ private fun StripCard(ev: SportsEvent, open: Boolean, hideScores: Boolean, use24
                 Spacer(Modifier.width(4.dp))
                 LiveText(teamShort(sides[0].team), color = Color.White, size = 11.sp, weight = FontWeight.ExtraBold)
                 if (showScore) LiveText(" ${sides[0].score.orEmpty()}–${sides[1].score.orEmpty()} ", color = Color.White, size = 11.sp, weight = FontWeight.Black)
-                else LiveText("  v  ", color = SportsLook.Dim, size = 10.sp)
+                else LiveText(stringResource(R.string.jarvis_hardcoded_v_faa3e4), color = SportsLook.Dim, size = 10.sp)
                 LiveText(teamShort(sides[1].team), color = Color.White, size = 11.sp, weight = FontWeight.ExtraBold)
                 Spacer(Modifier.width(4.dp))
                 TeamLogo(sides[1].team, 15.dp)
@@ -293,7 +293,7 @@ internal fun GameChannelsDialog(
         )
         Spacer(Modifier.height(10.dp))
         if (rows.isEmpty()) {
-            LiveText("None of your channels or add-ons show this game right now.", color = SportsLook.Dim, size = 13.sp)
+            LiveText(stringResource(R.string.jarvis_hardcoded_none_of_your_channels_or_add_ons_show_this_game_11a24f), color = SportsLook.Dim, size = 13.sp)
             return@SportsDialog
         }
         androidx.compose.foundation.lazy.LazyColumn(
@@ -333,7 +333,7 @@ internal fun GameChannelsDialog(
                         }
                         if (guide != null) GuideLineText(guide, modifier = Modifier.padding(top = 2.dp))
                         else if (m.channel.sourceId == SportsAddonSource.SOURCE_ID) LiveText("Add-on stream · ${m.channel.sourceName}", color = SportsLook.Dim, size = 10.sp)
-                        else if (!m.sure) LiveText("Might be showing it", color = SportsLook.Dim, size = 10.sp)
+                        else if (!m.sure) LiveText(stringResource(R.string.jarvis_hardcoded_might_be_showing_it_3ec95a), color = SportsLook.Dim, size = 10.sp)
                     }
                     Spacer(Modifier.width(8.dp))
                     SportsAction("▶  Watch", modifier = if (i == 0) Modifier.focusRequester(first) else Modifier) { onWatch(m) }

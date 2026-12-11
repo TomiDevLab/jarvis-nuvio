@@ -46,6 +46,19 @@ official Nuvio backend is read from its public discovery document
 Local build: `./gradlew :app:assembleFullRelease` (add
 `-PjarvisAbis=x86_64,x86` for the x86 splits).
 
+## Languages (Slovak / Czech)
+
+The whole UI is available in Slovak (`values-sk`) and Czech (`values-cs`):
+all resource strings are translated, and strings that were hardcoded in
+upstream UI code were moved to `strings_jarvis_hardcoded.xml` (en/sk/cs).
+Pick Slovenčina or Čeština in the app's language settings; by default the
+app follows the device language.
+
+On each upstream sync, check for new/changed English strings in
+`app/src/main/res/values*`, translate the missing keys into `values-sk` and
+`values-cs` (same file names, placeholders preserved), and re-scan UI code
+for new hardcoded `Text("...")`/`LiveText("...")` literals.
+
 ## Updates from upstream
 
 Sync the fork with `homelessbrian/NuvioPlusIPTV:dev` (GitHub "Sync fork", or

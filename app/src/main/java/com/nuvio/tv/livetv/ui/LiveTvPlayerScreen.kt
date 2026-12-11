@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.ui
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import com.nuvio.tv.livetv.data.LiveTvRepository
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.activity.compose.BackHandler
@@ -1713,7 +1717,7 @@ fun LiveTvPlayerScreen(
                 LiveText(titleMarks(n.title).title, size = 20.sp, weight = FontWeight.Bold, color = Color.White)
                 LiveText(n.episode, size = 15.sp, color = Color.White.copy(alpha = 0.85f))
                 Spacer(Modifier.height(6.dp))
-                LiveText("OK to play now · Back to stop", size = 12.sp, color = Color.White.copy(alpha = 0.6f))
+                LiveText(stringResource(R.string.jarvis_hardcoded_ok_to_play_now_back_to_stop_3320b5), size = 12.sp, color = Color.White.copy(alpha = 0.6f))
             }
         }
         toast?.let {
@@ -2090,7 +2094,7 @@ private fun TrackDialog(
         LiveText(title, size = 20.sp, weight = FontWeight.Bold)
         Spacer(Modifier.height(12.dp))
         if (options.isEmpty() && !allowOff) {
-            LiveText("No tracks available", color = NuvioTheme.colors.TextSecondary)
+            LiveText(stringResource(R.string.jarvis_hardcoded_no_tracks_available_4e0e29), color = NuvioTheme.colors.TextSecondary)
         }
         note?.let {
             LiveText(it, color = NuvioTheme.colors.TextSecondary)
@@ -2100,7 +2104,7 @@ private fun TrackDialog(
             if (allowOff) {
                 item {
                     LiveFocusRow(modifier = Modifier.fillMaxWidth().focusRequester(first), onClick = { onPick(null) }) { f ->
-                        LiveText("Off", color = focusedTextColor(f))
+                        LiveText(stringResource(R.string.jarvis_hardcoded_off_e3de5a), color = focusedTextColor(f))
                     }
                 }
             }
@@ -2183,7 +2187,7 @@ private fun BackupChannelsDialog(
         ?: all.firstOrNull { it.key != playingKey }?.key ?: all.first().key
     // A small flyout above the button (a centered panel if the button's spot isn't known yet).
     LiveDialog(onDismiss = onDismiss, width = 260.dp, anchor = anchor, minWidth = 240.dp, corner = 12.dp, pad = 10.dp) {
-        LiveText("Backups", size = 13.sp, weight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 4.dp))
+        LiveText(stringResource(R.string.jarvis_hardcoded_backups_530cc2), size = 13.sp, weight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 4.dp))
         if (gameTitle.isNotBlank() && gameChannels.isNotEmpty()) LiveText(
             androidx.compose.ui.res.stringResource(com.nuvio.tv.R.string.livetv_backups_also_showing, gameTitle),
             size = 10.sp, color = colors.TextSecondary, maxLines = 1, modifier = Modifier.padding(horizontal = 4.dp)
@@ -2216,7 +2220,7 @@ private fun BackupChannelsDialog(
                                 }
                                 if (playing) {
                                     Spacer(Modifier.width(6.dp))
-                                    LiveText("Watching", size = 9.sp, color = focusedTextColor(f))
+                                    LiveText(stringResource(R.string.jarvis_hardcoded_watching_96d9e0), size = 9.sp, color = focusedTextColor(f))
                                 }
                                 if (ch.key in sameKeys) {
                                     Spacer(Modifier.width(6.dp))
@@ -2272,7 +2276,7 @@ private fun ScreenSizeDialog(
 ) {
     val first = remember { FocusRequester() }
     LiveDialog(onDismiss = onDismiss, width = 420.dp) {
-        LiveText("Screen size", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_screen_size_ddab53), size = 20.sp, weight = FontWeight.Bold)
         Spacer(Modifier.height(12.dp))
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             com.nuvio.tv.ui.screens.player.AspectMode.entries.forEach { mode ->
@@ -2310,7 +2314,7 @@ private fun StreamInfoDialog(
     val rows = streamInfoRows(player, channel, shape, captions)
     val first = remember { FocusRequester() }
     LiveDialog(onDismiss = onDismiss, width = 520.dp) {
-        LiveText("Stream info", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_stream_info_e2f446), size = 20.sp, weight = FontWeight.Bold)
         Spacer(Modifier.height(12.dp))
         rows.forEach { (k, value) ->
             Row(modifier = Modifier.padding(vertical = 3.dp)) {
@@ -2383,8 +2387,8 @@ private fun qualityName(height: Int): String? = when {
 private fun SleepTimerDialog(onPick: (Int?) -> Unit, onDismiss: () -> Unit) {
     val first = remember { FocusRequester() }
     LiveDialog(onDismiss = onDismiss, width = 380.dp) {
-        LiveText("Sleep timer", size = 20.sp, weight = FontWeight.Bold)
-        LiveText("Stops playback after", color = NuvioTheme.colors.TextSecondary, size = 13.sp)
+        LiveText(stringResource(R.string.jarvis_hardcoded_sleep_timer_e90613), size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_stops_playback_after_cc2513), color = NuvioTheme.colors.TextSecondary, size = 13.sp)
         Spacer(Modifier.height(12.dp))
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             MenuItem("Off", Modifier.focusRequester(first)) { onPick(null) }

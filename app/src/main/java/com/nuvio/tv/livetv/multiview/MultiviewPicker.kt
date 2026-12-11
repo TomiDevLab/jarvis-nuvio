@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.multiview
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -711,7 +715,7 @@ internal fun MultiviewChannelPicker(
                         }
                         sportsMode && streamsGame != null -> {
                             if (streams.isEmpty()) {
-                                LiveText("No streams available for this game.", Modifier.padding(18.dp),
+                                LiveText(stringResource(R.string.jarvis_hardcoded_no_streams_available_for_this_game_c531df), Modifier.padding(18.dp),
                                     color = NuvioTheme.colors.TextSecondary, maxLines = 3)
                             } else LazyColumn(state = streamState, modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(vertical = 4.dp)) {
                                 itemsIndexed(streams, key = { _, m -> m.channel.key }) { i, match ->
@@ -730,12 +734,12 @@ internal fun MultiviewChannelPicker(
                             if (gameAt.isEmpty()) {
                                 Column(Modifier.padding(18.dp)) {
                                     if (loadingGames) {
-                                        LiveText("Loading games…", size = 15.sp, weight = FontWeight.SemiBold)
-                                        LiveText("Fetching today's games and finding their channels. The first time can take a moment.",
+                                        LiveText(stringResource(R.string.jarvis_hardcoded_loading_games_7fb41a), size = 15.sp, weight = FontWeight.SemiBold)
+                                        LiveText(stringResource(R.string.jarvis_hardcoded_fetching_today_s_games_and_finding_their_channel_336126),
                                             size = 12.sp, color = NuvioTheme.colors.TextSecondary, maxLines = 4)
                                     } else {
-                                        LiveText("No live games available", size = 15.sp, weight = FontWeight.SemiBold)
-                                        LiveText("Your Sports games appear here when they are live or about to start.",
+                                        LiveText(stringResource(R.string.jarvis_hardcoded_no_live_games_available_392d5d), size = 15.sp, weight = FontWeight.SemiBold)
+                                        LiveText(stringResource(R.string.jarvis_hardcoded_your_sports_games_appear_here_when_they_are_live_f787aa),
                                             size = 12.sp, color = NuvioTheme.colors.TextSecondary, maxLines = 3)
                                     }
                                 }
@@ -994,8 +998,8 @@ internal fun MultiviewLayoutPicker(
                     .multiviewPanel(panelBackground)
             ) {
                 Column(Modifier.fillMaxWidth().padding(start = 18.dp, end = 18.dp, top = 12.dp, bottom = 6.dp)) {
-                    LiveText("MULTIVIEW", size = 10.sp, color = NuvioTheme.colors.TextSecondary)
-                    LiveText("Layout", size = 17.sp, weight = FontWeight.SemiBold)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_multiview_b52fe6), size = 10.sp, color = NuvioTheme.colors.TextSecondary)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_layout_972ad8), size = 17.sp, weight = FontWeight.SemiBold)
                 }
                 Box(
                     Modifier.weight(1f).fillMaxWidth()
@@ -1043,7 +1047,7 @@ internal fun MultiviewLayoutPicker(
                     }
                 }
                 Box(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 10.dp)) {
-                    LiveText("OK: apply · Back: close", size = 10.sp, color = NuvioTheme.colors.TextSecondary)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_ok_apply_back_close_b1db54), size = 10.sp, color = NuvioTheme.colors.TextSecondary)
                 }
             }
         }

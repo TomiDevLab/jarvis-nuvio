@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.border
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -174,7 +178,7 @@ internal fun RegionDialog(
     val selected = remember { FocusRequester() }
     fun count(n: Int) = if (n == 1) "1 channel" else "$n channels"
     SportsDialog(onDismiss = onDismiss, width = 520.dp) {
-        LiveText("Channels from", color = Color.White, size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_channels_from_18c31c), color = Color.White, size = 20.sp, weight = FontWeight.Bold)
         LiveText(
             "Shows only that region's channels for every game (handy for commentary in your language). " +
                 "Reminders and Watch now use them first too. The others are one click away.",

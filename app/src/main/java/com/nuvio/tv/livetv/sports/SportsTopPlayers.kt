@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -130,7 +134,7 @@ internal fun TopPlayersPanel(
                 // Whose side is whose.
                 Row(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                     sides.getOrNull(0)?.let { TeamKey(it, colorOf(it.team.id), Modifier.weight(1f), end = false) } ?: Spacer(Modifier.weight(1f))
-                    LiveText("LEADERS", color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_leaders_f66138), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
                     sides.getOrNull(1)?.let { TeamKey(it, colorOf(it.team.id), Modifier.weight(1f), end = true) } ?: Spacer(Modifier.weight(1f))
                 }
                 cats.forEach { cat ->
@@ -151,14 +155,14 @@ internal fun TopPlayersPanel(
                                 Box(Modifier.weight(lw).fillMaxHeight().clip(RoundedCornerShape(2.dp)).background(colorOf(leftId).copy(alpha = if (lBright) 1f else 0.45f)))
                                 Box(Modifier.weight(1f - lw).fillMaxHeight().clip(RoundedCornerShape(2.dp)).background(colorOf(rightId).copy(alpha = if (rBright) 1f else 0.45f)))
                             }
-                            if (lv != null && rv != null && lv == rv) LiveText("tied", color = SportsLook.Dim, size = 8.sp, modifier = Modifier.padding(top = 2.dp))
+                            if (lv != null && rv != null && lv == rv) LiveText(stringResource(R.string.jarvis_hardcoded_tied_e4928b), color = SportsLook.Dim, size = 8.sp, modifier = Modifier.padding(top = 2.dp))
                         }
                         LeaderSide(r, rightId, true, rBright, colorOf(r?.teamId ?: rightId), r?.let { photoOf(it.teamId, it.name, it.photo) }, Modifier.weight(1f)) { r?.let { pick(it) } }
                     }
                 }
                 if (standouts.isNotEmpty()) {
                     Spacer(Modifier.height(2.dp))
-                    LiveText("ALSO STOOD OUT", color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black, modifier = Modifier.padding(start = 6.dp))
+                    LiveText(stringResource(R.string.jarvis_hardcoded_also_stood_out_d1c04b), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black, modifier = Modifier.padding(start = 6.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         standouts.forEach { s ->
                             Tile(Modifier.weight(1f), onClick = { pickStandout(s) }) {
@@ -209,7 +213,7 @@ internal fun TopPlayersPanel(
             )
             if (who.thisGame.isNotBlank()) {
                 Spacer(Modifier.height(10.dp))
-                LiveText("THIS GAME", color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
+                LiveText(stringResource(R.string.jarvis_hardcoded_this_game_182f51), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
                 LiveText(who.thisGame, color = Color.White, size = 14.sp, weight = FontWeight.ExtraBold, maxLines = 2)
             }
             Spacer(Modifier.height(10.dp))

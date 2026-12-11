@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.multiview
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import com.nuvio.tv.remote.RemoteAction
 import com.nuvio.tv.remote.RemoteScreen
 import com.nuvio.tv.remote.host.RemoteActionHost
@@ -647,7 +651,7 @@ fun MultiviewScreen(
         ) {
             Column(Modifier.padding(end = 4.dp)) {
                 LiveText(if (startOnSports) "SPORTS" else "LIVE TV", size = 9.sp, color = NuvioTheme.colors.TextSecondary)
-                LiveText("Multiview", size = 13.sp, weight = FontWeight.ExtraBold)
+                LiveText(stringResource(R.string.jarvis_hardcoded_multiview_9f8603), size = 13.sp, weight = FontWeight.ExtraBold)
             }
             MultiviewLayoutButton(multiviewLayoutTitle(state.layout), state.layout) { layoutOpen = true }
             MultiviewBarDivider()
@@ -665,7 +669,7 @@ fun MultiviewScreen(
                 size = 11.sp, color = NuvioTheme.colors.TextSecondary, modifier = Modifier.padding(end = 6.dp))
         }
         if (soundPaused) {
-            LiveText("Playback paused. Select a pane to retry sound.", size = 12.sp,
+            LiveText(stringResource(R.string.jarvis_hardcoded_playback_paused_select_a_pane_to_retry_sound_ae33a7), size = 12.sp,
                 color = NuvioTheme.colors.TextSecondary,
                 modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 8.dp)
                     .background(Color.Black.copy(alpha = 0.72f)).padding(horizontal = 12.dp, vertical = 4.dp))

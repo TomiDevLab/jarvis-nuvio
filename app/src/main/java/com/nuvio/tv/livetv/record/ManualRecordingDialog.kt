@@ -150,8 +150,8 @@ internal fun ManualRecordingDialog(
     }
 
     LiveDialog(onDismiss = onDismiss, width = 520.dp) {
-        LiveText("Schedule a Recording", size = 20.sp, weight = FontWeight.Bold)
-        LiveText("◀ ▶ change the highlighted setting", color = NuvioTheme.colors.TextSecondary, size = 13.sp)
+        LiveText(stringResource(R.string.jarvis_hardcoded_schedule_a_recording_d2d1fa), size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_change_the_highlighted_setting_c5e8d3), color = NuvioTheme.colors.TextSecondary, size = 13.sp)
         Spacer(Modifier.height(12.dp))
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             ValueRow("Channel", "${channel.number}  ${channel.name}", onChange = null, onClick = {})
@@ -210,8 +210,8 @@ internal fun ManualRecordingDialog(
                         problem = "That time has already passed. Pick a later day or time."
                     } else onSchedule(name, start, stop, emptySet())
                 }
-            }) { f -> LiveText("Schedule", color = focusedTextColor(f)) }
-            LiveFocusRow(onClick = onDismiss) { f -> LiveText("Cancel", color = focusedTextColor(f)) }
+            }) { f -> LiveText(stringResource(R.string.jarvis_hardcoded_schedule_0a8ada), color = focusedTextColor(f)) }
+            LiveFocusRow(onClick = onDismiss) { f -> LiveText(stringResource(R.string.jarvis_hardcoded_cancel_77dfd2), color = focusedTextColor(f)) }
             LiveFocusRow(modifier = Modifier.focusRequester(keywordButton), onClick = { enteringKeyword = true }) { focused ->
                 LiveText(stringResource(R.string.iptv_keyword_recording_dialog_title), color = focusedTextColor(focused))
             }
@@ -367,8 +367,8 @@ private fun RepeatDaysPicker(selected: Set<Int>, onToggle: (Int) -> Unit, onDone
     val first = remember { FocusRequester() }
     val names = remember { java.text.DateFormatSymbols.getInstance().weekdays }
     LiveDialog(onDismiss = onDone, width = 420.dp) {
-        LiveText("Repeat on", size = 20.sp, weight = FontWeight.Bold)
-        LiveText("OK ticks a day", color = NuvioTheme.colors.TextSecondary, size = 13.sp)
+        LiveText(stringResource(R.string.jarvis_hardcoded_repeat_on_66bdfe), size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_ok_ticks_a_day_436cee), color = NuvioTheme.colors.TextSecondary, size = 13.sp)
         Spacer(Modifier.height(12.dp))
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             // Monday first, Sunday last.
@@ -449,14 +449,14 @@ internal fun ManualRecordingChannelPicker(
 ) {
     val first = remember { FocusRequester() }
     LiveDialog(onDismiss = onDismiss, width = 520.dp) {
-        LiveText("New Recording", size = 20.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_new_recording_fcf6cf), size = 20.sp, weight = FontWeight.Bold)
         LiveText(
             "Your favorites and recent channels. For any other channel, long-press it in the guide and choose Schedule a Recording.",
             color = NuvioTheme.colors.TextSecondary, size = 13.sp, maxLines = 3
         )
         Spacer(Modifier.height(12.dp))
         if (channels.isEmpty()) {
-            LiveText("No favorites or recent channels yet.", color = NuvioTheme.colors.TextSecondary)
+            LiveText(stringResource(R.string.jarvis_hardcoded_no_favorites_or_recent_channels_yet_047ec5), color = NuvioTheme.colors.TextSecondary)
             Spacer(Modifier.height(8.dp))
             MenuItem("Close", Modifier.focusRequester(first), onDismiss)
         } else {

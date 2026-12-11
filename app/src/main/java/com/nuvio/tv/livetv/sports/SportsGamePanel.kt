@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -240,8 +244,8 @@ internal fun LiveGamePanel(
                     when {
                         rows != null -> rows()
                         shown != null -> item(key = "tab:" + shown.key) { Column(Modifier.fillMaxWidth()) { shown.content() } }
-                        extras == null && tabs.isEmpty() -> item(key = "loading") { LiveText("Loading the game's details…", color = SportsLook.Dim, size = 13.sp) }
-                        else -> item(key = "nothing") { LiveText("Nothing more about this game yet.", color = SportsLook.Dim, size = 13.sp) }
+                        extras == null && tabs.isEmpty() -> item(key = "loading") { LiveText(stringResource(R.string.jarvis_hardcoded_loading_the_game_s_details_b20899), color = SportsLook.Dim, size = 13.sp) }
+                        else -> item(key = "nothing") { LiveText(stringResource(R.string.jarvis_hardcoded_nothing_more_about_this_game_yet_ffaffe), color = SportsLook.Dim, size = 13.sp) }
                     }
                 }
             }
@@ -257,7 +261,7 @@ internal fun LiveGamePanel(
                     color = if (zone == 2) SportsLook.Ink else Color.White, size = 12.sp, weight = FontWeight.ExtraBold
                 )
                 Spacer(Modifier.weight(1f))
-                LiveText("◀ ▶ tabs · Back: close", color = SportsLook.Dim, size = 11.sp)
+                LiveText(stringResource(R.string.jarvis_hardcoded_tabs_back_close_3dace1), color = SportsLook.Dim, size = 11.sp)
             }
         }
     }
@@ -310,13 +314,13 @@ private fun LiveTableView(t: LiveTable, leagueId: String) {
             if (t.liveGames > 0) "If every game ended now · ${t.title}" else t.title,
             color = SportsLook.Dim, size = 11.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f)
         )
-        if (t.liveGames > 0) LiveText("▲▼ places moved", color = SportsLook.Dim, size = 11.sp)
+        if (t.liveGames > 0) LiveText(stringResource(R.string.jarvis_hardcoded_places_moved_3e33e2), color = SportsLook.Dim, size = 11.sp)
     }
     Spacer(Modifier.height(6.dp))
     Row(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalAlignment = Alignment.CenterVertically) {
         LiveText("#", color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black, modifier = Modifier.width(24.dp))
         Spacer(Modifier.width(18.dp))
-        LiveText("TEAM", color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black, modifier = Modifier.weight(1f))
+        LiveText(stringResource(R.string.jarvis_hardcoded_team_74cccf), color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black, modifier = Modifier.weight(1f))
         listOf("P", "GD", "PTS").forEach {
             LiveText(it, color = SportsLook.Dim, size = 10.sp, weight = FontWeight.Black, modifier = Modifier.width(38.dp), align = TextAlign.End)
         }

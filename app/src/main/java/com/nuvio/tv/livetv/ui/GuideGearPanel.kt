@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.ui
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -108,8 +112,8 @@ internal fun GuideGearPanel(
                 .padding(12.dp)
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)) {
-                LiveText("Guide display", size = 14.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                LiveText("The guide changes as you go", size = 11.sp, color = Color.White.copy(alpha = 0.55f))
+                LiveText(stringResource(R.string.jarvis_hardcoded_guide_display_18b4a6), size = 14.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                LiveText(stringResource(R.string.jarvis_hardcoded_the_guide_changes_as_you_go_8bd2e5), size = 11.sp, color = Color.White.copy(alpha = 0.55f))
             }
             Spacer(Modifier.height(6.dp))
             val hidden = BarPart.parse(settings.guideInfoHidden)
@@ -176,7 +180,7 @@ internal fun GuideGearPanel(
                         onChange { it.copy(guideInfoBackground = when (it.guideInfoBackground) { "standard" -> "darker"; "darker" -> "solid"; else -> "standard" }) }
                     }) { focused ->
                         Column(Modifier.weight(1f)) {
-                            LiveText("Guide darkness", size = 13.sp, weight = if (focused) FontWeight.Bold else FontWeight.Medium, color = gearText(focused))
+                            LiveText(stringResource(R.string.jarvis_hardcoded_guide_darkness_c97281), size = 13.sp, weight = if (focused) FontWeight.Bold else FontWeight.Medium, color = gearText(focused))
                         }
                         LiveText(
                             when (settings.guideInfoBackground) { "darker" -> androidx.compose.ui.res.stringResource(com.nuvio.tv.R.string.iptv_settings_standard); "solid" -> androidx.compose.ui.res.stringResource(com.nuvio.tv.R.string.iptv_settings_darkest); else -> androidx.compose.ui.res.stringResource(com.nuvio.tv.R.string.iptv_settings_lightest) },
@@ -188,8 +192,8 @@ internal fun GuideGearPanel(
                     onChange { it.copy(guideBackdrop = GuideBackdrops.next(it.guideBackdrop)) }
                 }) { focused ->
                     Column(Modifier.weight(1f)) {
-                        LiveText("Background color", size = 13.sp, weight = if (focused) FontWeight.Bold else FontWeight.Medium, color = gearText(focused))
-                        LiveText("Behind the guide and Sports", size = 10.sp, color = gearText(focused, dim = true))
+                        LiveText(stringResource(R.string.jarvis_hardcoded_background_color_1a0371), size = 13.sp, weight = if (focused) FontWeight.Bold else FontWeight.Medium, color = gearText(focused))
+                        LiveText(stringResource(R.string.jarvis_hardcoded_behind_the_guide_and_sports_e3be56), size = 10.sp, color = gearText(focused, dim = true))
                     }
                     LiveText(
                         GuideBackdrops.label(settings.guideBackdrop),
@@ -207,7 +211,7 @@ internal fun GuideGearPanel(
                 LiveText("›", size = 15.sp, color = gearText(focused, dim = true))
             }
             GearRow(Modifier.fillMaxWidth(), onClick = onSettings) { focused ->
-                LiveText("All Live TV settings", size = 13.sp, weight = FontWeight.Medium, color = gearText(focused), modifier = Modifier.weight(1f))
+                LiveText(stringResource(R.string.jarvis_hardcoded_all_live_tv_settings_b4e562), size = 13.sp, weight = FontWeight.Medium, color = gearText(focused), modifier = Modifier.weight(1f))
                 LiveText("›", size = 15.sp, color = gearText(focused, dim = true))
             }
         }

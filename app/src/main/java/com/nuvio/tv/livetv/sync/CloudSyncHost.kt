@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sync
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -52,8 +56,8 @@ fun CloudSyncHost() {
 
     when (prompt) {
         CloudPrompt.BackUp -> LiveDialog(onDismiss = { sync.answerBackUp(false) }, width = 520.dp) {
-            LiveText("Setup Sync", color = NuvioTheme.colors.Secondary, size = 13.sp, weight = FontWeight.SemiBold)
-            LiveText("Keep your Live TV setup on all your devices?", size = 22.sp, weight = FontWeight.Bold, maxLines = 3)
+            LiveText(stringResource(R.string.jarvis_hardcoded_setup_sync_ab788f), color = NuvioTheme.colors.Secondary, size = 13.sp, weight = FontWeight.SemiBold)
+            LiveText(stringResource(R.string.jarvis_hardcoded_keep_your_live_tv_setup_on_all_your_devices_346a7a), size = 22.sp, weight = FontWeight.Bold, maxLines = 3)
             Spacer(Modifier.height(6.dp))
             LiveText(
                 "Your playlists (including their logins), guides, favorites, Sports and Calendar choices and Live TV settings are saved, so every TV you sign in on has the same setup. A phone keeps its own look and layout. You can change what's included, or turn it off, any time in Settings → Live TV → Setup Sync.",
@@ -66,8 +70,8 @@ fun CloudSyncHost() {
             }
         }
         CloudPrompt.Choose -> LiveDialog(onDismiss = { sync.answerChoose(CloudChoice.Later) }, width = 520.dp) {
-            LiveText("Setup Sync", color = NuvioTheme.colors.Secondary, size = 13.sp, weight = FontWeight.SemiBold)
-            LiveText("You have a saved Live TV setup", size = 22.sp, weight = FontWeight.Bold, maxLines = 3)
+            LiveText(stringResource(R.string.jarvis_hardcoded_setup_sync_ab788f), color = NuvioTheme.colors.Secondary, size = 13.sp, weight = FontWeight.SemiBold)
+            LiveText(stringResource(R.string.jarvis_hardcoded_you_have_a_saved_live_tv_setup_e59121), size = 22.sp, weight = FontWeight.Bold, maxLines = 3)
             Spacer(Modifier.height(6.dp))
             LiveText(
                 "This TV has its own setup too. Combine keeps the playlists and guides from both. Use the saved setup replaces what is on this TV.",

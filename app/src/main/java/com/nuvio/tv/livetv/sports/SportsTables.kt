@@ -195,8 +195,8 @@ internal fun TablesPage(
                 return@Column
             }
             when {
-                table == null && leagueId in failed -> LiveText("Couldn't get this table right now. It'll try again when you come back.", color = SportsLook.Dim, size = 12.sp, modifier = Modifier.padding(top = 14.dp, start = 4.dp))
-                table == null -> LiveText("Getting the table…", color = SportsLook.Dim, size = 12.sp, modifier = Modifier.padding(top = 14.dp, start = 4.dp))
+                table == null && leagueId in failed -> LiveText(stringResource(R.string.jarvis_hardcoded_couldn_t_get_this_table_right_now_it_ll_try_agai_e6b711), color = SportsLook.Dim, size = 12.sp, modifier = Modifier.padding(top = 14.dp, start = 4.dp))
+                table == null -> LiveText(stringResource(R.string.jarvis_hardcoded_getting_the_table_f212e1), color = SportsLook.Dim, size = 12.sp, modifier = Modifier.padding(top = 14.dp, start = 4.dp))
                 else -> TableView(
                     table = table,
                     view = view,
@@ -390,7 +390,7 @@ private fun TableView(
             columns.forEach { c ->
                 LiveText(c.label, color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black, align = TextAlign.End, modifier = Modifier.width(cellWidth(c.key)))
             }
-            if (showForm) LiveText("LAST 5", color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black, align = TextAlign.End, modifier = Modifier.width(FORM_W + 8.dp))
+            if (showForm) LiveText(stringResource(R.string.jarvis_hardcoded_last_5_7e21b8), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black, align = TextAlign.End, modifier = Modifier.width(FORM_W + 8.dp))
         }
         LazyColumn(
             Modifier.fillMaxWidth().weight(1f).keepFocusWhileHeld(horizontal = false),
@@ -583,7 +583,7 @@ private fun TeamSummary(table: Standings, row: StandingsRow, mine: Boolean, view
             OneLine(text, Color(0xFFC9CCD6), 12.sp)
         }
         Spacer(Modifier.height(4.dp))
-        LiveText("OK on a team: its card", color = SportsLook.Faint, size = 10.sp)
+        LiveText(stringResource(R.string.jarvis_hardcoded_ok_on_a_team_its_card_2bb5c9), color = SportsLook.Faint, size = 10.sp)
     }
 }
 
@@ -768,7 +768,7 @@ internal fun TeamCard(
             }
             Spacer(Modifier.height(10.dp))
         }
-        if (games == null) LiveText("Getting their games…", color = SportsLook.Dim, size = 12.sp)
+        if (games == null) LiveText(stringResource(R.string.jarvis_hardcoded_getting_their_games_bacc8d), color = SportsLook.Dim, size = 12.sp)
         live?.let { ev ->
             CardHeading("NOW")
             CardGame(ev, team, hide, now, use24h, live = true)
@@ -782,7 +782,7 @@ internal fun TeamCard(
             CardGame(ev, team, hide, now, use24h)
         }
         if (games != null && live == null && last.isEmpty() && next == null) {
-            LiveText("No games of theirs known right now.", color = SportsLook.Dim, size = 12.sp)
+            LiveText(stringResource(R.string.jarvis_hardcoded_no_games_of_theirs_known_right_now_74beb0), color = SportsLook.Dim, size = 12.sp)
         }
         Spacer(Modifier.height(12.dp))
         androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -962,7 +962,7 @@ private fun AllGames(team: TeamInfo, games: List<SportsEvent>, hide: Boolean, no
                 if (focused) {
                     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                         LiveText(gameLine(ev, team, hide, now, use24h), color = Color.White, size = 12.sp, weight = FontWeight.ExtraBold, modifier = Modifier.weight(1f))
-                        LiveText("Game info ›", color = SportsLook.Dim, size = 10.sp)
+                        LiveText(stringResource(R.string.jarvis_hardcoded_game_info_cad4a2), color = SportsLook.Dim, size = 10.sp)
                     }
                 } else {
                     CardGame(ev, team, hide, now, use24h, live = ev.state == GameState.LIVE)

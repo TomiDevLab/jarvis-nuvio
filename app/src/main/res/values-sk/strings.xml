@@ -3388,7 +3388,7 @@
 
     <string name="ambient_mode_title">Ambientný režim</string>
     <string name="ambient_mode_subtitle">Zobrazovať obrázky z vašich katalógov, kým je TV neaktívny</string>
-    <string name="ambient_mode_enabled_subtitle">Fill the screen with backdrops after a period with no remote input</string>
+    <string name="ambient_mode_enabled_subtitle">Vyplní obrazovku pozadiami po čase bez ovládania diaľkovým ovládačom</string>
     <string name="ambient_mode_timeout">Spustiť po</string>
     <string name="ambient_mode_timeout_subtitle">Ako dlho čakať na spustenie ambientného režimu</string>
     <plurals name="ambient_mode_timeout_minutes">
@@ -3645,4 +3645,43 @@
     <string name="layout_show_premieres_in_cw_sub">Zobrazí prvú epizódu nových seriálov z vašej knižnice v sekcii Pokračovať v sledovaní.</string>
     <string name="layout_autoplay_trailer_sub_direct_only">Prehrávať ukážku upútavky pre označený obsah, ak je k dispozícii. Vyžaduje meta doplnok, ktorý vracia priame streamy upútaviek; upútavky z YouTube nie sú v tejto verzii podporované.</string>
     <string name="layout_autoplay_trailer_expanded_sub_direct_only">Prehrávať upútavku v rozbalenom pozadí, ak je k dispozícii. Vyžaduje meta doplnok, ktorý vracia priame streamy upútaviek; upútavky z YouTube nie sú v tejto verzii podporované.</string>
+    <plurals name="calendar_episode_count">
+        <item quantity="few">%d epizódy</item>
+        <item quantity="one">%d epizóda</item>
+        <item quantity="other">%d epizód</item>
+    </plurals>
+    <string name="cd_in_library">V knižnici</string>
+    <plurals name="cw_premiere_in_days">
+        <item quantity="few">Premiéra o %d dni</item>
+        <item quantity="one">Premiéra o %d deň</item>
+        <item quantity="other">Premiéra o %d dní</item>
+    </plurals>
+    <plurals name="debrid_selection_count_value">
+        <item quantity="few">Vybrané: %d</item>
+        <item quantity="one">Vybrané: %d</item>
+        <item quantity="other">Vybraných: %d</item>
+    </plurals>
+    <string name="layout_show_library_badge">Zobraziť odznak „V knižnici“</string>
+    <string name="layout_show_library_badge_sub">Označiť plagáty titulov vo vašej knižnici odznakom záložky.</string>
+    <string name="player_audio_unavailable_hint">Zvukovú stopu tohto streamu nemožno dešifrovať, pretože chýba jej DRM kľúč. Video si môžete pozrieť aj bez zvuku.</string>
+    <plurals name="player_disc_title_clips">
+        <item quantity="few">%d klipy</item>
+        <item quantity="one">%d klip</item>
+        <item quantity="other">%d klipov</item>
+    </plurals>
+    <string name="player_play_without_audio">Prehrať aj tak bez zvuku</string>
+    <plurals name="player_report_loading_issue_prompt">
+        <item quantity="few">Načítava sa už %1$d sekundy</item>
+        <item quantity="one">Načítava sa už %1$d sekundu</item>
+        <item quantity="other">Načítava sa už %1$d sekúnd</item>
+    </plurals>
+    <string name="search_no_results_live">Nenašli sa žiadne kanály ani relácie</string>
+    <string name="search_no_results_live_on_demand">Nenašli sa žiadne kanály, relácie ani obsah On Demand</string>
+    <string name="search_no_results_on_demand">V On Demand sa nič nenašlo</string>
+    <string name="search_placeholder_live">Hľadať kanály a relácie</string>
+    <string name="search_placeholder_live_on_demand">Hľadať kanály, relácie a On Demand</string>
+    <string name="search_placeholder_on_demand">Hľadať v On Demand</string>
+    <string name="search_start_subtitle_live">Zadajte názov kanála, číslo alebo reláciu</string>
+    <string name="search_start_subtitle_on_demand">Zadajte názov filmu alebo seriálu</string>
+    <string name="stream_info_dolby_vision">Dolby Vision</string>
 </resources>

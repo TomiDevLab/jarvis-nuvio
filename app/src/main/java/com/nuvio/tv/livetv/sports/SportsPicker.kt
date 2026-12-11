@@ -1,5 +1,9 @@
 package com.nuvio.tv.livetv.sports
 
+import com.nuvio.tv.R
+
+import androidx.compose.ui.res.stringResource
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -162,7 +166,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
                 SportsAction("‹  Sports", onClick = onClose)
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f)) {
-                    LiveText("Follow Teams & Leagues", size = 26.sp, weight = FontWeight.Black)
+                    LiveText(stringResource(R.string.jarvis_hardcoded_follow_teams_leagues_c4a7ca), size = 26.sp, weight = FontWeight.Black)
                     LiveText(
                         "Teams: their games, reminders and scoring alerts. Leagues: their schedule on My Sports.",
                         color = colors.TextSecondary, size = 13.sp
@@ -330,7 +334,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
                                     "or follow a name to catch shows that mention a driver or fighter.",
                                 color = colors.TextSecondary, size = 13.sp, maxLines = 4
                             )
-                            teams == null -> LiveText("Getting the teams…", color = colors.TextSecondary, size = 13.sp)
+                            teams == null -> LiveText(stringResource(R.string.jarvis_hardcoded_getting_the_teams_42554d), color = colors.TextSecondary, size = 13.sp)
                             league.national && teams.orEmpty().isNotEmpty() -> Column(Modifier.weight(1f)) {
                                 LiveText(
                                     if (league.women) "Countries: follow one to see all its games, from friendlies and the Nations League to the Euros and the World Cup."
@@ -349,7 +353,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
                                 Spacer(Modifier.height(8.dp))
                                 TeamGrid(teams.orEmpty(), follows, viewModel, showLeague = false, modifier = Modifier.weight(1f))
                             }
-                            teams.orEmpty().isEmpty() -> LiveText("Couldn't get this league's teams. Try again in a little while.", color = colors.TextSecondary, size = 13.sp)
+                            teams.orEmpty().isEmpty() -> LiveText(stringResource(R.string.jarvis_hardcoded_couldn_t_get_this_league_s_teams_try_again_in_a_fc3fac), color = colors.TextSecondary, size = 13.sp)
                             else -> TeamGrid(teams.orEmpty(), follows, viewModel, showLeague = false, modifier = Modifier.weight(1f))
                         }
                     }
@@ -408,8 +412,8 @@ internal fun ExcludedGuideTitlesDialog(
             LaunchedEffect(Unit) { first.requestFocus() }
         }
         else -> SportsDialog(onDismiss = onDismiss) {
-            LiveText("Excluded guide titles", size = 18.sp, weight = FontWeight.Bold)
-            LiveText("Hide Sports Hub listings whose guide title contains one of these phrases.",
+            LiveText(stringResource(R.string.jarvis_hardcoded_excluded_guide_titles_1a8e81), size = 18.sp, weight = FontWeight.Bold)
+            LiveText(stringResource(R.string.jarvis_hardcoded_hide_sports_hub_listings_whose_guide_title_conta_fcf6ec),
                 color = SportsLook.Dim, size = 13.sp, maxLines = 2)
             Spacer(Modifier.height(8.dp))
             SportsMenuRow("Add a title…", Modifier.focusRequester(first)) { editing = true }
@@ -429,7 +433,7 @@ internal fun SportsListingSourceChoices(
     onSelect: (SportsListingSource) -> Unit
 ) {
     Column(modifier) {
-        LiveText("Event listings", color = NuvioTheme.colors.TextSecondary, size = 12.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_event_listings_2e4162), color = NuvioTheme.colors.TextSecondary, size = 12.sp, weight = FontWeight.Bold)
         Spacer(Modifier.height(5.dp))
         Row(Modifier.selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(
@@ -494,7 +498,7 @@ private fun FollowingBar(follows: SportsFollows, viewModel: SportsViewModel, fir
             LiveText("FOLLOWING · ${entries.size}", color = colors.TextTertiary, size = 10.sp, weight = FontWeight.ExtraBold)
             Spacer(Modifier.width(10.dp))
             if (entries.isEmpty()) {
-                LiveText("Nothing yet: pick a team below.", color = colors.TextSecondary, size = 12.sp)
+                LiveText(stringResource(R.string.jarvis_hardcoded_nothing_yet_pick_a_team_below_3210d0), color = colors.TextSecondary, size = 12.sp)
             } else {
                 LazyRow(Modifier.weight(1f).keepFocusWhileHeld(vertical = false), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     items(entries.size, key = { entries[it].key }) { i ->
@@ -510,7 +514,7 @@ private fun FollowingBar(follows: SportsFollows, viewModel: SportsViewModel, fir
             }
         }
         if (entries.isNotEmpty()) {
-            LiveText("OK on one to stop following it", color = colors.TextTertiary, size = 10.sp, modifier = Modifier.padding(start = 12.dp, top = 3.dp))
+            LiveText(stringResource(R.string.jarvis_hardcoded_ok_on_one_to_stop_following_it_9907d2), color = colors.TextTertiary, size = 10.sp, modifier = Modifier.padding(start = 12.dp, top = 3.dp))
         }
     }
 }
@@ -721,14 +725,14 @@ private fun ArrangeDialog(follows: SportsFollows, viewModel: SportsViewModel, on
     }
     LaunchedEffect(Unit) { delay(90); keys.firstOrNull()?.let { runCatching { req("down#$it").requestFocus() } } }
     SportsDialog(onDismiss = onDismiss, width = 620.dp) {
-        LiveText("Arrange My Sports", size = 18.sp, weight = FontWeight.Bold)
+        LiveText(stringResource(R.string.jarvis_hardcoded_arrange_my_sports_496443), size = 18.sp, weight = FontWeight.Bold)
         LiveText(
             "The order of the rows on My Sports. Live & Upcoming always comes first.",
             color = SportsLook.Dim, size = 12.sp, maxLines = 2
         )
         Spacer(Modifier.height(10.dp))
         if (keys.isEmpty()) {
-            LiveText("Follow some teams or leagues first.", color = SportsLook.Dim, size = 13.sp)
+            LiveText(stringResource(R.string.jarvis_hardcoded_follow_some_teams_or_leagues_first_fe2fe2), color = SportsLook.Dim, size = 13.sp)
         }
         LazyColumn(state = listState, modifier = Modifier.heightIn(max = 340.dp).keepFocusWhileHeld(horizontal = false), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             items(keys.size, key = { keys[it] }) { i ->

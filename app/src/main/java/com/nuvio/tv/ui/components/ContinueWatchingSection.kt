@@ -1223,7 +1223,7 @@ fun ContinueWatchingOptionsDialog(
                     ),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Text("Not today (back on Home tomorrow)")
+                    Text(stringResource(R.string.jarvis_hardcoded_not_today_back_on_home_tomorrow_9c83d1))
                 }
             }
 

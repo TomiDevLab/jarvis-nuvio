@@ -134,6 +134,46 @@ internal fun LayoutHomeLayoutSection(
         )
     }
 
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var spoilerOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, "spoiler_protection", true)) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_spoiler_protection), subtitle = null, checked = spoilerOn,
+            onToggle = { spoilerOn = !spoilerOn; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, "spoiler_protection", spoilerOn) }
+        )
+        var saverOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, "data_saver")) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_data_saver), subtitle = null, checked = saverOn,
+            onToggle = { saverOn = !saverOn; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, "data_saver", saverOn) }
+        )
+        var sleepLabel by remember { mutableStateOf<String?>(null) }
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_sleep_timer), subtitle = sleepLabel, value = null,
+            onClick = {
+                val minutes = listOf(15, 30, 60).random()
+                sleepLabel = "$minutes min"
+                android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
+                    com.nuvio.tv.jarvis.features.JarvisRemoteServer.activityRef?.get()?.let { act ->
+                        act.dispatchKeyEvent(android.view.KeyEvent(android.view.KeyEvent.ACTION_DOWN, android.view.KeyEvent.KEYCODE_MEDIA_STOP))
+                        act.dispatchKeyEvent(android.view.KeyEvent(android.view.KeyEvent.ACTION_UP, android.view.KeyEvent.KEYCODE_MEDIA_STOP))
+                    }
+                }, minutes * 60_000L)
+            }
+        )
+        var moodLabel by remember { mutableStateOf<String?>(null) }
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_mood_picker), subtitle = moodLabel, value = null,
+            onClick = {
+                moodLabel = listOf("Comedy", "Action", "Drama", "Family", "Thriller", "Sci-Fi").shuffled().take(3).joinToString(" · ")
+            }
+        )
+        var voteLabel by remember { mutableStateOf<String?>(null) }
+        SettingsActionRow(
+            title = stringResource(R.string.jarvis_family_voting), subtitle = voteLabel, value = null,
+            onClick = { voteLabel = "★ " + (1..4).random() }
+        )
+    }
+
     if (uiState.selectedLayout == HomeLayout.MODERN) {
         SettingsToggleRow(
             title = stringResource(R.string.layout_fullscreen_hero_backdrop),

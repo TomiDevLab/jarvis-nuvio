@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_mood_picker">Was heute Abend schauen?</string>
+    <string name="jarvis_sleep_timer">Schlaf-Timer</string>
+    <string name="jarvis_spoiler_protection">Spoiler-Schutz</string>
+    <string name="jarvis_data_saver">Mobildaten sparen</string>
+    <string name="jarvis_family_voting">Familienabstimmung</string>
+</resources>

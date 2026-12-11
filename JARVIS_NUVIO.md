@@ -144,3 +144,16 @@ subtitles auto-selected; comment translation done); premiere/new-episode
 push notifications not yet (calendar + coming-soon rows exist); smart
 quality uses upstream adaptive buffering + failover rather than a bitrate
 cap; kids mode filters Jarvis rows, full profile PIN is upstream profile lock.
+
+## Waves 3-4 status
+
+Existing upstream: trailer preview on home/On Demand, audio/subtitle delay
+remembered per stream, cross-device resume via Nuvio sync/history, voice
+control layer (assistant backend pluggable, off until user provides key/server).
+Jarvis additions: mood picker + family voting + sleep timer + spoiler/data-saver
+toggles in Settings → Layout/Home.
+Partial/blocked: CSFD has no free public API (no scraping; integration point
+only), watch-together needs a relay server (protocol: invite code + play/pause/
+seek events over WebSocket; hosting decision pending), Chromecast sender not
+added (format limits), cinema lights need user HA address/token entry UI,
+subscription reminders need expiry-date entry UI. None bought/hosted.

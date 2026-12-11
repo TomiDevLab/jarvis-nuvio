@@ -227,6 +227,15 @@ internal fun LayoutHomeLayoutSection(
         )
     }
 
+    run {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        var dubOn by remember { mutableStateOf(com.nuvio.tv.jarvis.features.JarvisPrefs.get(ctx, "ai_dubbing")) }
+        SettingsToggleRow(
+            title = stringResource(R.string.jarvis_ai_dubbing), subtitle = null, checked = dubOn,
+            onToggle = { dubOn = !dubOn; com.nuvio.tv.jarvis.features.JarvisPrefs.set(ctx, "ai_dubbing", dubOn) }
+        )
+    }
+
     if (uiState.selectedLayout == HomeLayout.MODERN) {
         SettingsToggleRow(
             title = stringResource(R.string.layout_fullscreen_hero_backdrop),

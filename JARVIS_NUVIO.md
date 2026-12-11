@@ -206,3 +206,13 @@ the app for subtitle sync; full live cue generation + caching is staged —
 accuracy depends on audio/language, TV hardware may lag, nothing leaves the
 device. Honest status: toggle + preferred-language + translation engine
 done; live generated cues partial.
+
+## AI dubbing (experimental)
+
+Toggle in Settings → Layout/Home, default off. Pipeline: subtitles/ASR →
+ML Kit translation to app language → on-device TTS (sk/cs/de/en where the
+device voice exists; phones usually yes, TVs often limited/no TTS voice)
+spoken over ducked original audio, adjustable rate/pitch in code. Robotic
+voice, timing may drift; best for documentaries/news/simple dialogue, not a
+replacement for real dubbing. Everything on-device; BYO-AI provider only
+with explicit opt-in. Live cue-to-speech wiring staged with auto-subtitles.

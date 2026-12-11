@@ -216,3 +216,13 @@ spoken over ducked original audio, adjustable rate/pitch in code. Robotic
 voice, timing may drift; best for documentaries/news/simple dialogue, not a
 replacement for real dubbing. Everything on-device; BYO-AI provider only
 with explicit opt-in. Live cue-to-speech wiring staged with auto-subtitles.
+
+## Dubbing decision (quality gate)
+
+Auto-subtitles are primary. The only voice feature is "Hlasový preklad popri
+titulkoch" — translated subtitle lines read aloud quietly over ducked
+original audio, subtitles stay visible; it cannot run without subtitles
+unless explicitly overridden. No robotic single-voice "full dubbing" will
+ship. Full AI dubbing only later if natural multi-voice delivery matching
+characters/emotion/timing is possible (e.g. user's own BYO-AI provider,
+explicit opt-in); no voice cloning of real actors without rights/consent.

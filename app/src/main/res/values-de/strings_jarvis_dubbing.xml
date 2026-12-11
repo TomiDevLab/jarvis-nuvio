@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="jarvis_ai_dubbing">KI-Synchronisation (experimentell)</string>
+    <string name="jarvis_ai_dubbing">Sprachübersetzung neben Untertiteln</string>
 </resources>

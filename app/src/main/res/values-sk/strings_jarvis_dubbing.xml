@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="jarvis_ai_dubbing">AI dabing (experimentálne)</string>
+    <string name="jarvis_ai_dubbing">Hlasový preklad popri titulkoch</string>
 </resources>

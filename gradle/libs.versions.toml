@@ -1,7 +1,7 @@
 [versions]
 agp = "8.13.2"
 cryptoJs = "4.2.0"
-kotlin = "2.3.0"
+kotlin = "2.4.0" # OpenTune deps carry Kotlin 2.4 metadata; Hilt must read it
 coreKtx = "1.15.0"
 appcompat = "1.6.1"
 composeBom = "2026.05.01"

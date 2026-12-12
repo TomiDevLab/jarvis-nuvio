@@ -150,7 +150,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew :app:assembleFullRelease --stacktrace 2>&1 | tee build-arm.log || {
+          ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m 2>&1 | tee build-arm.log || {
             { grep -E '^e: ' build-arm.log | grep -v 'foundation API is experimental' | head -5; grep -A6 'What went wrong' build-arm.log | head -8; } | while IFS= read -r line; do
               echo "::error::${line//%/%25}"
             done
@@ -164,12 +164,20 @@ jobs:
           done
           ls -lh out
 
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build-arm.log
+          retention-days: 7
+
       - name: Build x86 APKs (x86_64, x86)
         env:
           LIVETV_APP_KEY: ${{ secrets.LIVETV_APP_KEY }}
         run: |
           set -o pipefail
-          ./gradlew :app:assembleFullRelease --stacktrace -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
+          ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
             { grep -E '^e: ' build-x86.log | grep -v 'foundation API is experimental' | head -5; grep -A6 'What went wrong' build-x86.log | head -8; } | while IFS= read -r line; do
               echo "::error::${line//%/%25}"
             done

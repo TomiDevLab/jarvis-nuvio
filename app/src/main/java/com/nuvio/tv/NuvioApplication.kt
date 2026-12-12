@@ -108,7 +108,9 @@ class NuvioApplication : Application(), SingletonImageLoader.Factory {
             val manager = getSystemService(ActivityManager::class.java)
             manager?.runningAppProcesses?.firstOrNull { it.pid == android.os.Process.myPid() }?.processName
         }
-        runCatching { com.opentune.OpenTuneApp.init(this) }
+        // Nuvio Jarvis: Music/OpenTune init is LAZY (only when Music is opened).
+        // Eager init on the main thread froze startup/login on phones.
+        android.util.Log.i("NuvioStartup", "Application.onCreate process=$process")
         if (process == "$packageName:wireguard_sdk") {
             // Only the WireGuard service belongs in this process.
             super.onCreate()

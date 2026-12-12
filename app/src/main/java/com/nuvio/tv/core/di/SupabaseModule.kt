@@ -30,6 +30,7 @@ import io.github.jan.supabase.storage.Storage
 import io.github.jan.supabase.storage.storage
 import io.github.jan.supabase.supabaseJson
 import io.ktor.client.plugins.HttpResponseValidator
+import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.plugins.HttpRequestRetry
 import io.ktor.client.plugins.defaultRequest
 import io.ktor.client.plugins.websocket.WebSockets
@@ -65,6 +66,12 @@ object SupabaseModule {
             supabaseKey = serverConfiguration.publishableKey
         ) {
             httpConfig {
+                // Never let a backend call hang the UI/auth flow forever.
+                install(HttpTimeout) {
+                    connectTimeoutMillis = 10_000
+                    socketTimeoutMillis = 15_000
+                    requestTimeoutMillis = 20_000
+                }
                 install(BackendRateLimitPlugin) {
                     coordinator = rateLimitCoordinator
                 }

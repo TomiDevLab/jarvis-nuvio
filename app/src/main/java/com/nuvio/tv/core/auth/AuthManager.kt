@@ -35,7 +35,9 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
@@ -88,7 +90,14 @@ class AuthManager @Inject constructor(
     private val json = Json { ignoreUnknownKeys = true }
     private val refreshMutex = Mutex()
     private val sessionValidator = AuthSessionValidator(auth)
-    private val authHttpClient = if (serverConfiguration.isCustom) customServerHttpClient else httpClient
+    // Auth calls must never hang login/registration/guest entry: hard call timeout.
+    private val authHttpClient = (if (serverConfiguration.isCustom) customServerHttpClient else httpClient)
+        .newBuilder()
+        .connectTimeout(10, java.util.concurrent.TimeUnit.SECONDS)
+        .readTimeout(15, java.util.concurrent.TimeUnit.SECONDS)
+        .writeTimeout(15, java.util.concurrent.TimeUnit.SECONDS)
+        .callTimeout(20, java.util.concurrent.TimeUnit.SECONDS)
+        .build()
 
     private val _authState = MutableStateFlow<AuthState>(AuthState.Loading)
     val authState: StateFlow<AuthState> = _authState.asStateFlow()
@@ -98,6 +107,15 @@ class AuthManager @Inject constructor(
 
     init {
         observeSessionStatus()
+        // Startup watchdog: if session init never resolves (backend unreachable),
+        // fall back to SignedOut so login/guest entry is always reachable.
+        scope.launch {
+            delay(8_000)
+            if (_authState.value is AuthState.Loading) {
+                Log.w(TAG, "Auth watchdog: still Loading after 8s, falling back to SignedOut")
+                _authState.value = AuthState.SignedOut
+            }
+        }
         scope.launch { File(context.filesDir, "auth_diagnostics_queue.jsonl").delete() }
     }
 
@@ -264,9 +282,10 @@ class AuthManager @Inject constructor(
             authSessionNoticeDataStore.markUnexpectedNuvioLogoutIfNeeded()
         }
         try {
-            auth.signOut()
+            withTimeout(5_000) { auth.signOut() }
         } catch (e: Exception) {
-            Log.e(TAG, "Sign out failed", e)
+            Log.e(TAG, "Sign out failed/timeout, clearing locally", e)
+            runCatching { auth.clearSession() }
         }
         cachedEffectiveUserId = null
         cachedEffectiveUserSourceUserId = null

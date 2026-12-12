@@ -49,6 +49,8 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.TimeoutCancellationException
 import java.security.SecureRandom
 import java.time.OffsetDateTime
 import java.util.Base64
@@ -138,9 +140,10 @@ class AccountViewModel @Inject constructor(
     fun signUp(email: String, password: String) {
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, error = null) }
-            authManager.signUpWithEmail(email, password).fold(
+            runCatching { withTimeout(25_000) { authManager.signUpWithEmail(email, password).getOrThrow() } }
+                .fold(
                 onSuccess = {
-                    pushLocalDataToRemote()
+                    runCatching { withTimeout(30_000) { pushLocalDataToRemote() } }
                     _uiState.update { it.copy(isLoading = false) }
                 },
                 onFailure = { e ->
@@ -153,10 +156,11 @@ class AccountViewModel @Inject constructor(
     fun signIn(email: String, password: String) {
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, error = null) }
-            authManager.signInWithEmail(email, password).fold(
+            runCatching { withTimeout(25_000) { authManager.signInWithEmail(email, password).getOrThrow() } }
+                .fold(
                 onSuccess = {
-                    pullRemoteData().onFailure { e ->
-                        Log.e("AccountViewModel", "signIn: pullRemoteData failed, continuing signed-in flow", e)
+                    runCatching { withTimeout(30_000) { pullRemoteData().getOrThrow() } }.onFailure { e ->
+                        Log.e("AccountViewModel", "signIn: pullRemoteData failed/timeout, continuing signed-in flow", e)
                     }
                     loadConnectedStats()
                     _uiState.update { it.copy(isLoading = false) }
@@ -295,14 +299,14 @@ class AccountViewModel @Inject constructor(
                 )
             }
             Log.d(TAG, "QR_LOGIN[$traceId] start_device_login_session call begin")
-            authManager.startDeviceLoginSession(
+            runCatching { withTimeout(25_000) { authManager.startDeviceLoginSession(
                 deviceNonce = nonce,
                 deviceName = Build.MODEL,
                 deviceType = "tv",
                 redirectBaseUrl = serverConfiguration.deviceLoginWebBaseUrl.orEmpty(),
                 legacyRedirectBaseUrl = serverConfiguration.tvLoginWebBaseUrl.orEmpty(),
                 traceId = traceId
-            ).fold(
+            ).getOrThrow() }.fold(
                 onSuccess = { result ->
                     val expiresAtMillis = parseTimestampMillis(result.expiresAt)
                     if (result.deviceCode.isBlank() || result.userCode.isBlank() || result.verificationUriComplete.isBlank()) {
@@ -377,7 +381,7 @@ class AccountViewModel @Inject constructor(
             Log.d(TAG, "QR_LOGIN[${traceId ?: "-"}] exchange begin code=${code.rawForLog()} nonce=${nonce.rawForLog()} auth=${current.authState.nameForLog()}")
             _uiState.update { it.copy(isLoading = true, error = null, qrLoginStatus = context.getString(R.string.qr_login_signing_in)) }
             try {
-                authManager.exchangeTvLoginSession(code = code, deviceNonce = nonce, traceId = traceId).fold(
+                runCatching { withTimeout(25_000) { authManager.exchangeTvLoginSession(code = code, deviceNonce = nonce, traceId = traceId).getOrThrow() } }.fold(
                     onSuccess = {
                         Log.d(TAG, "QR_LOGIN[${traceId ?: "-"}] exchange ok elapsedMs=${SystemClock.elapsedRealtime() - startedAtMs}")
                         pullRemoteData().onFailure { e ->
@@ -569,7 +573,7 @@ class AccountViewModel @Inject constructor(
 
             // Network errors
             message.contains("unable to resolve host") || message.contains("no address associated") -> R.string.account_error_no_internet
-            message.contains("timeout") || message.contains("timed out") -> R.string.account_error_connection_timeout
+            e is TimeoutCancellationException || message.contains("timeout") || message.contains("timed out") -> R.string.account_error_connection_timeout
             message.contains("connection refused") || message.contains("connect failed") -> R.string.account_error_connection_refused
 
             // Auth state
@@ -591,7 +595,7 @@ class AccountViewModel @Inject constructor(
         qrLoginPollAttempt = 0
         Log.d(TAG, "QR_LOGIN[${traceId ?: "-"}] polling started intervalSeconds=${_uiState.value.qrLoginPollIntervalSeconds.coerceAtLeast(2)} code=${_uiState.value.qrLoginCode.rawForLog()}")
         qrLoginPollJob = viewModelScope.launch {
-            while (isActive) {
+            while (isActive && qrLoginPollAttempt < 90) {
                 val interval = _uiState.value.qrLoginPollIntervalSeconds.coerceAtLeast(2)
                 Log.d(TAG, "QR_LOGIN[${activeQrLoginTraceId ?: "-"}] polling delay intervalSeconds=$interval nextAttempt=${qrLoginPollAttempt + 1}")
                 delay(interval * 1000L)

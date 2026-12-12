@@ -114,9 +114,7 @@ fun AuthQrSignInScreen(
 
     fun continueFromAuthScreen() {
         exitRequested = true
-        if (onContinue != null && !isSignedIn) {
-            viewModel.signOut()
-        }
+        // Guest entry must be immediate and offline: no sign-out/network call here.
         viewModel.clearQrLoginSession()
         if (onContinue != null) {
             onContinue()

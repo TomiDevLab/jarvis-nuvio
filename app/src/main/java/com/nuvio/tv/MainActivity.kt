@@ -911,8 +911,9 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                     Box(modifier = Modifier.fillMaxSize()) {
 
                     var startupDestination = StartupDestination.Loading
+                    // First launch: show sign-in/guest immediately, never block on auth Loading.
                     val surfaceContentReady = hasSeenAuthQrOnFirstLaunch != null &&
-                        authState !is AuthState.Loading
+                        (authState !is AuthState.Loading || hasSeenAuthQrOnFirstLaunch == false)
 
                     if (!surfaceContentReady) {
                         // Still loading auth state; nothing to show yet.
@@ -925,6 +926,9 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         AuthQrSignInScreen(
                             onBackPress = { finish() },
                             onContinue = {
+                                // Enter the app immediately (guest or signed-in);
+                                // persistence/profile sync continue in background.
+                                onboardingCompletedThisSession = true
                                 lifecycleScope.launch {
                                     val shouldRunRemoteOnboardingSync =
                                         authManager.authState.value is AuthState.FullAccount

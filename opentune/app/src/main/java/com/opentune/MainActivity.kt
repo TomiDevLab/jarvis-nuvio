@@ -141,6 +141,9 @@ class MainActivity : ComponentActivity(), PipHost {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Nuvio Jarvis: lazy Music init, only when Music is opened.
+        runCatching { OpenTuneApp.init(application) }
+            .onFailure { android.util.Log.e("NuvioStartup", "Music init failed", it) }
         super.onCreate(savedInstanceState)
         com.opentune.data.innertube.Innertube.regionOverride = com.opentune.data.UserCountry.quick(this)
             ?: android.content.res.Resources.getSystem().configuration.locales[0].country.takeIf { it.length == 2 }

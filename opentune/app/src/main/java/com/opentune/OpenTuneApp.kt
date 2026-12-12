@@ -47,8 +47,12 @@ class OpenTuneApp : Application(), SingletonImageLoader.Factory {
     }
 
     companion object {
-        /** Nuvio Jarvis: Music module init, called from the host Application. */
+        private val initialized = java.util.concurrent.atomic.AtomicBoolean(false)
+
+        /** Nuvio Jarvis: Music module init, called lazily when Music opens. Idempotent. */
         fun init(app: Application) {
+            if (!initialized.compareAndSet(false, true)) return
+            android.util.Log.i("NuvioStartup", "Music init start")
         // First, so a crash anywhere after app is kept for Export diagnostics.
         com.opentune.data.CrashLog.install(app)
         // The listener's country for YouTube's suggestions, also when the app starts from

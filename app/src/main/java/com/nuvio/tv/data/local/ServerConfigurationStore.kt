@@ -87,7 +87,7 @@ class ServerConfigurationStore @Inject constructor(
                 watchParty = true
             ),
             isCustom = false,
-            fallbackBackendUrl = ServerUrlPolicy.normalizeOrNull(BuildConfig.SUPABASE_FALLBACK_URL),
+            fallbackBackendUrl = ServerUrlPolicy.normalizeOrNull(BuildConfig.SUPABASE_FALLBACK_URL) ?: ServerUrlPolicy.OFFICIAL_BACKEND_URL,
             tvLoginWebBaseUrl = ServerUrlPolicy.normalize(
                 BuildConfig.TV_LOGIN_WEB_BASE_URL, "$backendUrl/tv-login"
             ),

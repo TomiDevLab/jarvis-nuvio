@@ -550,6 +550,30 @@ private fun AuthQrCodeBlock(
         isLoading = uiState.isLoading
     )
 
+    // Open the link with the code prefilled (no typing, no stale code) and
+    // offer copy, per staged-builds rule for codes reused elsewhere.
+    val context = LocalContext.current
+    val completeUrl = uiState.qrLoginUrl
+    val userCode = uiState.qrLoginUserCode
+    if (!completeUrl.isNullOrBlank() || !userCode.isNullOrBlank()) {
+        Spacer(modifier = Modifier.height(14.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)) {
+            if (!completeUrl.isNullOrBlank()) {
+                Button(onClick = {
+                    runCatching {
+                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(completeUrl)))
+                    }
+                }) { Text(stringResource(R.string.auth_qr_open_link)) }
+            }
+            if (!userCode.isNullOrBlank()) {
+                Button(onClick = {
+                    val clipboard = context.getSystemService(android.content.ClipboardManager::class.java)
+                    clipboard?.setPrimaryClip(android.content.ClipData.newPlainText("Nuvio code", userCode))
+                }) { Text(stringResource(R.string.auth_qr_copy_code)) }
+            }
+        }
+    }
+
     Spacer(modifier = Modifier.height(12.dp))
     AuthTermsAcknowledgement()
 

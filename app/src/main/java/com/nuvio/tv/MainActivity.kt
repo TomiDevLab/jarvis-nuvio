@@ -562,7 +562,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
             var focusedSplashBgUrl by remember { mutableStateOf<String?>(null) }
             var focusedSplashCacheKey by remember { mutableStateOf<String?>(null) }
             var focusedSplashTheme by remember { mutableStateOf<AppTheme?>(null) }
-            var onboardingCompletedThisSession by remember { mutableStateOf(false) }
+            var onboardingCompletedThisSession by rememberSaveable { mutableStateOf(false) }
             var onboardingProfileSyncInProgress by remember { mutableStateOf(false) }
             val hasSeenAuthQrFlow = remember(appOnboardingDataStore) {
                 appOnboardingDataStore.hasSeenAuthQrOnFirstLaunch.map<Boolean, Boolean?> { it }
@@ -999,8 +999,16 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         )
                     } else {
 
-                    val layoutChosen = mainUiPrefs.hasChosenLayout
-                    val prefsLoading = layoutChosen == null || !mainUiPrefs.experienceModeLoaded || installedAddons == null
+                    // Guest entry must never hang on a blank screen: if prefs/addons
+                    // do not load within 4s, continue with safe defaults.
+                    var startupPrefsTimedOut by remember { mutableStateOf(false) }
+                    LaunchedEffect(Unit) {
+                        delay(4_000)
+                        startupPrefsTimedOut = true
+                    }
+                    val layoutChosen = mainUiPrefs.hasChosenLayout ?: if (startupPrefsTimedOut) false else null
+                    val prefsLoading = !startupPrefsTimedOut &&
+                        (layoutChosen == null || !mainUiPrefs.experienceModeLoaded || installedAddons == null)
                     if (!prefsLoading) {
                     val effectiveExperienceMode = mainUiPrefs.experienceMode
                         ?: if (layoutChosen) ExperienceMode.ADVANCED else null

@@ -678,7 +678,15 @@ class AuthManager @Inject constructor(
         val request = requestBuilder.build()
         return try {
             withContext(Dispatchers.IO) {
-                authHttpClient.newCall(request).execute().use { response ->
+                try {
+                    authHttpClient.newCall(request).execute()
+                } catch (dnsError: UnknownHostException) {
+                    // DNS/host resolution failure must not read as "no internet"
+                    // when the phone is online: retry once with system DNS.
+                    Log.w(TAG, "auth request #$requestId attempt=$attempt DNS failed, retrying with system DNS")
+                    authHttpClient.newBuilder().dns(okhttp3.Dns.SYSTEM).build()
+                        .newCall(request).execute()
+                }.use { response ->
                     val responseBody = response.body?.string().orEmpty()
                     Log.d(TAG, "auth response #$requestId attempt=$attempt endpoint=$endpoint http=${response.code} success=${response.isSuccessful} bodyBytes=${responseBody.length} elapsedMs=${SystemClock.elapsedRealtime() - startedAtMs}")
                     if (!response.isSuccessful) {

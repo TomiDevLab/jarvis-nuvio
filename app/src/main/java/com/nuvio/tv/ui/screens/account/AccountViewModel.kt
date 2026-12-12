@@ -300,7 +300,7 @@ class AccountViewModel @Inject constructor(
                     authManager.startDeviceLoginSession(
                         deviceNonce = nonce,
                         deviceName = Build.MODEL,
-                        deviceType = "tv",
+                        deviceType = if (context.resources.configuration.uiMode and android.content.res.Configuration.UI_MODE_TYPE_MASK == android.content.res.Configuration.UI_MODE_TYPE_TELEVISION) "tv" else "mobile",
                         redirectBaseUrl = serverConfiguration.deviceLoginWebBaseUrl.orEmpty(),
                         legacyRedirectBaseUrl = serverConfiguration.tvLoginWebBaseUrl.orEmpty(),
                         traceId = traceId
@@ -593,6 +593,14 @@ class AccountViewModel @Inject constructor(
                 val interval = _uiState.value.qrLoginPollIntervalSeconds.coerceAtLeast(2)
                 Log.d(TAG, "QR_LOGIN[${activeQrLoginTraceId ?: "-"}] polling delay intervalSeconds=$interval nextAttempt=${qrLoginPollAttempt + 1}")
                 delay(interval * 1000L)
+                val expiresAt = _uiState.value.qrLoginExpiresAtMillis
+                if (expiresAt != null && expiresAt - System.currentTimeMillis() < 45_000) {
+                    // Code expires in ~5 min; refresh before it goes stale so
+                    // the displayed code is never "invalid" on the link page.
+                    Log.d(TAG, "QR_LOGIN[${activeQrLoginTraceId ?: "-"}] auto-refreshing code before expiry")
+                    startQrLogin()
+                    return@launch
+                }
                 pollQrLoginOnce()
             }
         }
@@ -654,9 +662,13 @@ class AccountViewModel @Inject constructor(
                 }
             },
             onFailure = { e ->
+                // Transient network/DNS failure must not kill the session:
+                // keep polling (loop caps attempts); code stays valid until expiry.
                 Log.e(TAG, "QR_LOGIN[${traceId ?: "-"}] poll attempt=$attempt failed elapsedMs=${SystemClock.elapsedRealtime() - startedAtMs} error=${e.diagnosticSummary()}", e)
-                cancelQrLoginPolling()
-                _uiState.update { it.copy(error = userFriendlyError(e)) }
+                if (attempt >= 85) {
+                    cancelQrLoginPolling()
+                    _uiState.update { it.copy(error = userFriendlyError(e)) }
+                }
             }
         )
     }

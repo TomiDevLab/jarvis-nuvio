@@ -3705,4 +3705,6 @@
     <string name="module_youtube">YouTube</string>
     <string name="module_podcasts">Podcasts</string>
     <string name="module_music_desc">Music (OpenTune): YouTube Music, radio, podcasts, lyrics</string>
+    <string name="auth_qr_open_link">Open link with code</string>
+    <string name="auth_qr_copy_code">Copy code</string>
 </resources>

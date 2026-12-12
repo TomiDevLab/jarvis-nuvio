@@ -3707,4 +3707,6 @@
     <string name="module_youtube">YouTube</string>
     <string name="module_podcasts">Podcasty</string>
     <string name="module_music_desc">Hudba (OpenTune): YouTube Music, rádio, podcasty, texty piesní</string>
+    <string name="auth_qr_open_link">Otvoriť link s kódom</string>
+    <string name="auth_qr_copy_code">Kopírovať kód</string>
 </resources>

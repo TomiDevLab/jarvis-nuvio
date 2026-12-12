@@ -383,7 +383,10 @@ android {
                 "lib/*/libavformat.so",
                 "lib/*/libavutil.so",
                 "lib/*/libswscale.so",
-                "lib/*/libswresample.so"
+                "lib/*/libswresample.so",
+                // Music module: OpenTune bundles its own FFmpeg decoder native
+                // lib; the host AAR copy must win (excluded in :core as well).
+                "lib/*/libffmpegJNI.so"
             )
         }
     }

@@ -73,6 +73,12 @@ android {
         unitTests.isReturnDefaultValues = true
         unitTests.isIncludeAndroidResources = true
     }
+    // Nuvio Jarvis: the host app already ships the Media3 FFmpeg decoder
+    // (app/libs/lib-decoder-ffmpeg-release.aar with libffmpegJNI.so), so
+    // OpenTune's bundled copy of the same classes/native lib is excluded
+    // here and only used compile-only below.
+    sourceSets["main"].java.exclude("androidx/media3/**")
+    sourceSets["main"].jniLibs.exclude("**/libffmpegJNI.so")
 }
 
 kotlin {
@@ -121,14 +127,14 @@ dependencies {
     api("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
 
     // ---- Media playback: Media3 / ExoPlayer ----
-    api("androidx.media3:media3-exoplayer:1.11.0")
-    api("androidx.media3:media3-session:1.11.0")
-    api("androidx.media3:media3-common:1.11.0")
-    api("androidx.media3:media3-datasource-okhttp:1.11.0")
-    api("androidx.media3:media3-database:1.11.0")
+    api("androidx.media3:media3-exoplayer:1.8.0")
+    api("androidx.media3:media3-session:1.8.0")
+    api("androidx.media3:media3-common:1.8.0")
+    api("androidx.media3:media3-datasource-okhttp:1.8.0")
+    api("androidx.media3:media3-database:1.8.0")
     // Internet radio stations that stream HLS rather than Icecast.
-    api("androidx.media3:media3-exoplayer-hls:1.11.0")
-    api("androidx.media3:media3-exoplayer-dash:1.11.0")
+    api("androidx.media3:media3-exoplayer-hls:1.8.0")
+    api("androidx.media3:media3-exoplayer-dash:1.8.0")
     api("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.11.0")
 
     // ---- Innertube (YouTube Music) client: Ktor + kotlinx.serialization ----
@@ -153,6 +159,7 @@ dependencies {
     api("org.mozilla:rhino:1.8.1")
     api("org.mozilla:rhino-engine:1.8.1")
 
+    compileOnly(files("../../app/libs/lib-decoder-ffmpeg-release.aar"))
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.17")
     testImplementation("androidx.test:core:1.7.0")

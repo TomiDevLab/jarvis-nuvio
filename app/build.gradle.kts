@@ -787,3 +787,7 @@ extra["dvrSdk"] = android.sdkDirectory.absolutePath
 extra["dvrNdk"] = android.ndkVersion
 extra["dvrMpvVersion"] = dvrMpvVersion
 apply(from = rootProject.file("native/dvr/android.gradle.kts"))
+
+// Lint vital cannot consume the OpenTune modules: their local lint AAR
+// bundle is skipped (AAR metadata check disabled for InnerTubeX SDK 37).
+tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }

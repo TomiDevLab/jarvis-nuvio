@@ -192,7 +192,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          grep -E '^e: |FAILED|error:|What went wrong|Compilation error' -A 2 build-arm.log 2>/dev/null | grep -v 'foundation API is experimental' | head -200 > ci-failure.txt || true
+          grep -inE 'error|unresolved|exception|failed' build-arm.log 2>/dev/null | grep -viE 'foundation API|warning|deprecat' | head -200 > ci-failure.txt || true
           tail -60 build-arm.log >> ci-failure.txt 2>/dev/null || true
           gh release view ci-log >/dev/null 2>&1 || gh release create ci-log --prerelease --title "CI log" --notes "build log"
           gh release upload ci-log ci-failure.txt --clobber

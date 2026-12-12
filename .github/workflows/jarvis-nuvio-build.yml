@@ -202,8 +202,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sed -n '700,850p' build-arm.log > ci-failure.txt || true
-          tail -60 build-arm.log >> ci-failure.txt 2>/dev/null || true
+          { echo "commit ${{ github.sha }}"; grep -nE '^e: |error:|FAILED|What went wrong|Unresolved reference|Execution failed|Could not|Manifest merger failed|Duplicate class|requires compileSdk|uses-sdk:minSdk' build-arm.log build-x86.log 2>/dev/null | head -120; echo ---TAIL---; tail -80 build-arm.log; } > ci-failure.txt || true
           gh release view ci-log >/dev/null 2>&1 || gh release create ci-log --prerelease --title "CI log" --notes "build log"
           gh release upload ci-log ci-failure.txt --clobber
 

@@ -1,0 +1,72 @@
+name: Upstream Sync (Nuvio + OpenTune)
+
+# Daily: pull new code from both upstreams into dev.
+# - homelessbrian/NuvioPlusIPTV (dev) merges into the fork root.
+# - justshivv/Opentune (main) merges into the opentune/ subtree (Music).
+# Our changes (name Nuvio Jarvis, icon, sk/cs/de/en, modules, Music wiring)
+# are preserved by the merge. Clean merge -> push + build/release.
+# Conflict -> nothing is pushed or published; an issue is opened instead.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 0
+
+      - name: Merge upstreams
+        id: merge
+        run: |
+          git config user.name "TomiDevLab"
+          git config user.email "TomiDevLab@users.noreply.github.com"
+          BEFORE=$(git rev-parse HEAD)
+          git remote add nuvio-upstream https://github.com/homelessbrian/NuvioPlusIPTV.git
+          git fetch nuvio-upstream dev
+          if ! git merge --no-edit nuvio-upstream/dev; then
+            git merge --abort || true
+            echo "conflict=NuvioPlusIPTV" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          git remote add opentune-upstream https://github.com/justshivv/Opentune.git
+          git fetch opentune-upstream main
+          if ! git subtree pull --prefix=opentune opentune-upstream main --squash -m "Sync OpenTune upstream"; then
+            git merge --abort || true
+            echo "conflict=Opentune" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          AFTER=$(git rev-parse HEAD)
+          echo "changed=$([ "$BEFORE" != "$AFTER" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Push and build
+        if: steps.merge.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git push origin dev
+          gh workflow run jarvis-nuvio-build.yml --ref dev
+
+      - name: Report conflict
+        if: failure() && steps.merge.outputs.conflict != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Upstream sync conflict: ${{ steps.merge.outputs.conflict }} ($(date +%F))" \
+            --body "Daily upstream sync hit a merge conflict with ${{ steps.merge.outputs.conflict }}. Nothing was pushed or published; the last good release stays current. Resolve manually: merge the upstream into dev, keep Nuvio Jarvis name/icon/languages/modules/Music wiring, then push."

@@ -32,9 +32,7 @@ android {
     }
 
 
-    }
 
-    }
     // Telegram as a music source runs on TDLib, built from pinned sources by
     // third_party/tdlib/build-android.sh into third_party/tdlib/out (not checked in; CI builds and
     // caches it, see .github/workflows/tdlib.yml). TDLib's own JsonClient.java, which the library

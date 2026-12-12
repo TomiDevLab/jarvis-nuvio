@@ -263,3 +263,27 @@ výslovného súhlasu používateľa; oprávnenia modulu sa deklarujú v registr
 a nikdy sa neudeľujú potichu; žiadna telemetria. Pridanie modulu = záznam
 v registri (+ prípadne obrazovka/route) a preklady názvu/popisu; položka v hlavnom menu,
 správa a poradie fungujú automaticky.
+
+## Music (OpenTune) a automatické aktualizácie upstreamov
+
+**Music** v hlavnom menu je kompletná aplikácia OpenTune
+(https://github.com/justshivv/Opentune, GPL-3.0, atribúcia zachovaná)
+zabudovaná natívne do Nuvio Jarvis: zdroj je v `opentune/` ako git subtree
+(zaznamenaný upstream commit af9ea0b), jej `app` modul sa stavia ako
+knižnica (`:opentune-app` + `:core` + `:shared`), kliknutie na Music otvorí
+`com.opentune.MainActivity` vnútri aplikácie, Späť sa vracia do menu.
+Funkcie: home/search/library/playlisty, prehrávač a layouty, texty piesní,
+rádio, podcasty/audioknihy, offline sťahovanie, EQ, crossfade, témy,
+nastavenia, listen together, importy, scrobbling, Android Auto/casting.
+Úpravy oproti upstreamu: žiadna launcher ikona, inicializácia z host
+Application, telemetria používania vypnutá, samoaktualizácia Music vypnutá
+(aktualizuje sa celá Nuvio Jarvis), minSdk 24.
+
+**Automatický sync** (`.github/workflows/upstream-sync.yml`, denne 04:17 UTC
++ ručne): stiahne `homelessbrian/NuvioPlusIPTV` (dev) a
+`justshivv/Opentune` (main, subtree pull do `opentune/`), zlúči do `dev` so
+zachovaním našich zmien (názov Nuvio Jarvis, ikona, sk/cs/de/en, moduly,
+Music). Čisté zlúčenie → push + build workflow → release so stabilným
+`JarvisNuvio-universal.apk` (Downloader 2512880) a arm64 variantom.
+Konflikt alebo zlyhanie buildu → nič sa nepublikuje, otvorí sa issue
+„Upstream sync conflict“ a posledná dobrá verzia zostáva aktuálna.

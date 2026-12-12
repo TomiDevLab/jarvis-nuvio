@@ -79,7 +79,9 @@ object UpdateCheck {
         data class Failed(val reason: String) : Result
     }
 
-    suspend fun check(): Result = withContext(Dispatchers.IO) {
+    suspend fun check(): Result = Result.UpToDate // Nuvio Jarvis updates as one app; Music does not self-update
+    @Suppress("unused")
+    private suspend fun checkUpstream(): Result = withContext(Dispatchers.IO) {
         val abis = Build.SUPPORTED_ABIS.toList()
         val viaApi = runCatching {
             Http.client.newCall(

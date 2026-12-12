@@ -65,7 +65,9 @@ object UpdateLock {
     }
 
     /** Checks the releases again, at most once an hour unless [force]d. */
-    suspend fun refresh(context: Context, force: Boolean = false) = withContext(Dispatchers.IO) {
+    suspend fun refresh(context: Context, force: Boolean = false) { /* Nuvio Jarvis: no forced standalone update */ }
+    @Suppress("unused")
+    private suspend fun refreshUpstream(context: Context, force: Boolean = false) = withContext(Dispatchers.IO) {
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         val now = System.currentTimeMillis()
         if (!force && now - prefs.getLong(K_CHECKED, 0) < EVERY_MS) return@withContext

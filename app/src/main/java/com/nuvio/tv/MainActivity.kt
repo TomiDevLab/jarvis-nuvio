@@ -1006,9 +1006,10 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         delay(4_000)
                         startupPrefsTimedOut = true
                     }
-                    val layoutChosen = mainUiPrefs.hasChosenLayout ?: if (startupPrefsTimedOut) false else null
+                    val layoutChosenRaw = mainUiPrefs.hasChosenLayout
                     val prefsLoading = !startupPrefsTimedOut &&
-                        (layoutChosen == null || !mainUiPrefs.experienceModeLoaded || installedAddons == null)
+                        (layoutChosenRaw == null || !mainUiPrefs.experienceModeLoaded || installedAddons == null)
+                    val layoutChosen = layoutChosenRaw ?: false
                     if (!prefsLoading) {
                     val effectiveExperienceMode = mainUiPrefs.experienceMode
                         ?: if (layoutChosen) ExperienceMode.ADVANCED else null

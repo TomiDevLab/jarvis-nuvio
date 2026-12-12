@@ -14,7 +14,7 @@ name: Jarvis Nuvio Build
 on:
   workflow_dispatch:
   push:
-    branches: [dev]
+    branches: [dev, hotfix]
     paths-ignore:
       - "docs/**"
       - "**/*.md"

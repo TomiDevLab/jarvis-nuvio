@@ -102,7 +102,28 @@ fun OpenTuneTheme(
         wallpaper != null -> wallpaper
         else -> generated
     }
-    val scheme = if (dark && settings.pureBlack) base.toPureBlack() else base
+    val themed = if (dark && settings.pureBlack) base.toPureBlack() else base
+    // Jarvis unified identity (Nuvio Jarvis): near-black dark blue surfaces,
+    // turquoise/cyan accents, subtle gold tertiary — Music must not look like
+    // a separate app. Applied over the generated scheme in dark mode.
+    val scheme = if (dark) themed.copy(
+        primary = Color(0xFF35D6E8),
+        onPrimary = Color(0xFF03222B),
+        primaryContainer = Color(0xFF0E3A47),
+        onPrimaryContainer = Color(0xFFB9F2FA),
+        secondary = Color(0xFF2AA8C7),
+        onSecondary = Color(0xFF03222B),
+        tertiary = Color(0xFFD9B45B),
+        onTertiary = Color(0xFF2B2103),
+        background = Color(0xFF050D16),
+        onBackground = Color(0xFFE6F4F8),
+        surface = Color(0xFF0A1826),
+        onSurface = Color(0xFFE6F4F8),
+        surfaceVariant = Color(0xFF122636),
+        onSurfaceVariant = Color(0xFFA9C6D4),
+        outline = Color(0xFF2A4A5E),
+        outlineVariant = Color(0xFF1B3447),
+    ) else themed
     val shapes = shapesFor(expressive)
 
     MaterialTheme(

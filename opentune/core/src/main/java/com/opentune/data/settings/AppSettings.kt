@@ -220,16 +220,16 @@ enum class TextWeight(val label: String, val minimum: Int) {
 
 @Serializable
 data class ThemeSettings(
-    val mode: ThemeMode = ThemeMode.SYSTEM,
+    val mode: ThemeMode = ThemeMode.DARK, // Jarvis unified dark look
     /** Material You wallpaper colors, on Android 12 and later. */
     val dynamicColor: Boolean = false,
     /** ARGB seed for the generated scheme when [dynamicColor] is off. */
     val seedColor: Int = SEED_COLORS.first(),
     val paletteStyle: PaletteStyleOption = PaletteStyleOption.TonalSpot,
     /** True black surfaces in dark mode, for OLED screens. */
-    val pureBlack: Boolean = true,
+    val pureBlack: Boolean = false, // near-black dark blue, not pure black
     /** Re-seed the whole app from the playing track's artwork. */
-    val colorFromArtwork: Boolean = true,
+    val colorFromArtwork: Boolean = false, // keep Jarvis identity
     val playerBackground: PlayerBackground = PlayerBackground.BLUR,
     val font: AppFont = AppFont.SYSTEM,
     val textWeight: TextWeight = TextWeight.MEDIUM,
@@ -1188,6 +1188,7 @@ data class SettingsState(
 
 /** Accent choices offered when Material You is off. */
 val SEED_COLORS = listOf(
+    0xFF26C6DA.toInt(), // Jarvis turquoise/cyan (default)
     0xFFE53935.toInt(), // red
     0xFFFF6F00.toInt(), // amber
     0xFFFDD835.toInt(), // yellow
@@ -1412,12 +1413,12 @@ object AppSettings {
         if (!p.contains("theme_mode")) return SettingsState()
         return SettingsState(
             theme = ThemeSettings(
-                mode = enumOf(ThemeMode.entries.toTypedArray(), p.getString("theme_mode", null), ThemeMode.SYSTEM),
+                mode = enumOf(ThemeMode.entries.toTypedArray(), p.getString("theme_mode", null), ThemeMode.DARK),
                 dynamicColor = p.getBoolean("dynamic_color", false),
                 seedColor = p.getInt("seed_color", SEED_COLORS.first()),
                 paletteStyle = PaletteStyleOption.fromSaved(p.getString("palette_style", null)),
-                pureBlack = p.getBoolean("pure_black", true),
-                colorFromArtwork = p.getBoolean("color_from_artwork", true),
+                pureBlack = p.getBoolean("pure_black", false),
+                colorFromArtwork = p.getBoolean("color_from_artwork", false),
                 playerBackground = enumOf(PlayerBackground.entries.toTypedArray(), p.getString("player_background", null), PlayerBackground.BLUR),
             ),
             sound = SoundSettings(
@@ -1473,7 +1474,7 @@ data class MaterialSwitches(
     /** Saved before the Material look set the wavy seek bar; absent in older saves, where it was off. */
     val wavySeekbar: Boolean = false,
     /** Saved before the Material look gave dark theme its tinted surfaces; absent in older saves, the default (on). */
-    val pureBlack: Boolean = true,
+    val pureBlack: Boolean = false, // near-black dark blue, not pure black
 )
 
 /**

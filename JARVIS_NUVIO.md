@@ -287,3 +287,22 @@ Music). Čisté zlúčenie → push + build workflow → release so stabilným
 `JarvisNuvio-universal.apk` (Downloader 2512880) a arm64 variantom.
 Konflikt alebo zlyhanie buildu → nič sa nepublikuje, otvorí sa issue
 „Upstream sync conflict“ a posledná dobrá verzia zostáva aktuálna.
+
+## Standard module integration rule (standing rule)
+
+Every future app/module added to Nuvio Jarvis gets the same treatment as
+Music (OpenTune):
+
+- Integrated directly into Nuvio Jarvis — native, inside the app, no
+  external/web final state, no separate launcher entry.
+- Unified Jarvis graphics/theme across the whole app: near-black dark blue
+  background, turquoise/cyan accents, subtle gold, same typography, cards
+  and menu styling as the host. The module must not look like a separate app.
+- Entry directly in the main menu under the exact name the user gives;
+  opens inside the app with Back returning to the menu.
+- Auto-updates from its upstream via the daily sync workflow
+  (.github/workflows/upstream-sync.yml).
+- GPL/attribution respected (keep license + attribution in settings/about).
+- Telemetry off; no personal data sharing between modules without consent.
+- Versions aligned to the host where they conflict (e.g. Media3); any
+  feature disabled for compatibility is documented here.

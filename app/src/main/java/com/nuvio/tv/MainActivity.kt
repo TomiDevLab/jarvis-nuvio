@@ -1366,6 +1366,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             add(Screen.DownloadsPage.route)
                             add(Screen.Search.route)
                             add(Screen.Library.route)
+                            add(Screen.Apps.route)
                             add(Screen.Settings.route)
                             if (discoverLocation == DiscoverLocation.IN_SIDEBAR) {
                                 add(Screen.Discover.route)
@@ -1379,6 +1380,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                     val strNavLibrary = stringResource(R.string.nav_library)
                     val strNavCalendar = stringResource(R.string.nav_calendar)
                     val strNavSettings = stringResource(R.string.nav_settings)
+                    val strNavApps = stringResource(R.string.nav_apps)
                     val strNavDownloads = stringResource(R.string.iptv_od_downloads)
                     // Live TV fork: Home first and Settings at the bottom; the pages between in the
                     // order set in Settings → Menu & Features, with a thin line above Live TV's own pages.
@@ -1389,6 +1391,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         strNavLibrary,
                         strNavCalendar,
                         strNavSettings,
+                        strNavApps,
                         strNavDownloads,
                         discoverLocation,
                         liveTvInSidebar,
@@ -1430,6 +1433,13 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 if (id in pages.LIVE_FAMILY) lineDone = true
                                 add(if (line) item.copy(sectionStart = true) else item)
                             }
+                            add(
+                                DrawerItem(
+                                    route = Screen.Apps.route,
+                                    label = strNavApps,
+                                    icon = Icons.Default.GridView
+                                )
+                            )
                             add(
                                 DrawerItem(
                                     route = Screen.Settings.route,

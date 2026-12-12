@@ -226,3 +226,33 @@ unless explicitly overridden. No robotic single-voice "full dubbing" will
 ship. Full AI dubbing only later if natural multi-voice delivery matching
 characters/emotion/timing is possible (e.g. user's own BYO-AI provider,
 explicit opt-in); no voice cloning of real actors without rights/consent.
+
+## Aplikácie (moduly) — ako pridať ďalšiu aplikáciu
+
+Nuvio Jarvis je pripravený na pridávanie ďalších aplikácií/modulov do hubu
+**Aplikácie** v menu. Register je v
+`app/src/main/java/com/nuvio/tv/modules/AppModules.kt`
+(`AppModuleRegistry.modules`), obrazovka hubu v `AppsHubScreen.kt`.
+Každý modul má: `id`, lokalizovaný názov a popis (string resources
+sk/cs/de/en), ikonu, druh, vstupnú cestu, predvolené zapnutie a zoznam
+oprávnení. Používateľ vie moduly v hube (Spravovať) zapnúť/vypnúť,
+preusporiadať a zobraziť pripravované („čoskoro“); voľby sa ukladajú len
+lokálne v zariadení.
+
+Druhy modulov:
+1. **Natívny modul** (`ModuleKind.NATIVE`): nová obrazovka v aplikácii +
+   route v `Screen.kt` + composable v `NuvioNavHost.kt`, potom jeden záznam
+   v registri. Takto sú zapojené Live TV, On Demand, Šport, Kalendár,
+   Nahrávky a Stiahnuté.
+2. **Web/PWA modul** (`ModuleKind.WEB` + `webUrl`): otvorí sa vstavaný
+   WebView s vlastným úložiskom (DOM storage); stačí záznam v registri.
+3. **Externá aplikácia** (`ModuleKind.EXTERNAL_APP` + `packageName`):
+   spustí nainštalovanú aplikáciu, inak otvorí jej stránku v obchode.
+4. **Pripravovaný** (`ModuleKind.COMING_SOON`): zástupný slot (Hudba,
+   YouTube, Podcasty), viditeľný len po zapnutí „Zobraziť pripravované“.
+
+Pravidlá súkromia: moduly medzi sebou nezdieľajú osobné údaje bez
+výslovného súhlasu používateľa; oprávnenia modulu sa deklarujú v registri
+a nikdy sa neudeľujú potichu; žiadna telemetria. Pridanie modulu = záznam
+v registri (+ prípadne obrazovka/route) a preklady názvu/popisu; hub,
+správa a poradie fungujú automaticky.

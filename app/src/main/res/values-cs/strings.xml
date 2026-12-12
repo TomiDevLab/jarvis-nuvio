@@ -3647,4 +3647,26 @@
     <string name="usenet_fallback">Automatické přepnutí na další zdroj Usenet</string>
     <string name="usenet_fallback_description">Pokud stream Usenet selže, vyzkoušejí se další zdroje Usenet až do nastaveného limitu pokusů. Torrent a ostatní streamy se nikdy nepřepínají automaticky.</string>
     <string name="web_debrid_preset_detailed">Podrobná předvolba</string>
+    <string name="nav_apps">Aplikace</string>
+    <string name="module_hub_desc">Všechny vaše aplikace na jednom místě. Další lze přidat později.</string>
+    <string name="module_manage">Spravovat</string>
+    <string name="module_done">Hotovo</string>
+    <string name="module_show_upcoming">Zobrazit připravované aplikace</string>
+    <string name="module_coming_soon">Brzy</string>
+    <string name="module_coming_soon_desc">Plánováno do budoucí aktualizace</string>
+    <string name="module_live_tv">Live TV</string>
+    <string name="module_live_tv_desc">Kanály a programový průvodce</string>
+    <string name="module_on_demand">On Demand</string>
+    <string name="module_on_demand_desc">Filmy a seriály</string>
+    <string name="module_sports">Sport</string>
+    <string name="module_sports_desc">Zápasy, výsledky a tabulky</string>
+    <string name="module_calendar">Kalendář</string>
+    <string name="module_calendar_desc">Premiéry a epizody</string>
+    <string name="module_recordings">Nahrávky</string>
+    <string name="module_recordings_desc">Nahrané pořady</string>
+    <string name="module_downloads">Stažené</string>
+    <string name="module_downloads_desc">Tituly offline</string>
+    <string name="module_music">Hudba</string>
+    <string name="module_youtube">YouTube</string>
+    <string name="module_podcasts">Podcasty</string>
 </resources>

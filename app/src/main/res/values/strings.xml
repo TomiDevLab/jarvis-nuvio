@@ -3682,4 +3682,26 @@
     <string name="main_settings_search_hint">Enter a setting name or keyword</string>
     <string name="main_settings_search_submit">Search</string>
     <string name="main_settings_search_empty">No settings found.</string>
+    <string name="nav_apps">Apps</string>
+    <string name="module_hub_desc">All your apps in one place. More can be added later.</string>
+    <string name="module_manage">Manage</string>
+    <string name="module_done">Done</string>
+    <string name="module_show_upcoming">Show upcoming apps</string>
+    <string name="module_coming_soon">Coming soon</string>
+    <string name="module_coming_soon_desc">Planned for a future update</string>
+    <string name="module_live_tv">Live TV</string>
+    <string name="module_live_tv_desc">Channels and TV guide</string>
+    <string name="module_on_demand">On Demand</string>
+    <string name="module_on_demand_desc">Movies and series</string>
+    <string name="module_sports">Sports</string>
+    <string name="module_sports_desc">Games, scores and tables</string>
+    <string name="module_calendar">Calendar</string>
+    <string name="module_calendar_desc">Premieres and episodes</string>
+    <string name="module_recordings">Recordings</string>
+    <string name="module_recordings_desc">Recorded shows</string>
+    <string name="module_downloads">Downloads</string>
+    <string name="module_downloads_desc">Offline titles</string>
+    <string name="module_music">Music</string>
+    <string name="module_youtube">YouTube</string>
+    <string name="module_podcasts">Podcasts</string>
 </resources>

@@ -3684,4 +3684,26 @@
     <string name="search_start_subtitle_live">Zadajte názov kanála, číslo alebo reláciu</string>
     <string name="search_start_subtitle_on_demand">Zadajte názov filmu alebo seriálu</string>
     <string name="stream_info_dolby_vision">Dolby Vision</string>
+    <string name="nav_apps">Aplikácie</string>
+    <string name="module_hub_desc">Všetky tvoje aplikácie na jednom mieste. Ďalšie sa dajú pridať neskôr.</string>
+    <string name="module_manage">Spravovať</string>
+    <string name="module_done">Hotovo</string>
+    <string name="module_show_upcoming">Zobraziť pripravované aplikácie</string>
+    <string name="module_coming_soon">Čoskoro</string>
+    <string name="module_coming_soon_desc">Plánované do budúcej aktualizácie</string>
+    <string name="module_live_tv">Live TV</string>
+    <string name="module_live_tv_desc">Kanály a programový sprievodca</string>
+    <string name="module_on_demand">On Demand</string>
+    <string name="module_on_demand_desc">Filmy a seriály</string>
+    <string name="module_sports">Šport</string>
+    <string name="module_sports_desc">Zápasy, výsledky a tabuľky</string>
+    <string name="module_calendar">Kalendár</string>
+    <string name="module_calendar_desc">Premiéry a epizódy</string>
+    <string name="module_recordings">Nahrávky</string>
+    <string name="module_recordings_desc">Nahrané relácie</string>
+    <string name="module_downloads">Stiahnuté</string>
+    <string name="module_downloads_desc">Tituly offline</string>
+    <string name="module_music">Hudba</string>
+    <string name="module_youtube">YouTube</string>
+    <string name="module_podcasts">Podcasty</string>
 </resources>

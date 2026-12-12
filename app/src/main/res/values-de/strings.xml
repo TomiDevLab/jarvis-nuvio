@@ -3652,4 +3652,26 @@
     <string name="stream_resume_from_time">Fortsetzen ab %1$s</string>
     <string name="usenet_fallback">Automatischer Usenet-Fallback</string>
     <string name="usenet_fallback_description">Wenn ein Usenet-Stream fehlschlägt, weitere Usenet-Quellen bis zum eingestellten Versuchslimit ausprobieren. Torrent- und andere Streams wechseln nie automatisch.</string>
+    <string name="nav_apps">Apps</string>
+    <string name="module_hub_desc">Alle deine Apps an einem Ort. Weitere können später hinzugefügt werden.</string>
+    <string name="module_manage">Verwalten</string>
+    <string name="module_done">Fertig</string>
+    <string name="module_show_upcoming">Kommende Apps anzeigen</string>
+    <string name="module_coming_soon">Demnächst</string>
+    <string name="module_coming_soon_desc">Für ein künftiges Update geplant</string>
+    <string name="module_live_tv">Live TV</string>
+    <string name="module_live_tv_desc">Sender und Programmführer</string>
+    <string name="module_on_demand">On Demand</string>
+    <string name="module_on_demand_desc">Filme und Serien</string>
+    <string name="module_sports">Sport</string>
+    <string name="module_sports_desc">Spiele, Ergebnisse und Tabellen</string>
+    <string name="module_calendar">Kalender</string>
+    <string name="module_calendar_desc">Premieren und Folgen</string>
+    <string name="module_recordings">Aufnahmen</string>
+    <string name="module_recordings_desc">Aufgenommene Sendungen</string>
+    <string name="module_downloads">Downloads</string>
+    <string name="module_downloads_desc">Offline-Titel</string>
+    <string name="module_music">Musik</string>
+    <string name="module_youtube">YouTube</string>
+    <string name="module_podcasts">Podcasts</string>
 </resources>

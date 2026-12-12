@@ -158,6 +158,8 @@ sealed class Screen(val route: String) {
     /** Live TV fork: the same Downloads page, opened from the side menu (a menu page). */
     data object DownloadsPage : Screen("downloads")
     data object Settings : Screen("settings")
+    /** Nuvio Jarvis: modular apps hub ("Aplikácie"). */
+    data object Apps : Screen("apps")
     data object LiveTv : Screen("live_tv")
     data object LiveTvPlayer : Screen("live_tv_player")
     data object LiveTvMultiview : Screen("live_tv_multiview")

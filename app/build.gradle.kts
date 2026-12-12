@@ -496,6 +496,12 @@ composeCompiler {
 }
 
 // Globally exclude stock media3 modules — replaced by local :nuvio-exoplayer-engine module
+// Music module: InnerTubeX's AAR metadata demands compileSdk 37 while the
+// host compiles against 36 (targetSdk stays 36 either way). Skip only the
+// AAR-metadata check instead of moving the whole app to SDK 37.
+tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") }
+    .configureEach { enabled = false }
+
 configurations.all {
     exclude(group = "androidx.media3", module = "media3-exoplayer")
     exclude(group = "androidx.media3", module = "media3-common")

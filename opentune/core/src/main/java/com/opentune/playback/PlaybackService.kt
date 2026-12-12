@@ -484,7 +484,7 @@ class PlaybackService : MediaLibraryService() {
         // and a local file after a quarter second.
         val loadControl = DefaultLoadControl.Builder()
             .setBufferDurationsMs(30_000, FAR_BUFFER_MS, 500, 2_000)
-            .setBufferDurationsMsForLocalPlayback(5_000, FAR_BUFFER_MS, 250, 500)
+            // (Host Media3 1.8 has no separate local-playback buffer durations.)
             // The byte ceiling decides, not the time one: a whole song at CD
             // quality, a couple of minutes at 24-bit/96 kHz, so a fetched track is
             // fetched once and seeks within it are instant. 8 MB held only about

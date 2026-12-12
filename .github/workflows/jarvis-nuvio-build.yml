@@ -34,6 +34,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: App name check (no old names)
+        run: |
+          if grep -rnE '<string name="app_name">(Nuvio \+ IPTV|Jarvis Nuvio)</string>' app/src/full app/src/main app/src/playstore; then
+            echo "::error::Old app_name found (must be 'Nuvio Jarvis')"
+            exit 1
+          fi
+          echo "app_name OK"
+
       - name: Version
         id: version
         run: |

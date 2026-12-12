@@ -455,14 +455,9 @@ class PlaybackService : MediaLibraryService() {
                 DefaultAudioSink.Builder(context)
                     .setEnableFloatOutput(true)
                     .setAudioProcessorChain(DefaultAudioSink.DefaultAudioProcessorChain())
-                    .apply {
-                        // Only the main player takes the DAC exclusively: the bridge opening its
-                        // own output would switch the DAC under the song that's playing.
-                        // OpenTune's own bit-perfect outputs first (USB driver, exclusive built-in DAC),
-                        // then Android 14's USB path, then Android's usual output.
-                        if (exclusive) setAudioOutputProvider(com.opentune.playback.nativeout.NativeOutputProvider(ExclusiveUsbOutputProvider(
-                            androidx.media3.exoplayer.audio.AudioTrackAudioOutputProvider.Builder(context).build())))
-                    }
+                    // Nuvio Jarvis: host Media3 1.8 has no setAudioOutputProvider,
+                    // so exclusive bit-perfect outputs are disabled and Android's
+                    // usual output is used (see NativeOutputStub.kt).
                     .build(),
                 effects,
                 // Float where asked for, and for an exclusive USB DAC whenever the song has more

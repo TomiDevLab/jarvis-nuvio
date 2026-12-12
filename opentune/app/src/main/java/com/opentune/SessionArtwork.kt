@@ -36,7 +36,7 @@ class SessionArtwork(
     private val images: () -> ImageLoader = { SingletonImageLoader.get(context) },
 ) : BitmapLoader {
     /** Covers in the media item itself, and files on the phone (a downloaded song's cover). */
-    private val plain = DataSourceBitmapLoader.Builder(context).build()
+    private val plain = DataSourceBitmapLoader(context) // Media3 1.8: no Builder
 
     override fun supportsMimeType(mimeType: String): Boolean = plain.supportsMimeType(mimeType)
 

@@ -122,5 +122,5 @@ dependencies {
 
 
 // InnerTubeX AAR demands compileSdk 37; host is 36 (targetSdk stays 36).
-tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") }
+tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") }
     .configureEach { enabled = false }

@@ -18,8 +18,8 @@ android {
 
     defaultConfig {
         minSdk = 24
-        versionCode = 48
-        versionName = "1.2.0"
+        val versionCode = 48
+        val versionName = "1.2.0"
         // This version's store changelog, shown as What's new when a release
         // goes out before the app's own notes for it are written.
         val changelog = file("../fastlane/metadata/android/en-US/changelogs/$versionCode.txt")
@@ -40,12 +40,6 @@ android {
     // tests and local runs, with Telegram unavailable; an APK that ships can't (see below).
     sourceSets["main"].java.srcDir(file("../third_party/tdlib/java"))
     sourceSets["main"].jniLibs.srcDir(file("../third_party/tdlib/out/jniLibs"))
-    // No encrypted dependency report in the APK: only Google can read it, and
-    // F-Droid-style repositories (IzzyOnDroid) flag it.
-    dependenciesInfo {
-        includeInApk = false
-        includeInBundle = false
-    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

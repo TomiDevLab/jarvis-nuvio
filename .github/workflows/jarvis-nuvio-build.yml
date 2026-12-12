@@ -91,7 +91,17 @@ jobs:
             BACKEND_KEY=$(printf '%s' "$DISCOVERY" | jq -r '.publishable_key // empty')
           fi
           if [ -n "$BACKEND_URL" ] && [ -n "$BACKEND_KEY" ]; then
+            # Discovery may return a bare host (api.nuvio.tv) without a scheme;
+            # a schemeless Supabase URL makes login fail as "no internet".
             BACKEND="${BACKEND_URL%/}"
+            case "$BACKEND" in
+              http://*|https://*) ;;
+              *) BACKEND="https://$BACKEND" ;;
+            esac
+            if ! printf '%s' "$BACKEND" | grep -qE '^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[^[:space:]]*)?$'; then
+              echo "::error::NUVIO_SUPABASE_URL is not a valid https URL: $BACKEND"
+              exit 1
+            fi
             add NUVIO_SUPABASE_URL "$BACKEND"
             add NUVIO_SUPABASE_ANON_KEY "$BACKEND_KEY"
             case "$BACKEND" in

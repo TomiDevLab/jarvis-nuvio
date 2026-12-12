@@ -115,12 +115,14 @@ internal object ServerDiscoveryPolicy {
 
     fun matchesBackend(candidateUrl: String, backendUrl: String): Boolean {
         val candidate = candidateUrl.toHttpUrlOrNull() ?: return false
-        val backend = backendUrl.trim().toHttpUrlOrNull() ?: return false
+        val backend = (if (backendUrl.trim().contains("://")) backendUrl.trim() else "https://${backendUrl.trim()}").toHttpUrlOrNull() ?: return false
         return candidate.host.equals(backend.host, ignoreCase = true) && candidate.port == backend.port
     }
 
     private fun normalizeBackendUrl(value: String): String {
-        val parsed = value.trim().toHttpUrlOrNull()
+        val trimmed = value.trim()
+        val withScheme = if (trimmed.contains("://")) trimmed else "https://$trimmed"
+        val parsed = withScheme.toHttpUrlOrNull()
             ?: throw ServerDiscoveryException(ServerDiscoveryFailure.MISSING_CONFIGURATION)
         if (parsed.scheme != "http" && parsed.scheme != "https") {
             throw ServerDiscoveryException(ServerDiscoveryFailure.MISSING_CONFIGURATION)

@@ -16,7 +16,7 @@ class ServerConfigurationStore @Inject constructor(
         if (!BuildConfig.FEATURE_CUSTOM_SERVER_CONNECTIONS_ENABLED) return officialConfiguration()
         val preferences = context.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
         if (!preferences.getBoolean(KEY_CUSTOM_ENABLED, false)) return officialConfiguration()
-        val backendUrl = preferences.getString(KEY_BACKEND_URL, null)?.trim().orEmpty()
+        val backendUrl = normalizeUrl(preferences.getString(KEY_BACKEND_URL, null).orEmpty())
         val publishableKey = preferences.getString(KEY_PUBLISHABLE_KEY, null)?.trim().orEmpty()
         val emailPasswordAuth = preferences.getBoolean(KEY_EMAIL_PASSWORD_AUTH, false)
         val tvLogin = preferences.getBoolean(KEY_TV_LOGIN, false)
@@ -60,7 +60,7 @@ class ServerConfigurationStore @Inject constructor(
             .commit()
 
     private fun officialConfiguration() = ServerConfiguration(
-        backendUrl = BuildConfig.SUPABASE_URL.trimEnd('/'),
+        backendUrl = normalizeUrl(BuildConfig.SUPABASE_URL),
         publishableKey = BuildConfig.SUPABASE_ANON_KEY,
         capabilities = ServerCapabilities(
             emailPasswordAuth = false,
@@ -68,16 +68,24 @@ class ServerConfigurationStore @Inject constructor(
             watchParty = true
         ),
         isCustom = false,
-        fallbackBackendUrl = BuildConfig.SUPABASE_FALLBACK_URL.trim().trimEnd('/').takeIf { it.isNotBlank() },
-        tvLoginWebBaseUrl = BuildConfig.TV_LOGIN_WEB_BASE_URL,
-        deviceLoginWebBaseUrl = BuildConfig.DEVICE_LOGIN_WEB_BASE_URL,
+        fallbackBackendUrl = normalizeUrl(BuildConfig.SUPABASE_FALLBACK_URL).takeIf { it.isNotBlank() },
+        tvLoginWebBaseUrl = normalizeUrl(BuildConfig.TV_LOGIN_WEB_BASE_URL),
+        deviceLoginWebBaseUrl = normalizeUrl(BuildConfig.DEVICE_LOGIN_WEB_BASE_URL),
         // Live TV fork: builds made without an avatar address (ours) left every profile picture
         // blank, since the catalog only gives each picture's path. The avatars live on the same
         // server as the accounts, so use that, as custom servers already do.
-        avatarPublicBaseUrl = BuildConfig.AVATAR_PUBLIC_BASE_URL.trimEnd('/').takeIf { it.isNotBlank() }
-            ?: BuildConfig.SUPABASE_URL.trim().trimEnd('/').takeIf { it.isNotBlank() }
+        avatarPublicBaseUrl = normalizeUrl(BuildConfig.AVATAR_PUBLIC_BASE_URL).takeIf { it.isNotBlank() }
+            ?: normalizeUrl(BuildConfig.SUPABASE_URL).takeIf { it.isNotBlank() }
                 ?.let { "$it/storage/v1/object/public/avatars" }
     )
+
+    // Defensive: a backend host without a scheme (api.nuvio.tv) breaks the
+    // Supabase client and login reports "no internet connection".
+    private fun normalizeUrl(value: String): String {
+        val trimmed = value.trim().trimEnd('/')
+        if (trimmed.isBlank()) return trimmed
+        return if (trimmed.contains("://")) trimmed else "https://$trimmed"
+    }
 
     private companion object {
         const val PREFERENCES_NAME = "server_configuration"

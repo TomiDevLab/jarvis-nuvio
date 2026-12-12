@@ -151,7 +151,7 @@ jobs:
           chmod +x gradlew
           set -o pipefail
           ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m 2>&1 | tee build-arm.log || {
-            MSG=$(grep -E 'e: |FAILED|error:|What went wrong|Could not|Unresolved|error occurred' -A 3 build-arm.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
+            MSG=$(grep -E '^e: file'  build-arm.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
           mkdir -p out
@@ -176,7 +176,7 @@ jobs:
         run: |
           set -o pipefail
           ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
-            MSG=$(grep -E 'e: |FAILED|error:|What went wrong|Could not|Unresolved|error occurred' -A 3 build-x86.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
+            MSG=$(grep -E '^e: file'  build-x86.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
           for abi in x86_64 x86; do

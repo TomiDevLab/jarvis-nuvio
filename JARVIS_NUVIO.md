@@ -229,13 +229,18 @@ explicit opt-in); no voice cloning of real actors without rights/consent.
 
 ## Aplikácie (moduly) — ako pridať ďalšiu aplikáciu
 
-Nuvio Jarvis je pripravený na pridávanie ďalších aplikácií/modulov do hubu
-**Aplikácie** v menu. Register je v
+Nuvio Jarvis je pripravený na pridávanie ďalších aplikácií/modulov.
+**Nie je žiadne podmenu „Aplikácie“** — každá pridaná aplikácia sa zobrazí
+priamo v hlavnom menu pod presným názvom, ktorý používateľ povie
+(`customName`), a po kliknutí sa otvorí vnútri Nuvio Jarvis; Späť sa vráti
+na predchádzajúcu obrazovku/menu. Správa (zapnúť/vypnúť, poradie v menu,
+zobraziť pripravované) je v Nastaveniach → Obsah a objavovanie →
+Aplikácie. Register je v
 `app/src/main/java/com/nuvio/tv/modules/AppModules.kt`
-(`AppModuleRegistry.modules`), obrazovka hubu v `AppsHubScreen.kt`.
+(`AppModuleRegistry.modules`), obrazovka správy a hostiteľa modulu v `AppsHubScreen.kt`.
 Každý modul má: `id`, lokalizovaný názov a popis (string resources
 sk/cs/de/en), ikonu, druh, vstupnú cestu, predvolené zapnutie a zoznam
-oprávnení. Používateľ vie moduly v hube (Spravovať) zapnúť/vypnúť,
+oprávnení. Používateľ vie moduly v Nastaveniach zapnúť/vypnúť,
 preusporiadať a zobraziť pripravované („čoskoro“); voľby sa ukladajú len
 lokálne v zariadení.
 
@@ -244,8 +249,10 @@ Druhy modulov:
    route v `Screen.kt` + composable v `NuvioNavHost.kt`, potom jeden záznam
    v registri. Takto sú zapojené Live TV, On Demand, Šport, Kalendár,
    Nahrávky a Stiahnuté.
-2. **Web/PWA modul** (`ModuleKind.WEB` + `webUrl`): otvorí sa vstavaný
-   WebView s vlastným úložiskom (DOM storage); stačí záznam v registri.
+2. **Web/PWA modul** (`ModuleKind.WEB` + `webUrl` + `inMainMenu = true` +
+   `customName`): v menu je pod zvoleným názvom, po kliknutí sa otvorí
+   vstavaný WebView s vlastným úložiskom (DOM storage) vnútri aplikácie;
+   stačí záznam v registri, bez nového dizajnu.
 3. **Externá aplikácia** (`ModuleKind.EXTERNAL_APP` + `packageName`):
    spustí nainštalovanú aplikáciu, inak otvorí jej stránku v obchode.
 4. **Pripravovaný** (`ModuleKind.COMING_SOON`): zástupný slot (Hudba,
@@ -254,5 +261,5 @@ Druhy modulov:
 Pravidlá súkromia: moduly medzi sebou nezdieľajú osobné údaje bez
 výslovného súhlasu používateľa; oprávnenia modulu sa deklarujú v registri
 a nikdy sa neudeľujú potichu; žiadna telemetria. Pridanie modulu = záznam
-v registri (+ prípadne obrazovka/route) a preklady názvu/popisu; hub,
+v registri (+ prípadne obrazovka/route) a preklady názvu/popisu; položka v hlavnom menu,
 správa a poradie fungujú automaticky.

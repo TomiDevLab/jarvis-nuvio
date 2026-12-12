@@ -1366,7 +1366,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             add(Screen.DownloadsPage.route)
                             add(Screen.Search.route)
                             add(Screen.Library.route)
-                            add(Screen.Apps.route)
+                            com.nuvio.tv.modules.AppModuleRegistry.modules.filter { it.inMainMenu }.forEach { add(Screen.Module.createRoute(it.id)) }
                             add(Screen.Settings.route)
                             if (discoverLocation == DiscoverLocation.IN_SIDEBAR) {
                                 add(Screen.Discover.route)
@@ -1380,7 +1380,18 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                     val strNavLibrary = stringResource(R.string.nav_library)
                     val strNavCalendar = stringResource(R.string.nav_calendar)
                     val strNavSettings = stringResource(R.string.nav_settings)
-                    val strNavApps = stringResource(R.string.nav_apps)
+                    // Added apps appear DIRECTLY in the main menu under their exact name.
+                    val moduleStore = remember { com.nuvio.tv.modules.AppModuleStore(this@MainActivity) }
+                    val menuModules = moduleStore.ordered().filter {
+                        it.inMainMenu && moduleStore.isEnabled(it) &&
+                            (it.kind != com.nuvio.tv.modules.ModuleKind.COMING_SOON || moduleStore.showUpcoming())
+                    }
+                    val menuModuleLabels = buildMap {
+                        for (module in menuModules) {
+                            put(module.id, module.customName ?: stringResource(module.nameRes))
+                        }
+                    }
+                    val menuModuleSignature = menuModules.joinToString(",") { it.id }
                     val strNavDownloads = stringResource(R.string.iptv_od_downloads)
                     // Live TV fork: Home first and Settings at the bottom; the pages between in the
                     // order set in Settings → Menu & Features, with a thin line above Live TV's own pages.
@@ -1391,7 +1402,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         strNavLibrary,
                         strNavCalendar,
                         strNavSettings,
-                        strNavApps,
+                        menuModuleSignature,
                         strNavDownloads,
                         discoverLocation,
                         liveTvInSidebar,
@@ -1433,13 +1444,15 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 if (id in pages.LIVE_FAMILY) lineDone = true
                                 add(if (line) item.copy(sectionStart = true) else item)
                             }
-                            add(
-                                DrawerItem(
-                                    route = Screen.Apps.route,
-                                    label = strNavApps,
-                                    icon = Icons.Default.GridView
+                            menuModules.forEach { module ->
+                                add(
+                                    DrawerItem(
+                                        route = Screen.Module.createRoute(module.id),
+                                        label = menuModuleLabels[module.id] ?: module.id,
+                                        icon = Icons.Default.GridView
+                                    )
                                 )
-                            )
+                            }
                             add(
                                 DrawerItem(
                                     route = Screen.Settings.route,

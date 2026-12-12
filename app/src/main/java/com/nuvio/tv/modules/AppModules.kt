@@ -8,10 +8,11 @@ import com.nuvio.tv.ui.navigation.Screen
 /**
  * Nuvio Jarvis module registry.
  *
- * Every section that can appear in the "Aplikácie" hub is one [AppModule].
- * To add a future app/module, register it in [AppModuleRegistry.modules]
- * (native route, web URL, or external package) — the hub, enable/disable
- * and ordering pick it up automatically. See JARVIS_NUVIO.md.
+ * Every added app is one [AppModule] and appears DIRECTLY in the main menu
+ * under its exact custom name (no "Aplikácie" submenu). To add a future app
+ * the user provides, register it here with inMainMenu = true (native route,
+ * web URL, or external package) — menu, enable/disable and ordering pick it
+ * up automatically. See JARVIS_NUVIO.md.
  */
 enum class ModuleKind { NATIVE, WEB, EXTERNAL_APP, COMING_SOON }
 
@@ -28,6 +29,10 @@ data class AppModule(
     /** Installed app package to launch (ModuleKind.EXTERNAL_APP). */
     val packageName: String? = null,
     val enabledByDefault: Boolean = true,
+    /** Exact name the user asked for; shown verbatim in the main menu. */
+    val customName: String? = null,
+    /** Added apps appear directly in the main menu (no submenu). */
+    val inMainMenu: Boolean = false,
     /** Permissions the module may request; shown to the user, never granted silently. */
     val permissions: List<String> = emptyList()
 )
@@ -41,9 +46,9 @@ object AppModuleRegistry {
         AppModule("recordings", R.string.module_recordings, R.string.module_recordings_desc, "⏺", ModuleKind.NATIVE, route = Screen.Recordings.route),
         AppModule("downloads", R.string.module_downloads, R.string.module_downloads_desc, "⬇", ModuleKind.NATIVE, route = Screen.DownloadsPage.route),
         // Future slots: hidden unless the user enables "show upcoming".
-        AppModule("music", R.string.module_music, R.string.module_coming_soon_desc, "🎵", ModuleKind.COMING_SOON, enabledByDefault = false),
-        AppModule("youtube", R.string.module_youtube, R.string.module_coming_soon_desc, "▶", ModuleKind.COMING_SOON, enabledByDefault = false),
-        AppModule("podcasts", R.string.module_podcasts, R.string.module_coming_soon_desc, "🎙", ModuleKind.COMING_SOON, enabledByDefault = false)
+        AppModule("music", R.string.module_music, R.string.module_coming_soon_desc, "🎵", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true),
+        AppModule("youtube", R.string.module_youtube, R.string.module_coming_soon_desc, "▶", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true),
+        AppModule("podcasts", R.string.module_podcasts, R.string.module_coming_soon_desc, "🎙", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true)
     )
 
     fun byId(id: String): AppModule? = modules.firstOrNull { it.id == id }

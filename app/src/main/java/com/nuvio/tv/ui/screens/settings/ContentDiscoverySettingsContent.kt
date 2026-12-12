@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Dns
 import androidx.compose.material.icons.filled.Extension
+import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Power
 import androidx.compose.material.icons.filled.Reorder
 import androidx.compose.runtime.Composable
@@ -31,6 +32,7 @@ import com.nuvio.tv.ui.theme.NuvioTheme
 internal fun ContentDiscoverySettingsContent(
     onNavigateToAddons: () -> Unit,
     onNavigateToPlugins: () -> Unit,
+    onNavigateToApps: () -> Unit,
     onNavigateToHomeRows: () -> Unit,
     showPlugins: Boolean,
     showHomeRows: Boolean,
@@ -68,6 +70,7 @@ internal fun ContentDiscoverySettingsContent(
                 returnFocus = FOCUS_PLUGINS
                 onNavigateToPlugins()
             },
+            onNavigateToApps = onNavigateToApps,
             onNavigateToHomeRows = {
                 returnFocus = FOCUS_TOP
                 onNavigateToHomeRows()
@@ -99,6 +102,7 @@ internal fun ContentDiscoverySettingsContent(
 private fun ContentDiscoveryHub(
     onNavigateToAddons: () -> Unit,
     onNavigateToPlugins: () -> Unit,
+    onNavigateToApps: () -> Unit,
     onNavigateToHomeRows: () -> Unit,
     onNavigateToServers: () -> Unit,
     showPlugins: Boolean,
@@ -143,6 +147,12 @@ private fun ContentDiscoveryHub(
                 onClick = onNavigateToServers,
                 leadingIcon = Icons.Default.Dns,
                 modifier = Modifier.focusRequester(serversFocusRequester)
+            )
+            SettingsActionRow(
+                title = stringResource(R.string.nav_apps),
+                subtitle = stringResource(R.string.module_hub_desc),
+                onClick = onNavigateToApps,
+                leadingIcon = Icons.Default.GridView
             )
             if (showPlugins) {
                 SettingsActionRow(

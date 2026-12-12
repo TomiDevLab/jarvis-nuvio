@@ -1979,15 +1979,21 @@ private fun PlaybackNavHost(
             )
         }
 
-        rootComposable(Screen.Apps.route) {
-            com.nuvio.tv.modules.AppsHubScreen(
+        composable(Screen.Apps.route) {
+            com.nuvio.tv.modules.AppsManagementScreen()
+        }
+
+        composable(Screen.Module.route) { entry ->
+            com.nuvio.tv.modules.ModuleHostScreen(
+                moduleId = entry.arguments?.getString("moduleId").orEmpty(),
                 onNavigate = { route ->
                     navController.navigate(route) {
                         popUpTo(navController.graph.startDestinationId) { saveState = true }
                         launchSingleTop = true
                         restoreState = true
                     }
-                }
+                },
+                onBack = { navController.popBackStack() }
             )
         }
 
@@ -2004,6 +2010,7 @@ private fun PlaybackNavHost(
                 },
                 onNavigateToAddons = { navController.navigate(Screen.AddonManager.route) },
                 onNavigateToPlugins = { navController.navigate(Screen.Plugins.route) },
+                onNavigateToApps = { navController.navigate(Screen.Apps.route) },
                 onNavigateToHomeRows = { navController.navigate(Screen.CatalogOrder.route) },
                 onNavigateToAuthQrSignIn = { navController.navigate(Screen.AuthQrSignIn.route) },
                 onNavigateToManageProfiles = { navController.navigate(Screen.ManageProfiles.route) },

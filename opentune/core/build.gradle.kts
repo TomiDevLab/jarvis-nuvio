@@ -44,7 +44,13 @@ android {
     defaultConfig {
         minSdk = 24
         // OpenTune's own bit-perfect outputs (src/main/cpp): the USB driver and exclusive AAudio.
-        externalNativeBuild { cmake { cppFlags += "-std=c++17" } }
+        externalNativeBuild { cmake {
+            cppFlags += "-std=c++17"
+            // AAudio needs API 26; Nuvio's minSdk is 24. Build the native lib
+            // against 26: on API 24/25 loadLibrary fails and NativeAudio.loaded
+            // is false, so playback falls back to Android's own output.
+            arguments += "-DANDROID_PLATFORM=android-26"
+        } }
         buildConfigField("String", "VERSION_NAME", "\"$appVersionName\"")
         buildConfigField("int", "VERSION_CODE", appVersionCode)
         buildConfigField("String", "LASTFM_API_KEY", lastFmCredential("LASTFM_API_KEY"))

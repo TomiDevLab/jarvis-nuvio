@@ -9,4 +9,6 @@ plugins {
     alias(libs.plugins.kotlin.serialization) apply false
     alias(libs.plugins.androidx.baselineprofile) apply false
     alias(libs.plugins.sentry.android.gradle) apply false
+    id("com.android.library") version "8.13.2" apply false
+    id("org.jetbrains.kotlin.multiplatform") version "2.3.0" apply false
 }

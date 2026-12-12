@@ -119,6 +119,14 @@ fun ModuleHostScreen(moduleId: String, onNavigate: (String) -> Unit, onBack: () 
         ModuleKind.NATIVE -> LaunchedEffect(module.id) {
             module.route?.let(onNavigate) ?: onBack()
         }
+        ModuleKind.NATIVE_ACTIVITY -> LaunchedEffect(module.id) {
+            module.activityClass?.let { cls ->
+                runCatching {
+                    context.startActivity(Intent().setClassName(context, cls))
+                }
+            }
+            onBack()
+        }
         ModuleKind.WEB -> Column(Modifier.fillMaxSize().background(Bg)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("‹", color = Cyan, fontSize = 26.sp,

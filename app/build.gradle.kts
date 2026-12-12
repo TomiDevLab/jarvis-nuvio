@@ -571,6 +571,8 @@ val downloadAudioSyncRuntime by tasks.registering {
 
 dependencies {
     implementation(project(":vpn-android"))
+    // Music module: complete OpenTune app as a library (opentune/ subtree).
+    implementation(project(":opentune-app"))
     implementation(project(":vpn-core"))
     implementation(files(sherpaOnnxAar).builtBy(downloadAudioSyncRuntime))
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")

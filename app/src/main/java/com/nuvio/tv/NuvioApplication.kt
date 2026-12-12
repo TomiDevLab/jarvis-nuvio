@@ -108,6 +108,7 @@ class NuvioApplication : Application(), SingletonImageLoader.Factory {
             val manager = getSystemService(ActivityManager::class.java)
             manager?.runningAppProcesses?.firstOrNull { it.pid == android.os.Process.myPid() }?.processName
         }
+        runCatching { com.opentune.OpenTuneApp.init(this) }
         if (process == "$packageName:wireguard_sdk") {
             // Only the WireGuard service belongs in this process.
             super.onCreate()

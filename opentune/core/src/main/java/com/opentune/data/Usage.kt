@@ -43,7 +43,7 @@ object Usage {
             if (prefs?.getLong("last-report", 0L) == 0L) UsageUploadWorker.scheduleFirst(context)
         }
     }
-    private val enabled get() = !BuildConfig.DEBUG && AppSettings.ui.value.countUsage && prefs != null
+    private val enabled get() = false // Nuvio Jarvis: usage telemetry disabled
 
     fun active(now: Long = System.currentTimeMillis()) = record(false, now)
     fun played(now: Long = System.currentTimeMillis()) = record(true, now)

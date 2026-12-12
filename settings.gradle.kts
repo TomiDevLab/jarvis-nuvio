@@ -29,3 +29,11 @@ include(":baselineprofile")
 include(":ffmpeg-decoder-downmix")
 include(":vpn-core")
 include(":vpn-android")
+// OpenTune (Music module, subtree in opentune/): its app module builds as a
+// library inside Nuvio Jarvis; :core/:shared keep their upstream names.
+include(":opentune-app")
+project(":opentune-app").projectDir = file("opentune/app")
+include(":core")
+project(":core").projectDir = file("opentune/core")
+include(":shared")
+project(":shared").projectDir = file("opentune/shared")

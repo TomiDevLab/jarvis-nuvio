@@ -60,15 +60,8 @@
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
 
     <application
-        android:name=".OpenTuneApp"
-        android:allowBackup="true"
-        android:fullBackupContent="@xml/backup_rules"
-        android:dataExtractionRules="@xml/data_extraction_rules"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher_round"
-        android:label="@string/app_name"
-        android:theme="@style/Theme.OpenTune"
-        android:supportsRtl="true"
+        tools:node="merge"
+                                                                android:supportsRtl="true"
         android:localeConfig="@xml/locales_config"
         android:networkSecurityConfig="@xml/network_security_config">
 
@@ -85,8 +78,7 @@
             android:exported="true"
             android:launchMode="singleTop"
             android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
-            android:theme="@style/Theme.OpenTune"
-            android:supportsPictureInPicture="true"
+                        android:supportsPictureInPicture="true"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout">
             <!-- Turning, folding, unfolding and resizing the window are handled by the
                  Compose UI, which picks its layout from the window's size, so pages,
@@ -179,122 +171,10 @@
         </activity>
 
         <!-- MainActivity stays enabled for links, notifications and TV; only launcher aliases change. -->
-        <activity-alias android:name=".icon.Classic" android:targetActivity=".MainActivity"
-            android:enabled="true" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Midnight" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_midnight" android:roundIcon="@mipmap/ic_launcher_midnight" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Pearl" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_pearl" android:roundIcon="@mipmap/ic_launcher_pearl" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Rose" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Ocean" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_ocean" android:roundIcon="@mipmap/ic_launcher_ocean" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Aurora" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_aurora" android:roundIcon="@mipmap/ic_launcher_aurora" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Gold" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_gold" android:roundIcon="@mipmap/ic_launcher_gold" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Neon" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher_neon" android:roundIcon="@mipmap/ic_launcher_neon" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
         <!-- The character icons (Kitty, Sleepy, Chef, Bunny, Skull, Ember) are no longer offered.
              Their aliases stay, with Classic's icon, so a phone that had one picked keeps a
              launcher icon after the update; the app moves it to Classic when it next starts
              (retireAppIcons in AppIconDialog.kt). -->
-        <activity-alias android:name=".icon.Kitty" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Sleepy" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Chef" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Bunny" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Skull" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-        <activity-alias android:name=".icon.Ember" android:targetActivity=".MainActivity"
-            android:enabled="false" android:exported="true"
-            android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
 
 
         <service
@@ -338,8 +218,7 @@
         <activity
             android:name=".ui.spotify.ExportifyActivity"
             android:exported="false"
-            android:theme="@style/Theme.OpenTune"
-            android:windowSoftInputMode="adjustResize" />
+                        android:windowSoftInputMode="adjustResize" />
 
         <!-- Account browsers fill their own window, outside the player and app chrome.
              Turning the phone mid sign-in keeps the page: made again, the sign-in cleared
@@ -347,16 +226,14 @@
         <activity
             android:name=".ui.account.SignInActivity"
             android:exported="false"
-            android:theme="@style/Theme.OpenTune"
-            android:windowSoftInputMode="adjustResize"
+                        android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout" />
 
         <!-- Spotify's sign-in in its own screen, for Canvas. -->
         <activity
             android:name=".ui.spotify.SpotifyConnectActivity"
             android:exported="false"
-            android:theme="@style/Theme.OpenTune"
-            android:windowSoftInputMode="adjustResize" />
+                        android:windowSoftInputMode="adjustResize" />
 
         <!-- The home-screen widget. -->
 

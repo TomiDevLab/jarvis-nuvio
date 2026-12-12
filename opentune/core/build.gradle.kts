@@ -12,7 +12,7 @@ plugins {
  * The app's version is set in app/build.gradle.kts, where releases change it;
  * it's read from there so this module reports the same one.
  */
-val appBuild = rootProject.file("app/build.gradle.kts").readText()
+val appBuild = file("../app/build.gradle.kts").readText()
 val appVersionName = Regex("""versionName = "([^"]+)"""").find(appBuild)!!.groupValues[1]
 val appVersionCode = Regex("""versionCode = (\d+)""").find(appBuild)!!.groupValues[1]
 
@@ -39,10 +39,10 @@ android {
             version = "3.22.1"
         }
     }
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
-        minSdk = 26
+        minSdk = 24
         // OpenTune's own bit-perfect outputs (src/main/cpp): the USB driver and exclusive AAudio.
         externalNativeBuild { cmake { cppFlags += "-std=c++17" } }
         buildConfigField("String", "VERSION_NAME", "\"$appVersionName\"")

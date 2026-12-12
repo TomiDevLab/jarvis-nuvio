@@ -3706,4 +3706,5 @@
     <string name="module_music">Hudba</string>
     <string name="module_youtube">YouTube</string>
     <string name="module_podcasts">Podcasty</string>
+    <string name="module_music_desc">Hudba (OpenTune): YouTube Music, rádio, podcasty, texty piesní</string>
 </resources>

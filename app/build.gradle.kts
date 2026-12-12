@@ -575,7 +575,11 @@ val downloadAudioSyncRuntime by tasks.registering {
 dependencies {
     implementation(project(":vpn-android"))
     // Music module: complete OpenTune app as a library (opentune/ subtree).
-    implementation(project(":opentune-app"))
+    implementation(project(":opentune-app")) {
+        // InnerTubeX brings stock quickjs-kt; the host ships its own fork
+        // (libs/quickjs-kt-android-1.0.5-nuvio.aar) with the same classes/.so.
+        exclude(group = "io.github.dokar3")
+    }
     implementation(project(":vpn-core"))
     implementation(files(sherpaOnnxAar).builtBy(downloadAudioSyncRuntime))
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")

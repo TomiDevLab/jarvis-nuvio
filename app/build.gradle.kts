@@ -622,7 +622,7 @@ dependencies {
 
     // Hilt
     implementation(libs.hilt.android)
-    ksp(libs.hilt.compiler)
+    ksp("com.google.dagger:hilt-android-compiler:2.61") // newer shaded kotlin-metadata (Kotlin 2.4 deps); plugin stays 2.58 for AGP 8
     implementation(libs.hilt.navigation.compose)
 
     // Networking

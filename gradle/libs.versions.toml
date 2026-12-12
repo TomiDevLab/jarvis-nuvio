@@ -12,7 +12,7 @@ lifecycleRuntimeKtx = "2.8.7"
 activityCompose = "1.11.0"
 
 # New dependencies
-hilt = "2.60.1" # shaded kotlin-metadata must support Kotlin 2.4 (OpenTune deps)
+hilt = "2.59.2" # shaded kotlin-metadata must support Kotlin 2.4 (OpenTune deps)
 hiltNavigationCompose = "1.2.0"
 retrofit = "2.9.0"
 okhttp = "4.12.0"

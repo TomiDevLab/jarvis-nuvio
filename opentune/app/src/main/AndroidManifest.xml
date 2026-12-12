@@ -59,11 +59,11 @@
     <!-- OpenTune's own USB DAC driver (Bit-perfect output, direct driver). -->
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
 
+    <!-- Nuvio Jarvis: host application attributes (localeConfig,
+         networkSecurityConfig, supportsRtl) win; declaring OpenTune's here
+         conflicts in the manifest merger. -->
     <application
-        tools:node="merge"
-                                                                android:supportsRtl="true"
-        android:localeConfig="@xml/locales_config"
-        android:networkSecurityConfig="@xml/network_security_config">
+        tools:node="merge">
 
         <activity android:name=".AddonApprovalActivity" android:exported="true">
             <intent-filter>
@@ -200,7 +200,7 @@
 
         <!-- The picture sent along when a song is shared. -->
         <provider
-            android:name="androidx.core.content.FileProvider"
+            android:name="com.opentune.ShareFileProvider"
             android:authorities="${applicationId}.share"
             android:exported="false"
             android:grantUriPermissions="true">

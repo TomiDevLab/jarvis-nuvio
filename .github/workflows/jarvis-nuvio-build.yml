@@ -187,6 +187,16 @@ jobs:
           ls -lh out
           (cd out && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt)
 
+      - name: Publish failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grep -E '^e: |^w: |FAILED|error:|What went wrong|Compilation error' -A 2 build-arm.log 2>/dev/null | grep -v 'foundation API is experimental' | head -200 > ci-failure.txt || true
+          tail -60 build-arm.log >> ci-failure.txt 2>/dev/null || true
+          gh release view ci-log >/dev/null 2>&1 || gh release create ci-log --prerelease --title "CI log" --notes "build log"
+          gh release upload ci-log ci-failure.txt --clobber
+
       - name: Package OpenVPN 2 corresponding source
         run: |
           python3 vpn-android/ci/package-openvpn2-sources.py --output out/openvpn2-corresponding-source.tar.gz

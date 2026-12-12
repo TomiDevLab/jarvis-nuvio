@@ -129,8 +129,8 @@ internal class MeasuringAudioRenderer(
         return super.onInputFormatChanged(formatHolder)
     }
 
-    override fun onPositionReset(positionUs: Long, joining: Boolean, sampleStreamWasReset: Boolean) {
-        super.onPositionReset(positionUs, joining, sampleStreamWasReset)
+    override fun onPositionReset(positionUs: Long, joining: Boolean) {
+        super.onPositionReset(positionUs, joining)
         settler.seeked()
     }
 }

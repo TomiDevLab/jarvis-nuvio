@@ -75,15 +75,15 @@ class PrecisionAudioSink(
 
     override fun supportsFormat(format: Format): Boolean = getFormatSupport(format) != AudioSink.SINK_FORMAT_UNSUPPORTED
 
-    override fun configure(audioSinkConfig: AudioSink.AudioSinkConfig) {
-        val format = audioSinkConfig.format
+    // Host Media3 1.8 form of configure (no AudioSinkConfig until 1.9).
+    override fun configure(format: Format, specifiedBufferSize: Int, outputChannels: IntArray?) {
         // A buffer still being written is never left behind here: handleBuffer doesn't let the
         // decoder's buffer go (so no new format can come) until all of it is written.
         pending = null
         forwarded = null
         precise = readable(format)
         if (!precise) {
-            super.configure(audioSinkConfig)
+            super.configure(format, specifiedBufferSize, outputChannels)
             return
         }
         inputEncoding = format.pcmEncoding
@@ -100,18 +100,7 @@ class PrecisionAudioSink(
         dither = Dither16(channels)
         dsp.configure(AudioProcessor.AudioFormat(sampleRate, channels, C.ENCODING_PCM_FLOAT))
         dsp.flush()
-        super.configure(withFormat(audioSinkConfig, format.buildUpon().setPcmEncoding(outputEncoding).build()))
-    }
-
-    /** [config] as it was, for [format]. */
-    private fun withFormat(config: AudioSink.AudioSinkConfig, format: Format): AudioSink.AudioSinkConfig {
-        val b = AudioSink.AudioSinkConfig.Builder(format).setPreferredBufferSizeOverride(config.preferredBufferSizeOverride)
-        @Suppress("SENSELESS_COMPARISON")
-        if (config.outputChannelMapping != null) b.setOutputChannelMapping(config.outputChannelMapping)
-        @Suppress("SENSELESS_COMPARISON")
-        if (config.timeline != null) b.setTimeline(config.timeline)
-        config.mediaPeriodId?.let(b::setMediaPeriodId)
-        return b.build()
+        super.configure(format.buildUpon().setPcmEncoding(outputEncoding).build(), specifiedBufferSize, outputChannels)
     }
 
     /**

@@ -483,7 +483,7 @@ class PlaybackService : MediaLibraryService() {
         // which is video-sized caution. A stream starts after half a second buffered
         // and a local file after a quarter second.
         val loadControl = DefaultLoadControl.Builder()
-            .setBufferDurationsMsForStreaming(30_000, FAR_BUFFER_MS, 500, 2_000)
+            .setBufferDurationsMs(30_000, FAR_BUFFER_MS, 500, 2_000)
             .setBufferDurationsMsForLocalPlayback(5_000, FAR_BUFFER_MS, 250, 500)
             // The byte ceiling decides, not the time one: a whole song at CD
             // quality, a couple of minutes at 24-bit/96 kHz, so a fetched track is
@@ -531,7 +531,7 @@ class PlaybackService : MediaLibraryService() {
                 .setMediaSourceFactory(qualitySources)
                 .setLoadControl(
                     DefaultLoadControl.Builder()
-                        .setBufferDurationsMsForStreaming((AUDITION_AHEAD_MS + 10_000).toInt(), (AUDITION_AHEAD_MS + 20_000).toInt(), 500, 1_000)
+                        .setBufferDurationsMs((AUDITION_AHEAD_MS + 10_000).toInt(), (AUDITION_AHEAD_MS + 20_000).toInt(), 500, 1_000)
                         .setPrioritizeTimeOverSizeThresholds(true)
                         .build(),
                 )
@@ -1425,7 +1425,6 @@ class PlaybackService : MediaLibraryService() {
         override fun onPlaybackResumption(
             mediaSession: MediaSession,
             controller: MediaSession.ControllerInfo,
-            isForPlayback: Boolean,
         ): ListenableFuture<MediaSession.MediaItemsWithStartPosition> {
             val saved = QueueStore.load()
                 ?: return Futures.immediateFailedFuture(UnsupportedOperationException("Nothing to resume"))

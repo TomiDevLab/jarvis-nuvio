@@ -80,9 +80,7 @@ android {
     sourceSets["main"].java.exclude("androidx/media3/**")
     sourceSets["main"].jniLibs.setSrcDirs(emptyList<String>()) // only libffmpegJNI.so lived here
     // Host Media3 1.8 has no AudioOutput API: exclusive bit-perfect outputs
-    // are excluded, NativeOutputStub.kt stands in (see that file).
-    sourceSets["main"].java.exclude("com/opentune/playback/nativeout/NativeOutputs.kt")
-    sourceSets["main"].java.exclude("com/opentune/playback/ExclusiveUsbOutput.kt")
+    // are renamed to .kt.txt (not compiled), NativeOutputStub.kt stands in.
 }
 
 kotlin {

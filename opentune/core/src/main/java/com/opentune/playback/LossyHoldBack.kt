@@ -72,21 +72,21 @@ internal class LossyHoldBack(
     override fun onStopped() = base.onStopped()
     override fun onReleased(playerId: PlayerId) = base.onReleased(playerId)
     override fun onReleased() = base.onReleased()
-    override fun getAllocator(playerId: PlayerId): Allocator = base.getAllocator(playerId)
+    override fun getAllocator(): Allocator = base.allocator
     override fun getBackBufferDurationUs(playerId: PlayerId): Long = base.getBackBufferDurationUs(playerId)
     override fun getBackBufferDurationUs(): Long = base.backBufferDurationUs
     override fun retainBackBufferFromKeyframe(playerId: PlayerId): Boolean = base.retainBackBufferFromKeyframe(playerId)
     override fun retainBackBufferFromKeyframe(): Boolean = base.retainBackBufferFromKeyframe()
     override fun shouldContinueLoading(playbackPositionUs: Long, bufferedDurationUs: Long, playbackSpeed: Float): Boolean =
         base.shouldContinueLoading(playbackPositionUs, bufferedDurationUs, playbackSpeed)
-    override fun shouldContinuePreloading(playerId: PlayerId, timeline: Timeline, mediaPeriodId: MediaSource.MediaPeriodId, bufferedDurationUs: Long): Boolean {
+    override fun shouldContinuePreloading(timeline: Timeline, mediaPeriodId: MediaSource.MediaPeriodId, bufferedDurationUs: Long): Boolean {
         // A preload is always of a song ahead; its buffer is its own.
         val item = item(timeline, mediaPeriodId)
         val isFlac = item?.let(flac) == true
         val enough = (bufferedDurationUs >= flacStartUs && !whole() && isFlac) ||
                 (item != null && streamed(item) && !(isFlac && whole()) && bufferedDurationUs >= SAVING_NEXT_US && saving())
         if (enough) { onHold(); return false }
-        return base.shouldContinuePreloading(playerId, timeline, mediaPeriodId, bufferedDurationUs)
+        return base.shouldContinuePreloading(timeline, mediaPeriodId, bufferedDurationUs)
     }
     override fun shouldStartPlayback(parameters: LoadControl.Parameters): Boolean = base.shouldStartPlayback(parameters)
     override fun shouldStartPlayback(timeline: Timeline, mediaPeriodId: MediaSource.MediaPeriodId, bufferedDurationUs: Long,

@@ -503,6 +503,9 @@ configurations.all {
     exclude(group = "androidx.media3", module = "media3-datasource-okhttp")
     exclude(group = "androidx.media3", module = "media3-exoplayer-hls")
     exclude(group = "androidx.media3", module = "media3-extractor")
+    // Music module ships NewPipeExtractor 0.26.3 (stripped jar in :core);
+    // the host's transitive 0.25.2 would duplicate every class.
+    exclude(group = "com.github.teamnewpipe", module = "NewPipeExtractor")
 }
 
 // Host tests need Robolectric's OpenJDK Conscrypt provider. The full app's Android

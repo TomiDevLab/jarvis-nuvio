@@ -210,7 +210,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          { echo "commit ${{ github.sha }}"; grep -nE '^e: |error:|FAILED|What went wrong|Unresolved reference|Execution failed|Could not|Manifest merger failed|Duplicate class|requires compileSdk|uses-sdk:minSdk' build-arm.log build-x86.log 2>/dev/null | head -120; echo ---TAIL---; tail -80 build-arm.log; } > ci-failure.txt || true
+          { echo "commit ${{ github.sha }}"; grep -nE '^e: |error:|FAILED|Unresolved reference|Manifest merger failed|Duplicate|More than one file|requires compileSdk|uses-sdk:minSdk' build-arm.log build-x86.log 2>/dev/null | head -80; echo ---WHAT-WENT-WRONG---; grep -A 18 'What went wrong' build-arm.log build-x86.log 2>/dev/null | head -60; echo ---TAIL---; tail -40 build-arm.log; } > ci-failure.txt || true
           gh release view ci-log >/dev/null 2>&1 || gh release create ci-log --prerelease --title "CI log" --notes "build log"
           gh release upload ci-log ci-failure.txt --clobber
 

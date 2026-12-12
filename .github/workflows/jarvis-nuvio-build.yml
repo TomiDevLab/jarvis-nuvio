@@ -225,10 +225,10 @@ jobs:
         run: |
           cp out/*-universal.apk out/JarvisNuvio-universal.apk
           TAG="jarvis-nuvio-${{ steps.version.outputs.base }}-${{ steps.version.outputs.short }}"
-          NOTES="Jarvis Nuvio test build (Slovenčina/Čeština/Deutsch/English). Stabilný odkaz pre Downloader: https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk. Android telefón: stiahni JarvisNuvio-*-arm64-v8a.apk (ak nejde, universal), otvor súbor a povoľ inštaláciu z tohto zdroja. Inštaluje sa popri oficiálnom Nuvio (com.nuvio.livetv)."
+          NOTES="Nuvio Jarvis test build (Slovenčina/Čeština/Deutsch/English). Stabilný odkaz pre Downloader: https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk. Android telefón: stiahni JarvisNuvio-*-arm64-v8a.apk (ak nejde, universal), otvor súbor a povoľ inštaláciu z tohto zdroja. Inštaluje sa popri oficiálnom Nuvio (com.nuvio.livetv)."
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" out/*.apk out/SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" out/*.apk out/SHA256SUMS.txt --title "Jarvis Nuvio ${{ steps.version.outputs.base }} (${{ steps.version.outputs.short }})" --notes "$NOTES"
+            gh release create "$TAG" out/*.apk out/SHA256SUMS.txt --title "Nuvio Jarvis ${{ steps.version.outputs.base }} (${{ steps.version.outputs.short }})" --notes "$NOTES"
           fi
           echo "::notice title=Prerelease::https://github.com/${{ github.repository }}/releases/tag/$TAG"

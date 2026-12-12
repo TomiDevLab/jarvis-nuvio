@@ -151,9 +151,8 @@ jobs:
           chmod +x gradlew
           set -o pipefail
           ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m 2>&1 | tee build-arm.log || {
-            tail -40 build-arm.log | grep -vE 'foundation API|warning:' | tail -12 | while IFS= read -r line; do
-              echo "::error::${line//%/%25}"
-            done
+            MSG=$(grep -E '^e: ' build-arm.log | grep -v 'foundation API is experimental' | head -8 | tr '
+' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
           mkdir -p out
@@ -178,9 +177,8 @@ jobs:
         run: |
           set -o pipefail
           ./gradlew :app:assembleFullRelease --stacktrace --no-daemon -Dorg.gradle.jvmargs=-Xmx4096m -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
-            tail -40 build-x86.log | grep -vE 'foundation API|warning:' | tail -12 | while IFS= read -r line; do
-              echo "::error::${line//%/%25}"
-            done
+            MSG=$(grep -E '^e: ' build-x86.log | grep -v 'foundation API is experimental' | head -8 | tr '
+' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
           for abi in x86_64 x86; do

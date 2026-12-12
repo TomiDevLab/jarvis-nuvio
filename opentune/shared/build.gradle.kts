@@ -28,3 +28,7 @@ kotlin {
         }
     }
 }
+
+// Lint vital needs the local lint AAR bundle, which we skip above
+// (AAR metadata check disabled for InnerTubeX compileSdk 37 demand).
+tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }

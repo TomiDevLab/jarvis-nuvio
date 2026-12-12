@@ -170,3 +170,7 @@ dependencies {
 // InnerTubeX AAR demands compileSdk 37; host is 36 (targetSdk stays 36).
 tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") }
     .configureEach { enabled = false }
+
+// Lint vital needs the local lint AAR bundle, which we skip above
+// (AAR metadata check disabled for InnerTubeX compileSdk 37 demand).
+tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }

@@ -141,7 +141,7 @@ class AccountViewModel @Inject constructor(
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, error = null) }
             runCatching { withTimeout(25_000) { authManager.signUpWithEmail(email, password).getOrThrow() } }
-                .fold<Unit>(
+                .fold<Unit, Unit>(
                 onSuccess = {
                     runCatching { withTimeout(30_000) { pushLocalDataToRemote() } }
                     _uiState.update { it.copy(isLoading = false) }
@@ -157,7 +157,7 @@ class AccountViewModel @Inject constructor(
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, error = null) }
             runCatching { withTimeout(25_000) { authManager.signInWithEmail(email, password).getOrThrow() } }
-                .fold<Unit>(
+                .fold<Unit, Unit>(
                 onSuccess = {
                     runCatching { withTimeout(30_000) { pullRemoteData().getOrThrow() } }.onFailure { e ->
                         Log.e("AccountViewModel", "signIn: pullRemoteData failed/timeout, continuing signed-in flow", e)
@@ -306,7 +306,7 @@ class AccountViewModel @Inject constructor(
                 redirectBaseUrl = serverConfiguration.deviceLoginWebBaseUrl.orEmpty(),
                 legacyRedirectBaseUrl = serverConfiguration.tvLoginWebBaseUrl.orEmpty(),
                 traceId = traceId
-            ).getOrThrow() }.fold<Unit>(
+            ).getOrThrow() }.fold<Unit, com.nuvio.tv.data.remote.supabase.DeviceLoginStartResult>(
                 onSuccess = { result ->
                     val expiresAtMillis = parseTimestampMillis(result.expiresAt)
                     if (result.deviceCode.isBlank() || result.userCode.isBlank() || result.verificationUriComplete.isBlank()) {
@@ -381,7 +381,7 @@ class AccountViewModel @Inject constructor(
             Log.d(TAG, "QR_LOGIN[${traceId ?: "-"}] exchange begin code=${code.rawForLog()} nonce=${nonce.rawForLog()} auth=${current.authState.nameForLog()}")
             _uiState.update { it.copy(isLoading = true, error = null, qrLoginStatus = context.getString(R.string.qr_login_signing_in)) }
             try {
-                runCatching { withTimeout(25_000) { authManager.exchangeTvLoginSession(code = code, deviceNonce = nonce, traceId = traceId).getOrThrow() } }.fold<Unit>(
+                runCatching { withTimeout(25_000) { authManager.exchangeTvLoginSession(code = code, deviceNonce = nonce, traceId = traceId).getOrThrow() } }.fold<Unit, Unit>(
                     onSuccess = {
                         Log.d(TAG, "QR_LOGIN[${traceId ?: "-"}] exchange ok elapsedMs=${SystemClock.elapsedRealtime() - startedAtMs}")
                         pullRemoteData().onFailure { e ->

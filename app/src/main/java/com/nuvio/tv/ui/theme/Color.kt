@@ -118,13 +118,13 @@ class NuvioColorScheme(
     val Menu = if (pureBlackSurfaces) pureBlack else palette.menu
     val Modal = if (pureBlackSurfaces) pureBlack else palette.modal
     val PlayerOverlay = palette.playerOverlay
-    val Divider = NuvioPrimitives.nuviofyDivider
+    val Divider = NuvioPrimitives.jarvisDivider
 
-    // Nuviofy: the accent is white (or the theme accent via Secondary);
+    // Jarvis: the accent is white (or the theme accent via Secondary);
     // primary surfaces are filled white with dark ink, never outlined.
     val Primary = NuvioPrimitives.white
-    val PrimaryVariant = NuvioPrimitives.nuviofyTextRest
-    val OnPrimary = NuvioPrimitives.nuviofyInk
+    val PrimaryVariant = NuvioPrimitives.jarvisTextRest
+    val OnPrimary = NuvioPrimitives.jarvisInk
     val Secondary = palette.secondary
     val SecondaryVariant = palette.secondaryVariant
     val OnSecondary = palette.onSecondary
@@ -134,7 +134,7 @@ class NuvioColorScheme(
     val TextSecondary = NuvioPrimitives.neutral400
     val TextTertiary = Color(0xFF8A8880)
     val TextDisabled = NuvioPrimitives.neutral700
-    val TextInverse = NuvioPrimitives.nuviofyInk
+    val TextInverse = NuvioPrimitives.jarvisInk
 
     val FocusRing = palette.focusRing
     val FocusBackground = palette.focusBackground
@@ -152,14 +152,14 @@ class NuvioColorScheme(
     val Torrent = NuvioPrimitives.torrent
     val Premium = NuvioPrimitives.premium
 
-    val Border = NuvioPrimitives.nuviofyDivider
+    val Border = NuvioPrimitives.jarvisDivider
     val BorderFocused = FocusRing
-    val BorderMuted = NuvioPrimitives.nuviofyDivider.copy(alpha = 0.58f)
+    val BorderMuted = NuvioPrimitives.jarvisDivider.copy(alpha = 0.58f)
 
     val Scrim = NuvioPrimitives.black.copy(alpha = 0.62f)
     val ImageScrim = NuvioPrimitives.black.copy(alpha = 0.58f)
     val VideoControlsScrim = NuvioPrimitives.black.copy(alpha = 0.72f)
-    val PosterFallback = NuvioPrimitives.nuviofySkeleton
+    val PosterFallback = NuvioPrimitives.jarvisSkeleton
 
     val DisabledContainer = SurfaceVariant.copy(alpha = 0.42f)
     val DisabledContent = TextDisabled
@@ -284,8 +284,8 @@ object NuvioColors {
         get() = NuvioTheme.colors.SurfaceVariant
 
     val Primary = NuvioPrimitives.white
-    val PrimaryVariant = NuvioPrimitives.nuviofyTextRest
-    val OnPrimary = NuvioPrimitives.nuviofyInk
+    val PrimaryVariant = NuvioPrimitives.jarvisTextRest
+    val OnPrimary = NuvioPrimitives.jarvisInk
     val TextPrimary = NuvioPrimitives.white
     val TextSecondary = NuvioPrimitives.neutral400
     val TextTertiary = Color(0xFF8A8880)
@@ -295,7 +295,7 @@ object NuvioColors {
     val Success = NuvioPrimitives.success
     val Warning = NuvioPrimitives.warning
     val Info = NuvioPrimitives.info
-    val Border = NuvioPrimitives.nuviofyDivider
+    val Border = NuvioPrimitives.jarvisDivider
 
     val Secondary: Color
         @Composable

@@ -13,34 +13,34 @@ data class ThemeColorPalette(
     val focusRing: Color,
     val focusRingGradient: List<Color> = listOf(focusRing),
     val focusBackground: Color,
-    // Nuviofy surfaces for every theme: near-black page, island panels,
+    // Jarvis surfaces for every theme: near-black page, island panels,
     // raised chips, solid-island veil (black 42%) behind sheets/dialogs.
-    val background: Color = NuvioPrimitives.nuviofyBackground,
-    val backgroundElevated: Color = NuvioPrimitives.nuviofyIsland,
-    val backgroundCard: Color = NuvioPrimitives.nuviofyCard,
-    val surface: Color = NuvioPrimitives.nuviofyIsland,
-    val surfaceVariant: Color = NuvioPrimitives.nuviofyIslandRaised,
-    val panel: Color = NuvioPrimitives.nuviofyIsland,
+    val background: Color = NuvioPrimitives.jarvisBackground,
+    val backgroundElevated: Color = NuvioPrimitives.jarvisIsland,
+    val backgroundCard: Color = NuvioPrimitives.jarvisCard,
+    val surface: Color = NuvioPrimitives.jarvisIsland,
+    val surfaceVariant: Color = NuvioPrimitives.jarvisIslandRaised,
+    val panel: Color = NuvioPrimitives.jarvisIsland,
     val overlay: Color = Color(0x6B000000),
-    val field: Color = NuvioPrimitives.nuviofyIslandRaised,
-    val menu: Color = NuvioPrimitives.nuviofyIsland,
-    val modal: Color = NuvioPrimitives.nuviofyIsland,
+    val field: Color = NuvioPrimitives.jarvisIslandRaised,
+    val menu: Color = NuvioPrimitives.jarvisIsland,
+    val modal: Color = NuvioPrimitives.jarvisIsland,
     val playerOverlay: Color = Color(0xCC000000)
 )
 
 object ThemeColors {
     /**
-     * Nuviofy (default): white accent fill with dark ink, white focus ring
+     * Jarvis (default): white accent fill with dark ink, white focus ring
      * for artwork cards, focused lines one step above the island. Accent
      * surfaces are filled, not outlined (see JARVIS_NUVIO.md).
      */
-    val Nuviofy = ThemeColorPalette(
+    val Jarvis = ThemeColorPalette(
         secondary = NuvioPrimitives.white,
-        secondaryVariant = NuvioPrimitives.nuviofyTextRest,
-        onSecondary = NuvioPrimitives.nuviofyInk,
-        onSecondaryVariant = NuvioPrimitives.nuviofyInk,
+        secondaryVariant = NuvioPrimitives.jarvisTextRest,
+        onSecondary = NuvioPrimitives.jarvisInk,
+        onSecondaryVariant = NuvioPrimitives.jarvisInk,
         focusRing = NuvioPrimitives.white,
-        focusBackground = NuvioPrimitives.nuviofyFocusLine
+        focusBackground = NuvioPrimitives.jarvisFocusLine
     )
 
     val Crimson = ThemeColorPalette(
@@ -97,10 +97,10 @@ object ThemeColors {
     val White = ThemeColorPalette(
         secondary = NuvioPrimitives.neutral100,
         secondaryVariant = NuvioPrimitives.neutral200,
-        onSecondary = NuvioPrimitives.nuviofyInk,
-        onSecondaryVariant = NuvioPrimitives.nuviofyInk,
+        onSecondary = NuvioPrimitives.jarvisInk,
+        onSecondaryVariant = NuvioPrimitives.jarvisInk,
         focusRing = NuvioPrimitives.white,
-        focusBackground = NuvioPrimitives.nuviofyResting
+        focusBackground = NuvioPrimitives.jarvisResting
     )
 
     fun getColorPalette(
@@ -108,7 +108,7 @@ object ThemeColors {
         customColors: CustomThemeColors = CustomThemeColors.Default
     ): ThemeColorPalette {
         return when (theme) {
-            AppTheme.NUVIOFY -> Nuviofy
+            AppTheme.JARVIS -> Jarvis
             AppTheme.CUSTOM -> customColors.toColorPalette()
             AppTheme.GOLD -> SupporterThemeColors.Gold
             AppTheme.JADE -> SupporterThemeColors.Jade

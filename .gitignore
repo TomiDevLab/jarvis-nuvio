@@ -43,6 +43,7 @@ backups/
 .supabase_db.env
 scripts/*
 !scripts/generate-release-notes.sh
+!scripts/generate_brand_logo.py
 !scripts/generate_release_notes.py
 !scripts/release_notes/
 !scripts/release_notes/*.py

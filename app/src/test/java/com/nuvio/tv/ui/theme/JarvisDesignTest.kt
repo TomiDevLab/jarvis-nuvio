@@ -6,11 +6,11 @@ import com.nuvio.tv.domain.model.AppTheme
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-/** Nuviofy design tokens (see JARVIS_NUVIO.md): island surfaces, white accent. */
-class NuviofyDesignTest {
+/** Jarvis design tokens (see JARVIS_NUVIO.md): island surfaces, white accent. */
+class JarvisDesignTest {
     @Test
-    fun nuviofyPaletteUsesIslandSurfacesAndWhiteAccentWithInk() {
-        val palette = ThemeColors.getColorPalette(AppTheme.NUVIOFY)
+    fun jarvisPaletteUsesIslandSurfacesAndWhiteAccentWithInk() {
+        val palette = ThemeColors.getColorPalette(AppTheme.JARVIS)
 
         assertEquals(Color(0xFF0D0D0D), palette.background)
         assertEquals(Color(0xFF121316), palette.panel)
@@ -33,7 +33,7 @@ class NuviofyDesignTest {
     }
 
     @Test
-    fun focusRingAndShapesFollowNuviofyMeasures() {
+    fun focusRingAndShapesFollowJarvisMeasures() {
         // 4px ring at 1080p = 2dp here; panel corner 28px = 14dp; pill buttons.
         assertEquals(2.dp, NuvioStrokes.tokens.focus)
         assertEquals(14.dp, NuvioRadii.tokens.panel)

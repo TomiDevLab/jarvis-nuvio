@@ -116,7 +116,7 @@ internal fun ModernSidebarBlurPanel(
     val borderBase = colors.Border
     val isAmoledBlack = bgElevated == Color.Black
     val panelBackgroundBrush = remember(blurEnabled, isAmoledBlack, bgElevated, bgCard) {
-        // Nuviofy island glass: ~80% island, weak light at the top corner.
+        // Jarvis island glass: ~80% island, weak light at the top corner.
         val alpha = when {
             blurEnabled -> 0.65f
             isAmoledBlack -> 1f
@@ -296,7 +296,7 @@ private fun SidebarNavigationItem(
     val shape = RoundedCornerShape(NuvioRadii.tokens.full)
     val palette = NuvioTheme.palette
     val accentColor = palette.secondary
-    // Nuviofy nav: focus is a full accent pill with ink text and no ring;
+    // Jarvis nav: focus is a full accent pill with ink text and no ring;
     // the selected item at rest sits on white 12% (segmented-track rule).
     val backgroundColorTarget = when {
         isFocused -> accentColor

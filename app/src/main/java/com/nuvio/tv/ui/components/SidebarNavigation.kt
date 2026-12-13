@@ -111,7 +111,7 @@ private fun SidebarNavItem(
     onNavigate: (String) -> Unit
 ) {
     var isFocused by remember { mutableStateOf(false) }
-    // Nuviofy nav: focus is a full accent pill with ink content, no ring;
+    // Jarvis nav: focus is a full accent pill with ink content, no ring;
     // selected at rest sits on white 12%.
     val backgroundColor by animateColorAsState(
         targetValue = when {

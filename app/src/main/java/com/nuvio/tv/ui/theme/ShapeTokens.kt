@@ -44,7 +44,7 @@ data class NuvioShapeTokens(
 object NuvioRadii {
     val tokens = NuvioRadiusTokens(
         none = 0.dp,
-        // Nuviofy: card corner ~5.5% of the smaller side, sheet/panel
+        // Jarvis: card corner ~5.5% of the smaller side, sheet/panel
         // corner 28px at 1080p (= 14dp here), buttons and nav are pills.
         xxs = 2.dp,
         xs = 4.dp,

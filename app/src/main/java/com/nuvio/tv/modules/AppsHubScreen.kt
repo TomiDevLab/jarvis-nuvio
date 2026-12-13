@@ -39,7 +39,7 @@ import com.nuvio.tv.R
 
 private val Bg = Color(0xFF0D0D0D)
 private val Card = Color(0xFF121316)
-private val Cyan = Color.White // Nuviofy accent
+private val Cyan = Color.White // Jarvis accent
 private val Gold = Color(0xFFFFC107)
 private val Muted = Color(0xFFA3A19C)
 

@@ -364,7 +364,7 @@
     <string name="theme_color_emerald">Emerald</string>
     <string name="theme_color_amber">Amber</string>
     <string name="theme_color_rose">Rose</string>
-    <string name="theme_color_nuviofy">Nuviofy</string>
+    <string name="theme_color_jarvis">Jarvis</string>
     <string name="theme_color_white">White</string>
     <string name="theme_color_custom">Custom</string>
     <string name="custom_theme_title">Your custom gradient</string>
@@ -474,6 +474,8 @@
     <string name="licenses_attributions_section_ui">UI LIBRARIES</string>
     <string name="licenses_attributions_haze_title">Haze 1.7.2</string>
     <string name="licenses_attributions_haze_body">Used for background blur effects. Created by Chris Banes. Licensed under the Apache License, Version 2.0.</string>
+    <string name="licenses_attributions_design_title">Interface design tokens</string>
+    <string name="licenses_attributions_design_body">Some interface measurements and color values were adapted from the Nuviofy project by jyan1992 and reimplemented in this app. Licensed under the GNU General Public License v3.0.</string>
     <string name="licenses_attributions_nuvio_title">Nuvio TV</string>
     <string name="licenses_attributions_nuvio_body">Source code and license terms are available in the project repository. Licensed under the GNU General Public License v3.0.</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>

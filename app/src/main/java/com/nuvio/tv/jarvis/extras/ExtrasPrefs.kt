@@ -77,7 +77,7 @@ object DayNight {
     ): AppTheme = if (isDay(hour, dayStart, nightStart)) dayTheme else nightTheme
 
     fun themeByName(name: String, fallback: AppTheme): AppTheme =
-        AppTheme.entries.firstOrNull { it.name == name } ?: fallback
+        AppTheme.fromStoredName(name) ?: fallback
 }
 
 /** Routes kept in the simple TV menu: the essentials plus Settings (pinned). */

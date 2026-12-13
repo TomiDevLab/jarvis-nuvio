@@ -24,37 +24,37 @@ data class NuvioExtendedColors(
 )
 
 val LocalNuvioColors = staticCompositionLocalOf {
-    NuvioColorScheme(ThemeColors.Nuviofy)
+    NuvioColorScheme(ThemeColors.Jarvis)
 }
 
 val LocalNuvioExtendedColors = staticCompositionLocalOf {
     NuvioExtendedColors(
-        backgroundElevated = NuvioPrimitives.nuviofyIsland,
-        backgroundCard = NuvioPrimitives.nuviofyCard,
+        backgroundElevated = NuvioPrimitives.jarvisIsland,
+        backgroundCard = NuvioPrimitives.jarvisCard,
         textSecondary = Color(0xFFB3B3B3),
         textTertiary = Color(0xFF8A8880),
-        focusRing = ThemeColors.Nuviofy.focusRing,
-        focusBackground = ThemeColors.Nuviofy.focusBackground,
+        focusRing = ThemeColors.Jarvis.focusRing,
+        focusBackground = ThemeColors.Jarvis.focusBackground,
         rating = Color(0xFFFFD700)
     )
 }
 
 val LocalNuvioTextStyles = staticCompositionLocalOf { NuvioTextStyles }
 
-val LocalAppTheme = staticCompositionLocalOf { AppTheme.NUVIOFY }
+val LocalAppTheme = staticCompositionLocalOf { AppTheme.JARVIS }
 
-val LocalThemePalette = staticCompositionLocalOf { ThemeColors.Nuviofy }
+val LocalThemePalette = staticCompositionLocalOf { ThemeColors.Jarvis }
 
 val LocalSettingsUiStyle = staticCompositionLocalOf { SettingsUiStyle.CLASSIC }
 
 val LocalNuvioFocusRingStyle = staticCompositionLocalOf {
-    createFocusRingStyle(ThemeColors.Nuviofy)
+    createFocusRingStyle(ThemeColors.Jarvis)
 }
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun NuvioTheme(
-    appTheme: AppTheme = AppTheme.NUVIOFY,
+    appTheme: AppTheme = AppTheme.JARVIS,
     appFont: AppFont = AppFont.INTER,
     amoledMode: Boolean = false,
     amoledSurfacesMode: Boolean = false,
@@ -88,7 +88,7 @@ fun NuvioTheme(
         error = colorScheme.Error,
         border = colorScheme.Border,
         borderVariant = colorScheme.BorderMuted,
-        tertiary = NuvioPrimitives.nuviofyGrayWarm,
+        tertiary = NuvioPrimitives.jarvisGrayWarm,
         onTertiary = colorScheme.TextInverse
     )
 

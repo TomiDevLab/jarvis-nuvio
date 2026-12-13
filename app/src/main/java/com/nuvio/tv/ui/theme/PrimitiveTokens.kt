@@ -51,19 +51,19 @@ object NuvioPrimitives {
     val imdb = Color(0xFFF5C518)
     val mdblist = Color(0xFF7DD3FC)
 
-    // Nuviofy design tokens (jyan1992/nuviofy, GPL-3.0; values read from its
+    // Jarvis design tokens, adapted from jyan1992/nuviofy (GPL-3.0; values read from its
     // layout.h / botoes.h / corviva.h, reimplemented here - see JARVIS_NUVIO.md).
     // Near-black page, "island" glass panels, white accent with dark ink,
     // warm gray secondary text, resting pills one step above the island.
-    val nuviofyBackground = Color(0xFF0D0D0D)      // page background
-    val nuviofyIsland = Color(0xFF121316)          // solid island / panel / menu / modal
-    val nuviofyIslandRaised = Color(0xFF24262B)    // chip / primary-button rest surface
-    val nuviofyCard = Color(0xFF1A1C20)            // card surface between island and chip
-    val nuviofyResting = Color(0xFF303030)         // resting pill / menu item / chip
-    val nuviofyFocusLine = Color(0xFF2E3036)       // focused line: white ~13% over island
-    val nuviofySkeleton = Color(0xFF2C2C2C)        // card without art / poster fallback
-    val nuviofyInk = Color(0xFF121316)             // dark text on the white accent
-    val nuviofyTextRest = Color(0xFFEBEBEB)        // resting button label (235)
-    val nuviofyGrayWarm = Color(0xFFA3A19C)        // warm gray (accent "hdr" tone)
-    val nuviofyDivider = Color(0xFF26282D)         // hairline on island surfaces
+    val jarvisBackground = Color(0xFF0D0D0D)      // page background
+    val jarvisIsland = Color(0xFF121316)          // solid island / panel / menu / modal
+    val jarvisIslandRaised = Color(0xFF24262B)    // chip / primary-button rest surface
+    val jarvisCard = Color(0xFF1A1C20)            // card surface between island and chip
+    val jarvisResting = Color(0xFF303030)         // resting pill / menu item / chip
+    val jarvisFocusLine = Color(0xFF2E3036)       // focused line: white ~13% over island
+    val jarvisSkeleton = Color(0xFF2C2C2C)        // card without art / poster fallback
+    val jarvisInk = Color(0xFF121316)             // dark text on the white accent
+    val jarvisTextRest = Color(0xFFEBEBEB)        // resting button label (235)
+    val jarvisGrayWarm = Color(0xFFA3A19C)        // warm gray (accent "hdr" tone)
+    val jarvisDivider = Color(0xFF26282D)         // hairline on island surfaces
 }

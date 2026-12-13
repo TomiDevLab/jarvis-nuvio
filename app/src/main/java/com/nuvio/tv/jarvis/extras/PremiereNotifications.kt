@@ -112,7 +112,7 @@ object PremiereNotifications {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(R.mipmap.ic_launcher)
+            .setSmallIcon(R.drawable.ic_stat_jarvis)
             .setContentTitle(title)
             .setContentText(text.ifBlank { context.getString(R.string.jarvis_extras_premiere_text) })
             .setContentIntent(open)

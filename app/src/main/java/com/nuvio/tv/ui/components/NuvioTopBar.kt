@@ -24,7 +24,7 @@ import androidx.tv.material3.Text
 import com.nuvio.tv.R
 
 /**
- * Nuviofy top chrome: one island-glass capsule centered at the top, the
+ * Jarvis top chrome: one island-glass capsule centered at the top, the
  * selected tab a white pill with dark ink, the rest warm gray.
  */
 @OptIn(ExperimentalTvMaterial3Api::class)

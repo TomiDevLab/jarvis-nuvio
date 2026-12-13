@@ -68,7 +68,7 @@ import java.util.Locale
  * Statistics in one place: films/series, episodes, hours, genres, ratings,
  * Music, YouTube, Live TV/IPTV, downloads, streaks, monthly/yearly summaries
  * and charts. All colours/spacing/radii come from [NuvioTheme] tokens, so a
- * theme redesign (e.g. Nuviofy) restyles this screen with everything else.
+ * theme redesign (e.g. Jarvis) restyles this screen with everything else.
  * Layout adapts: 2 metric columns on phones, 3 on tablets, 4 on TV/PC, capped
  * content width; every control is D-pad focusable with a visible focus ring.
  */

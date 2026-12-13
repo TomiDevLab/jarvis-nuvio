@@ -12,9 +12,9 @@ class ThemeAccessTest {
 
         assertEquals(AppTheme.CUSTOM, themes.first())
         assertEquals(AppTheme.CUSTOM, resolveAppTheme(AppTheme.CUSTOM, CosmeticEntitlements.None))
-        assertEquals(AppTheme.NUVIOFY, resolveAppTheme(null, CosmeticEntitlements.None))
-        assertTrue(AppTheme.NUVIOFY in themes)
-        assertTrue(themes.indexOf(AppTheme.NUVIOFY) < themes.indexOf(AppTheme.WHITE))
+        assertEquals(AppTheme.JARVIS, resolveAppTheme(null, CosmeticEntitlements.None))
+        assertTrue(AppTheme.JARVIS in themes)
+        assertTrue(themes.indexOf(AppTheme.JARVIS) < themes.indexOf(AppTheme.WHITE))
         assertEquals(themes.size, themes.distinct().size)
     }
 
@@ -40,7 +40,7 @@ class ThemeAccessTest {
         assertFalse(AppTheme.ROSE_GOLD in availableThemes)
         assertFalse(AppTheme.ARCTIC_BLUE in availableThemes)
         assertFalse(AppTheme.GRAPHITE in availableThemes)
-        assertEquals(AppTheme.NUVIOFY, resolveAppTheme(AppTheme.GOLD, CosmeticEntitlements.None))
+        assertEquals(AppTheme.JARVIS, resolveAppTheme(AppTheme.GOLD, CosmeticEntitlements.None))
     }
 
     @Test

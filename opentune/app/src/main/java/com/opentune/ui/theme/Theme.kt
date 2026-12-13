@@ -103,7 +103,7 @@ fun OpenTuneTheme(
         else -> generated
     }
     val themed = if (dark && settings.pureBlack) base.toPureBlack() else base
-    // Nuviofy design (whole app, Music included): near-black page, island
+    // Jarvis design (whole app, Music included): near-black page, island
     // surfaces, white accent fill with dark ink, warm gray secondary text.
     // Applied over the generated scheme in dark mode; artwork-seeded player
     // colors keep working through the player scheme below.

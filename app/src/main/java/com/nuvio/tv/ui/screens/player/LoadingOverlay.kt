@@ -46,7 +46,7 @@ import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import androidx.compose.ui.platform.LocalContext
-import com.nuvio.tv.ui.components.LoadingIndicator
+import com.nuvio.tv.ui.components.JarvisLogo
 import androidx.compose.ui.res.stringResource
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
@@ -216,11 +216,13 @@ fun LoadingOverlay(
                                 }
                         )
                     } else {
+                        // No artwork/title: the animated Jarvis head is the
+                        // player's loading mark, same logo as everywhere.
                         Box(
                             modifier = Modifier.size(180.dp),
                             contentAlignment = Alignment.Center
                         ) {
-                            LoadingIndicator()
+                            JarvisLogo(modifier = Modifier.size(140.dp), active = true)
                         }
                     }
 

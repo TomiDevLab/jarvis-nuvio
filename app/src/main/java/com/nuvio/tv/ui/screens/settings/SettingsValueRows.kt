@@ -8,6 +8,7 @@ import com.nuvio.tv.ui.util.keepLtr
 
 import android.view.KeyEvent
 import androidx.compose.foundation.background
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -42,6 +43,7 @@ import androidx.compose.ui.input.key.onKeyEvent
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.progressBarRangeInfo
 import androidx.compose.ui.semantics.role
@@ -169,9 +171,17 @@ private fun SliderSettingsItemLayout(
     val isRtl = isRtlLayout()
     val shape = settingsTallRowShape()
 
-    Card(
-        onClick = { },
+    val titleColor = (if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary).copy(alpha = contentAlpha)
+    val subtitleColor = (if (isFocused) NuvioTheme.colors.OnSecondary.copy(alpha = 0.7f) else JarvisTextSecondary).copy(alpha = contentAlpha)
+    Box(
         modifier = modifier
+            .clip(shape)
+            .background(if (isFocused) NuvioTheme.colors.Secondary else JarvisGlassFill)
+            .border(
+                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = (if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder).copy(alpha = contentAlpha),
+                shape = shape
+            )
             .fillMaxWidth()
             .onFocusChanged { state ->
                 val nowFocused = state.isFocused
@@ -201,11 +211,8 @@ private fun SliderSettingsItemLayout(
                     onSliderProgressChange(target)
                     true
                 }
-            },
-        colors = settingsRowColors(),
-        border = settingsRowBorder(contentAlpha = if (enabled) 1f else 0.3f, shape = shape),
-        shape = CardDefaults.shape(shape = shape),
-        scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
+            }
+            .focusable(enabled = enabled)
     ) {
         Column(
             modifier = Modifier
@@ -220,7 +227,7 @@ private fun SliderSettingsItemLayout(
                     Text(
                         text = title,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                        color = titleColor,
                         maxLines = if (compact) Int.MAX_VALUE else 1,
                         overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
                         softWrap = true
@@ -230,7 +237,7 @@ private fun SliderSettingsItemLayout(
                         Text(
                             text = subtitle,
                             style = MaterialTheme.typography.bodySmall,
-                            color = JarvisTextSecondary.copy(alpha = contentAlpha),
+                            color = subtitleColor,
                             maxLines = if (compact) Int.MAX_VALUE else 3,
                             overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
                             softWrap = true
@@ -243,7 +250,7 @@ private fun SliderSettingsItemLayout(
                 Text(
                     text = valueText.keepLtr(),
                     style = MaterialTheme.typography.bodyLarge,
-                    color = JarvisGold.copy(alpha = contentAlpha),
+                    color = titleColor,
                     softWrap = true
                 )
             }
@@ -275,14 +282,14 @@ private fun SliderSettingsItemLayout(
                         .weight(1f)
                         .height(NuvioTheme.spacing.sm)
                         .clip(RoundedCornerShape(NuvioTheme.radii.xs))
-                        .background(Color.White.copy(alpha = 0.16f))
+                        .background(if (isFocused) NuvioTheme.colors.OnSecondary.copy(alpha = 0.25f) else JarvisGlassFillStrong)
                 ) {
                     Box(
                         modifier = Modifier
                             .fillMaxWidth(progressFraction.coerceIn(0f, 1f))
                             .height(NuvioTheme.spacing.sm)
                             .clip(RoundedCornerShape(NuvioTheme.radii.xs))
-                            .background(JarvisCyan.copy(alpha = contentAlpha))
+                            .background((if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.Secondary).copy(alpha = contentAlpha))
                     )
                 }
 
@@ -312,31 +319,29 @@ private fun SliderStepButton(
     val contentAlpha = if (enabled) 1f else 0.4f
     val flat = isFlatSettingsStyle()
 
-    Card(
-        onClick = { if (enabled) onClick() },
-        modifier = Modifier.onFocusChanged { state ->
-            val nowFocused = state.isFocused
-            if (isFocused != nowFocused) {
-                isFocused = nowFocused
-                if (nowFocused) onFocused()
-            }
-        },
-        colors = CardDefaults.colors(
-            containerColor = JarvisGlassFillStrong,
-            focusedContainerColor = JarvisCyan.copy(alpha = 0.36f)
-        ),
-        border = if (flat) {
-            CardDefaults.border(border = Border.None, focusedBorder = Border.None)
-        } else {
-            CardDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = CircleShape
-                )
+    Box(
+        modifier = Modifier
+            .size(48.dp)
+            .clip(CircleShape)
+            .background(if (isFocused) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
+            .border(
+                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
+                shape = CircleShape
             )
-        },
-        shape = CardDefaults.shape(shape = CircleShape),
-        scale = CardDefaults.scale(focusedScale = 1.1f)
+            .onFocusChanged { state ->
+                val nowFocused = state.isFocused
+                if (isFocused != nowFocused) {
+                    isFocused = nowFocused
+                    if (nowFocused) onFocused()
+                }
+            }
+            .settingsClickable(enabled = enabled, onClick = onClick)
+            .semantics {
+                role = Role.Button
+                contentDescription = contentDescription
+            },
+        contentAlignment = Alignment.Center
     ) {
         Box(
             contentAlignment = Alignment.Center,
@@ -345,8 +350,7 @@ private fun SliderStepButton(
             Icon(
                 imageVector = icon,
                 contentDescription = contentDescription,
-                tint = (if (isFocused) JarvisGold else JarvisTextPrimary)
-                    .copy(alpha = contentAlpha),
+                tint = (if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary).copy(alpha = contentAlpha),
                 modifier = Modifier.size(20.dp)
             )
         }
@@ -365,21 +369,26 @@ internal fun ColorSettingsItem(
     var isFocused by remember { mutableStateOf(false) }
     val contentAlpha = if (enabled) 1f else 0.4f
 
-    Card(
-        onClick = { if (enabled) onClick() },
+    val rowShape = settingsRowShape()
+    Box(
         modifier = Modifier
             .fillMaxWidth()
+            .clip(rowShape)
+            .background(if (isFocused) NuvioTheme.colors.Secondary else JarvisGlassFill)
+            .border(
+                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = (if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder).copy(alpha = contentAlpha),
+                shape = rowShape
+            )
             .onFocusChanged { state ->
                 val nowFocused = state.isFocused
                 if (isFocused != nowFocused) {
                     isFocused = nowFocused
                     if (nowFocused) onFocused()
                 }
-            },
-        colors = settingsRowColors(),
-        border = settingsRowBorder(contentAlpha = if (enabled) 1f else 0.3f),
-        shape = CardDefaults.shape(shape = settingsRowShape()),
-        scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
+            }
+            .settingsClickable(enabled = enabled, onClick = onClick)
+            .semantics { role = Role.Button }
     ) {
         Row(
             modifier = Modifier
@@ -391,7 +400,7 @@ internal fun ColorSettingsItem(
             Text(
                 text = title,
                 style = MaterialTheme.typography.bodyLarge,
-                color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                color = (if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary).copy(alpha = contentAlpha),
                 maxLines = if (isCompactSettingsWidth()) Int.MAX_VALUE else 1,
                 overflow = if (isCompactSettingsWidth()) TextOverflow.Visible else TextOverflow.Ellipsis,
                 softWrap = true,

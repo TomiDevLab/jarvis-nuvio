@@ -225,7 +225,8 @@ internal fun LeagueNetworksPage(
         )
     }
 
-    val columns = if (videoOn) 2 else 3
+    val compact = isCompactSportsWidth()
+    val columns = if (compact) 1 else if (videoOn) 2 else 3
     val playingTile = tiles.firstOrNull { t -> playingKey != null && (t.lead?.key == playingKey || t.others.any { it.key == playingKey }) }
 
     fun playTile(t: NetworkTile) {
@@ -288,7 +289,28 @@ internal fun LeagueNetworksPage(
 
     // The top bar across the page (like My Sports), then the list with the video window beside it.
     Box(Modifier.fillMaxSize()) {
-        if (videoOn) {
+        if (compact) {
+            Column(Modifier.fillMaxSize().padding(start = 12.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)) {
+                header()
+                Spacer(Modifier.height(SportsSpace.RowGap))
+                if (videoOn) {
+                    videoSlot(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
+                    Spacer(Modifier.height(10.dp))
+                    playingTile?.let { t ->
+                        LiveText(t.network.name, color = Color.White, size = 16.sp, weight = FontWeight.ExtraBold, maxLines = 1)
+                        val key = playingKey
+                        val prog = key?.let { guide[it]?.first }
+                        if (prog != null) LiveText(prog.title, color = SportsLook.Dim, size = 12.sp, maxLines = 2, modifier = Modifier.padding(top = 2.dp))
+                        Spacer(Modifier.height(8.dp))
+                    }
+                }
+                LiveText(
+                    "Each league's own channel, found in your playlists by name.",
+                    color = SportsLook.Dim, size = 12.sp, maxLines = 2, modifier = Modifier.padding(start = 4.dp, bottom = 4.dp)
+                )
+                list(Modifier.weight(1f))
+            }
+        } else if (videoOn) {
             Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 28.dp, top = 20.dp, bottom = SportsSpace.Bottom)) {
                 header()
                 Spacer(Modifier.height(SportsSpace.RowGap))
@@ -324,7 +346,7 @@ internal fun LeagueNetworksPage(
                 list(Modifier.weight(1f))
             }
         }
-        LiveText(
+        if (!compact) LiveText(
             if (videoOn) "OK: play here, OK again: full screen  ·  Hold OK: other copies, pick a channel" else "OK: watch  ·  Hold OK: other copies, pick a channel",
             color = NuvioTheme.colors.TextTertiary, size = 10.sp,
             modifier = Modifier.align(Alignment.BottomStart).padding(start = 60.dp, bottom = 8.dp)

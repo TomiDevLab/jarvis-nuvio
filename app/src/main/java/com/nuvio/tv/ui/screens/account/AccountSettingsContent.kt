@@ -26,6 +26,9 @@ import com.nuvio.tv.ui.screens.settings.JarvisGold
 import com.nuvio.tv.ui.screens.settings.JarvisTextPrimary
 import com.nuvio.tv.ui.screens.settings.JarvisTextSecondary
 import com.nuvio.tv.ui.screens.settings.isCompactSettingsWidth
+import com.nuvio.tv.ui.screens.settings.settingsClickable
+import com.nuvio.tv.ui.screens.settings.JarvisGlassBorder
+import com.nuvio.tv.ui.screens.settings.JarvisGlassFillStrong
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -419,23 +422,18 @@ private fun SettingsActionButton(
 ) {
     var isFocused by remember { mutableStateOf(false) }
 
-    Card(
-        onClick = onClick,
+    Box(
         modifier = modifier
             .fillMaxWidth()
-            .onFocusChanged { isFocused = it.isFocused },
-        colors = CardDefaults.colors(
-            containerColor = JarvisGlassFill,
-            focusedContainerColor = JarvisCyan.copy(alpha = 0.28f)
-        ),
-        border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+            .background(if (isFocused) NuvioTheme.colors.Secondary else JarvisGlassFill)
+            .border(
+                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                 shape = RoundedCornerShape(NuvioTheme.radii.sm)
             )
-        ),
-        shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
-        scale = CardDefaults.scale(focusedScale = 1.02f)
+            .onFocusChanged { isFocused = it.isFocused }
+            .settingsClickable(onClick = onClick)
     ) {
         Row(
             modifier = Modifier
@@ -448,21 +446,21 @@ private fun SettingsActionButton(
                 imageVector = icon,
                 contentDescription = null,
                 modifier = Modifier.size(22.dp),
-                tint = if (isFocused) NuvioTheme.colors.Primary else NuvioTheme.colors.TextSecondary
+                tint = if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextSecondary
             )
             Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = title,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = JarvisTextPrimary,
+                    color = if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                     fontWeight = FontWeight.Medium,
                     softWrap = true
                 )
                 Text(
                     text = subtitle,
                     fontSize = 12.sp,
-                    color = JarvisTextSecondary,
+                    color = if (isFocused) NuvioTheme.colors.OnSecondary.copy(alpha = 0.7f) else JarvisTextSecondary,
                     softWrap = true
                 )
             }
@@ -510,21 +508,18 @@ private fun SignOutSettingsButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Card(
-        onClick = onClick,
-        modifier = modifier.fillMaxWidth(),
-        colors = CardDefaults.colors(
-            containerColor = NuvioPrimitives.red600.copy(alpha = 0.12f),
-            focusedContainerColor = NuvioPrimitives.red600.copy(alpha = 0.25f)
-        ),
-        border = CardDefaults.border(
-            focusedBorder = Border(
-                border = BorderStroke(NuvioTheme.spacing.xxs, Color(0xFFF44336).copy(alpha = 0.5f)),
+    var signOutFocused by remember { mutableStateOf(false) }
+    Box(
+        modifier = modifier.fillMaxWidth()
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+            .background(NuvioPrimitives.red600.copy(alpha = if (signOutFocused) 0.25f else 0.12f))
+            .border(
+                width = if (signOutFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = if (signOutFocused) Color(0xFFF44336).copy(alpha = 0.5f) else JarvisGlassBorder,
                 shape = RoundedCornerShape(NuvioTheme.radii.sm)
             )
-        ),
-        shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
-        scale = CardDefaults.scale(focusedScale = 1.02f)
+            .onFocusChanged { signOutFocused = it.isFocused }
+            .settingsClickable(onClick = onClick),
     ) {
         Row(
             modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)

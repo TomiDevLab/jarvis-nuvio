@@ -67,7 +67,7 @@ fun NuvioDialog(
     val containerShape = RoundedCornerShape(containerCornerRadius)
     val backgroundModifier = Modifier.background(
         containerBrush ?: Brush.linearGradient(
-            colors = listOf(Color(0xFF16456E), Color(0xFF0E3358), Color(0xFF071A33))
+            colors = listOf(Color(0xFF121316), Color(0xFF0D0D0D))
         ),
         containerShape
     )
@@ -85,7 +85,7 @@ fun NuvioDialog(
                 .then(backgroundModifier)
                 .border(
                     containerBorderWidth,
-                    containerBorderColor ?: Color(0xFF2DD4EE).copy(alpha = 0.35f),
+                    containerBorderColor ?: Color(0xFF26282D),
                     containerShape
                 )
                 .onPreviewKeyEvent { event ->
@@ -114,7 +114,7 @@ fun NuvioDialog(
                         style = MaterialTheme.typography.titleLarge.copy(
                             textDirection = title.contentTextDirection()
                         ),
-                        color = Color(0xFFF4FAFF),
+                        color = Color.White,
                         modifier = Modifier.fillMaxWidth(),
                         textAlign = titleTextAlign,
                         softWrap = true,
@@ -126,7 +126,7 @@ fun NuvioDialog(
                     Text(
                         text = subtitle,
                         style = MaterialTheme.typography.bodyMedium,
-                        color = Color(0xFFC7DCEC),
+                        color = Color(0xFFA3A19C),
                         softWrap = true
                     )
                 }

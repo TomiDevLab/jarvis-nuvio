@@ -196,29 +196,29 @@ internal fun ColorSelectionDialog(
                     color = NuvioTheme.colors.TextSecondary,
                     modifier = Modifier.width(70.dp)
                 )
-                Card(
-                    onClick = { alphaPercent = (alphaPercent - 10).coerceAtLeast(0) },
-                    // The glyph is not a name, so the Card itself is the named button node.
-                    modifier = Modifier.clearAndSetSemantics {
-                        contentDescription = decreaseLabel
-                        role = Role.Button
-                    },
-                    colors = CardDefaults.colors(
-                        containerColor = NuvioTheme.colors.BackgroundElevated,
-                        focusedContainerColor = NuvioTheme.colors.Primary
-                    ),
-                    border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                var stepFocuseddecreaseLabel by remember { mutableStateOf(false) }
+                Box(
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+                        .background(if (stepFocuseddecreaseLabel) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
+                        .border(
+                            width = if (stepFocuseddecreaseLabel) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                            color = if (stepFocuseddecreaseLabel) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                             shape = RoundedCornerShape(NuvioTheme.radii.sm)
                         )
-                    ),
-                    shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm))
+                        .onFocusChanged { stepFocuseddecreaseLabel = it.isFocused }
+                        .settingsClickable { alphaPercent = (alphaPercent - 10).coerceAtLeast(0) }
+                        .clearAndSetSemantics {
+                            contentDescription = decreaseLabel
+                            role = Role.Button
+                        },
+                    contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = "−",
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary,
+                        color = if (stepFocuseddecreaseLabel) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                         modifier = Modifier.padding(horizontal = NuvioTheme.spacing.lg, vertical = NuvioTheme.spacing.md)
                     )
                 }
@@ -242,29 +242,29 @@ internal fun ColorSelectionDialog(
                     style = MaterialTheme.typography.bodyMedium,
                     color = NuvioTheme.colors.TextPrimary
                 )
-                Card(
-                    onClick = { alphaPercent = (alphaPercent + 10).coerceAtMost(100) },
-                    // The glyph is not a name, so the Card itself is the named button node.
-                    modifier = Modifier.clearAndSetSemantics {
-                        contentDescription = increaseLabel
-                        role = Role.Button
-                    },
-                    colors = CardDefaults.colors(
-                        containerColor = NuvioTheme.colors.BackgroundElevated,
-                        focusedContainerColor = NuvioTheme.colors.Primary
-                    ),
-                    border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                var stepFocusedincreaseLabel by remember { mutableStateOf(false) }
+                Box(
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+                        .background(if (stepFocusedincreaseLabel) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
+                        .border(
+                            width = if (stepFocusedincreaseLabel) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                            color = if (stepFocusedincreaseLabel) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                             shape = RoundedCornerShape(NuvioTheme.radii.sm)
                         )
-                    ),
-                    shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm))
+                        .onFocusChanged { stepFocusedincreaseLabel = it.isFocused }
+                        .settingsClickable { alphaPercent = (alphaPercent + 10).coerceAtMost(100) }
+                        .clearAndSetSemantics {
+                            contentDescription = increaseLabel
+                            role = Role.Button
+                        },
+                    contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = "+",
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary,
+                        color = if (stepFocusedincreaseLabel) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                         modifier = Modifier.padding(horizontal = NuvioTheme.spacing.lg, vertical = NuvioTheme.spacing.md)
                     )
                 }
@@ -276,50 +276,52 @@ internal fun ColorSelectionDialog(
                 horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
                 modifier = Modifier.fillMaxWidth()
             ) {
-                Card(
-                    onClick = onDismiss,
-                    colors = CardDefaults.colors(
-                        containerColor = NuvioTheme.colors.BackgroundElevated,
-                        focusedContainerColor = NuvioTheme.colors.Primary
-                    ),
-                    border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                var cancelFocused by remember { mutableStateOf(false) }
+                Box(
+                    modifier = Modifier.weight(1f)
+                        .heightIn(min = 52.dp)
+                        .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+                        .background(if (cancelFocused) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
+                        .border(
+                            width = if (cancelFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                            color = if (cancelFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                             shape = RoundedCornerShape(NuvioTheme.radii.sm)
                         )
-                    ),
-                    shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
-                    modifier = Modifier.weight(1f)
+                        .onFocusChanged { cancelFocused = it.isFocused }
+                        .settingsClickable(onClick = onDismiss)
+                        .semantics { role = Role.Button },
+                    contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = stringResource(R.string.action_cancel),
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary,
+                        color = if (cancelFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                         modifier = Modifier
                             .padding(NuvioTheme.spacing.md)
                             .fillMaxWidth(),
                         textAlign = TextAlign.Center
                     )
                 }
-                Card(
-                    onClick = { onColorSelected(currentChipColor.copy(alpha = alphaPercent / 100f)) },
-                    colors = CardDefaults.colors(
-                        containerColor = NuvioTheme.colors.BackgroundElevated,
-                        focusedContainerColor = NuvioTheme.colors.Primary
-                    ),
-                    border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                var applyFocused by remember { mutableStateOf(false) }
+                Box(
+                    modifier = Modifier.weight(1f)
+                        .heightIn(min = 52.dp)
+                        .clip(RoundedCornerShape(NuvioTheme.radii.sm))
+                        .background(NuvioTheme.colors.Secondary)
+                        .border(
+                            width = if (applyFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                            color = if (applyFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                             shape = RoundedCornerShape(NuvioTheme.radii.sm)
                         )
-                    ),
-                    shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
-                    modifier = Modifier.weight(1f)
+                        .onFocusChanged { applyFocused = it.isFocused }
+                        .settingsClickable { onColorSelected(currentChipColor.copy(alpha = alphaPercent / 100f)) }
+                        .semantics { role = Role.Button },
+                    contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = stringResource(R.string.action_apply),
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary,
+                        color = NuvioTheme.colors.OnSecondary,
                         modifier = Modifier
                             .padding(NuvioTheme.spacing.md)
                             .fillMaxWidth(),
@@ -354,32 +356,24 @@ internal fun ColorOption(
     }
     val swatchDescription = stringResource(R.string.cd_color_swatch, swatchColorLabel)
 
-    Card(
-        onClick = onClick,
+    Box(
         modifier = Modifier
             .size(NuvioTheme.spacing.xxxl)
             .then(modifier)
+            .clip(CircleShape)
+            .border(
+                width = when { isFocused -> 3.dp; isSelected -> 3.dp; else -> 0.dp },
+                color = when { isFocused -> NuvioTheme.colors.FocusRing; isSelected -> NuvioTheme.colors.Secondary; else -> Color.Transparent },
+                shape = CircleShape
+            )
             .onFocusChanged { isFocused = it.isFocused }
+            .settingsClickable(onClick = onClick)
             .semantics {
                 contentDescription = swatchDescription
                 role = Role.RadioButton
                 this.selected = isSelected
             },
-        colors = CardDefaults.colors(
-            containerColor = Color.Transparent
-        ),
-        border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(3.dp),
-                shape = CircleShape
-            ),
-            border = if (isSelected) Border(
-                border = BorderStroke(3.dp, NuvioTheme.colors.Primary),
-                shape = CircleShape
-            ) else Border.None
-        ),
-        shape = CardDefaults.shape(shape = CircleShape),
-        scale = CardDefaults.scale(focusedScale = 1.15f)
+        contentAlignment = Alignment.Center
     ) {
         Box(
             contentAlignment = Alignment.Center,

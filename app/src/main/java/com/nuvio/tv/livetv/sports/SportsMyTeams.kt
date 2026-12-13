@@ -235,20 +235,29 @@ internal fun MyTeamsRows(
         }
     }
 
+    val compact = isCompactSportsWidth()
     // Stops above the hint line at the bottom, so it never sits over a row.
-    Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 28.dp, top = 20.dp, bottom = SportsSpace.Bottom)) {
+    Column(
+        Modifier.fillMaxSize().padding(
+            start = if (compact) 12.dp else 56.dp,
+            end = if (compact) 12.dp else 28.dp,
+            top = if (compact) 12.dp else 20.dp,
+            bottom = if (compact) 12.dp else SportsSpace.Bottom
+        )
+    ) {
         header()
         // 12dp under the top bar, the same as every Sports page (the bar keeps 2dp of its own).
         Spacer(Modifier.height(SportsSpace.RowGap + SportsSpace.RowPad))
-        Row(Modifier.fillMaxWidth().height(TOP_HEIGHT)) {
+        Row(Modifier.fillMaxWidth().height(if (compact) 220.dp else TOP_HEIGHT)) {
             if (loading) {
                 Box(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.Center) {
                     com.nuvio.tv.livetv.ui.LoadingSpinner()
                 }
             } else if (showVideo) {
                 // Something playing: the window on the left, the highlighted game's table beside it.
-                videoSlot(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
-                shownEv?.let { ev ->
+                if (compact) videoSlot(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
+                else videoSlot(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
+                if (!compact) shownEv?.let { ev ->
                     Spacer(Modifier.width(16.dp))
                     Column(Modifier.weight(1f).fillMaxHeight()) {
                         OneLine(
@@ -283,7 +292,7 @@ internal fun MyTeamsRows(
                     onClick = { onOpen(hero) },
                     onLongClick = { onQuickWatch(hero) }
                 )
-                viewModel?.let { vm ->
+                if (!compact) viewModel?.let { vm ->
                     Spacer(Modifier.width(16.dp))
                     GameTablePanel(
                         shownEv, matches[shownEv.id].orEmpty(), settings, vm, Modifier.weight(1f).fillMaxHeight(),
@@ -306,7 +315,7 @@ internal fun MyTeamsRows(
                     Spacer(Modifier.height(10.dp))
                     SportsAction("✎  Follow Teams & Leagues", modifier = Modifier.focusRequester(heroReq), onClick = onPick)
                 }
-                if (videoOn) {
+                if (videoOn && !compact) {
                     Spacer(Modifier.width(16.dp))
                     videoSlot(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
                 }
@@ -317,7 +326,7 @@ internal fun MyTeamsRows(
             LazyColumn(
                 state = columnState,
                 modifier = Modifier.weight(1f).keepFocusWhileHeld(horizontal = false),
-                contentPadding = PaddingValues(bottom = 160.dp)
+                contentPadding = PaddingValues(bottom = if (compact) 24.dp else 160.dp)
             ) {
                 items(page.rows, key = { it.key }) { row ->
                     Column {
@@ -347,7 +356,7 @@ internal fun MyTeamsRows(
                                         }
                                         .focusGroup(),
                                     horizontalArrangement = Arrangement.spacedBy(SportsSpace.Card),
-                                    contentPadding = PaddingValues(start = 6.dp, end = 640.dp, top = 3.dp, bottom = 6.dp)
+                                    contentPadding = PaddingValues(start = 6.dp, end = if (compact) 24.dp else 640.dp, top = 3.dp, bottom = 6.dp)
                                 ) {
                                     itemsIndexed(row.events, key = { _, ev -> ev.id }) { i, ev ->
                                         val key = keyAt(i)

@@ -559,7 +559,7 @@ private fun BreakdownRow(name: String, value: String, fraction: Float) {
                 name,
                 style = MaterialTheme.typography.bodyMedium,
                 color = NuvioTheme.colors.TextPrimary,
-                maxLines = 1,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f)
             )
@@ -621,6 +621,8 @@ private fun BarChart(values: List<Long>, labels: List<String>) {
                     style = MaterialTheme.typography.labelSmall,
                     color = NuvioTheme.colors.TextTertiary,
                     maxLines = 1,
+                    softWrap = false,
+                    overflow = TextOverflow.Visible,
                     modifier = Modifier.weight(1f),
                     textAlign = androidx.compose.ui.text.style.TextAlign.Center
                 )
@@ -645,12 +647,27 @@ private fun TimeSplit(state: StatisticsUiState) {
         NuvioTheme.colors.Info
     )
     val total = segments.sumOf { it.second }
-    Row(
+    val compactStats = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
+    if (compactStats) Column(
+        Modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        TimeSplitDonut(segments, colors, total, 132.dp)
+        TimeSplitLegend(segments, colors, Modifier.fillMaxWidth())
+    } else Row(
         Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(20.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Box(Modifier.size(150.dp), contentAlignment = Alignment.Center) {
+        TimeSplitDonut(segments, colors, total, 150.dp)
+        TimeSplitLegend(segments, colors, Modifier.weight(1f))
+    }
+}
+
+@Composable
+private fun TimeSplitDonut(segments: List<Pair<String, Long>>, colors: List<Color>, total: Long, donutSize: androidx.compose.ui.unit.Dp) {
+        Box(Modifier.size(donutSize), contentAlignment = Alignment.Center) {
             Canvas(Modifier.fillMaxSize()) {
                 val stroke = size.minDimension * 0.16f
                 val inset = stroke / 2
@@ -692,7 +709,11 @@ private fun TimeSplit(state: StatisticsUiState) {
                 )
             }
         }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+}
+
+@Composable
+private fun TimeSplitLegend(segments: List<Pair<String, Long>>, colors: List<Color>, modifier: Modifier) {
+        Column(modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
             segments.forEachIndexed { index, (label, ms) ->
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Box(
@@ -705,7 +726,7 @@ private fun TimeSplit(state: StatisticsUiState) {
                         style = MaterialTheme.typography.bodyMedium,
                         color = NuvioTheme.colors.TextPrimary,
                         modifier = Modifier.weight(1f),
-                        maxLines = 1,
+                        maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
@@ -716,7 +737,6 @@ private fun TimeSplit(state: StatisticsUiState) {
                 }
             }
         }
-    }
 }
 
 private fun fractionOf(value: Long, max: Long): Float =

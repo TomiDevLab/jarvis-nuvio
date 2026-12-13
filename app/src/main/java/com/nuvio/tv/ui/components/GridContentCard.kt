@@ -79,6 +79,8 @@ fun GridContentCard(
     depthSurface: CardDepthSurface = CardDepthSurface.POSTERS,
     showReleaseInfo: Boolean = false,
     onLongPress: (() -> Unit)? = null,
+    /** False where a click is not "open this title" (e.g. trailer cards). */
+    posterPreviewEnabled: Boolean = true,
     onFocused: () -> Unit = {}
 ) {
     val cardShape = remember(posterCardStyle.cornerRadius) { RoundedCornerShape(posterCardStyle.cornerRadius) }
@@ -108,6 +110,7 @@ fun GridContentCard(
     val requestCardWidth = landscapeCardWidth
     val requestWidthPx = remember(density, requestCardWidth) { with(density) { requestCardWidth.roundToPx() }.coerceAtLeast(1) }
     val requestHeightPx = remember(density, cardHeight) { with(density) { cardHeight.roundToPx() }.coerceAtLeast(1) }
+    val posterPreviewController = LocalPosterPreviewController.current
     var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
     val longPressKeyTracker = rememberLongPressKeyTracker()
@@ -121,7 +124,13 @@ fun GridContentCard(
             onClick = {
                 if (longPressTriggered) {
                     longPressTriggered = false
-                } else {
+                } else if (!posterPreviewEnabled ||
+                    posterPreviewController?.show(
+                        item = item,
+                        addonBaseUrl = item.sourceAddonBaseUrl.orEmpty(),
+                        onMoreInfo = onClick
+                    ) != true
+                ) {
                     onClick()
                 }
             },

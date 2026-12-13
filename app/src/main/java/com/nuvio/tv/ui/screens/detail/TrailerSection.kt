@@ -226,6 +226,7 @@ fun TrailerSection(
                     GridContentCard(
                         item = item.preview,
                         onClick = { onTrailerClick(item.trailer) },
+                        posterPreviewEnabled = false,
                         posterCardStyle = landscapeStyle,
                         showLabel = true,
                         imageCrossfade = true,

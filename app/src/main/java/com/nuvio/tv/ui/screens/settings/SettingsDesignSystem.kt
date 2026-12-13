@@ -38,6 +38,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -57,7 +58,9 @@ import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.focusRestorer
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -105,6 +108,28 @@ internal val SettingsPillRadius = NuvioRadii.tokens.full
 internal val SettingsSecondaryCardRadius = NuvioComponents.tokens.settings.secondaryCardRadius
 internal val SettingsRailItemHeight = NuvioComponents.tokens.settings.railItemHeight
 
+// Jarvis glass: lighter blue gradient, frosted rows/cards, cyan selection, gold accents.
+// Fixed (not theme-derived) so Settings reads the same on phone, TV and large windows,
+// while text stays near-white on the blue for contrast.
+internal val JarvisCyan = Color(0xFF2DD4EE)
+internal val JarvisCyanSoft = Color(0xFF8FE9F7)
+internal val JarvisGold = Color(0xFFF2C14E)
+internal val JarvisGlassFill = Color.White.copy(alpha = 0.08f)
+internal val JarvisGlassFillStrong = Color.White.copy(alpha = 0.14f)
+internal val JarvisGlassBorder = JarvisCyan.copy(alpha = 0.28f)
+internal val JarvisTextPrimary = Color(0xFFF4FAFF)
+internal val JarvisTextSecondary = Color(0xFFC7DCEC)
+
+internal fun jarvisGlassBrush(): Brush = Brush.linearGradient(
+    colors = listOf(Color(0xFF16456E), Color(0xFF0E3358), Color(0xFF0A2444), Color(0xFF071A33))
+)
+
+/** Phone / narrow window: single-column Settings. 840dp = Material expanded breakpoint. */
+@Composable
+@androidx.compose.runtime.ReadOnlyComposable
+internal fun isCompactSettingsWidth(): Boolean =
+    LocalConfiguration.current.screenWidthDp < 840
+
 internal val SettingsZenRowShape = RoundedCornerShape(12.dp)
 internal val SettingsHorizonRowShape = RoundedCornerShape(10.dp)
 internal val SettingsHorizonGroupShape = RoundedCornerShape(16.dp)
@@ -137,7 +162,7 @@ internal fun isFlatSettingsStyle(): Boolean = NuvioTheme.settingsUiStyle != Sett
 
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
-internal fun settingsFocusFillColor(): Color = NuvioTheme.colors.TextPrimary.copy(alpha = 0.1f)
+internal fun settingsFocusFillColor(): Color = JarvisCyan.copy(alpha = 0.24f)
 
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
@@ -161,32 +186,26 @@ internal fun settingsTallRowShape(): RoundedCornerShape =
     if (isFlatSettingsStyle()) settingsRowShape() else RoundedCornerShape(SettingsSecondaryCardRadius)
 
 @Composable
-internal fun settingsRowColors(): CardColors = if (isFlatSettingsStyle()) {
-    CardDefaults.colors(
-        containerColor = Color.Transparent,
-        focusedContainerColor = settingsFocusFillColor()
-    )
-} else {
-    CardDefaults.colors(
-        containerColor = NuvioTheme.colors.Background,
-        focusedContainerColor = NuvioTheme.colors.Background
-    )
-}
+internal fun settingsRowColors(): CardColors = CardDefaults.colors(
+    containerColor = JarvisGlassFill,
+    focusedContainerColor = JarvisCyan.copy(alpha = 0.24f),
+    pressedContainerColor = JarvisCyan.copy(alpha = 0.32f)
+)
 
 @Composable
 internal fun settingsRowBorder(
     contentAlpha: Float = 1f,
     shape: RoundedCornerShape = settingsRowShape()
-): CardBorder = if (isFlatSettingsStyle()) {
-    CardDefaults.border(border = Border.None, focusedBorder = Border.None)
-} else {
-    CardDefaults.border(
-        focusedBorder = Border(
-            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs, alpha = contentAlpha),
-            shape = shape
-        )
+): CardBorder = CardDefaults.border(
+    border = Border(
+        border = BorderStroke(NuvioTheme.spacing.hairline, JarvisGlassBorder.copy(alpha = 0.28f * contentAlpha)),
+        shape = shape
+    ),
+    focusedBorder = Border(
+        border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan.copy(alpha = contentAlpha)),
+        shape = shape
     )
-}
+)
 
 internal object SettingsTestTags {
     const val ROW_ICON = "settings_row_icon"
@@ -225,10 +244,15 @@ internal fun SettingsStandaloneScaffold(
     classicContainer: Boolean = true,
     content: @Composable ColumnScope.() -> Unit
 ) {
+    val compact = isCompactSettingsWidth()
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .padding(horizontal = NuvioTheme.spacing.xxl, vertical = NuvioTheme.spacing.xl)
+            .background(jarvisGlassBrush())
+            .padding(
+                horizontal = if (compact) 12.dp else NuvioTheme.spacing.xxl,
+                vertical = if (compact) 12.dp else NuvioTheme.spacing.xl
+            )
     ) {
         SettingsWorkspaceSurface(
             modifier = Modifier
@@ -258,10 +282,10 @@ internal fun SettingsBrandPanel(
     Column(
         modifier = modifier
             .clip(RoundedCornerShape(SettingsContainerRadius))
-            .background(NuvioTheme.colors.BackgroundElevated)
+            .background(JarvisGlassFillStrong)
             .border(
                 width = NuvioTheme.spacing.hairline,
-                color = NuvioTheme.colors.Border,
+                color = JarvisGlassBorder,
                 shape = RoundedCornerShape(SettingsContainerRadius)
             )
             .padding(26.dp),
@@ -337,25 +361,19 @@ internal fun SettingsWorkspaceSurface(
     classicContainer: Boolean = true,
     content: @Composable BoxScope.() -> Unit
 ) {
-    if (isFlatSettingsStyle() || !classicContainer) {
-        Box(
-            modifier = modifier.padding(horizontal = NuvioTheme.spacing.md, vertical = NuvioTheme.spacing.sm),
-            content = content
-        )
-    } else {
-        Box(
-            modifier = modifier
-                .clip(RoundedCornerShape(SettingsContainerRadius))
-                .background(NuvioTheme.colors.BackgroundElevated)
-                .border(
-                    width = NuvioTheme.spacing.hairline,
-                    color = NuvioTheme.colors.Border,
-                    shape = RoundedCornerShape(SettingsContainerRadius)
-                )
-                .padding(20.dp),
-            content = content
-        )
-    }
+    val compact = isCompactSettingsWidth()
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(SettingsContainerRadius))
+            .background(jarvisGlassBrush())
+            .border(
+                width = NuvioTheme.spacing.hairline,
+                color = JarvisGlassBorder,
+                shape = RoundedCornerShape(SettingsContainerRadius)
+            )
+            .padding(if (compact) 12.dp else 20.dp),
+        content = content
+    )
 }
 
 @Composable
@@ -372,7 +390,9 @@ internal fun SettingsRailButton(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val zen = isFlatSettingsStyle()
-    val railShape = if (zen) SettingsZenRowShape else RoundedCornerShape(SettingsPillRadius)
+    val compact = isCompactSettingsWidth()
+    val railShape = if (compact) RoundedCornerShape(16.dp)
+        else if (zen) SettingsZenRowShape else RoundedCornerShape(SettingsPillRadius)
     val appliedModifier = if (focusRequester != null) {
         modifier.focusRequester(focusRequester)
     } else {
@@ -385,7 +405,7 @@ internal fun SettingsRailButton(
         modifier = appliedModifier
             .padding(top = NuvioTheme.spacing.xxs, bottom = NuvioTheme.spacing.xxs)
             .fillMaxWidth()
-            .heightIn(min = SettingsRailItemHeight)
+            .heightIn(min = maxOf(SettingsRailItemHeight, 56.dp))
             .onFocusChanged { state ->
                 val nowFocused = state.isFocused
                 if (isFocused != nowFocused) {
@@ -400,33 +420,34 @@ internal fun SettingsRailButton(
             },
         colors = CardDefaults.colors(
             containerColor = when {
+                showSelected -> JarvisCyan.copy(alpha = 0.26f)
+                compact -> JarvisGlassFill
                 zen -> Color.Transparent
-                showSelected -> NuvioTheme.colors.BackgroundCard
-                else -> NuvioTheme.colors.Background
+                else -> JarvisGlassFill
             },
-            focusedContainerColor = if (zen) settingsFocusFillColor() else NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.30f),
+            pressedContainerColor = JarvisCyan.copy(alpha = 0.38f)
         ),
-        border = if (zen) {
-            CardDefaults.border(border = Border.None, focusedBorder = Border.None)
-        } else {
-            CardDefaults.border(
-                border = if (showSelected) Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None,
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                )
+        border = CardDefaults.border(
+            border = Border(
+                border = BorderStroke(
+                    NuvioTheme.spacing.hairline,
+                    if (showSelected) JarvisCyan else JarvisGlassBorder.copy(alpha = 0.20f)
+                ),
+                shape = railShape
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan),
+                shape = railShape
             )
-        },
+        ),
         shape = CardDefaults.shape(railShape),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
     ) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .heightIn(min = SettingsRailItemHeight),
+                .heightIn(min = maxOf(SettingsRailItemHeight, 56.dp)),
             contentAlignment = Alignment.CenterStart
         ) {
             Row(
@@ -440,18 +461,14 @@ internal fun SettingsRailButton(
                     modifier = Modifier.weight(1f),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    if (zen) {
-                        Box(
-                            modifier = Modifier
-                                .width(3.dp)
-                                .height(16.dp)
-                                .clip(RoundedCornerShape(SettingsPillRadius))
-                                .background(
-                                    if (showSelected) NuvioTheme.colors.Secondary else Color.Transparent
-                                )
-                        )
-                        Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
-                    }
+                    Box(
+                        modifier = Modifier
+                            .width(3.dp)
+                            .height(20.dp)
+                            .clip(RoundedCornerShape(SettingsPillRadius))
+                            .background(if (showSelected) JarvisGold else Color.Transparent)
+                    )
+                    Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
                     if (rawIconRes != null) {
                         Image(
                             painter = rememberRawSvgPainter(rawIconRes),
@@ -459,15 +476,15 @@ internal fun SettingsRailButton(
                             modifier = Modifier.size(18.dp),
                             contentScale = ContentScale.Fit,
                             colorFilter = ColorFilter.tint(
-                                if (isSelected || isFocused) NuvioTheme.colors.TextPrimary else NuvioTheme.colors.TextSecondary
+                                if (isSelected || isFocused) JarvisCyanSoft else JarvisTextSecondary
                             )
                         )
                     } else if (icon != null) {
                         Icon(
                             imageVector = icon,
                             contentDescription = null,
-                            tint = if (isSelected || isFocused) NuvioTheme.colors.TextPrimary else NuvioTheme.colors.TextSecondary,
-                            modifier = Modifier.size(18.dp)
+                            tint = if (isSelected || isFocused) JarvisCyanSoft else JarvisTextSecondary,
+                            modifier = Modifier.size(20.dp)
                         )
                     }
 
@@ -475,25 +492,35 @@ internal fun SettingsRailButton(
                         Spacer(modifier = Modifier.width(10.dp))
                     }
 
-                    FocusMarqueeText(
-                        text = title,
-                        focused = isFocused,
-                        modifier = Modifier.clearAndSetSemantics {},
-                        style = MaterialTheme.typography.titleMedium.copy(
-                            fontWeight = if (isSelected || isFocused) FontWeight.SemiBold else FontWeight.Medium
-                        ),
-                        color = if (isSelected || isFocused) NuvioTheme.colors.TextPrimary else NuvioTheme.colors.TextSecondary,
-                    )
+                    if (compact) {
+                        Text(
+                            text = title,
+                            modifier = Modifier.weight(1f).clearAndSetSemantics {},
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = if (isSelected || isFocused) FontWeight.SemiBold else FontWeight.Medium
+                            ),
+                            color = JarvisTextPrimary,
+                            softWrap = true
+                        )
+                    } else {
+                        FocusMarqueeText(
+                            text = title,
+                            focused = isFocused,
+                            modifier = Modifier.clearAndSetSemantics {},
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = if (isSelected || isFocused) FontWeight.SemiBold else FontWeight.Medium
+                            ),
+                            color = if (isSelected || isFocused) JarvisTextPrimary else JarvisTextSecondary,
+                        )
+                    }
                 }
 
-                if (!zen) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                        contentDescription = null,
-                        tint = NuvioTheme.colors.TextTertiary,
-                        modifier = Modifier.size(18.dp)
-                    )
-                }
+                Icon(
+                    imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                    contentDescription = null,
+                    tint = if (showSelected) JarvisGold else JarvisTextSecondary,
+                    modifier = Modifier.size(20.dp)
+                )
             }
         }
     }
@@ -553,23 +580,15 @@ internal fun SettingsTopBarTab(
                 }
             },
         colors = CardDefaults.colors(
-            containerColor = if (showSelected) {
-                NuvioTheme.colors.Secondary.copy(alpha = 0.18f)
-            } else {
-                Color.Transparent
-            },
-            focusedContainerColor = if (glideIndicator) {
-                Color.Transparent
-            } else {
-                NuvioTheme.colors.Secondary
-            }
+            containerColor = if (showSelected) JarvisCyan.copy(alpha = 0.26f) else JarvisGlassFill,
+            focusedContainerColor = if (glideIndicator) Color.Transparent else JarvisCyan.copy(alpha = 0.34f)
         ),
         border = CardDefaults.border(border = Border.None, focusedBorder = Border.None),
         shape = CardDefaults.shape(RoundedCornerShape(SettingsPillRadius)),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 18.dp, vertical = 10.dp),
+            modifier = Modifier.heightIn(min = 48.dp).padding(horizontal = 18.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             if (rawIconRes != null) {
@@ -603,60 +622,98 @@ internal fun SettingsTopBarTab(
     }
 }
 
+/** Phone header: 48dp back target + wrapping title, gold accent. */
+@Composable
+internal fun SettingsCompactHeader(
+    title: String,
+    showBack: Boolean,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Row(
+        modifier = modifier.fillMaxWidth().heightIn(min = 56.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        if (showBack) {
+            Card(
+                onClick = onBack,
+                modifier = Modifier.size(48.dp).semantics { role = Role.Button; contentDescription = "Back" },
+                colors = CardDefaults.colors(
+                    containerColor = JarvisGlassFillStrong,
+                    focusedContainerColor = JarvisCyan.copy(alpha = 0.34f),
+                    pressedContainerColor = JarvisCyan.copy(alpha = 0.42f)
+                ),
+                border = CardDefaults.border(
+                    border = Border(BorderStroke(NuvioTheme.spacing.hairline, JarvisGlassBorder), RoundedCornerShape(14.dp)),
+                    focusedBorder = Border(BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan), RoundedCornerShape(14.dp))
+                ),
+                shape = CardDefaults.shape(RoundedCornerShape(14.dp)),
+                scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
+            ) {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = null,
+                        tint = JarvisGold,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+            }
+            Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
+        }
+        Box(
+            modifier = Modifier.width(4.dp).height(28.dp)
+                .clip(RoundedCornerShape(SettingsPillRadius)).background(JarvisGold)
+        )
+        Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
+        Text(
+            text = title,
+            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.SemiBold),
+            color = JarvisTextPrimary,
+            softWrap = true,
+            modifier = Modifier.weight(1f)
+        )
+    }
+}
+
 @Composable
 internal fun SettingsDetailHeader(
     title: String,
     subtitle: String,
     modifier: Modifier = Modifier
 ) {
-    when (NuvioTheme.settingsUiStyle) {
-        SettingsUiStyle.ZEN -> Column(
-            modifier = modifier
-                .fillMaxWidth()
-                .padding(start = settingsHeaderInset(), bottom = NuvioTheme.spacing.sm),
-            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
-        ) {
+    val compact = isCompactSettingsWidth()
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(start = if (compact) 4.dp else settingsHeaderInset(), bottom = NuvioTheme.spacing.sm),
+        verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xs)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                modifier = Modifier
+                    .width(4.dp)
+                    .height(28.dp)
+                    .clip(RoundedCornerShape(SettingsPillRadius))
+                    .background(JarvisGold)
+            )
+            Spacer(modifier = Modifier.width(NuvioTheme.spacing.md))
             Text(
                 text = title,
-                style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.SemiBold),
-                color = NuvioTheme.colors.TextPrimary
-            )
-            Text(
-                text = subtitle,
-                style = MaterialTheme.typography.bodyMedium,
-                color = NuvioTheme.colors.TextTertiary
+                style = (if (compact) MaterialTheme.typography.headlineSmall
+                    else MaterialTheme.typography.headlineMedium)
+                    .copy(fontWeight = FontWeight.SemiBold),
+                color = JarvisTextPrimary,
+                softWrap = true,
+                modifier = Modifier.weight(1f)
             )
         }
-        SettingsUiStyle.HORIZON -> Column(
-            modifier = modifier
-                .fillMaxWidth()
-                .padding(start = settingsHeaderInset(), bottom = NuvioTheme.spacing.sm),
-            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xs)
-        ) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.headlineLarge.copy(fontWeight = FontWeight.SemiBold),
-                color = NuvioTheme.colors.TextPrimary
-            )
+        if (subtitle.isNotBlank()) {
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.bodyMedium,
-                color = NuvioTheme.colors.TextSecondary
-            )
-        }
-        SettingsUiStyle.CLASSIC -> Column(
-            modifier = modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(6.dp)
-        ) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.headlineMedium,
-                color = NuvioTheme.colors.TextPrimary
-            )
-            Text(
-                text = subtitle,
-                style = MaterialTheme.typography.bodyMedium,
-                color = NuvioTheme.colors.TextSecondary
+                color = JarvisTextSecondary,
+                softWrap = true
             )
         }
     }
@@ -669,68 +726,43 @@ internal fun SettingsGroupCard(
     subtitle: String? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
-    when (NuvioTheme.settingsUiStyle) {
-        SettingsUiStyle.ZEN, SettingsUiStyle.HORIZON -> Column(
-            modifier = modifier
-                .fillMaxWidth()
-                .padding(top = NuvioTheme.spacing.xs),
-            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
-        ) {
-            if (!title.isNullOrBlank()) {
-                Text(
-                    text = title.uppercase(),
-                    style = MaterialTheme.typography.labelMedium,
-                    letterSpacing = 1.2.sp,
-                    color = NuvioTheme.colors.TextTertiary,
-                    modifier = Modifier.padding(start = NuvioTheme.spacing.lg)
-                )
-            }
-            if (!subtitle.isNullOrBlank()) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = NuvioTheme.colors.TextTertiary.copy(alpha = 0.8f),
-                    modifier = Modifier.padding(start = NuvioTheme.spacing.lg)
-                )
-            }
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(settingsGroupShape())
-                    .background(NuvioTheme.colors.BackgroundCard.copy(alpha = 0.55f))
-                    .padding(NuvioTheme.spacing.sm),
-                verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xxs)
-            ) {
-                content()
-            }
+    val compact = isCompactSettingsWidth()
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
+    ) {
+        if (!title.isNullOrBlank()) {
+            Text(
+                text = title.uppercase(),
+                style = MaterialTheme.typography.labelMedium,
+                letterSpacing = 1.2.sp,
+                color = JarvisCyanSoft,
+                softWrap = true,
+                modifier = Modifier.padding(start = if (compact) 4.dp else NuvioTheme.spacing.lg)
+            )
         }
-        SettingsUiStyle.CLASSIC -> Column(
-            modifier = modifier
+        if (!subtitle.isNullOrBlank()) {
+            Text(
+                text = subtitle,
+                style = MaterialTheme.typography.bodySmall,
+                color = JarvisTextSecondary,
+                softWrap = true,
+                modifier = Modifier.padding(start = if (compact) 4.dp else NuvioTheme.spacing.lg)
+            )
+        }
+        Column(
+            modifier = Modifier
                 .fillMaxWidth()
                 .clip(settingsGroupShape())
-                .background(NuvioTheme.colors.BackgroundCard)
+                .background(JarvisGlassFill)
                 .border(
                     width = NuvioTheme.spacing.hairline,
-                    color = NuvioTheme.colors.Border,
+                    color = JarvisGlassBorder.copy(alpha = 0.20f),
                     shape = settingsGroupShape()
                 )
-                .padding(14.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
+                .padding(if (compact) 8.dp else NuvioTheme.spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xxs)
         ) {
-            if (!title.isNullOrBlank()) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.titleMedium,
-                    color = NuvioTheme.colors.TextPrimary
-                )
-            }
-            if (!subtitle.isNullOrBlank()) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = NuvioTheme.colors.TextSecondary
-                )
-            }
             content()
         }
     }
@@ -750,6 +782,7 @@ internal fun SettingsToggleRow(
     expandSubtitleOnFocus: Boolean = false
 ) {
     val contentAlpha = if (enabled) 1f else 0.4f
+    val compact = isCompactSettingsWidth()
     var isFocused by remember { mutableStateOf(false) }
 
     Card(
@@ -783,7 +816,7 @@ internal fun SettingsToggleRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 62.dp)
-                .padding(horizontal = 18.dp, vertical = NuvioTheme.spacing.md),
+                .padding(horizontal = if (compact) 14.dp else 18.dp, vertical = NuvioTheme.spacing.md),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
@@ -792,9 +825,10 @@ internal fun SettingsToggleRow(
                     Text(
                         text = title,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary.copy(alpha = contentAlpha),
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
+                        color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                        maxLines = if (compact) Int.MAX_VALUE else 1,
+                        overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                        softWrap = true,
                         modifier = Modifier.weight(1f, fill = false)
                     )
                     if (titleTrailingIcon != null) {
@@ -812,9 +846,11 @@ internal fun SettingsToggleRow(
                     Text(
                         text = subtitle,
                         style = MaterialTheme.typography.bodySmall,
-                        color = NuvioTheme.colors.TextSecondary.copy(alpha = contentAlpha),
-                        maxLines = if (expandSubtitleOnFocus && isFocused) 8 else 3,
-                        overflow = TextOverflow.Ellipsis
+                        color = JarvisTextSecondary.copy(alpha = contentAlpha),
+                        maxLines = if (compact) Int.MAX_VALUE
+                            else if (expandSubtitleOnFocus && isFocused) 8 else 3,
+                        overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                        softWrap = true
                     )
                 }
             }
@@ -842,9 +878,10 @@ internal fun SettingsActionRow(
     leadingIcon: ImageVector? = null,
     @RawRes leadingRawIconRes: Int? = null,
     leadingArtworkSize: Dp = NuvioTheme.spacing.xl,
-    valueColor: Color = NuvioTheme.colors.TextSecondary
+    valueColor: Color = JarvisCyanSoft
 ) {
     val contentAlpha = if (enabled) 1f else 0.4f
+    val compact = isCompactSettingsWidth()
     var isFocused by remember { mutableStateOf(false) }
 
     Card(
@@ -874,7 +911,7 @@ internal fun SettingsActionRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 62.dp)
-                .padding(horizontal = 18.dp, vertical = NuvioTheme.spacing.md),
+                .padding(horizontal = if (compact) 14.dp else 18.dp, vertical = NuvioTheme.spacing.md),
             verticalAlignment = Alignment.CenterVertically
         ) {
             if (leadingRawIconRes != null) {
@@ -896,9 +933,10 @@ internal fun SettingsActionRow(
                     Text(
                         text = title,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary.copy(alpha = contentAlpha),
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
+                        color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                        maxLines = if (compact) Int.MAX_VALUE else 1,
+                        overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                        softWrap = true,
                         modifier = Modifier.weight(1f, fill = false)
                     )
                     if (titleTrailingIcon != null) {
@@ -916,21 +954,35 @@ internal fun SettingsActionRow(
                     Text(
                         text = subtitle,
                         style = MaterialTheme.typography.bodySmall,
-                        color = NuvioTheme.colors.TextSecondary.copy(alpha = contentAlpha),
-                        maxLines = 3,
-                        overflow = TextOverflow.Ellipsis
+                        color = JarvisTextSecondary.copy(alpha = contentAlpha),
+                        maxLines = if (compact) Int.MAX_VALUE else 3,
+                        overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                        softWrap = true
+                    )
+                }
+                // On a phone the value goes under the title at full width. Beside the
+                // title it squeezed the text column to a few dp (letter-by-letter).
+                if (compact && !value.isNullOrBlank()) {
+                    Spacer(modifier = Modifier.height(NuvioTheme.spacing.xs))
+                    Text(
+                        text = value,
+                        style = MaterialTheme.typography.labelLarge,
+                        color = valueColor.copy(alpha = contentAlpha),
+                        softWrap = true,
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
             }
 
-            if (!value.isNullOrBlank()) {
+            if (!compact && !value.isNullOrBlank()) {
                 Spacer(modifier = Modifier.width(10.dp))
                 Text(
                     text = value,
                     style = MaterialTheme.typography.labelLarge,
                     color = valueColor.copy(alpha = contentAlpha),
-                    maxLines = 1,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
+                    softWrap = true,
                     modifier = Modifier.widthIn(max = 260.dp)
                 )
             }
@@ -939,8 +991,8 @@ internal fun SettingsActionRow(
             Icon(
                 imageVector = trailingIcon,
                 contentDescription = null,
-                tint = NuvioTheme.colors.TextTertiary.copy(alpha = contentAlpha),
-                modifier = Modifier.size(18.dp)
+                tint = JarvisGold.copy(alpha = contentAlpha),
+                modifier = Modifier.size(20.dp)
             )
         }
     }
@@ -998,8 +1050,8 @@ internal fun <T> SettingsSingleChoiceDialog(
                                 this.selected = isSelected
                             },
                         colors = CardDefaults.colors(
-                            containerColor = if (isSelected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
-                            focusedContainerColor = NuvioTheme.colors.FocusBackground
+                            containerColor = if (isSelected) JarvisCyan.copy(alpha = 0.28f) else JarvisGlassFill,
+                            focusedContainerColor = JarvisCyan.copy(alpha = 0.36f)
                         ),
                         shape = CardDefaults.shape(RoundedCornerShape(10.dp)),
                         scale = CardDefaults.scale(focusedScale = 1f)
@@ -1202,10 +1254,11 @@ internal fun SettingsDialogActionButton(
     Button(
         onClick = onClick,
         enabled = enabled,
-        modifier = modifier,
+        modifier = modifier.heightIn(min = 48.dp),
         colors = ButtonDefaults.colors(
-            containerColor = if (primary) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
-            contentColor = NuvioTheme.colors.TextPrimary
+            containerColor = if (primary) JarvisCyan.copy(alpha = 0.32f) else JarvisGlassFillStrong,
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.42f),
+            contentColor = JarvisTextPrimary
         )
     ) {
         Text(
@@ -1246,41 +1299,19 @@ internal fun SettingsChoiceChip(
             }
         },
         colors = CardDefaults.colors(
-            containerColor = when {
-                zen && selected -> NuvioTheme.colors.Secondary.copy(alpha = 0.18f)
-                zen -> Color.Transparent
-                selected -> NuvioTheme.colors.FocusRing.copy(alpha = 0.2f)
-                else -> NuvioTheme.colors.Background
-            },
-            focusedContainerColor = when {
-                zen -> settingsFocusFillColor()
-                selected -> NuvioTheme.colors.FocusRing.copy(alpha = 0.2f)
-                else -> NuvioTheme.colors.Background
-            }
+            containerColor = if (selected) JarvisCyan.copy(alpha = 0.28f) else JarvisGlassFill,
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.34f)
         ),
-        border = if (zen) {
-            CardDefaults.border(
-                border = if (selected) Border(
-                    border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Secondary.copy(alpha = 0.6f)),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None,
-                focusedBorder = if (selected) Border(
-                    border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Secondary.copy(alpha = 0.6f)),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None
+        border = CardDefaults.border(
+            border = Border(
+                border = BorderStroke(NuvioTheme.spacing.hairline, if (selected) JarvisGold else JarvisGlassBorder.copy(alpha = 0.20f)),
+                shape = RoundedCornerShape(SettingsPillRadius)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan),
+                shape = RoundedCornerShape(SettingsPillRadius)
             )
-        } else {
-            CardDefaults.border(
-                border = if (selected) Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None,
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                )
-            )
-        },
+        ),
         shape = CardDefaults.shape(RoundedCornerShape(SettingsPillRadius)),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
     ) {
@@ -1289,8 +1320,9 @@ internal fun SettingsChoiceChip(
             style = MaterialTheme.typography.labelMedium.copy(
                 textDirection = label.contentTextDirection()
             ),
-            color = if (selected || isFocused) NuvioTheme.colors.TextPrimary else NuvioTheme.colors.TextSecondary,
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.lg, vertical = 10.dp)
+            color = JarvisTextPrimary,
+            softWrap = true,
+            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.lg, vertical = 16.dp)
         )
     }
 }
@@ -1301,17 +1333,11 @@ internal fun SettingsTogglePill(
     enabled: Boolean
 ) {
     val alpha = if (enabled) 1f else 0.35f
-    val zen = isFlatSettingsStyle()
     val trackColor = when {
-        zen && checked -> NuvioTheme.colors.Secondary.copy(alpha = 0.9f * alpha)
-        checked -> NuvioTheme.colors.Secondary.copy(alpha = 0.35f * alpha)
-        else -> NuvioTheme.colors.Border.copy(alpha = alpha)
+        checked -> JarvisCyan.copy(alpha = 0.9f * alpha)
+        else -> Color.White.copy(alpha = 0.18f * alpha)
     }
-    val knobColor = if (zen && checked) {
-        NuvioTheme.colors.OnSecondary.copy(alpha = alpha)
-    } else {
-        Color.White.copy(alpha = alpha)
-    }
+    val knobColor = if (checked) JarvisGold.copy(alpha = alpha) else Color.White.copy(alpha = alpha)
     Box(
         modifier = Modifier
             .width(46.dp)

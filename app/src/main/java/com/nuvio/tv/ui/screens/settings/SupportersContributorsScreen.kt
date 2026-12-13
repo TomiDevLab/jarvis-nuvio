@@ -172,12 +172,54 @@ fun SupportersContributorsScreen(
         pendingContributorRestoreKey = null
     }
 
+    val compact = isCompactSettingsWidth()
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .padding(horizontal = 36.dp, vertical = 28.dp)
+            .background(jarvisGlassBrush())
+            .padding(
+                horizontal = if (compact) 12.dp else 36.dp,
+                vertical = if (compact) 12.dp else 28.dp
+            )
     ) {
-        Row(
+        if (compact) {
+            Column(
+                modifier = Modifier.fillMaxSize(),
+                verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
+            ) {
+                SupporterMembershipPanel(
+                    state = uiState.membership,
+                    supportUrl = SUPPORT_URL,
+                    modifier = Modifier.weight(0.42f).fillMaxWidth(),
+                    actionFocusRequester = membershipActionFocusRequester,
+                    backFocusRequester = membershipBackFocusRequester,
+                    showQr = showMembershipQr,
+                    onShowQr = { showMembershipQr = true },
+                    onHideQr = { showMembershipQr = false },
+                    onRefresh = viewModel::refreshMembership
+                )
+                SupportersContentPanel(
+                    uiState = uiState,
+                    leftFocusRequester = if (showMembershipQr) {
+                        membershipBackFocusRequester
+                    } else {
+                        membershipActionFocusRequester
+                    },
+                    tabFocusRequesters = tabFocusRequesters,
+                    supporterFocusRequesters = supporterFocusRequesters,
+                    sponsorFocusRequesters = sponsorFocusRequesters,
+                    contributorFocusRequesters = contributorFocusRequesters,
+                    onSelectTab = viewModel::onSelectTab,
+                    onRetrySupporters = viewModel::retrySupporters,
+                    onRetrySponsors = viewModel::retrySponsors,
+                    onRetryContributors = viewModel::retryContributors,
+                    onSupporterClick = viewModel::onSupporterSelected,
+                    onSponsorClick = viewModel::onSponsorSelected,
+                    onContributorClick = viewModel::onContributorSelected,
+                    modifier = Modifier.weight(0.58f).fillMaxWidth()
+                )
+            }
+        } else Row(
             modifier = Modifier.fillMaxSize(),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xl)
         ) {

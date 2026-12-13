@@ -247,6 +247,10 @@ fun SettingsScreen(
 
     val isRtl = isRtlLayout()
     val isHorizonStyle = NuvioTheme.settingsUiStyle == SettingsUiStyle.HORIZON
+    // Phone / narrow window (<840dp): single-column list, tap opens full-screen detail.
+    // TV and large windows keep the two-pane layout below, D-pad behaviour unchanged.
+    val compact = isCompactSettingsWidth()
+    var mobileDetailOpen by rememberSaveable { mutableStateOf(false) }
     var selectedCategory by rememberSaveable {
         mutableStateOf(
             visibleSections.firstOrNull { it.category != SettingsCategory.SEARCH }?.category ?: SettingsCategory.APPEARANCE
@@ -307,6 +311,7 @@ fun SettingsScreen(
             integrationHubReturnSection = IntegrationSettingsSection.Hub
         }
         selectedCategory = result.category
+        mobileDetailOpen = true
         pendingContentFocusCategory = result.category.takeIf { searchJump == null }
         pendingContentFocusRequestId += 1L
     }
@@ -418,10 +423,26 @@ fun SettingsScreen(
         }
     }
 
+    val onMobileBack: () -> Unit = {
+        detailHasFocus = false
+        allowDetailAutofocus = false
+        if (returnToSearch) {
+            searchJump = null
+            returnToSearch = false
+            selectedCategory = SettingsCategory.SEARCH
+            mobileDetailOpen = true
+        } else {
+            mobileDetailOpen = false
+        }
+    }
+    // Registered before the detail pane's own handlers (e.g. integrations hub), so those
+    // still win first; this then steps from a phone detail back to the category list.
+    BackHandler(enabled = compact && mobileDetailOpen) { onMobileBack() }
+
     // Back inside the options pane returns to the category rail before it leaves settings, the
     // way back inside a row returns to the start of that row. Anything the pane declares itself,
     // such as the integrations sub sections, composes later and so is asked first.
-    BackHandler(enabled = detailHasFocus) {
+    BackHandler(enabled = detailHasFocus && !compact) {
         // Cleared up front rather than after the request. The rail reports its own focus a frame
         // later, and until it does a second quick press would be consumed here again instead of
         // leaving settings. The result of the request is deliberately not read: either way this
@@ -446,6 +467,7 @@ fun SettingsScreen(
             searchJump = null
             returnToSearch = false
             allowDetailAutofocus = true
+            mobileDetailOpen = true
             selectedCategory = SettingsCategory.SHARING
             pendingContentFocusCategory = SettingsCategory.SHARING
             pendingContentFocusRequestId += 1L
@@ -459,6 +481,7 @@ fun SettingsScreen(
             searchJump = null
             returnToSearch = false
             allowDetailAutofocus = true
+            mobileDetailOpen = true
             selectedCategory = SettingsCategory.VPN
             pendingContentFocusCategory = SettingsCategory.VPN
             pendingContentFocusRequestId += 1L
@@ -480,7 +503,7 @@ fun SettingsScreen(
         if (allowDetailAutofocus) {
             pendingContentFocusCategory = selectedCategory
             pendingContentFocusRequestId += 1L
-        } else {
+        } else if (!compact) {
             runCatching { railContainerFocusRequester.requestFocus() }
         }
     }
@@ -527,11 +550,15 @@ fun SettingsScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(NuvioTheme.colors.Background)
+            .background(jarvisGlassBrush())
             .padding(
-                start = NuvioTheme.spacing.xxl,
-                end = NuvioTheme.spacing.xxl,
-                top = if (showBuiltInHeader) NuvioTheme.spacing.xl else 68.dp,
+                start = if (compact) 12.dp else NuvioTheme.spacing.xxl,
+                end = if (compact) 12.dp else NuvioTheme.spacing.xxl,
+                top = when {
+                    !showBuiltInHeader -> 68.dp
+                    compact -> 12.dp
+                    else -> NuvioTheme.spacing.xl
+                },
                 bottom = NuvioTheme.spacing.xl
             )
     ) {
@@ -560,6 +587,7 @@ fun SettingsScreen(
                         integrationHubReturnSection = IntegrationSettingsSection.Hub
                     }
                     allowDetailAutofocus = true
+                    mobileDetailOpen = true
                     selectedCategory = section.category
                     pendingContentFocusCategory = section.category
                     pendingContentFocusRequestId += 1L
@@ -594,7 +622,93 @@ fun SettingsScreen(
                 }
             }
 
-            if (isHorizonStyle) {
+            if (compact) {
+                Column(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
+                ) {
+                    SettingsCompactHeader(
+                        title = if (mobileDetailOpen) {
+                            visibleSections.firstOrNull { it.category == selectedCategory }?.title
+                                ?: stringResource(R.string.nav_settings)
+                        } else {
+                            stringResource(R.string.nav_settings)
+                        },
+                        showBack = mobileDetailOpen,
+                        onBack = onMobileBack
+                    )
+                    if (!mobileDetailOpen) {
+                        LazyColumn(
+                            modifier = Modifier.fillMaxSize(),
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                            contentPadding = PaddingValues(bottom = NuvioTheme.spacing.xl)
+                        ) {
+                            itemsIndexed(
+                                items = visibleSections,
+                                key = { _, section -> section.category }
+                            ) { index, section ->
+                                Column {
+                                    if (visibleCategories.startsNewGroup(index)) {
+                                        SettingsRailDivider()
+                                    }
+                                    SettingsRailButton(
+                                        onFocused = { railFocusCategoryName = section.category.name },
+                                        title = section.title,
+                                        icon = section.icon,
+                                        rawIconRes = section.rawIconRes,
+                                        isSelected = selectedCategory == section.category,
+                                        focusRequester = railFocusRequesters[section.category],
+                                        onClick = { onSectionClick(section) }
+                                    )
+                                }
+                            }
+                        }
+                    } else {
+                        Box(
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
+                                .onFocusChanged { state -> detailHasFocus = state.hasFocus }
+                        ) {
+                            SettingsDetailPane(
+                                selectedCategory = selectedCategory,
+                                searchPane = searchPane,
+                                searchJump = searchJump?.takeIf { it.destination.category == selectedCategory },
+                                isEssentialMode = isEssentialMode,
+                                allowDetailAutofocus = allowDetailAutofocus,
+                                contentFocusRequesters = contentFocusRequesters,
+                                experienceModeViewModel = experienceModeViewModel,
+                                integrationSection = integrationSection,
+                                onSelectIntegrationSection = { section ->
+                                    if (section != IntegrationSettingsSection.Hub) {
+                                        integrationHubReturnSection = section
+                                    }
+                                    integrationSection = section
+                                },
+                                integrationHubReturnSection = integrationHubReturnSection,
+                                integrationHubFocusRequester = integrationHubFocusRequester,
+                                integrationDebridFocusRequester = integrationDebridFocusRequester,
+                                integrationUsenetFocusRequester = integrationUsenetFocusRequester,
+                                integrationTmdbFocusRequester = integrationTmdbFocusRequester,
+                                integrationMdbListFocusRequester = integrationMdbListFocusRequester,
+                                integrationAnimeSkipFocusRequester = integrationAnimeSkipFocusRequester,
+                                onSharingBack = { onMobileBack() },
+                                onNavigateToManageProfiles = onNavigateToManageProfiles,
+                                onNavigateToAddons = onNavigateToAddons,
+                                onNavigateToPlugins = onNavigateToPlugins,
+                                onNavigateToApps = onNavigateToApps,
+                                onNavigateToHomeRows = onNavigateToHomeRows,
+                                isAddonManagementReadOnly = isAddonManagementReadOnly,
+                                onNavigateToAuthQrSignIn = onNavigateToAuthQrSignIn,
+                                onNavigateToSupportersContributors = onNavigateToSupportersContributors,
+                                onNavigateToLicensesAttributions = onNavigateToLicensesAttributions,
+                                onNavigateToWatchParty = onNavigateToWatchParty,
+                                onNavigateToSportsTeams = onNavigateToSportsTeams
+                            )
+                        }
+                    }
+                }
+            } else if (isHorizonStyle) {
                 var topBarCoordinates by remember { mutableStateOf<LayoutCoordinates?>(null) }
                 var focusedTabBounds by remember { mutableStateOf<Rect?>(null) }
                 val density = LocalDensity.current
@@ -629,7 +743,7 @@ fun SettingsScreen(
                                     )
                                     .graphicsLayer { alpha = pillAlpha }
                                     .clip(RoundedCornerShape(SettingsPillRadius))
-                                    .background(NuvioTheme.colors.Secondary)
+                                    .background(JarvisCyan.copy(alpha = 0.34f))
                             )
                         }
                         LazyRow(

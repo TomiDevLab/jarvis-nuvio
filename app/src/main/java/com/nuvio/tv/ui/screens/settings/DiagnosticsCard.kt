@@ -306,7 +306,8 @@ internal fun DiagnosticRow(
             text = label,
             style = MaterialTheme.typography.bodySmall,
             color = NuvioTheme.colors.TextSecondary,
-            modifier = Modifier.width(170.dp)
+            softWrap = true,
+            modifier = Modifier.width(if (isCompactSettingsWidth()) 104.dp else 170.dp)
         )
         Spacer(modifier = Modifier.width(10.dp))
         Text(

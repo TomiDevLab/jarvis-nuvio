@@ -525,7 +525,7 @@ fun AddonManagerScreen(
                     fallbackRequester = deleteRestoreFallback ?: surfaceFocusRequester
                 ),
             scrollState = addonOrderScrollState,
-            contentPadding = PaddingValues(horizontal = 36.dp, vertical = 28.dp),
+            contentPadding = PaddingValues(horizontal = if (androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 840) 16.dp else 36.dp, vertical = 28.dp),
             header = {
                 Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
             Text(

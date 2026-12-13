@@ -203,11 +203,11 @@ private fun ProviderStatsCard(name: String, stats: ProviderStatsUi, period: Stat
 private fun StatsBarsCard(title: Int, bars: List<StatsBar>) = DiagnosticsSectionCard {
     StatsHeader(stringResource(title))
     val track = NuvioTheme.colors.TextTertiary.copy(alpha = 0.25f)
-    val fill = NuvioTheme.colors.Primary
+    val fill = JarvisCyan
     bars.forEach { bar ->
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Text(bar.name, style = MaterialTheme.typography.bodySmall, color = NuvioTheme.colors.TextSecondary,
-                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.width(170.dp))
+            Text(bar.name, style = MaterialTheme.typography.bodySmall, color = JarvisTextSecondary,
+                softWrap = true, modifier = Modifier.width(if (isCompactSettingsWidth()) 96.dp else 170.dp))
             Spacer(Modifier.width(10.dp))
             Box(Modifier.weight(1f).height(10.dp).clip(RoundedCornerShape(5.dp)).background(track)) {
                 if (bar.fraction > 0f) Box(Modifier.fillMaxHeight().fillMaxWidth(bar.fraction).background(fill))

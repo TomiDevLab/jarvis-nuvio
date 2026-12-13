@@ -59,13 +59,18 @@ fun NuvioDialog(
     content: @Composable ColumnScope.() -> Unit
 ) {
     var isReady by remember { mutableStateOf(!suppressFirstKeyUp) }
-    val maxDialogHeight = (LocalConfiguration.current.screenHeightDp.dp - NuvioTheme.spacing.xxxl).coerceAtLeast(320.dp)
+    val configuration = LocalConfiguration.current
+    val maxDialogHeight = (configuration.screenHeightDp.dp - NuvioTheme.spacing.xxxl).coerceAtLeast(320.dp)
+    // Never wider than the window: TV-sized dialog widths (520-840dp) clipped on phones.
+    val effectiveWidth = width.coerceAtMost((configuration.screenWidthDp - 32).dp.coerceAtLeast(280.dp))
+    val compact = configuration.screenWidthDp < 840
     val containerShape = RoundedCornerShape(containerCornerRadius)
-    val backgroundModifier = if (containerBrush == null) {
-        Modifier.background(NuvioTheme.colors.BackgroundElevated, containerShape)
-    } else {
-        Modifier.background(containerBrush, containerShape)
-    }
+    val backgroundModifier = Modifier.background(
+        containerBrush ?: Brush.linearGradient(
+            colors = listOf(Color(0xFF16456E), Color(0xFF0E3358), Color(0xFF071A33))
+        ),
+        containerShape
+    )
 
     Dialog(
         onDismissRequest = onDismiss,
@@ -74,13 +79,13 @@ fun NuvioDialog(
         AmbientDialogEffect(onDismiss)
         Box(
             modifier = Modifier
-                .width(width)
+                .width(effectiveWidth)
                 .heightIn(max = maxDialogHeight)
                 .clip(containerShape)
                 .then(backgroundModifier)
                 .border(
                     containerBorderWidth,
-                    containerBorderColor ?: NuvioTheme.colors.Border,
+                    containerBorderColor ?: Color(0xFF2DD4EE).copy(alpha = 0.35f),
                     containerShape
                 )
                 .onPreviewKeyEvent { event ->
@@ -100,7 +105,7 @@ fun NuvioDialog(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(contentPadding),
+                    .padding(if (compact) 16.dp else contentPadding),
                 verticalArrangement = Arrangement.spacedBy(contentSpacing)
             ) {
                 if (title.isNotBlank()) {
@@ -109,11 +114,11 @@ fun NuvioDialog(
                         style = MaterialTheme.typography.titleLarge.copy(
                             textDirection = title.contentTextDirection()
                         ),
-                        color = NuvioTheme.colors.TextPrimary,
+                        color = Color(0xFFF4FAFF),
                         modifier = Modifier.fillMaxWidth(),
                         textAlign = titleTextAlign,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        softWrap = true,
+                        overflow = TextOverflow.Visible
                     )
                 }
 
@@ -121,7 +126,8 @@ fun NuvioDialog(
                     Text(
                         text = subtitle,
                         style = MaterialTheme.typography.bodyMedium,
-                        color = NuvioTheme.colors.TextSecondary
+                        color = Color(0xFFC7DCEC),
+                        softWrap = true
                     )
                 }
 

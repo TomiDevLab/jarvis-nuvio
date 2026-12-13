@@ -186,3 +186,36 @@ rádio/podcasty a sťahovanie; glass dizajn Music obrazovky je ďalšia etapa
 EQ + nočný zvuk, listen together, rozpoznávanie skladby a AI DJ podľa
 nálady cez Jarvis asistenta: overiť rozsah OpenTune / ďalšia etapa,
 v tomto builde nepridané.
+
+## YouTube / OpenTubeX (schválené spracovanie kódu 13. 12. 2026)
+
+Zistené: OpenTubeX (opentubex.org, github.com/OpenTubeX/OpenTubeX) je
+AGPL-3.0 beta, fork FreeTube, Electron/Capacitor (JavaScript), Android 8+
+existuje (F-Droid/Obtainium), bez oficiálneho YouTube API (vlastný
+extractor/Invidious), SponsorBlock, odbery/história/playlisty lokálne,
+background prehrávanie, sťahovanie cez yt-dlp (nie v Lite).
+Plán ďalšej etapy po mobilnom core: „YouTube" priamo v hlavnom menu ako
+Music. AGPL kód v GPL-3.0 forku znamená AGPL povinnosti pre kombinované
+dielo — zdokumentovať licenciu a zdroj; ak zlúčenie Capacitor kódu nebude
+čisté, natívny YouTube modul s funkciami OpenTubeX (odbery, história,
+playlisty, SponsorBlock, Return Dislike, background/PiP, sťahovanie,
+komentáre, bez reklám/účtu). Denný auto-sync upstreamu OpenTubeX,
+pri konflikte sa nič nepublikuje (ako Nuvio/OpenTune sync).
+V tomto builde YouTube modul NIE je.
+
+## Prihlásenie Nuvio (regresia)
+
+Redesign/moduly nesmú rozbiť prihlásenie (QR/link, e-mail, hosť),
+profily ani sync. V tomto builde sa auth/profile/sync kód nemenil
+(overené diffom voči 74bd798); prihlásenie treba po inštalácii overiť
+na zariadení (QR/link, e-mail, pokračovať bez účtu).
+
+## Účty (Nastavenia → Účty) — stav
+
+Len oficiálne OAuth/prihlásenie, tokeny bezpečne len v zariadení, nikdy
+sync/repo, odpojenie/zmazanie. Existuje: Nuvio účet, Trakt nastavenia,
+YouTube Music účet v Music (OpenTune). Ďalšia etapa: jednotná stránka
+Nastavenia → Účty so stavom pripojenia pre Spotify (pozor: limity
+prehrávania cez Web API/SDK, Premium), YouTube Music, YouTube, Trakt,
+Last.fm/ListenBrainz, Subsonic, Webshare/Kra/Hellspy, Nuvio; kde nie je
+verejné API/oficiálne prihlásenie tretej strany, úprimne označiť limit.

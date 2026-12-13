@@ -103,26 +103,32 @@ fun OpenTuneTheme(
         else -> generated
     }
     val themed = if (dark && settings.pureBlack) base.toPureBlack() else base
-    // Jarvis unified identity (Nuvio Jarvis): near-black dark blue surfaces,
-    // turquoise/cyan accents, subtle gold tertiary — Music must not look like
-    // a separate app. Applied over the generated scheme in dark mode.
+    // Nuviofy design (whole app, Music included): near-black page, island
+    // surfaces, white accent fill with dark ink, warm gray secondary text.
+    // Applied over the generated scheme in dark mode; artwork-seeded player
+    // colors keep working through the player scheme below.
     val scheme = if (dark) themed.copy(
-        primary = Color(0xFF35D6E8),
-        onPrimary = Color(0xFF03222B),
-        primaryContainer = Color(0xFF0E3A47),
-        onPrimaryContainer = Color(0xFFB9F2FA),
-        secondary = Color(0xFF2AA8C7),
-        onSecondary = Color(0xFF03222B),
-        tertiary = Color(0xFFD9B45B),
-        onTertiary = Color(0xFF2B2103),
-        background = Color(0xFF050D16),
-        onBackground = Color(0xFFE6F4F8),
-        surface = Color(0xFF0A1826),
-        onSurface = Color(0xFFE6F4F8),
-        surfaceVariant = Color(0xFF122636),
-        onSurfaceVariant = Color(0xFFA9C6D4),
-        outline = Color(0xFF2A4A5E),
-        outlineVariant = Color(0xFF1B3447),
+        primary = Color(0xFFFFFFFF),
+        onPrimary = Color(0xFF121316),
+        primaryContainer = Color(0xFF24262B),
+        onPrimaryContainer = Color(0xFFEBEBEB),
+        secondary = Color(0xFFEBEBEB),
+        onSecondary = Color(0xFF121316),
+        tertiary = Color(0xFFA3A19C),
+        onTertiary = Color(0xFF121316),
+        background = Color(0xFF0D0D0D),
+        onBackground = Color(0xFFFFFFFF),
+        surface = Color(0xFF121316),
+        onSurface = Color(0xFFFFFFFF),
+        surfaceVariant = Color(0xFF24262B),
+        onSurfaceVariant = Color(0xFFB3B3B3),
+        outline = Color(0xFF3A3D44),
+        outlineVariant = Color(0xFF26282D),
+        surfaceContainerLowest = Color(0xFF0D0D0D),
+        surfaceContainerLow = Color(0xFF121316),
+        surfaceContainer = Color(0xFF1A1C20),
+        surfaceContainerHigh = Color(0xFF24262B),
+        surfaceContainerHighest = Color(0xFF303030),
     ) else themed
     val shapes = shapesFor(expressive)
 

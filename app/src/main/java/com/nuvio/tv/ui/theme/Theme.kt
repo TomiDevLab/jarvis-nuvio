@@ -24,37 +24,37 @@ data class NuvioExtendedColors(
 )
 
 val LocalNuvioColors = staticCompositionLocalOf {
-    NuvioColorScheme(ThemeColors.Ocean)
+    NuvioColorScheme(ThemeColors.Nuviofy)
 }
 
 val LocalNuvioExtendedColors = staticCompositionLocalOf {
     NuvioExtendedColors(
-        backgroundElevated = Color(0xFF1A1A1A),
-        backgroundCard = Color(0xFF242424),
+        backgroundElevated = NuvioPrimitives.nuviofyIsland,
+        backgroundCard = NuvioPrimitives.nuviofyCard,
         textSecondary = Color(0xFFB3B3B3),
-        textTertiary = Color(0xFF808080),
-        focusRing = ThemeColors.Ocean.focusRing,
-        focusBackground = ThemeColors.Ocean.focusBackground,
+        textTertiary = Color(0xFF8A8880),
+        focusRing = ThemeColors.Nuviofy.focusRing,
+        focusBackground = ThemeColors.Nuviofy.focusBackground,
         rating = Color(0xFFFFD700)
     )
 }
 
 val LocalNuvioTextStyles = staticCompositionLocalOf { NuvioTextStyles }
 
-val LocalAppTheme = staticCompositionLocalOf { AppTheme.WHITE }
+val LocalAppTheme = staticCompositionLocalOf { AppTheme.NUVIOFY }
 
-val LocalThemePalette = staticCompositionLocalOf { ThemeColors.White }
+val LocalThemePalette = staticCompositionLocalOf { ThemeColors.Nuviofy }
 
 val LocalSettingsUiStyle = staticCompositionLocalOf { SettingsUiStyle.CLASSIC }
 
 val LocalNuvioFocusRingStyle = staticCompositionLocalOf {
-    createFocusRingStyle(ThemeColors.Ocean)
+    createFocusRingStyle(ThemeColors.Nuviofy)
 }
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun NuvioTheme(
-    appTheme: AppTheme = AppTheme.WHITE,
+    appTheme: AppTheme = AppTheme.NUVIOFY,
     appFont: AppFont = AppFont.INTER,
     amoledMode: Boolean = false,
     amoledSurfacesMode: Boolean = false,
@@ -85,7 +85,11 @@ fun NuvioTheme(
         onBackground = colorScheme.TextPrimary,
         onSurface = colorScheme.TextPrimary,
         onSurfaceVariant = colorScheme.TextSecondary,
-        error = colorScheme.Error
+        error = colorScheme.Error,
+        border = colorScheme.Border,
+        borderVariant = colorScheme.BorderMuted,
+        tertiary = NuvioPrimitives.nuviofyGrayWarm,
+        onTertiary = colorScheme.TextInverse
     )
 
     val extendedColors = NuvioExtendedColors(

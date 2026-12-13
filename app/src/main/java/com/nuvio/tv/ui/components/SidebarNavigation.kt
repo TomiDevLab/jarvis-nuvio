@@ -3,7 +3,6 @@ package com.nuvio.tv.ui.components
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -43,7 +42,6 @@ import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.ui.theme.NuvioComponents
-import com.nuvio.tv.ui.theme.NuvioStrokes
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 private val NavItemShape = RoundedCornerShape(NuvioComponents.tokens.sidebar.panelRadius / 2)
@@ -113,14 +111,21 @@ private fun SidebarNavItem(
     onNavigate: (String) -> Unit
 ) {
     var isFocused by remember { mutableStateOf(false) }
+    // Nuviofy nav: focus is a full accent pill with ink content, no ring;
+    // selected at rest sits on white 12%.
     val backgroundColor by animateColorAsState(
-        targetValue = if (isFocused || isSelected) NuvioTheme.colors.FocusBackground else Color.Transparent,
+        targetValue = when {
+            isFocused -> NuvioTheme.colors.Secondary
+            isSelected -> Color.White.copy(alpha = 0.12f)
+            else -> Color.Transparent
+        },
         label = "navItemBackground"
     )
-    val borderColor by animateColorAsState(
-        targetValue = if (isFocused) NuvioTheme.colors.FocusRing else Color.Transparent,
-        label = "navItemBorder"
-    )
+    val contentColor = when {
+        isFocused -> NuvioTheme.colors.OnSecondary
+        isSelected -> NuvioTheme.colors.TextPrimary
+        else -> NuvioTheme.colors.TextSecondary
+    }
 
     Card(
         onClick = { onNavigate(item.route) },
@@ -137,10 +142,7 @@ private fun SidebarNavItem(
         ),
         border = CardDefaults.border(
             border = androidx.tv.material3.Border.None,
-            focusedBorder = androidx.tv.material3.Border(
-                border = androidx.compose.foundation.BorderStroke(NuvioStrokes.tokens.focus, borderColor),
-                shape = NavItemShape
-            )
+            focusedBorder = androidx.tv.material3.Border.None
         ),
         shape = CardDefaults.shape(shape = NavItemShape)
     ) {
@@ -156,13 +158,13 @@ private fun SidebarNavItem(
             modifier = Modifier
                 .size(NuvioTheme.sizes.icons.xl - NuvioTheme.spacing.xs)
                 .clip(NavItemIconShape)
-                .background(NuvioTheme.colors.SurfaceVariant),
+                .background(if (isFocused) Color.Transparent else NuvioTheme.colors.SurfaceVariant),
             contentAlignment = Alignment.Center
         ) {
             Icon(
                 imageVector = item.icon,
                 contentDescription = null,
-                tint = NuvioTheme.colors.TextPrimary,
+                tint = contentColor,
                 modifier = Modifier.size(NuvioTheme.sizes.icons.sm)
             )
         }
@@ -170,7 +172,7 @@ private fun SidebarNavItem(
         Text(
             text = item.label,
             style = MaterialTheme.typography.titleMedium,
-            color = if (isFocused || isSelected) NuvioTheme.colors.TextPrimary else NuvioTheme.colors.TextSecondary
+            color = contentColor
         )
     }
     }

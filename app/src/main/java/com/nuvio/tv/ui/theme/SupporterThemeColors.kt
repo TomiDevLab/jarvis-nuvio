@@ -45,14 +45,14 @@ object SupporterThemeColors {
         focusRingGradient = goldGradient,
         focusBackground = Color(0xFF3D2D1A),
         background = Color(0xFF0F0E0B),
-        backgroundElevated = Color(0xFF1D1A14),
-        backgroundCard = Color(0xFF262116),
-        surface = Color(0xFF211D16),
-        surfaceVariant = Color(0xFF302A1D),
-        panel = Color(0xFF1D1A14),
-        field = Color(0xFF292318),
-        menu = Color(0xFF211D16),
-        modal = Color(0xFF1D1A14)
+        backgroundElevated = Color(0xFF16140F),
+        backgroundCard = Color(0xFF1E1B14),
+        surface = Color(0xFF16140F),
+        surfaceVariant = Color(0xFF27231A),
+        panel = Color(0xFF16140F),
+        field = Color(0xFF27231A),
+        menu = Color(0xFF16140F),
+        modal = Color(0xFF16140F)
     )
 
     val Jade = ThemeColorPalette(
@@ -65,14 +65,14 @@ object SupporterThemeColors {
         focusRingGradient = jadeGradient,
         focusBackground = Color(0xFF153A2C),
         background = Color(0xFF0B0F0D),
-        backgroundElevated = Color(0xFF141D18),
-        backgroundCard = Color(0xFF16251D),
-        surface = Color(0xFF17221C),
-        surfaceVariant = Color(0xFF203128),
-        panel = Color(0xFF141D18),
-        field = Color(0xFF1B2A22),
-        menu = Color(0xFF17221C),
-        modal = Color(0xFF141D18)
+        backgroundElevated = Color(0xFF101613),
+        backgroundCard = Color(0xFF151D18),
+        surface = Color(0xFF101613),
+        surfaceVariant = Color(0xFF1E2822),
+        panel = Color(0xFF101613),
+        field = Color(0xFF1E2822),
+        menu = Color(0xFF101613),
+        modal = Color(0xFF101613)
     )
 
     val RoseGold = ThemeColorPalette(
@@ -84,14 +84,14 @@ object SupporterThemeColors {
         focusRingGradient = roseGoldGradient,
         focusBackground = Color(0xFF442037),
         background = Color(0xFF100C0F),
-        backgroundElevated = Color(0xFF1F161D),
-        backgroundCard = Color(0xFF281A24),
-        surface = Color(0xFF241921),
-        surfaceVariant = Color(0xFF34242F),
-        panel = Color(0xFF1F161D),
-        field = Color(0xFF2C1E28),
-        menu = Color(0xFF241921),
-        modal = Color(0xFF1F161D)
+        backgroundElevated = Color(0xFF171216),
+        backgroundCard = Color(0xFF1F181E),
+        surface = Color(0xFF171216),
+        surfaceVariant = Color(0xFF2A2129),
+        panel = Color(0xFF171216),
+        field = Color(0xFF2A2129),
+        menu = Color(0xFF171216),
+        modal = Color(0xFF171216)
     )
 
     val ArcticBlue = ThemeColorPalette(
@@ -102,14 +102,14 @@ object SupporterThemeColors {
         focusRingGradient = arcticBlueGradient,
         focusBackground = Color(0xFF172844),
         background = Color(0xFF0B0E14),
-        backgroundElevated = Color(0xFF141A24),
-        backgroundCard = Color(0xFF161E2A),
-        surface = Color(0xFF171F2C),
-        surfaceVariant = Color(0xFF202B3B),
-        panel = Color(0xFF141A24),
-        field = Color(0xFF1B2533),
-        menu = Color(0xFF171F2C),
-        modal = Color(0xFF141A24)
+        backgroundElevated = Color(0xFF11141A),
+        backgroundCard = Color(0xFF171C24),
+        surface = Color(0xFF11141A),
+        surfaceVariant = Color(0xFF212834),
+        panel = Color(0xFF11141A),
+        field = Color(0xFF212834),
+        menu = Color(0xFF11141A),
+        modal = Color(0xFF11141A)
     )
 
     val Graphite = ThemeColorPalette(
@@ -121,13 +121,13 @@ object SupporterThemeColors {
         focusRingGradient = graphiteGradient,
         focusBackground = Color(0xFF30343A),
         background = Color(0xFF0C0D0F),
-        backgroundElevated = Color(0xFF17191D),
-        backgroundCard = Color(0xFF20242A),
-        surface = Color(0xFF1C1F23),
-        surfaceVariant = Color(0xFF292E35),
-        panel = Color(0xFF17191D),
-        field = Color(0xFF24282E),
-        menu = Color(0xFF1C1F23),
-        modal = Color(0xFF17191D)
+        backgroundElevated = Color(0xFF121316),
+        backgroundCard = Color(0xFF1A1C20),
+        surface = Color(0xFF121316),
+        surfaceVariant = Color(0xFF24262B),
+        panel = Color(0xFF121316),
+        field = Color(0xFF24262B),
+        menu = Color(0xFF121316),
+        modal = Color(0xFF121316)
     )
 }

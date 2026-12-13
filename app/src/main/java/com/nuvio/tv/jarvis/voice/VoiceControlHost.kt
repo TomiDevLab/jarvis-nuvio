@@ -180,7 +180,7 @@ fun JarvisVoiceHost(
                 Modifier
                     .padding(bottom = 8.dp)
                     .clip(RoundedCornerShape(12.dp))
-                    .background(Color(0xCC10222E))
+                    .background(Color(0xE6121316))
                     .padding(horizontal = 12.dp, vertical = 8.dp)
             ) { Text(it, color = Color.White, fontSize = 14.sp) }
         }
@@ -188,7 +188,7 @@ fun JarvisVoiceHost(
             Modifier
                 .size(56.dp)
                 .clip(CircleShape)
-                .background(if (listening) Color(0xFFB00020) else Color(0xCC0E3A4A))
+                .background(if (listening) Color(0xFFB00020) else Color(0xFF24262B))
                 .combinedClickable(
                     onClick = {
                         if (ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
@@ -246,7 +246,7 @@ fun JarvisVoiceHost(
                     }
                     Text(
                         stringResource(R.string.jarvis_assistant_tonight),
-                        color = Color(0xFF00E5FF),
+                        color = Color.White,
                         fontSize = 15.sp
                     )
                     Spacer(Modifier.height(6.dp))
@@ -283,7 +283,7 @@ fun JarvisVoiceHost(
                     Text(
                         stringResource(R.string.jarvis_assistant_privacy),
                         fontSize = 12.sp,
-                        color = Color(0xFFB0C4DE)
+                        color = Color(0xFFA3A19C)
                     )
                 }
             },
@@ -302,7 +302,7 @@ private fun AssistantChip(label: String, onClick: () -> Unit) {
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(50))
-            .background(Color(0xFF0A1E38))
+            .background(Color(0xFF121316))
             .clickable(onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 10.dp)
     ) {

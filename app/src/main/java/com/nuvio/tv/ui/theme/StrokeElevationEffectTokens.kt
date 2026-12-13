@@ -71,11 +71,13 @@ object NuvioEffects {
         blurSoft = 12.dp,
         blurPanel = 26.dp,
         blurStrong = 40.dp,
+        // Veils: blurred-art 28%, solid island 42%, hero art 62%.
+        // Focused-pill glow ~35%, resting corner light ~5% (in glass colors).
         scrimLightAlpha = 0.28f,
-        scrimMediumAlpha = 0.52f,
-        scrimStrongAlpha = 0.78f,
-        glowSoftAlpha = 0.18f,
-        glowStrongAlpha = 0.38f,
+        scrimMediumAlpha = 0.42f,
+        scrimStrongAlpha = 0.62f,
+        glowSoftAlpha = 0.16f,
+        glowStrongAlpha = 0.35f,
         imageOverlayAlpha = 0.62f,
         disabledAlpha = 0.42f,
         shimmerLowAlpha = 0.08f,

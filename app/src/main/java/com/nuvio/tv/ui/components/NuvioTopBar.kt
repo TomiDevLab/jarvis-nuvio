@@ -4,13 +4,17 @@ import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -19,30 +23,28 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.R
 
+/**
+ * Nuviofy top chrome: one island-glass capsule centered at the top, the
+ * selected tab a white pill with dark ink, the rest warm gray.
+ */
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun NuvioTopBar(
     modifier: Modifier = Modifier
 ) {
-    Row(
+    Box(
         modifier = modifier
             .fillMaxWidth()
-            .height(80.dp)
-            .background(NuvioTheme.colors.Background)
-            .padding(horizontal = NuvioTheme.spacing.xxxl),
-        horizontalArrangement = Arrangement.SpaceBetween,
-        verticalAlignment = Alignment.CenterVertically
+            .padding(top = 16.dp),
+        contentAlignment = Alignment.TopCenter
     ) {
-        Text(
-            text = stringResource(R.string.app_name).uppercase(),
-            style = MaterialTheme.typography.headlineLarge.copy(
-                fontWeight = FontWeight.Bold
-            ),
-            color = NuvioTheme.colors.Primary
-        )
-
         Row(
-            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xxl),
+            modifier = Modifier
+                .height(44.dp)
+                .clip(RoundedCornerShape(999.dp))
+                .background(NuvioTheme.colors.Panel.copy(alpha = 0.92f))
+                .padding(horizontal = 6.dp),
+            horizontalArrangement = Arrangement.spacedBy(4.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             TopBarNavItem(text = stringResource(R.string.nav_home), isSelected = true)
@@ -63,8 +65,13 @@ private fun TopBarNavItem(
 ) {
     Text(
         text = text,
-        style = MaterialTheme.typography.titleMedium,
-        color = if (isSelected) NuvioTheme.colors.Primary else NuvioTheme.colors.TextSecondary,
+        style = MaterialTheme.typography.titleMedium.copy(
+            fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal
+        ),
+        color = if (isSelected) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextSecondary,
         modifier = modifier
+            .clip(RoundedCornerShape(999.dp))
+            .background(if (isSelected) NuvioTheme.colors.Secondary else Color.Transparent)
+            .padding(horizontal = 16.dp, vertical = 8.dp)
     )
 }

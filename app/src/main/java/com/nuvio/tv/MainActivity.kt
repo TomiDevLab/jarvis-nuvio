@@ -294,7 +294,7 @@ data class DrawerItem(
 internal const val LIVE_TV_GROUP_ROUTE = "livetv_menu_group"
 
 private data class MainUiPrefs(
-    val theme: AppTheme = AppTheme.WHITE,
+    val theme: AppTheme = AppTheme.NUVIOFY,
     val customThemeColors: CustomThemeColors = CustomThemeColors.Default,
     val memberAccess: MemberAccess = MemberAccess.None,
     val font: AppFont = AppFont.INTER,
@@ -687,7 +687,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                     experienceModeDataStore.mode,
                 ) { themeAndAccess, font, amoledMode, amoledSurfacesMode, experienceMode ->
                     MainUiPrefs(
-                        theme = themeAndAccess.first.theme ?: AppTheme.WHITE,
+                        theme = themeAndAccess.first.theme ?: AppTheme.NUVIOFY,
                         customThemeColors = themeAndAccess.first.customColors,
                         memberAccess = themeAndAccess.second,
                         font = font,
@@ -837,7 +837,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             .apply()
                     }
                     val activeTheme = mainUiPrefs.theme
-                    if (splashPreferencesReady && activeTheme != AppTheme.WHITE) {
+                    if (splashPreferencesReady && activeTheme != AppTheme.NUVIOFY) {
                         splashPrefs.edit().putString("theme_$activeProfileId", activeTheme.name).apply()
                     } else if (splashPreferencesReady) {
                         splashPrefs.edit().remove("theme_$activeProfileId").apply()
@@ -856,7 +856,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         ?: activeTheme.takeIf { splashPreferencesReady }
                         ?: splashPrefs.getString("theme_$activeProfileId", null)
                             ?.let { name -> AppTheme.entries.firstOrNull { it.name == name } }
-                        ?: AppTheme.WHITE
+                        ?: AppTheme.NUVIOFY
                     SplashBackground(
                         profileColorHex = if (hasFocusedOverride) focusedSplashColor else (colorHex ?: fallbackColor),
                         backgroundUrl = resolvedBgUrl,
@@ -1925,17 +1925,18 @@ private fun rememberDeviceClass(): DeviceClass {
 }
 
 private val ADAPTIVE_RAIL_WIDTH = 96.dp
-private val JarvisBg = Color(0xFF04101F)
-private val JarvisPanel = Color(0xFF0B2440)
-// Glassmorphism: brighter dark-blue gradient + translucent frosted panels.
-// Real backdrop blur is skipped in navigation (performance on TV/low-end);
-// the translucent gradient + cyan edge gives the frosted-glass read.
-private val JarvisGlassBrush = Brush.verticalGradient(
-    listOf(Color(0xE61A3A66), Color(0xE60B2440), Color(0xF2071628))
+// Nuviofy island glass for the touch/large-window navigation: near-black
+// page, island panels (~80% with a weak top light), white accent fill with
+// dark ink for the selected item, warm gray for the rest. Real backdrop
+// blur is skipped in navigation (performance on TV/low-end).
+private val NuviofyBg = Color(0xFF0D0D0D)
+private val NuviofyGlassBrush = Brush.verticalGradient(
+    listOf(Color(0xF21E2026), Color(0xF2121316), Color(0xFA0D0D0F))
 )
-private val JarvisCyan = Color(0xFF00E5FF)
-private val JarvisGold = Color(0xFFFFC107)
-private val JarvisMuted = Color(0xFFB0C4DE)
+private val NuviofyAccent = Color(0xFFFFFFFF)
+private val NuviofyInk = Color(0xFF121316)
+private val NuviofyBadge = Color(0xFFFFC107)
+private val NuviofyMuted = Color(0xFFA3A19C)
 private val ADAPTIVE_BOTTOM_BAR_HEIGHT = 64.dp
 
 /**
@@ -2012,7 +2013,7 @@ private fun AdaptiveScaffold(
         }
     }
 
-    Box(modifier = Modifier.fillMaxSize().background(JarvisBg)) {
+    Box(modifier = Modifier.fillMaxSize().background(NuviofyBg)) {
         if (deviceClass == DeviceClass.LARGE) {
             Row(modifier = Modifier.fillMaxSize()) {
                 if (showNav) {
@@ -2101,10 +2102,10 @@ private fun AdaptiveBottomBar(
     val selectedInMore = showMore && selectedDrawerRoute != null &&
         primary.none { it.route == selectedDrawerRoute }
 
-    Column(modifier = Modifier.fillMaxWidth().background(JarvisGlassBrush)) {
+    Column(modifier = Modifier.fillMaxWidth().background(NuviofyGlassBrush)) {
         Box(
             modifier = Modifier.fillMaxWidth().height(1.dp)
-                .background(JarvisCyan.copy(alpha = 0.35f))
+                .background(Color.White.copy(alpha = 0.10f))
         )
         Row(
             modifier = Modifier.fillMaxWidth()
@@ -2156,13 +2157,13 @@ private fun AdaptiveBottomBarItem(
     onClick: () -> Unit,
     icon: @Composable (Color) -> Unit
 ) {
-    val tint = if (selected) JarvisCyan else JarvisMuted
+    val tint = if (selected) NuviofyInk else NuviofyMuted
     Column(
         modifier = modifier
             .fillMaxHeight()
             .padding(horizontal = 4.dp, vertical = 4.dp)
-            .clip(RoundedCornerShape(16.dp))
-            .background(if (selected) JarvisCyan.copy(alpha = 0.28f) else Color.White.copy(alpha = 0.04f))
+            .clip(RoundedCornerShape(999.dp))
+            .background(if (selected) NuviofyAccent else Color.White.copy(alpha = 0.05f))
             .clickable(role = Role.Tab, onClick = onClick)
             .semantics { this.selected = selected }
             .padding(vertical = 6.dp),
@@ -2174,7 +2175,7 @@ private fun AdaptiveBottomBarItem(
             if (badge) {
                 Box(
                     modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
-                        .clip(CircleShape).background(JarvisGold)
+                        .clip(CircleShape).background(NuviofyBadge)
                 )
             }
         }
@@ -2203,7 +2204,7 @@ private fun AdaptiveRail(
 ) {
     Column(
         modifier = Modifier.width(ADAPTIVE_RAIL_WIDTH).fillMaxHeight()
-            .background(JarvisGlassBrush)
+            .background(NuviofyGlassBrush)
             .navigationBarsPadding()
             .padding(vertical = 12.dp, horizontal = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
@@ -2247,12 +2248,12 @@ private fun AdaptiveRail(
 
 @Composable
 private fun AdaptiveRailItem(item: DrawerItem, selected: Boolean, onClick: () -> Unit) {
-    val tint = if (selected) JarvisCyan else JarvisMuted
+    val tint = if (selected) NuviofyInk else NuviofyMuted
     Column(
         modifier = Modifier.fillMaxWidth().height(64.dp)
-            .clip(RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(16.dp))
             .background(
-                if (selected) JarvisCyan.copy(alpha = 0.16f)
+                if (selected) NuviofyAccent
                 else Color.Transparent
             )
             .clickable(role = Role.Tab, onClick = onClick)
@@ -2271,7 +2272,7 @@ private fun AdaptiveRailItem(item: DrawerItem, selected: Boolean, onClick: () ->
             if (item.badge) {
                 Box(
                     modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
-                        .clip(CircleShape).background(JarvisGold)
+                        .clip(CircleShape).background(NuviofyBadge)
                 )
             }
         }
@@ -2315,9 +2316,8 @@ private fun AdaptiveMoreSheet(
             modifier = Modifier.align(Alignment.BottomCenter)
                 .fillMaxWidth()
                 .fillMaxHeight(0.9f)
-                .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
-                .background(JarvisGlassBrush)
-                .border(1.dp, JarvisCyan.copy(alpha = 0.35f), RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
+                .clip(RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp))
+                .background(NuviofyGlassBrush)
                 .clickable(
                     interactionSource = remember {
                         androidx.compose.foundation.interaction.MutableInteractionSource()
@@ -2393,12 +2393,12 @@ private fun AdaptiveMoreSheet(
                         )
                     }
                     val selected = selectedDrawerRoute == item.route
-                    val tint = if (selected) JarvisCyan else Color.White
+                    val tint = if (selected) NuviofyInk else Color(0xFFEBEBEB)
                     Row(
                         modifier = Modifier.fillMaxWidth().height(56.dp)
                             .background(
                                 if (selected) {
-                                    JarvisCyan.copy(alpha = 0.14f)
+                                    NuviofyAccent
                                 } else {
                                     Color.Transparent
                                 }
@@ -2863,25 +2863,26 @@ private fun LegacySidebarButton(
     var isFocused by remember { mutableStateOf(false) }
     val itemShape = NuvioTheme.shapes.navItem
     val backgroundColor by animateColorAsState(
+        // Nuviofy nav: focus is a full accent pill, selected rests on white 12%.
         targetValue = when {
-            isFocused -> NuvioTheme.colors.FocusBackground
-            expanded && selected -> NuvioTheme.colors.Secondary
+            isFocused -> NuvioTheme.colors.Secondary
+            expanded && selected -> Color.White.copy(alpha = 0.12f)
             else -> Color.Transparent
         },
         label = "legacySidebarItemBackground"
     )
     val contentColor by animateColorAsState(
         targetValue = when {
-            isFocused -> NuvioTheme.colors.TextPrimary
-            expanded && selected -> NuvioTheme.colors.OnSecondary
+            isFocused -> NuvioTheme.colors.OnSecondary
+            expanded && selected -> NuvioTheme.colors.TextPrimary
             else -> NuvioTheme.colors.TextSecondary
         },
         label = "legacySidebarItemContent"
     )
     val iconTint by animateColorAsState(
         targetValue = when {
-            isFocused -> NuvioTheme.colors.TextPrimary
-            expanded && selected -> NuvioTheme.colors.OnSecondary
+            isFocused -> NuvioTheme.colors.OnSecondary
+            expanded && selected -> NuvioTheme.colors.TextPrimary
             selected -> NuvioTheme.colors.Secondary
             !expanded -> NuvioTheme.colors.TextTertiary
             else -> NuvioTheme.colors.TextSecondary
@@ -3509,8 +3510,8 @@ private fun CollapsedSidebarPill(
     val pillBackgroundBrush = remember(blurEnabled) {
         val alpha = if (blurEnabled) 0.65f else 0.96f
         Brush.verticalGradient(listOf(
-            Color(0xFF1C1C1E).copy(alpha = alpha),
-            Color(0xFF1C1C1E).copy(alpha = alpha)
+            Color(0xFF1E2026).copy(alpha = alpha),
+            Color(0xFF121316).copy(alpha = alpha)
         ))
     }
 

@@ -20,15 +20,15 @@ fun CustomThemeColors.toColorPalette(): ThemeColorPalette {
         accentGradient = brushColors,
         focusRing = gradient.maxBy { it.luminance() },
         focusRingGradient = brushColors,
-        focusBackground = surface(0xFF242424, 0.18f),
+        focusBackground = surface(0xFF2E3036, 0.12f),
         background = surface(0xFF0C0D0F, 0.025f),
-        backgroundElevated = surface(0xFF17191D, 0.045f),
-        backgroundCard = surface(0xFF20242A, 0.06f),
-        surface = surface(0xFF1C1F23, 0.05f),
-        surfaceVariant = surface(0xFF292E35, 0.06f),
-        panel = surface(0xFF17191D, 0.045f),
-        field = surface(0xFF24282E, 0.055f),
-        menu = surface(0xFF1C1F23, 0.05f),
-        modal = surface(0xFF17191D, 0.045f)
+        backgroundElevated = surface(0xFF121316, 0.045f),
+        backgroundCard = surface(0xFF1A1C20, 0.06f),
+        surface = surface(0xFF121316, 0.05f),
+        surfaceVariant = surface(0xFF24262B, 0.06f),
+        panel = surface(0xFF121316, 0.045f),
+        field = surface(0xFF24262B, 0.055f),
+        menu = surface(0xFF121316, 0.05f),
+        modal = surface(0xFF121316, 0.045f)
     )
 }

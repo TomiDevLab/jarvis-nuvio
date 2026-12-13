@@ -37,11 +37,11 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.nuvio.tv.R
 
-private val Bg = Color(0xFF020A18)
-private val Card = Color(0xFF0A1E38)
-private val Cyan = Color(0xFF00E5FF)
+private val Bg = Color(0xFF0D0D0D)
+private val Card = Color(0xFF121316)
+private val Cyan = Color.White // Nuviofy accent
 private val Gold = Color(0xFFFFC107)
-private val Muted = Color(0xFFB0C4DE)
+private val Muted = Color(0xFFA3A19C)
 
 @Composable
 fun AppModule.displayName(): String = customName ?: stringResource(nameRes)

@@ -143,7 +143,9 @@ fun LayoutSelectionScreen(
                 ),
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.Primary,
-                    focusedContainerColor = NuvioTheme.colors.FocusBackground
+                    contentColor = NuvioTheme.colors.OnPrimary,
+                    focusedContainerColor = NuvioTheme.colors.Primary,
+                    focusedContentColor = NuvioTheme.colors.OnPrimary
                 ),
                 border = ButtonDefaults.border(
                     focusedBorder = Border(
@@ -159,7 +161,7 @@ fun LayoutSelectionScreen(
                     Text(
                         text = stringResource(R.string.layout_selection_continue),
                         style = MaterialTheme.typography.titleMedium,
-                        color = Color.White
+                        color = NuvioTheme.colors.OnPrimary
                     )
                 }
             }

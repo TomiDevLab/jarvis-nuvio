@@ -828,19 +828,19 @@ private fun JarvisRowIconButton(
         onClick = { if (enabled) onClick() },
         modifier = Modifier.size(44.dp),
         colors = CardDefaults.colors(
-            containerColor = Color(0xFF062A3A).copy(alpha = 0.55f),
-            focusedContainerColor = Color(0xFF00E5FF).copy(alpha = 0.35f),
+            containerColor = Color(0xFF24262B).copy(alpha = 0.55f),
+            focusedContainerColor = Color.White.copy(alpha = 0.18f),
         ),
         border = CardDefaults.border(
             border = Border(
                 border = androidx.compose.foundation.BorderStroke(
-                    1.dp, Color(0xFF00E5FF).copy(alpha = if (enabled) 0.7f else 0.2f)
+                    1.dp, Color.White.copy(alpha = if (enabled) 0.35f else 0.12f)
                 ),
                 shape = RoundedCornerShape(12.dp)
             ),
             focusedBorder = Border(
                 border = androidx.compose.foundation.BorderStroke(
-                    2.dp, Color(0xFF00E5FF)
+                    2.dp, Color.White
                 ),
                 shape = RoundedCornerShape(12.dp)
             )

@@ -24,13 +24,13 @@ fun JarvisAvailabilityBadge(serviceName: String, modifier: Modifier = Modifier) 
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(50))
-            .background(Color.Black.copy(alpha = 0.65f))
-            .border(1.dp, Color(0xFF00E5FF).copy(alpha = 0.8f), RoundedCornerShape(50))
+            .background(Color(0xFF121316).copy(alpha = 0.82f))
+            .border(1.dp, Color.White.copy(alpha = 0.35f), RoundedCornerShape(50))
             .padding(horizontal = 8.dp, vertical = 4.dp)
     ) {
         Text(
             text = serviceName,
-            color = Color(0xFF00E5FF),
+            color = Color.White,
             fontSize = 10.sp,
             fontWeight = FontWeight.Bold,
             maxLines = 1

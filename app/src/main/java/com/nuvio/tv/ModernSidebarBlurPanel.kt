@@ -116,16 +116,20 @@ internal fun ModernSidebarBlurPanel(
     val borderBase = colors.Border
     val isAmoledBlack = bgElevated == Color.Black
     val panelBackgroundBrush = remember(blurEnabled, isAmoledBlack, bgElevated, bgCard) {
-        val baseColor = if (isAmoledBlack) Color.Black else Color(0xFF161618)
+        // Nuviofy island glass: ~80% island, weak light at the top corner.
         val alpha = when {
             blurEnabled -> 0.65f
             isAmoledBlack -> 1f
-            else -> 0.97f
+            else -> 0.92f
         }
-        Brush.verticalGradient(listOf(
-            baseColor.copy(alpha = alpha),
-            baseColor.copy(alpha = alpha)
-        ))
+        if (isAmoledBlack) {
+            Brush.verticalGradient(listOf(Color.Black, Color.Black))
+        } else {
+            Brush.verticalGradient(listOf(
+                Color(0xFF1E2026).copy(alpha = alpha),
+                Color(0xFF121316).copy(alpha = alpha)
+            ))
+        }
     }
     val panelBorderColor = remember(isAmoledBlack, blurEnabled, borderBase) {
         if (!blurEnabled && isAmoledBlack) borderBase.copy(alpha = 0.9f) else Color.Transparent
@@ -292,10 +296,11 @@ private fun SidebarNavigationItem(
     val shape = RoundedCornerShape(NuvioRadii.tokens.full)
     val palette = NuvioTheme.palette
     val accentColor = palette.secondary
+    // Nuviofy nav: focus is a full accent pill with ink text and no ring;
+    // the selected item at rest sits on white 12% (segmented-track rule).
     val backgroundColorTarget = when {
-        isFocused && selected -> accentColor.copy(alpha = 0.28f)
-        isFocused -> Color.White.copy(alpha = 0.12f)
-        selected -> accentColor.copy(alpha = 0.15f)
+        isFocused -> accentColor
+        selected -> Color.White.copy(alpha = 0.12f)
         else -> Color.Transparent
     }
     val animatedBackgroundColor by animateColorAsState(
@@ -306,9 +311,9 @@ private fun SidebarNavigationItem(
     val backgroundColor = if (selected && !isFocused) backgroundColorTarget else animatedBackgroundColor
 
     val contentColorTarget = when {
-        selected -> accentColor
-        isFocused -> colors.TextPrimary
-        else -> colors.text.onOverlay
+        isFocused -> palette.onSecondary
+        selected -> colors.TextPrimary
+        else -> colors.TextSecondary
     }
     val animatedContentColor by animateColorAsState(
         targetValue = contentColorTarget,
@@ -317,11 +322,11 @@ private fun SidebarNavigationItem(
     )
     val contentColor = if (selected && !isFocused) contentColorTarget else animatedContentColor
 
-    val iconBrush = if (selected) palette.accentBrush() else null
+    val iconBrush = if (selected && !isFocused) palette.accentBrush() else null
     val iconTintTarget = when {
+        isFocused -> palette.onSecondary
         selected -> Color.White
-        isFocused -> colors.TextPrimary
-        else -> colors.text.onOverlay
+        else -> colors.TextSecondary
     }
     val animatedIconTint by animateColorAsState(
         targetValue = iconTintTarget,

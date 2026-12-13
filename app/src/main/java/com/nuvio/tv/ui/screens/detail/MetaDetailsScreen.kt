@@ -3362,10 +3362,10 @@ private fun MetaDetailsContent(
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(
-                        if (muteFocused) Color(0xFF00E5FF) else Color(0xCC0B2440)
+                        if (muteFocused) Color.White else Color(0xE6121316)
                     )
                     .border(
-                        BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.6f)),
+                        BorderStroke(1.dp, Color.White.copy(alpha = 0.6f)),
                         CircleShape
                     )
                     .onFocusChanged { muteFocused = it.isFocused }
@@ -3780,11 +3780,11 @@ private fun PeopleSectionTabs(
             .clip(RoundedCornerShape(16.dp))
             .background(
                 Brush.verticalGradient(
-                    listOf(Color(0xCC1A3A66), Color(0xCC0B2440), Color(0xE6071628))
+                    listOf(Color(0xCC1A3A66), Color(0xE6121316), Color(0xE6071628))
                 )
             )
             .border(
-                BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.30f)),
+                BorderStroke(1.dp, Color.White.copy(alpha = 0.30f)),
                 RoundedCornerShape(16.dp)
             )
             .padding(horizontal = 12.dp, vertical = 8.dp),
@@ -3892,8 +3892,8 @@ private fun PeopleSectionTabButton(
                 this.selected = selected
             },
         colors = CardDefaults.colors(
-            containerColor = if (selected) Color(0x3300E5FF) else Color.Transparent,
-            focusedContainerColor = Color(0xFF00E5FF)
+            containerColor = if (selected) Color(0x1FFFFFFF) else Color.Transparent,
+            focusedContainerColor = Color.White
         ),
         border = CardDefaults.border(
             focusedBorder = Border(
@@ -3912,7 +3912,7 @@ private fun PeopleSectionTabButton(
             },
             color = when {
                 isFocused -> Color.Black
-                selected -> Color(0xFF00E5FF)
+                selected -> Color.White
                 else -> NuvioTheme.colors.TextPrimary.copy(alpha = 0.75f)
             },
             modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxs, vertical = NuvioTheme.spacing.xxs)

@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.sp
 import androidx.tv.material3.Text
 import com.nuvio.tv.domain.model.MetaPreview
 
-private val JARVIS_CYAN = Color(0xFF00E5FF)
+private val JARVIS_CYAN = Color.White // Nuviofy badge ink
 private val YEAR_REGEX = Regex("""\b(19|20)\d{2}\b""")
 
 /**

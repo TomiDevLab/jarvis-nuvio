@@ -44,14 +44,16 @@ data class NuvioShapeTokens(
 object NuvioRadii {
     val tokens = NuvioRadiusTokens(
         none = 0.dp,
+        // Nuviofy: card corner ~5.5% of the smaller side, sheet/panel
+        // corner 28px at 1080p (= 14dp here), buttons and nav are pills.
         xxs = 2.dp,
         xs = 4.dp,
-        sm = 8.dp,
-        md = 12.dp,
-        lg = 14.dp,
-        xl = 16.dp,
-        xxl = 20.dp,
-        panel = 28.dp,
+        sm = 6.dp,
+        md = 8.dp,
+        lg = 10.dp,
+        xl = 12.dp,
+        xxl = 14.dp,
+        panel = 14.dp,
         full = 999.dp
     )
 }
@@ -61,13 +63,13 @@ object NuvioShapes {
         posterCard = RoundedCornerShape(NuvioRadii.tokens.md),
         backdropCard = RoundedCornerShape(NuvioRadii.tokens.xl),
         collectionCard = RoundedCornerShape(NuvioRadii.tokens.xl),
-        button = RoundedCornerShape(NuvioRadii.tokens.md),
-        iconButton = RoundedCornerShape(NuvioRadii.tokens.md),
+        button = RoundedCornerShape(NuvioRadii.tokens.full),
+        iconButton = CircleShape,
         chip = RoundedCornerShape(NuvioRadii.tokens.full),
         badge = RoundedCornerShape(NuvioRadii.tokens.xs),
-        dialog = RoundedCornerShape(NuvioRadii.tokens.xl),
-        sidePanel = RoundedCornerShape(NuvioRadii.tokens.xxl),
-        sidebar = RoundedCornerShape(30.dp),
+        dialog = RoundedCornerShape(NuvioRadii.tokens.panel),
+        sidePanel = RoundedCornerShape(NuvioRadii.tokens.panel),
+        sidebar = RoundedCornerShape(NuvioRadii.tokens.panel),
         navItem = RoundedCornerShape(NuvioRadii.tokens.full),
         progress = RoundedCornerShape(NuvioRadii.tokens.xxs),
         slider = RoundedCornerShape(NuvioRadii.tokens.full),

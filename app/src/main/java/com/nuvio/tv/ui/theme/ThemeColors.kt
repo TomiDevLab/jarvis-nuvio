@@ -13,82 +13,94 @@ data class ThemeColorPalette(
     val focusRing: Color,
     val focusRingGradient: List<Color> = listOf(focusRing),
     val focusBackground: Color,
-    val background: Color = NuvioPrimitives.neutral950,
-    val backgroundElevated: Color = NuvioPrimitives.neutral900,
-    val backgroundCard: Color = NuvioPrimitives.neutral825,
-    val surface: Color = NuvioPrimitives.neutral875,
-    val surfaceVariant: Color = NuvioPrimitives.neutral800,
-    val panel: Color = NuvioPrimitives.neutral900,
-    val overlay: Color = Color(0xD9000000),
-    val field: Color = NuvioPrimitives.neutral850,
-    val menu: Color = NuvioPrimitives.neutral875,
-    val modal: Color = NuvioPrimitives.neutral900,
+    // Nuviofy surfaces for every theme: near-black page, island panels,
+    // raised chips, solid-island veil (black 42%) behind sheets/dialogs.
+    val background: Color = NuvioPrimitives.nuviofyBackground,
+    val backgroundElevated: Color = NuvioPrimitives.nuviofyIsland,
+    val backgroundCard: Color = NuvioPrimitives.nuviofyCard,
+    val surface: Color = NuvioPrimitives.nuviofyIsland,
+    val surfaceVariant: Color = NuvioPrimitives.nuviofyIslandRaised,
+    val panel: Color = NuvioPrimitives.nuviofyIsland,
+    val overlay: Color = Color(0x6B000000),
+    val field: Color = NuvioPrimitives.nuviofyIslandRaised,
+    val menu: Color = NuvioPrimitives.nuviofyIsland,
+    val modal: Color = NuvioPrimitives.nuviofyIsland,
     val playerOverlay: Color = Color(0xCC000000)
 )
 
 object ThemeColors {
+    /**
+     * Nuviofy (default): white accent fill with dark ink, white focus ring
+     * for artwork cards, focused lines one step above the island. Accent
+     * surfaces are filled, not outlined (see JARVIS_NUVIO.md).
+     */
+    val Nuviofy = ThemeColorPalette(
+        secondary = NuvioPrimitives.white,
+        secondaryVariant = NuvioPrimitives.nuviofyTextRest,
+        onSecondary = NuvioPrimitives.nuviofyInk,
+        onSecondaryVariant = NuvioPrimitives.nuviofyInk,
+        focusRing = NuvioPrimitives.white,
+        focusBackground = NuvioPrimitives.nuviofyFocusLine
+    )
+
     val Crimson = ThemeColorPalette(
         secondary = NuvioPrimitives.red500,
         secondaryVariant = NuvioPrimitives.red600,
         focusRing = NuvioPrimitives.red300,
-        focusBackground = Color(0xFF3D1A1A),
-        backgroundCard = Color(0xFF241A1A)
+        focusBackground = Color(0xFF332224),
+        backgroundCard = Color(0xFF201A1C)
     )
 
     val Ocean = ThemeColorPalette(
         secondary = NuvioPrimitives.blue500,
         secondaryVariant = NuvioPrimitives.blue700,
         focusRing = NuvioPrimitives.blue300,
-        focusBackground = Color(0xFF1A2D3D),
+        focusBackground = Color(0xFF222A33),
         background = Color(0xFF0D0D0F),
-        backgroundElevated = Color(0xFF1A1A1E),
-        backgroundCard = Color(0xFF1A1F24)
+        backgroundCard = Color(0xFF1A1D24)
     )
 
     val Violet = ThemeColorPalette(
         secondary = NuvioPrimitives.violet500,
         secondaryVariant = NuvioPrimitives.violet700,
         focusRing = NuvioPrimitives.violet300,
-        focusBackground = Color(0xFF2D1A3D),
+        focusBackground = Color(0xFF2A2433),
         background = Color(0xFF0D0D0F),
-        backgroundElevated = Color(0xFF1A1A1E),
-        backgroundCard = Color(0xFF1F1A24)
+        backgroundCard = Color(0xFF1E1A24)
     )
 
     val Emerald = ThemeColorPalette(
         secondary = NuvioPrimitives.green500,
         secondaryVariant = NuvioPrimitives.green700,
         focusRing = NuvioPrimitives.green300,
-        focusBackground = Color(0xFF1A3D1E),
-        backgroundCard = Color(0xFF1A241A)
+        focusBackground = Color(0xFF22302A),
+        backgroundCard = Color(0xFF1A201C)
     )
 
     val Amber = ThemeColorPalette(
         secondary = NuvioPrimitives.amber500,
         secondaryVariant = NuvioPrimitives.amber700,
         focusRing = NuvioPrimitives.amber300,
-        focusBackground = Color(0xFF3D2D1A),
+        focusBackground = Color(0xFF332B22),
         background = Color(0xFF0F0D0D),
-        backgroundElevated = Color(0xFF1E1A1A),
-        backgroundCard = Color(0xFF24201A)
+        backgroundCard = Color(0xFF211D1A)
     )
 
     val Rose = ThemeColorPalette(
         secondary = NuvioPrimitives.rose500,
         secondaryVariant = NuvioPrimitives.rose700,
         focusRing = NuvioPrimitives.rose300,
-        focusBackground = Color(0xFF3D1A2D),
-        backgroundCard = Color(0xFF241A1F)
+        focusBackground = Color(0xFF33222A),
+        backgroundCard = Color(0xFF201A1E)
     )
 
     val White = ThemeColorPalette(
         secondary = NuvioPrimitives.neutral100,
         secondaryVariant = NuvioPrimitives.neutral200,
-        onSecondary = NuvioPrimitives.neutral925,
-        onSecondaryVariant = NuvioPrimitives.neutral925,
+        onSecondary = NuvioPrimitives.nuviofyInk,
+        onSecondaryVariant = NuvioPrimitives.nuviofyInk,
         focusRing = NuvioPrimitives.white,
-        focusBackground = Color(0xFF303030),
-        backgroundCard = NuvioPrimitives.neutral850
+        focusBackground = NuvioPrimitives.nuviofyResting
     )
 
     fun getColorPalette(
@@ -96,6 +108,7 @@ object ThemeColors {
         customColors: CustomThemeColors = CustomThemeColors.Default
     ): ThemeColorPalette {
         return when (theme) {
+            AppTheme.NUVIOFY -> Nuviofy
             AppTheme.CUSTOM -> customColors.toColorPalette()
             AppTheme.GOLD -> SupporterThemeColors.Gold
             AppTheme.JADE -> SupporterThemeColors.Jade

@@ -319,13 +319,13 @@ fun HeroContentSection(
                             Brush.verticalGradient(
                                 listOf(
                                     Color(0xCC1A3A66),
-                                    Color(0xCC0B2440),
+                                    Color(0xE6121316),
                                     Color(0xE6071628)
                                 )
                             )
                         )
                         .border(
-                            BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.35f)),
+                            BorderStroke(1.dp, Color.White.copy(alpha = 0.35f)),
                             RoundedCornerShape(20.dp)
                         )
                         .padding(horizontal = 16.dp, vertical = 14.dp)
@@ -702,7 +702,7 @@ internal fun PlayButton(
 /**
  * Netflix-style labelled action (My List / Rate / Share / Sources / Trailer):
  * icon in a glass circle with the label under it. Tappable on touch
- * (long-press included), focusable with a cyan ring on TV.
+ * (long-press included), focusable with a white fill on TV.
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -719,7 +719,7 @@ private fun HeroLabelAction(
     var isFocused by remember { mutableStateOf(false) }
     val contentColor = when {
         isFocused -> Color.Black
-        selected -> Color(0xFF00E5FF)
+        selected -> Color.White
         else -> Color.White
     }
     Column(
@@ -744,13 +744,13 @@ private fun HeroLabelAction(
                 .size(48.dp)
                 .clip(CircleShape)
                 .background(
-                    if (isFocused) Color(0xFF00E5FF)
-                    else Color(0xCC0B2440)
+                    if (isFocused) Color.White
+                    else Color(0xE6121316)
                 )
                 .border(
                     BorderStroke(
                         1.dp,
-                        Color(0xFF00E5FF).copy(alpha = if (isFocused || selected) 0.9f else 0.35f)
+                        Color.White.copy(alpha = if (isFocused || selected) 0.9f else 0.35f)
                     ),
                     CircleShape
                 ),
@@ -774,7 +774,7 @@ private fun HeroLabelAction(
         Spacer(modifier = Modifier.height(4.dp))
         Text(
             text = label,
-            color = if (isFocused) Color(0xFF00E5FF) else Color.White,
+            color = if (isFocused) Color.White else Color.White,
             fontSize = 12.sp,
             fontWeight = FontWeight.SemiBold,
             maxLines = 1,

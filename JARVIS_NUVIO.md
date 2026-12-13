@@ -4,6 +4,46 @@ Fork of [homelessbrian/NuvioPlusIPTV](https://github.com/homelessbrian/NuvioPlus
 (GPL-3.0), kept as close to upstream as possible: same app, same Nuvio
 login/sync, same features. Guide and rebrand changes come later.
 
+## Nuviofy design
+
+The whole app (TV, phone, large windows/PC, Live TV guide, detail, player
+chrome, settings and the Music module) uses the design language of
+[Nuviofy](https://github.com/jyan1992/nuviofy) by jyan1992 (GPL-3.0, same
+license as this fork; studied at commit `726e360`, user-approved processing
+2026-12-13). No Nuviofy code or assets were copied: its published design
+values (`src/layout.h`, `src/botoes.h`, `src/corviva.h`) were reimplemented
+in our Compose theme tokens. Attribution stays here and in
+`ui/theme/PrimitiveTokens.kt`.
+
+Design tokens (1080p px in Nuviofy = 2x our dp):
+
+| Token | Value | Use |
+| --- | --- | --- |
+| Page background | `#0D0D0D` | every screen, splash |
+| Island | `#121316` | panels, menus, modals, sidebar, top capsule |
+| Island raised / chip | `#24262B` | chips, primary-button rest, fields |
+| Card | `#1A1C20` | card surfaces |
+| Resting pill | `#303030` | resting menu item / pill |
+| Focused line | `#2E3036` | focused row (white ~13% over island) |
+| Skeleton | `#2C2C2C` | poster/card without art |
+| Accent (default) | white fill, ink `#121316` | focused/selected pills and buttons, no outline |
+| Focus ring | white, 4px (2dp) | artwork cards/posters/fields only |
+| Secondary text | `#B3B3B3`, warm gray `#A3A19C` | meta, resting labels |
+| Veil | black 42% solid / 28% blurred | behind sheets and dialogs |
+| Corners | panel 28px, card ~5.5% of smaller side, buttons/nav/chips pill | shapes |
+| Motion | short, calm, no overshoot; ring settles ~120ms; focus scale 1.03-1.06 in rows | D-pad |
+
+Rules kept from Nuviofy: windows and labels keep their size and place while
+moving; glass island panels with a weak top light and soft glow; focus is a
+fill, not an outline, wherever filling is possible; the ring stays only on
+artwork. `AppTheme.NUVIOFY` ("Nuviofy" in Settings) is the default theme;
+the other themes keep their accent over the same island surfaces, shapes and
+focus rules, and a previously stored theme choice is not overwritten.
+Not ported (separate features, not design): dynamic accent from artwork
+("live color"), the clock island/notices, Top-10 expanding cards and the
+glass player bar layout - the player keeps its controls, restyled.
+
+
 ## Devices
 
 One codebase (Android, minSdk 24 = Android 7.0+ / Fire OS 6+), phone, tablet,

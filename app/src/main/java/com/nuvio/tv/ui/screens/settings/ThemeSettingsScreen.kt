@@ -434,7 +434,7 @@ private fun ThemeSwatchChip(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val palette = remember(theme, customColors) { ThemeColors.getColorPalette(theme, customColors) }
-    val chipShape = RoundedCornerShape(18.dp)
+    val chipShape = RoundedCornerShape(NuvioTheme.radii.panel)
     val label = theme.localizedName()
 
     Card(
@@ -509,7 +509,7 @@ private fun SettingsStyleOptionCard(
     modifier: Modifier = Modifier
 ) {
     var isFocused by remember { mutableStateOf(false) }
-    val cardShape = RoundedCornerShape(18.dp)
+    val cardShape = RoundedCornerShape(NuvioTheme.radii.panel)
 
     Card(
         onClick = onClick,
@@ -606,5 +606,6 @@ private fun AppTheme.localizedName(): String = when (this) {
     AppTheme.EMERALD -> stringResource(R.string.theme_color_emerald)
     AppTheme.AMBER -> stringResource(R.string.theme_color_amber)
     AppTheme.ROSE -> stringResource(R.string.theme_color_rose)
+    AppTheme.NUVIOFY -> stringResource(R.string.theme_color_nuviofy)
     AppTheme.WHITE -> stringResource(R.string.theme_color_white)
 }

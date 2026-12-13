@@ -233,3 +233,38 @@ Rotten Tomatoes: Tomatometer + audience už v detaile cez MDBList
 (legitímne API) popri IMDb/TMDB/Trakt/Letterboxd/Metacritic; na
 plagátových kartách pribudol RT odznak (odkaz na RT hľadanie názov+rok,
 bez scrapingu a bez % na karte) vedľa ČSFD odznaku.
+
+## Jellyfin + Plex, streaming služby (linking)
+
+- Jellyfin/Plex/Emby/Silo media servery už v kóde existujú
+  (data/mediaserver: JellyfinProvider, PlexAccountClient, katalógy,
+  prehrávanie, watched sync). Pripojenie vlastného servera (adresa +
+  prihlásenie/token len v zariadení), knižnice v kategóriách s reálnymi
+  plagátmi, Continue Watching a prehrávanie v prehrávači aplikácie sú
+  existujúca funkcia — overiť v novom layoute na zariadení; hudobné
+  knižnice podľa možností ďalšia etapa.
+- Streaming služby (Netflix/Disney+/Max/Prime/Apple TV+/SkyShowtime/
+  Voyo/Paramount+): katalógy/novinky podľa služby a odznaky dostupnosti
+  cez legitímne metadáta (TMDB watch providers), ťuknutie otvorí
+  oficiálnu aplikáciu/deep link. Žiadne DRM prehrávanie vnútri, žiadne
+  zbieranie prihlasovacích údajov týchto služieb. Ďalšia etapa spolu
+  s kategóriami.
+
+## QA brána (pred hotovo)
+
+Overené: CI build (ARM+x86) úspešný pre core commit 552e7fe a release
+publikovaný; kódové cesty dotyku (clickable karty/hero/bottom nav/More
+sheet/rail), menu navigácia (drawerItems → navigateToDrawerRoute),
+Music položka v menu, prihlásenie/hosť kód nedotknutý diffom, reálne
+plagáty z metadát, ČSFD/RT odznaky ako odkazy, RT/IMDb/TMDB hodnotenia
+v detaile cez MDBList, obrazovka addonov (inštalácia URL/manifest,
+zapnutie/vypnutie/poradie), nastavenia dostupné cez Viac/rail/sidebar.
+TV D-pad: TV scaffoldy a fokus logika nezmenené (len zariadenia bez
+leanback idú do adaptívneho layoutu); OK/Back/menu/riadky/prehrávač
+kódové cesty nedotknuté, ČSFD/RT odznaky neberú D-pad fokus.
+NIE je overené na reálnom zariadení: OnePlus 12 dotyk/layout, TV
+ovládač, Music/YouTube TV layout (YouTube modul ešte nie je), účty
+stránka (ešte nie je), kategórie (ďalšia etapa), prihlásenie QR/e-mail/
+hosť po inštalácii, PiP, trailer prehrávanie. Unit testy/lint v CI
+workflow nie sú — len assemble build; APK inšpekcia = release assety
+z workflow (universal/arm64/armeabi/x86_64/x86 + SHA256SUMS).

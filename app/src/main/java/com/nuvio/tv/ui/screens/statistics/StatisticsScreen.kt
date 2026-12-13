@@ -5,6 +5,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -268,19 +269,36 @@ fun StatisticsScreen(
                                 stringResource(R.string.stats_music_plays) to state.musicPlays.toString()
                             ))
                             Spacer(Modifier.height(8.dp))
-                            Text(
-                                stringResource(R.string.stats_top_artists),
-                                style = MaterialTheme.typography.titleSmall,
-                                color = NuvioTheme.colors.TextPrimary,
-                                fontWeight = FontWeight.SemiBold
-                            )
+                            val musicValue: @Composable (WatchStatsBreakdown) -> String = {
+                                durationLabel(it.durationMillis) + " · " +
+                                    stringResource(R.string.stats_plays_unit, it.count)
+                            }
+                            SubTitle(stringResource(R.string.stats_top_artists))
                             BreakdownList(
                                 entries = viewModel.topArtists(),
                                 empty = stringResource(R.string.stats_no_music),
-                                value = {
-                                    durationLabel(it.durationMillis) + " · " +
-                                        stringResource(R.string.stats_plays_unit, it.count)
-                                },
+                                value = musicValue,
+                                weight = { it.durationMillis.toFloat() }
+                            )
+                            SubTitle(stringResource(R.string.stats_top_songs))
+                            BreakdownList(
+                                entries = state.music.topSongs,
+                                empty = stringResource(R.string.stats_no_music),
+                                value = musicValue,
+                                weight = { it.durationMillis.toFloat() }
+                            )
+                            SubTitle(stringResource(R.string.stats_top_albums))
+                            BreakdownList(
+                                entries = state.music.topAlbums,
+                                empty = stringResource(R.string.stats_no_music),
+                                value = musicValue,
+                                weight = { it.durationMillis.toFloat() }
+                            )
+                            SubTitle(stringResource(R.string.stats_top_music_genres))
+                            BreakdownList(
+                                entries = state.music.topGenres,
+                                empty = stringResource(R.string.stats_no_music_genres),
+                                value = musicValue,
                                 weight = { it.durationMillis.toFloat() }
                             )
                         }
@@ -292,11 +310,33 @@ fun StatisticsScreen(
                                 stringResource(R.string.stats_youtube_plays) to state.summary.youtubePlays.toString()
                             ))
                             Spacer(Modifier.height(8.dp))
+                            Note(stringResource(R.string.stats_yt_top_note))
+                            val ytValue: @Composable (WatchStatsBreakdown) -> String = {
+                                if (it.durationMillis > 0L) {
+                                    durationLabel(it.durationMillis) + " · " +
+                                        stringResource(R.string.stats_views_unit, it.count)
+                                } else stringResource(R.string.stats_views_unit, it.count)
+                            }
+                            SubTitle(stringResource(R.string.stats_top_yt_channels))
                             BreakdownList(
-                                entries = state.summary.youtubeChannels,
+                                entries = state.youtubeTop.topChannels,
                                 empty = stringResource(R.string.stats_no_youtube),
-                                value = { durationLabel(it.durationMillis) },
-                                weight = { it.durationMillis.toFloat() }
+                                value = ytValue,
+                                weight = { it.count.toFloat() }
+                            )
+                            SubTitle(stringResource(R.string.stats_top_yt_videos))
+                            BreakdownList(
+                                entries = state.youtubeTop.topVideos,
+                                empty = stringResource(R.string.stats_no_youtube),
+                                value = ytValue,
+                                weight = { it.count.toFloat() }
+                            )
+                            SubTitle(stringResource(R.string.stats_top_yt_categories))
+                            BreakdownList(
+                                entries = state.youtubeTop.topCategories,
+                                empty = stringResource(R.string.stats_no_yt_categories),
+                                value = ytValue,
+                                weight = { it.count.toFloat() }
                             )
                         }
                     }
@@ -461,6 +501,16 @@ private fun MetricGrid(columns: Int, metrics: List<Pair<String, String>>) {
 }
 
 @Composable
+private fun SubTitle(text: String) {
+    Text(
+        text,
+        style = MaterialTheme.typography.titleSmall,
+        color = NuvioTheme.colors.TextPrimary,
+        fontWeight = FontWeight.SemiBold
+    )
+}
+
+@Composable
 private fun BreakdownList(
     entries: List<WatchStatsBreakdown>,
     empty: String,
@@ -485,7 +535,25 @@ private fun BreakdownList(
 
 @Composable
 private fun BreakdownRow(name: String, value: String, fraction: Float) {
-    Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+    var focused by remember { mutableStateOf(false) }
+    val shape = RoundedCornerShape(NuvioTheme.radii.md)
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .background(
+                if (focused) NuvioTheme.colors.FocusBackground else Color.Transparent, shape
+            )
+            .border(
+                width = if (focused) 2.dp else 0.dp,
+                color = if (focused) NuvioTheme.colors.FocusRing else Color.Transparent,
+                shape = shape
+            )
+            .onFocusChanged { focused = it.isFocused }
+            .focusable()
+            .padding(horizontal = 8.dp, vertical = 4.dp),
+        verticalArrangement = Arrangement.spacedBy(3.dp)
+    ) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(
                 name,

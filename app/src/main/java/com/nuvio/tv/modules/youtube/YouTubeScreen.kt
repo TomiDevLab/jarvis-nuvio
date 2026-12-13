@@ -168,6 +168,8 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
 
     fun openVideo(video: YtVideo) {
         store.addToHistory(video)
+        // Statistics counter hook (no-op unless activity tracking is on).
+        YouTubeStatsHook.recordOpen(context, video)
         selected = video
     }
 
@@ -575,7 +577,18 @@ private fun YouTubeDetail(
         subscribed = store.isSubscribed(effective.channelId)
     }
     LaunchedEffect(video.id) {
-        detail = runCatching { api.detail(video) }.getOrNull()
+        val loaded = runCatching { api.detail(video) }.getOrNull()
+        detail = loaded
+        if (loaded != null) {
+            // Category/channel learned here feed the local top lists.
+            store.updateWatchMetadata(
+                video.copy(
+                    channel = video.channel.ifBlank { loaded.channelName },
+                    channelId = video.channelId.ifBlank { loaded.channelId },
+                    category = loaded.category.ifBlank { video.category }
+                )
+            )
+        }
         segments = api.sponsorSegments(video.id)
     }
 

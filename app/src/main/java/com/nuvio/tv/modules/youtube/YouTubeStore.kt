@@ -8,6 +8,17 @@ data class YtSubscription(val channelId: String, val name: String)
 
 data class YtPlaylist(val id: String, val name: String, val videos: List<YtVideo>)
 
+/** One video in the local watch log: how often it was opened here, and its category once known. */
+data class YtWatchStat(
+    val videoId: String,
+    val title: String,
+    val channel: String,
+    val channelId: String,
+    val category: String,
+    val count: Long,
+    val lastWatchedAt: Long
+)
+
 /**
  * Local-only YouTube library: subscriptions, watch history and playlists.
  * Stored in SharedPreferences on this device; nothing is synced and no
@@ -41,15 +52,101 @@ class YouTubeStore(context: Context) {
     fun history(): List<YtVideo> = readArray("history").mapNotNull(::videoFromJson)
 
     fun addToHistory(video: YtVideo) {
-        val updated = (listOf(video) + history().filter { it.id != video.id }).take(MAX_HISTORY)
+        // Keep a category learned on an earlier watch when this open has none yet.
+        val knownCategory = history().firstOrNull { it.id == video.id }?.category.orEmpty()
+        val merged = if (video.category.isBlank() && knownCategory.isNotBlank()) {
+            video.copy(category = knownCategory)
+        } else video
+        val updated = (listOf(merged) + history().filter { it.id != video.id }).take(MAX_HISTORY)
         writeArray("history", updated.map(::videoToJson))
+        recordWatch(merged)
+    }
+
+    // --- Watch log (top channels / videos / categories) --------------------
+    // History above is de-duplicated by video, so it cannot count rewatches.
+    // This lightweight log counts every open, on this device only.
+    fun watchStats(): List<YtWatchStat> = readArray("watch_stats").mapNotNull { obj ->
+        val id = obj.optString("videoId")
+        if (id.isBlank()) null else YtWatchStat(
+            videoId = id,
+            title = obj.optString("title"),
+            channel = obj.optString("channel"),
+            channelId = obj.optString("channelId"),
+            category = obj.optString("category"),
+            count = obj.optLong("count").coerceAtLeast(1L),
+            lastWatchedAt = obj.optLong("lastWatchedAt")
+        )
+    }
+
+    private fun recordWatch(video: YtVideo) {
+        val now = System.currentTimeMillis()
+        val current = watchStats().toMutableList()
+        val index = current.indexOfFirst { it.videoId == video.id }
+        if (index >= 0) {
+            val old = current[index]
+            current[index] = old.copy(
+                title = video.title.ifBlank { old.title },
+                channel = video.channel.ifBlank { old.channel },
+                channelId = video.channelId.ifBlank { old.channelId },
+                category = video.category.ifBlank { old.category },
+                count = old.count + 1,
+                lastWatchedAt = now
+            )
+        } else {
+            current += YtWatchStat(
+                video.id, video.title, video.channel, video.channelId,
+                video.category, count = 1L, lastWatchedAt = now
+            )
+        }
+        saveWatchStats(current)
+    }
+
+    /**
+     * Fills in channel/category learned from the detail fetch, without
+     * counting another watch. Also heals the matching history entry.
+     */
+    fun updateWatchMetadata(video: YtVideo) {
+        val current = watchStats().toMutableList()
+        val index = current.indexOfFirst { it.videoId == video.id }
+        if (index >= 0) {
+            val old = current[index]
+            val merged = old.copy(
+                title = video.title.ifBlank { old.title },
+                channel = video.channel.ifBlank { old.channel },
+                channelId = video.channelId.ifBlank { old.channelId },
+                category = video.category.ifBlank { old.category }
+            )
+            if (merged != old) {
+                current[index] = merged
+                saveWatchStats(current)
+            }
+        }
+        if (video.category.isNotBlank()) {
+            val history = history()
+            if (history.any { it.id == video.id && it.category != video.category }) {
+                writeArray("history", history.map {
+                    videoToJson(if (it.id == video.id) it.copy(category = video.category) else it)
+                })
+            }
+        }
+    }
+
+    private fun saveWatchStats(stats: List<YtWatchStat>) {
+        val kept = stats.sortedByDescending { it.lastWatchedAt }.take(MAX_WATCH_STATS)
+        writeArray("watch_stats", kept.map {
+            JSONObject()
+                .put("videoId", it.videoId).put("title", it.title)
+                .put("channel", it.channel).put("channelId", it.channelId)
+                .put("category", it.category).put("count", it.count)
+                .put("lastWatchedAt", it.lastWatchedAt)
+        })
     }
 
     fun removeFromHistory(videoId: String) {
         writeArray("history", history().filter { it.id != videoId }.map(::videoToJson))
     }
 
-    fun clearHistory() = prefs.edit().remove("history").apply()
+    fun clearHistory() = prefs.edit().remove("history").remove("watch_stats").apply()
 
     // --- Playlists ---------------------------------------------------------
     fun playlists(): List<YtPlaylist> = readArray("playlists").mapNotNull { obj ->
@@ -121,6 +218,7 @@ class YouTubeStore(context: Context) {
         .put("durationText", video.durationText)
         .put("viewsText", video.viewsText)
         .put("publishedText", video.publishedText)
+        .put("category", video.category)
 
     private fun videoFromJson(obj: JSONObject?): YtVideo? {
         if (obj == null) return null
@@ -134,11 +232,13 @@ class YouTubeStore(context: Context) {
             thumbnail = obj.optString("thumbnail"),
             durationText = obj.optString("durationText"),
             viewsText = obj.optString("viewsText"),
-            publishedText = obj.optString("publishedText")
+            publishedText = obj.optString("publishedText"),
+            category = obj.optString("category")
         )
     }
 
     companion object {
         private const val MAX_HISTORY = 200
+        private const val MAX_WATCH_STATS = 500
     }
 }

@@ -56,7 +56,7 @@
     <string name="stats_youtube_time">Čas pozerania</string>
     <string name="stats_youtube_plays">Videá</string>
     <string name="stats_top_yt_channels">Top YouTube kanály</string>
-    <string name="stats_no_youtube">Zatiaľ žiadna YouTube aktivita — počítanie začne s YouTube modulom</string>
+    <string name="stats_no_youtube">Zatiaľ žiadna YouTube aktivita — pozrite si niečo v YouTube module</string>
     <string name="stats_downloads_count">%1$d uložených · %2$d hotových</string>
     <string name="stats_downloads_size">Veľkosť v zariadení</string>
     <string name="stats_no_downloads">Žiadne uložené stiahnutia</string>
@@ -81,4 +81,13 @@
     <string name="stats_plays_unit">%1$d prehratí</string>
     <string name="stats_genres_note">Podľa zaznamenaných prehratí vo zvolenom období</string>
     <string name="stats_profile_note">Aktívny profil · uložené len v tomto zariadení</string>
+    <string name="stats_top_songs">Top skladby</string>
+    <string name="stats_top_albums">Top albumy</string>
+    <string name="stats_top_music_genres">Top hudobné žánre</string>
+    <string name="stats_no_music_genres">Zatiaľ žiadne známe žánre — doplnia sa, ako Music spoznáva vašich interpretov</string>
+    <string name="stats_top_yt_videos">Top YouTube videá</string>
+    <string name="stats_top_yt_categories">Top YouTube kategórie</string>
+    <string name="stats_no_yt_categories">Zatiaľ žiadne kategórie — zaznamenávajú sa pri pozeraní</string>
+    <string name="stats_views_unit">%1$d pozretí</string>
+    <string name="stats_yt_top_note">Z YouTube histórie tohto zariadenia; kratšie obdobia ukazujú len zaznamenávanú aktivitu</string>
 </resources>

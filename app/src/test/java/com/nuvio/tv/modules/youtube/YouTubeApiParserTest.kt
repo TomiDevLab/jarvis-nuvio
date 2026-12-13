@@ -86,4 +86,16 @@ class YouTubeApiParserTest {
         assertTrue(segments[1].endSec > segments[1].startSec)
         assertTrue(YouTubeApi.parseSponsorSegments("not json").isEmpty())
     }
+
+    @Test
+    fun `detail response category is parsed from microformat`() {
+        val json = """
+        {"microformat":{"playerMicroformatRenderer":{"category":"Music"}},
+         "contents":[]}
+        """.trimIndent()
+        val detail = YouTubeApi.parseDetail(JsonParser.parseString(json), "dQw4w9WgXcQ")
+        assertEquals("Music", detail.category)
+        val noCategory = YouTubeApi.parseDetail(JsonParser.parseString("{}"), "x")
+        assertEquals("", noCategory.category)
+    }
 }

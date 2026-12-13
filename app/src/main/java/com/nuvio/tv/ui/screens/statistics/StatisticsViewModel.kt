@@ -15,15 +15,18 @@ import com.nuvio.tv.data.watchstats.WatchStatsSummary
 import com.nuvio.tv.data.watchstats.statsStreaks
 import com.nuvio.tv.livetv.ondemand.VodDownloadStatus
 import com.nuvio.tv.livetv.ondemand.VodDownloads
+import com.nuvio.tv.modules.youtube.YouTubeStore
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.File
+import java.text.Normalizer
 import java.time.DayOfWeek
 import java.time.Instant
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
 import java.time.temporal.TemporalAdjusters
+import java.util.Locale
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
@@ -41,10 +44,21 @@ data class MusicStats(
     val listenedMillis: Long = 0L,
     val plays: Long = 0L,
     val topArtists: List<WatchStatsBreakdown> = emptyList(),
+    val topSongs: List<WatchStatsBreakdown> = emptyList(),
+    val topAlbums: List<WatchStatsBreakdown> = emptyList(),
+    /** By main artist's known genre (OpenTune's artist_genres cache); unknown artists count for none. */
+    val topGenres: List<WatchStatsBreakdown> = emptyList(),
     /** epochDay -> listened millis, all-time (charts/streaks). */
     val byDay: Map<Long, Long> = emptyMap(),
     /** year*100+month -> listened millis, all-time (monthly chart). */
     val byMonth: Map<Int, Long> = emptyMap()
+)
+
+/** Top YouTube lists: tracked buckets merged with the module's local watch log (all-time only). */
+data class YouTubeTopStats(
+    val topChannels: List<WatchStatsBreakdown> = emptyList(),
+    val topVideos: List<WatchStatsBreakdown> = emptyList(),
+    val topCategories: List<WatchStatsBreakdown> = emptyList()
 )
 
 data class DownloadStats(
@@ -61,6 +75,7 @@ data class StatisticsUiState(
     val summary: WatchStatsSummary = WatchStatsSummary(),
     val series: StatisticsSeries = StatisticsSeries(),
     val music: MusicStats = MusicStats(),
+    val youtubeTop: YouTubeTopStats = YouTubeTopStats(),
     val downloads: DownloadStats = DownloadStats(),
     val moviesWatched: Int = 0,
     val episodesWatched: Int = 0,
@@ -85,7 +100,14 @@ data class StatisticsUiState(
  *   (opt-in tracking; aggregates only, no titles),
  * - lifetime watched totals: [WatchedItemsPreferences] history,
  * - Music: OpenTune's own listening history file (`history.json`, read-only here;
- *   Music itself is not initialised just to show statistics),
+ *   Music itself is not initialised just to show statistics). Records carry
+ *   title/artist/albumName but no genre, so top genres join the main artist
+ *   against OpenTune's `artist_genres` cache (artists never looked up, or
+ *   unknown to it, count for no genre),
+ * - YouTube top lists: tracked buckets plus the module's local watch log
+ *   ([YouTubeStore.watchStats], counts + category learned on watch). The log
+ *   has no per-watch timestamps, so it only merges into the all-time range;
+ *   narrower ranges show tracked buckets only,
  * - downloads: [VodDownloads] library (count + saved size).
  */
 @HiltViewModel
@@ -122,6 +144,7 @@ class StatisticsViewModel @Inject constructor(
                 val summary = stats.read(profileId, range)
                 val series = stats.readSeries(profileId)
                 val music = withContext(Dispatchers.IO) { readMusicHistory(range) }
+                val youtubeTop = withContext(Dispatchers.IO) { readYouTubeTop(summary, range) }
                 val downloadStats = readDownloads(profileId)
                 val items = runCatching { watched.observeAllItems(profileId).first() }.getOrDefault(emptyList())
                 val episodes = items.filter { it.season != null && it.episode != null }
@@ -156,6 +179,7 @@ class StatisticsViewModel @Inject constructor(
                     summary = summary,
                     series = series,
                     music = music,
+                    youtubeTop = youtubeTop,
                     downloads = downloadStats,
                     moviesWatched = items.count {
                         it.contentType.equals("movie", ignoreCase = true) && it.episode == null
@@ -206,7 +230,19 @@ class StatisticsViewModel @Inject constructor(
 
         var listened = 0L
         var plays = 0L
+        val genresByArtist = readArtistGenres()
         val artists = mutableMapOf<String, WatchStatsBreakdown>()
+        val songs = mutableMapOf<String, WatchStatsBreakdown>()
+        val albums = mutableMapOf<String, WatchStatsBreakdown>()
+        val genres = mutableMapOf<String, WatchStatsBreakdown>()
+        fun MutableMap<String, WatchStatsBreakdown>.addPlay(key: String, name: String, ms: Long) {
+            val previous = this[key]
+            this[key] = WatchStatsBreakdown(
+                name = previous?.name ?: name,
+                count = (previous?.count ?: 0L) + 1,
+                durationMillis = (previous?.durationMillis ?: 0L) + ms
+            )
+        }
         val byDay = mutableMapOf<Long, Long>()
         val byMonth = mutableMapOf<Int, Long>()
         for (index in 0 until records.length()) {
@@ -223,24 +259,113 @@ class StatisticsViewModel @Inject constructor(
             listened += listenedMs
             plays++
             val artist = record.optString("artist").trim()
-            if (artist.isNotEmpty()) {
-                val key = artist.lowercase()
-                val previous = artists[key]
-                artists[key] = WatchStatsBreakdown(
-                    name = previous?.name ?: artist,
-                    count = (previous?.count ?: 0L) + 1,
-                    durationMillis = (previous?.durationMillis ?: 0L) + listenedMs
-                )
+            if (artist.isNotEmpty()) artists.addPlay(artist.lowercase(), artist, listenedMs)
+            val title = record.optString("title").trim()
+            if (title.isNotEmpty()) {
+                val videoId = record.optString("videoId").trim()
+                val key = videoId.ifEmpty { (title + "|" + artist).lowercase() }
+                val name = if (artist.isEmpty()) title else "$title · $artist"
+                songs.addPlay(key, name, listenedMs)
             }
+            val album = record.optString("albumName").trim()
+            if (album.isNotEmpty()) {
+                val mainArtist = mainArtist(artist)
+                val name = if (mainArtist.isEmpty()) album else "$album · $mainArtist"
+                albums.addPlay((album + "|" + mainArtist).lowercase(), name, listenedMs)
+            }
+            val genre = genresByArtist[artistGenreKey(mainArtist(artist))]
+                ?: genresByArtist[artistGenreKey(artist)]
+            if (!genre.isNullOrBlank()) genres.addPlay(genre.lowercase(), genre, listenedMs)
         }
+        val rank = compareByDescending<WatchStatsBreakdown> { it.durationMillis }
+            .thenByDescending { it.count }.thenBy { it.name.lowercase() }
         return MusicStats(
             listenedMillis = listened,
             plays = plays,
-            topArtists = artists.values.sortedWith(
-                compareByDescending<WatchStatsBreakdown> { it.durationMillis }.thenByDescending { it.count }
-            ),
+            topArtists = artists.values.sortedWith(rank),
+            topSongs = songs.values.sortedWith(rank),
+            topAlbums = albums.values.sortedWith(rank),
+            topGenres = genres.values.sortedWith(rank),
             byDay = byDay,
             byMonth = byMonth
+        )
+    }
+
+    /**
+     * OpenTune's artist-genre cache (`artist_genres` prefs: normalised artist
+     * key -> "timestamp|genre"), read directly so Music need not start.
+     * Empty until Music has looked genres up; a miss is stored as "ts|".
+     */
+    private fun readArtistGenres(): Map<String, String> = runCatching {
+        val prefs = context.getSharedPreferences("artist_genres", Context.MODE_PRIVATE)
+        prefs.all.mapNotNull { (key, value) ->
+            val genre = (value as? String)?.substringAfter('|', "")?.trim()
+            if (genre.isNullOrEmpty()) null else key to genre
+        }.toMap()
+    }.getOrDefault(emptyMap())
+
+    /** Same main-artist rule as OpenTune's Wrapped: first credited act. */
+    private fun mainArtist(artist: String): String =
+        artist.substringBefore(",").substringBefore(" & ").trim()
+
+    /** Same key as OpenTune's ArtistGenres.key: case/accents/punctuation-free. */
+    private fun artistGenreKey(artist: String): String =
+        Normalizer.normalize(artist, Normalizer.Form.NFKD).lowercase(Locale.ROOT)
+            .replace(Regex("\\p{M}+"), "").replace(Regex("[^\\p{L}\\p{N}]"), "")
+
+    /**
+     * Top YouTube channels/videos/categories. Tracked buckets are
+     * range-filtered; the module's local watch log (rewatch counts +
+     * category learned on watch) has no per-watch times, so it merges only
+     * into all-time, per name taking the larger count so an open counted by
+     * both sources is not double-counted. Before the watch log existed,
+     * history entries (de-duplicated, one count each) stand in for it.
+     */
+    private fun readYouTubeTop(summary: WatchStatsSummary, range: WatchStatsRange): YouTubeTopStats {
+        if (range != WatchStatsRange.ALL_TIME) {
+            return YouTubeTopStats(summary.youtubeChannels, summary.youtubeVideos, summary.youtubeCategories)
+        }
+        val store = YouTubeStore(context)
+        val log = runCatching { store.watchStats() }.getOrDefault(emptyList())
+        val local = if (log.isNotEmpty()) log else runCatching { store.history() }
+            .getOrDefault(emptyList())
+            .map { com.nuvio.tv.modules.youtube.YtWatchStat(it.id, it.title, it.channel, it.channelId, it.category, 1L, 0L) }
+        fun aggregate(name: (com.nuvio.tv.modules.youtube.YtWatchStat) -> String): List<WatchStatsBreakdown> {
+            val byName = mutableMapOf<String, WatchStatsBreakdown>()
+            local.forEach { stat ->
+                val label = name(stat).trim()
+                if (label.isEmpty()) return@forEach
+                val key = label.lowercase()
+                val previous = byName[key]
+                byName[key] = WatchStatsBreakdown(
+                    name = previous?.name ?: label,
+                    count = (previous?.count ?: 0L) + stat.count,
+                    durationMillis = previous?.durationMillis ?: 0L
+                )
+            }
+            return byName.values.toList()
+        }
+        fun merge(
+            bucket: List<WatchStatsBreakdown>,
+            localList: List<WatchStatsBreakdown>
+        ): List<WatchStatsBreakdown> {
+            val merged = bucket.associateBy { it.name.lowercase() }.toMutableMap()
+            localList.forEach { entry ->
+                val key = entry.name.lowercase()
+                val previous = merged[key]
+                merged[key] = if (previous == null) entry else previous.copy(
+                    count = maxOf(previous.count, entry.count)
+                )
+            }
+            return merged.values.sortedWith(
+                compareByDescending<WatchStatsBreakdown> { it.count }
+                    .thenByDescending { it.durationMillis }.thenBy { it.name.lowercase() }
+            )
+        }
+        return YouTubeTopStats(
+            topChannels = merge(summary.youtubeChannels, aggregate { it.channel }),
+            topVideos = merge(summary.youtubeVideos, aggregate { it.title }),
+            topCategories = merge(summary.youtubeCategories, aggregate { it.category })
         )
     }
 
@@ -267,11 +392,20 @@ class StatisticsViewModel @Inject constructor(
                 appendLine("${context.getString(R.string.watch_stats_top_genres)}: " +
                     genres.joinToString(", ") { it.name })
             }
-            val artists = topArtists(s).take(5)
-            if (artists.isNotEmpty()) {
-                appendLine("${context.getString(R.string.stats_top_artists)}: " +
-                    artists.joinToString(", ") { it.name })
+            fun topLine(labelRes: Int, entries: List<WatchStatsBreakdown>) {
+                val top = entries.take(5)
+                if (top.isNotEmpty()) {
+                    appendLine("${context.getString(labelRes)}: " +
+                        top.joinToString(", ") { it.name })
+                }
             }
+            topLine(R.string.stats_top_artists, topArtists(s))
+            topLine(R.string.stats_top_songs, s.music.topSongs)
+            topLine(R.string.stats_top_albums, s.music.topAlbums)
+            topLine(R.string.stats_top_music_genres, s.music.topGenres)
+            topLine(R.string.stats_top_yt_channels, s.youtubeTop.topChannels)
+            topLine(R.string.stats_top_yt_videos, s.youtubeTop.topVideos)
+            topLine(R.string.stats_top_yt_categories, s.youtubeTop.topCategories)
         }.trim()
     }
 
@@ -308,6 +442,12 @@ class StatisticsViewModel @Inject constructor(
             .put("topGenres", breakdown(s.summary.genres))
             .put("topChannels", breakdown(s.summary.channels))
             .put("topArtists", breakdown(topArtists(s)))
+            .put("topSongs", breakdown(s.music.topSongs))
+            .put("topAlbums", breakdown(s.music.topAlbums))
+            .put("topMusicGenres", breakdown(s.music.topGenres))
+            .put("topYouTubeChannels", breakdown(s.youtubeTop.topChannels))
+            .put("topYouTubeVideos", breakdown(s.youtubeTop.topVideos))
+            .put("topYouTubeCategories", breakdown(s.youtubeTop.topCategories))
             .put("monthlyMillis", JSONArray().apply {
                 s.monthlyMillis.forEach { (month, ms) ->
                     put(JSONObject().put("month", month.toString()).put("durationMillis", ms))

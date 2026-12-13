@@ -16,6 +16,11 @@ data class WatchActivity(
     val key: String,
     val label: String,
     val genres: List<String> = emptyList(),
+    /** Item inside [key]/[label], e.g. a YouTube video id + title under its channel. */
+    val itemKey: String = "",
+    val itemLabel: String = "",
+    /** Item category, e.g. the YouTube video category when known. */
+    val category: String = "",
     /** 1..10, only for [WatchActivityKind.RATING]. */
     val rating: Int? = null
 )
@@ -44,7 +49,9 @@ data class WatchStatsSummary(
     val channels: List<WatchStatsBreakdown> = emptyList(),
     val genres: List<WatchStatsBreakdown> = emptyList(),
     val artists: List<WatchStatsBreakdown> = emptyList(),
-    val youtubeChannels: List<WatchStatsBreakdown> = emptyList()
+    val youtubeChannels: List<WatchStatsBreakdown> = emptyList(),
+    val youtubeVideos: List<WatchStatsBreakdown> = emptyList(),
+    val youtubeCategories: List<WatchStatsBreakdown> = emptyList()
 ) {
     val totalMillis: Long get() = liveMillis + onDemandMillis + musicMillis + youtubeMillis
     val ratingAverage: Double get() = if (ratingsGiven > 0) ratingSum.toDouble() / ratingsGiven else 0.0
@@ -156,6 +163,8 @@ internal class WatchStatsBucket {
         private set
     private val artists = mutableMapOf<String, WatchStatsBreakdown>()
     private val youtubeChannels = mutableMapOf<String, WatchStatsBreakdown>()
+    private val youtubeVideos = mutableMapOf<String, WatchStatsBreakdown>()
+    private val youtubeCategories = mutableMapOf<String, WatchStatsBreakdown>()
     private val channels = mutableMapOf<String, WatchStatsBreakdown>()
     private val genres = mutableMapOf<String, WatchStatsBreakdown>()
 
@@ -189,6 +198,16 @@ internal class WatchStatsBucket {
                 if (activity.label.isNotBlank()) {
                     val id = activity.key.ifBlank { activity.label.lowercase() }
                     youtubeChannels.add(id, WatchStatsBreakdown(activity.label, plays.toLong(), durationMs))
+                }
+                if (activity.itemLabel.isNotBlank()) {
+                    val id = activity.itemKey.ifBlank { activity.itemLabel.lowercase() }
+                    youtubeVideos.add(id, WatchStatsBreakdown(activity.itemLabel, plays.toLong(), durationMs))
+                }
+                if (activity.category.isNotBlank()) {
+                    youtubeCategories.add(
+                        activity.category.lowercase(),
+                        WatchStatsBreakdown(activity.category, plays.toLong(), durationMs)
+                    )
                 }
             }
             WatchActivityKind.RATING -> {
@@ -225,6 +244,8 @@ internal class WatchStatsBucket {
         ratingSum += other.ratingSum
         other.artists.forEach { (id, value) -> artists.add(id, value) }
         other.youtubeChannels.forEach { (id, value) -> youtubeChannels.add(id, value) }
+        other.youtubeVideos.forEach { (id, value) -> youtubeVideos.add(id, value) }
+        other.youtubeCategories.forEach { (id, value) -> youtubeCategories.add(id, value) }
         other.channels.forEach { (id, value) -> channels.add(id, value) }
         other.genres.forEach { (id, value) -> genres.add(id, value) }
     }
@@ -243,7 +264,9 @@ internal class WatchStatsBucket {
         channels = channels.values.sortedWith(rankOrder),
         genres = genres.values.sortedWith(rankOrder),
         artists = artists.values.sortedWith(rankOrder),
-        youtubeChannels = youtubeChannels.values.sortedWith(rankOrder)
+        youtubeChannels = youtubeChannels.values.sortedWith(rankOrder),
+        youtubeVideos = youtubeVideos.values.sortedWith(rankOrder),
+        youtubeCategories = youtubeCategories.values.sortedWith(rankOrder)
     )
 
     fun encode(): String = JSONObject().apply {
@@ -261,6 +284,8 @@ internal class WatchStatsBucket {
         put("genres", encodeBreakdown(genres))
         put("artists", encodeBreakdown(artists))
         put("youtubeChannels", encodeBreakdown(youtubeChannels))
+        put("youtubeVideos", encodeBreakdown(youtubeVideos))
+        put("youtubeCategories", encodeBreakdown(youtubeCategories))
     }.toString()
 
     private fun MutableMap<String, WatchStatsBreakdown>.add(id: String, item: WatchStatsBreakdown) {
@@ -296,6 +321,8 @@ internal class WatchStatsBucket {
                 decodeBreakdown(data.optJSONArray("genres"), genres)
                 decodeBreakdown(data.optJSONArray("artists"), artists)
                 decodeBreakdown(data.optJSONArray("youtubeChannels"), youtubeChannels)
+                decodeBreakdown(data.optJSONArray("youtubeVideos"), youtubeVideos)
+                decodeBreakdown(data.optJSONArray("youtubeCategories"), youtubeCategories)
             }
         }
 

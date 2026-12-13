@@ -56,7 +56,7 @@
     <string name="stats_youtube_time">Watched time</string>
     <string name="stats_youtube_plays">Videos</string>
     <string name="stats_top_yt_channels">Top YouTube channels</string>
-    <string name="stats_no_youtube">No YouTube activity yet — counting starts when the YouTube module ships</string>
+    <string name="stats_no_youtube">No YouTube activity yet — watch something in the YouTube module</string>
     <string name="stats_downloads_count">%1$d saved · %2$d complete</string>
     <string name="stats_downloads_size">Size on device</string>
     <string name="stats_no_downloads">No downloads saved</string>
@@ -81,4 +81,13 @@
     <string name="stats_plays_unit">%1$d plays</string>
     <string name="stats_genres_note">By tracked plays in the selected period</string>
     <string name="stats_profile_note">Active profile · stored only on this device</string>
+    <string name="stats_top_songs">Top songs</string>
+    <string name="stats_top_albums">Top albums</string>
+    <string name="stats_top_music_genres">Top music genres</string>
+    <string name="stats_no_music_genres">No known genres yet — they fill in as Music learns your artists</string>
+    <string name="stats_top_yt_videos">Top YouTube videos</string>
+    <string name="stats_top_yt_categories">Top YouTube categories</string>
+    <string name="stats_no_yt_categories">No categories yet — they are recorded as you watch</string>
+    <string name="stats_views_unit">%1$d watches</string>
+    <string name="stats_yt_top_note">From this device's YouTube history; narrower periods show tracked activity only</string>
 </resources>

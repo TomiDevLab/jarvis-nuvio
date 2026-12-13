@@ -33,7 +33,9 @@ data class YtVideo(
     val thumbnail: String = "",
     val durationText: String = "",
     val viewsText: String = "",
-    val publishedText: String = ""
+    val publishedText: String = "",
+    /** YouTube category (e.g. "Music"), known only after the detail fetch. */
+    val category: String = ""
 ) {
     val watchUrl: String get() = "https://www.youtube.com/watch?v=$id"
     val thumbOrDefault: String
@@ -41,6 +43,7 @@ data class YtVideo(
 }
 
 data class YtDetail(
+    val category: String = "",
     val description: String = "",
     val viewsText: String = "",
     val channelId: String = "",
@@ -198,6 +201,7 @@ class YouTubeApi(
             var views = ""
             var channelId = ""
             var channelName = ""
+            var category = ""
             fun walk(node: JsonElement) {
                 if (node.isJsonArray) {
                     node.asJsonArray.forEach(::walk)
@@ -224,10 +228,23 @@ class YouTubeApi(
                             )
                         }
                 }
+                // The watch-next response carries the category in the
+                // microformat block when YouTube includes one; absent on
+                // some responses, hence best-effort.
+                obj.getAsJsonObject("playerMicroformatRenderer")?.let { micro ->
+                    val raw = micro.get("category")
+                    val text = when {
+                        raw == null -> ""
+                        raw.isJsonPrimitive -> raw.asString
+                        else -> textOf(raw)
+                    }
+                    if (text.isNotBlank()) category = text.trim()
+                }
                 obj.entrySet().forEach { walk(it.value) }
             }
             walk(root)
             return YtDetail(
+                category = category,
                 description = description,
                 viewsText = views,
                 channelId = channelId,

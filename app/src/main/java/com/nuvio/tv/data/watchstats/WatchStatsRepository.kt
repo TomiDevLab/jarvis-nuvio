@@ -74,6 +74,9 @@ class WatchStatsRepository @Inject constructor(
         val input = activity.copy(
             key = activity.key.trim().take(MAX_KEY_LENGTH),
             label = activity.label.trim().take(MAX_NAME_LENGTH),
+            itemKey = activity.itemKey.trim().take(MAX_KEY_LENGTH),
+            itemLabel = activity.itemLabel.trim().take(MAX_NAME_LENGTH),
+            category = activity.category.trim().take(MAX_NAME_LENGTH),
             genres = if (activity.kind != WatchActivityKind.MOVIE && activity.kind != WatchActivityKind.EPISODE) emptyList() else activity.genres.asSequence()
                 .map { it.trim().take(MAX_NAME_LENGTH) }
                 .filter(String::isNotEmpty)
@@ -101,9 +104,23 @@ class WatchStatsRepository @Inject constructor(
         )
     }
 
-    /** Lightweight counter hook for the YouTube module (not shipped yet): channel + time only. */
-    fun recordYouTube(profileId: Int, channelKey: String, channelName: String, startedAtMs: Long, durationMs: Long, plays: Int) {
-        record(WatchActivity(profileId, WatchActivityKind.YOUTUBE, channelKey, channelName), startedAtMs, durationMs, plays)
+    /**
+     * Lightweight counter hook for the YouTube module: channel, video and
+     * (when already known at open time) category + time. No-op unless the
+     * user turned activity tracking on.
+     */
+    fun recordYouTube(
+        profileId: Int, channelKey: String, channelName: String,
+        startedAtMs: Long, durationMs: Long, plays: Int,
+        videoKey: String = "", videoTitle: String = "", category: String = ""
+    ) {
+        record(
+            WatchActivity(
+                profileId, WatchActivityKind.YOUTUBE, channelKey, channelName,
+                itemKey = videoKey, itemLabel = videoTitle, category = category
+            ),
+            startedAtMs, durationMs, plays
+        )
     }
 
     /** Lightweight counter hook for Music playback outside OpenTune's own history: artist + time only. */

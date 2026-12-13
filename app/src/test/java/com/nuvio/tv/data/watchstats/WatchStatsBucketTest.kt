@@ -39,6 +39,26 @@ class WatchStatsBucketTest {
         assertTrue(restored.genres.isEmpty())
     }
 
+    @Test fun youtubeVideosAndCategoriesRoundTrip() {
+        val bucket = WatchStatsBucket()
+        val activity = WatchActivity(
+            1, WatchActivityKind.YOUTUBE, "ch1", "Channel One",
+            itemKey = "vid1", itemLabel = "Video One", category = "Music"
+        )
+        bucket.record(activity, 0L, 1)
+        bucket.record(activity, 0L, 1)
+        bucket.record(
+            activity.copy(itemKey = "vid2", itemLabel = "Video Two", category = "Gaming"),
+            0L, 1
+        )
+        val restored = WatchStatsBucket.decode(bucket.encode()).summary()
+        assertEquals("Video One", restored.youtubeVideos.first().name)
+        assertEquals(2L, restored.youtubeVideos.first().count)
+        assertEquals("Music", restored.youtubeCategories.first().name)
+        assertEquals(2L, restored.youtubeCategories.first().count)
+        assertEquals(3L, restored.youtubeChannels.single().count)
+    }
+
     @Test fun streaksCountRunsAndForgiveAnInactiveToday() {
         val today = 20_000L
         val (current, longest) = statsStreaks(setOf(today - 4, today - 3, today - 2, today - 1), today)

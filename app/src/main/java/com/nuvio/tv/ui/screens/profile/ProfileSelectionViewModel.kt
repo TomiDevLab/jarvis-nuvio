@@ -145,11 +145,16 @@ class ProfileSelectionViewModel @Inject constructor(
 
     private suspend fun loadAvatarCatalog(hasMemberAccess: Boolean) {
         try {
-            _avatarCatalog.value = avatarRepository.getAvatarCatalog(hasMemberAccess)
+            // Local kids presets first, so they also work offline.
+            _avatarCatalog.value = com.nuvio.tv.jarvis.extras.KidsAvatars.catalogItems +
+                avatarRepository.getAvatarCatalog(hasMemberAccess)
         } catch (error: CancellationException) {
             throw error
         } catch (error: Exception) {
             Log.e("ProfileSelectionVM", "Failed to load avatar catalog", error)
+            if (_avatarCatalog.value.isEmpty()) {
+                _avatarCatalog.value = com.nuvio.tv.jarvis.extras.KidsAvatars.catalogItems
+            }
         }
     }
 

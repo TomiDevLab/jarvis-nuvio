@@ -37,6 +37,13 @@ enum class VoiceDestination(val route: String) {
     MUSIC("module/music"),
     LIBRARY("library"),
     DISCOVER("discover"),
+    APPS("apps"),
+    COLLECTIONS("collections"),
+    ACCOUNT("account"),
+    PROFILES("manage_profiles"),
+    PODCASTS("module/podcasts"),
+    YOUTUBE("module/youtube"),
+    EXTRAS("settings"),
 }
 
 object VoiceCommandParser {
@@ -107,6 +114,14 @@ object VoiceCommandParser {
         put(VoiceDestination.SEARCH, "hladanie", "hledani", "suche", "search")
         put(VoiceDestination.MUSIC, "music", "hudba", "musik")
         put(VoiceDestination.LIBRARY, "kniznica", "knihovna", "bibliothek", "library")
+        put(VoiceDestination.APPS, "aplikacie", "aplikace", "apps", "anwendungen")
+        put(VoiceDestination.COLLECTIONS, "kolekcie", "kolekce", "collections", "sammlungen")
+        put(VoiceDestination.ACCOUNT, "ucet", "konto", "account")
+        put(VoiceDestination.PROFILES, "profily", "profile", "profil", "profiles")
+        put(VoiceDestination.PODCASTS, "podcasty", "podcasts", "podcast")
+        put(VoiceDestination.YOUTUBE, "youtube")
+        put(VoiceDestination.EXTRAS,
+            "jarvis doplnky", "doplnky", "jarvis extras", "extras", "erweiterungen")
         // "What to watch tonight?" opens Discover recommendations.
         put(VoiceDestination.DISCOVER,
             "co pozerat dnes vecer", "co pozerat", "co si pozriet",

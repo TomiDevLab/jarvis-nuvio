@@ -30,6 +30,7 @@ class SettingsCatalogTest {
                 SettingsCategory.ON_DEMAND,
                 SettingsCategory.SPORTS,
                 SettingsCategory.CALENDAR,
+                SettingsCategory.JARVIS_EXTRAS,
                 SettingsCategory.VPN,
                 SettingsCategory.INTEGRATION,
                 SettingsCategory.TRACKING,

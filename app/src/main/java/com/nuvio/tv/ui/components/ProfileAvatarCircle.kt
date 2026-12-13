@@ -39,8 +39,9 @@ fun ProfileAvatarCircle(
     val initial = name.firstGraphemeOrNull()?.uppercase() ?: "?"
     val fontSize = (size.value * 0.4f).sp
     val context = LocalContext.current
+    val kidsEmoji = com.nuvio.tv.jarvis.extras.KidsAvatars.emojiOf(avatarImageUrl)
     val imageRequest = remember(context, avatarImageUrl, imageCrossfade) {
-        avatarImageUrl?.let {
+        avatarImageUrl?.takeIf { kidsEmoji == null }?.let {
             ImageRequest.Builder(context)
                 .data(it)
                 .crossfade(imageCrossfade)
@@ -62,7 +63,9 @@ fun ProfileAvatarCircle(
             ),
         contentAlignment = Alignment.Center
     ) {
-        if (imageRequest != null) {
+        if (kidsEmoji != null) {
+            Text(text = kidsEmoji, fontSize = (size.value * 0.55f).sp)
+        } else if (imageRequest != null) {
             AsyncImage(
                 model = imageRequest,
                 contentDescription = name,

@@ -117,7 +117,12 @@ fun JarvisVoiceHost(
             VoiceCommand.VolumeDown -> audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_LOWER, AudioManager.FLAG_SHOW_UI)
             VoiceCommand.MuteToggle -> audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.FLAG_SHOW_UI)
             VoiceCommand.Back -> onBack()
-            is VoiceCommand.Navigate -> onNavigateRoute(command.destination.route)
+            is VoiceCommand.Navigate -> {
+                if (command.destination == VoiceDestination.EXTRAS) {
+                    com.nuvio.tv.jarvis.extras.ExtrasPrefs.openExtrasSection.value = true
+                }
+                onNavigateRoute(command.destination.route)
+            }
             is VoiceCommand.Search -> {
                 VoiceSearchBridge.pendingQuery.value = command.query
                 onNavigateRoute(VoiceDestination.SEARCH.route)

@@ -104,7 +104,7 @@ class ProfileSyncService @Inject constructor(
                             put("avatar_color_hex", profile.avatarColorHex)
                             put("uses_primary_addons", profile.usesPrimaryAddons)
                             put("uses_primary_plugins", profile.usesPrimaryPlugins)
-                            put("avatar_id", if (profile.avatarUrl.isNullOrBlank()) profile.avatarId else null)
+                            put("avatar_id", if (profile.avatarUrl.isNullOrBlank() && !com.nuvio.tv.jarvis.extras.KidsAvatars.isLocalId(profile.avatarId)) profile.avatarId else null)
                             put("avatar_url", profile.avatarUrl?.takeIf { it.isNotBlank() })
                             put("profile_background_id", profile.profileBackgroundId)
                             put("profile_background_url", profile.profileBackgroundUrl?.takeIf { it.isNotBlank() })

@@ -68,7 +68,7 @@ import coil3.request.crossfade
 import com.nuvio.tv.R
 import com.nuvio.tv.data.remote.supabase.AvatarCatalogItem
 
-private val PinnedAvatarCategories = listOf("anime", "animation", "tv", "movie", "gaming")
+private val PinnedAvatarCategories = listOf("kids", "anime", "animation", "tv", "movie", "gaming")
 
 @Composable
 fun AvatarPickerGrid(
@@ -362,7 +362,15 @@ private fun AvatarGridItem(
                 .fillMaxSize()
                 .clip(CircleShape)
         ) {
-            AsyncImage(
+            val kidsEmoji = com.nuvio.tv.jarvis.extras.KidsAvatars.emojiOf(avatar.imageUrl)
+            if (kidsEmoji != null) {
+                Box(
+                    modifier = Modifier.fillMaxSize(),
+                    contentAlignment = androidx.compose.ui.Alignment.Center
+                ) {
+                    Text(text = kidsEmoji, fontSize = 40.sp)
+                }
+            } else AsyncImage(
                 model = ImageRequest.Builder(LocalContext.current)
                     .data(avatar.imageUrl)
                     .crossfade(true)
@@ -385,6 +393,7 @@ private fun categoryLabel(category: String): String {
         "movie" -> stringResource(R.string.profile_avatar_category_movie)
         "tv" -> stringResource(R.string.profile_avatar_category_tv)
         "gaming" -> stringResource(R.string.profile_avatar_category_gaming)
+        "kids" -> stringResource(R.string.profile_avatar_category_kids)
         else -> category.replaceFirstChar { it.uppercase() }
     }
 }

@@ -192,6 +192,7 @@ private const val RAPID_DOWN_TAP_MS = 280L
 private const val LEFT_GRADIENT_FADE_FRACTION = 0.78f
 
 private enum class PeopleSectionTab {
+    INFO,
     CAST,
     RATINGS,
     MORE_LIKE_THIS,
@@ -973,6 +974,9 @@ fun MetaDetailsScreen(
                     mdbListRatingOrder = uiState.mdbListRatingOrder,
                     isMdbListRatingsActive = uiState.isMdbListRatingsActive,
                     tmdbRating = uiState.tmdbRating,
+                    detailExtraInfo = uiState.detailExtraInfo,
+                    isDetailExtraInfoLoading = uiState.isDetailExtraInfoLoading,
+                    onCheckSubtitles = { viewModel.onEvent(MetaDetailsEvent.OnCheckSubtitleAvailability) },
                     comments = uiState.comments,
                     commentsCurrentPage = uiState.commentsCurrentPage,
                     commentsPageCount = uiState.commentsPageCount,
@@ -1322,6 +1326,9 @@ private fun MetaDetailsContent(
     mdbListRatingOrder: List<String> = com.nuvio.tv.domain.model.MDBListSettings.DEFAULT_RATING_ORDER,
     isMdbListRatingsActive: Boolean,
     tmdbRating: Float?,
+    detailExtraInfo: com.nuvio.tv.domain.model.DetailExtraInfo? = null,
+    isDetailExtraInfoLoading: Boolean = false,
+    onCheckSubtitles: () -> Unit = {},
     comments: List<TraktCommentReview>,
     commentsCurrentPage: Int,
     commentsPageCount: Int,
@@ -1455,6 +1462,7 @@ private fun MetaDetailsContent(
     var synopsisTruncated by remember(meta.id, meta.description) { mutableStateOf(false) }
     val heroPlayFocusRequester = if (synopsisTruncated || !(shufflePoolEmpty || isPlayEnabled)) null else heroPlayButtonFocusRequester
     val randomEpisodeFocusRequester = remember { FocusRequester() }
+    val infoTabFocusRequester = remember { FocusRequester() }
     val castTabFocusRequester = remember { FocusRequester() }
     val moreLikeTabFocusRequester = remember { FocusRequester() }
     val trailerTabFocusRequester = remember { FocusRequester() }
@@ -1462,6 +1470,7 @@ private fun MetaDetailsContent(
     val ratingsTabFocusRequester = remember { FocusRequester() }
     val ratingsContentFocusRequester = remember { FocusRequester() }
     val ratingsGridFocusRequester = remember { FocusRequester() }
+    val infoSectionFocusRequester = remember { FocusRequester() }
     val castSectionFocusRequester = remember { FocusRequester() }
     val moreLikeSectionFocusRequester = remember { FocusRequester() }
     val trailerSectionFocusRequester = remember { FocusRequester() }
@@ -2070,6 +2079,7 @@ private fun MetaDetailsContent(
         .showStandardDetailRatings(isMdbListRatingsActive)
     val visibleMdbListRatings = mdbListRatings.takeIf { isMdbListRatingsActive }
     val hasRatingsSection = isTvShow && showEpisodeImdbRatings
+    val strTabInfo = stringResource(R.string.detail_tab_info)
     val strTabCast = stringResource(R.string.detail_tab_cast)
     val strTabRatings = stringResource(R.string.detail_tab_ratings)
     val strTabMoreLikeThis = stringResource(R.string.detail_tab_more_like_this)
@@ -2087,6 +2097,7 @@ private fun MetaDetailsContent(
         hasTrailerSection,
         hasRatingsSection,
         collection,
+        infoTabFocusRequester,
         castTabFocusRequester,
         ratingsTabFocusRequester,
         moreLikeTabFocusRequester,
@@ -2095,6 +2106,13 @@ private fun MetaDetailsContent(
         collectionName
     ) {
         buildList {
+            add(
+                PeopleTabItem(
+                    tab = PeopleSectionTab.INFO,
+                    label = strTabInfo,
+                    focusRequester = infoTabFocusRequester
+                )
+            )
             if (hasMoreLikeThisSection) {
                 add(
                     PeopleTabItem(
@@ -2227,6 +2245,7 @@ private fun MetaDetailsContent(
     val commentsUpFocusRequester = when {
         shouldSplitCollection && collection.isNotEmpty() -> collectionSectionFocusRequester
         hasVisiblePeopleSection -> when (activePeopleTab) {
+            PeopleSectionTab.INFO -> infoSectionFocusRequester
             PeopleSectionTab.CAST -> castSectionFocusRequester
             PeopleSectionTab.MORE_LIKE_THIS -> moreLikeSectionFocusRequester
             PeopleSectionTab.TRAILER -> trailerSectionFocusRequester
@@ -2627,6 +2646,7 @@ private fun MetaDetailsContent(
                                     seasonDownFocusRequester ?: selectedSeasonFocusRequester
                                 name == "cast_more_like_tabs" -> activePeopleTabFocusRequester
                                 name == "cast_or_more_like" -> when (activePeopleTab) {
+                                    PeopleSectionTab.INFO -> infoSectionFocusRequester
                                     PeopleSectionTab.CAST -> castSectionFocusRequester
                                     PeopleSectionTab.MORE_LIKE_THIS -> moreLikeSectionFocusRequester
                                     PeopleSectionTab.TRAILER -> trailerSectionFocusRequester
@@ -2966,6 +2986,7 @@ private fun MetaDetailsContent(
                             tabsCanFocus = pendingRestoreType != RestoreTarget.COMPANY_OR_NETWORK,
                             upFocusRequester = seasonDownFocusRequester ?: heroPlayFocusRequester,
                             ratingsDownFocusRequester = ratingsContentFocusRequester,
+                            infoDownFocusRequester = infoSectionFocusRequester,
                             onTabFocused = { tab ->
                                 val lockedTab = when (pendingRestoreType) {
                                     RestoreTarget.MORE_LIKE_THIS -> PeopleSectionTab.MORE_LIKE_THIS
@@ -3001,6 +3022,24 @@ private fun MetaDetailsContent(
                         label = "peopleSectionSwitch"
                     ) { section ->
                         when (section) {
+                            PeopleSectionTab.INFO -> {
+                                DetailInfoSection(
+                                    meta = meta,
+                                    extraInfo = detailExtraInfo,
+                                    isLoading = isDetailExtraInfoLoading,
+                                    mdbListRatings = visibleMdbListRatings,
+                                    tmdbRating = tmdbRating,
+                                    upFocusRequester = if (hasVisiblePeopleTabs) infoTabFocusRequester else seasonDownFocusRequester ?: heroPlayFocusRequester,
+                                    downFocusRequester = when {
+                                        shouldSplitCollection && collection.isNotEmpty() -> collectionSectionFocusRequester
+                                        shouldShowCommentsSection && canToggleEpisodeComments -> commentsSelectedModeFocusRequester
+                                        else -> null
+                                    },
+                                    sectionFocusRequester = infoSectionFocusRequester,
+                                    onCheckSubtitles = onCheckSubtitles
+                                )
+                            }
+
                             PeopleSectionTab.CAST -> {
                                 CastSection(
                                     cast = normalCastMembers,
@@ -3156,6 +3195,7 @@ private fun MetaDetailsContent(
                         posterCardCornerRadius = posterCardCornerRadiusDp.dp,
                         upFocusRequester = if (hasVisiblePeopleSection) {
                             when (activePeopleTab) {
+                                PeopleSectionTab.INFO -> infoSectionFocusRequester
                                 PeopleSectionTab.CAST -> castSectionFocusRequester
                                 PeopleSectionTab.MORE_LIKE_THIS -> moreLikeSectionFocusRequester
                                 PeopleSectionTab.TRAILER -> trailerSectionFocusRequester
@@ -3763,6 +3803,7 @@ private fun PeopleSectionTabs(
     tabsCanFocus: Boolean = true,
     upFocusRequester: FocusRequester? = null,
     ratingsDownFocusRequester: FocusRequester? = null,
+    infoDownFocusRequester: FocusRequester? = null,
     episodesLabel: String? = null,
     onEpisodesClick: () -> Unit = {},
     onTabFocused: (PeopleSectionTab) -> Unit
@@ -3810,7 +3851,11 @@ private fun PeopleSectionTabs(
                     focusRequester = item.focusRequester,
                     activeFocusRequester = if (activeTab != item.tab) restorerRequester else null,
                     upFocusRequester = upFocusRequester,
-                    downFocusRequester = if (item.tab == PeopleSectionTab.RATINGS) ratingsDownFocusRequester else null,
+                    downFocusRequester = when (item.tab) {
+                        PeopleSectionTab.RATINGS -> ratingsDownFocusRequester
+                        PeopleSectionTab.INFO -> infoDownFocusRequester
+                        else -> null
+                    },
                     onFocused = { onTabFocused(item.tab) }
                 )
             }

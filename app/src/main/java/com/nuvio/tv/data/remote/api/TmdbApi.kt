@@ -319,6 +319,30 @@ interface TmdbApi {
         @Query("api_key") apiKey: String
     ): Response<TmdbMovieNamesResponse>
 
+    @GET("movie/{movie_id}/translations")
+    suspend fun getMovieTranslations(
+        @Path("movie_id") movieId: Int,
+        @Query("api_key") apiKey: String
+    ): Response<TmdbTranslationsResponse>
+
+    @GET("tv/{tv_id}/translations")
+    suspend fun getTvTranslations(
+        @Path("tv_id") tvId: Int,
+        @Query("api_key") apiKey: String
+    ): Response<TmdbTranslationsResponse>
+
+    @GET("movie/{movie_id}/watch/providers")
+    suspend fun getMovieWatchProviders(
+        @Path("movie_id") movieId: Int,
+        @Query("api_key") apiKey: String
+    ): Response<TmdbWatchProvidersResponse>
+
+    @GET("tv/{tv_id}/watch/providers")
+    suspend fun getTvWatchProviders(
+        @Path("tv_id") tvId: Int,
+        @Query("api_key") apiKey: String
+    ): Response<TmdbWatchProvidersResponse>
+
     /** Shows whose names match [query]: other shows of a show's name. */
     @GET("search/tv")
     suspend fun searchTv(
@@ -359,12 +383,49 @@ data class TmdbTranslationsResponse(
 
 @JsonClass(generateAdapter = true)
 data class TmdbTranslation(
+    @Json(name = "iso_639_1") val iso6391: String? = null,
+    @Json(name = "iso_3166_1") val iso31661: String? = null,
+    @Json(name = "english_name") val englishName: String? = null,
+    @Json(name = "name") val name: String? = null,
     @Json(name = "data") val data: TmdbTranslationData? = null
 )
 
 @JsonClass(generateAdapter = true)
 data class TmdbTranslationData(
-    @Json(name = "title") val title: String? = null
+    @Json(name = "title") val title: String? = null,
+    @Json(name = "name") val name: String? = null,
+    @Json(name = "overview") val overview: String? = null,
+    @Json(name = "tagline") val tagline: String? = null
+)
+
+@JsonClass(generateAdapter = true)
+data class TmdbWatchProvidersResponse(
+    @Json(name = "results") val results: Map<String, TmdbWatchProviderRegion>? = null
+)
+
+@JsonClass(generateAdapter = true)
+data class TmdbWatchProviderRegion(
+    @Json(name = "link") val link: String? = null,
+    @Json(name = "flatrate") val flatrate: List<TmdbWatchProvider>? = null,
+    @Json(name = "free") val free: List<TmdbWatchProvider>? = null,
+    @Json(name = "ads") val ads: List<TmdbWatchProvider>? = null,
+    @Json(name = "rent") val rent: List<TmdbWatchProvider>? = null,
+    @Json(name = "buy") val buy: List<TmdbWatchProvider>? = null
+)
+
+@JsonClass(generateAdapter = true)
+data class TmdbWatchProvider(
+    @Json(name = "provider_id") val providerId: Int? = null,
+    @Json(name = "provider_name") val providerName: String? = null,
+    @Json(name = "logo_path") val logoPath: String? = null,
+    @Json(name = "display_priority") val displayPriority: Int? = null
+)
+
+@JsonClass(generateAdapter = true)
+data class TmdbSpokenLanguage(
+    @Json(name = "iso_639_1") val iso6391: String? = null,
+    @Json(name = "english_name") val englishName: String? = null,
+    @Json(name = "name") val name: String? = null
 )
 
 @JsonClass(generateAdapter = true)
@@ -444,6 +505,7 @@ data class TmdbDetailsResponse(
     @Json(name = "production_countries") val productionCountries: List<TmdbCountry>? = null,
     @Json(name = "origin_country") val originCountry: List<String>? = null,
     @Json(name = "original_language") val originalLanguage: String? = null,
+    @Json(name = "spoken_languages") val spokenLanguages: List<TmdbSpokenLanguage>? = null,
     @Json(name = "backdrop_path") val backdropPath: String? = null,
     @Json(name = "poster_path") val posterPath: String? = null,
     @Json(name = "last_air_date") val lastAirDate: String? = null,

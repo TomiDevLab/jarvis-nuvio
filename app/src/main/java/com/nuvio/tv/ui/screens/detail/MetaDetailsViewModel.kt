@@ -37,7 +37,12 @@ import com.nuvio.tv.core.tracking.toggleTrackingMembershipSelection
 import com.nuvio.tv.domain.model.MDBListRatings
 import com.nuvio.tv.domain.model.MDBListSettings
 import com.nuvio.tv.domain.model.Meta
+import com.nuvio.tv.domain.model.DetailExtraInfo
 import com.nuvio.tv.domain.model.MetaTrailer
+import com.nuvio.tv.domain.model.SubtitleAvailability
+import com.nuvio.tv.domain.model.enabledAddons
+import com.nuvio.tv.domain.model.parseStreamAudioLanguages
+import com.nuvio.tv.domain.model.watchableEpisodes
 import com.nuvio.tv.domain.model.NextToWatch
 import com.nuvio.tv.domain.model.TmdbSettings
 import com.nuvio.tv.domain.model.TraktCommentReview
@@ -47,7 +52,10 @@ import com.nuvio.tv.domain.model.isSeriesLikeType
 import com.nuvio.tv.domain.model.isSeriesWithWatchableEpisodes
 import com.nuvio.tv.domain.model.isWatchedAsOneItem
 import com.nuvio.tv.domain.repository.LibraryRepository
+import com.nuvio.tv.domain.repository.AddonRepository
 import com.nuvio.tv.domain.repository.MetaRepository
+import com.nuvio.tv.domain.repository.StreamRepository
+import com.nuvio.tv.domain.repository.SubtitleRepository
 import com.nuvio.tv.domain.repository.WatchProgressRepository
 import com.nuvio.tv.data.local.WatchedItemsPreferences
 import com.nuvio.tv.data.local.TrailerSettingsDataStore
@@ -102,6 +110,9 @@ internal fun shouldContinueTrailerInBackgroundOnBack(
 class MetaDetailsViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
     private val metaRepository: MetaRepository,
+    private val addonRepository: AddonRepository,
+    private val subtitleRepository: SubtitleRepository,
+    private val streamRepository: StreamRepository,
     private val tmdbSettingsDataStore: TmdbSettingsDataStore,
     private val tmdbService: TmdbService,
     private val tmdbMetadataService: TmdbMetadataService,
@@ -159,6 +170,8 @@ class MetaDetailsViewModel @Inject constructor(
 
     private var idleTimerJob: Job? = null
     private var trailerFetchJob: Job? = null
+    private var detailInfoJob: Job? = null
+    private var detailInfoLoadedForId: String? = null
     private var moreLikeThisJob: Job? = null
     private var collectionJob: Job? = null
 
@@ -432,6 +445,7 @@ class MetaDetailsViewModel @Inject constructor(
             is MetaDetailsEvent.OnCommentsModeSelected -> selectCommentsMode(event.mode)
             is MetaDetailsEvent.OnCommentsEpisodeSelected -> selectCommentsEpisode(event.video)
             MetaDetailsEvent.OnPlayClick -> { /* Start playback */ }
+            MetaDetailsEvent.OnCheckSubtitleAvailability -> checkSubtitleAvailability()
             MetaDetailsEvent.OnToggleLibrary -> toggleLibrary()
             MetaDetailsEvent.OnRetry -> loadMeta()
             MetaDetailsEvent.OnRetryComments -> _uiState.value.meta?.let { loadComments(it, forceRefresh = true) }
@@ -853,6 +867,8 @@ class MetaDetailsViewModel @Inject constructor(
                     mdbListRatings = null,
                     isMdbListRatingsActive = isMdbListActive,
                     tmdbRating = null,
+                    detailExtraInfo = null,
+                    isDetailExtraInfoLoading = false,
                     moreLikeThis = emptyList(),
                     moreLikeThisSource = null,
                     collection = emptyList(),
@@ -1133,6 +1149,7 @@ class MetaDetailsViewModel @Inject constructor(
             initialNextToWatch = cachedNextToWatch,
             cachedMdbListRatings = cachedMdbListRatings
         )
+        loadDetailExtraInfo(enriched)
 
         val contentId = _effectiveContentId.value
 
@@ -1177,6 +1194,164 @@ class MetaDetailsViewModel @Inject constructor(
         } ?: return null
 
         return copy(nextVideoId = matchingEpisode.id)
+    }
+
+
+    /**
+     * Extra info for the Info tab: TMDB synopses in every language, spoken
+     * languages and streaming availability, plus installed stream/subtitle
+     * sources and any dubbing/subtitle languages a previous source search
+     * already cached. Never starts a stream search, so Play is unchanged.
+     */
+    private fun loadDetailExtraInfo(meta: Meta) {
+        if (detailInfoLoadedForId == meta.id && detailInfoJob?.isActive == true) return
+        detailInfoLoadedForId = meta.id
+        detailInfoJob?.cancel()
+        _uiState.update { it.copy(isDetailExtraInfoLoading = true) }
+        detailInfoJob = viewModelScope.launch {
+            try {
+                val settings = tmdbSettingsDataStore.settings.first()
+                val tmdbInfo = if (settings.enabled && !isServerItem) {
+                    val tmdbContentType = resolveTmdbContentType(meta)
+                    val tmdbId = tmdbService.ensureTmdbId(
+                        meta.id, tmdbContentType.toApiString(), fallbackImdbId = meta.imdbId
+                    ) ?: tmdbService.ensureTmdbId(itemId, itemType, fallbackImdbId = meta.imdbId)
+                    tmdbId?.let {
+                        tmdbMetadataService.fetchDetailExtraInfo(
+                            tmdbId = it,
+                            contentType = tmdbContentType,
+                            regions = listOf(
+                                java.util.Locale.getDefault().country,
+                                "SK", "CZ", "CH", "DE", "US"
+                            ).filter { region -> region.isNotBlank() }.distinct()
+                        )
+                    }
+                } else {
+                    null
+                }
+
+                val addons = runCatching {
+                    addonRepository.getInstalledAddons().first().enabledAddons()
+                }.getOrDefault(emptyList())
+                fun sourcesFor(resourceNames: Set<String>): List<String> = addons.filter { addon ->
+                    addon.resources.any { resource ->
+                        resource.name.lowercase() in resourceNames &&
+                            (resource.types.isEmpty() || resource.types.any { type ->
+                                type.equals(meta.apiType, ignoreCase = true) ||
+                                    (isSeriesLikeType(type) && isSeriesLikeType(meta.apiType))
+                            }) &&
+                            ((resource.idPrefixes?.takeIf { it.isNotEmpty() }
+                                ?: addon.idPrefixes.takeIf { it.isNotEmpty() })
+                                ?.any { prefix -> meta.id.startsWith(prefix) } ?: true)
+                    }
+                }.map { it.displayName.ifBlank { it.name } }.distinct()
+
+                // Dubbing / embedded subtitles only from an already-cached
+                // source search; the detail screen never searches by itself.
+                val cachedStreams = runCatching {
+                    val episode = meta.watchableEpisodes().firstOrNull()
+                    val videoId = episode?.id ?: meta.id
+                    streamRepository.getCachedStreamsFromAllAddons(
+                        type = meta.apiType,
+                        videoId = videoId,
+                        season = episode?.season,
+                        episode = episode?.episode
+                    ).orEmpty().flatMap { it.streams }
+                }.getOrDefault(emptyList())
+                val dubbing = parseStreamAudioLanguages(
+                    cachedStreams.flatMap { stream ->
+                        listOfNotNull(stream.name, stream.title, stream.description) +
+                            stream.badges.map { it.name }
+                    }
+                )
+                val embeddedSubtitles = cachedStreams
+                    .flatMap { it.subtitles }
+                    .map { it.lang.lowercase().take(2) }
+                    .filter { it.isNotBlank() }
+                    .distinct()
+                    .sortedWith(compareBy({ languageSortRank(it) }, { it }))
+
+                if (_uiState.value.meta?.id != meta.id) return@launch
+                _uiState.update { state ->
+                    val previous = state.detailExtraInfo
+                    state.copy(
+                        isDetailExtraInfoLoading = false,
+                        detailExtraInfo = (tmdbInfo ?: DetailExtraInfo()).copy(
+                            streamSources = sourcesFor(setOf("stream", "streams")),
+                            subtitleSources = sourcesFor(setOf("subtitle", "subtitles")),
+                            cachedDubbingLanguages = dubbing,
+                            cachedEmbeddedSubtitleLanguages = embeddedSubtitles,
+                            subtitleCheck = previous?.subtitleCheck,
+                            isSubtitleCheckLoading = previous?.isSubtitleCheckLoading ?: false,
+                            subtitleCheckFailed = previous?.subtitleCheckFailed ?: false
+                        )
+                    )
+                }
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                Log.w(TAG, "Detail extra info failed for ${meta.id}: ${error.message}")
+                _uiState.update { it.copy(isDetailExtraInfoLoading = false) }
+            }
+        }
+    }
+
+    private fun languageSortRank(code: String): Int = when (code) {
+        "sk" -> 0
+        "cs", "cz" -> 1
+        "en" -> 2
+        else -> 3
+    }
+
+    /** User-initiated subtitle check against the installed subtitle addons. */
+    private fun checkSubtitleAvailability() {
+        val meta = _uiState.value.meta ?: return
+        if (_uiState.value.detailExtraInfo?.isSubtitleCheckLoading == true) return
+        _uiState.update { state ->
+            state.copy(
+                detailExtraInfo = (state.detailExtraInfo ?: DetailExtraInfo())
+                    .copy(isSubtitleCheckLoading = true, subtitleCheckFailed = false)
+            )
+        }
+        viewModelScope.launch {
+            val episode = _uiState.value.nextToWatch?.nextVideoId
+                ?.let { id -> meta.videos.firstOrNull { it.id == id } }
+                ?: meta.watchableEpisodes().firstOrNull()
+            val result = runCatching {
+                subtitleRepository.getSubtitles(
+                    type = meta.apiType,
+                    id = meta.id,
+                    videoId = episode?.id
+                )
+            }
+            if (_uiState.value.meta?.id != meta.id) return@launch
+            _uiState.update { state ->
+                val current = state.detailExtraInfo ?: DetailExtraInfo()
+                state.copy(
+                    detailExtraInfo = if (result.isSuccess) {
+                        current.copy(
+                            isSubtitleCheckLoading = false,
+                            subtitleCheckFailed = false,
+                            subtitleCheck = result.getOrDefault(emptyList())
+                                .groupBy { it.addonName }
+                                .map { (addonName, subtitles) ->
+                                    SubtitleAvailability(
+                                        addonName = addonName,
+                                        languages = subtitles
+                                            .map { it.lang.lowercase().take(2) }
+                                            .filter { it.isNotBlank() }
+                                            .distinct()
+                                            .sortedWith(compareBy({ languageSortRank(it) }, { it }))
+                                    )
+                                }
+                                .sortedBy { it.addonName.lowercase() }
+                        )
+                    } else {
+                        current.copy(isSubtitleCheckLoading = false, subtitleCheckFailed = true)
+                    }
+                )
+            }
+        }
     }
 
     private fun loadComments(meta: Meta, forceRefresh: Boolean = false) {

@@ -17,6 +17,9 @@ import com.nuvio.tv.data.remote.api.TmdbPersonCreditsResponse
 import com.nuvio.tv.data.remote.api.TmdbRecommendationResult
 import com.nuvio.tv.data.remote.api.TmdbVideoResult
 import com.nuvio.tv.domain.model.ContentType
+import com.nuvio.tv.domain.model.DetailExtraInfo
+import com.nuvio.tv.domain.model.SynopsisVariant
+import com.nuvio.tv.domain.model.WatchProviderOffer
 import com.nuvio.tv.domain.model.MetaCastMember
 import com.nuvio.tv.domain.model.MetaCompany
 import com.nuvio.tv.domain.model.MetaPreview
@@ -64,6 +67,7 @@ class TmdbMetadataService(
     private val moreLikeThisCache = ConcurrentHashMap<String, List<MetaPreview>>()
     private val entityHeaderCache = ConcurrentHashMap<String, TmdbEntityHeader>()
     private val entityRailCache = ConcurrentHashMap<String, List<MetaPreview>>()
+    private val detailInfoCache = ConcurrentHashMap<String, DetailExtraInfo>()
     private val entityBrowseCache = ConcurrentHashMap<String, TmdbEntityBrowseData>()
 
     /** The original title from an enrichment that is already in memory; TMDB is not asked. */
@@ -512,6 +516,120 @@ class TmdbMetadataService(
                 enrichmentInFlight.remove(cacheKey, requestDeferred)
             }
         }
+
+    /**
+     * Detail-screen extras from TMDB: every localized synopsis (so the UI can
+     * prefer Slovak, then Czech, then English and label the language),
+     * spoken/original languages and streaming availability for [regions]
+     * (TMDB watch providers, JustWatch data). Best-effort: any failed call
+     * just leaves its part empty.
+     */
+    suspend fun fetchDetailExtraInfo(
+        tmdbId: String,
+        contentType: ContentType,
+        regions: List<String>
+    ): DetailExtraInfo = withContext(ioDispatcher) {
+        val numericId = tmdbId.toIntOrNull() ?: return@withContext DetailExtraInfo()
+        val tmdbType = when (contentType) {
+            ContentType.SERIES, ContentType.TV -> "tv"
+            else -> "movie"
+        }
+        val wantedRegions = regions.map { it.uppercase(Locale.US) }.distinct()
+        val cacheKey = "$tmdbId:$tmdbType:${wantedRegions.joinToString(",")}"
+        detailInfoCache[cacheKey]?.let { return@withContext it }
+
+        val result = try {
+            coroutineScope {
+                val translationsDeferred = async {
+                    runCatching {
+                        when (tmdbType) {
+                            "tv" -> tmdbApi.getTvTranslations(numericId, TMDB_API_KEY)
+                            else -> tmdbApi.getMovieTranslations(numericId, TMDB_API_KEY)
+                        }.body()?.translations.orEmpty()
+                    }.getOrElse {
+                        Log.w(TAG, "TMDB translations failed for $tmdbId: ${it.message}")
+                        emptyList()
+                    }
+                }
+                val providersDeferred = async {
+                    runCatching {
+                        when (tmdbType) {
+                            "tv" -> tmdbApi.getTvWatchProviders(numericId, TMDB_API_KEY)
+                            else -> tmdbApi.getMovieWatchProviders(numericId, TMDB_API_KEY)
+                        }.body()?.results.orEmpty()
+                    }.getOrElse {
+                        Log.w(TAG, "TMDB watch providers failed for $tmdbId: ${it.message}")
+                        emptyMap()
+                    }
+                }
+                val detailsDeferred = async {
+                    runCatching {
+                        when (tmdbType) {
+                            "tv" -> tmdbApi.getTvDetails(numericId, TMDB_API_KEY, "en-US")
+                            else -> tmdbApi.getMovieDetails(numericId, TMDB_API_KEY, "en-US")
+                        }.body()
+                    }.getOrElse {
+                        Log.w(TAG, "TMDB details for detail info failed for $tmdbId: ${it.message}")
+                        null
+                    }
+                }
+
+                val synopses = translationsDeferred.await().mapNotNull { translation ->
+                    val language = translation.iso6391?.lowercase(Locale.US)?.takeIf { it.isNotBlank() }
+                        ?: return@mapNotNull null
+                    val text = translation.data?.overview?.trim()?.takeIf { it.isNotBlank() }
+                        ?: return@mapNotNull null
+                    SynopsisVariant(language = language, text = text)
+                }.distinctBy { it.language }
+
+                val providersByRegion = providersDeferred.await()
+                val offers = wantedRegions.flatMap { region ->
+                    val entry = providersByRegion[region] ?: return@flatMap emptyList()
+                    listOf(
+                        "flatrate" to entry.flatrate,
+                        "free" to entry.free,
+                        "ads" to entry.ads,
+                        "rent" to entry.rent,
+                        "buy" to entry.buy
+                    ).flatMap { (kind, providers) ->
+                        providers.orEmpty().mapNotNull { provider ->
+                            val name = provider.providerName?.takeIf { it.isNotBlank() }
+                                ?: return@mapNotNull null
+                            WatchProviderOffer(
+                                region = region,
+                                kind = kind,
+                                providerName = name,
+                                logoUrl = provider.logoPath?.let { buildImageUrl(it, "w92") }
+                            )
+                        }
+                    }
+                }.distinctBy { Triple(it.region, it.kind, it.providerName) }
+
+                val details = detailsDeferred.await()
+                val spoken = details?.spokenLanguages.orEmpty()
+                    .mapNotNull { it.iso6391?.lowercase(Locale.US)?.takeIf { code -> code.isNotBlank() } }
+                    .ifEmpty {
+                        listOfNotNull(details?.originalLanguage?.lowercase(Locale.US)?.takeIf { it.isNotBlank() })
+                    }
+                    .distinct()
+
+                DetailExtraInfo(
+                    synopses = synopses,
+                    spokenLanguages = spoken,
+                    watchProviders = offers
+                )
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w(TAG, "TMDB detail info failed for $tmdbId: ${e.message}")
+            DetailExtraInfo()
+        }
+        if (result.synopses.isNotEmpty() || result.watchProviders.isNotEmpty() || result.spokenLanguages.isNotEmpty()) {
+            detailInfoCache[cacheKey] = result
+        }
+        result
+    }
 
     private suspend fun fetchTmdbTrailers(
         tmdbId: Int,

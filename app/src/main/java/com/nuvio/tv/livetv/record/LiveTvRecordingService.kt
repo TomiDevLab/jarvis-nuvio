@@ -70,7 +70,7 @@ class LiveTvRecordingService : Service() {
         val notification: Notification = NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle(getString(R.string.app_name))
             .setContentText(if (scanNotification) getString(R.string.iptv_dvr_scanning) else "Recording Live TV")
-            .setSmallIcon(android.R.drawable.ic_media_play)
+            .setSmallIcon(com.nuvio.tv.R.drawable.ic_launcher)
             .setOngoing(true)
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .build()

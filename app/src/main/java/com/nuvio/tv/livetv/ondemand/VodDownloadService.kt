@@ -26,7 +26,7 @@ class VodDownloadService : Service() {
             notificationManager.createNotificationChannel(NotificationChannel(CHANNEL, getString(com.nuvio.tv.R.string.vod_download_channel),
                 NotificationManager.IMPORTANCE_LOW))
         startForeground(5728, NotificationCompat.Builder(this, CHANNEL)
-            .setSmallIcon(android.R.drawable.stat_sys_download)
+            .setSmallIcon(com.nuvio.tv.R.drawable.ic_launcher)
             .setContentTitle(getString(com.nuvio.tv.R.string.vod_download_notification)).setOngoing(true)
             .setOnlyAlertOnce(true).setProgress(0, 0, true).build())
         val profile = intent?.getIntExtra("profile", 0) ?: 0

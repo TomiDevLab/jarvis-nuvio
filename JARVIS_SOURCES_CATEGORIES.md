@@ -268,3 +268,15 @@ stránka (ešte nie je), kategórie (ďalšia etapa), prihlásenie QR/e-mail/
 hosť po inštalácii, PiP, trailer prehrávanie. Unit testy/lint v CI
 workflow nie sú — len assemble build; APK inšpekcia = release assety
 z workflow (universal/arm64/armeabi/x86_64/x86 + SHA256SUMS).
+
+## Ikony, splash, služby (korekcie)
+
+- Všetky ikony Jarvis: launcher (všetky flavor/tematické varianty),
+  TV banner, wordmark/logo, notifikačné ikony prehrávača/sťahovania/
+  nahrávania (predtým Nuvio/systémové) nahradené Jarvis krúžkom
+  (tmavomodrá/cyan/zlatá). Splash používa Nuvio Jarvis wordmark.
+  Media session artwork je reálny poster titulu.
+- Streaming služby: výber v nastaveniach/menu, zobrazujú sa len vybrané
+  (vrátane Voyo výslovne v službách/katalógoch), otvorenie oficiálnej
+  aplikácie z titulu a návrat Back do Nuvio Jarvis — ďalšia etapa spolu
+  s kategóriami (v tomto builde nie je).

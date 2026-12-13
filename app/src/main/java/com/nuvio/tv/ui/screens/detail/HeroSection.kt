@@ -24,7 +24,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
@@ -63,8 +62,6 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.tv.material3.Border
-import androidx.tv.material3.Button
-import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Icon
 import androidx.tv.material3.IconButton
@@ -571,7 +568,7 @@ fun HeroContentSection(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalComposeUiApi::class)
+@OptIn(ExperimentalFoundationApi::class, ExperimentalComposeUiApi::class)
 @Composable
 internal fun PlayButton(
     text: String?,
@@ -583,9 +580,16 @@ internal fun PlayButton(
     restoreFocusToken: Int = 0,
     onFocusRestored: () -> Unit = {}
 ) {
-    var longPressTriggered by remember { mutableStateOf(false) }
+    // Foundation clickable, not the TV Material3 Button: every other hero
+    // action was already moved to clickable/combinedClickable for phones,
+    // and Play was the one control left on a D-pad-first component whose
+    // tap handling on touch devices is not guaranteed. combinedClickable
+    // fires for a finger tap, a touch long-press, and a focused remote
+    // OK/Enter/Space press alike, so Play works the same on phone and TV.
+    val clickGate = remember { PlayClickGate() }
     val longPressKeyTracker = rememberLongPressKeyTracker()
     val playFallbackLabel = stringResource(R.string.hero_play)
+    var isFocused by remember { mutableStateOf(false) }
 
     LaunchedEffect(restoreFocusToken) {
         if (restoreFocusToken > 0 && focusRequester != null) {
@@ -593,19 +597,14 @@ internal fun PlayButton(
         }
     }
     val playPainter = rememberRawSvgPainter(rawIconRes = com.nuvio.tv.R.raw.ic_player_play)
+    val shape = RoundedCornerShape(NuvioTheme.spacing.xxl)
+    val contentColor = if (enabled) Color.Black else Color.Black.copy(alpha = 0.5f)
 
-    Button(
-        enabled = enabled,
-        onClick = {
-            if (longPressTriggered) {
-                longPressTriggered = false
-            } else {
-                onClick()
-            }
-        },
+    Box(
         modifier = modifier
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
             .onFocusChanged {
+                isFocused = it.isFocused
                 if (it.isFocused) {
                     onFocusRestored()
                 }
@@ -613,59 +612,66 @@ internal fun PlayButton(
             .onPreviewKeyEvent { event ->
                 val native = event.nativeKeyEvent
                 if (native.action == AndroidKeyEvent.ACTION_DOWN && native.repeatCount == 0 && isSelectKey(native.keyCode)) {
-                    longPressTriggered = false
+                    clickGate.onSelectKeyDown()
                 }
                 if (enabled && onLongPress != null && native.action == AndroidKeyEvent.ACTION_DOWN) {
                     if (native.keyCode == AndroidKeyEvent.KEYCODE_MENU) {
-                        longPressTriggered = true
+                        clickGate.onLongPress(native.eventTime)
                         if (native.repeatCount == 0) onLongPress()
                         return@onPreviewKeyEvent true
                     }
                 }
                 if (enabled && onLongPress != null &&
                     longPressKeyTracker.handle(native, ::isSelectKey) {
-                        longPressTriggered = true
+                        clickGate.onLongPress(native.eventTime)
                         onLongPress()
                     }
                 ) {
                     if (native.action == AndroidKeyEvent.ACTION_UP) {
-                        longPressTriggered = false
+                        clickGate.onKeyUpAfterLongPress()
                     }
                     return@onPreviewKeyEvent true
                 }
 
-                if (native.action == AndroidKeyEvent.ACTION_UP && longPressTriggered) {
-                    if (isSelectOrMenuKey(native.keyCode)) {
-                        longPressTriggered = false
+                if (native.action == AndroidKeyEvent.ACTION_UP && isSelectOrMenuKey(native.keyCode)) {
+                    if (clickGate.onKeyUpAfterLongPress()) {
                         return@onPreviewKeyEvent true
                     }
                 }
                 false
             }
             .focusProperties { up = FocusRequester.Cancel }
+            .clip(shape)
+            .background(if (enabled) Color.White else Color.White.copy(alpha = 0.4f))
+            .then(
+                if (isFocused && enabled) {
+                    Modifier.border(NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs), shape)
+                } else {
+                    Modifier
+                }
+            )
+            .combinedClickable(
+                enabled = enabled,
+                role = Role.Button,
+                onClick = {
+                    if (clickGate.shouldFireClick(android.os.SystemClock.uptimeMillis())) {
+                        onClick()
+                    }
+                },
+                // No gate arming here: combinedClickable itself suppresses
+                // the click tail of its own long-press. The gate is only
+                // for the remote-key long-press handled above.
+                onLongClick = onLongPress
+            )
             .then(
                 if (text == null) {
                     Modifier.semantics { this.contentDescription = playFallbackLabel }
                 } else {
                     Modifier
                 }
-            ),
-        colors = ButtonDefaults.colors(
-            containerColor = androidx.compose.ui.graphics.Color.White,
-            focusedContainerColor = androidx.compose.ui.graphics.Color.White,
-            contentColor = androidx.compose.ui.graphics.Color.Black,
-            focusedContentColor = androidx.compose.ui.graphics.Color.Black
-        ),
-        shape = ButtonDefaults.shape(
-            shape = RoundedCornerShape(NuvioTheme.spacing.xxl)
-        ),
-        border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.spacing.xxl)
             )
-        ),
-        contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xl, vertical = 14.dp)
+            .padding(horizontal = NuvioTheme.spacing.xl, vertical = 14.dp),
+        contentAlignment = Alignment.Center
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -680,6 +686,7 @@ internal fun PlayButton(
             Icon(
                 painter = playPainter,
                 contentDescription = null,
+                tint = contentColor,
                 modifier = Modifier.size(18.dp)
             )
             AnimatedVisibility(
@@ -690,6 +697,7 @@ internal fun PlayButton(
                 Text(
                     text = text ?: "",
                     style = MaterialTheme.typography.labelLarge,
+                    color = contentColor,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -697,7 +705,6 @@ internal fun PlayButton(
         }
     }
 }
-
 
 /**
  * Netflix-style labelled action (My List / Rate / Share / Sources / Trailer):

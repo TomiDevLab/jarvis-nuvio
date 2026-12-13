@@ -2701,9 +2701,43 @@ private fun MetaDetailsContent(
                         nextEpisode = nextEpisode,
                         nextToWatch = nextToWatch,
                         onDownloadMovie = if (isSeries) null else onDownload?.let { { it(null) } },
-                        onPlayClick = { if (shufflePoolEmpty) showRandomEpisodeOverlay = true else heroPlayClick() },
+                        // A Play/Sources tap is never a silent no-op (see
+                        // PlayTapPolicy): it opens the shuffle picker only
+                        // when that picker will actually be composed,
+                        // otherwise the source search (loading, then
+                        // sources or a clear empty/error state with retry)
+                        // regardless of addon availability, or an explicit
+                        // unavailable error when there is no playable target.
+                        onPlayClick = {
+                            when (resolveHeroPlayAction(
+                                shufflePoolEmpty = shufflePoolEmpty,
+                                shufflePickerAvailable = showRandomEpisodeButton,
+                                hasPlayableTarget = meta.name.isNotBlank() &&
+                                    (heroVideo?.id?.isNotBlank() ?: meta.id.isNotBlank())
+                            )) {
+                                HeroPlayAction.OpenShufflePicker -> showRandomEpisodeOverlay = true
+                                HeroPlayAction.OpenSources -> heroPlayClick()
+                                HeroPlayAction.ShowUnavailableError -> Toast.makeText(
+                                    localContext,
+                                    R.string.playback_unavailable_message,
+                                    Toast.LENGTH_SHORT
+                                ).show()
+                            }
+                        },
                         isPlayEnabled = true,
-                        onSourcesClick = { heroPlayManualClick() },
+                        onSourcesClick = {
+                            if (meta.name.isNotBlank() &&
+                                (heroVideo?.id?.isNotBlank() ?: meta.id.isNotBlank())
+                            ) {
+                                heroPlayManualClick()
+                            } else {
+                                Toast.makeText(
+                                    localContext,
+                                    R.string.playback_unavailable_message,
+                                    Toast.LENGTH_SHORT
+                                ).show()
+                            }
+                        },
                         onPlayLongPress = if (!shufflePoolEmpty && (showManualPlayOption || nextToWatch?.isResume == true)) {
                             { showHeroPlayOptionsDialog = true }
                         } else {
@@ -3456,7 +3490,10 @@ private fun MetaDetailsContent(
             )
         }
 
-        if (showHeroPlayOptionsDialog && isPlayEnabled) {
+        // Not gated on isPlayEnabled: when a long-press offered this dialog,
+        // it must show even if no addon currently matches, so the manual
+        // source search stays reachable instead of the press doing nothing.
+        if (showHeroPlayOptionsDialog) {
             PlayManualOverrideDialog(
                 title = meta.name,
                 subtitle = nextToWatch?.displayText ?: stringResource(R.string.hero_play),

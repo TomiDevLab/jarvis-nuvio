@@ -126,3 +126,43 @@ PC rail, TV sidebar). Home riadky sú katalógy addonov; nové kategórie
 sa na ne namapujú v ďalšej etape. Opravený gap: potvrdzovací dialóg
 inštalácie mal pevnú šírku 560dp (pretečenie na mobile), teraz max
 560dp / 92 % šírky.
+
+## Schválené vylepšenia — stav (mobilný dotyk má prednosť)
+
+1. Trailer dlhým podržaním plagátu: ČIASTOČNE — dlhé podržanie karty už
+   existuje (možnosti), trailer preview je viazaný na TV fokus; premapovanie
+   na dotykové dlhé podržanie je ďalšia etapa (konflikt s existujúcimi
+   možnosťami treba vyriešiť v UI).
+2. Cross-device resume mobil→TV: EXISTUJE — synchronizácia profilu/
+   Continue Watching cez Nuvio účet; overiť na zariadeniach po oprave.
+3. Notifikácie nových dielov: ČIASTOČNE — Kalendár + pripomienky Live TV
+   existujú; systémové notifikácie pre seriály z katalógov ďalšia etapa.
+4. Detský profil s PIN: ČIASTOČNE — profily s PIN existujú; detský režim
+   (obmedzenie obsahu) ďalšia etapa.
+5. Hlasové hľadanie vo všetkých zdrojoch: ČIASTOČNE — hlasové/textové
+   hľadanie existuje a hľadá v katalógoch addonov; nové zdroje
+   (Webshare/Kra/Torrent/Hellspy) sa pripoja v etape zdrojov.
+6. Offline sťahovanie filmy+hudba: EXISTUJE/ČIASTOČNE — Downloads pre
+   filmy/seriály v aplikácii, Music (OpenTune) má vlastné sťahovanie;
+   overiť na mobile po oprave.
+7. Cinema mode (stmaviť svetlá + spustiť film, Home Assistant):
+   BLOKOVANÉ/ďalšia etapa — HA integrácia v kóde nie je; treba HA adresu/
+   token používateľa uložený len v zariadení.
+
+## Druhé kolo vylepšení — stav
+
+1. Automatické titulky v jazyku aplikácie: ČIASTOČNE — preferovaný jazyk
+   titulkov v nastaveniach prehrávača existuje; generovanie titulkov
+   on-device, keď žiadne nie sú, je ďalšia etapa (model/výkon).
+2. Hlasový preklad ako doplnok titulkov: BLOKOVANÉ/ďalšia etapa — len
+   s kvalitnou bránou, žiadny robotický plný dabing; v tomto builde nie je.
+3. Skip intro + auto ďalší diel: EXISTUJE — SkipIntroRepository,
+   auto-next epizóda vrátane externých prehrávačov.
+4. Watch together synchronizované: EXISTUJE — Watch Party v aplikácii;
+   overiť v novom layoute na zariadeniach.
+5. Mobil ako TV ovládač: ČIASTOČNE — remote infraštruktúra v kóde existuje
+   (RemoteControlStore/Router); spárovanie mobil↔TV overiť/dokončiť.
+6. PiP na mobile: ČIASTOČNE — manifest PiP podporuje; vstup do PiP pri
+   odchode z prehrávača na telefóne overiť na zariadení.
+7. Backup/sync nastavení medzi zariadeniami: ČIASTOČNE — sync profilu cez
+   účet existuje; úplný backup/export nastavení ďalšia etapa.

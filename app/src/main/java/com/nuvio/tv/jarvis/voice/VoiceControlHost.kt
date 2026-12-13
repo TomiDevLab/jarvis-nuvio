@@ -17,7 +17,16 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -26,6 +35,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -195,13 +205,107 @@ fun JarvisVoiceHost(
     }
 
     if (showHelp) {
+        // Jarvis assistant: text commands + quick actions + mood picks.
+        // Everything runs on-device with the same parser as voice; no data
+        // leaves the device. A cloud AI provider (own key, explicit consent)
+        // is a later stage and is not wired up here.
+        var assistantText by remember { mutableStateOf("") }
+        fun runAssistant(raw: String) {
+            val command = VoiceCommandParser.parse(raw)
+            if (command is VoiceCommand.Unknown) {
+                feedback = unknownTemplate.format(raw)
+            } else {
+                showHelp = false
+                execute(command, raw)
+            }
+        }
         AlertDialog(
             onDismissRequest = { showHelp = false },
-            title = { Text(stringResource(R.string.jarvis_voice_title)) },
-            text = { Text(stringResource(R.string.jarvis_voice_help)) },
+            title = { Text(stringResource(R.string.jarvis_assistant_title)) },
+            text = {
+                Column(
+                    modifier = Modifier
+                        .heightIn(max = 520.dp)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    OutlinedTextField(
+                        value = assistantText,
+                        onValueChange = { assistantText = it },
+                        label = { Text(stringResource(R.string.jarvis_assistant_hint)) },
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.End
+                    ) {
+                        TextButton(onClick = {
+                            if (assistantText.isNotBlank()) runAssistant(assistantText)
+                        }) { Text(stringResource(R.string.jarvis_assistant_send)) }
+                    }
+                    Text(
+                        stringResource(R.string.jarvis_assistant_tonight),
+                        color = Color(0xFF00E5FF),
+                        fontSize = 15.sp
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        AssistantChip(stringResource(R.string.jarvis_mood_action)) {
+                            showHelp = false
+                            execute(VoiceCommand.Search("action"), "action")
+                        }
+                        AssistantChip(stringResource(R.string.jarvis_mood_comedy)) {
+                            showHelp = false
+                            execute(VoiceCommand.Search("comedy"), "comedy")
+                        }
+                    }
+                    Spacer(Modifier.height(8.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        AssistantChip(stringResource(R.string.jarvis_mood_fairy)) {
+                            showHelp = false
+                            execute(VoiceCommand.Search("rozprávka"), "rozprávka")
+                        }
+                        AssistantChip(stringResource(R.string.jarvis_mood_christmas)) {
+                            showHelp = false
+                            execute(VoiceCommand.Search("vianočný"), "vianočný")
+                        }
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        AssistantChip("Music") { runAssistant("music") }
+                        AssistantChip("Live TV") { runAssistant("live tv") }
+                        AssistantChip("Home") { runAssistant("home") }
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    Text(stringResource(R.string.jarvis_voice_help), fontSize = 13.sp)
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        stringResource(R.string.jarvis_assistant_privacy),
+                        fontSize = 12.sp,
+                        color = Color(0xFFB0C4DE)
+                    )
+                }
+            },
             confirmButton = {
-                TextButton(onClick = { showHelp = false }) { Text(stringResource(R.string.jarvis_voice_close)) }
+                TextButton(onClick = { showHelp = false }) {
+                    Text(stringResource(R.string.jarvis_voice_close))
+                }
             },
         )
+    }
+}
+
+
+@Composable
+private fun AssistantChip(label: String, onClick: () -> Unit) {
+    Box(
+        modifier = Modifier
+            .clip(RoundedCornerShape(50))
+            .background(Color(0xFF0A1E38))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 14.dp, vertical = 10.dp)
+    ) {
+        Text(label, color = Color.White, fontSize = 14.sp)
     }
 }

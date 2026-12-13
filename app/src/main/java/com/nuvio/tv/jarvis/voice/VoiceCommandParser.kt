@@ -34,6 +34,9 @@ enum class VoiceDestination(val route: String) {
     DOWNLOADS("downloads"),
     SETTINGS("settings"),
     SEARCH("search"),
+    MUSIC("module/music"),
+    LIBRARY("library"),
+    DISCOVER("discover"),
 }
 
 object VoiceCommandParser {
@@ -102,6 +105,15 @@ object VoiceCommandParser {
         put(VoiceDestination.DOWNLOADS, "stiahnute", "stazene", "downloads", "heruntergeladen", "download")
         put(VoiceDestination.SETTINGS, "nastavenia", "nastaveni", "einstellungen", "settings")
         put(VoiceDestination.SEARCH, "hladanie", "hledani", "suche", "search")
+        put(VoiceDestination.MUSIC, "music", "hudba", "musik")
+        put(VoiceDestination.LIBRARY, "kniznica", "knihovna", "bibliothek", "library")
+        // "What to watch tonight?" opens Discover recommendations.
+        put(VoiceDestination.DISCOVER,
+            "co pozerat dnes vecer", "co pozerat", "co si pozriet",
+            "co se divat dnes vecer", "co sledovat",
+            "was soll ich heute abend schauen", "was schauen",
+            "what to watch tonight", "what should i watch", "recommend something",
+            "odporuc mi nieco", "doporuc mi neco", "empfiehl mir etwas")
     }
 
     private val PLAYBACK: Map<String, VoiceCommand> = buildMap {

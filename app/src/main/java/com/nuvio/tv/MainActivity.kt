@@ -1918,6 +1918,11 @@ private fun rememberDeviceClass(): DeviceClass {
 }
 
 private val ADAPTIVE_RAIL_WIDTH = 96.dp
+private val JarvisBg = Color(0xFF020A18)
+private val JarvisPanel = Color(0xFF071426)
+private val JarvisCyan = Color(0xFF00E5FF)
+private val JarvisGold = Color(0xFFFFC107)
+private val JarvisMuted = Color(0xFFB0C4DE)
 private val ADAPTIVE_BOTTOM_BAR_HEIGHT = 64.dp
 
 /**
@@ -1994,7 +1999,7 @@ private fun AdaptiveScaffold(
         }
     }
 
-    Box(modifier = Modifier.fillMaxSize().background(NuvioTheme.colors.Background)) {
+    Box(modifier = Modifier.fillMaxSize().background(JarvisBg)) {
         if (deviceClass == DeviceClass.LARGE) {
             Row(modifier = Modifier.fillMaxSize()) {
                 if (showNav) {
@@ -2083,10 +2088,10 @@ private fun AdaptiveBottomBar(
     val selectedInMore = showMore && selectedDrawerRoute != null &&
         primary.none { it.route == selectedDrawerRoute }
 
-    Column(modifier = Modifier.fillMaxWidth().background(NuvioTheme.colors.BackgroundElevated)) {
+    Column(modifier = Modifier.fillMaxWidth().background(JarvisPanel)) {
         Box(
             modifier = Modifier.fillMaxWidth().height(1.dp)
-                .background(NuvioTheme.colors.Border)
+                .background(JarvisCyan.copy(alpha = 0.35f))
         )
         Row(
             modifier = Modifier.fillMaxWidth()
@@ -2138,10 +2143,13 @@ private fun AdaptiveBottomBarItem(
     onClick: () -> Unit,
     icon: @Composable (Color) -> Unit
 ) {
-    val tint = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
+    val tint = if (selected) JarvisCyan else JarvisMuted
     Column(
         modifier = modifier
             .fillMaxHeight()
+            .padding(horizontal = 4.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(16.dp))
+            .background(if (selected) JarvisCyan.copy(alpha = 0.16f) else Color.Transparent)
             .clickable(role = Role.Tab, onClick = onClick)
             .semantics { this.selected = selected }
             .padding(vertical = 6.dp),
@@ -2153,7 +2161,7 @@ private fun AdaptiveBottomBarItem(
             if (badge) {
                 Box(
                     modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
-                        .clip(CircleShape).background(Color(0xFFE53935))
+                        .clip(CircleShape).background(JarvisGold)
                 )
             }
         }
@@ -2182,7 +2190,7 @@ private fun AdaptiveRail(
 ) {
     Column(
         modifier = Modifier.width(ADAPTIVE_RAIL_WIDTH).fillMaxHeight()
-            .background(NuvioTheme.colors.BackgroundElevated)
+            .background(JarvisPanel)
             .navigationBarsPadding()
             .padding(vertical = 12.dp, horizontal = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
@@ -2226,12 +2234,12 @@ private fun AdaptiveRail(
 
 @Composable
 private fun AdaptiveRailItem(item: DrawerItem, selected: Boolean, onClick: () -> Unit) {
-    val tint = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
+    val tint = if (selected) JarvisCyan else JarvisMuted
     Column(
         modifier = Modifier.fillMaxWidth().height(64.dp)
             .clip(RoundedCornerShape(12.dp))
             .background(
-                if (selected) NuvioTheme.colors.Secondary.copy(alpha = 0.16f)
+                if (selected) JarvisCyan.copy(alpha = 0.16f)
                 else Color.Transparent
             )
             .clickable(role = Role.Tab, onClick = onClick)
@@ -2250,7 +2258,7 @@ private fun AdaptiveRailItem(item: DrawerItem, selected: Boolean, onClick: () ->
             if (item.badge) {
                 Box(
                     modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
-                        .clip(CircleShape).background(Color(0xFFE53935))
+                        .clip(CircleShape).background(JarvisGold)
                 )
             }
         }
@@ -2295,7 +2303,7 @@ private fun AdaptiveMoreSheet(
                 .fillMaxWidth()
                 .fillMaxHeight(0.9f)
                 .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
-                .background(NuvioTheme.colors.BackgroundElevated)
+                .background(JarvisPanel)
                 .clickable(
                     interactionSource = remember {
                         androidx.compose.foundation.interaction.MutableInteractionSource()
@@ -2371,16 +2379,12 @@ private fun AdaptiveMoreSheet(
                         )
                     }
                     val selected = selectedDrawerRoute == item.route
-                    val tint = if (selected) {
-                        NuvioTheme.colors.Secondary
-                    } else {
-                        NuvioTheme.colors.TextPrimary
-                    }
+                    val tint = if (selected) JarvisCyan else Color.White
                     Row(
                         modifier = Modifier.fillMaxWidth().height(56.dp)
                             .background(
                                 if (selected) {
-                                    NuvioTheme.colors.Secondary.copy(alpha = 0.14f)
+                                    JarvisCyan.copy(alpha = 0.14f)
                                 } else {
                                     Color.Transparent
                                 }

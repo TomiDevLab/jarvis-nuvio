@@ -6,4 +6,13 @@
     <string name="jarvis_voice_unavailable">Spracherkennung ist auf diesem Gerät nicht verfügbar.</string>
     <string name="jarvis_voice_close">Schließen</string>
     <string name="jarvis_voice_help">Tippe auf das Mikrofon und sage einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp\n• nächster / vorheriger\n• 10 Sekunden zurück / 10 Sekunden vorwärts\n• lauter / leiser / stumm\n• öffne Startseite, Live TV, Sport, Kalender, On Demand, Aufnahmen, Downloads, Einstellungen, Suche\n• suche &lt;Titel&gt;\n• zurück\n\nDie Erkennung nutzt die App-Sprache (Einstellungen → Aussehen → Sprache) und braucht den Sprachdienst des Geräts, meist mit Internet.</string>
+    <string name="jarvis_assistant_title">Jarvis Assistent</string>
+    <string name="jarvis_assistant_hint">Befehl schreiben, z. B. öffne Music, suche Dune, Pause</string>
+    <string name="jarvis_assistant_send">Senden</string>
+    <string name="jarvis_assistant_tonight">Was heute Abend schauen?</string>
+    <string name="jarvis_mood_action">Action</string>
+    <string name="jarvis_mood_comedy">Komödie</string>
+    <string name="jarvis_mood_fairy">Märchen</string>
+    <string name="jarvis_mood_christmas">Weihnachten</string>
+    <string name="jarvis_assistant_privacy">Nur Befehle auf dem Gerät. Keine persönlichen Daten werden gesendet; Cloud-KI nur mit eigenem Schlüssel und ausdrücklicher Zustimmung (in diesem Build nicht enthalten).</string>
 </resources>

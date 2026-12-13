@@ -6,4 +6,13 @@
     <string name="jarvis_voice_unavailable">Rozpoznávání hlasu není na tomto zařízení dostupné.</string>
     <string name="jarvis_voice_close">Zavřít</string>
     <string name="jarvis_voice_help">Klepni na mikrofon a řekni příkaz, například:\n• přehraj / pauza / pokračuj / stop\n• další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund\n• hlasitěji / tišeji / ztišit\n• otevři Domů, Live TV, Sport, Kalendář, On Demand, Nahrávky, Stažené, Nastavení, Hledání\n• najdi &lt;název&gt;\n• zpět\n\nRozpoznávání používá jazyk aplikace (Nastavení → Vzhled → Jazyk) a potřebuje hlasovou službu zařízení, obvykle s internetem.</string>
+    <string name="jarvis_assistant_title">Jarvis asistent</string>
+    <string name="jarvis_assistant_hint">Napiš příkaz, např. otevři Music, hledej Duna, pauza</string>
+    <string name="jarvis_assistant_send">Odeslat</string>
+    <string name="jarvis_assistant_tonight">Co sledovat dnes večer?</string>
+    <string name="jarvis_mood_action">Akce</string>
+    <string name="jarvis_mood_comedy">Komedie</string>
+    <string name="jarvis_mood_fairy">Pohádky</string>
+    <string name="jarvis_mood_christmas">Vánoční</string>
+    <string name="jarvis_assistant_privacy">Jen příkazy v zařízení. Žádné osobní údaje se nikam neposílají; cloud AI jen s vlastním klíčem a výslovným souhlasem (v tomto buildu není).</string>
 </resources>

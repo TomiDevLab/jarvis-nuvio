@@ -79,3 +79,23 @@ Stav: neimplementované, ďalšia etapa spolu so zdrojmi/kategóriami.
       aj PC layout, čitateľnosť a výkonovo bezpečné efekty.
 - Stav: v tomto release sa vizuál nemenil (len layout/dotyk/trailer/ČSFD
   tlačidlá); dizajn je ďalšia etapa po potvrdení core opravy.
+
+## Dizajn mockupy + AI asistent (čiastočne v tomto builde)
+
+Mockupy schválené (mobil/TV/Music): Netflix riadky/hero, Jarvis tmavomodrá/
+cyan/zlatá, ľavé menu TV vrátane Music, bottom nav mobil.
+- Hotové v tomto builde: Jarvis farby adaptívnej navigácie (bottom bar pill,
+  rail, More sheet), bottom nav mobil, ľavé menu TV (existujúce) vrátane
+  Music, hero/riadky (existujúce), označené Trailer/ČSFD tlačidlá.
+- Ďalšia etapa: plný vizuálny redesign Home/detail/Music podľa mockupov
+  (veľké karty, glow efekty, Music obrazovka) — po potvrdení core opravy.
+
+AI asistent:
+- Hotové v tomto builde: hlas (existujúci, sk/cs/de/en) + textové príkazy
+  (dlhé podržanie mikrofónu), ovládanie aplikácie (hľadanie, Music, Live TV,
+  Domov, pauza/play…), „Čo pozerať dnes večer?" mood chipy (akcia/komédia/
+  rozprávky/vianočné cez hľadanie) a hlasový príkaz otvárajúci Discover.
+  Všetko on-device, žiadne osobné údaje von, žiadna telemetria.
+- Ďalšia etapa: BYO-AI vlastný provider kľúč bezpečne v zariadení alebo
+  free on-device open-source model; cloud len s výslovným súhlasom.
+  V tomto builde žiadny cloud model nie je napojený.

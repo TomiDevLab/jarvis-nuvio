@@ -6,4 +6,13 @@
     <string name="jarvis_voice_unavailable">Voice recognition is not available on this device.</string>
     <string name="jarvis_voice_close">Close</string>
     <string name="jarvis_voice_help">Tap the microphone and say a command, for example:\n• play / pause / resume / stop\n• next / previous\n• back 10 seconds / forward 10 seconds\n• volume up / volume down / mute\n• open Home, Live TV, Sports, Calendar, On Demand, Recordings, Downloads, Settings, Search\n• search &lt;title&gt;\n• back\n\nRecognition uses the app language (Settings → Appearance → Language) and needs the device speech service, usually with internet.</string>
+    <string name="jarvis_assistant_title">Jarvis assistant</string>
+    <string name="jarvis_assistant_hint">Write a command, e.g. open Music, search Dune, pause</string>
+    <string name="jarvis_assistant_send">Send</string>
+    <string name="jarvis_assistant_tonight">What to watch tonight?</string>
+    <string name="jarvis_mood_action">Action</string>
+    <string name="jarvis_mood_comedy">Comedy</string>
+    <string name="jarvis_mood_fairy">Fairy tales</string>
+    <string name="jarvis_mood_christmas">Christmas</string>
+    <string name="jarvis_assistant_privacy">On-device commands only. No personal data is sent anywhere; a cloud AI provider is used only with your own key and explicit consent (not in this build).</string>
 </resources>

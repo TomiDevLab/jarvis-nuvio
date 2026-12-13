@@ -62,3 +62,20 @@ a titulkov zo zdrojov vyššie. V nastaveniach prepínače, ktoré služby sa
 zobrazujú. Metadáta poskytovateľov legitímne (TMDB watch providers /
 networks), len nominatívne názvy služieb, žiadne logá/obsah služieb.
 Stav: neimplementované, ďalšia etapa spolu so zdrojmi/kategóriami.
+
+## „Čo pozerať dnes večer?" (po oprave mobilu)
+
+- [ ] Výrazný mood-based náhodný výber na Home: nálada, dostupný čas,
+      s kým pozerá, preferencia CZ/SK dabingu/titulkov; vyberie titul
+      z katalógov/zdrojov.
+- Filtre/zoznamy NIE sú potvrdené — vynechať, kým používateľ nepotvrdí.
+
+## Dizajn (po oprave mobilu)
+
+- [ ] Netflix-style layout: hero banner, horizontálne riadky, veľké karty,
+      hover/tap preview; vo farbách Jarvis (takmer čierna tmavomodrá,
+      tyrkysovo-cyan glow, jemná zlatá), futuristický sci-fi pocit na
+      Home/kategóriách/detaile/Music. Zachovať mobilný dotyk, TV D-pad
+      aj PC layout, čitateľnosť a výkonovo bezpečné efekty.
+- Stav: v tomto release sa vizuál nemenil (len layout/dotyk/trailer/ČSFD
+  tlačidlá); dizajn je ďalšia etapa po potvrdení core opravy.

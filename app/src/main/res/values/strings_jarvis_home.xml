@@ -4,7 +4,7 @@
     <string name="jarvis_home_because_watched">Because you watched %1$s</string>
     <string name="jarvis_home_recommended">Recommended for you</string>
     <string name="jarvis_home_rows_toggle">Netflix-style home rows</string>
-    <string name="jarvis_home_watching">What I'm watching</string>
+    <string name="jarvis_home_watching">What I\'m watching</string>
     <string name="jarvis_home_latest_movies">Latest movies</string>
     <string name="jarvis_home_latest_series">Latest series and new episodes</string>
     <string name="jarvis_home_czsk_dubbing">CZ/SK dubbing</string>

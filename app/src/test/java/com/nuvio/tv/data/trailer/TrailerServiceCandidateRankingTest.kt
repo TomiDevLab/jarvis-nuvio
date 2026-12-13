@@ -181,13 +181,25 @@ class TrailerServiceCandidateRankingTest {
         assertEquals("https://www.youtube.com/watch?v=$HIGH_RESOLUTION_KEY", result)
     }
 
+    @Test
+    fun `cz sk dubbed trailer beats original, sk before cs for sk app`() {
+        val en = youtubeVideo(key = HIGH_RESOLUTION_KEY, size = 2160, official = true, iso6391 = "en", name = "Official Trailer")
+        val czDub = youtubeVideo(key = FOREIGN_KEY, size = 1080, official = true, iso6391 = "cs", name = "Trailer CZ dabing")
+        val skDub = youtubeVideo(key = LOW_RESOLUTION_KEY, size = 720, official = false, iso6391 = "sk", name = "Trailer SK dabing")
+        val ranked = rankTmdbVideoCandidates(listOf(en, czDub, skDub), preferredLanguageCode = "sk-SK")
+        assertEquals(listOf(LOW_RESOLUTION_KEY, FOREIGN_KEY, HIGH_RESOLUTION_KEY), ranked.map { it.key })
+        assertEquals(listOf("sk-SK", "cs-CZ", "en-US"), trailerFetchLanguages("sk-SK"))
+        assertEquals(listOf("cs-CZ", "sk-SK", "en-US"), trailerFetchLanguages("cs"))
+    }
+
     private fun youtubeVideo(
         key: String,
         type: String = "Trailer",
         size: Int,
         official: Boolean,
         publishedAt: String = "2026-01-01T00:00:00Z",
-        iso6391: String? = null
+        iso6391: String? = null,
+        name: String? = null
     ): TmdbVideoResult {
         return TmdbVideoResult(
             key = key,
@@ -196,7 +208,8 @@ class TrailerServiceCandidateRankingTest {
             type = type,
             official = official,
             publishedAt = publishedAt,
-            iso6391 = iso6391
+            iso6391 = iso6391,
+            name = name
         )
     }
 

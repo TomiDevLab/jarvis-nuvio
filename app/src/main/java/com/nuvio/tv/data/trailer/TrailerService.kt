@@ -1,6 +1,7 @@
 package com.nuvio.tv.data.trailer
 
 import android.util.Log
+import com.nuvio.tv.LocaleCache
 import com.nuvio.tv.core.build.AppFeaturePolicy
 import com.nuvio.tv.core.player.TrailerVideoPolicy
 import com.nuvio.tv.core.tmdb.TmdbService
@@ -105,9 +106,9 @@ class TrailerService(
             Log.d(TAG, "Trailers disabled in TMDB enrichment settings; skipping lookup")
             return@withContext null
         }
-        val tmdbLanguage = normalizeTmdbTrailerLanguage(tmdbSettings?.language)
+        val tmdbLanguage = effectiveTrailerLanguage(normalizeTmdbTrailerLanguage(tmdbSettings?.language))
 
-        val cacheKey = "$title|$year|$tmdbId|$type|${maxTrailerVideoHeight()}"
+        val cacheKey = "$title|$year|$tmdbId|$type|$tmdbLanguage|${maxTrailerVideoHeight()}"
 
         if (!bypassCache) cache[cacheKey]?.let { cached ->
             val hit = cached !== NEGATIVE_CACHE
@@ -204,7 +205,7 @@ class TrailerService(
             return@withContext null
         }
         val mediaType = normalizeTmdbMediaType(type)
-        val tmdbLanguage = normalizeTmdbTrailerLanguage(tmdbSettings.language)
+        val tmdbLanguage = effectiveTrailerLanguage(normalizeTmdbTrailerLanguage(tmdbSettings.language))
         val tmdbResults = when (mediaType) {
             "movie" -> fetchTmdbMovieVideos(numericTmdbId, tmdbLanguage)
             "tv" -> fetchTmdbTvVideos(numericTmdbId, tmdbLanguage)
@@ -451,22 +452,27 @@ class TrailerService(
         }
     }
 
+    // TMDB /videos is language-filtered, so a CZ/SK dubbed trailer only
+    // shows up when asked for in cs/sk. Fetch the preferred language first;
+    // unless it already contains a CZ/SK dubbed trailer, also ask cs, sk
+    // and en and merge (ranking then prefers CZ/SK dubbed, then CZ/SK,
+    // then the preferred/original language).
     private suspend fun fetchTmdbMovieVideos(tmdbId: Int, preferredLanguage: String): List<TmdbVideoResult> {
-        val localized = fetchTmdbMovieVideosOnce(tmdbId, preferredLanguage)
-        if (localized.isNotEmpty() || preferredLanguage.equals(TMDB_TRAILER_FALLBACK_LANGUAGE, ignoreCase = true)) {
-            return localized
-        }
-        Log.d(TAG, "TMDB movie videos localized miss for $tmdbId ($preferredLanguage), retrying $TMDB_TRAILER_FALLBACK_LANGUAGE")
-        return fetchTmdbMovieVideosOnce(tmdbId, TMDB_TRAILER_FALLBACK_LANGUAGE)
+        val first = fetchTmdbMovieVideosOnce(tmdbId, preferredLanguage)
+        if (hasCzSkDubbedTrailer(first)) return first
+        val extra = trailerFetchLanguages(preferredLanguage)
+            .filterNot { it.equals(preferredLanguage, ignoreCase = true) }
+            .flatMap { fetchTmdbMovieVideosOnce(tmdbId, it) }
+        return (first + extra).distinctBy { it.key ?: it.id }
     }
 
     private suspend fun fetchTmdbTvVideos(tmdbId: Int, preferredLanguage: String): List<TmdbVideoResult> {
-        val localized = fetchTmdbTvVideosOnce(tmdbId, preferredLanguage)
-        if (localized.isNotEmpty() || preferredLanguage.equals(TMDB_TRAILER_FALLBACK_LANGUAGE, ignoreCase = true)) {
-            return localized
-        }
-        Log.d(TAG, "TMDB tv videos localized miss for $tmdbId ($preferredLanguage), retrying $TMDB_TRAILER_FALLBACK_LANGUAGE")
-        return fetchTmdbTvVideosOnce(tmdbId, TMDB_TRAILER_FALLBACK_LANGUAGE)
+        val first = fetchTmdbTvVideosOnce(tmdbId, preferredLanguage)
+        if (hasCzSkDubbedTrailer(first)) return first
+        val extra = trailerFetchLanguages(preferredLanguage)
+            .filterNot { it.equals(preferredLanguage, ignoreCase = true) }
+            .flatMap { fetchTmdbTvVideosOnce(tmdbId, it) }
+        return (first + extra).distinctBy { it.key ?: it.id }
     }
 
     private suspend fun fetchTmdbMovieVideosOnce(tmdbId: Int, language: String): List<TmdbVideoResult> {
@@ -513,8 +519,16 @@ class TrailerService(
 
     private suspend fun getPreferredTmdbTrailerLanguage(): String {
         val rawLanguage = runCatching { tmdbSettingsDataStore.settings.first().language }.getOrNull()
-        return normalizeTmdbTrailerLanguage(rawLanguage)
+        return effectiveTrailerLanguage(normalizeTmdbTrailerLanguage(rawLanguage))
     }
+
+    /** App language cs/sk wins for trailers (CZ/SK dubbed/subtitled first). */
+    private fun effectiveTrailerLanguage(tmdbLanguage: String): String =
+        when (LocaleCache.localeTag.substringBefore('-').lowercase()) {
+            "sk" -> "sk-SK"
+            "cs" -> "cs-CZ"
+            else -> tmdbLanguage
+        }
 
     private fun isValidUrl(url: String?): Boolean {
         if (url.isNullOrBlank()) return false
@@ -651,22 +665,69 @@ internal fun normalizeTmdbMediaType(type: String?): String? {
 }
 
 /**
- * Ranks candidates for the user's chosen TMDB trailer language first (e.g. "en-US",
- * "fr-FR"), falling back to English as a safety net when nothing matches that
- * language, and only then to whatever else is available.
+ * Languages to ask TMDB /videos for, best first. For a cs/sk app: that
+ * language, then the other of cs/sk (dubbed trailer may only exist in
+ * one), then English. E.g. sk -> [sk-SK, cs-CZ, en-US],
+ * cs -> [cs-CZ, sk-SK, en-US]. Other languages keep the old behaviour:
+ * preferred, then English.
+ */
+internal fun trailerFetchLanguages(preferredLanguageCode: String): List<String> {
+    val preferred = normalizeTmdbTrailerLanguage(preferredLanguageCode)
+    val base = preferred.substringBefore('-').lowercase()
+    val czSk = when (base) {
+        "cs" -> listOf("cs-CZ", "sk-SK")
+        else -> listOf("sk-SK", "cs-CZ")
+    }
+    return buildList {
+        if (base == "cs" || base == "sk") {
+            addAll(czSk)
+        } else {
+            add(preferred)
+        }
+        add(TMDB_TRAILER_FALLBACK_LANGUAGE)
+    }.distinctBy { it.lowercase() }
+}
+
+private fun isCzSkLanguage(iso6391: String?): Boolean =
+    iso6391?.trim()?.lowercase() in setOf("cs", "sk")
+
+private fun trailerNameLooksDubbed(name: String?): Boolean {
+    val normalized = normalizeTrailerTitle(name)
+    return listOf("dabing", "dabovany", "dabovana", "dubbed", "cz dab", "sk dab")
+        .any { it in normalized }
+}
+
+private fun hasCzSkDubbedTrailer(results: List<TmdbVideoResult>): Boolean =
+    results.any { isCzSkLanguage(it.iso6391) && trailerNameLooksDubbed(it.name) }
+
+/**
+ * Ranks TMDB trailer candidates: CZ/SK dubbed first (app language of cs/sk
+ * first), then other CZ/SK (localized/subtitled), then the preferred
+ * language, then English/original, then anything else. Inside a language
+ * tier: trailer before teaser, official first, bigger, newer.
  */
 internal fun rankTmdbVideoCandidates(
     results: List<TmdbVideoResult>,
     preferredLanguageCode: String = TMDB_TRAILER_FALLBACK_LANGUAGE
 ): List<TmdbVideoResult> {
     val preferredLanguage = preferredLanguageCode.substringBefore('-').lowercase()
+    // CZ/SK priority only for a cs/sk app; other languages keep their
+    // preferred/original trailer first.
+    val czSkOrder = when (preferredLanguage) {
+        "cs" -> listOf("cs", "sk")
+        "sk" -> listOf("sk", "cs")
+        else -> emptyList()
+    }
 
-    fun languageRank(iso6391: String?): Int {
-        val lang = iso6391?.trim()?.lowercase()
+    fun languageTier(video: TmdbVideoResult): Int {
+        val lang = video.iso6391?.trim()?.lowercase()
+        val czSkIndex = czSkOrder.indexOf(lang)
         return when {
-            lang == preferredLanguage -> 0
-            lang == "en" -> 1
-            else -> 2
+            czSkIndex >= 0 && trailerNameLooksDubbed(video.name) -> czSkIndex
+            czSkIndex >= 0 -> 2 + czSkIndex
+            lang != null && lang == preferredLanguage -> 4
+            lang == "en" -> 5
+            else -> 6
         }
     }
 
@@ -680,8 +741,8 @@ internal fun rankTmdbVideoCandidates(
         }
         .distinctBy { it.key }
         .sortedWith(
-            compareBy<TmdbVideoResult> { videoTypePriority(it.type) }
-                .thenBy { languageRank(it.iso6391) }
+            compareBy<TmdbVideoResult> { languageTier(it) }
+                .thenBy { videoTypePriority(it.type) }
                 .thenBy { if (it.official == true) 0 else 1 }
                 .thenByDescending { it.size ?: 0 }
                 .thenByDescending { parsePublishedAtEpoch(it.publishedAt) }

@@ -28,6 +28,7 @@ import androidx.compose.foundation.relocation.BringIntoViewResponder
 import androidx.compose.foundation.relocation.bringIntoViewResponder
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -162,10 +163,13 @@ fun TrailerSection(
         Modifier
     }
 
-    val landscapeStyle = remember(posterCardCornerRadius) {
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val horizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
+    val cardWidth = if (isNarrowScreen) 220.dp else 260.dp
+    val landscapeStyle = remember(posterCardCornerRadius, cardWidth) {
         PosterCardStyle(
-            width = 260.dp,
-            height = 146.dp,
+            width = cardWidth,
+            height = cardWidth * 146f / 260f,
             cornerRadius = posterCardCornerRadius,
             focusedBorderWidth = NuvioTheme.spacing.xxs,
             focusedScale = 1.02f
@@ -189,7 +193,7 @@ fun TrailerSection(
                     }
                 }
                 .focusGroup(),
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+            contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
         ) {
             itemsIndexed(

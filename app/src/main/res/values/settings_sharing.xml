@@ -352,6 +352,7 @@
     <string name="sharing_f_profile_trailer_settings_trailer_pause_on_scroll">Pause trailer while scrolling</string>
     <string name="sharing_f_profile_trailer_settings_trailer_play_in_background">Play trailer in background</string>
     <string name="sharing_f_profile_trailer_settings_trailer_subtitles_enabled">@string/layout_trailer_subtitles</string>
+    <string name="sharing_f_profile_trailer_settings_trailer_autoplay_sound">@string/layout_trailer_autoplay_sound</string>
     <string name="sharing_f_live_calendar_channel_picks">Calendar channel picks</string>
     <string name="sharing_f_live_calendar_country">Calendar country</string>
     <string name="sharing_f_live_calendar_hidden_shows">Shows hidden from Calendar</string>

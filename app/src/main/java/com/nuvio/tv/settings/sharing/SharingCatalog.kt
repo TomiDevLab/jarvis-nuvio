@@ -217,6 +217,7 @@ internal object SharingCatalog {
         SharingField("profile:trakt_settings","simkl_rewatch_mode","Simkl rewatches",SharingCategory.HOME,"Home & discovery",true,false,null,emptyList(),false,"trakt_settings","str",false),
         SharingField("profile:trakt_settings","simkl_watched_threshold_percent","Simkl watched after (%)",SharingCategory.HOME,"Home & discovery",true,false,null,emptyList(),false,"trakt_settings","i",false),
         SharingField("profile:trailer_settings","trailer_allow_4k","Allow 4K trailers",SharingCategory.HOME,"Home & discovery",true,true,null,emptyList(),false,"trailer_settings","b",false),
+        SharingField("profile:trailer_settings","trailer_autoplay_sound","Trailer autoplay sound",SharingCategory.HOME,"Home & discovery",true,false,null,emptyList(),false,"trailer_settings","b",false),
         SharingField("profile:trailer_settings","trailer_delay_seconds","Trailer delay (seconds)",SharingCategory.HOME,"Home & discovery",true,false,null,emptyList(),false,"trailer_settings","i",false),
         SharingField("profile:trailer_settings","trailer_enabled","Trailers",SharingCategory.HOME,"Home & discovery",true,true,null,emptyList(),false,"trailer_settings","b",false),
         SharingField("profile:trailer_settings","trailer_pause_on_scroll","Pause trailer while scrolling",SharingCategory.HOME,"Home & discovery",true,false,null,emptyList(),false,"trailer_settings","b",false),

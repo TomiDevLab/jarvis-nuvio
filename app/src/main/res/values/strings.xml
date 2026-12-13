@@ -247,8 +247,13 @@
     <string name="cast_role_director">Director</string>
     <string name="cast_role_writer">Writer</string>
     <string name="detail_tab_ratings">Ratings</string>
-    <string name="detail_tab_more_like_this">More like this</string>
-    <string name="detail_tab_trailer">Trailer</string>
+    <string name="detail_tab_more_like_this">Similar</string>
+    <string name="detail_tab_trailer">Trailers</string>
+    <string name="detail_tab_episodes">Episodes</string>
+    <string name="hero_my_list">My List</string>
+    <string name="hero_rate">Rate</string>
+    <string name="hero_share">Share</string>
+    <string name="hero_sources">Sources</string>
     <string name="detail_more_like_this_powered_by_tmdb">Powered by TMDB</string>
     <string name="detail_more_like_this_powered_by_trakt">Powered by Trakt</string>
     <string name="detail_more_like_this_powered_by_simkl">Powered by Simkl</string>
@@ -1228,6 +1233,10 @@
     <string name="layout_trailer_pause_on_scroll_sub">Pause the trailer when you scroll down and resume it when you return to the top.</string>
     <string name="layout_trailer_4k">4K Trailers</string>
     <string name="layout_trailer_4k_sub">Play trailers above 1080p when available. Uses much more memory; off by default on devices with 2 GB of RAM or less.</string>
+    <string name="layout_trailer_autoplay_sound">Trailer Autoplay Sound</string>
+    <string name="layout_trailer_autoplay_sound_sub">Play the autoplaying detail trailer with sound. Off keeps it muted; the mute button on the banner and an explicit Trailer tap still play with sound.</string>
+    <string name="hero_trailer_mute">Mute trailer</string>
+    <string name="hero_trailer_unmute">Unmute trailer</string>
     <string name="layout_trailer_subtitles">Trailer Subtitles</string>
     <string name="layout_trailer_subtitles_sub">Show captions on trailers in your preferred subtitle language, when available.</string>
     <string name="layout_detail_group_episodes">Episodes</string>

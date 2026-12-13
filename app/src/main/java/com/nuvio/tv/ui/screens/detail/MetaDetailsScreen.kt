@@ -24,6 +24,7 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.BringIntoViewSpec
 import androidx.compose.foundation.gestures.LocalBringIntoViewSpec
 import androidx.compose.foundation.gestures.animateScrollBy
@@ -32,7 +33,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -41,8 +43,10 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.relocation.BringIntoViewResponder
 import androidx.compose.foundation.relocation.bringIntoViewResponder
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.runtime.Composable
@@ -123,7 +127,11 @@ import androidx.tv.material3.Card
 import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
+import androidx.tv.material3.Icon
 import androidx.tv.material3.Text
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.VolumeOff
+import androidx.compose.material.icons.filled.VolumeUp
 import coil3.compose.AsyncImage
 import coil3.imageLoader
 import coil3.memory.MemoryCache
@@ -713,6 +721,7 @@ fun MetaDetailsScreen(
                                 videoUrl = url,
                                 audioUrl = uiState.trailerAudioUrl,
                                 isPaused = isTrailerPaused,
+                                muted = uiState.isTrailerMuted,
                                 cropToFill = uiState.isBackgroundTrailerPlaying,
                                 autoCropLetterbox = uiState.isBackgroundTrailerPlaying,
                                 onEnded = { viewModel.onEvent(MetaDetailsEvent.OnTrailerEnded) }
@@ -788,10 +797,6 @@ fun MetaDetailsScreen(
                     formatDetailYearRange(meta.releaseInfo)
                 }
                 val playEpisode: (Video) -> Unit = playEpisode@{ video ->
-                    if (!playbackAvailability.canStream(meta.apiType, video.id, meta.id, video)) {
-                        Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                        return@playEpisode
-                    }
                     onPlayClick(
                         video.id,
                         meta.apiType,
@@ -810,10 +815,6 @@ fun MetaDetailsScreen(
                     )
                 }
                 val playEpisodeManually: (Video) -> Unit = playEpisodeManually@{ video ->
-                    if (!playbackAvailability.canStream(meta.apiType, video.id, meta.id, video)) {
-                        Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                        return@playEpisodeManually
-                    }
                     onPlayManuallyClick(
                         video.id,
                         meta.apiType,
@@ -832,10 +833,6 @@ fun MetaDetailsScreen(
                     )
                 }
                 val playTitle: (String) -> Unit = playTitle@{ videoId ->
-                    if (!playbackAvailability.canStream(meta.apiType, videoId, meta.id)) {
-                        Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                        return@playTitle
-                    }
                     onPlayClick(
                         videoId,
                         meta.apiType,
@@ -854,10 +851,6 @@ fun MetaDetailsScreen(
                     )
                 }
                 val playTitleManually: (String) -> Unit = playTitleManually@{ videoId ->
-                    if (!playbackAvailability.canStream(meta.apiType, videoId, meta.id)) {
-                        Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                        return@playTitleManually
-                    }
                     onPlayManuallyClick(
                         videoId,
                         meta.apiType,
@@ -999,10 +992,6 @@ fun MetaDetailsScreen(
                     }?.let { download -> { video -> download(meta, video) } },
                     onPlayManuallyClick = playTitleManually,
                     onEpisodeStartFromBeginningClick = onEpisodeStartFromBeginningClick@{ video ->
-                        if (!playbackAvailability.canStream(meta.apiType, video.id, meta.id, video)) {
-                            Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                            return@onEpisodeStartFromBeginningClick
-                        }
                         onPlayStartFromBeginningClick(
                             video.id,
                             meta.apiType,
@@ -1021,10 +1010,6 @@ fun MetaDetailsScreen(
                         )
                     },
                     onPlayStartFromBeginningClick = onPlayStartFromBeginningClick@{ videoId ->
-                        if (!playbackAvailability.canStream(meta.apiType, videoId, meta.id)) {
-                            Toast.makeText(context, R.string.playback_unavailable_message, Toast.LENGTH_SHORT).show()
-                            return@onPlayStartFromBeginningClick
-                        }
                         onPlayStartFromBeginningClick(
                             videoId,
                             meta.apiType,
@@ -1076,6 +1061,8 @@ fun MetaDetailsScreen(
                     isTrailerPlaying = uiState.isTrailerPlaying,
                     isBackgroundTrailerPlaying = uiState.isBackgroundTrailerPlaying,
                     pauseBackgroundTrailerOnScroll = uiState.pauseBackgroundTrailerOnScroll,
+                    isTrailerMuted = uiState.isTrailerMuted,
+                    onToggleTrailerMuted = { viewModel.onEvent(MetaDetailsEvent.OnToggleTrailerMuted) },
                     isTrailerPaused = isTrailerPaused,
                     showTrailerControls = uiState.showTrailerControls,
                     hideLogoDuringTrailer = uiState.hideLogoDuringTrailer,
@@ -1371,6 +1358,8 @@ private fun MetaDetailsContent(
     isTrailerPlaying: Boolean,
     isBackgroundTrailerPlaying: Boolean,
     pauseBackgroundTrailerOnScroll: Boolean,
+    isTrailerMuted: Boolean = true,
+    onToggleTrailerMuted: () -> Unit = {},
     isTrailerPaused: Boolean = false,
     showTrailerControls: Boolean,
     hideLogoDuringTrailer: Boolean,
@@ -2106,24 +2095,6 @@ private fun MetaDetailsContent(
         collectionName
     ) {
         buildList {
-            if (hasCastSection) {
-                add(
-                    PeopleTabItem(
-                        tab = PeopleSectionTab.CAST,
-                        label = strTabCast,
-                        focusRequester = castTabFocusRequester
-                    )
-                )
-            }
-            if (hasRatingsSection) {
-                add(
-                    PeopleTabItem(
-                        tab = PeopleSectionTab.RATINGS,
-                        label = strTabRatings,
-                        focusRequester = ratingsTabFocusRequester
-                    )
-                )
-            }
             if (hasMoreLikeThisSection) {
                 add(
                     PeopleTabItem(
@@ -2139,6 +2110,24 @@ private fun MetaDetailsContent(
                         tab = PeopleSectionTab.TRAILER,
                         label = strTabTrailer,
                         focusRequester = trailerTabFocusRequester
+                    )
+                )
+            }
+            if (hasCastSection) {
+                add(
+                    PeopleTabItem(
+                        tab = PeopleSectionTab.CAST,
+                        label = strTabCast,
+                        focusRequester = castTabFocusRequester
+                    )
+                )
+            }
+            if (hasRatingsSection) {
+                add(
+                    PeopleTabItem(
+                        tab = PeopleSectionTab.RATINGS,
+                        label = strTabRatings,
+                        focusRequester = ratingsTabFocusRequester
                     )
                 )
             }
@@ -2175,6 +2164,8 @@ private fun MetaDetailsContent(
         index
     }
     val initialPeopleTab = when {
+        availablePeopleTabs.contains(PeopleSectionTab.MORE_LIKE_THIS) -> PeopleSectionTab.MORE_LIKE_THIS
+        availablePeopleTabs.contains(PeopleSectionTab.TRAILER) -> PeopleSectionTab.TRAILER
         availablePeopleTabs.contains(PeopleSectionTab.CAST) -> PeopleSectionTab.CAST
         availablePeopleTabs.isNotEmpty() -> availablePeopleTabs.first()
         else -> PeopleSectionTab.RATINGS
@@ -2517,6 +2508,7 @@ private fun MetaDetailsContent(
             isTrailerPlaying = isTrailerPlaying,
             isBackgroundTrailerPlaying = isBackgroundTrailerPlaying,
             pauseBackgroundTrailerOnScroll = pauseBackgroundTrailerOnScroll,
+            isTrailerMuted = isTrailerMuted,
             isTrailerPaused = isTrailerPaused,
             showTrailerControls = showTrailerControls,
             trailerSeekToken = trailerSeekToken,
@@ -2678,7 +2670,8 @@ private fun MetaDetailsContent(
                         null
                     }
                 ),
-            state = listState
+            state = listState,
+            contentPadding = PaddingValues(bottom = 96.dp)
         ) {
             // Hero as first item in the lazy column
             item(key = "hero", contentType = "hero") {
@@ -2689,8 +2682,9 @@ private fun MetaDetailsContent(
                         nextToWatch = nextToWatch,
                         onDownloadMovie = if (isSeries) null else onDownload?.let { { it(null) } },
                         onPlayClick = { if (shufflePoolEmpty) showRandomEpisodeOverlay = true else heroPlayClick() },
-                        isPlayEnabled = shufflePoolEmpty || isPlayEnabled,
-                        onPlayLongPress = if (!shufflePoolEmpty && isPlayEnabled && (showManualPlayOption || nextToWatch?.isResume == true)) {
+                        isPlayEnabled = true,
+                        onSourcesClick = { heroPlayManualClick() },
+                        onPlayLongPress = if (!shufflePoolEmpty && (showManualPlayOption || nextToWatch?.isResume == true)) {
                             { showHeroPlayOptionsDialog = true }
                         } else {
                             null
@@ -2958,6 +2952,17 @@ private fun MetaDetailsContent(
                         PeopleSectionTabs(
                             activeTab = activePeopleTab,
                             tabs = visiblePeopleTabItems,
+                            episodesLabel = if (isSeries && seasons.isNotEmpty()) {
+                                stringResource(R.string.detail_tab_episodes)
+                            } else {
+                                null
+                            },
+                            onEpisodesClick = {
+                                coroutineScope.launch {
+                                    listState.animateScrollToItem(1)
+                                    selectedSeasonFocusRequester.requestFocusAfterFrames()
+                                }
+                            },
                             tabsCanFocus = pendingRestoreType != RestoreTarget.COMPANY_OR_NETWORK,
                             upFocusRequester = seasonDownFocusRequester ?: heroPlayFocusRequester,
                             ratingsDownFocusRequester = ratingsContentFocusRequester,
@@ -3343,6 +3348,41 @@ private fun MetaDetailsContent(
         }
         }
 
+        // Mute/unmute for the hero (background/full-screen) trailer:
+        // glass circle top-end of the banner, touch + D-pad focusable.
+        var muteFocused by remember { mutableStateOf(false) }
+        if (isTrailerPlaying || isBackgroundTrailerPlaying) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(
+                        top = if (configuration.screenWidthDp < 600) 16.dp else 32.dp,
+                        end = if (configuration.screenWidthDp < 600) 16.dp else 48.dp
+                    )
+                    .size(48.dp)
+                    .clip(CircleShape)
+                    .background(
+                        if (muteFocused) Color(0xFF00E5FF) else Color(0xCC0B2440)
+                    )
+                    .border(
+                        BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.6f)),
+                        CircleShape
+                    )
+                    .onFocusChanged { muteFocused = it.isFocused }
+                    .clickable(role = Role.Button, onClick = onToggleTrailerMuted),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = if (isTrailerMuted) Icons.Default.VolumeOff else Icons.Default.VolumeUp,
+                    contentDescription = stringResource(
+                        if (isTrailerMuted) R.string.hero_trailer_unmute else R.string.hero_trailer_mute
+                    ),
+                    tint = if (muteFocused) Color.Black else Color.White,
+                    modifier = Modifier.size(24.dp)
+                )
+            }
+        }
+
         seasonOptionsDialogSeason?.let { season ->
             val hasPreviousSeasons = remember(season, seasons) {
                 seasons.any { it != 0 && it < season }
@@ -3552,6 +3592,7 @@ private fun BackdropLayer(
     isTrailerPlaying: Boolean,
     isBackgroundTrailerPlaying: Boolean,
     pauseBackgroundTrailerOnScroll: Boolean,
+    isTrailerMuted: Boolean = true,
     isTrailerPaused: Boolean = false,
     showTrailerControls: Boolean,
     trailerSeekToken: Int,
@@ -3640,6 +3681,7 @@ private fun BackdropLayer(
                     videoUrl = trailerUrl,
                     audioUrl = trailerAudioUrl,
                     isPaused = isTrailerPlaybackPaused,
+                    muted = isTrailerMuted,
                     cropToFill = isBackgroundTrailerPlaying,
                     autoCropLetterbox = isBackgroundTrailerPlaying,
                     seekRequestToken = if (showTrailerControls) trailerSeekToken else 0,
@@ -3664,6 +3706,7 @@ private fun BackdropLayer(
                 trailerAudioUrl = trailerAudioUrl,
                 isPlaying = isTrailerPlaying || isBackgroundTrailerPlaying,
                 isPaused = isTrailerPlaybackPaused,
+                muted = isTrailerMuted,
                 seekRequestToken = if (showTrailerControls) trailerSeekToken else 0,
                 seekDeltaMs = if (showTrailerControls) trailerSeekDeltaMs else 0L,
                 onRemoteKey = onTrailerControlKey,
@@ -3712,7 +3755,7 @@ private fun BackdropLayer(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalComposeUiApi::class)
+@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalComposeUiApi::class, ExperimentalLayoutApi::class)
 @Composable
 private fun PeopleSectionTabs(
     activeTab: PeopleSectionTab,
@@ -3720,19 +3763,35 @@ private fun PeopleSectionTabs(
     tabsCanFocus: Boolean = true,
     upFocusRequester: FocusRequester? = null,
     ratingsDownFocusRequester: FocusRequester? = null,
+    episodesLabel: String? = null,
+    onEpisodesClick: () -> Unit = {},
     onTabFocused: (PeopleSectionTab) -> Unit
 ) {
     val defaultRequester = tabs.first().focusRequester
     val restorerRequester = tabs.firstOrNull { it.tab == activeTab }?.focusRequester ?: defaultRequester
+    val episodesFocusRequester = remember { FocusRequester() }
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val horizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
 
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(top = 20.dp, start = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl),
+            .padding(top = 20.dp, start = horizontalPadding, end = horizontalPadding)
+            .clip(RoundedCornerShape(16.dp))
+            .background(
+                Brush.verticalGradient(
+                    listOf(Color(0xCC1A3A66), Color(0xCC0B2440), Color(0xE6071628))
+                )
+            )
+            .border(
+                BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.30f)),
+                RoundedCornerShape(16.dp)
+            )
+            .padding(horizontal = 12.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
     ) {
         @Composable
-        fun androidx.compose.foundation.layout.RowScope.renderTabs(items: List<PeopleTabItem>) {
+        fun androidx.compose.foundation.layout.FlowRowScope.renderTabs(items: List<PeopleTabItem>) {
             items.forEachIndexed { index, item ->
                 if (index > 0) {
                     Spacer(
@@ -3757,9 +3816,31 @@ private fun PeopleSectionTabs(
             }
         }
 
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
+        // Diely / Podobné / Trailery (+ Cast/Ratings): wrap on phone.
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(4.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp),
+            itemVerticalAlignment = Alignment.CenterVertically
         ) {
+            if (episodesLabel != null) {
+                PeopleSectionTabButton(
+                    label = episodesLabel,
+                    selected = false,
+                    canFocus = tabsCanFocus,
+                    focusRequester = episodesFocusRequester,
+                    activeFocusRequester = null,
+                    upFocusRequester = upFocusRequester,
+                    onFocused = {},
+                    onClick = onEpisodesClick
+                )
+                Spacer(
+                    modifier = Modifier
+                        .padding(horizontal = 10.dp)
+                        .width(1.dp)
+                        .height(16.dp)
+                        .background(NuvioTheme.colors.TextPrimary.copy(alpha = 0.45f))
+                )
+            }
             renderTabs(tabs)
         }
     }
@@ -3775,7 +3856,8 @@ private fun PeopleSectionTabButton(
     activeFocusRequester: FocusRequester? = null,
     upFocusRequester: FocusRequester? = null,
     downFocusRequester: FocusRequester? = null,
-    onFocused: () -> Unit
+    onFocused: () -> Unit,
+    onClick: () -> Unit = onFocused
 ) {
     var isFocused by remember { mutableStateOf(false) }
 
@@ -3786,7 +3868,7 @@ private fun PeopleSectionTabButton(
     }
 
     Card(
-        onClick = onFocused,
+        onClick = onClick,
         modifier = Modifier
             .focusRequester(focusRequester)
             .focusProperties {
@@ -3810,8 +3892,8 @@ private fun PeopleSectionTabButton(
                 this.selected = selected
             },
         colors = CardDefaults.colors(
-            containerColor = Color.Transparent,
-            focusedContainerColor = Color.Transparent
+            containerColor = if (selected) Color(0x3300E5FF) else Color.Transparent,
+            focusedContainerColor = Color(0xFF00E5FF)
         ),
         border = CardDefaults.border(
             focusedBorder = Border(
@@ -3823,11 +3905,15 @@ private fun PeopleSectionTabButton(
     ) {
         Text(
             text = label,
-            style = MaterialTheme.typography.titleLarge,
+            style = if (LocalConfiguration.current.screenWidthDp < 600) {
+                MaterialTheme.typography.titleMedium
+            } else {
+                MaterialTheme.typography.titleLarge
+            },
             color = when {
-                isFocused -> NuvioTheme.colors.TextPrimary
-                selected -> NuvioTheme.colors.TextPrimary.copy(alpha = 0.92f)
-                else -> NuvioTheme.colors.TextPrimary.copy(alpha = 0.55f)
+                isFocused -> Color.Black
+                selected -> Color(0xFF00E5FF)
+                else -> NuvioTheme.colors.TextPrimary.copy(alpha = 0.75f)
             },
             modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxs, vertical = NuvioTheme.spacing.xxs)
         )

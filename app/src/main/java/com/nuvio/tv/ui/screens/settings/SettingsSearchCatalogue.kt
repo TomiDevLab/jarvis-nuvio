@@ -384,6 +384,7 @@ internal fun settingsSearchCatalogue(
             row(R.string.layout_trailer_play_in_background, R.string.layout_trailer_play_in_background_sub)
             row(R.string.layout_trailer_pause_on_scroll, R.string.layout_trailer_pause_on_scroll_sub)
             row(R.string.layout_trailer_4k, R.string.layout_trailer_4k_sub)
+            row(R.string.layout_trailer_autoplay_sound, R.string.layout_trailer_autoplay_sound_sub)
             row(R.string.layout_trailer_subtitles, R.string.layout_trailer_subtitles_sub)
             row(R.string.layout_trailer_button, R.string.layout_trailer_button_sub)
             row(R.string.layout_prefer_external_meta, R.string.layout_prefer_external_meta_sub)

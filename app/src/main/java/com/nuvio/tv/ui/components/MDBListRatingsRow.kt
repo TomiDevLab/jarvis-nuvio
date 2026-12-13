@@ -1,7 +1,10 @@
 package com.nuvio.tv.ui.components
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -21,6 +24,7 @@ import com.nuvio.tv.ui.theme.NuvioTheme
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.Dp
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun MDBListRatingsRow(
     ratings: MDBListRatings,
@@ -34,10 +38,13 @@ fun MDBListRatingsRow(
             .take(maxItems)
     }
 
-    Row(
-        modifier = modifier,
+    // FlowRow: IMDb / Rotten Tomatoes / TMDB / … wrap on a phone instead
+    // of clipping at the right edge; one line on TV as before.
+    FlowRow(
+        modifier = modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(14.dp),
-        verticalAlignment = Alignment.CenterVertically
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+        itemVerticalAlignment = Alignment.CenterVertically
     ) {
         orderedProviders.forEach { provider ->
             val rating = getRatingValue(ratings, provider) ?: return@forEach

@@ -236,6 +236,7 @@ enum class DebridStreamLanguage(val code: String, val label: String) {
     PT("pt", "Portuguese"),
     PL("pl", "Polish"),
     CS("cs", "Czech"),
+    SK("sk", "Slovak"),
     LA("la", "Latino"),
     JA("ja", "Japanese"),
     KO("ko", "Korean"),

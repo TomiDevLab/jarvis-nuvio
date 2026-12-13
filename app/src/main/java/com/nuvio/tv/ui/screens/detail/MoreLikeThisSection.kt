@@ -4,7 +4,10 @@ import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -22,6 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.focusRestorer
@@ -121,6 +125,84 @@ fun MoreLikeThisSection(
             .fillMaxWidth()
             .padding(top = NuvioTheme.spacing.sm, bottom = NuvioTheme.spacing.sm)
     ) {
+        // Netflix-style Similar grid on phone / large non-TV windows;
+        // TV keeps the D-pad row exactly as before.
+        val configuration = LocalConfiguration.current
+        val isTv = (configuration.uiMode and android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+            android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
+        if (!isTv) {
+            BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                val columns = when {
+                    maxWidth < 600.dp -> 3
+                    maxWidth < 1000.dp -> 4
+                    else -> 6
+                }
+                val gridPadding = if (maxWidth < 600.dp) 16.dp else 24.dp
+                val cellWidth = (maxWidth - gridPadding * 2 - NuvioTheme.spacing.md * (columns - 1)) / columns
+                val gridStyle = PosterCardStyle(
+                    width = cellWidth,
+                    height = cellWidth * 1.5f,
+                    cornerRadius = posterCardCornerRadius,
+                    focusedBorderWidth = NuvioTheme.spacing.xxs,
+                    focusedScale = 1.02f
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = gridPadding, vertical = 6.dp)
+                        .then(if (sectionFocusRequester != null) Modifier.focusRequester(sectionFocusRequester) else Modifier)
+                        .focusRestorer {
+                            when {
+                                restorePending -> restoreFocusRequester
+                                blockDefaultRestore -> FocusRequester.Cancel
+                                else -> lastFocusedRequester
+                            }
+                        }
+                        .focusGroup(),
+                    verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
+                ) {
+                    items.chunked(columns).forEachIndexed { rowIndex, rowItems ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)) {
+                            rowItems.forEachIndexed { columnIndex, item ->
+                                val index = rowIndex * columns + columnIndex
+                                val isRestoreTarget = item.id == restoreItemId
+                                val focusRequester = when {
+                                    isRestoreTarget -> restoreFocusRequester
+                                    index == 0 -> firstItemFocusRequester
+                                    else -> itemFocusRequesters.getOrPut(item.id) { FocusRequester() }
+                                }
+                                val isLastRow = rowIndex == (items.size - 1) / columns
+                                Column(modifier = restoreItemModifier.width(cellWidth)) {
+                                    GridContentCard(
+                                        item = item,
+                                        onClick = { onItemClick(item) },
+                                        onLongPress = { onItemLongPress(item) },
+                                        posterCardStyle = gridStyle,
+                                        showLabel = true,
+                                        imageCrossfade = true,
+                                        isWatched = isItemWatched(item),
+                                        focusRequester = focusRequester,
+                                        upFocusRequester = if (rowIndex == 0) upFocusRequester else null,
+                                        downFocusRequester = if (isLastRow) downFocusRequester else null,
+                                        onFocused = {
+                                            onLastFocusedItemIdChange(item.id)
+                                            onItemFocused(item)
+                                            if (isRestoreTarget && !restoreItemId.isNullOrBlank()) {
+                                                restorePending = false
+                                                onRestoreFocusHandled()
+                                            }
+                                        }
+                                    )
+                                }
+                            }
+                            repeat(columns - rowItems.size) {
+                                Spacer(modifier = Modifier.width(cellWidth))
+                            }
+                        }
+                    }
+                }
+            }
+        } else {
         LazyRow(
             state = listState,
             modifier = Modifier
@@ -197,6 +279,7 @@ fun MoreLikeThisSection(
                     }
                 }
             }
+        }
         }
 
         sourceLabel

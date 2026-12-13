@@ -85,7 +85,8 @@ data class LayoutSettingsUiState(
     val detailPageTrailerPlayInBackground: Boolean = false,
     val detailPageTrailerPauseOnScroll: Boolean = true,
     val trailer4kEnabled: Boolean = true,
-    val trailerSubtitlesEnabled: Boolean = false,
+    val trailerSubtitlesEnabled: Boolean = true,
+    val trailerAutoplaySound: Boolean = false,
     val preferExternalMetaAddonDetail: Boolean = false,
     val hideUnreleasedContent: Boolean = false,
     val showFullReleaseDate: Boolean = true,
@@ -159,6 +160,7 @@ sealed class LayoutSettingsEvent {
     data class SetDetailPageTrailerPauseOnScroll(val enabled: Boolean) : LayoutSettingsEvent()
     data class SetTrailer4kEnabled(val enabled: Boolean) : LayoutSettingsEvent()
     data class SetTrailerSubtitlesEnabled(val enabled: Boolean) : LayoutSettingsEvent()
+    data class SetTrailerAutoplaySound(val enabled: Boolean) : LayoutSettingsEvent()
     data class SetPreferExternalMetaAddonDetail(val enabled: Boolean) : LayoutSettingsEvent()
     data class SetHideUnreleasedContent(val enabled: Boolean) : LayoutSettingsEvent()
     data class SetShowFullReleaseDate(val enabled: Boolean) : LayoutSettingsEvent()
@@ -402,7 +404,8 @@ class LayoutSettingsViewModel @Inject constructor(
                         detailPageTrailerPlayInBackground = settings.playInBackground,
                         detailPageTrailerPauseOnScroll = settings.pauseOnScroll,
                         trailer4kEnabled = settings.allow4k,
-                        trailerSubtitlesEnabled = settings.subtitlesEnabled
+                        trailerSubtitlesEnabled = settings.subtitlesEnabled,
+                        trailerAutoplaySound = settings.autoplaySound
                     )
                 }
             }
@@ -552,6 +555,7 @@ class LayoutSettingsViewModel @Inject constructor(
             is LayoutSettingsEvent.SetDetailPageTrailerPauseOnScroll -> setDetailPageTrailerPauseOnScroll(event.enabled)
             is LayoutSettingsEvent.SetTrailer4kEnabled -> setTrailer4kEnabled(event.enabled)
             is LayoutSettingsEvent.SetTrailerSubtitlesEnabled -> setTrailerSubtitlesEnabled(event.enabled)
+            is LayoutSettingsEvent.SetTrailerAutoplaySound -> setTrailerAutoplaySound(event.enabled)
             is LayoutSettingsEvent.SetPreferExternalMetaAddonDetail -> setPreferExternalMetaAddonDetail(event.enabled)
             is LayoutSettingsEvent.SetHideUnreleasedContent -> setHideUnreleasedContent(event.enabled)
             is LayoutSettingsEvent.SetShowFullReleaseDate -> setShowFullReleaseDate(event.enabled)
@@ -876,6 +880,13 @@ class LayoutSettingsViewModel @Inject constructor(
         if (_uiState.value.trailerSubtitlesEnabled == enabled) return
         viewModelScope.launch {
             trailerSettingsDataStore.setSubtitlesEnabled(enabled)
+        }
+    }
+
+    private fun setTrailerAutoplaySound(enabled: Boolean) {
+        if (_uiState.value.trailerAutoplaySound == enabled) return
+        viewModelScope.launch {
+            trailerSettingsDataStore.setAutoplaySound(enabled)
         }
     }
 

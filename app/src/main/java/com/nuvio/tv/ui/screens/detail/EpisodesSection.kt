@@ -176,6 +176,7 @@ fun SeasonTabs(
 ) {
     // Move season 0 (specials) to the end
     val sortedSeasons = remember(seasons) { seasonTabOrder(seasons) }
+    val horizontalPadding = if (LocalConfiguration.current.screenWidthDp < 600) 16.dp else NuvioTheme.spacing.xxxl
 
     val isRtl = isRtlLayout()
     val initialSeasonIndex = remember(sortedSeasons, selectedSeason) {
@@ -230,7 +231,7 @@ fun SeasonTabs(
     }
 
     val defaultBringIntoViewSpec = LocalBringIntoViewSpec.current
-    val rowStartPaddingPx = with(LocalDensity.current) { NuvioTheme.spacing.xxxl.toPx() }
+    val rowStartPaddingPx = with(LocalDensity.current) { horizontalPadding.toPx() }
     val seasonBringIntoViewSpec = remember(defaultBringIntoViewSpec, rowStartPaddingPx, isRtl) {
         @Suppress("DEPRECATION", "OVERRIDE_DEPRECATION")
         object : BringIntoViewSpec {
@@ -276,7 +277,7 @@ fun SeasonTabs(
                 }
                 .focusGroup(),
             state = lazyListState,
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.xl),
+            contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = NuvioTheme.spacing.xl),
             horizontalArrangement = Arrangement.spacedBy(if (posterStyle != null) NuvioTheme.spacing.lg else NuvioTheme.spacing.md)
         ) {
             items(sortedSeasons, key = { it }) { season ->
@@ -1512,10 +1513,10 @@ private fun rememberEpisodeCardMetrics(posterCardCornerRadiusDp: Int = 12): Epis
             )
 
             else -> EpisodeCardMetrics(
-                rowHorizontalPadding = NuvioTheme.spacing.xxl,
+                rowHorizontalPadding = 16.dp,
                 rowVerticalPadding = 14.dp,
                 itemSpacing = 14.dp,
-                cardWidth = 280.dp,
+                cardWidth = (screenWidthDp - 48).coerceIn(240, 280).dp,
                 cardHeight = 179.dp,
                 cornerRadius = userCornerRadius,
                 contentPadding = 14.dp,

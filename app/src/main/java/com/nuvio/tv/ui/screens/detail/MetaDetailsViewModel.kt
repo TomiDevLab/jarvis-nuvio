@@ -173,6 +173,8 @@ class MetaDetailsViewModel @Inject constructor(
     private var trailerDelayMs = 7000L
     private var trailerAutoplayEnabled = false
     private var trailerPlayInBackground = false
+    private var trailerAutoplaySound = false
+    private var trailerMutedOverride: Boolean? = null
     private var trailerHasPlayed = false
     private var trailerHandoffActive = false
     private var trailerUrlIsExternal = false
@@ -402,11 +404,18 @@ class MetaDetailsViewModel @Inject constructor(
                 trailerAutoplayEnabled = settings.enabled
                 trailerDelayMs = settings.delaySeconds * 1000L
                 trailerPlayInBackground = settings.playInBackground
+                trailerAutoplaySound = settings.autoplaySound
                 _uiState.update { state ->
-                    if (state.pauseBackgroundTrailerOnScroll == settings.pauseOnScroll) {
+                    val muted = trailerMutedOverride ?: !settings.autoplaySound
+                    if (state.pauseBackgroundTrailerOnScroll == settings.pauseOnScroll &&
+                        state.isTrailerMuted == muted
+                    ) {
                         state
                     } else {
-                        state.copy(pauseBackgroundTrailerOnScroll = settings.pauseOnScroll)
+                        state.copy(
+                            pauseBackgroundTrailerOnScroll = settings.pauseOnScroll,
+                            isTrailerMuted = muted
+                        )
                     }
                 }
                 if (!settings.enabled) {
@@ -436,6 +445,7 @@ class MetaDetailsViewModel @Inject constructor(
             MetaDetailsEvent.OnTrailerButtonClick -> handleTrailerButtonClick()
             MetaDetailsEvent.OnTrailerEnded -> handleTrailerEnded()
             MetaDetailsEvent.OnTrailerBackPress -> handleTrailerBackPress()
+            MetaDetailsEvent.OnToggleTrailerMuted -> handleToggleTrailerMuted()
             is MetaDetailsEvent.OnSharedTrailerSelected -> handleSharedTrailerSelected(event.trailer)
             MetaDetailsEvent.OnDismissSharedTrailer -> dismissSharedTrailerOverlay()
             MetaDetailsEvent.OnRetrySharedTrailer -> retrySharedTrailer()
@@ -3443,11 +3453,21 @@ class MetaDetailsViewModel @Inject constructor(
         }
         idleTimerJob?.cancel()
         isPlayButtonFocused = false
+        // Explicit Trailer tap plays with sound (mute button can silence it);
+        // only autoplay respects the muted-by-default setting.
+        trailerMutedOverride = false
+        _uiState.update { it.copy(isTrailerMuted = false) }
         setTrailerPlaybackState(
             isPlaying = true,
             showControls = true,
             hideLogo = true
         )
+    }
+
+    private fun handleToggleTrailerMuted() {
+        val muted = !_uiState.value.isTrailerMuted
+        trailerMutedOverride = muted
+        _uiState.update { it.copy(isTrailerMuted = muted) }
     }
 
     private fun handleTrailerEnded() {

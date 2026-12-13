@@ -3,6 +3,7 @@ package com.nuvio.tv.core.player
 import com.nuvio.tv.core.debrid.TrashReleaseGroups
 import com.nuvio.tv.domain.model.DebridStreamAudioTag
 import com.nuvio.tv.domain.model.DebridStreamEncode
+import com.nuvio.tv.domain.model.DebridStreamLanguage
 import com.nuvio.tv.domain.model.DebridStreamPreferences
 import com.nuvio.tv.domain.model.DebridStreamQuality
 import com.nuvio.tv.domain.model.DebridStreamVisualTag
@@ -53,6 +54,8 @@ object QualityRules {
             DebridStreamEncode.DIVX,
             DebridStreamEncode.UNKNOWN
         ),
+        // CZ/SK audio first (Slovak, then Czech), then best quality within that language.
+        preferredLanguages = listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
         preferredReleaseGroups = TrashReleaseGroups.PREFERRED_LADDER
     )
 
@@ -98,7 +101,7 @@ object QualityRulesJson {
             preferredEncodes = parsed.preferredEncodes.orNonEmpty(d.preferredEncodes),
             requiredEncodes = parsed.requiredEncodes.or(d.requiredEncodes),
             excludedEncodes = parsed.excludedEncodes.or(d.excludedEncodes),
-            preferredLanguages = parsed.preferredLanguages.or(d.preferredLanguages),
+            preferredLanguages = parsed.preferredLanguages.orNonEmpty(d.preferredLanguages),
             requiredLanguages = parsed.requiredLanguages.or(d.requiredLanguages),
             excludedLanguages = parsed.excludedLanguages.or(d.excludedLanguages),
             requiredReleaseGroups = parsed.requiredReleaseGroups.or(d.requiredReleaseGroups),

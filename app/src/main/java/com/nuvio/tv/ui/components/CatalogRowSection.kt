@@ -450,6 +450,9 @@ fun CatalogRowSection(
                     isWatched = latestIsItemWatched(item),
                     availabilityBadge = com.nuvio.tv.jarvis.home.JarvisHomeRows
                         .serviceFromMarker(catalogRow.addonBaseUrl)?.displayName,
+                    rank = if (
+                        com.nuvio.tv.jarvis.home.JarvisHomeRows.isTop10Row(catalogRow.catalogId)
+                    ) index + 1 else null,
                     onFocus = onFocusStable,
                     onBackdropExpandedChanged = null,
                     onClick = onItemClickStable,

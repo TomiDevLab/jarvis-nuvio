@@ -122,9 +122,7 @@ fun HomeScreen(
     val resumeContext = androidx.compose.ui.platform.LocalContext.current
     var jarvisRowsSignature by remember {
         mutableStateOf(
-            com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(resumeContext).toString() +
-                com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(resumeContext)
-                    .map { it.id }.sorted().joinToString(",")
+            com.nuvio.tv.jarvis.home.JarvisHomeRows.settingsSignature(resumeContext)
         )
     }
     DisposableEffect(lifecycleOwner) {
@@ -134,9 +132,7 @@ fun HomeScreen(
                 // Settings toggles (category rows / streaming services)
                 // apply as soon as the user returns to Home.
                 val signature =
-                    com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(resumeContext).toString() +
-                        com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(resumeContext)
-                            .map { it.id }.sorted().joinToString(",")
+                    com.nuvio.tv.jarvis.home.JarvisHomeRows.settingsSignature(resumeContext)
                 if (signature != jarvisRowsSignature) {
                     jarvisRowsSignature = signature
                     viewModel.refreshCategoryRows()

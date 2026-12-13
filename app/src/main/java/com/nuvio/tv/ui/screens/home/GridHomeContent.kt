@@ -792,6 +792,7 @@ fun GridHomeContent(
                             isWatched = isCatalogItemWatched(gridItem.item),
                             availabilityBadge = com.nuvio.tv.jarvis.home.JarvisHomeRows
                                 .serviceFromMarker(gridItem.addonBaseUrl)?.displayName,
+                            rank = gridItem.rank,
                             onFocused = remember(itemKey, gridItem.item) {
                                 {
                                     lastFocusedGridItemKey.value = itemKey

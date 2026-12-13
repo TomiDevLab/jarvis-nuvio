@@ -867,6 +867,34 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                 row.copy(items = row.items.filter { item -> kidsOk(item.genres) })
             } else displayRows
             fun str(id: Int) = appContext.getString(id)
+            // Top 10 country: manual setting, else SIM/network/locale/
+            // time zone (no location permission, no IP lookup).
+            val jarvisCountry =
+                com.nuvio.tv.jarvis.home.JarvisHomeRows.effectiveCountry(appContext)
+            val jarvisLocale = runCatching {
+                appContext.resources.configuration.locales[0]
+            }.getOrNull() ?: java.util.Locale.getDefault()
+            val tmdbLanguage = when (jarvisLocale.language) {
+                "sk" -> "sk-SK"
+                "cs" -> "cs-CZ"
+                "de" -> "de-DE"
+                else -> "en-US"
+            }
+            val jarvisHidden = com.nuvio.tv.jarvis.home.JarvisHomeRows.hiddenRows(appContext)
+            // TMDB rows render from cache immediately; a stale cache
+            // refreshes in the background and rebuilds Home when done, so
+            // the first paint never waits on the network.
+            if (com.nuvio.tv.jarvis.home.JarvisTmdbRows.needsRefresh(jarvisCountry, tmdbLanguage)) {
+                viewModelScope.launch {
+                    com.nuvio.tv.jarvis.home.JarvisTmdbRows.refresh(
+                        jarvisCountry, tmdbLanguage, jarvisHidden,
+                    )
+                    scheduleUpdateCatalogRows()
+                }
+            }
+            val tmdbItems = com.nuvio.tv.jarvis.home.JarvisTmdbRows
+                .cached(jarvisCountry, tmdbLanguage)
+                .mapValues { (_, items) -> items.filter { kidsOk(it.genres) } }
             com.nuvio.tv.jarvis.home.JarvisHomeRows.build(
                 rows = jarvisRowsSource,
                 watched = watched,
@@ -885,10 +913,36 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                     kidsFamily = str(com.nuvio.tv.R.string.jarvis_home_kids),
                     fairyTales = str(com.nuvio.tv.R.string.jarvis_home_tales),
                     christmas = str(com.nuvio.tv.R.string.jarvis_home_christmas),
+                    trending = str(com.nuvio.tv.R.string.jarvis_home_trending),
+                    newReleases = str(com.nuvio.tv.R.string.jarvis_home_new_releases),
+                    top10Movies = { country ->
+                        appContext.getString(com.nuvio.tv.R.string.jarvis_home_top10_movies, country)
+                    },
+                    top10Series = { country ->
+                        appContext.getString(com.nuvio.tv.R.string.jarvis_home_top10_series, country)
+                    },
+                    action = str(com.nuvio.tv.R.string.jarvis_home_genre_action),
+                    comedy = str(com.nuvio.tv.R.string.jarvis_home_genre_comedy),
+                    drama = str(com.nuvio.tv.R.string.jarvis_home_genre_drama),
+                    horror = str(com.nuvio.tv.R.string.jarvis_home_genre_horror),
+                    romance = str(com.nuvio.tv.R.string.jarvis_home_genre_romance),
+                    documentary = str(com.nuvio.tv.R.string.jarvis_home_genre_documentary),
+                    awardWinners = str(com.nuvio.tv.R.string.jarvis_home_award),
+                    criticallyAcclaimed = str(com.nuvio.tv.R.string.jarvis_home_acclaimed),
+                    anime = str(com.nuvio.tv.R.string.jarvis_home_anime),
+                    international = str(com.nuvio.tv.R.string.jarvis_home_international),
+                    shortEvening = str(com.nuvio.tv.R.string.jarvis_home_short),
                 ),
                 watching = watchingPreviews.filter { kidsOk(it.genres) },
                 newEpisodes = newEpisodePreviews.filter { kidsOk(it.genres) },
                 selectedServices = com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(appContext),
+                countryCode = jarvisCountry,
+                countryName = jarvisCountry?.let {
+                    com.nuvio.tv.jarvis.home.JarvisHomeRows.countryDisplayName(it, jarvisLocale)
+                },
+                tmdbItems = tmdbItems,
+                rowOrder = com.nuvio.tv.jarvis.home.JarvisHomeRows.rowOrder(appContext),
+                hiddenRows = jarvisHidden,
             ).forEach { add(HomeRow.Catalog(it)) }
         }
         val liveRowsSnapshot = liveRowsCache.toMap()
@@ -1005,13 +1059,17 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                                 (row.hasMore || row.items.size > maxDisplaySlots)
                             val rawMax = if (showSeeAll) maxDisplaySlots - 1 else maxDisplaySlots
                             val displayItems = row.items.take(rawMax)
-                            displayItems.forEach { item ->
+                            displayItems.forEachIndexed { index, item ->
                                 add(GridItem.Content(
                                     item = item,
                                     addonBaseUrl = row.addonBaseUrl,
                                     catalogId = row.catalogId,
                                     catalogName = row.catalogName,
-                                    addonId = row.addonId
+                                    addonId = row.addonId,
+                                    rank = if (
+                                        com.nuvio.tv.jarvis.home.JarvisHomeRows
+                                            .isTop10Row(row.catalogId)
+                                    ) index + 1 else null
                                 ))
                             }
                             if (showSeeAll) {

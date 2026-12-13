@@ -265,6 +265,7 @@ private fun ModernCatalogRowItem(
     onBackdropInteraction: () -> Unit,
     onExpandedCatalogFocusKeyChange: (String?) -> Unit,
     enrichedPreviews: State<StableMap<String, MetaPreview>>,
+    rank: Int? = null,
     modifier: Modifier = Modifier
 ) {
     val focusKey = when (payload) {
@@ -407,6 +408,7 @@ private fun ModernCatalogRowItem(
         isInLibrary = isInLibrary,
         enrichedLogoUrl = enrichedLogoUrl,
         enrichedBackdropUrl = enrichedBackdropUrl,
+        rank = rank,
         focusRequester = requester,
         onFocused = {
             focusEventId += 1
@@ -1076,7 +1078,11 @@ internal fun ModernRowSection(
                                 onLongPress = onLongPress,
                                 onBackdropInteraction = onBackdropInteraction,
                                 onExpandedCatalogFocusKeyChange = onExpandedCatalogFocusKeyChange,
-                                enrichedPreviews = enrichedPreviews
+                                enrichedPreviews = enrichedPreviews,
+                                rank = if (
+                                    com.nuvio.tv.jarvis.home.JarvisHomeRows
+                                        .isTop10Row(row.catalogId)
+                                ) index + 1 else null
                             )
                             } // Box
                         }
@@ -1109,6 +1115,7 @@ private fun ModernCarouselCard(
     isInLibrary: Boolean,
     enrichedLogoUrl: String? = null,
     enrichedBackdropUrl: String? = null,
+    rank: Int? = null,
     focusRequester: FocusRequester,
     onFocused: () -> Unit,
     onFocusStateChanged: (Boolean) -> Unit = {},
@@ -1560,6 +1567,25 @@ private fun ModernCarouselCard(
                         modifier = Modifier
                             .align(Alignment.TopStart)
                             .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
+                    )
+                }
+
+                if (!isCollectionFolder) item.metaPreview?.let { preview ->
+                    com.nuvio.tv.ui.components.JarvisRatingBadges(
+                        item = preview,
+                        modifier = Modifier
+                            .align(Alignment.BottomEnd)
+                            .padding(6.dp)
+                            .zIndex(2f)
+                    )
+                }
+
+                if (rank != null) {
+                    com.nuvio.tv.ui.components.JarvisRankBadge(
+                        rank = rank,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
                             .zIndex(2f)
                     )
                 }

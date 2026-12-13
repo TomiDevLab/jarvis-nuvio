@@ -204,7 +204,9 @@ sealed class GridItem {
         val catalogId: String,
         val catalogName: String,
         /** Row this card belongs to, so the grid can report which row holds focus. */
-        val addonId: String = ""
+        val addonId: String = "",
+        /** 1..10 on Jarvis Top 10 rows, for the big numbered overlay. */
+        val rank: Int? = null
     ) : GridItem()
     @Immutable
     data class SeeAll(

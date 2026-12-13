@@ -45,3 +45,20 @@ Poznámky k realizácii:
   duplikovať Home.
 - Implementovať po etapách a otestovať každú etapu zvlášť (mobil aj TV),
   zdroje po jednom, až po potvrdení mobilnej opravy na zariadení.
+
+## Riadky streaming služieb (samostatná sekcia, po oprave mobilu)
+
+- [ ] Netflix
+- [ ] Disney+
+- [ ] Max (HBO)
+- [ ] Prime Video
+- [ ] Apple TV+
+- [ ] SkyShowtime
+- [ ] Voyo
+- [ ] Paramount+
+
+Každá: najnovšie filmy/seriály z danej služby, dostupnosť CZ/SK dabingu
+a titulkov zo zdrojov vyššie. V nastaveniach prepínače, ktoré služby sa
+zobrazujú. Metadáta poskytovateľov legitímne (TMDB watch providers /
+networks), len nominatívne názvy služieb, žiadne logá/obsah služieb.
+Stav: neimplementované, ďalšia etapa spolu so zdrojmi/kategóriami.

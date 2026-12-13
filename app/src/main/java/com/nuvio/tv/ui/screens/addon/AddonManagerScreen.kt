@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -1356,7 +1357,8 @@ internal fun ConfirmAddonChangesDialog(
         Surface(
             onClick = { },
             modifier = Modifier
-                .width(560.dp)
+                .fillMaxWidth(0.92f)
+                .widthIn(max = 560.dp)
                 .heightIn(max = 640.dp),
             colors = ClickableSurfaceDefaults.colors(
                 containerColor = NuvioTheme.colors.SurfaceVariant

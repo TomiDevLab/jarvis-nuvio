@@ -115,3 +115,14 @@ AI asistent:
   gradient, priesvitné glass panely a cyan hranu; skutočný backdrop blur
   v navigácii nie je (výkon TV/low-end), plný glass redesign kariet/
   panelov v celej aplikácii je ďalšia etapa.
+
+## Addony (Stremio-style, ako Nuvio)
+
+Overené v kóde: inštalácia cez URL/manifest (aj deep link), katalógy/
+streamy/titulky z addonov, zapnutie/vypnutie, poradie (drag + Catalog
+Order), odstránenie, nastavenia addonov cez ich konfiguračné stránky.
+Dostupné vo všetkých layoutoch: Nastavenia → Addony (mobil cez Viac,
+PC rail, TV sidebar). Home riadky sú katalógy addonov; nové kategórie
+sa na ne namapujú v ďalšej etape. Opravený gap: potvrdzovací dialóg
+inštalácie mal pevnú šírku 560dp (pretečenie na mobile), teraz max
+560dp / 92 % šírky.

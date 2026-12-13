@@ -123,10 +123,8 @@ internal fun LayoutHomeLayoutSection(
                         if (selected) selectedServiceIds - service.id
                         else selectedServiceIds + service.id
                     com.nuvio.tv.jarvis.home.JarvisHomeRows.setServiceSelected(ctx, service, !selected)
-                    JarvisHomeRowsSettings()
     }
             )
-            JarvisHomeRowsSettings()
     }
         JarvisHomeRowsSettings()
     }
@@ -740,7 +738,7 @@ private fun JarvisHomeRowsSettings() {
         mutableStateOf(rows.selectedServices(ctx).map { it.id }.toSet())
     }
     order.forEachIndexed { index, rowKey ->
-        val service = rows.StreamingService.entries
+        val service = com.nuvio.tv.jarvis.home.JarvisHomeRows.StreamingService.entries
             .firstOrNull { "jarvis_streaming_${it.id}" == rowKey }
         val isHidden = if (service != null) {
             service.id !in selectedServices

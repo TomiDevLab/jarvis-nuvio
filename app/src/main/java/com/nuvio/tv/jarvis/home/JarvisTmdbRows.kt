@@ -182,9 +182,9 @@ object JarvisTmdbRows {
         }
         job(JarvisHomeRows.ROW_INTERNATIONAL) {
             val movies = discoverMovies(language)
-                .filter { it.language !in LOCAL_LANGUAGES }
+                .filter { it.first.language !in LOCAL_LANGUAGES }
             val series = discoverTv(language)
-                .filter { it.language !in LOCAL_LANGUAGES }
+                .filter { it.first.language !in LOCAL_LANGUAGES }
             mergeByPopularity(movies, series)
         }
         job(JarvisHomeRows.ROW_SHORT) {

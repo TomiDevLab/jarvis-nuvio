@@ -644,8 +644,8 @@ internal fun SettingsCompactHeader(
                     pressedContainerColor = JarvisCyan.copy(alpha = 0.42f)
                 ),
                 border = CardDefaults.border(
-                    border = Border(BorderStroke(NuvioTheme.spacing.hairline, JarvisGlassBorder), RoundedCornerShape(14.dp)),
-                    focusedBorder = Border(BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan), RoundedCornerShape(14.dp))
+                    border = Border(border = BorderStroke(NuvioTheme.spacing.hairline, JarvisGlassBorder), shape = RoundedCornerShape(14.dp)),
+                    focusedBorder = Border(border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan), shape = RoundedCornerShape(14.dp))
                 ),
                 shape = CardDefaults.shape(RoundedCornerShape(14.dp)),
                 scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)

@@ -112,10 +112,28 @@ fun HomeScreen(
     // Home was the only major screen without a lifecycle observer, so nothing ever told it to
     // look at its catalogs again.
     val lifecycleOwner = LocalLifecycleOwner.current
+    val resumeContext = androidx.compose.ui.platform.LocalContext.current
+    var jarvisRowsSignature by remember {
+        mutableStateOf(
+            com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(resumeContext).toString() +
+                com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(resumeContext)
+                    .map { it.id }.sorted().joinToString(",")
+        )
+    }
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
                 viewModel.beginShuffleHomeVisit()
+                // Settings toggles (category rows / streaming services)
+                // apply as soon as the user returns to Home.
+                val signature =
+                    com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(resumeContext).toString() +
+                        com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(resumeContext)
+                            .map { it.id }.sorted().joinToString(",")
+                if (signature != jarvisRowsSignature) {
+                    jarvisRowsSignature = signature
+                    viewModel.refreshCategoryRows()
+                }
                 viewModel.refreshHomeCatalogsIfStale()
                 viewModel.refreshContinueWatchingIfReleased()
                 viewModel.refreshLibraryPremieresIfStale()
@@ -209,11 +227,25 @@ fun HomeScreen(
         }
     }
 
-    val onNavigateToDetailStable = remember(onNavigateToDetail, vodActions, viewModel) {
+    val homeContext = androidx.compose.ui.platform.LocalContext.current
+    val latestHomeRows = androidx.compose.runtime.rememberUpdatedState(uiState.homeRows)
+    val onNavigateToDetailStable = remember(onNavigateToDetail, vodActions, viewModel, homeContext) {
         { id: String, type: String, addonBaseUrl: String ->
-            if (!vodActions.open(id)) {
+            // Jarvis streaming rows: tap opens the title in the official
+            // app/deep link (Back returns here); detail is the fallback
+            // when nothing external could be opened. Long-press options
+            // still give the normal detail path.
+            val service = com.nuvio.tv.jarvis.home.JarvisHomeRows.serviceFromMarker(addonBaseUrl)
+            val openedExternally = service != null && run {
+                val title = latestHomeRows.value
+                    .filterIsInstance<HomeRow.Catalog>()
+                    .firstOrNull { it.row.addonBaseUrl == addonBaseUrl }
+                    ?.row?.items?.firstOrNull { it.id == id }?.name.orEmpty()
+                com.nuvio.tv.jarvis.home.JarvisHomeRows.openInService(homeContext, service, title)
+            }
+            if (!openedExternally && !vodActions.open(id)) {
                 viewModel.beginTrailerHandoff(id)
-                onNavigateToDetail(id, type, addonBaseUrl)
+                onNavigateToDetail(id, type, if (service != null) "" else addonBaseUrl)
             }
         }
     }

@@ -4,4 +4,16 @@
     <string name="jarvis_home_because_watched">Weil du %1$s gesehen hast</string>
     <string name="jarvis_home_recommended">Für dich empfohlen</string>
     <string name="jarvis_home_rows_toggle">Netflix-Zeilen auf dem Startbildschirm</string>
+    <string name="jarvis_home_watching">Was ich schaue</string>
+    <string name="jarvis_home_latest_movies">Neueste Filme</string>
+    <string name="jarvis_home_latest_series">Neueste Serien und neue Folgen</string>
+    <string name="jarvis_home_czsk_dubbing">CZ/SK Synchronisation</string>
+    <string name="jarvis_home_czsk_subtitles">CZ/SK Untertitel</string>
+    <string name="jarvis_home_uhd">4K/HDR</string>
+    <string name="jarvis_home_csfd">ČSFD top</string>
+    <string name="jarvis_home_kids">Kinder und Familie</string>
+    <string name="jarvis_home_tales">Märchen</string>
+    <string name="jarvis_home_christmas">Weihnachten</string>
+    <string name="jarvis_home_services">Streamingdienste auf dem Startbildschirm</string>
+    <string name="jarvis_home_services_sub">Nur ausgewählte Dienste werden als Zeilen angezeigt; Tippen öffnet die offizielle App</string>
 </resources>

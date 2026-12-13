@@ -1,7 +1,10 @@
 # Zdroje a kategórie (ďalšia etapa po oprave mobilného ovládania)
 
-Stav: **neimplementované** — zámerne až po uzavretí a otestovaní mobilnej
-opravy (dotyk/layout). Nič z tohto nie je v release s mobilnou opravou.
+Stav: **kategórie + streaming riadky implementované na vetve
+`feat/categories`** (z už načítaných katalógov/metadát, bez scrapingu);
+zdroje nižšie (Webshare/Kra/Torrent/Hellspy) naďalej neimplementované.
+Neoverené na zariadení ani CI buildom v tejto etape — overiť mobil
+(dotyk), TV (D-pad/OK/Back) a otvorenie oficiálnych aplikácií.
 
 ## Zdroje (schválené používateľom)
 
@@ -19,49 +22,82 @@ Každý titul zobrazuje zdroj, kvalitu a dabing/titulky. Automatický výber
 streamu s failoverom na ďalší zdroj, ak prehrávanie nezačne (existujúce
 pravidlo stream failoveru v aplikácii).
 
-## Kategórie na Home (presne tieto, žiadne iné)
+## Kategórie na Home (presne tieto, žiadne iné) — IMPLEMENTOVANÉ (feat/categories)
 
-1. Pokračovať v pozeraní
-2. Čo pozerám
-3. Najnovšie filmy
-4. Najnovšie seriály a nové diely
-5. CZ/SK dabing (spolu)
-6. CZ/SK titulky (spolu)
-7. 4K/HDR
-8. Pretože si pozeral…
-9. Čoskoro
-10. ČSFD top
-11. Detské a rodinné (preferencia CZ/SK dabingu)
-12. Rozprávky (klasické CZ/SK rozprávky s dabingom, zvlášť od Detské a rodinné)
-13. Vianočné (vianočné filmy/rozprávky)
+`JarvisHomeRows.build` skladá riadky len z už načítaných katalógov/metadát
+(addony/TMDB/Trakt riadky) + histórie pozerania, v tomto poradí; pôvodné
+katalógové riadky addonov nasledujú za nimi. Riadok bez signálu v
+metadátach sa skryje (nič sa nevymýšľa). Reálne plagáty, ČSFD/RT odznaky
+na kartách (Classic/Grid) a D-pad/dotyk cez existujúcu infraštruktúru
+riadkov (Modern/Classic/Grid); syntetické riadky nemajú See All ani
+príponu typu/addonu v nadpise. Predchádzajúci riadok „Odporúčané pre
+teba" bol odstránený (nie je v tomto zozname).
+
+1. Pokračovať v pozeraní — existujúci Continue Watching riadok (SK nadpis
+   zmenený na presné „Pokračovať v pozeraní")
+2. Čo pozerám — seriály z Continue Watching/Next Up (min. 1)
+3. Najnovšie filmy — filmy vydané za posledných 18 mesiacov (resp. rok
+   ≥ minulý), zoradené od najnovších; min. 3, inak skryté
+4. Najnovšie seriály a nové diely — odvysielané Next Up diely prvé, potom
+   najnovšie seriály ako pri filmoch
+5. CZ/SK dabing (spolu) — len explicitný signál v názve katalógu/addonu
+   alebo popise titulu (CZ/SK/český/slovenský + dabing/dubbed)
+6. CZ/SK titulky (spolu) — rovnako explicitný signál (titulky/subtitles)
+7. 4K/HDR — len explicitný signál 4K/2160p/UHD/HDR/Dolby Vision
+8. Pretože si pozeral… — spoločné žánre s naposledy pozeraným titulom
+9. Čoskoro — budúci dátum/rok vydania v metadátach
+10. ČSFD top — bez scrapingu/API: len tituly z načítaného katalógu, ktorý
+    sám je ČSFD katalóg (napr. od addonu); bez neho riadok skrytý
+11. Detské a rodinné (preferencia CZ/SK dabingu) — žánre Family/Kids/
+    Children alebo detské vekové hodnotenie, CZ/SK dabované prvé
+12. Rozprávky (klasické CZ/SK rozprávky s dabingom, zvlášť od Detské a
+    rodinné) — Animation + CZ/SK pôvod/jazyk/dabing/pohádka/rozprávka;
+    ak takých nie je dosť, fallback Animation+Family, CZ/SK prvé
+13. Vianočné (vianočné filmy/rozprávky) — christmas/vianočné/vánoční/
+    Santa/Grinch/advent/Mikuláš v názve/žánroch/popise
+
+Obmedzenie: dabing/titulky/4K/ČSFD/streaming riadky závisia od toho, či
+načítané katalógy daný signál vôbec nesú (názov katalógu/addonu, popis,
+linky). TMDB watch-provider dopyty sa v tejto etape nerobia.
 
 Poznámky k realizácii:
 
-- ČSFD top: ČSFD nemá voľné verejné API; bez scrapingu len odkaz na
-  rebríček/hľadanie na csfd.cz, kým sa nenájde legitímny zdroj dát.
-  (V detaile titulu už je tlačidlo ČSFD otvárajúce hľadanie názov+rok.)
-- Riadky na Home sú dnes katalógové riadky z addonov + Continue Watching;
-  nové kategórie treba namapovať na existujúci systém riadkov, nie
-  duplikovať Home.
-- Implementovať po etapách a otestovať každú etapu zvlášť (mobil aj TV),
-  zdroje po jednom, až po potvrdení mobilnej opravy na zariadení.
+- ČSFD top: ČSFD nemá voľné verejné API; bez scrapingu riadok vzniká len
+  z ČSFD katalógu načítaného cez addon (vyššie). V detaile titulu je
+  tlačidlo ČSFD otvárajúce hľadanie názov+rok.
+- Kategórie sú namapované na existujúci systém riadkov (HomeRow.Catalog),
+  Home sa neduplikuje. Unit testy buildera:
+  `JarvisHomeRowsTest` (poradie, signály, skrývanie bez signálu,
+  nevybrané služby, marker). Lokálne bez JDK nebežali — spustiť v CI
+  (`testFullDebugUnitTest`) a otestovať na mobile aj TV.
 
-## Riadky streaming služieb (samostatná sekcia, po oprave mobilu)
+## Riadky streaming služieb — IMPLEMENTOVANÉ (feat/categories)
 
-- [ ] Netflix
-- [ ] Disney+
-- [ ] Max (HBO)
-- [ ] Prime Video
-- [ ] Apple TV+
-- [ ] SkyShowtime
-- [ ] Voyo
-- [ ] Paramount+
+- [x] Netflix
+- [x] Disney+
+- [x] Max (HBO)
+- [x] Prime Video
+- [x] Apple TV+
+- [x] SkyShowtime
+- [x] Voyo
+- [x] Paramount+
 
-Každá: najnovšie filmy/seriály z danej služby, dostupnosť CZ/SK dabingu
-a titulkov zo zdrojov vyššie. V nastaveniach prepínače, ktoré služby sa
-zobrazujú. Metadáta poskytovateľov legitímne (TMDB watch providers /
-networks), len nominatívne názvy služieb, žiadne logá/obsah služieb.
-Stav: neimplementované, ďalšia etapa spolu so zdrojmi/kategóriami.
+Každá služba má riadok len vtedy, keď je vybraná v nastaveniach
+(Nastavenia → Layout/Home → Streaming služby; predvolene všetky zapnuté,
+zobrazujú sa len vybrané) a načítaný katalóg/metadáta službu skutočne
+signalizujú (názov katalógu/addonu alebo linky titulu, celé slová —
+„Maximum" sa neráta ako Max). Tituly zoradené od najnovších, karta má
+availability badge s názvom služby (len nominatívny názov, žiadne logá;
+badge neberie D-pad fokus). Ťuknutie/OK otvorí titul v oficiálnej
+aplikácii (search/deep link cielený na nainštalovaný balíček, potom
+oficiálna URL, potom aplikácia; balíčky v `<queries>` v manifeste),
+Back sa vracia do Nuvio Jarvis; keď sa nič externé otvoriť nedá, otvorí
+sa detail titulu (detail je dostupný aj dlhým podržaním). Žiadne DRM
+prehrávanie vnútri, žiadne prihlasovacie údaje služieb.
+Neoverené na zariadení: presné balíčky/deep linky SkyShowtime a Voyo
+a správanie TV verzií aplikácií treba potvrdiť na mobile/TV.
+Dostupnosť CZ/SK dabingu/titulkov priamo na streaming kartách zatiaľ
+nie je (chýba legitímny zdroj týchto údajov bez scrapingu).
 
 ## „Čo pozerať dnes večer?" (po oprave mobilu)
 
@@ -264,7 +300,8 @@ leanback idú do adaptívneho layoutu); OK/Back/menu/riadky/prehrávač
 kódové cesty nedotknuté, ČSFD/RT odznaky neberú D-pad fokus.
 NIE je overené na reálnom zariadení: OnePlus 12 dotyk/layout, TV
 ovládač, Music/YouTube TV layout (YouTube modul ešte nie je), účty
-stránka (ešte nie je), kategórie (ďalšia etapa), prihlásenie QR/e-mail/
+stránka (ešte nie je), kategórie/streaming riadky (feat/categories,
+na zariadení neoverené), prihlásenie QR/e-mail/
 hosť po inštalácii, PiP, trailer prehrávanie. Unit testy/lint v CI
 workflow nie sú — len assemble build; APK inšpekcia = release assety
 z workflow (universal/arm64/armeabi/x86_64/x86 + SHA256SUMS).
@@ -276,7 +313,7 @@ z workflow (universal/arm64/armeabi/x86_64/x86 + SHA256SUMS).
   nahrávania (predtým Nuvio/systémové) nahradené Jarvis krúžkom
   (tmavomodrá/cyan/zlatá). Splash používa Nuvio Jarvis wordmark.
   Media session artwork je reálny poster titulu.
-- Streaming služby: výber v nastaveniach/menu, zobrazujú sa len vybrané
-  (vrátane Voyo výslovne v službách/katalógoch), otvorenie oficiálnej
-  aplikácie z titulu a návrat Back do Nuvio Jarvis — ďalšia etapa spolu
-  s kategóriami (v tomto builde nie je).
+- Streaming služby: výber v nastaveniach, zobrazujú sa len vybrané
+  (vrátane Voyo), otvorenie oficiálnej aplikácie z titulu a návrat Back
+  do Nuvio Jarvis — implementované na vetve `feat/categories` spolu s
+  kategóriami (detail vyššie); na zariadení ešte neoverené.

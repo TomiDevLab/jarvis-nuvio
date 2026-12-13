@@ -8,6 +8,28 @@
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
+        <!-- Jarvis streaming rows: detect/open official service apps -->
+        <package android:name="com.netflix.mediaclient" />
+        <package android:name="com.netflix.ninja" />
+        <package android:name="com.disney.disneyplus" />
+        <package android:name="com.wbd.stream" />
+        <package android:name="com.hbo.hbonow" />
+        <package android:name="eu.hbomax.android" />
+        <package android:name="com.amazon.avod.thirdpartyclient" />
+        <package android:name="com.amazon.amazonvideo.livingroom" />
+        <package android:name="com.apple.atve.androidtv.appletv" />
+        <package android:name="com.apple.tv" />
+        <package android:name="com.skyshowtime.skyshowtime.google" />
+        <package android:name="com.skyshowtime.skyshowtime" />
+        <package android:name="sk.markiza.voyo" />
+        <package android:name="cz.nova.voyo" />
+        <package android:name="com.cme.voyo" />
+        <package android:name="com.cbs.ott" />
+        <package android:name="com.cbs.ca" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
     </queries>
 
     <uses-permission android:name="android.permission.INTERNET" />

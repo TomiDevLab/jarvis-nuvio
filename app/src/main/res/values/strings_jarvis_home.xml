@@ -4,4 +4,16 @@
     <string name="jarvis_home_because_watched">Because you watched %1$s</string>
     <string name="jarvis_home_recommended">Recommended for you</string>
     <string name="jarvis_home_rows_toggle">Netflix-style home rows</string>
+    <string name="jarvis_home_watching">What I'm watching</string>
+    <string name="jarvis_home_latest_movies">Latest movies</string>
+    <string name="jarvis_home_latest_series">Latest series and new episodes</string>
+    <string name="jarvis_home_czsk_dubbing">CZ/SK dubbing</string>
+    <string name="jarvis_home_czsk_subtitles">CZ/SK subtitles</string>
+    <string name="jarvis_home_uhd">4K/HDR</string>
+    <string name="jarvis_home_csfd">ČSFD top</string>
+    <string name="jarvis_home_kids">Kids and family</string>
+    <string name="jarvis_home_tales">Fairy tales</string>
+    <string name="jarvis_home_christmas">Christmas</string>
+    <string name="jarvis_home_services">Streaming services on Home</string>
+    <string name="jarvis_home_services_sub">Only selected services show as rows; tapping a title opens the official app</string>
 </resources>

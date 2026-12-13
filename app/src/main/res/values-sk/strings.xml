@@ -140,7 +140,7 @@
     <string name="error_stream_tried_issues">Vyskúšané stream doplnky: %1$s. Streamy sa nepodarilo načítať pre id=%2$s (typ=%3$s). Problémy: %4$s.</string>
 
     
-    <string name="continue_watching">Pokračovať v sledovaní</string>
+    <string name="continue_watching">Pokračovať v pozeraní</string>
     <string name="cw_upcoming">Čoskoro</string>
     <string name="cw_next_up">Ďalšia epizóda</string>
     <string name="cw_new_episode">Nová epizóda</string>

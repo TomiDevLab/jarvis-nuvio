@@ -1545,6 +1545,20 @@ private fun ModernCarouselCard(
                     )
                 }
 
+                val availabilityBadge = (item.payload as? ModernPayload.Catalog)?.let {
+                    com.nuvio.tv.jarvis.home.JarvisHomeRows
+                        .serviceFromMarker(it.addonBaseUrl)?.displayName
+                }
+                if (!availabilityBadge.isNullOrBlank()) {
+                    com.nuvio.tv.ui.components.JarvisAvailabilityBadge(
+                        serviceName = availabilityBadge,
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
+                    )
+                }
+
                 if (isWatched) {
                     WatchedMarker(
                         modifier = Modifier

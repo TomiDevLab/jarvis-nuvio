@@ -4,4 +4,16 @@
     <string name="jarvis_home_because_watched">Protože jsi sledoval %1$s</string>
     <string name="jarvis_home_recommended">Doporučené pro tebe</string>
     <string name="jarvis_home_rows_toggle">Řádky jako Netflix na hlavní obrazovce</string>
+    <string name="jarvis_home_watching">Co sleduji</string>
+    <string name="jarvis_home_latest_movies">Nejnovější filmy</string>
+    <string name="jarvis_home_latest_series">Nejnovější seriály a nové díly</string>
+    <string name="jarvis_home_czsk_dubbing">CZ/SK dabing</string>
+    <string name="jarvis_home_czsk_subtitles">CZ/SK titulky</string>
+    <string name="jarvis_home_uhd">4K/HDR</string>
+    <string name="jarvis_home_csfd">ČSFD top</string>
+    <string name="jarvis_home_kids">Dětské a rodinné</string>
+    <string name="jarvis_home_tales">Pohádky</string>
+    <string name="jarvis_home_christmas">Vánoční</string>
+    <string name="jarvis_home_services">Streamovací služby na hlavní obrazovce</string>
+    <string name="jarvis_home_services_sub">Zobrazují se jen vybrané služby; ťuknutí na titul otevře oficiální aplikaci</string>
 </resources>

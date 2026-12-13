@@ -172,6 +172,8 @@
         <item quantity="other">In %d Days</item>
     </plurals>
     <string name="cw_action_go_to_details">Go to details</string>
+    <string name="poster_preview_more_info">More info</string>
+    <string name="poster_preview_details_hint">OK / tap again: details</string>
     <string name="cw_action_start_from_beginning">Start from beginning</string>
     <string name="cw_action_remove">Remove</string>
     <string name="cw_dialog_subtitle">Choose what you want to do with this item.</string>

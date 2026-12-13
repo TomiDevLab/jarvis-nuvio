@@ -455,6 +455,7 @@ fun CatalogRowSection(
                     ) index + 1 else null,
                     onFocus = onFocusStable,
                     onBackdropExpandedChanged = null,
+                    addonBaseUrl = catalogRow.addonBaseUrl,
                     onClick = onItemClickStable,
                     onLongPress = onItemLongPressStable,
                     modifier = Modifier

@@ -160,6 +160,8 @@
         <item quantity="other">Vysiela sa o %d dní</item>
     </plurals>
     <string name="cw_action_go_to_details">Prejsť na detaily</string>
+    <string name="poster_preview_more_info">Viac informácií</string>
+    <string name="poster_preview_details_hint">OK / ťuknúť znova: detaily</string>
     <string name="cw_action_start_from_beginning">Začať od začiatku</string>
     <string name="cw_action_remove">Odobrať</string>
     <string name="cw_dialog_subtitle">Vyberte, čo chcete s touto položkou urobiť.</string>

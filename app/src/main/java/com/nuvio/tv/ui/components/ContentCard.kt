@@ -119,6 +119,8 @@ fun ContentCard(
     expandedDownFocusRequester: FocusRequester? = null,
     expandedUpFocusRequester: FocusRequester? = null,
     onLongPress: (() -> Unit)? = null,
+    /** Source addon for the click-preview Play flow; blank = item's own. */
+    addonBaseUrl: String = "",
     onClick: () -> Unit = {}
 ) {
     val cardShape = remember(posterCardStyle.cornerRadius) { RoundedCornerShape(posterCardStyle.cornerRadius) }
@@ -142,6 +144,10 @@ fun ContentCard(
     val effectiveExpandEnabled =
         focusedPosterBackdropExpandEnabled || focusedPosterBackdropTrailerEnabled
 
+    val posterPreviewController = LocalPosterPreviewController.current
+    LaunchedEffect(trailerPreviewUrl, trailerPreviewAudioUrl, item.id) {
+        posterPreviewController?.updateTrailer(item.id, trailerPreviewUrl, trailerPreviewAudioUrl)
+    }
     var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
     val longPressKeyTracker = rememberLongPressKeyTracker()
@@ -332,8 +338,19 @@ fun ContentCard(
             onClick = {
                 if (longPressTriggered) {
                     longPressTriggered = false
-                } else {
+                } else if (posterPreviewController?.show(
+                        item = item,
+                        addonBaseUrl = addonBaseUrl.ifBlank { item.sourceAddonBaseUrl.orEmpty() },
+                        trailerUrl = trailerPreviewUrl,
+                        trailerAudioUrl = trailerPreviewAudioUrl,
+                        onMoreInfo = onClick
+                    ) != true
+                ) {
                     onClick()
+                } else if (trailerPreviewUrl.isNullOrBlank()) {
+                    // Ask for the trailer now; updateTrailer joins it to the
+                    // open preview when extraction finishes.
+                    onRequestTrailerPreview(item)
                 }
             },
             onLongClick = onLongPress?.let { longPress ->

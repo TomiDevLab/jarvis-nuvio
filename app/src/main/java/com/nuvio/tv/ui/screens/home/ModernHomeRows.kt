@@ -133,6 +133,7 @@ import com.nuvio.tv.ui.components.WatchedMarker
 import com.nuvio.tv.ui.components.placeholderCardShimmer
 import com.nuvio.tv.ui.components.nuvioCardDepth
 import com.nuvio.tv.ui.components.LightweightCard
+import com.nuvio.tv.ui.components.LocalPosterPreviewController
 import com.nuvio.tv.ui.components.rememberArtworkBackedFocusGlow
 import com.nuvio.tv.ui.components.rememberPlaceholderShimmerOffsetState
 import com.nuvio.tv.LocalSidebarExpanded
@@ -1354,12 +1355,25 @@ private fun ModernCarouselCard(
             .recompositionHighlighter(),
         verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
     ) {
+        val posterPreviewController = LocalPosterPreviewController.current
         LightweightCard(
             onClick = {
                 if (longPressTriggered) {
                     longPressTriggered = false
                 } else {
-                    onClick()
+                    // Catalog posters: click opens the expanded preview;
+                    // folders / Continue Watching keep their normal click.
+                    val catalogPayload = item.payload as? ModernPayload.Catalog
+                    val meta = item.metaPreview
+                    val shown = catalogPayload != null && meta != null &&
+                        posterPreviewController?.show(
+                            item = meta,
+                            addonBaseUrl = catalogPayload.addonBaseUrl,
+                            trailerUrl = trailerPreviewUrl,
+                            trailerAudioUrl = trailerPreviewAudioUrl,
+                            onMoreInfo = onClick
+                        ) == true
+                    if (!shown) onClick()
                 }
             },
             onLongClick = {

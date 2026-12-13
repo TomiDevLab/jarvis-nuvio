@@ -94,12 +94,56 @@ fun NuvioNavHost(
         // composed under, so use the session store when MainActivity provides one.
         val navViewModelStoreOwner = LocalNavViewModelStoreOwner.current
             ?: checkNotNull(LocalViewModelStoreOwner.current)
-        CompositionLocalProvider(LocalViewModelStoreOwner provides navViewModelStoreOwner) {
+        // Expanded poster preview: a poster click shows info + Play instead of
+        // opening detail; Play reuses detail's playOnLoad flow (next episode /
+        // stream choice / unavailable handling exactly as from detail).
+        val posterPreviewController = androidx.compose.runtime.remember {
+            com.nuvio.tv.ui.components.PosterPreviewController()
+        }
+        val posterPreviewContext = LocalContext.current
+        CompositionLocalProvider(
+            LocalViewModelStoreOwner provides navViewModelStoreOwner,
+            com.nuvio.tv.ui.components.LocalPosterPreviewController provides posterPreviewController
+        ) {
             Box(modifier = Modifier.fillMaxSize()) {
                 LocalBackgroundTrailerController.current?.let { controller ->
                     BackgroundTrailerLayer(controller = controller)
                 }
                 PlaybackNavHost(navController, startDestination, hideBuiltInHeaders, discoverIsRoot)
+                com.nuvio.tv.ui.components.PosterPreviewHost(
+                    controller = posterPreviewController,
+                    onPlay = { item, addonBaseUrl ->
+                        // Jarvis streaming-service rows play in the official app,
+                        // same as their normal click; detail is the fallback.
+                        val service = com.nuvio.tv.jarvis.home.JarvisHomeRows
+                            .serviceFromMarker(addonBaseUrl)
+                        val openedExternally = service != null &&
+                            com.nuvio.tv.jarvis.home.JarvisHomeRows.openInService(
+                                posterPreviewContext, service, item.name
+                            )
+                        if (!openedExternally) {
+                            navController.navigate(
+                                Screen.Detail.createRoute(
+                                    itemId = item.id,
+                                    itemType = item.apiType,
+                                    addonBaseUrl = if (service != null) "" else addonBaseUrl,
+                                    heroBackdropUrl = item.backdropUrl,
+                                    playOnLoad = true
+                                )
+                            )
+                        }
+                    },
+                    onOpenDetail = { item, addonBaseUrl ->
+                        navController.navigate(
+                            Screen.Detail.createRoute(
+                                itemId = item.id,
+                                itemType = item.apiType,
+                                addonBaseUrl = addonBaseUrl,
+                                heroBackdropUrl = item.backdropUrl
+                            )
+                        )
+                    }
+                )
             }
         }
     }

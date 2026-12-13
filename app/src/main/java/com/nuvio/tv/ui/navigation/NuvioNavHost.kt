@@ -1983,6 +1983,23 @@ private fun PlaybackNavHost(
             com.nuvio.tv.modules.AppsManagementScreen()
         }
 
+        composable(Screen.YouTube.route) {
+            com.nuvio.tv.modules.youtube.YouTubeScreen(
+                onHome = {
+                    navController.navigate(Screen.Home.route) {
+                        popUpTo(navController.graph.startDestinationId) { saveState = true }
+                        launchSingleTop = true
+                        restoreState = true
+                    }
+                },
+                onBack = {
+                    if (!navController.popBackStack()) {
+                        navController.navigate(Screen.Home.route) { launchSingleTop = true }
+                    }
+                }
+            )
+        }
+
         composable(Screen.Module.route) { entry ->
             com.nuvio.tv.modules.ModuleHostScreen(
                 moduleId = entry.arguments?.getString("moduleId").orEmpty(),

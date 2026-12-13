@@ -1918,8 +1918,14 @@ private fun rememberDeviceClass(): DeviceClass {
 }
 
 private val ADAPTIVE_RAIL_WIDTH = 96.dp
-private val JarvisBg = Color(0xFF020A18)
-private val JarvisPanel = Color(0xFF071426)
+private val JarvisBg = Color(0xFF04101F)
+private val JarvisPanel = Color(0xFF0B2440)
+// Glassmorphism: brighter dark-blue gradient + translucent frosted panels.
+// Real backdrop blur is skipped in navigation (performance on TV/low-end);
+// the translucent gradient + cyan edge gives the frosted-glass read.
+private val JarvisGlassBrush = Brush.verticalGradient(
+    listOf(Color(0xE61A3A66), Color(0xE60B2440), Color(0xF2071628))
+)
 private val JarvisCyan = Color(0xFF00E5FF)
 private val JarvisGold = Color(0xFFFFC107)
 private val JarvisMuted = Color(0xFFB0C4DE)
@@ -2088,7 +2094,7 @@ private fun AdaptiveBottomBar(
     val selectedInMore = showMore && selectedDrawerRoute != null &&
         primary.none { it.route == selectedDrawerRoute }
 
-    Column(modifier = Modifier.fillMaxWidth().background(JarvisPanel)) {
+    Column(modifier = Modifier.fillMaxWidth().background(JarvisGlassBrush)) {
         Box(
             modifier = Modifier.fillMaxWidth().height(1.dp)
                 .background(JarvisCyan.copy(alpha = 0.35f))
@@ -2149,7 +2155,7 @@ private fun AdaptiveBottomBarItem(
             .fillMaxHeight()
             .padding(horizontal = 4.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(if (selected) JarvisCyan.copy(alpha = 0.16f) else Color.Transparent)
+            .background(if (selected) JarvisCyan.copy(alpha = 0.28f) else Color.White.copy(alpha = 0.04f))
             .clickable(role = Role.Tab, onClick = onClick)
             .semantics { this.selected = selected }
             .padding(vertical = 6.dp),
@@ -2190,7 +2196,7 @@ private fun AdaptiveRail(
 ) {
     Column(
         modifier = Modifier.width(ADAPTIVE_RAIL_WIDTH).fillMaxHeight()
-            .background(JarvisPanel)
+            .background(JarvisGlassBrush)
             .navigationBarsPadding()
             .padding(vertical = 12.dp, horizontal = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
@@ -2303,7 +2309,8 @@ private fun AdaptiveMoreSheet(
                 .fillMaxWidth()
                 .fillMaxHeight(0.9f)
                 .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
-                .background(JarvisPanel)
+                .background(JarvisGlassBrush)
+                .border(1.dp, JarvisCyan.copy(alpha = 0.35f), RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
                 .clickable(
                     interactionSource = remember {
                         androidx.compose.foundation.interaction.MutableInteractionSource()

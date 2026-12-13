@@ -99,3 +99,19 @@ AI asistent:
 - Ďalšia etapa: BYO-AI vlastný provider kľúč bezpečne v zariadení alebo
   free on-device open-source model; cloud len s výslovným súhlasom.
   V tomto builde žiadny cloud model nie je napojený.
+
+## Artwork a ČSFD odznak
+
+- Pravidlo: filmy/seriály/hudba zobrazujú reálne plagáty/artwork z
+  metadátových poskytovateľov (TMDB/katalógy addonov), reálne logá kde
+  sú dostupné. Nikdy generované/falošné plagáty v obsahu; mockupy sú len
+  dizajnová referencia. Overené: karty/detail načítavajú poster/backdrop/
+  logo z metadát (Coil), placeholder len keď poskytovateľ artwork nemá.
+- ČSFD odznak na plagátových kartách: bez legitímneho voľného zdroja
+  hodnotenia odznak nezobrazuje %; je to odkaz (ťuknutie otvorí ČSFD
+  hľadanie názov+rok), rovnako ako tlačidlo v detaile. Na TV neodoberá
+  D-pad fokus.
+- Dizajn zosvetlenie: adaptívna navigácia má svetlejší tmavomodrý
+  gradient, priesvitné glass panely a cyan hranu; skutočný backdrop blur
+  v navigácii nie je (výkon TV/low-end), plný glass redesign kariet/
+  panelov v celej aplikácii je ďalšia etapa.

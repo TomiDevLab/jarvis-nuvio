@@ -3,7 +3,11 @@ package com.nuvio.tv.ui.components
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.foundation.layout.Box
@@ -61,6 +65,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import com.nuvio.tv.ui.util.contentTextDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import com.nuvio.tv.R
 import androidx.tv.material3.Border
@@ -615,6 +620,50 @@ fun ContentCard(
                             .padding(start = 10.dp, end = 10.dp, bottom = NuvioTheme.spacing.md)
                             .zIndex(1.6f)
                     )
+                }
+
+                // ČSFD badge: no legitimate free rating source, so the badge is a
+                // link affordance (tap opens the title's ČSFD search), not a %.
+                // pointerInput (not clickable) so TV D-pad focus never stops here.
+                if (!isPlaceholderItem) {
+                    val csfdContext = LocalContext.current
+                    Box(
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(6.dp)
+                            .zIndex(2f)
+                            .clip(RoundedCornerShape(50))
+                            .background(Color.Black.copy(alpha = 0.65f))
+                            .border(
+                                1.dp,
+                                Color(0xFFFFC107).copy(alpha = 0.7f),
+                                RoundedCornerShape(50)
+                            )
+                            .pointerInput(item.id) {
+                                detectTapGestures {
+                                    val year = item.releaseInfo
+                                        ?.let { YEAR_REGEX.find(it)?.value }
+                                    val query = listOfNotNull(item.name, year)
+                                        .joinToString(" ")
+                                    val url = "https://www.csfd.cz/hledat/?q=" +
+                                        Uri.encode(query)
+                                    runCatching {
+                                        csfdContext.startActivity(
+                                            Intent(Intent.ACTION_VIEW, Uri.parse(url))
+                                        )
+                                    }
+                                }
+                            }
+                            .padding(horizontal = 8.dp, vertical = 4.dp)
+                    ) {
+                        Text(
+                            text = "ČSFD",
+                            color = Color(0xFFFFC107),
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1
+                        )
+                    }
                 }
 
                 if (isWatched) {

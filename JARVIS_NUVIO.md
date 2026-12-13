@@ -288,6 +288,33 @@ Music). Čisté zlúčenie → push + build workflow → release so stabilným
 Konflikt alebo zlyhanie buildu → nič sa nepublikuje, otvorí sa issue
 „Upstream sync conflict“ a posledná dobrá verzia zostáva aktuálna.
 
+**OpenTubeX (YouTube, AGPL-3.0)** sleduje ten istý workflow (job
+`opentubex`, denne po hlavnom synce, nezávisle od jeho výsledku):
+zistí HEAD predvolenej vetvy `OpenTubeX/OpenTubeX` a najnovší release a
+porovná ich so záznamom v `.github/upstream-tracking.json` (prvý beh len
+zapíše východiskový stav). Kým neexistuje modul `youtube/` alebo
+`opentubex/`, nič nemerguje ani nepublikuje — pri novom release/commite
+len aktualizuje záznam a otvorí issue „OpenTubeX update available“
+(bez duplicitných issue). Po integrácii modulu ako subtree (a zapísaní
+integrovaného commitu do tracking súboru) robí `git subtree pull` ako
+OpenTune: čistý merge → push + build/release, konflikt alebo zlyhanie
+buildu → nič sa nepublikuje a otvorí sa issue. Pri integrácii zachovať
+AGPL-3.0 licenciu/atribúciu a dostupnosť zdrojového kódu.
+
+**Aktualizácia aplikácie v zariadení** (in-app updater, flavor `full`):
+kontroluje GitHub releases `TomiDevLab/jarvis-nuvio` (kanál stable/beta),
+porovná verziu s nainštalovanou, vyberie APK podľa ABI zariadenia
+(arm64-v8a a pod., inak universal), stiahne ho s progressom a overením
+checksumu a nainštaluje cez systémový inštalátor (FileProvider,
+`REQUEST_INSTALL_PACKAGES` / povolenie „inštalovať neznáme aplikácie“),
+prípadne potichu v idle režime na Android 12+. Nastavenia → Aktualizácie:
+kanál, banner, **automatická kontrola** (predvolene zapnutá; vypnutá =
+kontroluje sa len ručne tlačidlom), **automatické sťahovanie**
+(predvolene zapnuté; vypnuté = APK sa stiahne až po potvrdení v banneri,
+inštalácia sa vždy pýta, kým nie je zapnutá automatická inštalácia),
+automatická inštalácia a ručná kontrola. Periodická kontrola na pozadí
+beží každých 12 hodín, keď je automatická kontrola zapnutá.
+
 ## Standard module integration rule (standing rule)
 
 Every future app/module added to Nuvio Jarvis gets the same treatment as

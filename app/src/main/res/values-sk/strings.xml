@@ -2957,6 +2957,10 @@
     <string name="theme_color_graphite">Grafitová</string>
     <string name="about_update_banner_title">Banner automatickej aktualizácie</string>
     <string name="about_update_banner_subtitle">Zobraziť banner, keď je k dispozícii nová verzia</string>
+    <string name="about_update_auto_check_title">Kontrolovať aktualizácie automaticky</string>
+    <string name="about_update_auto_check_subtitle">Hľadať novú verziu na pozadí</string>
+    <string name="about_update_auto_download_title">Sťahovať aktualizácie automaticky</string>
+    <string name="about_update_auto_download_subtitle">Stiahnuť novú verziu na pozadí; pred inštaláciou sa aplikácia opýta</string>
     <string name="support_nuvio_name">Podporiť Nuvio</string>
     <string name="supporter_membership_title">Členstvo podporovateľa Nuvio</string>
     <string name="supporter_membership_description">Podpora aplikácie Nuvio pomáha pokrývať náklady na infraštruktúru a nepretržitý vývoj, pričom základné funkcie ostávajú pre všetkých zadarmo.</string>

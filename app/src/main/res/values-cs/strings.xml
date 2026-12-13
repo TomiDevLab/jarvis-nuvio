@@ -2834,6 +2834,10 @@
     <string name="about_update_auto_install_subtitle">Stahovat nové verze na pozadí a instalovat je, když je zařízení nečinné</string>
     <string name="about_update_auto_install_title">Instalovat aktualizace automaticky</string>
     <string name="about_update_banner_subtitle">Zobrazit banner, když je k dispozici nová verze</string>
+    <string name="about_update_auto_check_title">Kontrolovat aktualizace automaticky</string>
+    <string name="about_update_auto_check_subtitle">Hledat novou verzi na pozadí</string>
+    <string name="about_update_auto_download_title">Stahovat aktualizace automaticky</string>
+    <string name="about_update_auto_download_subtitle">Stáhnout novou verzi na pozadí; před instalací se aplikace zeptá</string>
     <string name="about_update_banner_title">Banner automatické aktualizace</string>
     <string name="about_update_channel_subtitle">Vyberte typ aktualizací aplikace, které chcete dostávat</string>
     <string name="about_update_channel_title">Kanál aktualizací</string>

@@ -54,6 +54,24 @@ internal fun UpdateChannelSettings(
         }
     )
 
+    SettingsToggleRow(
+        title = stringResource(R.string.about_update_auto_check_title),
+        subtitle = stringResource(R.string.about_update_auto_check_subtitle),
+        checked = state.autoCheckEnabled,
+        onToggle = {
+            viewModel.setAutoCheckEnabled(!state.autoCheckEnabled)
+        }
+    )
+
+    SettingsToggleRow(
+        title = stringResource(R.string.about_update_auto_download_title),
+        subtitle = stringResource(R.string.about_update_auto_download_subtitle),
+        checked = state.autoDownloadEnabled,
+        onToggle = {
+            viewModel.setAutoDownloadEnabled(!state.autoDownloadEnabled)
+        }
+    )
+
     if (state.optimizeDuringInstallSupported) {
         SettingsToggleRow(
             title = stringResource(R.string.about_update_optimize_install_title),

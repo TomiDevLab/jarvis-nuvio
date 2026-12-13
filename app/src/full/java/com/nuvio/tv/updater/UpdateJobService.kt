@@ -101,7 +101,10 @@ class UpdateJobService : JobService() {
         playbackPolicy.checkpoint()
         val preferences = entryPoint.updatePreferences()
         val autoInstallEnabled = preferences.autoInstallEnabled.first()
-        if (!preferences.updateBannerEnabled.first() && !autoInstallEnabled) return
+        if (!preferences.autoCheckEnabled.first()) return
+        if (!preferences.updateBannerEnabled.first() && !autoInstallEnabled &&
+            !preferences.autoDownloadEnabled.first()
+        ) return
 
         val downloadStore = entryPoint.updateDownloadStore()
         downloadStore.clearIfInstalled()
@@ -112,6 +115,8 @@ class UpdateJobService : JobService() {
         preferences.setLastCheckAtMs(System.currentTimeMillis())
         if (!VersionUtils.isRemoteNewer(update.tag, BuildConfig.VERSION_NAME)) return
         if (update.tag == preferences.ignoredTag.first()) return
+        // Check-only mode: the banner/manual flow downloads on demand instead.
+        if (!preferences.autoDownloadEnabled.first() && !autoInstallEnabled) return
 
         playbackPolicy.checkpoint()
         val downloadContext = currentCoroutineContext()

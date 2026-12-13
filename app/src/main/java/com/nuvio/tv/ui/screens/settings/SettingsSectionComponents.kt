@@ -176,9 +176,7 @@ internal fun SettingsResetButton(
 ) {
     val shape = settingsRowShape()
     val isFocusedState = androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
-    var isFocused: Boolean
-        get() = isFocusedState.value
-        set(value) { isFocusedState.value = value }
+    val isFocused = isFocusedState.value
     Box(
         modifier = modifier
             .heightIn(min = 48.dp)
@@ -190,7 +188,7 @@ internal fun SettingsResetButton(
                 shape = shape
             )
             .onFocusChanged { state ->
-                isFocused = state.isFocused
+                isFocusedState.value = state.isFocused
                 if (state.isFocused) onFocused()
             }
             .settingsClickable(onClick = onClick)

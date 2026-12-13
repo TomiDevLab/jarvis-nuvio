@@ -181,11 +181,11 @@ fun DetailInfoSection(
                 )
                 mdbListRatings?.audience?.let { InfoChip("RT Audience: ${it.toInt()}%") }
                 val imdb = mdbListRatings?.imdb ?: meta.imdbRating?.toDouble()
-                InfoChip("IMDb: " + (imdb?.let { formatRating(it) } ?: unavailable))
+                InfoChip("IMDb: " + (imdb?.let { formatDetailRating(it) } ?: unavailable))
                 val tmdb = mdbListRatings?.tmdb ?: tmdbRating?.toDouble()
-                InfoChip("TMDB: " + (tmdb?.let { formatRating(it) } ?: unavailable))
+                InfoChip("TMDB: " + (tmdb?.let { formatDetailRating(it) } ?: unavailable))
                 mdbListRatings?.metacritic?.let { InfoChip("Metacritic: ${it.toInt()}") }
-                mdbListRatings?.letterboxd?.let { InfoChip("Letterboxd: ${formatRating(it)}") }
+                mdbListRatings?.letterboxd?.let { InfoChip("Letterboxd: ${formatDetailRating(it)}") }
                 mdbListRatings?.trakt?.let { InfoChip("Trakt: ${it.toInt()}%") }
             }
             InfoActionButton(
@@ -543,7 +543,7 @@ private fun kindLabelRes(kind: String): Int = when (kind) {
     else -> R.string.detail_info_kind_flatrate
 }
 
-private fun formatRating(value: Double): String =
+private fun formatDetailRating(value: Double): String =
     String.format(Locale.US, "%.1f", value)
 
 private fun languageDisplayName(code: String): String {

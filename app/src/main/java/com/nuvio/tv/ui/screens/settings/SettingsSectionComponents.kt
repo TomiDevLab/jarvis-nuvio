@@ -175,7 +175,10 @@ internal fun SettingsResetButton(
     onFocused: () -> Unit = {}
 ) {
     val shape = settingsRowShape()
-    var isFocused by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
+    val isFocusedState = androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
+    var isFocused: Boolean
+        get() = isFocusedState.value
+        set(value) { isFocusedState.value = value }
     Box(
         modifier = modifier
             .heightIn(min = 48.dp)

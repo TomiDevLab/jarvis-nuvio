@@ -219,3 +219,17 @@ Nastavenia → Účty so stavom pripojenia pre Spotify (pozor: limity
 prehrávania cez Web API/SDK, Premium), YouTube Music, YouTube, Trakt,
 Last.fm/ListenBrainz, Subsonic, Webshare/Kra/Hellspy, Nuvio; kde nie je
 verejné API/oficiálne prihlásenie tretej strany, úprimne označiť limit.
+
+## Ďalšie účty + Rotten Tomatoes
+
+Účty navyše (Nastavenia → Účty, oficiálne toky, tokeny len v zariadení,
+odpojenie/zmazanie): TMDB, IMDb (bez verejného prihlásenia tretej strany
+— limit), ČSFD (bez verejného API/prihlásenia — limit, len odkaz),
+Trakt, Letterboxd (API len na pozvanie — limit), Simkl, Real-Debrid/
+Premiumize (OAuth/API kľúč používateľa), Google Drive. Existuje už:
+Trakt/Simkl nastavenia, Real-Debrid/Premiumize v nastaveniach prehrávania,
+Google Drive integrácia; jednotná stránka Účty je ďalšia etapa.
+Rotten Tomatoes: Tomatometer + audience už v detaile cez MDBList
+(legitímne API) popri IMDb/TMDB/Trakt/Letterboxd/Metacritic; na
+plagátových kartách pribudol RT odznak (odkaz na RT hľadanie názov+rok,
+bez scrapingu a bez % na karte) vedľa ČSFD odznaku.

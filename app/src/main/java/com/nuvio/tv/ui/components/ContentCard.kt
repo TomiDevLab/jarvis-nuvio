@@ -627,11 +627,50 @@ fun ContentCard(
                 // pointerInput (not clickable) so TV D-pad focus never stops here.
                 if (!isPlaceholderItem) {
                     val csfdContext = LocalContext.current
-                    Box(
+                    Row(
                         modifier = Modifier
                             .align(Alignment.TopEnd)
                             .padding(6.dp)
-                            .zIndex(2f)
+                            .zIndex(2f),
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(50))
+                            .background(Color.Black.copy(alpha = 0.65f))
+                            .border(
+                                1.dp,
+                                Color(0xFFFA320A).copy(alpha = 0.8f),
+                                RoundedCornerShape(50)
+                            )
+                            .pointerInput(item.id) {
+                                detectTapGestures {
+                                    val year = item.releaseInfo
+                                        ?.let { YEAR_REGEX.find(it)?.value }
+                                    val query = listOfNotNull(item.name, year)
+                                        .joinToString(" ")
+                                    val url =
+                                        "https://www.rottentomatoes.com/search?search=" +
+                                            Uri.encode(query)
+                                    runCatching {
+                                        csfdContext.startActivity(
+                                            Intent(Intent.ACTION_VIEW, Uri.parse(url))
+                                        )
+                                    }
+                                }
+                            }
+                            .padding(horizontal = 8.dp, vertical = 4.dp)
+                    ) {
+                        Text(
+                            text = "RT",
+                            color = Color(0xFFFA320A),
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1
+                        )
+                    }
+                    Box(
+                        modifier = Modifier
                             .clip(RoundedCornerShape(50))
                             .background(Color.Black.copy(alpha = 0.65f))
                             .border(
@@ -663,6 +702,7 @@ fun ContentCard(
                             fontWeight = FontWeight.Bold,
                             maxLines = 1
                         )
+                    }
                     }
                 }
 

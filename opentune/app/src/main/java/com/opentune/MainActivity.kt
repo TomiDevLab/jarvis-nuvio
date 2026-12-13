@@ -9,7 +9,10 @@ import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.MaterialTheme
@@ -213,6 +216,25 @@ class MainActivity : ComponentActivity(), PipHost {
                         }
                         com.opentune.ui.account.ConfirmPairing()
                         com.opentune.ui.account.ConfirmWatch()
+                        // Nuvio Jarvis: visible Domov button — Music is its own activity
+                        // over the main app, so finishing it returns to the main home.
+                        if (!inPip) {
+                            androidx.compose.foundation.layout.Box(
+                                modifier = Modifier
+                                    .align(androidx.compose.ui.Alignment.TopStart)
+                                    .padding(start = 12.dp, top = 96.dp)
+                                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
+                                    .background(androidx.compose.ui.graphics.Color(0xFF00E5FF))
+                                    .clickable { finish() }
+                                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                            ) {
+                                androidx.compose.material3.Text(
+                                    "\u2302 Domov",
+                                    color = androidx.compose.ui.graphics.Color.Black,
+                                    fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
+                                )
+                            }
+                        }
                     }
                     }
                     if (inPip) {

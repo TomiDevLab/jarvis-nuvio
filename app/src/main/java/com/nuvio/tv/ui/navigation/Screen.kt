@@ -160,6 +160,8 @@ sealed class Screen(val route: String) {
     data object Settings : Screen("settings")
     /** Nuvio Jarvis: module management (Settings → Aplikácie). */
     data object Apps : Screen("apps")
+    /** Nuvio Jarvis: native YouTube module (main menu, exact name "YouTube"). */
+    data object YouTube : Screen("youtube_module")
     /** Nuvio Jarvis: one added app, opened directly from the main menu. */
     data object Module : Screen("module/{moduleId}") {
         fun createRoute(moduleId: String): String = "module/$moduleId"

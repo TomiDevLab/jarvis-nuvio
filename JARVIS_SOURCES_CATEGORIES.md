@@ -277,7 +277,18 @@ dielo — zdokumentovať licenciu a zdroj; ak zlúčenie Capacitor kódu nebude
 playlisty, SponsorBlock, Return Dislike, background/PiP, sťahovanie,
 komentáre, bez reklám/účtu). Denný auto-sync upstreamu OpenTubeX,
 pri konflikte sa nič nepublikuje (ako Nuvio/OpenTune sync).
-V tomto builde YouTube modul NIE je.
+Implementované natívne (vetva feat/youtube-module): „YouTube" priamo v
+hlavnom menu ako Music, otvára sa vnútri aplikácie, viditeľné tlačidlo
+Domov späť na hlavnú domovskú obrazovku (aj v Music), Back sa vracia.
+Funkcie: hľadanie, domovský feed, lokálne odbery (RSS kanálov), lokálna
+história, lokálne playlisty, detail videa + prehrávanie cez existujúci
+InAppYouTubeExtractor a Media3 (priame streamy, bez vložených reklám
+prehrávača; sponzorované časti vo videu rieši SponsorBlock preskakovanie),
+bez účtu. Žiadny kód OpenTubeX (AGPL) sa nekopíroval — len inšpirácia
+funkciami, vlastná implementácia. Limity: bez prihlásenia nie je
+personalizovaný feed ani odbery z účtu; InnerTube endpointy sa môžu
+meniť (chyba sa ukáže s možnosťou skúsiť znova); background/PiP a
+sťahovanie zatiaľ nie sú.
 
 ## Prihlásenie Nuvio (regresia)
 
@@ -339,7 +350,7 @@ TV D-pad: TV scaffoldy a fokus logika nezmenené (len zariadenia bez
 leanback idú do adaptívneho layoutu); OK/Back/menu/riadky/prehrávač
 kódové cesty nedotknuté, ČSFD/RT odznaky neberú D-pad fokus.
 NIE je overené na reálnom zariadení: OnePlus 12 dotyk/layout, TV
-ovládač, Music/YouTube TV layout (YouTube modul ešte nie je), účty
+ovládač, Music/YouTube TV layout, účty
 stránka (ešte nie je), kategórie/streaming riadky (feat/categories,
 na zariadení neoverené), prihlásenie QR/e-mail/
 hosť po inštalácii, PiP, trailer prehrávanie. Unit testy/lint v CI

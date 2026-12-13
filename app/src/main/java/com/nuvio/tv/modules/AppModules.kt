@@ -49,7 +49,7 @@ object AppModuleRegistry {
         AppModule("downloads", R.string.module_downloads, R.string.module_downloads_desc, "⬇", ModuleKind.NATIVE, route = Screen.DownloadsPage.route),
         // Future slots: hidden unless the user enables "show upcoming".
         AppModule("music", R.string.module_music, R.string.module_music_desc, "🎵", ModuleKind.NATIVE_ACTIVITY, activityClass = "com.opentune.MainActivity", enabledByDefault = true, customName = "Music", inMainMenu = true),
-        AppModule("youtube", R.string.module_youtube, R.string.module_coming_soon_desc, "▶", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true),
+        AppModule("youtube", R.string.module_youtube, R.string.module_youtube_desc, "▶", ModuleKind.NATIVE, route = Screen.YouTube.route, enabledByDefault = true, customName = "YouTube", inMainMenu = true),
         AppModule("podcasts", R.string.module_podcasts, R.string.module_coming_soon_desc, "🎙", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true)
     )
 

@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -76,13 +78,13 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
 
-// YouTube-like dark layout with Jarvis accents (cyan Domov button).
-private val YtBg = Color(0xFF0F0F0F)
+// YouTube-like layout in the app design: near-black blue, white selected pill.
+private val YtBg = Color(0xFF05070D)
 private val YtSurface = Color(0xFF1F1F1F)
 private val YtChip = Color(0xFF272727)
 private val YtRed = Color(0xFFFF0033)
 private val YtMuted = Color(0xFFAAAAAA)
-private val JarvisCyan = Color(0xFF00E5FF)
+private val JarvisCyan = Color(0xFFFFFFFF)
 
 private enum class YtTab { HOME, SUBSCRIPTIONS, HISTORY, PLAYLISTS }
 
@@ -173,7 +175,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
         selected = video
     }
 
-    Column(Modifier.fillMaxSize().background(YtBg)) {
+    Column(Modifier.fillMaxSize().background(YtBg).statusBarsPadding().navigationBarsPadding()) {
         // Top bar: Domov always visible, YouTube wordmark, search.
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
@@ -231,7 +233,13 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                         }.padding(6.dp)
                     )
                 },
-                modifier = Modifier.weight(1f).heightIn(max = 52.dp)
+                modifier = Modifier.weight(1f).heightIn(min = 48.dp, max = 52.dp),
+                colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                    focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+                    focusedBorderColor = Color.White, unfocusedBorderColor = Color(0xFF3A4152),
+                    focusedPlaceholderColor = Color(0xFF9AA3B2),
+                    unfocusedPlaceholderColor = Color(0xFF9AA3B2)
+                )
             )
         }
 

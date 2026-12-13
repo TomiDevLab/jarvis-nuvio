@@ -14,6 +14,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -222,9 +223,10 @@ class MainActivity : ComponentActivity(), PipHost {
                             androidx.compose.foundation.layout.Box(
                                 modifier = Modifier
                                     .align(androidx.compose.ui.Alignment.TopStart)
-                                    .padding(start = 12.dp, top = 96.dp)
+                                    .statusBarsPadding()
+                                    .padding(start = 12.dp, top = 56.dp)
                                     .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
-                                    .background(androidx.compose.ui.graphics.Color(0xFF00E5FF))
+                                    .background(androidx.compose.ui.graphics.Color.White)
                                     .clickable { finish() }
                                     .padding(horizontal = 16.dp, vertical = 10.dp)
                             ) {

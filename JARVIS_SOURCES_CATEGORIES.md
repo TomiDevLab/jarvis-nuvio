@@ -166,3 +166,23 @@ inštalácie mal pevnú šírku 560dp (pretečenie na mobile), teraz max
    odchode z prehrávača na telefóne overiť na zariadení.
 7. Backup/sync nastavení medzi zariadeniami: ČIASTOČNE — sync profilu cez
    účet existuje; úplný backup/export nastavení ďalšia etapa.
+
+## Tretie kolo — stav
+
+- Sleep timer: ČIASTOČNE — v Live TV prehrávači existuje; do hlavného
+  prehrávača/hudby ďalšia etapa.
+- Mobile data saver: ĎALŠIA ETAPA — v kóde nie je; obmedzenie kvality/
+  sťahovania na mobilných dátach.
+- Chromecast: ĎALŠIA ETAPA — Cast SDK v aplikácii nie je.
+- Family voting (hlasovanie rodiny o filme): ĎALŠIA ETAPA.
+- Speed test/diagnostika: ĎALŠIA ETAPA.
+- Spoiler protection/rozmazané obrázky: NEPIDÁVAŤ (výslovne odmietnuté).
+
+## Music vylepšenia — stav
+
+OpenTune (Music) má vstavané texty piesní (lyrics vrátane plávajúcich),
+rádio/podcasty a sťahovanie; glass dizajn Music obrazovky je ďalšia etapa
+(v tomto builde sa Music UI nemenilo). Word-by-word synchronizácia textov,
+EQ + nočný zvuk, listen together, rozpoznávanie skladby a AI DJ podľa
+nálady cez Jarvis asistenta: overiť rozsah OpenTune / ďalšia etapa,
+v tomto builde nepridané.

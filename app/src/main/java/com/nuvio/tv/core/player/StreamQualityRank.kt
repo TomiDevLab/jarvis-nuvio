@@ -11,7 +11,8 @@ import com.nuvio.tv.domain.model.Stream
  *
  * Kept: links that pass the "Never" rules and the "Only" rules; if none do, those that pass "Never";
  * if none do, all of them (a pick is always possible). Then, best first:
- * playable on this box → not a low-quality group (when set to push down) → resolution → source
+ * playable on this box → not a low-quality group (when set to push down) → preferred audio
+ * language (CZ/SK by default) → resolution → source
  * (Remux, BluRay, WEB…) → trusted release group → HDR / Dolby Vision → audio → channels → codec →
  * bigger file → MKV. Ties keep the incoming (source) order.
  */
@@ -55,6 +56,7 @@ object StreamQualityRank {
         val mkv = IntArray(streams.size) { if (isMkv(streams[it])) 1 else 0 }
         val sorted = streams.indices.sortedWith(
             compareBy<Int> { sinks[it] }
+                .thenBy { facts[it].languageRank }
                 .thenBy { facts[it].resolutionRank }
                 .thenBy { facts[it].qualityRank }
                 .thenBy { facts[it].groupRank }

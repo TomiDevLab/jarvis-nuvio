@@ -30,6 +30,7 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
@@ -59,6 +60,8 @@ fun CollectionSection(
     isItemWatched: (MetaPreview) -> Boolean = { false },
     windowResetKey: String? = null
 ) {
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val horizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
     if (items.isEmpty()) return
 
     val itemIds = remember(items) { items.map { it.id } }
@@ -106,10 +109,10 @@ fun CollectionSection(
         itemFocusRequesters.keys.retainAll(validIds)
     }
 
-    val landscapeStyle = remember(posterCardCornerRadius) {
+    val landscapeStyle = remember(posterCardCornerRadius, isNarrowScreen) {
         PosterCardStyle(
-            width = 260.dp,
-            height = 146.dp,
+            width = if (isNarrowScreen) 220.dp else 260.dp,
+            height = if (isNarrowScreen) 124.dp else 146.dp,
             cornerRadius = posterCardCornerRadius,
             focusedBorderWidth = NuvioTheme.spacing.xxs,
             focusedScale = 1.02f
@@ -127,7 +130,7 @@ fun CollectionSection(
                 style = MaterialTheme.typography.titleLarge,
                 color = NuvioTheme.colors.TextPrimary,
                 modifier = Modifier
-                    .padding(start = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.sm)
+                    .padding(start = horizontalPadding, end = horizontalPadding, bottom = NuvioTheme.spacing.sm)
             )
         }
         LazyRow(
@@ -143,7 +146,7 @@ fun CollectionSection(
                     }
                 }
                 .focusGroup(),
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+            contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
         ) {
             itemsIndexed(

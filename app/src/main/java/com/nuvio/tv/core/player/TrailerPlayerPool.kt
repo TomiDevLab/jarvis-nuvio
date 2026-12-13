@@ -22,6 +22,7 @@ import com.nuvio.tv.data.local.SubtitleStyleSettings
 import com.nuvio.tv.data.local.TrailerSettingsDataStore
 import com.nuvio.tv.data.trailer.InAppYouTubeExtractor
 import com.nuvio.tv.data.trailer.TrailerSubtitleTrack
+import com.nuvio.tv.LocaleCache
 import com.nuvio.tv.data.trailer.pickTrailerSubtitle
 import com.nuvio.tv.ui.screens.player.SdhFilteringTextOutput
 import com.nuvio.tv.ui.screens.settings.MemoryBudget
@@ -136,10 +137,22 @@ class TrailerPlayerPool @Inject constructor(
         val settings = trailerSettingsDataStore.settings.first()
         if (!settings.subtitlesEnabled) return null
         val style = playerSettingsDataStore.playerSettings.first().subtitleStyle
+        // Subtitles in the app language where available (sk/cs first for
+        // this user), then the subtitle-style preferences, then English.
+        val appLanguage = LocaleCache.localeTag
+            .takeIf { it.isNotBlank() && it != LocaleCache.UNSET }
+            ?.substringBefore('-')?.lowercase()
+        val czSk = if (appLanguage == "cs") listOf("cs", "sk") else listOf("sk", "cs")
         return pickTrailerSubtitle(
             youTubeExtractor.captionTracks(streamUrl),
-            style.preferredLanguage,
-            style.secondaryPreferredLanguage
+            listOfNotNull(
+                appLanguage,
+                czSk.getOrNull(0),
+                czSk.getOrNull(1),
+                style.preferredLanguage,
+                style.secondaryPreferredLanguage,
+                "en"
+            )
         )
     }
 

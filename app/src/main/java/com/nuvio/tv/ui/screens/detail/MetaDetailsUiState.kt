@@ -41,6 +41,7 @@ data class MetaDetailsUiState(
     val isTrailerPlaying: Boolean = false,
     val isBackgroundTrailerPlaying: Boolean = false,
     val pauseBackgroundTrailerOnScroll: Boolean = true,
+    val isTrailerMuted: Boolean = true,
     val isTrailerLoading: Boolean = false,
     val showTrailerControls: Boolean = false,
     val hideLogoDuringTrailer: Boolean = false,
@@ -124,6 +125,7 @@ sealed class MetaDetailsEvent {
     data object OnTrailerEnded : MetaDetailsEvent()
     /** User pressed Back while the full-screen trailer was showing. */
     data object OnTrailerBackPress : MetaDetailsEvent()
+    data object OnToggleTrailerMuted : MetaDetailsEvent()
     data class OnSharedTrailerSelected(val trailer: MetaTrailer) : MetaDetailsEvent()
     data object OnDismissSharedTrailer : MetaDetailsEvent()
     data object OnRetrySharedTrailer : MetaDetailsEvent()

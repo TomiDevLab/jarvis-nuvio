@@ -332,6 +332,7 @@
     <string name="sharing_f_profile_trailer_settings_trailer_pause_on_scroll">Pozastavit trailer při posouvání</string>
     <string name="sharing_f_profile_trailer_settings_trailer_play_in_background">Přehrát trailer na pozadí</string>
     <string name="sharing_f_profile_trailer_settings_trailer_subtitles_enabled">@string/layout_trailer_subtitles</string>
+    <string name="sharing_f_profile_trailer_settings_trailer_autoplay_sound">@string/layout_trailer_autoplay_sound</string>
     <string name="sharing_f_live_calendar_channel_picks">Výběr kanálů pro Kalendář</string>
     <string name="sharing_f_live_calendar_country">Země Kalendáře</string>
     <string name="sharing_f_live_calendar_hidden_shows">Pořady skryté z Kalendáře</string>

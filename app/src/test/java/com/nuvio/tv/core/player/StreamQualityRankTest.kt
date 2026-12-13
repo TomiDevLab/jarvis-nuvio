@@ -59,6 +59,15 @@ class StreamQualityRankTest {
         assertEquals(high, picked)
     }
 
+    @Test
+    fun czSkAudioBeatsHigherResolutionOtherLanguage() {
+        val en4k = stream("Movie.2024.2160p.WEB-DL.ENG.DDP5.1.HEVC-FLUX.mkv")
+        val cz1080 = stream("Movie.2024.1080p.WEB-DL.CZ.dabing.DDP5.1.H.264-FLUX.mkv")
+        val sk720 = stream("Movie.2024.720p.WEB-DL.SK.dabing.AAC.H.264-FLUX.mkv")
+        // Slovak first, then Czech, then other languages; quality decides inside a language.
+        assertEquals(listOf(sk720, cz1080, en4k), StreamQualityRank.rank(listOf(en4k, cz1080, sk720)))
+    }
+
     private var n = 0
 
     private fun stream(filename: String): Stream = Stream(

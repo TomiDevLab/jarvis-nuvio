@@ -52,6 +52,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.Border
 import androidx.tv.material3.Card
@@ -82,6 +83,7 @@ fun CompanyLogosSection(
     allowPageScroll: () -> Boolean = { false },
     windowResetKey: String? = null
 ) {
+    val horizontalPadding = if (LocalConfiguration.current.screenWidthDp < 600) 16.dp else NuvioTheme.spacing.xxxl
     if (companies.isEmpty()) return
 
     val companyWindowIds = remember(companies) { companies.map { companyWindowId(it) } }
@@ -160,7 +162,7 @@ fun CompanyLogosSection(
             text = title,
             style = MaterialTheme.typography.titleLarge,
             color = NuvioTheme.colors.TextPrimary,
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl)
+            modifier = Modifier.padding(horizontal = horizontalPadding)
         )
 
         LazyRow(
@@ -175,7 +177,7 @@ fun CompanyLogosSection(
                 }
                 .focusGroup(),
             state = listState,
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+            contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
         ) {
             itemsIndexed(

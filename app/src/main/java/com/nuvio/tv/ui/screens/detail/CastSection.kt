@@ -60,6 +60,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import coil3.compose.AsyncImage
@@ -198,8 +199,11 @@ fun CastSection(
         holdEnterRowScrollSuppress = false
     }
 
-    val itemWidth = 150.dp
-    val cardSize = 100.dp
+    // Phone: smaller cast cards (they filled the screen); TV unchanged.
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val itemWidth = if (isNarrowScreen) 104.dp else 150.dp
+    val cardSize = if (isNarrowScreen) 72.dp else 100.dp
+    val horizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
     val hasTitle = title.isNotBlank()
     val currentUpFocusRequester by rememberUpdatedState(upFocusRequester)
     val currentDownFocusRequester by rememberUpdatedState(downFocusRequester)
@@ -232,7 +236,7 @@ fun CastSection(
                 text = title,
                 style = MaterialTheme.typography.titleLarge,
                 color = NuvioTheme.colors.TextPrimary,
-                modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl)
+                modifier = Modifier.padding(horizontal = horizontalPadding)
             )
             Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
         }
@@ -258,7 +262,7 @@ fun CastSection(
                 }
                 .focusGroup(),
             state = listState,
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+            contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
             horizontalArrangement = Arrangement.Start
         ) {
             val standardGap = NuvioTheme.spacing.sm

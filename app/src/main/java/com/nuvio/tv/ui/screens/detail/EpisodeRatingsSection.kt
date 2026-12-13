@@ -29,6 +29,7 @@ import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.focusRestorer
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.Border
 import androidx.tv.material3.Card
@@ -60,6 +61,7 @@ fun EpisodeRatingsSection(
     firstItemFocusRequester: FocusRequester? = null,
     ratingsGridFocusRequester: FocusRequester? = null
 ) {
+    val horizontalPadding = if (LocalConfiguration.current.screenWidthDp < 600) 16.dp else NuvioTheme.spacing.xxxl
     val seasonNumbers = remember(episodes) {
         episodes
             .mapNotNull { it.season }
@@ -130,7 +132,7 @@ fun EpisodeRatingsSection(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
                 color = NuvioTheme.colors.TextPrimary,
-                modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl)
+                modifier = Modifier.padding(horizontal = horizontalPadding)
             )
         }
 
@@ -140,7 +142,7 @@ fun EpisodeRatingsSection(
                     text = stringResource(R.string.ratings_loading),
                     style = MaterialTheme.typography.bodyMedium,
                     color = NuvioTheme.colors.TextSecondary,
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.md)
+                    modifier = Modifier.padding(horizontal = horizontalPadding, vertical = NuvioTheme.spacing.md)
                 )
             }
             error != null -> {
@@ -148,7 +150,7 @@ fun EpisodeRatingsSection(
                     text = error,
                     style = MaterialTheme.typography.bodyMedium,
                     color = NuvioTheme.colors.TextSecondary,
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.md)
+                    modifier = Modifier.padding(horizontal = horizontalPadding, vertical = NuvioTheme.spacing.md)
                 )
             }
             seasonNumbers.isEmpty() -> {
@@ -156,7 +158,7 @@ fun EpisodeRatingsSection(
                     text = stringResource(R.string.ratings_unavailable),
                     style = MaterialTheme.typography.bodyMedium,
                     color = NuvioTheme.colors.TextSecondary,
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.md)
+                    modifier = Modifier.padding(horizontal = horizontalPadding, vertical = NuvioTheme.spacing.md)
                 )
             }
             else -> {
@@ -165,7 +167,7 @@ fun EpisodeRatingsSection(
                         .fillMaxWidth()
                         .focusRestorer { selectedSeasonRequester }
                         .focusGroup(),
-                    contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+                    contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     items(seasonNumbers, key = { it }) { season ->
@@ -225,7 +227,7 @@ fun EpisodeRatingsSection(
                     text = stringResource(R.string.ratings_season_summary, selectedSeason, episodesForSeason.size),
                     style = MaterialTheme.typography.labelSmall,
                     color = NuvioTheme.colors.TextTertiary,
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.xxs)
+                    modifier = Modifier.padding(horizontal = horizontalPadding, vertical = NuvioTheme.spacing.xxs)
                 )
 
                 LazyRow(
@@ -234,7 +236,7 @@ fun EpisodeRatingsSection(
                         .focusRequester(effectiveRatingsGridFocusRequester)
                         .focusRestorer(firstEpisodeRatingFocusRequester)
                         .focusGroup(),
-                    contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+                    contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     items(seasonRatings, key = { "${it.seasonNumber}:${it.episodeNumber}" }) { episodeRating ->

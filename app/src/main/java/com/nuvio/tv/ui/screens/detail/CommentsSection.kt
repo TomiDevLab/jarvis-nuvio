@@ -75,6 +75,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
@@ -133,6 +134,7 @@ fun CommentsSection(
     modifier: Modifier = Modifier,
     windowResetKey: String? = null
 ) {
+    val horizontalPadding = if (LocalConfiguration.current.screenWidthDp < 600) 16.dp else NuvioTheme.spacing.xxxl
     val cardShape = RoundedCornerShape(NuvioTheme.radii.xl)
     val isRtl = isRtlLayout()
     val firstItemFocusRequester = remember { FocusRequester() }
@@ -246,7 +248,7 @@ fun CommentsSection(
             .padding(top = 20.dp, bottom = NuvioTheme.spacing.sm)
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl),
+            modifier = Modifier.padding(horizontal = horizontalPadding),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
         ) {
@@ -270,13 +272,13 @@ fun CommentsSection(
             text = subtitleText,
             style = MaterialTheme.typography.bodyMedium,
             color = NuvioTheme.colors.TextSecondary,
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl)
+            modifier = Modifier.padding(horizontal = horizontalPadding)
         )
         if (canToggleEpisodeComments) {
             Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
             Row(
                 modifier = Modifier
-                    .padding(horizontal = NuvioTheme.spacing.xxxl)
+                    .padding(horizontal = horizontalPadding)
                     .focusRestorer(controlsFocusRequester),
                 horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
                 verticalAlignment = Alignment.CenterVertically
@@ -326,7 +328,7 @@ fun CommentsSection(
                         .then(
                             commentsTargetFocusRequester?.let { Modifier.focusRestorer(it) } ?: Modifier
                         ),
-                    contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+                    contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
                 ) {
                     items(3) { index ->
@@ -356,7 +358,7 @@ fun CommentsSection(
 
             !error.isNullOrBlank() -> {
                 Column(
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl),
+                    modifier = Modifier.padding(horizontal = horizontalPadding),
                     verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
                 ) {
                     Text(
@@ -394,7 +396,7 @@ fun CommentsSection(
                     text = stringResource(R.string.detail_comments_empty),
                     style = MaterialTheme.typography.bodyMedium,
                     color = NuvioTheme.colors.TextSecondary,
-                    modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxxl)
+                    modifier = Modifier.padding(horizontal = horizontalPadding)
                 )
             }
 
@@ -421,7 +423,7 @@ fun CommentsSection(
                         }
                         .focusGroup(),
                     state = listState,
-                    contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl, vertical = 6.dp),
+                    contentPadding = PaddingValues(horizontal = horizontalPadding, vertical = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
                 ) {
                     items(comments, key = { it.id }) { review ->
@@ -530,6 +532,7 @@ private fun CommentCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val cardWidth = (LocalConfiguration.current.screenWidthDp - 64).coerceIn(260, 360).dp
     val translatedComment = com.nuvio.tv.jarvis.translate.rememberTranslatedComment(review.comment)
     var showOriginalComment by remember(review.id) { mutableStateOf(false) }
     val bodyText = if (review.hasSpoilerContent) {
@@ -543,7 +546,7 @@ private fun CommentCard(
     Card(
         onClick = onClick,
         modifier = modifier
-            .width(360.dp)
+            .width(cardWidth)
             .height(230.dp),
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
@@ -1159,9 +1162,10 @@ private fun LoadingCommentCard(
     shape: RoundedCornerShape,
     modifier: Modifier = Modifier
 ) {
+    val cardWidth = (LocalConfiguration.current.screenWidthDp - 64).coerceIn(260, 360).dp
     Column(
         modifier = modifier
-            .width(360.dp)
+            .width(cardWidth)
             .height(230.dp)
             .background(
                 color = NuvioTheme.colors.BackgroundCard,

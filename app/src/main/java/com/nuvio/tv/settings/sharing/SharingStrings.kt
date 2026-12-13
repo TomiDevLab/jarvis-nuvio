@@ -279,6 +279,7 @@ internal object SharingStrings {
         "profile:trakt_settings/simkl_rewatch_mode" to R.string.sharing_f_profile_trakt_settings_simkl_rewatch_mode,
         "profile:trakt_settings/simkl_watched_threshold_percent" to R.string.sharing_f_profile_trakt_settings_simkl_watched_threshold_percent,
         "profile:trailer_settings/trailer_allow_4k" to R.string.sharing_f_profile_trailer_settings_trailer_allow_4k,
+        "profile:trailer_settings/trailer_autoplay_sound" to R.string.sharing_f_profile_trailer_settings_trailer_autoplay_sound,
         "profile:trailer_settings/trailer_delay_seconds" to R.string.sharing_f_profile_trailer_settings_trailer_delay_seconds,
         "profile:trailer_settings/trailer_enabled" to R.string.sharing_f_profile_trailer_settings_trailer_enabled,
         "profile:trailer_settings/trailer_pause_on_scroll" to R.string.sharing_f_profile_trailer_settings_trailer_pause_on_scroll,

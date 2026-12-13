@@ -16,9 +16,13 @@ import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -55,6 +59,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.tv.material3.Border
@@ -92,12 +97,16 @@ import androidx.compose.material.icons.filled.NotificationsActive
 import androidx.compose.material.icons.filled.NotificationsNone
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.GetApp
-import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Shuffle
 import androidx.compose.material.icons.filled.Stop
 import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
+import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.StarBorder
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.painter.Painter
@@ -131,6 +140,7 @@ fun HeroContentSection(
     onRateClick: () -> Unit = {},
     trailerAvailable: Boolean = false,
     onTrailerClick: () -> Unit = {},
+    onSourcesClick: (() -> Unit)? = null,
     showRandomEpisodeButton: Boolean = false,
     episodeShuffle: com.nuvio.tv.domain.model.EpisodeShuffleSettings = com.nuvio.tv.domain.model.EpisodeShuffleSettings(),
     shuffleActionPending: Boolean = false,
@@ -170,7 +180,6 @@ fun HeroContentSection(
         !meta.logo.isNullOrBlank() &&
             !logoLoadFailed &&
             !(isTrailerPlaying && hideLogoDuringTrailer)
-    val libraryAddPainter = rememberRawSvgPainter(rawIconRes = com.nuvio.tv.R.raw.library_add_plus)
     val trailerPainter = rememberRawSvgPainter(rawIconRes = com.nuvio.tv.R.raw.trailer_play_button)
     val strCreator = stringResource(R.string.hero_creator)
     val strDirector = stringResource(R.string.hero_director)
@@ -213,7 +222,12 @@ fun HeroContentSection(
     // During a trailer the hero fills the screen so the logo sits at the bottom
     // on screens taller than the hero (lower-density TV boxes).
     val screenHeight = LocalConfiguration.current.screenHeightDp.dp
-    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val heroConfiguration = LocalConfiguration.current
+    val isNarrowScreen = heroConfiguration.screenWidthDp < 600
+    val isTvScreen = (heroConfiguration.uiMode and android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+        android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
+    // Large non-TV window (tablet/PC/fold): two-column glass panel.
+    val isLargeWindow = !isTvScreen && heroConfiguration.screenWidthDp >= 840
     val heroHorizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
     val heroHeight by animateDpAsState(
         targetValue = when {
@@ -227,7 +241,16 @@ fun HeroContentSection(
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .height(heroHeight),
+            .then(
+                // Phone: a fixed hero height clipped the wrapped buttons /
+                // description / metadata (layout looked shifted, cut at the
+                // right). Let the hero grow; TV/large keep the fixed banner.
+                if (isNarrowScreen && !isTrailerPlaying) {
+                    Modifier.heightIn(min = heroHeight)
+                } else {
+                    Modifier.height(heroHeight)
+                }
+            ),
         verticalArrangement = Arrangement.Bottom
     ) {
         Column(
@@ -288,27 +311,120 @@ fun HeroContentSection(
                 enter = fadeIn(tween(NuvioMotion.tokens.durations.overlay)),
                 exit = fadeOut(tween(NuvioMotion.tokens.durations.overlay))
             ) {
-                Column {
-                    // FlowRow: on a phone the action buttons (Play, library,
-                    // Trailer, ...) wrap instead of running off the edge;
-                    // on TV they still sit on one line.
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth(if (isNarrowScreen || isLargeWindow) 1f else 0.72f)
+                        .clip(RoundedCornerShape(20.dp))
+                        .background(
+                            Brush.verticalGradient(
+                                listOf(
+                                    Color(0xCC1A3A66),
+                                    Color(0xCC0B2440),
+                                    Color(0xE6071628)
+                                )
+                            )
+                        )
+                        .border(
+                            BorderStroke(1.dp, Color(0xFF00E5FF).copy(alpha = 0.35f)),
+                            RoundedCornerShape(20.dp)
+                        )
+                        .padding(horizontal = 16.dp, vertical = 14.dp)
+                ) {
+                    val heroActions: @Composable () -> Unit = {
+                    // Netflix-style: full-width Play on a phone (never cut at
+                    // the right edge, always tappable), then the action row.
+                    // Play is never disabled: a tap opens the source search
+                    // (loading, then a clear "no streams" error) instead of
+                    // doing nothing when no addon matches yet / is loaded.
+                    PlayButton(
+                        text = nextToWatch?.displayText ?: stringResource(R.string.hero_play),
+                        enabled = true,
+                        onClick = onPlayClick,
+                        onLongPress = onPlayLongPress,
+                        focusRequester = playButtonFocusRequester,
+                        restoreFocusToken = restorePlayFocusToken,
+                        modifier = if (isNarrowScreen || isLargeWindow) {
+                            Modifier.fillMaxWidth().heightIn(min = 52.dp)
+                        } else {
+                            Modifier.widthIn(min = 240.dp).heightIn(min = 52.dp)
+                        },
+                        onFocusRestored = {
+                            onHeroActionFocused()
+                            onPlayFocusRestored()
+                        }
+                    )
+                    Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
+                    // FlowRow: action buttons wrap instead of running off
+                    // the edge; on TV they still sit on one line.
                     FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
                         verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
                         itemVerticalAlignment = Alignment.CenterVertically
                     ) {
-                        PlayButton(
-                            text = if (isPlayEnabled) nextToWatch?.displayText else stringResource(R.string.playback_unavailable),
-                            enabled = isPlayEnabled,
-                            onClick = onPlayClick,
-                            onLongPress = onPlayLongPress,
-                            focusRequester = playButtonFocusRequester,
-                            restoreFocusToken = restorePlayFocusToken,
-                            onFocusRestored = {
-                                onHeroActionFocused()
-                                onPlayFocusRestored()
-                            }
+                        // My List / Rate / Share / Sources / Trailer row.
+                        HeroLabelAction(
+                            icon = if (isInLibrary) Icons.Default.Check else Icons.Default.Add,
+                            label = stringResource(R.string.hero_my_list),
+                            contentDescription = if (isInLibrary) stringResource(R.string.hero_remove_from_library) else stringResource(R.string.hero_add_to_library),
+                            selected = isInLibrary,
+                            onClick = onToggleLibrary,
+                            onLongPress = onLibraryLongPress,
+                            onFocused = onHeroActionFocused
                         )
+                        if (ratingState.isAvailable) {
+                            HeroLabelAction(
+                                icon = if (ratingState.rating != null) Icons.Default.Star else Icons.Default.StarBorder,
+                                label = ratingState.rating?.let { formatRating(it) }
+                                    ?: stringResource(R.string.hero_rate),
+                                contentDescription = stringResource(R.string.hero_rate),
+                                selected = ratingState.rating != null,
+                                onClick = onRateClick,
+                                onFocused = onHeroActionFocused
+                            )
+                        }
+                        HeroLabelAction(
+                            icon = Icons.Default.Share,
+                            label = stringResource(R.string.hero_share),
+                            contentDescription = stringResource(R.string.hero_share),
+                            onClick = {
+                                val year = meta.releaseInfo
+                                    ?.let { Regex("\\d{4}").find(it)?.value }
+                                val shareText = listOfNotNull(meta.name, year)
+                                    .joinToString(" ")
+                                runCatching {
+                                    context.startActivity(
+                                        Intent.createChooser(
+                                            Intent(Intent.ACTION_SEND).apply {
+                                                type = "text/plain"
+                                                putExtra(Intent.EXTRA_TEXT, shareText)
+                                            },
+                                            null
+                                        )
+                                    )
+                                }
+                            },
+                            onFocused = onHeroActionFocused
+                        )
+                        // Manual source picker: always reachable by touch
+                        // (long-press Play only worked with a remote).
+                        onSourcesClick?.let { sourcesClick ->
+                            HeroLabelAction(
+                                icon = Icons.Default.List,
+                                label = stringResource(R.string.hero_sources),
+                                contentDescription = stringResource(R.string.hero_sources),
+                                onClick = sourcesClick,
+                                onFocused = onHeroActionFocused
+                            )
+                        }
+                        if (trailerAvailable) {
+                            HeroLabelAction(
+                                painter = trailerPainter,
+                                label = stringResource(R.string.hero_trailer),
+                                contentDescription = stringResource(R.string.hero_play_trailer),
+                                onClick = onTrailerClick,
+                                onFocused = onHeroActionFocused
+                            )
+                        }
 
                         onDownloadMovie?.let {
                             ActionIconButton(
@@ -319,18 +435,6 @@ fun HeroContentSection(
                             )
                         }
 
-                        ActionIconButton(
-                            icon = if (isInLibrary) Icons.Default.Bookmark else null,
-                            painter = if (!isInLibrary) {
-                                libraryAddPainter
-                            } else {
-                                null
-                            },
-                            contentDescription = if (isInLibrary) stringResource(R.string.hero_remove_from_library) else stringResource(R.string.hero_add_to_library),
-                            onClick = onToggleLibrary,
-                            onLongPress = onLibraryLongPress,
-                            onFocused = onHeroActionFocused
-                        )
 
                         // Live TV fork: the bell puts it on your Calendar (new episodes on Home).
                         com.nuvio.tv.livetv.calendar.rememberCalendarBell(meta)?.let { bell ->
@@ -368,23 +472,7 @@ fun HeroContentSection(
                             )
                         }
 
-                        if (ratingState.isAvailable) {
-                            RatingActionButton(
-                                rating = ratingState.rating,
-                                onClick = onRateClick,
-                                onFocused = onHeroActionFocused
-                            )
-                        }
 
-                        if (trailerAvailable) {
-                            HeroPillButton(
-                                label = stringResource(R.string.hero_trailer),
-                                contentDescription = stringResource(R.string.hero_play_trailer),
-                                painter = trailerPainter,
-                                onClick = onTrailerClick,
-                                onFocused = onHeroActionFocused
-                            )
-                        }
 
                         // ČSFD: no free public API, so this opens the title's ČSFD
                         // search (exact title + year) in the browser/app. No scraping.
@@ -425,6 +513,8 @@ fun HeroContentSection(
                     // Live TV fork: when the next episode airs (and Record, when it's in your guide).
                     com.nuvio.tv.livetv.calendar.CalendarNextLine(meta = meta, onFocused = onHeroActionFocused)
 
+                    }
+                    val heroInfo: @Composable () -> Unit = {
                     // Director/Writer line above description
                     if (!creditLine.isNullOrBlank()) {
                         Text(
@@ -435,7 +525,7 @@ fun HeroContentSection(
                             color = NuvioTheme.extendedColors.textSecondary,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.fillMaxWidth(if (isNarrowScreen) 1f else 0.6f)
+                            modifier = Modifier.fillMaxWidth()
                         )
                         Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
                     }
@@ -448,12 +538,13 @@ fun HeroContentSection(
                     meta.description?.let { description ->
                         SynopsisDescription(
                             description = description,
+                            maxLines = if (isNarrowScreen) 5 else 8,
                             onShowFullDescription = onShowFullDescription,
                             upFocusRequester = playButtonFocusRequester,
                             onFocused = onHeroActionFocused,
                             onTruncationChanged = onTruncationChanged,
                             modifier = Modifier
-                                .fillMaxWidth(0.6f)
+                                .fillMaxWidth()
                                 .padding(bottom = NuvioTheme.spacing.md)
                         )
                     }
@@ -464,6 +555,16 @@ fun HeroContentSection(
                         showFullReleaseDate = showFullReleaseDate,
                         tmdbRating = tmdbRating
                     )
+                    }
+                    if (isLargeWindow) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                            Column(modifier = Modifier.weight(1f)) { heroActions() }
+                            Column(modifier = Modifier.weight(1f)) { heroInfo() }
+                        }
+                    } else {
+                        heroActions()
+                        heroInfo()
+                    }
                 }
             }
         }
@@ -588,10 +689,97 @@ internal fun PlayButton(
             ) {
                 Text(
                     text = text ?: "",
-                    style = MaterialTheme.typography.labelLarge
+                    style = MaterialTheme.typography.labelLarge,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
                 )
             }
         }
+    }
+}
+
+
+/**
+ * Netflix-style labelled action (My List / Rate / Share / Sources / Trailer):
+ * icon in a glass circle with the label under it. Tappable on touch
+ * (long-press included), focusable with a cyan ring on TV.
+ */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun HeroLabelAction(
+    label: String,
+    contentDescription: String,
+    icon: androidx.compose.ui.graphics.vector.ImageVector? = null,
+    painter: Painter? = null,
+    selected: Boolean = false,
+    onClick: () -> Unit,
+    onLongPress: (() -> Unit)? = null,
+    onFocused: () -> Unit = {}
+) {
+    var isFocused by remember { mutableStateOf(false) }
+    val contentColor = when {
+        isFocused -> Color.Black
+        selected -> Color(0xFF00E5FF)
+        else -> Color.White
+    }
+    Column(
+        modifier = Modifier
+            .widthIn(min = 56.dp)
+            .clip(RoundedCornerShape(14.dp))
+            .onFocusChanged { state ->
+                isFocused = state.isFocused
+                if (state.isFocused) onFocused()
+            }
+            .combinedClickable(
+                role = Role.Button,
+                onClick = onClick,
+                onLongClick = onLongPress
+            )
+            .semantics { this.contentDescription = contentDescription }
+            .padding(horizontal = 4.dp, vertical = 4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Box(
+            modifier = Modifier
+                .size(48.dp)
+                .clip(CircleShape)
+                .background(
+                    if (isFocused) Color(0xFF00E5FF)
+                    else Color(0xCC0B2440)
+                )
+                .border(
+                    BorderStroke(
+                        1.dp,
+                        Color(0xFF00E5FF).copy(alpha = if (isFocused || selected) 0.9f else 0.35f)
+                    ),
+                    CircleShape
+                ),
+            contentAlignment = Alignment.Center
+        ) {
+            when {
+                painter != null -> Icon(
+                    painter = painter,
+                    contentDescription = null,
+                    tint = contentColor,
+                    modifier = Modifier.size(22.dp)
+                )
+                icon != null -> Icon(
+                    imageVector = icon,
+                    contentDescription = null,
+                    tint = contentColor,
+                    modifier = Modifier.size(22.dp)
+                )
+            }
+        }
+        Spacer(modifier = Modifier.height(4.dp))
+        Text(
+            text = label,
+            color = if (isFocused) Color(0xFF00E5FF) else Color.White,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.SemiBold,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
     }
 }
 
@@ -797,7 +985,7 @@ private fun ActionIconButton(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class)
+@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 private fun MetaInfoRow(
     meta: Meta,
@@ -823,7 +1011,6 @@ private fun MetaInfoRow(
         }
     }
     val imdbRating = if (hideImdbRating) null else meta.imdbRating
-    val reserveImdbRatingHeight = meta.imdbRating != null
     val shouldShowImdbRating = imdbRating != null
     val shouldShowTmdbRating = tmdbRating != null
     val tmdbModel = remember(context) {
@@ -868,19 +1055,20 @@ private fun MetaInfoRow(
     }
 
     Column(verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)) {
-        // Primary row: Genres, Release, Ratings
-        Row(
-            modifier = if (reserveImdbRatingHeight) Modifier.height(30.dp) else Modifier,
+        // Primary row: Genres, Release, Ratings. FlowRow so metadata wraps
+        // on a phone instead of clipping at the right edge.
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
-            verticalAlignment = Alignment.CenterVertically
+            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xs),
+            itemVerticalAlignment = Alignment.CenterVertically
         ) {
             if (meta.genres.isNotEmpty()) {
                 Text(
                     text = genresText,
-                    modifier = Modifier.weight(1f, fill = false),
                     style = MaterialTheme.typography.labelLarge,
                     color = NuvioTheme.extendedColors.textSecondary,
-                    maxLines = 1,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
                 if (yearText != null || shouldShowImdbRating || shouldShowTmdbRating) {
@@ -941,9 +1129,11 @@ private fun MetaInfoRow(
 
         // Secondary row: Runtime, Age Rating, Status, Country, Language
         if (ageRatingBadge != null || statusBadge != null || secondaryItems.isNotEmpty()) {
-            Row(
+            FlowRow(
+                modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
-                verticalAlignment = Alignment.CenterVertically
+                verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xs),
+                itemVerticalAlignment = Alignment.CenterVertically
             ) {
                 if (ageRatingBadge != null && statusBadge != null) {
                     CombinedMetaBadge(

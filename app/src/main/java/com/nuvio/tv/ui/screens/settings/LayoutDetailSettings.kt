@@ -100,6 +100,12 @@ internal fun LayoutDetailPageSection(
                     onEvent(LayoutSettingsEvent.SetDetailPageTrailerAutoplayDelaySeconds(seconds))
                 }
             )
+            SettingsToggleRow(
+                title = stringResource(R.string.layout_trailer_autoplay_sound),
+                subtitle = stringResource(R.string.layout_trailer_autoplay_sound_sub),
+                checked = uiState.trailerAutoplaySound,
+                onToggle = { onEvent(LayoutSettingsEvent.SetTrailerAutoplaySound(!uiState.trailerAutoplaySound)) }
+            )
         }
         if (AppFeaturePolicy.youTubeTrailerPlaybackEnabled) {
             SettingsToggleRow(

@@ -248,8 +248,13 @@
     <string name="cast_role_director">Režisér</string>
     <string name="cast_role_writer">Scenárista</string>
     <string name="detail_tab_ratings">Hodnotenia</string>
-    <string name="detail_tab_more_like_this">Podobné tituly</string>
-    <string name="detail_tab_trailer">Trailer</string>
+    <string name="detail_tab_more_like_this">Podobné</string>
+    <string name="detail_tab_trailer">Trailery</string>
+    <string name="detail_tab_episodes">Diely</string>
+    <string name="hero_my_list">Môj zoznam</string>
+    <string name="hero_rate">Hodnotiť</string>
+    <string name="hero_share">Zdieľať</string>
+    <string name="hero_sources">Zdroje</string>
     <string name="detail_more_like_this_powered_by_tmdb">Zabezpečuje TMDB</string>
     <string name="detail_more_like_this_powered_by_trakt">Zabezpečuje Trakt</string>
     <string name="detail_comments_title">Komentáre</string>
@@ -3555,6 +3560,10 @@
     <string name="settings_usenet_subtitle">Poskytovatelia, indexeri, prehrávanie a diagnostika</string>
     <string name="layout_season_posters">Plagáty sérií</string>
     <string name="layout_season_posters_sub">Zobrazovať série ako plagáty namiesto textových kariet, ak sú k dispozícii.</string>
+    <string name="layout_trailer_autoplay_sound">Zvuk automatického traileru</string>
+    <string name="layout_trailer_autoplay_sound_sub">Automatický trailer v detaile prehrávať so zvukom. Vypnuté = stlmený; tlačidlo zvuku na banneri a klepnutie na Trailer zvuk zapnú.</string>
+    <string name="hero_trailer_mute">Stlmiť trailer</string>
+    <string name="hero_trailer_unmute">Zapnúť zvuk traileru</string>
     <string name="layout_trailer_subtitles">Titulky upútaviek</string>
     <string name="layout_trailer_subtitles_sub">Zobrazovať titulky pri upútavkách vo vašom preferovanom jazyku titulkov, ak sú k dispozícii.</string>
     <string name="layout_trailer_continue_in_details">Pokračovať v upútavke v detailoch</string>

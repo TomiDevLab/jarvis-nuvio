@@ -179,7 +179,8 @@ class AvatarRepository @Inject constructor(
     }
 
     fun getAvatarImageUrl(avatarId: String, catalog: List<AvatarCatalogItem>): String? {
-        return catalog.find { it.id == avatarId }?.imageUrl
+        return com.nuvio.tv.jarvis.extras.KidsAvatars.imageUrlFor(avatarId)
+            ?: catalog.find { it.id == avatarId }?.imageUrl
             ?: latestCachedMemberAvatar(avatarId)?.toFileUriString()
             ?: memberMetadata.firstOrNull { it.id == avatarId }?.let { toMemberCatalogFallbackItem(it).imageUrl }
     }

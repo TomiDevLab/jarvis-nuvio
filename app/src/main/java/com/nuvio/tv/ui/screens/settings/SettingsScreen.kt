@@ -191,6 +191,7 @@ private fun settingsSectionSpec(category: SettingsCategory): SettingsSectionSpec
     SettingsCategory.SPORTS -> SettingsSectionSpec(category, "Sports", Icons.Default.EmojiEvents, destination = SettingsSectionDestination.Inline)
     SettingsCategory.SIDE_MENU -> SettingsSectionSpec(category, "Menu & Features", Icons.Default.Menu, destination = SettingsSectionDestination.Inline)
     SettingsCategory.CALENDAR -> SettingsSectionSpec(category, "Calendar", Icons.Default.DateRange, destination = SettingsSectionDestination.Inline)
+    SettingsCategory.JARVIS_EXTRAS -> SettingsSectionSpec(category, stringResource(R.string.jarvis_extras_title), Icons.Default.Tune, destination = SettingsSectionDestination.Inline)
     SettingsCategory.REMOTE_BUTTONS -> SettingsSectionSpec(category, stringResource(R.string.remote_buttons_title), Icons.Default.SettingsRemote, destination = SettingsSectionDestination.Inline)
     SettingsCategory.EXPERIENCE -> SettingsSectionSpec(category, stringResource(R.string.settings_experience), Icons.Default.Tune, destination = SettingsSectionDestination.Inline)
 }
@@ -471,6 +472,22 @@ fun SettingsScreen(
             selectedCategory = SettingsCategory.SHARING
             pendingContentFocusCategory = SettingsCategory.SHARING
             pendingContentFocusRequestId += 1L
+        }
+    }
+
+    // Voice command "open Jarvis extras": land on that section.
+    val openExtras by com.nuvio.tv.jarvis.extras.ExtrasPrefs.openExtrasSection
+        .collectAsStateWithLifecycle()
+    LaunchedEffect(openExtras) {
+        if (openExtras && visibleSections.any { it.category == SettingsCategory.JARVIS_EXTRAS }) {
+            searchJump = null
+            returnToSearch = false
+            allowDetailAutofocus = true
+            mobileDetailOpen = true
+            selectedCategory = SettingsCategory.JARVIS_EXTRAS
+            pendingContentFocusCategory = SettingsCategory.JARVIS_EXTRAS
+            pendingContentFocusRequestId += 1L
+            com.nuvio.tv.jarvis.extras.ExtrasPrefs.openExtrasSection.value = false
         }
     }
 
@@ -1294,6 +1311,13 @@ private fun SettingsDetailPane(
         SettingsCategory.REMOTE_BUTTONS -> com.nuvio.tv.remote.ui.RemoteButtonsSettingsContent(
             initialFocusRequester = if (allowDetailAutofocus) {
                 contentFocusRequesters[SettingsCategory.REMOTE_BUTTONS]
+            } else {
+                null
+            }
+        )
+        SettingsCategory.JARVIS_EXTRAS -> JarvisExtrasSettingsContent(
+            initialFocusRequester = if (allowDetailAutofocus) {
+                contentFocusRequesters[SettingsCategory.JARVIS_EXTRAS]
             } else {
                 null
             }

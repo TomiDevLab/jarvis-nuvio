@@ -353,6 +353,9 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
     @Inject
     lateinit var calendarRepository: com.nuvio.tv.livetv.calendar.CalendarRepository
 
+    @Inject
+    lateinit var watchProgressRepository: com.nuvio.tv.domain.repository.WatchProgressRepository
+
     // Live TV fork: set up with the app, so the Live TV player's settings and callbacks are in
     // place whatever screen starts a channel (Home, Sports, the Calendar…).
     @Inject
@@ -449,15 +452,17 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
     override fun attachBaseContext(newBase: Context) {
         val tag = LocaleCache.localeTag.takeIf { it != LocaleCache.UNSET }
 
-        if (!tag.isNullOrEmpty()) {
-            val locale = Locale.forLanguageTag(tag)
-            Locale.setDefault(locale)
+        val largeText = com.nuvio.tv.jarvis.features.JarvisPrefs.get(
+            newBase, com.nuvio.tv.jarvis.features.JarvisPrefs.LARGE_TEXT
+        )
+        if (!tag.isNullOrEmpty() || largeText) {
             val config = Configuration(newBase.resources.configuration)
-            config.setLocale(locale)
-            if (com.nuvio.tv.jarvis.features.JarvisPrefs.get(
-                    newBase, com.nuvio.tv.jarvis.features.JarvisPrefs.LARGE_TEXT
-                )
-            ) config.fontScale = (config.fontScale * 1.3f).coerceAtMost(2f)
+            if (!tag.isNullOrEmpty()) {
+                val locale = Locale.forLanguageTag(tag)
+                Locale.setDefault(locale)
+                config.setLocale(locale)
+            }
+            if (largeText) config.fontScale = (config.fontScale * 1.3f).coerceAtMost(2f)
             super.attachBaseContext(newBase.createConfigurationContext(config))
         } else {
             // Cache not ready yet (very early cold start) — use system locale
@@ -773,8 +778,54 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
             val discoverLocation = mainUiPrefs.discoverLocation
             val hideCalendar = mainUiPrefs.hideCalendar
 
+            // Jarvis extras: day/night theme by time (re-checked every minute
+            // and whenever an extras setting changes).
+            val extrasVersion by com.nuvio.tv.jarvis.extras.ExtrasPrefs.version
+                .collectAsState()
+            var extrasMinute by remember { mutableIntStateOf(0) }
+            LaunchedEffect(extrasVersion) {
+                while (true) {
+                    extrasMinute = java.time.LocalTime.now().hour * 60 +
+                        java.time.LocalTime.now().minute
+                    delay(60_000L)
+                }
+            }
+            val effectiveTheme = remember(extrasVersion, extrasMinute, mainUiPrefs.theme) {
+                if (com.nuvio.tv.jarvis.extras.ExtrasPrefs.getBoolean(
+                        this@MainActivity,
+                        com.nuvio.tv.jarvis.extras.ExtrasPrefs.DAY_NIGHT_AUTO
+                    )
+                ) {
+                    com.nuvio.tv.jarvis.extras.DayNight.themeFor(
+                        hour = java.time.LocalTime.now().hour,
+                        dayStart = com.nuvio.tv.jarvis.extras.ExtrasPrefs.getInt(
+                            this@MainActivity,
+                            com.nuvio.tv.jarvis.extras.ExtrasPrefs.DAY_START_HOUR, 7
+                        ),
+                        nightStart = com.nuvio.tv.jarvis.extras.ExtrasPrefs.getInt(
+                            this@MainActivity,
+                            com.nuvio.tv.jarvis.extras.ExtrasPrefs.NIGHT_START_HOUR, 19
+                        ),
+                        dayTheme = com.nuvio.tv.jarvis.extras.DayNight.themeByName(
+                            com.nuvio.tv.jarvis.extras.ExtrasPrefs.getString(
+                                this@MainActivity,
+                                com.nuvio.tv.jarvis.extras.ExtrasPrefs.DAY_THEME,
+                                AppTheme.WHITE.name
+                            ), AppTheme.WHITE
+                        ),
+                        nightTheme = com.nuvio.tv.jarvis.extras.DayNight.themeByName(
+                            com.nuvio.tv.jarvis.extras.ExtrasPrefs.getString(
+                                this@MainActivity,
+                                com.nuvio.tv.jarvis.extras.ExtrasPrefs.NIGHT_THEME,
+                                AppTheme.OCEAN.name
+                            ), AppTheme.OCEAN
+                        )
+                    )
+                } else mainUiPrefs.theme
+            }
+
             NuvioTheme(
-                appTheme = mainUiPrefs.theme,
+                appTheme = effectiveTheme,
                 customThemeColors = mainUiPrefs.customThemeColors,
                 appFont = mainUiPrefs.font,
                 amoledMode = mainUiPrefs.amoledMode,
@@ -1412,7 +1463,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                     val strNavDownloads = stringResource(R.string.iptv_od_downloads)
                     // Live TV fork: Home first and Settings at the bottom; the pages between in the
                     // order set in Settings → Menu & Features, with a thin line above Live TV's own pages.
-                    val drawerItems = remember(
+                    val allDrawerItems = remember(
                         strNavHome,
                         strNavDiscover,
                         strNavSearch,
@@ -1479,6 +1530,43 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 )
                             )
                         }
+                    }
+                    // Jarvis extras: simple TV menu keeps only the essentials.
+                    val drawerItems = remember(allDrawerItems, extrasVersion) {
+                        if (com.nuvio.tv.jarvis.extras.ExtrasPrefs.getBoolean(
+                                this@MainActivity,
+                                com.nuvio.tv.jarvis.extras.ExtrasPrefs.SIMPLE_MENU
+                            )
+                        ) {
+                            allDrawerItems.filter {
+                                com.nuvio.tv.jarvis.extras.SimpleMenu.keep(it.route)
+                            }.ifEmpty { allDrawerItems }
+                        } else allDrawerItems
+                    }
+                    // Jarvis extras: premiere notifications + widget snapshot.
+                    val calendarEntriesNow = calendarRepository.state
+                        .collectAsState().value.entries
+                    LaunchedEffect(calendarEntriesNow, extrasVersion) {
+                        com.nuvio.tv.jarvis.extras.PremiereNotifications.schedule(
+                            this@MainActivity, calendarEntriesNow
+                        )
+                    }
+                    val continueWatchingNow by watchProgressRepository.continueWatching
+                        .collectAsState(initial = emptyList())
+                    LaunchedEffect(continueWatchingNow) {
+                        val first = continueWatchingNow.firstOrNull()
+                        com.nuvio.tv.jarvis.extras.ContinueWidgetSnapshot.save(
+                            this@MainActivity,
+                            first?.name,
+                            first?.let {
+                                listOfNotNull(
+                                    if (it.season != null && it.episode != null) {
+                                        "S${it.season} · E${it.episode}"
+                                    } else null,
+                                    it.episodeTitle
+                                ).joinToString(" · ").ifBlank { null }
+                            }
+                        )
                     }
                     // Live TV fork: Recordings belongs to Live TV in the menu.
                     val menuRoute = if (currentRoute == Screen.Recordings.route && (recordingsFromGuide || !recordingsInSidebar)) Screen.LiveTv.route else currentRoute

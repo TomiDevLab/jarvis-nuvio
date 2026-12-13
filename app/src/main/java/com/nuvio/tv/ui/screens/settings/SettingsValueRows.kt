@@ -165,6 +165,7 @@ private fun SliderSettingsItemLayout(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val contentAlpha = if (enabled) 1f else 0.4f
+    val compact = isCompactSettingsWidth()
     val isRtl = isRtlLayout()
     val shape = settingsTallRowShape()
 
@@ -219,18 +220,20 @@ private fun SliderSettingsItemLayout(
                     Text(
                         text = title,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = NuvioTheme.colors.TextPrimary.copy(alpha = contentAlpha),
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                        maxLines = if (compact) Int.MAX_VALUE else 1,
+                        overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                        softWrap = true
                     )
                     if (subtitle != null) {
                         Spacer(modifier = Modifier.height(NuvioTheme.spacing.xxs))
                         Text(
                             text = subtitle,
                             style = MaterialTheme.typography.bodySmall,
-                            color = NuvioTheme.colors.TextSecondary.copy(alpha = contentAlpha),
-                            maxLines = 3,
-                            overflow = TextOverflow.Ellipsis
+                            color = JarvisTextSecondary.copy(alpha = contentAlpha),
+                            maxLines = if (compact) Int.MAX_VALUE else 3,
+                            overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+                            softWrap = true
                         )
                     }
                 }
@@ -240,7 +243,8 @@ private fun SliderSettingsItemLayout(
                 Text(
                     text = valueText.keepLtr(),
                     style = MaterialTheme.typography.bodyLarge,
-                    color = NuvioTheme.colors.Primary.copy(alpha = contentAlpha)
+                    color = JarvisGold.copy(alpha = contentAlpha),
+                    softWrap = true
                 )
             }
 
@@ -271,14 +275,14 @@ private fun SliderSettingsItemLayout(
                         .weight(1f)
                         .height(NuvioTheme.spacing.sm)
                         .clip(RoundedCornerShape(NuvioTheme.radii.xs))
-                        .background(NuvioTheme.colors.BackgroundElevated)
+                        .background(Color.White.copy(alpha = 0.16f))
                 ) {
                     Box(
                         modifier = Modifier
                             .fillMaxWidth(progressFraction.coerceIn(0f, 1f))
                             .height(NuvioTheme.spacing.sm)
                             .clip(RoundedCornerShape(NuvioTheme.radii.xs))
-                            .background(NuvioTheme.colors.Primary.copy(alpha = contentAlpha))
+                            .background(JarvisCyan.copy(alpha = contentAlpha))
                     )
                 }
 
@@ -318,8 +322,8 @@ private fun SliderStepButton(
             }
         },
         colors = CardDefaults.colors(
-            containerColor = NuvioTheme.colors.Background,
-            focusedContainerColor = if (flat) settingsFocusFillColor() else NuvioTheme.colors.Background
+            containerColor = JarvisGlassFillStrong,
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.36f)
         ),
         border = if (flat) {
             CardDefaults.border(border = Border.None, focusedBorder = Border.None)
@@ -336,12 +340,12 @@ private fun SliderStepButton(
     ) {
         Box(
             contentAlignment = Alignment.Center,
-            modifier = Modifier.size(38.dp)
+            modifier = Modifier.size(48.dp)
         ) {
             Icon(
                 imageVector = icon,
                 contentDescription = contentDescription,
-                tint = (if (isFocused) NuvioTheme.colors.OnPrimary else NuvioTheme.colors.TextPrimary)
+                tint = (if (isFocused) JarvisGold else JarvisTextPrimary)
                     .copy(alpha = contentAlpha),
                 modifier = Modifier.size(20.dp)
             )
@@ -387,9 +391,10 @@ internal fun ColorSettingsItem(
             Text(
                 text = title,
                 style = MaterialTheme.typography.bodyLarge,
-                color = NuvioTheme.colors.TextPrimary.copy(alpha = contentAlpha),
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
+                color = JarvisTextPrimary.copy(alpha = contentAlpha),
+                maxLines = if (isCompactSettingsWidth()) Int.MAX_VALUE else 1,
+                overflow = if (isCompactSettingsWidth()) TextOverflow.Visible else TextOverflow.Ellipsis,
+                softWrap = true,
                 modifier = Modifier.weight(1f)
             )
 

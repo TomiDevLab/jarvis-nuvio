@@ -763,59 +763,71 @@ private fun CardDepthFineTuneDialog(
         width = 680.dp,
         usePlatformDefaultWidth = false
     ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
-        ) {
-            CardDepthPreview(
-                style = style,
-                modifier = Modifier
-                    .width(260.dp)
-                    .aspectRatio(2f / 3f)
+        val sliders: @Composable () -> Unit = {
+            SliderSettingsItem(
+                title = stringResource(R.string.settings_card_depth_edge_value),
+                value = style.edgeStrength.coerceAtMost(70),
+                valueText = "${style.edgeStrength}%",
+                minValue = 0,
+                maxValue = 70,
+                step = 1,
+                onValueChange = onEdgeStrengthChange,
+                modifier = Modifier.focusRequester(initialFocusRequester)
             )
+            SliderSettingsItem(
+                title = stringResource(R.string.settings_card_depth_sheen_value),
+                value = style.sheenStrength.coerceAtMost(25),
+                valueText = "${style.sheenStrength}%",
+                minValue = 0,
+                maxValue = 25,
+                step = 1,
+                onValueChange = onSheenStrengthChange
+            )
+            SliderSettingsItem(
+                title = stringResource(R.string.settings_card_depth_coverage_value),
+                value = style.edgeCoverage,
+                valueText = "${style.edgeCoverage}%",
+                minValue = 0,
+                maxValue = 100,
+                step = 1,
+                onValueChange = onEdgeCoverageChange
+            )
+            CardDepthResetButton(
+                onClick = onReset,
+                modifier = Modifier.fillMaxWidth()
+            )
+        }
+        if (isCompactSettingsWidth()) {
             Column(
-                modifier = Modifier
-                    .weight(1f),
-                verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
+                horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                SliderSettingsItem(
-                    title = stringResource(R.string.settings_card_depth_edge_value),
-                    value = style.edgeStrength.coerceAtMost(70),
-                    valueText = "${style.edgeStrength}%",
-                    minValue = 0,
-                    maxValue = 70,
-                    step = 1,
-                    onValueChange = onEdgeStrengthChange,
-                    modifier = Modifier.focusRequester(initialFocusRequester)
+                CardDepthPreview(
+                    style = style,
+                    modifier = Modifier.width(150.dp).aspectRatio(2f / 3f)
                 )
-                SliderSettingsItem(
-                    title = stringResource(R.string.settings_card_depth_sheen_value),
-                    value = style.sheenStrength.coerceAtMost(25),
-                    valueText = "${style.sheenStrength}%",
-                    minValue = 0,
-                    maxValue = 25,
-                    step = 1,
-                    onValueChange = onSheenStrengthChange
+                sliders()
+            }
+        } else {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
+            ) {
+                CardDepthPreview(
+                    style = style,
+                    modifier = Modifier.width(260.dp).aspectRatio(2f / 3f)
                 )
-                SliderSettingsItem(
-                    title = stringResource(R.string.settings_card_depth_coverage_value),
-                    value = style.edgeCoverage,
-                    valueText = "${style.edgeCoverage}%",
-                    minValue = 0,
-                    maxValue = 100,
-                    step = 1,
-                    onValueChange = onEdgeCoverageChange
-                )
-                CardDepthResetButton(
-                    onClick = onReset,
-                    modifier = Modifier.fillMaxWidth()
-                )
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
+                ) {
+                    sliders()
+                }
             }
         }
     }
 }
-
 @Composable
 private fun CardDepthResetButton(
     onClick: () -> Unit,

@@ -2,6 +2,7 @@
 
 package com.nuvio.tv.ui.screens.settings
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -71,7 +73,8 @@ internal fun SettingsCollapsibleSection(
         )
 
         if (expanded) {
-            SettingsGroupCard(modifier = Modifier.padding(start = NuvioTheme.spacing.lg)) {
+            val compact = isCompactSettingsWidth()
+            SettingsGroupCard(modifier = Modifier.padding(start = if (compact) 8.dp else NuvioTheme.spacing.lg)) {
                 content()
             }
         }
@@ -99,13 +102,15 @@ internal fun SettingsSectionLabel(
             text = text.uppercase(),
             style = MaterialTheme.typography.labelMedium,
             letterSpacing = 1.2.sp,
-            color = NuvioTheme.colors.TextTertiary
+            color = JarvisCyanSoft,
+            softWrap = true
         )
         if (!description.isNullOrBlank()) {
             Text(
                 text = description,
                 style = MaterialTheme.typography.bodySmall,
-                color = NuvioTheme.colors.TextTertiary
+                color = JarvisTextSecondary,
+                softWrap = true
             )
         }
     }
@@ -121,7 +126,7 @@ internal fun SettingsNote(
         text = text,
         style = MaterialTheme.typography.bodySmall,
         color = when (tone) {
-            SettingsNoteTone.Info -> NuvioTheme.colors.TextSecondary
+            SettingsNoteTone.Info -> JarvisTextSecondary
             SettingsNoteTone.Warning -> NuvioTheme.colors.Warning
             SettingsNoteTone.Danger -> NuvioTheme.colors.Error
         },
@@ -143,7 +148,7 @@ internal fun SettingsRailDivider() {
             .fillMaxWidth()
             .padding(start = SettingsRowContentInset, end = SettingsRowContentInset, bottom = 10.dp)
             .height(NuvioTheme.spacing.hairline)
-            .background(NuvioTheme.colors.Border)
+            .background(JarvisGlassBorder.copy(alpha = 0.25f))
     )
 }
 
@@ -165,40 +170,39 @@ internal fun SettingsResetButton(
     modifier: Modifier = Modifier,
     onFocused: () -> Unit = {}
 ) {
-    val flat = isFlatSettingsStyle()
-    val shape = if (flat) settingsRowShape() else RoundedCornerShape(SettingsPillRadius)
+    val shape = settingsRowShape()
     Button(
         onClick = onClick,
-        modifier = modifier.onFocusChanged { if (it.isFocused) onFocused() },
+        modifier = modifier
+            .heightIn(min = 48.dp)
+            .onFocusChanged { if (it.isFocused) onFocused() },
         shape = ButtonDefaults.shape(shape = shape),
         colors = ButtonDefaults.colors(
-            containerColor = NuvioTheme.colors.Background,
-            focusedContainerColor = if (flat) settingsFocusFillColor() else NuvioTheme.colors.Background
+            containerColor = JarvisGlassFillStrong,
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.34f),
+            contentColor = JarvisTextPrimary
         ),
-        border = if (flat) {
-            ButtonDefaults.border(border = Border.None, focusedBorder = Border.None)
-        } else {
-            ButtonDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = shape
-                )
+        border = ButtonDefaults.border(
+            focusedBorder = Border(
+                border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan),
+                shape = shape
             )
-        },
+        ),
         scale = ButtonDefaults.scale(focusedScale = 1f, pressedScale = 1f)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
                 imageVector = Icons.Default.RestartAlt,
                 contentDescription = null,
-                tint = NuvioTheme.colors.TextSecondary,
-                modifier = Modifier.size(18.dp)
+                tint = JarvisGold,
+                modifier = Modifier.size(20.dp)
             )
             Spacer(modifier = Modifier.width(NuvioTheme.spacing.sm))
             Text(
                 text = text,
                 style = MaterialTheme.typography.labelLarge,
-                color = NuvioTheme.colors.TextPrimary
+                color = JarvisTextPrimary,
+                softWrap = true
             )
         }
     }

@@ -19,6 +19,13 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import com.nuvio.tv.ui.screens.settings.JarvisCyan
+import com.nuvio.tv.ui.screens.settings.JarvisGlassFill
+import com.nuvio.tv.ui.screens.settings.JarvisGold
+import com.nuvio.tv.ui.screens.settings.JarvisTextPrimary
+import com.nuvio.tv.ui.screens.settings.JarvisTextSecondary
+import com.nuvio.tv.ui.screens.settings.isCompactSettingsWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -251,9 +258,10 @@ private fun SyncOverviewCard(overview: SyncOverview) {
                 Text(
                     text = stringResource(R.string.account_total_label),
                     style = MaterialTheme.typography.bodySmall,
-                    color = NuvioTheme.colors.Secondary,
+                    color = JarvisGold,
                     fontWeight = FontWeight.Bold,
-                    modifier = Modifier.width(100.dp)
+                    softWrap = true,
+                    modifier = Modifier.width(if (isCompactSettingsWidth()) 62.dp else 100.dp)
                 )
                 Row(
                     modifier = Modifier.weight(1f),
@@ -342,9 +350,8 @@ private fun ProfileSyncRow(profile: ProfileSyncStats) {
             ),
             color = NuvioTheme.colors.TextPrimary,
             fontWeight = FontWeight.Medium,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-            modifier = Modifier.width(70.dp)
+            softWrap = true,
+            modifier = Modifier.width(if (isCompactSettingsWidth()) 58.dp else 70.dp)
         )
 
         Row(
@@ -362,7 +369,10 @@ private fun ProfileSyncRow(profile: ProfileSyncStats) {
 
 @Composable
 private fun ProfileStatValue(count: Int, label: String) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        modifier = Modifier.padding(horizontal = 2.dp)
+    ) {
         Text(
             text = count.toString(),
             fontSize = 12.sp,
@@ -371,8 +381,10 @@ private fun ProfileStatValue(count: Int, label: String) {
         )
         Text(
             text = label,
-            fontSize = 8.sp,
-            color = NuvioTheme.colors.TextTertiary
+            fontSize = 9.sp,
+            color = JarvisTextSecondary,
+            softWrap = true,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center
         )
     }
 }
@@ -413,8 +425,8 @@ private fun SettingsActionButton(
             .fillMaxWidth()
             .onFocusChanged { isFocused = it.isFocused },
         colors = CardDefaults.colors(
-            containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.FocusBackground
+            containerColor = JarvisGlassFill,
+            focusedContainerColor = JarvisCyan.copy(alpha = 0.28f)
         ),
         border = CardDefaults.border(
             focusedBorder = Border(
@@ -428,6 +440,7 @@ private fun SettingsActionButton(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
+                .heightIn(min = 56.dp)
                 .padding(horizontal = 14.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -442,13 +455,15 @@ private fun SettingsActionButton(
                 Text(
                     text = title,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = NuvioTheme.colors.TextPrimary,
-                    fontWeight = FontWeight.Medium
+                    color = JarvisTextPrimary,
+                    fontWeight = FontWeight.Medium,
+                    softWrap = true
                 )
                 Text(
                     text = subtitle,
-                    fontSize = 11.sp,
-                    color = NuvioTheme.colors.TextSecondary
+                    fontSize = 12.sp,
+                    color = JarvisTextSecondary,
+                    softWrap = true
                 )
             }
         }
@@ -482,8 +497,10 @@ private fun StatusCard(label: String, value: String) {
         Text(
             text = value,
             style = MaterialTheme.typography.bodySmall,
-            color = NuvioTheme.colors.TextPrimary,
-            fontWeight = FontWeight.Medium
+            color = JarvisTextPrimary,
+            fontWeight = FontWeight.Medium,
+            softWrap = true,
+            modifier = Modifier.weight(1f)
         )
     }
 }
@@ -510,7 +527,8 @@ private fun SignOutSettingsButton(
         scale = CardDefaults.scale(focusedScale = 1.02f)
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 14.dp, vertical = NuvioTheme.spacing.sm),
+            modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
+                .padding(horizontal = 14.dp, vertical = NuvioTheme.spacing.sm),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Icon(

@@ -104,24 +104,40 @@ fun LicensesAttributionsScreen(
         runCatching { firstFocusRequester.requestFocus() }
     }
 
-    Row(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(horizontal = NuvioTheme.spacing.xxxl, vertical = 28.dp),
-        horizontalArrangement = Arrangement.spacedBy(36.dp)
-    ) {
-        LicensesAttributionsBrandPanel(
+    if (isCompactSettingsWidth()) {
+        Column(
             modifier = Modifier
-                .weight(0.42f)
-                .fillMaxHeight()
-        )
-
-        LicensesAttributionsDetailsPanel(
-            firstFocusRequester = firstFocusRequester,
+                .fillMaxSize()
+                .background(jarvisGlassBrush())
+                .padding(horizontal = 16.dp, vertical = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            LicensesAttributionsBrandPanel(modifier = Modifier.fillMaxWidth())
+            LicensesAttributionsDetailsPanel(
+                firstFocusRequester = firstFocusRequester,
+                modifier = Modifier.weight(1f).fillMaxWidth()
+            )
+        }
+    } else {
+        Row(
             modifier = Modifier
-                .weight(0.58f)
-                .fillMaxHeight()
-        )
+                .fillMaxSize()
+                .background(jarvisGlassBrush())
+                .padding(horizontal = NuvioTheme.spacing.xxxl, vertical = 28.dp),
+            horizontalArrangement = Arrangement.spacedBy(36.dp)
+        ) {
+            LicensesAttributionsBrandPanel(
+                modifier = Modifier
+                    .weight(0.42f)
+                    .fillMaxHeight()
+            )
+            LicensesAttributionsDetailsPanel(
+                firstFocusRequester = firstFocusRequester,
+                modifier = Modifier
+                    .weight(0.58f)
+                    .fillMaxHeight()
+            )
+        }
     }
 }
 

@@ -3,6 +3,7 @@ package com.nuvio.tv
 import com.nuvio.tv.ui.util.isRtlLayout
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.drawable.ColorDrawable
 import android.os.Bundle
@@ -44,6 +45,7 @@ import com.nuvio.tv.livetv.ui.shrinkToFit
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -62,7 +64,9 @@ import androidx.compose.material.icons.filled.RadioButtonChecked
 import androidx.compose.material.icons.filled.ChevronLeft
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Explore
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.MoreHoriz
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Search
@@ -1505,6 +1509,8 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                         }
                     }
 
+                    val deviceClass = rememberDeviceClass()
+
                     val updateViewModel: UpdateViewModel = hiltViewModel(this@MainActivity)
                     val updateState by updateViewModel.uiState.collectAsState()
                     val updateBannerState = updateState.copy(
@@ -1544,7 +1550,28 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 LocalNavViewModelStoreOwner provides navViewModelStoreOwner,
                                 com.nuvio.tv.livetv.ui.LocalSideMenuFit provides liveTvSettingsNow.sideMenuFit
                             ) {
-                                if (modernSidebarEnabled) {
+                                if (deviceClass != DeviceClass.TV) {
+                                    AdaptiveScaffold(
+                                        deviceClass = deviceClass,
+                                        navController = navController,
+                                        startDestination = startDestination,
+                                        currentRoute = currentRoute,
+                                        rootRoutes = rootRoutes,
+                                        drawerItems = drawerItems,
+                                        selectedDrawerRoute = selectedDrawerRoute,
+                                        activeProfileName = activeProfile?.name ?: "",
+                                        activeProfileColorHex = activeProfile?.avatarColorHex ?: "#1E88E5",
+                                        activeProfileAvatarImageUrl = activeProfileAvatarImageUrl,
+                                        showProfileSelector = profiles.size > 1,
+                                        onSwitchProfile = handleSwitchProfile,
+                                        onNavigate = { optimisticRoute = it },
+                                        onExitApp = handleExitApp,
+                                        onSidebarExpandedChange = { expanded ->
+                                            sidebarOpenNow = expanded
+                                            if (!expanded) liveTvGroupOpen = false
+                                        }
+                                    )
+                                } else if (modernSidebarEnabled) {
                                     ModernSidebarScaffold(
                                         longPressBackHeld = longPressBackHeld,
                                         navController = navController,
@@ -1603,7 +1630,15 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 currentRoute = currentRoute,
                                 onNavigateRoute = { route -> navigateToDrawerRoute(navController, currentRoute, route) },
                                 onBack = { navController.popBackStack() },
-                                modifier = Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 96.dp)
+                                modifier = Modifier.align(Alignment.BottomEnd).padding(
+                                    end = 16.dp,
+                                    bottom = when {
+                                        deviceClass == DeviceClass.TV -> 96.dp
+                                        deviceClass == DeviceClass.PHONE &&
+                                            currentRoute in rootRoutes -> 96.dp
+                                        else -> 24.dp
+                                    }
+                                )
                             )
 
                             val autoNextOverlay by externalPlaybackTracker.autoNextOverlay.collectAsState()
@@ -1638,7 +1673,8 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             RewatchPromptOverlay(repository = rewatchConsentRepository)
                             AmbientModeHost(
                                 controller = ambientIdleController,
-                                allowed = currentRoute?.startsWith("player/") != true &&
+                                allowed = deviceClass != DeviceClass.PHONE &&
+                                    currentRoute?.startsWith("player/") != true &&
                                     currentRoute != Screen.LiveTvMultiview.route &&
                                     currentRoute != Screen.SportsMultiview.route &&
                                     autoNextOverlay == null &&
@@ -1850,6 +1886,535 @@ private fun SidebarFocusRecoveryEffect(
         repeat(SIDEBAR_FOCUS_RECOVERY_ATTEMPTS) {
             repeat(2) { withFrameNanos { } }
             if (runCatching { requester.requestFocus() }.getOrDefault(false)) return@LaunchedEffect
+        }
+    }
+}
+
+
+/**
+ * Device class for the root scaffold. TVs keep the focus/D-pad sidebar scaffolds
+ * exactly as before; phones get a touch-first bottom navigation bar and large
+ * non-TV windows (tablet/PC/Chromebook, incl. a phone in landscape) a clickable
+ * left rail. The TV scaffolds cannot be used on a phone: the legacy one is a TV
+ * ModalNavigationDrawer whose collapsed items are focus-gated
+ * (`canFocus = expanded`), and neither fits a narrow portrait window.
+ */
+private enum class DeviceClass { TV, PHONE, LARGE }
+
+@Composable
+private fun rememberDeviceClass(): DeviceClass {
+    val context = LocalContext.current
+    val configuration = androidx.compose.ui.platform.LocalConfiguration.current
+    val isTv = remember(context, configuration.uiMode) {
+        (configuration.uiMode and Configuration.UI_MODE_TYPE_MASK) ==
+            Configuration.UI_MODE_TYPE_TELEVISION ||
+            context.packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK)
+    }
+    return when {
+        isTv -> DeviceClass.TV
+        configuration.screenWidthDp >= 840 -> DeviceClass.LARGE
+        else -> DeviceClass.PHONE
+    }
+}
+
+private val ADAPTIVE_RAIL_WIDTH = 96.dp
+private val ADAPTIVE_BOTTOM_BAR_HEIGHT = 64.dp
+
+/**
+ * Touch-first scaffold for phones (bottom bar + "More" sheet) and large non-TV
+ * windows (left rail). Reuses the same drawer items, routes and NavHost as the
+ * TV scaffolds; content gets a zero inset because the navigation sits beside /
+ * below it in the layout instead of overlaying it. No full-screen overlay is
+ * composed while the More sheet is closed, so nothing can swallow taps.
+ */
+@Composable
+private fun AdaptiveScaffold(
+    deviceClass: DeviceClass,
+    navController: NavHostController,
+    startDestination: String,
+    currentRoute: String?,
+    rootRoutes: Set<String>,
+    drawerItems: List<DrawerItem>,
+    selectedDrawerRoute: String?,
+    activeProfileName: String,
+    activeProfileColorHex: String,
+    activeProfileAvatarImageUrl: String?,
+    showProfileSelector: Boolean,
+    onSwitchProfile: () -> Unit,
+    onNavigate: (String) -> Unit,
+    onExitApp: () -> Unit,
+    onSidebarExpandedChange: (Boolean) -> Unit = {}
+) {
+    val liveTvFullscreen by com.nuvio.tv.livetv.ui.LiveTvFullscreen.active.collectAsState()
+    val showNav = currentRoute in rootRoutes && !liveTvFullscreen &&
+        !com.nuvio.tv.livetv.ui.LiveTvFullscreen.pending
+    var moreOpen by remember { mutableStateOf(false) }
+
+    LaunchedEffect(currentRoute) { moreOpen = false }
+    LaunchedEffect(moreOpen) { onSidebarExpandedChange(moreOpen) }
+
+    fun navigate(item: DrawerItem) {
+        moreOpen = false
+        onNavigate(item.route)
+        navigateToDrawerRoute(
+            navController = navController,
+            currentRoute = currentRoute,
+            targetRoute = item.route
+        )
+    }
+
+    // Back: close the More sheet first; on a root page go Home; on Home exit
+    // (with the existing confirm). Screen-level BackHandlers registered inside
+    // the NavHost still win over this one, as on TV.
+    BackHandler(enabled = moreOpen) { moreOpen = false }
+    val homeItem = drawerItems.firstOrNull { it.route == Screen.Home.route }
+        ?: drawerItems.firstOrNull()
+    BackHandler(enabled = !moreOpen && currentRoute in rootRoutes) {
+        val home = homeItem
+        if (home == null || currentRoute == home.route) {
+            onExitApp()
+        } else {
+            navigate(home)
+        }
+    }
+
+    val content: @Composable () -> Unit = {
+        CompositionLocalProvider(
+            LocalSidebarExpanded provides moreOpen,
+            LocalRootContentInset provides 0.dp,
+            LocalForkPageInset provides 0.dp,
+            LocalOpenSidebar provides { moreOpen = true }
+        ) {
+            NuvioNavHost(
+                navController = navController,
+                startDestination = startDestination,
+                hideBuiltInHeaders = false,
+                discoverIsRoot = Screen.Discover.route in rootRoutes
+            )
+        }
+    }
+
+    Box(modifier = Modifier.fillMaxSize().background(NuvioTheme.colors.Background)) {
+        if (deviceClass == DeviceClass.LARGE) {
+            Row(modifier = Modifier.fillMaxSize()) {
+                if (showNav) {
+                    AdaptiveRail(
+                        drawerItems = drawerItems,
+                        selectedDrawerRoute = selectedDrawerRoute,
+                        activeProfileName = activeProfileName,
+                        activeProfileColorHex = activeProfileColorHex,
+                        activeProfileAvatarImageUrl = activeProfileAvatarImageUrl,
+                        showProfileSelector = showProfileSelector,
+                        onSwitchProfile = onSwitchProfile,
+                        onItemClick = ::navigate
+                    )
+                }
+                Box(modifier = Modifier.weight(1f).fillMaxHeight()) { content() }
+            }
+        } else {
+            Column(modifier = Modifier.fillMaxSize()) {
+                Box(modifier = Modifier.weight(1f).fillMaxWidth()) { content() }
+                if (showNav) {
+                    AdaptiveBottomBar(
+                        drawerItems = drawerItems,
+                        selectedDrawerRoute = selectedDrawerRoute,
+                        moreSelected = moreOpen,
+                        onItemClick = ::navigate,
+                        onMoreClick = { moreOpen = true }
+                    )
+                }
+            }
+        }
+
+        if (moreOpen) {
+            AdaptiveMoreSheet(
+                drawerItems = drawerItems,
+                selectedDrawerRoute = selectedDrawerRoute,
+                activeProfileName = activeProfileName,
+                activeProfileColorHex = activeProfileColorHex,
+                activeProfileAvatarImageUrl = activeProfileAvatarImageUrl,
+                showProfileSelector = showProfileSelector,
+                onSwitchProfile = {
+                    moreOpen = false
+                    onSwitchProfile()
+                },
+                onItemClick = ::navigate,
+                onDismiss = { moreOpen = false }
+            )
+        }
+    }
+}
+
+@Composable
+private fun AdaptiveBottomBar(
+    drawerItems: List<DrawerItem>,
+    selectedDrawerRoute: String?,
+    moreSelected: Boolean,
+    onItemClick: (DrawerItem) -> Unit,
+    onMoreClick: () -> Unit
+) {
+    // Primary destinations, in priority order; everything else lives in More.
+    val primary = remember(drawerItems) {
+        if (drawerItems.size <= 5) {
+            drawerItems
+        } else {
+            val priority = listOf(
+                Screen.Home.route,
+                Screen.LiveTv.route,
+                Screen.Search.route
+            )
+            val picked = mutableListOf<DrawerItem>()
+            priority.forEach { route ->
+                drawerItems.firstOrNull { it.route == route }?.let { picked.add(it) }
+            }
+            // Added apps (Music first) come next, then Library / Settings.
+            drawerItems.filter { it.route.startsWith("module/") }
+                .forEach { if (picked.size < 4) picked.add(it) }
+            listOf(Screen.Library.route, Screen.Settings.route).forEach { route ->
+                if (picked.size < 4) {
+                    drawerItems.firstOrNull { it.route == route }?.let { picked.add(it) }
+                }
+            }
+            drawerItems.forEach { if (picked.size < 4 && it !in picked) picked.add(it) }
+            picked.take(4)
+        }
+    }
+    val showMore = drawerItems.size > primary.size
+    val selectedInMore = showMore && selectedDrawerRoute != null &&
+        primary.none { it.route == selectedDrawerRoute }
+
+    Column(modifier = Modifier.fillMaxWidth().background(NuvioTheme.colors.BackgroundElevated)) {
+        Box(
+            modifier = Modifier.fillMaxWidth().height(1.dp)
+                .background(NuvioTheme.colors.Border)
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth()
+                .navigationBarsPadding()
+                .height(ADAPTIVE_BOTTOM_BAR_HEIGHT)
+        ) {
+            primary.forEach { item ->
+                AdaptiveBottomBarItem(
+                    label = item.label,
+                    selected = selectedDrawerRoute == item.route,
+                    badge = item.badge,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onItemClick(item) }
+                ) { tint ->
+                    DrawerItemIcon(
+                        iconRes = item.iconRes,
+                        icon = item.icon,
+                        tint = tint,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+            }
+            if (showMore) {
+                AdaptiveBottomBarItem(
+                    label = stringResource(R.string.nav_more),
+                    selected = moreSelected || selectedInMore,
+                    badge = false,
+                    modifier = Modifier.weight(1f),
+                    onClick = onMoreClick
+                ) { tint ->
+                    Icon(
+                        imageVector = Icons.Default.MoreHoriz,
+                        contentDescription = null,
+                        tint = tint,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun AdaptiveBottomBarItem(
+    label: String,
+    selected: Boolean,
+    badge: Boolean,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+    icon: @Composable (Color) -> Unit
+) {
+    val tint = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
+    Column(
+        modifier = modifier
+            .fillMaxHeight()
+            .clickable(role = Role.Tab, onClick = onClick)
+            .semantics { this.selected = selected }
+            .padding(vertical = 6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Box {
+            icon(tint)
+            if (badge) {
+                Box(
+                    modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
+                        .clip(CircleShape).background(Color(0xFFE53935))
+                )
+            }
+        }
+        Spacer(modifier = Modifier.height(3.dp))
+        Text(
+            text = label,
+            color = tint,
+            fontSize = 11.sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal
+        )
+    }
+}
+
+@Composable
+private fun AdaptiveRail(
+    drawerItems: List<DrawerItem>,
+    selectedDrawerRoute: String?,
+    activeProfileName: String,
+    activeProfileColorHex: String,
+    activeProfileAvatarImageUrl: String?,
+    showProfileSelector: Boolean,
+    onSwitchProfile: () -> Unit,
+    onItemClick: (DrawerItem) -> Unit
+) {
+    Column(
+        modifier = Modifier.width(ADAPTIVE_RAIL_WIDTH).fillMaxHeight()
+            .background(NuvioTheme.colors.BackgroundElevated)
+            .navigationBarsPadding()
+            .padding(vertical = 12.dp, horizontal = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        if (showProfileSelector && activeProfileName.isNotEmpty()) {
+            Box(
+                modifier = Modifier.size(52.dp).clip(CircleShape)
+                    .clickable(role = Role.Button, onClick = onSwitchProfile)
+                    .semantics { contentDescription = activeProfileName },
+                contentAlignment = Alignment.Center
+            ) {
+                ProfileAvatarCircle(
+                    name = activeProfileName,
+                    colorHex = activeProfileColorHex,
+                    size = 44.dp,
+                    avatarImageUrl = activeProfileAvatarImageUrl,
+                    imageCrossfade = false
+                )
+            }
+        } else {
+            BrandWordmark(
+                contentDescription = stringResource(R.string.app_name),
+                modifier = Modifier.fillMaxWidth().height(32.dp)
+            )
+        }
+        Spacer(modifier = Modifier.height(12.dp))
+        Column(
+            modifier = Modifier.weight(1f).fillMaxWidth()
+                .verticalScroll(androidx.compose.foundation.rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            drawerItems.filter { !it.pinnedBottom }.forEach { item ->
+                AdaptiveRailItem(item, selectedDrawerRoute == item.route) { onItemClick(item) }
+            }
+        }
+        drawerItems.filter { it.pinnedBottom }.forEach { item ->
+            AdaptiveRailItem(item, selectedDrawerRoute == item.route) { onItemClick(item) }
+        }
+    }
+}
+
+@Composable
+private fun AdaptiveRailItem(item: DrawerItem, selected: Boolean, onClick: () -> Unit) {
+    val tint = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
+    Column(
+        modifier = Modifier.fillMaxWidth().height(64.dp)
+            .clip(RoundedCornerShape(12.dp))
+            .background(
+                if (selected) NuvioTheme.colors.Secondary.copy(alpha = 0.16f)
+                else Color.Transparent
+            )
+            .clickable(role = Role.Tab, onClick = onClick)
+            .semantics { this.selected = selected }
+            .padding(vertical = 8.dp, horizontal = 4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Box {
+            DrawerItemIcon(
+                iconRes = item.iconRes,
+                icon = item.icon,
+                tint = tint,
+                modifier = Modifier.size(24.dp)
+            )
+            if (item.badge) {
+                Box(
+                    modifier = Modifier.align(Alignment.TopEnd).size(8.dp)
+                        .clip(CircleShape).background(Color(0xFFE53935))
+                )
+            }
+        }
+        Spacer(modifier = Modifier.height(4.dp))
+        Text(
+            text = item.label,
+            color = tint,
+            fontSize = 11.sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            textAlign = TextAlign.Center,
+            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal
+        )
+    }
+}
+
+@Composable
+private fun AdaptiveMoreSheet(
+    drawerItems: List<DrawerItem>,
+    selectedDrawerRoute: String?,
+    activeProfileName: String,
+    activeProfileColorHex: String,
+    activeProfileAvatarImageUrl: String?,
+    showProfileSelector: Boolean,
+    onSwitchProfile: () -> Unit,
+    onItemClick: (DrawerItem) -> Unit,
+    onDismiss: () -> Unit
+) {
+    Box(
+        modifier = Modifier.fillMaxSize()
+            .background(Color.Black.copy(alpha = 0.6f))
+            .clickable(
+                interactionSource = remember {
+                    androidx.compose.foundation.interaction.MutableInteractionSource()
+                },
+                indication = null,
+                onClick = onDismiss
+            )
+    ) {
+        Column(
+            modifier = Modifier.align(Alignment.BottomCenter)
+                .fillMaxWidth()
+                .fillMaxHeight(0.9f)
+                .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
+                .background(NuvioTheme.colors.BackgroundElevated)
+                .clickable(
+                    interactionSource = remember {
+                        androidx.compose.foundation.interaction.MutableInteractionSource()
+                    },
+                    indication = null,
+                    onClick = {}
+                )
+                .navigationBarsPadding()
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth().height(64.dp)
+                    .padding(start = 20.dp, end = 8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                if (showProfileSelector && activeProfileName.isNotEmpty()) {
+                    Row(
+                        modifier = Modifier.weight(1f).height(52.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .clickable(role = Role.Button, onClick = onSwitchProfile),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        ProfileAvatarCircle(
+                            name = activeProfileName,
+                            colorHex = activeProfileColorHex,
+                            size = 40.dp,
+                            avatarImageUrl = activeProfileAvatarImageUrl,
+                            imageCrossfade = false
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(
+                            text = activeProfileName,
+                            color = NuvioTheme.colors.TextPrimary,
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                } else {
+                    Text(
+                        text = stringResource(R.string.app_name),
+                        color = NuvioTheme.colors.TextPrimary,
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+                Box(
+                    modifier = Modifier.size(48.dp).clip(CircleShape)
+                        .clickable(role = Role.Button, onClick = onDismiss),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Close,
+                        contentDescription = stringResource(R.string.jarvis_voice_close),
+                        tint = NuvioTheme.colors.TextPrimary,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+            }
+            Column(
+                modifier = Modifier.fillMaxWidth()
+                    .verticalScroll(androidx.compose.foundation.rememberScrollState())
+                    .padding(bottom = 16.dp)
+            ) {
+                drawerItems.forEach { item ->
+                    if (item.sectionStart) {
+                        Box(
+                            modifier = Modifier.fillMaxWidth()
+                                .padding(horizontal = 20.dp, vertical = 6.dp)
+                                .height(1.dp)
+                                .background(NuvioTheme.colors.Border)
+                        )
+                    }
+                    val selected = selectedDrawerRoute == item.route
+                    val tint = if (selected) {
+                        NuvioTheme.colors.Secondary
+                    } else {
+                        NuvioTheme.colors.TextPrimary
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth().height(56.dp)
+                            .background(
+                                if (selected) {
+                                    NuvioTheme.colors.Secondary.copy(alpha = 0.14f)
+                                } else {
+                                    Color.Transparent
+                                }
+                            )
+                            .clickable(role = Role.Tab) { onItemClick(item) }
+                            .semantics { this.selected = selected }
+                            .padding(horizontal = 20.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        DrawerItemIcon(
+                            iconRes = item.iconRes,
+                            icon = item.icon,
+                            tint = tint,
+                            modifier = Modifier.size(24.dp)
+                        )
+                        Spacer(modifier = Modifier.width(16.dp))
+                        Text(
+                            text = item.label,
+                            color = tint,
+                            fontSize = 16.sp,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
+                            modifier = Modifier.weight(1f)
+                        )
+                        if (item.badge) {
+                            Box(
+                                modifier = Modifier.size(8.dp).clip(CircleShape)
+                                    .background(Color(0xFFE53935))
+                            )
+                        }
+                    }
+                }
+            }
         }
     }
 }

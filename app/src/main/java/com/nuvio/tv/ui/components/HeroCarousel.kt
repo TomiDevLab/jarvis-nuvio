@@ -13,6 +13,7 @@ import android.os.Build
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -165,6 +166,11 @@ fun HeroCarousel(
                 isFocused = it.hasFocus || it.isFocused
             }
             .focusable()
+            // Touch/mouse: open the active slide on tap (was D-pad Enter only).
+            .clickable {
+                items.getOrNull(resolveHeroActiveIndex(activeIndex, items.size))
+                    ?.let { currentOnItemClick(it) }
+            }
             .semantics {
                 role = Role.Button
                 contentDescription = items.getOrNull(safeActiveIndex)?.name.orEmpty()

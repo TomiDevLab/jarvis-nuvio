@@ -6,6 +6,7 @@ import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.PressInteraction
@@ -130,6 +131,9 @@ fun LightweightCard(
                     true
                 }
                 .focusable(interactionSource = interactionSource)
+                // Touch/mouse: the card used to react only to D-pad Enter and the
+                // accessibility onClick below, so tapping it on a phone did nothing.
+                .clickable(interactionSource = interactionSource, indication = null) { onClick() }
                 .semantics(mergeDescendants = true) {
                     onClick {
                         onClick()

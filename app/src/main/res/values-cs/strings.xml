@@ -1955,6 +1955,9 @@
 
     <!-- SidebarNavigation / MainActivity -->
     <string name="nav_home">Domů</string>
+    <string name="nav_more">Více</string>
+    <string name="hero_trailer">Trailer</string>
+    <string name="csfd_search">Hledat na ČSFD</string>
     <string name="nav_discover">Objevovat</string>
     <string name="nav_search">Hledat</string>
     <string name="nav_library">Knihovna</string>

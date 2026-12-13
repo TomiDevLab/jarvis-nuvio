@@ -1601,6 +1601,9 @@
 
     <!-- SidebarNavigation / MainActivity -->
     <string name="nav_home">Startseite</string>
+    <string name="nav_more">Mehr</string>
+    <string name="hero_trailer">Trailer</string>
+    <string name="csfd_search">Auf ČSFD suchen</string>
     <string name="nav_discover">Entdecken</string>
     <string name="nav_search">Suchen</string>
     <string name="nav_library">Bibliothek</string>

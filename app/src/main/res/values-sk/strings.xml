@@ -1787,6 +1787,9 @@
 
     
     <string name="nav_home">Domov</string>
+    <string name="nav_more">Viac</string>
+    <string name="hero_trailer">Trailer</string>
+    <string name="csfd_search">Hľadať na ČSFD</string>
     <string name="nav_discover">Objavovať</string>
     <string name="nav_search">Hľadať</string>
     <string name="nav_library">Knižnica</string>

@@ -2624,6 +2624,9 @@
 
     <!-- SidebarNavigation / MainActivity -->
     <string name="nav_home">Home</string>
+    <string name="nav_more">More</string>
+    <string name="hero_trailer">Trailer</string>
+    <string name="csfd_search">Search on ČSFD</string>
     <string name="nav_discover">Discover</string>
     <string name="nav_search">Search</string>
     <string name="nav_library">Library</string>

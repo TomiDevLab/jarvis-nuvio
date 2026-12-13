@@ -12,7 +12,10 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.BorderStroke
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -36,6 +39,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusProperties
@@ -44,9 +48,11 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.tv.material3.Border
@@ -198,6 +204,8 @@ fun HeroContentSection(
     // During a trailer the hero fills the screen so the logo sits at the bottom
     // on screens taller than the hero (lower-density TV boxes).
     val screenHeight = LocalConfiguration.current.screenHeightDp.dp
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    val heroHorizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
     val heroHeight by animateDpAsState(
         targetValue = if (isTrailerPlaying) maxOf(540.dp, screenHeight) else 540.dp,
         animationSpec = tween(600),
@@ -215,7 +223,7 @@ fun HeroContentSection(
                 .animateContentSize(
                     animationSpec = tween(600)
                 )
-                .padding(start = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.lg),
+                .padding(start = heroHorizontalPadding, end = heroHorizontalPadding, bottom = NuvioTheme.spacing.lg),
             verticalArrangement = Arrangement.Bottom
         ) {
             // Logo/Title — always visible during trailer, animates size
@@ -352,13 +360,35 @@ fun HeroContentSection(
                         }
 
                         if (trailerAvailable) {
-                            ActionIconButtonPainter(
-                                painter = trailerPainter,
+                            HeroPillButton(
+                                label = stringResource(R.string.hero_trailer),
                                 contentDescription = stringResource(R.string.hero_play_trailer),
+                                painter = trailerPainter,
                                 onClick = onTrailerClick,
                                 onFocused = onHeroActionFocused
                             )
                         }
+
+                        // ČSFD: no free public API, so this opens the title's ČSFD
+                        // search (exact title + year) in the browser/app. No scraping.
+                        HeroPillButton(
+                            label = "ČSFD",
+                            contentDescription = stringResource(R.string.csfd_search),
+                            onClick = {
+                                val year = meta.releaseInfo
+                                    ?.let { Regex("\\d{4}").find(it)?.value }
+                                val query = listOfNotNull(meta.name, year)
+                                    .joinToString(" ")
+                                val url = "https://www.csfd.cz/hledat/?q=" +
+                                    Uri.encode(query)
+                                runCatching {
+                                    context.startActivity(
+                                        Intent(Intent.ACTION_VIEW, Uri.parse(url))
+                                    )
+                                }
+                            },
+                            onFocused = onHeroActionFocused
+                        )
 
                         if (showRandomEpisodeButton) {
                             ActionIconButton(
@@ -388,7 +418,7 @@ fun HeroContentSection(
                             color = NuvioTheme.extendedColors.textSecondary,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.fillMaxWidth(0.6f)
+                            modifier = Modifier.fillMaxWidth(if (isNarrowScreen) 1f else 0.6f)
                         )
                         Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
                     }
@@ -545,6 +575,60 @@ internal fun PlayButton(
                 )
             }
         }
+    }
+}
+
+/**
+ * Labelled pill action (Trailer / ČSFD): tappable on touch, focusable on TV.
+ * The icon-only trailer button was easy to miss on a phone.
+ */
+@Composable
+private fun HeroPillButton(
+    label: String,
+    contentDescription: String,
+    painter: Painter? = null,
+    onClick: () -> Unit,
+    onFocused: () -> Unit = {}
+) {
+    var isFocused by remember { mutableStateOf(false) }
+    Row(
+        modifier = Modifier
+            .height(NuvioTheme.spacing.xxxl)
+            .clip(CircleShape)
+            .background(
+                if (isFocused) NuvioTheme.colors.Secondary
+                else NuvioTheme.colors.BackgroundCard
+            )
+            .onFocusChanged { state ->
+                isFocused = state.isFocused
+                if (state.isFocused) onFocused()
+            }
+            .clickable(role = Role.Button, onClick = onClick)
+            .semantics { this.contentDescription = contentDescription }
+            .padding(horizontal = 16.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        val contentColor = if (isFocused) {
+            NuvioTheme.colors.OnSecondary
+        } else {
+            NuvioTheme.colors.TextPrimary
+        }
+        if (painter != null) {
+            Icon(
+                painter = painter,
+                contentDescription = null,
+                tint = contentColor,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+        }
+        Text(
+            text = label,
+            color = contentColor,
+            fontSize = 14.sp,
+            fontWeight = FontWeight.SemiBold,
+            maxLines = 1
+        )
     }
 }
 

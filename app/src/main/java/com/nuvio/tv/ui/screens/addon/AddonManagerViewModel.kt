@@ -59,6 +59,7 @@ import com.nuvio.tv.domain.model.TmdbCollectionSourceType
 import com.nuvio.tv.domain.model.TraktCollectionSource
 import com.nuvio.tv.domain.model.enabledAddons
 import com.nuvio.tv.domain.repository.AddonRepository
+import com.nuvio.tv.jarvis.addons.JarvisAddonUrl
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
@@ -157,7 +158,17 @@ class AddonManagerViewModel @Inject constructor(
     }
 
     fun installAddon() {
-        val rawUrl = uiState.value.installUrl.trim()
+        installAddonFromUrl(uiState.value.installUrl)
+    }
+
+    /** One-tap install from the known-addons catalog (public manifests only). */
+    fun installCatalogAddon(manifestUrl: String) {
+        if (uiState.value.isInstalling) return
+        installAddonFromUrl(manifestUrl)
+    }
+
+    private fun installAddonFromUrl(rawInput: String) {
+        val rawUrl = rawInput.trim()
         if (rawUrl.isBlank()) {
             val message = context.getString(R.string.addon_error_invalid_url)
             _uiState.update {
@@ -225,23 +236,8 @@ class AddonManagerViewModel @Inject constructor(
         }
     }
 
-    private fun normalizeAddonUrl(input: String): String? {
-        var trimmed = input.trim()
-        if (trimmed.startsWith("stremio://")) {
-            trimmed = trimmed.replaceFirst("stremio://", "https://")
-        }
-        if (!trimmed.startsWith("http://") && !trimmed.startsWith("https://")) {
-            return null
-        }
-
-        val withoutManifest = if (trimmed.endsWith("/manifest.json")) {
-            trimmed.removeSuffix("/manifest.json")
-        } else {
-            trimmed
-        }
-
-        return withoutManifest.trimEnd('/')
-    }
+    private fun normalizeAddonUrl(input: String): String? =
+        JarvisAddonUrl.normalize(input)
 
     private fun normalizeUrlForComparison(url: String): String {
         return url.trim().trimEnd('/').lowercase()

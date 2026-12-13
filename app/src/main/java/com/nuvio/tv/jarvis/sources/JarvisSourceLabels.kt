@@ -87,8 +87,11 @@ object JarvisSourceLabels {
         return when (serviceId) {
             "webshare" -> "https://webshare.cz/#/search?what=$encoded"
             "kra" -> "https://kra.sk/browse.php?search=$encoded"
+            "sktorrent" -> "https://sktorrent.eu/torrent/browse.php?search=$encoded"
             "torrent" -> "https://www.torrent.sk/browse.php?search=$encoded"
             "hellspy" -> "https://hellspy.to/search/?q=$encoded"
+            "nokturno" -> "https://nokturno.stream/"
+            "luna" -> "https://webshare.cz/#/folder/${WebshareFolder.LUNA_IDENT}/"
             else -> "https://webshare.cz/#/search?what=$encoded"
         }
     }
@@ -107,6 +110,47 @@ data class WebshareFile(
     val sizeBytes: Long,
     val type: String?
 )
+
+/**
+ * A public Webshare folder listing (`/api/folder/`, works without login;
+ * the user's own token is sent when available). Used for the Luna folder
+ * the user pointed at: browsing/searching its catalog in-app and, when a
+ * folder ever holds video files, offering matching ones as streams.
+ * Nothing is downloaded or executed by the app.
+ */
+data class WebshareFolder(
+    val ident: String,
+    val name: String?,
+    val files: List<WebshareFile>
+) {
+    /** Case/diacritics-insensitive name search inside the folder. */
+    fun search(query: String): List<WebshareFile> {
+        val needle = normalize(query)
+        if (needle.isBlank()) return files
+        return files.filter { normalize(it.name).contains(needle) }
+    }
+
+    /** Video files whose name contains every significant title token. */
+    fun matchingVideos(title: String): List<WebshareFile> {
+        val tokens = normalize(title).split(' ').filter { it.length >= 3 }
+        if (tokens.isEmpty()) return emptyList()
+        return files.filter { file ->
+            JarvisSourceLabels.isVideoFile(file.name) &&
+                tokens.all { token -> normalize(file.name).contains(token) }
+        }
+    }
+
+    companion object {
+        /** Luna: Absolute Cinema folder the user shared. */
+        const val LUNA_IDENT = "KyN6eDiLNF"
+
+        fun normalize(text: String): String =
+            java.text.Normalizer.normalize(text.lowercase(), java.text.Normalizer.Form.NFD)
+                .replace(Regex("\\p{Mn}+"), "")
+                .replace(Regex("[^a-z0-9]+"), " ")
+                .trim()
+    }
+}
 
 /** Defensive parsing of the Webshare XML API responses (no XML dependency). */
 object WebshareXml {
@@ -131,6 +175,18 @@ object WebshareXml {
                 type = tag(block, "type")
             )
         }.toList()
+
+    /** `/api/folder/` response: folder name/total plus the same file blocks. */
+    fun parseFolder(ident: String, xml: String): WebshareFolder? {
+        if (!isOk(xml)) return null
+        // The folder <name> precedes the first <file> block.
+        val head = xml.substringBefore("<file>")
+        return WebshareFolder(
+            ident = ident,
+            name = tag(head, "name"),
+            files = parseSearch(xml)
+        )
+    }
 
     private fun unescape(text: String): String = text
         .replace("&lt;", "<")

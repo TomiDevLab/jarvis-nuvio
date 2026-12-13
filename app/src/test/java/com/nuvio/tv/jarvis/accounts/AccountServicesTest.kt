@@ -17,7 +17,10 @@ class AccountServicesTest {
             AccountServices.accounts.map { it.name }
         )
         assertEquals(
-            listOf("Webshare.cz", "Kra.sk", "Torrent.sk", "Hellspy"),
+            listOf(
+                "Webshare.cz", "Kra.sk", "SKTorrent", "Torrent.sk", "Hellspy",
+                "Nokturno", "Luna: Absolute Cinema"
+            ),
             AccountServices.sources.map { it.name }
         )
     }
@@ -33,6 +36,14 @@ class AccountServicesTest {
             val service = AccountServices.byId(id)!!
             assertEquals(AccountKind.LINK_ONLY, service.kind)
             assertTrue(service.fields.isEmpty())
+        }
+        // Nokturno/Luna are self-hosted addon servers: manifest URL only,
+        // logins live inside them, nothing else is stored here.
+        listOf("nokturno", "luna").forEach { id ->
+            val service = AccountServices.byId(id)!!
+            assertEquals(AccountKind.ADDON_MANIFEST, service.kind)
+            assertEquals(listOf("manifest_url"), service.fields.map { it.key })
+            assertTrue(service.fields.all { it.secret })
         }
         // Only Webshare claims a real in-app login among the sources.
         assertEquals(

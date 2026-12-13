@@ -30,6 +30,36 @@ kde nie je použiteľné API, len search/link integrácia + úprimný report.
 - [~] Torrent.sk — ČIASTOČNE: ako Kra.sk (bez verejného API, search/link).
 - [~] Hellspy — ČIASTOČNE: ako Kra.sk; Hellspy je dnes vyhľadávač odkazov
   bez použiteľného verejného API (search/link, poznámka v UI).
+- [~] SKTorrent (sktorrent.eu) — ČIASTOČNE (feat/sources2): ako Kra.sk,
+  vlastné údaje šifrovane v zariadení + odkaz na predvyplnené hľadanie
+  (`/torrent/browse.php?search=…`, cesta best-effort, neoverená na
+  prihlásenom účte). Bez verejného API, priame prehrávanie nie je možné.
+- [~] Nokturno (nokturno.stream) — ČIASTOČNE (feat/sources2): prehrávač/
+  vyhľadávač nad vlastným úložiskom pre Kodi (repo
+  https://nokturno.stream/repo/), Home Assistant a Stremio/Nuvio.
+  Stremio časť je aplikácia, ktorú si používateľ pustí u seba
+  (PC/NAS/Android TV box); verejný manifest neexistuje. V Nastavenia →
+  Účty → Nokturno vloží manifest odkaz svojej aplikácie (šifrovane len
+  v zariadení), nainštaluje sa ako bežný addon; prihlásenia do úložísk
+  zostávajú vnútri Nokturna. Neoverené s bežiacou Nokturno aplikáciou.
+- [~] Luna: Absolute Cinema (Webshare priečinok KyN6eDiLNF) — ČIASTOČNE
+  (feat/sources2): priečinok overený cez verejné Webshare API
+  (`POST /api/folder/`, bez prihlásenia) — „Luna - Absolute Cinema
+  1.10.1“, 5 súborov: Linux amd64/arm64 a macOS amd64/arm64 ZIP
+  (heslo v názve súboru) + `luna-1_10_1.apk` (54,5 MB). Inšpekcia APK
+  bez spustenia: samostatný Stremio addon server nad Webshare.cz
+  (Go server + Android obal `com.luna.absolutecinema`, manifest
+  `luna.absolutecinema.addon`, hlavný/Search/Metadata manifest,
+  admin/konfigurácia, master key, TMDB, Usenet NZB import), nie
+  Kodi/Stremio súbor na nainštalovanie dovnútra Nuvio Jarvis.
+  Integrácia: prehliadanie/hľadanie priečinka v Nastavenia → Účty →
+  Luna (len názvy/veľkosti, cache + rate limit, súbor sa otvára na
+  Webshare.cz, nič sa nesťahuje ani nespúšťa), manifest odkaz
+  vlastnej Luny šifrovane v zariadení + inštalácia ako addon,
+  video súbory z priečinka zhodné s titulom by sa ponúkli medzi
+  streamami (teraz tam žiadne videá nie sú). Linux ZIP sa bez účtu
+  stiahnuť nepodarilo (Webshare vrátil HTML stránku), desktop balíky
+  preto neboli inšpektované zvnútra.
 
 Zdroje sa zapínajú pripojením v Nastavenia → Účty; nepripojený zdroj
 negeneruje žiadnu sieťovú prevádzku ani riadky v zozname streamov.
@@ -219,6 +249,19 @@ PC rail, TV sidebar). Home riadky sú katalógy addonov; nové kategórie
 sa na ne namapujú v ďalšej etape. Opravený gap: potvrdzovací dialóg
 inštalácie mal pevnú šírku 560dp (pretečenie na mobile), teraz max
 560dp / 92 % šírky.
+
+feat/sources2: normalizácia vkladaného manifest odkazu zjednotená
+(`JarvisAddonUrl`, unit testy) — `stremio://`, plný `…/manifest.json`
+aj s konfiguračným segmentom, bez schémy, s query/fragmentom z
+konfiguračnej stránky, aj LAN/self-hosted `http://192.168.…` pre
+Nokturno/Lunu. Pod poľom inštalácie je katalóg „Známe addony“
+(Cinemeta, OpenSubtitles v3, WatchHub, Torrentio s verejným
+manifestom na jedno ťuknutie; AIOStreams/Comet/MediaFusion/Nokturno/
+Luna bez verejného manifestu — otvorí sa oficiálna konfiguračná
+stránka a používateľ vloží vlastný manifest; pri každom je popis,
+či treba prihlásenie/vlastný účet a poznámka). Nainštalované sú
+označené. Nič sa neinštaluje samo, žiadne účty/obsah sa nepribaľujú.
+Neoverené na zariadení ani CI buildom (lokálne bez JDK).
 
 ## Schválené vylepšenia — stav (mobilný dotyk má prednosť)
 

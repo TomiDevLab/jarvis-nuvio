@@ -37,6 +37,7 @@ class WebshareClient @Inject constructor(
     private val mutex = Mutex()
     private var lastRequestAtMs = 0L
     private val searchCache = mutableMapOf<String, Pair<Long, List<WebshareFile>>>()
+    private val folderCache = mutableMapOf<String, Pair<Long, WebshareFolder>>()
 
     fun hasCredentials(): Boolean =
         store.has(SERVICE, "username") && store.has(SERVICE, "password")
@@ -111,6 +112,32 @@ class WebshareClient @Inject constructor(
         }
         return WebshareXml.parseSearch(xml)
             .filter { JarvisSourceLabels.isVideoFile(it.name) }
+    }
+
+    /**
+     * Public folder listing (`/api/folder/`). Works without login for a
+     * public folder; the user's own token is sent when they are logged in.
+     * Cached and rate-limited like search. Null on any failure. The app
+     * only lists names/sizes — it never downloads or runs folder content.
+     */
+    suspend fun folder(ident: String): WebshareFolder? {
+        synchronized(folderCache) {
+            folderCache[ident]?.let { (at, folder) ->
+                if (System.currentTimeMillis() - at < CACHE_MS) return folder
+            }
+        }
+        val folder = mutex.withLock {
+            val params = mutableMapOf("ident" to ident)
+            store.get("$SERVICE.token")?.takeIf { it.isNotBlank() }
+                ?.let { params["wst"] = it }
+            post("folder", params)?.let { WebshareXml.parseFolder(ident, it) }
+        }
+        if (folder != null) {
+            synchronized(folderCache) {
+                folderCache[ident] = System.currentTimeMillis() to folder
+            }
+        }
+        return folder
     }
 
     /** Direct playback/download link for one file, or null. Requires login. */

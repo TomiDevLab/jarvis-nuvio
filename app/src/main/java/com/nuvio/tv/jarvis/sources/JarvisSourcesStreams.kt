@@ -4,6 +4,7 @@ import com.nuvio.tv.core.network.NetworkResult
 import com.nuvio.tv.domain.model.AddonStreams
 import com.nuvio.tv.domain.model.Stream
 import com.nuvio.tv.domain.model.StreamBehaviorHints
+import com.nuvio.tv.jarvis.accounts.AccountKind
 import com.nuvio.tv.jarvis.accounts.AccountServices
 import com.nuvio.tv.jarvis.accounts.SecureAccountStore
 import javax.inject.Inject
@@ -21,8 +22,14 @@ import kotlinx.coroutines.withTimeoutOrNull
  * unexpected traffic or rows appear for everyone else. Webshare.cz results
  * are real streams (quality/dubbing labels from the file name; direct link
  * resolved for the best few, the rest open the file page). Kra.sk /
- * Torrent.sk / Hellspy publish no usable API, so each contributes one
- * honest search-link entry that opens its web search — never a fake stream.
+ * SKTorrent / Torrent.sk / Hellspy publish no usable API, so each
+ * contributes one honest search-link entry that opens its web search —
+ * never a fake stream. Nokturno/Luna are addon servers the user runs
+ * themselves; once their manifest is installed their catalogs/streams
+ * arrive through the normal addon system, so they add no row here. The
+ * public Luna Webshare folder is listed for browsing in Settings → Účty;
+ * if it ever holds video files matching the title and Luna is connected,
+ * those files are offered here like other Webshare results.
  * A failure or timeout here never blocks or breaks the addon streams:
  * the extra flow emits empty first and is bounded by [TIMEOUT_MS].
  */
@@ -43,7 +50,7 @@ class JarvisSourcesStreams @Inject constructor(
         val extra = flow {
             emit(emptyList<AddonStreams>())
             val groups = withTimeoutOrNull(TIMEOUT_MS) {
-                runCatching { loadGroups(query) }.getOrDefault(emptyList())
+                runCatching { loadGroups(query, title) }.getOrDefault(emptyList())
             }.orEmpty()
             if (groups.isNotEmpty()) emit(groups)
         }
@@ -67,14 +74,19 @@ class JarvisSourcesStreams @Inject constructor(
             .filter { service -> service.fields.all { store.has(service.id, it.key) } }
             .map { it.id }
 
-    private suspend fun loadGroups(query: String): List<AddonStreams> {
+    private suspend fun loadGroups(query: String, title: String): List<AddonStreams> {
         val connected = connectedSourceIds()
         val groups = mutableListOf<AddonStreams>()
         if ("webshare" in connected) {
             webshareGroup(query)?.let(groups::add)
         }
+        if ("luna" in connected) {
+            lunaFolderGroup(title)?.let(groups::add)
+        }
         for (service in AccountServices.sources) {
-            if (service.id == "webshare" || service.id !in connected) continue
+            // Only link-only sources get a web-search row. Webshare returns
+            // real streams above; Nokturno/Luna arrive via the addon system.
+            if (service.kind != AccountKind.SOURCE_LINK || service.id !in connected) continue
             groups += AddonStreams(
                 addonName = service.name,
                 addonLogo = null,
@@ -124,12 +136,41 @@ class JarvisSourcesStreams @Inject constructor(
                 )
             )
         }
+        return AddonStreams(
+            addonName = "Webshare.cz",
+            addonLogo = null,
+            streams = webshareStreams("Webshare.cz", files)
+        )
+    }
+
+    /**
+     * Video files from the public Luna Webshare folder matching the title.
+     * The folder currently holds Luna app builds, not videos, so this is
+     * normally empty and adds no row; browsing it lives in Settings → Účty.
+     */
+    private suspend fun lunaFolderGroup(title: String): AddonStreams? {
+        val folder = runCatching { webshare.folder(WebshareFolder.LUNA_IDENT) }
+            .getOrNull() ?: return null
+        val matches = folder.matchingVideos(title)
+        if (matches.isEmpty()) return null
+        val name = folder.name?.let { "Webshare priečinok – $it" } ?: "Webshare priečinok"
+        return AddonStreams(
+            addonName = name,
+            addonLogo = null,
+            streams = webshareStreams(name, matches)
+        )
+    }
+
+    private suspend fun webshareStreams(
+        sourceName: String,
+        files: List<WebshareFile>
+    ): List<Stream> {
         val ranked = files.sortedWith(
             compareByDescending<WebshareFile> {
                 JarvisSourceLabels.labelsFor(it.name).qualityValue
             }.thenByDescending { it.sizeBytes }
         ).take(MAX_RESULTS)
-        val streams = ranked.mapIndexed { index, file ->
+        return ranked.mapIndexed { index, file ->
             val labels = JarvisSourceLabels.labelsFor(file.name)
             // Direct links only for the best few: each one is an API call
             // against the user's account and the service's limits.
@@ -140,7 +181,7 @@ class JarvisSourcesStreams @Inject constructor(
             }
             val size = JarvisSourceLabels.humanSize(file.sizeBytes)
             Stream(
-                name = listOf("Webshare.cz", labels.display().ifBlank { null }, size.ifBlank { null })
+                name = listOf(sourceName, labels.display().ifBlank { null }, size.ifBlank { null })
                     .filterNotNull().joinToString(" · "),
                 title = file.name,
                 description = listOf(
@@ -165,13 +206,12 @@ class JarvisSourcesStreams @Inject constructor(
                     filename = file.name,
                     videoSize = file.sizeBytes.takeIf { it > 0 }
                 ),
-                addonName = "Webshare.cz",
+                addonName = sourceName,
                 addonLogo = null,
                 quality = labels.quality,
                 qualityValue = labels.qualityValue
             )
         }
-        return AddonStreams(addonName = "Webshare.cz", addonLogo = null, streams = streams)
     }
 
     private companion object {

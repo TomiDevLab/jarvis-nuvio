@@ -3,7 +3,9 @@ package com.nuvio.tv.ui.screens.addon
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
 
+import android.content.Intent
 import android.graphics.Bitmap
+import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
@@ -73,6 +75,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.Role
@@ -673,6 +676,22 @@ fun AddonManagerScreen(
                         }
                     }
 
+            }
+
+            if (!viewModel.isReadOnly) {
+                val catalogContext = LocalContext.current
+                KnownAddonsSection(
+                    installedBaseUrls = uiState.installedAddons.map { it.baseUrl },
+                    isInstalling = uiState.isInstalling,
+                    onInstall = { manifestUrl -> viewModel.installCatalogAddon(manifestUrl) },
+                    onOpenConfigure = { url ->
+                        runCatching {
+                            catalogContext.startActivity(
+                                Intent(Intent.ACTION_VIEW, Uri.parse(url))
+                            )
+                        }
+                    }
+                )
             }
 
                     ManageFromPhoneCard(

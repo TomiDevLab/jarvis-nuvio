@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -23,6 +25,7 @@ import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.Link
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -57,7 +60,12 @@ import com.nuvio.tv.jarvis.accounts.AccountKind
 import com.nuvio.tv.jarvis.accounts.AccountService
 import com.nuvio.tv.jarvis.accounts.AccountServices
 import com.nuvio.tv.jarvis.accounts.SecureAccountStore
+import com.nuvio.tv.core.network.NetworkResult
+import com.nuvio.tv.domain.repository.AddonRepository
+import com.nuvio.tv.jarvis.addons.JarvisAddonUrl
 import com.nuvio.tv.jarvis.sources.WebshareClient
+import com.nuvio.tv.jarvis.sources.JarvisSourceLabels
+import com.nuvio.tv.jarvis.sources.WebshareFolder
 import com.nuvio.tv.ui.components.NuvioDialog
 import com.nuvio.tv.ui.theme.NuvioTheme
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -79,6 +87,7 @@ import kotlinx.coroutines.launch
 class AccountsViewModel @Inject constructor(
     val store: SecureAccountStore,
     private val webshare: WebshareClient,
+    private val addonRepository: AddonRepository,
     private val debridSettings: DebridSettingsDataStore,
     private val authManager: AuthManager
 ) : ViewModel() {
@@ -101,7 +110,31 @@ class AccountsViewModel @Inject constructor(
         values.forEach { (field, value) ->
             if (value.isNotBlank()) store.put("${service.id}.$field", value.trim())
         }
-        if (service.id == "webshare") {
+        if (service.kind == AccountKind.ADDON_MANIFEST) {
+            val manifestUrl = store.get("${service.id}.manifest_url").orEmpty()
+            val baseUrl = JarvisAddonUrl.normalize(manifestUrl)
+            if (baseUrl == null) {
+                _status.value = "${service.name}: manifest odkaz nie je platná URL."
+            } else {
+                _status.value = "${service.name}: inštalujem addon…"
+                viewModelScope.launch {
+                    when (val result = addonRepository.fetchAddon(baseUrl)) {
+                        is NetworkResult.Success -> {
+                            addonRepository.addAddon(baseUrl)
+                            _status.value = "${service.name}: addon nainštalovaný " +
+                                "(${result.data.displayName}). Katalógy/streamy nájdeš " +
+                                "v Addonoch a na Home."
+                        }
+                        is NetworkResult.Error ->
+                            _status.value = "${service.name}: addon sa nepodarilo " +
+                                "načítať (${result.message}). Skontroluj, či tvoja " +
+                                "aplikácia beží a manifest odkaz sedí; odkaz zostáva " +
+                                "uložený šifrovane v zariadení."
+                        NetworkResult.Loading -> Unit
+                    }
+                }
+            }
+        } else if (service.id == "webshare") {
             _status.value = "Prihlasujem do Webshare.cz…"
             viewModelScope.launch {
                 val error = webshare.login()
@@ -125,10 +158,23 @@ class AccountsViewModel @Inject constructor(
                 debridSettings.setProviderApiKey(DebridProviders.PREMIUMIZE_ID, "")
             }
             "nuvio" -> viewModelScope.launch { authManager.signOut() }
-            else -> store.clearService(service.id)
+            else -> {
+                if (service.kind == AccountKind.ADDON_MANIFEST) {
+                    JarvisAddonUrl.normalize(
+                        store.get("${service.id}.manifest_url").orEmpty()
+                    )?.let { baseUrl ->
+                        viewModelScope.launch { addonRepository.removeAddon(baseUrl) }
+                    }
+                }
+                store.clearService(service.id)
+            }
         }
         _status.value = "${service.name}: odpojené, údaje z zariadenia zmazané."
     }
+
+    /** Public Luna Webshare folder listing (no login needed, cached). */
+    suspend fun lunaFolder(): WebshareFolder? =
+        runCatching { webshare.folder(WebshareFolder.LUNA_IDENT) }.getOrNull()
 
     fun saveDebridKey(serviceId: String, key: String) {
         val providerId = when (serviceId) {
@@ -511,6 +557,21 @@ private fun AccountDialog(
                         onValueChange = { state.value = it }
                     )
                 }
+                if (service.id == "luna") {
+                    LunaFolderBrowser(
+                        viewModel = viewModel,
+                        onOpenFile = { ident ->
+                            runCatching {
+                                context.startActivity(
+                                    Intent(
+                                        Intent.ACTION_VIEW,
+                                        Uri.parse("https://webshare.cz/#/file/$ident/")
+                                    )
+                                )
+                            }
+                        }
+                    )
+                }
                 SettingsDialogActionRow {
                     SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
                     if (connected == true) {
@@ -520,7 +581,12 @@ private fun AccountDialog(
                         )
                     }
                     SettingsDialogActionButton(
-                        text = if (service.id == "webshare") "Uložiť a prihlásiť" else "Uložiť",
+                        text = when {
+                            service.id == "webshare" -> "Uložiť a prihlásiť"
+                            service.kind == AccountKind.ADDON_MANIFEST ->
+                                "Uložiť a nainštalovať addon"
+                            else -> "Uložiť"
+                        },
                         onClick = {
                             viewModel.save(
                                 service,
@@ -581,6 +647,81 @@ private fun AccountTextField(
                     ),
                     cursorBrush = SolidColor(NuvioTheme.colors.Primary)
                 )
+            }
+        }
+    }
+}
+
+/**
+ * Browsing/searching the public Luna Webshare folder inside the app.
+ * Listing only (name + size, cached, rate-limited in WebshareClient);
+ * tapping a file opens its Webshare page — the app never downloads or
+ * runs anything from the folder.
+ */
+@Composable
+private fun LunaFolderBrowser(
+    viewModel: AccountsViewModel,
+    onOpenFile: (String) -> Unit
+) {
+    var folder by remember { mutableStateOf<WebshareFolder?>(null) }
+    var loaded by remember { mutableStateOf(false) }
+    var query by remember { mutableStateOf("") }
+    LaunchedEffect(Unit) {
+        folder = viewModel.lunaFolder()
+        loaded = true
+    }
+    Column(
+        modifier = Modifier
+            .heightIn(max = 280.dp)
+            .verticalScroll(rememberScrollState()),
+        verticalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
+        Text(
+            text = "Webshare priečinok" +
+                (folder?.name?.let { " – $it" } ?: "") +
+                " (verejný, bez prihlásenia)",
+            style = MaterialTheme.typography.labelLarge,
+            color = JarvisTextSecondary
+        )
+        when {
+            !loaded -> Text(
+                text = "Načítavam obsah priečinka…",
+                style = MaterialTheme.typography.bodyMedium,
+                color = JarvisTextSecondary
+            )
+            folder == null -> Text(
+                text = "Obsah priečinka sa nepodarilo načítať (sieť/Webshare). " +
+                    "Priečinok otvoríš tlačidlom Otvoriť web.",
+                style = MaterialTheme.typography.bodyMedium,
+                color = JarvisTextSecondary
+            )
+            else -> {
+                AccountTextField(
+                    label = "Hľadať v priečinku",
+                    value = query,
+                    secret = false,
+                    onValueChange = { query = it }
+                )
+                val files = folder!!.search(query)
+                if (files.isEmpty()) {
+                    Text(
+                        text = "Nič sa nenašlo.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = JarvisTextSecondary
+                    )
+                }
+                files.forEach { file ->
+                    val size = JarvisSourceLabels.humanSize(file.sizeBytes)
+                    SettingsDialogActionRow(
+                        horizontalAlignment = androidx.compose.ui.Alignment.Start
+                    ) {
+                        SettingsDialogActionButton(
+                            text = file.name + if (size.isNotBlank()) " · $size" else "",
+                            onClick = { onOpenFile(file.ident) },
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
             }
         }
     }

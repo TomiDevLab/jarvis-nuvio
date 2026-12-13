@@ -48,6 +48,10 @@ class JarvisSourceLabelsTest {
                 .startsWith("https://webshare.cz/#/search?what=Film")
         )
         assertTrue(JarvisSourceLabels.webSearchUrl("hellspy", "Film").contains("hellspy.to"))
+        assertTrue(
+            JarvisSourceLabels.webSearchUrl("sktorrent", "Film 2024")
+                .startsWith("https://sktorrent.eu/torrent/browse.php?search=Film")
+        )
     }
 
     @Test
@@ -76,5 +80,32 @@ class JarvisSourceLabelsTest {
             "\$1\$salt1234\$.7mud6zlVsiUrHKq7J2lX/",
             Md5Crypt.crypt("test-password-123", "salt1234")
         )
+    }
+
+    @Test
+    fun `webshare folder xml parses name and files and searches`() {
+        // Shape of the real public /api/folder/ response (Luna folder).
+        val xml = """
+            <response><status>OK</status><name>Luna - Absolute Cinema 1.10.1</name>
+            <total>2</total><size>64505435</size>
+            <file><ident>Q2lx4kC9YP</ident><name>luna-1_10_1.apk</name>
+            <size>54505435</size><type>apk</type><password>0</password></file>
+            <file><ident>vid123</ident><name>Rozprávka 2024 1080p SK dabing.mkv</name>
+            <size>10000000</size><type>mkv</type><password>0</password></file>
+            </response>
+        """.trimIndent()
+        val folder = WebshareXml.parseFolder(WebshareFolder.LUNA_IDENT, xml)!!
+        assertEquals("Luna - Absolute Cinema 1.10.1", folder.name)
+        assertEquals(2, folder.files.size)
+        assertEquals(listOf("luna-1_10_1.apk"), folder.search("APK").map { it.name })
+        assertEquals(2, folder.search("").size)
+        // Only video files matching every title token become streams;
+        // app builds in the folder never do.
+        assertEquals(
+            listOf("Rozprávka 2024 1080p SK dabing.mkv"),
+            folder.matchingVideos("Rozpravka").map { it.name }
+        )
+        assertTrue(folder.matchingVideos("Luna").isEmpty())
+        assertNull(WebshareXml.parseFolder("x", "<response><status>ERROR</status></response>"))
     }
 }

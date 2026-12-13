@@ -16,6 +16,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -46,6 +47,7 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.AbsoluteAlignment
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -1051,7 +1053,7 @@ private fun RightStreamSection(
                             )
                         }
                         sharedStream == null && streams.isEmpty() -> {
-                            EmptyState(downloadMode)
+                            EmptyState(downloadMode, onRetry = onRetry)
                         }
                         else -> {
                             StreamsList(
@@ -1094,7 +1096,6 @@ private fun LoadingState(showAddonLogo: Boolean = true) {
     StreamsSkeletonList(showAddonLogo = showAddonLogo)
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 private fun ErrorState(
     message: String,
@@ -1123,35 +1124,12 @@ private fun ErrorState(
 
         Spacer(modifier = Modifier.height(NuvioTheme.spacing.xl))
 
-        var isFocused by remember { mutableStateOf(false) }
-        Card(
-            onClick = onRetry,
-            modifier = Modifier.onFocusChanged { isFocused = it.isFocused },
-            colors = CardDefaults.colors(
-                containerColor = NuvioTheme.colors.BackgroundCard,
-                focusedContainerColor = NuvioTheme.colors.Secondary
-            ),
-            border = CardDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(NuvioTheme.radii.sm)
-                )
-            ),
-            shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
-            scale = CardDefaults.scale(focusedScale = 1.02f)
-        ) {
-            Text(
-                text = stringResource(R.string.stream_retry),
-                style = MaterialTheme.typography.labelLarge,
-                color = if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary,
-                modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp)
-            )
-        }
+        StreamRetryButton(onRetry = onRetry)
     }
 }
 
 @Composable
-private fun EmptyState(downloadMode: Boolean) {
+private fun EmptyState(downloadMode: Boolean, onRetry: () -> Unit) {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
@@ -1175,6 +1153,47 @@ private fun EmptyState(downloadMode: Boolean) {
             style = MaterialTheme.typography.bodyMedium,
             color = NuvioTheme.extendedColors.textSecondary,
             textAlign = TextAlign.Center
+        )
+
+        Spacer(modifier = Modifier.height(NuvioTheme.spacing.xl))
+
+        // No sources is a dead end without this: Play must always land on
+        // sources, a player, or a clear error the user can retry from.
+        StreamRetryButton(onRetry = onRetry)
+    }
+}
+
+/**
+ * Retry for the empty/error source states. Foundation clickable (not a TV
+ * Card) so a finger tap on a phone and a focused remote OK both fire it.
+ */
+@Composable
+private fun StreamRetryButton(onRetry: () -> Unit) {
+    var isFocused by remember { mutableStateOf(false) }
+    val shape = RoundedCornerShape(NuvioTheme.radii.sm)
+    Box(
+        modifier = Modifier
+            .clip(shape)
+            .background(
+                if (isFocused) NuvioTheme.colors.Secondary
+                else NuvioTheme.colors.BackgroundCard
+            )
+            .then(
+                if (isFocused) {
+                    Modifier.border(NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs), shape)
+                } else {
+                    Modifier
+                }
+            )
+            .onFocusChanged { isFocused = it.isFocused }
+            .clickable(role = Role.Button, onClick = onRetry)
+            .padding(horizontal = 20.dp, vertical = 10.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text = stringResource(R.string.stream_retry),
+            style = MaterialTheme.typography.labelLarge,
+            color = if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary
         )
     }
 }

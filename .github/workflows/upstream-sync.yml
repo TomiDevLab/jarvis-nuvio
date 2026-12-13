@@ -1,4 +1,4 @@
-name: Upstream Sync (Nuvio + OpenTune)
+name: Upstream Sync (Nuvio + OpenTune + OpenTubeX)
 
 # Daily: pull new code from both upstreams into dev.
 # - homelessbrian/NuvioPlusIPTV (dev) merges into the fork root.
@@ -6,6 +6,11 @@ name: Upstream Sync (Nuvio + OpenTune)
 # Our changes (name Nuvio Jarvis, icon, sk/cs/de/en, modules, Music wiring)
 # are preserved by the merge. Clean merge -> push + build/release.
 # Conflict -> nothing is pushed or published; an issue is opened instead.
+# OpenTubeX (AGPL-3.0) is tracked by the opentubex job below: until a
+# youtube/ or opentubex/ module dir exists it only records the upstream
+# commit/latest release in .github/upstream-tracking.json and opens an
+# issue when a new release/commit appears; once integrated it subtree-pulls
+# like OpenTune. Its failure never blocks or breaks the main sync/release.
 
 on:
   schedule:
@@ -70,3 +75,90 @@ jobs:
           gh issue create \
             --title "Upstream sync conflict: ${{ steps.merge.outputs.conflict }} ($(date +%F))" \
             --body "Daily upstream sync hit a merge conflict with ${{ steps.merge.outputs.conflict }}. Nothing was pushed or published; the last good release stays current. Resolve manually: merge the upstream into dev, keep Nuvio Jarvis name/icon/languages/modules/Music wiring, then push."
+
+  opentubex:
+    # Independent of the main sync result (always), but after it, so the two
+    # jobs never push to dev at the same time.
+    needs: sync
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 0
+
+      - name: Track OpenTubeX upstream
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "TomiDevLab"
+          git config user.email "TomiDevLab@users.noreply.github.com"
+          TRACK=.github/upstream-tracking.json
+          UPSTREAM=https://github.com/OpenTubeX/OpenTubeX.git
+
+          # Default branch + its HEAD commit, and the latest release tag (if any).
+          SYMREF=$(git ls-remote --symref "$UPSTREAM" HEAD)
+          BRANCH=$(echo "$SYMREF" | awk '/^ref:/{sub("refs/heads/","",$2); print $2}')
+          COMMIT=$(echo "$SYMREF" | awk '$2=="HEAD"{print $1}')
+          RELEASE=$(gh api repos/OpenTubeX/OpenTubeX/releases/latest --jq .tag_name 2>/dev/null || true)
+          OLD_COMMIT=$(jq -r '.opentubex.commit // empty' "$TRACK")
+          OLD_RELEASE=$(jq -r '.opentubex.latestRelease // empty' "$TRACK")
+          echo "OpenTubeX $BRANCH @ $COMMIT (release: ${RELEASE:-none}); recorded: ${OLD_COMMIT:-none} / ${OLD_RELEASE:-none}"
+
+          if [ "$COMMIT" = "$OLD_COMMIT" ] && [ "$RELEASE" = "$OLD_RELEASE" ]; then
+            echo "No OpenTubeX change."
+            exit 0
+          fi
+          BASELINE=false
+          [ -z "$OLD_COMMIT" ] && BASELINE=true
+
+          # Integrated already? Then update the vendored subtree like OpenTune.
+          MODULE_DIR=""
+          for d in youtube opentubex; do [ -d "$d" ] && MODULE_DIR="$d" && break; done
+
+          record() {
+            jq --arg c "$COMMIT" --arg r "$RELEASE" --arg m "$MODULE_DIR" \
+              '.opentubex.commit=$c
+               | .opentubex.latestRelease=(if $r=="" then null else $r end)
+               | .opentubex.moduleDir=(if $m=="" then null else $m end)' \
+              "$TRACK" > "$TRACK.tmp" && mv "$TRACK.tmp" "$TRACK"
+          }
+          issue_once() {
+            local title="$1" body="$2"
+            if [ -z "$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')" ]; then
+              gh issue create --title "$title" --body "$body"
+            else
+              echo "Issue already open: $title"
+            fi
+          }
+
+          if [ -n "$MODULE_DIR" ] && [ "$BASELINE" = false ]; then
+            git remote add opentubex-upstream "$UPSTREAM" 2>/dev/null || true
+            git fetch opentubex-upstream "$BRANCH"
+            if ! git subtree pull --prefix="$MODULE_DIR" opentubex-upstream "$BRANCH" --squash -m "Sync OpenTubeX upstream"; then
+              git merge --abort || true
+              issue_once "Upstream sync conflict: OpenTubeX ($(date +%F))" \
+                "Daily sync could not merge OpenTubeX ($BRANCH @ $COMMIT) into $MODULE_DIR. Nothing was pushed or published; the last good release stays current. Resolve manually, keeping Jarvis graphics/name/languages and AGPL-3.0 license/attribution, then push and update .github/upstream-tracking.json."
+              exit 1
+            fi
+            record
+            git add "$TRACK"
+            git commit -m "Track OpenTubeX upstream $COMMIT" || true
+            git push origin dev
+            # Build/release only after a clean merge; a failed build publishes nothing.
+            gh workflow run jarvis-nuvio-build.yml --ref dev
+            exit 0
+          fi
+
+          # Not integrated yet (or first baseline record): record + notify, never touch the build.
+          record
+          git add "$TRACK"
+          git commit -m "Track OpenTubeX upstream $COMMIT"
+          git push origin dev
+          if [ "$BASELINE" = false ]; then
+            issue_once "OpenTubeX update available: ${RELEASE:-$COMMIT}" \
+              "OpenTubeX (AGPL-3.0) has a new ${RELEASE:+release $RELEASE / }commit $COMMIT on $BRANCH. The YouTube module is not integrated yet, so nothing was merged or published; the recorded state is in .github/upstream-tracking.json. Integrate it as a native module (youtube/ subtree, Jarvis graphics, license/attribution kept) and set the recorded commit to the integrated one; after that this workflow subtree-pulls updates automatically."
+          fi

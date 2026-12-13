@@ -21,6 +21,8 @@ data class UpdateUiState(
     val updateBannerEnabled: Boolean = false,
     val updateChannel: UpdateChannel = UpdateChannel.STABLE,
     val autoInstallEnabled: Boolean = false,
+    val autoCheckEnabled: Boolean = false,
+    val autoDownloadEnabled: Boolean = false,
     val autoInstallSupported: Boolean = false,
     val autoInstallNoticeEnabled: Boolean = false,
     val optimizeDuringInstall: Boolean = false,
@@ -57,6 +59,10 @@ class UpdateViewModel @Inject constructor() : ViewModel() {
     fun openUnknownSourcesSettings() = Unit
 
     fun setAutoInstallEnabled(enabled: Boolean) = Unit
+
+    fun setAutoCheckEnabled(enabled: Boolean) = Unit
+
+    fun setAutoDownloadEnabled(enabled: Boolean) = Unit
 
     fun setAutoInstallNoticeEnabled(enabled: Boolean) = Unit
 

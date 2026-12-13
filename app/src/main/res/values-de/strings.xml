@@ -2271,6 +2271,10 @@
     <string name="about_update_auto_install_subtitle">Neue Versionen im Hintergrund herunterladen und installieren, während das Gerät im Leerlauf ist</string>
     <string name="about_update_auto_install_title">Updates automatisch installieren</string>
     <string name="about_update_banner_subtitle">Ein Banner anzeigen, wenn eine neue Version verfügbar ist</string>
+    <string name="about_update_auto_check_title">Automatisch nach Updates suchen</string>
+    <string name="about_update_auto_check_subtitle">Im Hintergrund nach einer neuen Version suchen</string>
+    <string name="about_update_auto_download_title">Updates automatisch herunterladen</string>
+    <string name="about_update_auto_download_subtitle">Neue Version im Hintergrund herunterladen; vor der Installation wird gefragt</string>
     <string name="about_update_banner_title">Automatisches Update-Banner</string>
     <string name="about_update_channel_subtitle">Art der zu erhaltenden App-Updates auswählen</string>
     <string name="about_update_channel_title">Update-Kanal</string>

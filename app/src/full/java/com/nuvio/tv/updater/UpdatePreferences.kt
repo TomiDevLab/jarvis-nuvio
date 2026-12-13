@@ -38,6 +38,8 @@ class UpdatePreferences @Inject constructor(
     private val updateBannerEnabledKey = booleanPreferencesKey("update_banner_enabled")
     private val updateChannelKey = stringPreferencesKey("update_channel")
     private val autoInstallEnabledKey = booleanPreferencesKey("auto_install_enabled")
+    private val autoCheckEnabledKey = booleanPreferencesKey("auto_check_enabled")
+    private val autoDownloadEnabledKey = booleanPreferencesKey("auto_download_enabled")
     private val downloadedTagKey = stringPreferencesKey("downloaded_release_tag")
     private val downloadedApkPathKey = stringPreferencesKey("downloaded_apk_path")
     private val autoInstalledTagKey = stringPreferencesKey("auto_installed_release_tag")
@@ -64,6 +66,16 @@ class UpdatePreferences @Inject constructor(
 
     val autoInstallEnabled: Flow<Boolean> = dataStore.data.map { prefs ->
         prefs[autoInstallEnabledKey] ?: false
+    }
+
+    /** Automatic (non-manual) checks for a new GitHub release. On by default, as before this toggle existed. */
+    val autoCheckEnabled: Flow<Boolean> = dataStore.data.map { prefs ->
+        prefs[autoCheckEnabledKey] ?: true
+    }
+
+    /** Download a found update in the background (install still asks, unless auto-install is on). On by default. */
+    val autoDownloadEnabled: Flow<Boolean> = dataStore.data.map { prefs ->
+        prefs[autoDownloadEnabledKey] ?: true
     }
 
     /** Release tag and APK path of the update already downloaded, if any, so it survives the app being closed. */
@@ -136,6 +148,14 @@ class UpdatePreferences @Inject constructor(
         dataStore.edit { prefs ->
             prefs[updateBannerEnabledKey] = enabled
         }
+    }
+
+    suspend fun setAutoCheckEnabled(enabled: Boolean) {
+        dataStore.edit { prefs -> prefs[autoCheckEnabledKey] = enabled }
+    }
+
+    suspend fun setAutoDownloadEnabled(enabled: Boolean) {
+        dataStore.edit { prefs -> prefs[autoDownloadEnabledKey] = enabled }
     }
 
     suspend fun setAutoInstallEnabled(enabled: Boolean) {

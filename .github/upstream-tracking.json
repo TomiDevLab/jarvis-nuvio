@@ -1,0 +1,10 @@
+{
+  "_comment": "Recorded upstream state for modules not (yet) merged by subtree. Maintained by .github/workflows/upstream-sync.yml (opentubex job); only updated when the upstream commit or latest release changes. NuvioPlusIPTV and OpenTune are merged directly into dev/opentune, so they need no record here. When OpenTubeX is integrated as a subtree (youtube/ or opentubex/), set its commit to the integrated upstream commit and the job will subtree-pull newer commits.",
+  "opentubex": {
+    "repo": "OpenTubeX/OpenTubeX",
+    "license": "AGPL-3.0",
+    "moduleDir": null,
+    "commit": null,
+    "latestRelease": null
+  }
+}

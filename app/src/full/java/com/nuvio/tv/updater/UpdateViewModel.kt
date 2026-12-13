@@ -43,6 +43,8 @@ data class UpdateUiState(
     val updateBannerEnabled: Boolean = true,
     val updateChannel: UpdateChannel = UpdateChannel.STABLE,
     val autoInstallEnabled: Boolean = false,
+    val autoCheckEnabled: Boolean = true,
+    val autoDownloadEnabled: Boolean = true,
     val autoInstallSupported: Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S,
     val autoInstallNoticeEnabled: Boolean = true,
     /** Updates the user installs carry dex metadata; off sends them through the system installer screen. */
@@ -71,6 +73,8 @@ class UpdateViewModel @Inject constructor(
             val enabled = updatePreferences.updateBannerEnabled.first()
             val channel = updatePreferences.getOrInitializeUpdateChannel()
             val autoInstallEnabled = updatePreferences.autoInstallEnabled.first()
+            val autoCheckEnabled = updatePreferences.autoCheckEnabled.first()
+            val autoDownloadEnabled = updatePreferences.autoDownloadEnabled.first()
             val autoInstallNoticeEnabled = updatePreferences.autoInstallNoticeEnabled.first()
             val optimizeDuringInstall = updatePreferences.optimizeDuringInstall.first()
             _uiState.update {
@@ -78,6 +82,8 @@ class UpdateViewModel @Inject constructor(
                     updateBannerEnabled = enabled,
                     updateChannel = channel,
                     autoInstallEnabled = autoInstallEnabled,
+                    autoCheckEnabled = autoCheckEnabled,
+                    autoDownloadEnabled = autoDownloadEnabled,
                     autoInstallNoticeEnabled = autoInstallNoticeEnabled,
                     optimizeDuringInstall = optimizeDuringInstall
                 )
@@ -85,14 +91,14 @@ class UpdateViewModel @Inject constructor(
             downloadStore.clearIfInstalled()
             consumeAutoInstalledUpdate()
             syncBackgroundJobs()
-            if (enabled && !BuildConfig.IS_DEBUG_BUILD) {
+            if (enabled && autoCheckEnabled && !BuildConfig.IS_DEBUG_BUILD) {
                 checkForUpdates(force = false, showNoUpdateFeedback = false)
             }
         }
     }
 
     fun checkForUpdates(force: Boolean, showNoUpdateFeedback: Boolean) {
-        if (!force && !_uiState.value.updateBannerEnabled) return
+        if (!force && !_uiState.value.autoCheckEnabled) return
 
         updateCheckJob?.cancel()
         updateCheckJob = viewModelScope.launch {
@@ -121,7 +127,10 @@ class UpdateViewModel @Inject constructor(
                     val installedUpdate = _uiState.value.installedUpdate?.let { installed ->
                         if (installed.tag == update.tag) update else installed
                     }
-                    if (remoteNewer && downloadedFile == null && update.tag != dismissedTag && !BuildConfig.IS_DEBUG_BUILD) {
+                    val stateNow = _uiState.value
+                    if (remoteNewer && downloadedFile == null && update.tag != dismissedTag && !BuildConfig.IS_DEBUG_BUILD &&
+                        (stateNow.autoDownloadEnabled || stateNow.autoInstallEnabled)
+                    ) {
                         UpdateJobService.scheduleCheckNow(context, manual = force)
                     }
                     val shouldShow = UpdateBannerPolicy.shouldShow(
@@ -403,6 +412,25 @@ class UpdateViewModel @Inject constructor(
         viewModelScope.launch { updatePreferences.setOptimizeDuringInstall(enabled) }
     }
 
+    fun setAutoCheckEnabled(enabled: Boolean) {
+        _uiState.update { it.copy(autoCheckEnabled = enabled) }
+        viewModelScope.launch {
+            updatePreferences.setAutoCheckEnabled(enabled)
+            syncBackgroundJobs()
+            if (enabled && !BuildConfig.IS_DEBUG_BUILD) {
+                checkForUpdates(force = false, showNoUpdateFeedback = false)
+            }
+        }
+    }
+
+    fun setAutoDownloadEnabled(enabled: Boolean) {
+        _uiState.update { it.copy(autoDownloadEnabled = enabled) }
+        viewModelScope.launch {
+            updatePreferences.setAutoDownloadEnabled(enabled)
+            syncBackgroundJobs()
+        }
+    }
+
     fun setAutoInstallEnabled(enabled: Boolean) {
         _uiState.update { it.copy(autoInstallEnabled = enabled) }
         viewModelScope.launch {
@@ -414,11 +442,14 @@ class UpdateViewModel @Inject constructor(
         }
     }
 
-    // Background checks run while the banner or automatic installs are on; the idle install job only with the latter.
+    // Background checks run while auto-check is on and something can use the result (banner,
+    // auto-download or auto-install); the idle install job only with auto-install.
     private fun syncBackgroundJobs() {
         if (BuildConfig.IS_DEBUG_BUILD) return
         val state = _uiState.value
-        if (state.updateBannerEnabled || state.autoInstallEnabled) {
+        if (state.autoCheckEnabled &&
+            (state.updateBannerEnabled || state.autoDownloadEnabled || state.autoInstallEnabled)
+        ) {
             UpdateJobService.schedulePeriodicCheck(context)
         } else {
             UpdateJobService.cancelPeriodicCheck(context)

@@ -1381,6 +1381,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             add(Screen.Sports.route)
                             add(Screen.Calendar.route)
                             add(Screen.DownloadsPage.route)
+                            add(Screen.Statistics.route)
                             add(Screen.Search.route)
                             add(Screen.Library.route)
                             com.nuvio.tv.modules.AppModuleRegistry.modules.filter { it.inMainMenu }.forEach { add(Screen.Module.createRoute(it.id)) }

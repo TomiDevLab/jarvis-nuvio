@@ -48,6 +48,7 @@ object AppModuleRegistry {
         AppModule("recordings", R.string.module_recordings, R.string.module_recordings_desc, "⏺", ModuleKind.NATIVE, route = Screen.Recordings.route),
         AppModule("downloads", R.string.module_downloads, R.string.module_downloads_desc, "⬇", ModuleKind.NATIVE, route = Screen.DownloadsPage.route),
         // Future slots: hidden unless the user enables "show upcoming".
+        AppModule("statistics", R.string.module_statistics, R.string.module_statistics_desc, "📊", ModuleKind.NATIVE, route = Screen.Statistics.route, enabledByDefault = true, customName = "Štatistiky", inMainMenu = true),
         AppModule("music", R.string.module_music, R.string.module_music_desc, "🎵", ModuleKind.NATIVE_ACTIVITY, activityClass = "com.opentune.MainActivity", enabledByDefault = true, customName = "Music", inMainMenu = true),
         AppModule("youtube", R.string.module_youtube, R.string.module_coming_soon_desc, "▶", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true),
         AppModule("podcasts", R.string.module_podcasts, R.string.module_coming_soon_desc, "🎙", ModuleKind.COMING_SOON, enabledByDefault = false, inMainMenu = true)

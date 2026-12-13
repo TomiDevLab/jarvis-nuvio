@@ -178,6 +178,8 @@ sealed class Screen(val route: String) {
     data object RecordingSettings : Screen("recording_settings")
     /** Live TV fork: release dates of your shows and movies. */
     data object Calendar : Screen("calendar")
+    /** Statistics in one place: viewing, Music, YouTube, Live TV, downloads, streaks. */
+    data object Statistics : Screen("statistics")
     /** Live TV fork: scores, schedules and where to watch. */
     data object Sports : Screen("sports")
     data object Tracking : Screen("trakt")

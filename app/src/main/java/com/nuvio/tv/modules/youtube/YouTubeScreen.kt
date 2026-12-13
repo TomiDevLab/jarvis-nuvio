@@ -593,8 +593,15 @@ private fun YouTubeDetail(
     }
 
     val player = remember(video.id) { ExoPlayer.Builder(context).build() }
+    val watchStartedAtMs = remember(video.id) { System.currentTimeMillis() }
     DisposableEffect(player) {
-        onDispose { player.release() }
+        onDispose {
+            // Position reached is the honest watched-time proxy (seeks aside).
+            val watchedMs = runCatching { player.currentPosition }.getOrDefault(0L)
+                .coerceAtLeast(0L)
+            YouTubeStatsHook.recordDuration(context, effective, watchStartedAtMs, watchedMs)
+            player.release()
+        }
     }
     LaunchedEffect(video.id, retry) {
         resolving = true

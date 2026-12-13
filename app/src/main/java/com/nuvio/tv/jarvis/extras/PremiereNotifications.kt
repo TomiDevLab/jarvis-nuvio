@@ -29,6 +29,7 @@ object PremiereNotifications {
     private const val CHANNEL_ID = "jarvis_premieres"
     private const val PREFS = "jarvis_premiere_notifications"
     private const val K_SCHEDULED = "scheduled_keys"
+    private const val K_ALARMS = "scheduled_alarms"
     private const val WINDOW_MS = 7L * 24 * 3_600_000L
     private const val MAX_ALARMS = 40
 
@@ -81,6 +82,9 @@ object PremiereNotifications {
             }.onSuccess {
                 already.add(key)
                 scheduled++
+                persistAlarm(app, key, fireMs, entry.title,
+                    listOfNotNull(entry.episodeCode, entry.episodeTitle, entry.network)
+                        .joinToString(" · "))
             }
         }
         // Keep the dedup set bounded: drop keys whose fire time has passed.
@@ -88,6 +92,46 @@ object PremiereNotifications {
             (key.substringAfterLast('@').toLongOrNull() ?: 0L) > now - WINDOW_MS
         }.toSet()
         prefs.edit().putStringSet(K_SCHEDULED, kept).apply()
+    }
+
+    /** Persist one alarm so it can be re-armed after a device restart. */
+    private fun persistAlarm(context: Context, key: String, fireMs: Long, title: String, text: String) {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val lines = prefs.getStringSet(K_ALARMS, emptySet()).orEmpty().toMutableSet()
+        lines.removeAll { it.substringBefore('|') == key }
+        lines.add(listOf(key, fireMs.toString(), title, text)
+            .joinToString("|") { it.replace("|", "/") })
+        prefs.edit().putStringSet(K_ALARMS, lines).apply()
+    }
+
+    /** Re-arm persisted premiere alarms after BOOT_COMPLETED. */
+    fun reschedulePersisted(context: Context) {
+        val app = context.applicationContext
+        if (!enabled(app) || !canNotify(app)) return
+        val prefs = app.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val now = System.currentTimeMillis()
+        val alarmManager = app.getSystemService(AlarmManager::class.java) ?: return
+        val kept = mutableSetOf<String>()
+        for (line in prefs.getStringSet(K_ALARMS, emptySet()).orEmpty()) {
+            val parts = line.split("|", limit = 4)
+            if (parts.size < 4) continue
+            val (key, fireText, title, text) = parts
+            val fireMs = fireText.toLongOrNull() ?: continue
+            if (fireMs <= now) continue
+            val intent = Intent(app, PremiereAlarmReceiver::class.java).apply {
+                putExtra(PremiereAlarmReceiver.EXTRA_TITLE, title)
+                putExtra(PremiereAlarmReceiver.EXTRA_TEXT, text)
+                putExtra(PremiereAlarmReceiver.EXTRA_KEY, key)
+            }
+            val pending = PendingIntent.getBroadcast(
+                app, key.hashCode(), intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+            runCatching {
+                alarmManager.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, fireMs, pending)
+            }.onSuccess { kept.add(line) }
+        }
+        prefs.edit().putStringSet(K_ALARMS, kept).apply()
     }
 
     internal fun isPremiere(entry: CalendarEntry): Boolean =
@@ -124,6 +168,10 @@ object PremiereNotifications {
 
 class PremiereAlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
+            PremiereNotifications.reschedulePersisted(context)
+            return
+        }
         PremiereNotifications.notify(
             context,
             intent.getStringExtra(EXTRA_TITLE).orEmpty(),

@@ -343,7 +343,11 @@
         <!-- Jarvis extras: premiere notification alarms for saved titles. -->
         <receiver
             android:name=".jarvis.extras.PremiereAlarmReceiver"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
 
         <profileable android:shell="true" />
     </application>

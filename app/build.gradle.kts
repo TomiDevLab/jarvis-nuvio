@@ -137,7 +137,9 @@ android {
     ndkVersion = "29.0.14206865"
 
     defaultConfig {
-        applicationId = "com.nuvio.tv"
+        // Nuvio Jarvis fork: own applicationId so it installs beside official Nuvio
+        // instead of failing as an invalid package over their different signature. Namespace stays com.nuvio.tv (code package).
+        applicationId = "com.tomidevlab.nuviojarvis"
         testInstrumentationRunner = providers.gradleProperty("nuvioTestInstrumentationRunner")
             .orElse("androidx.test.runner.AndroidJUnitRunner")
             .get()
@@ -211,7 +213,7 @@ android {
         }
         create("playstore") {
             dimension = "distribution"
-            applicationId = "com.nuvio.app"
+            applicationId = "com.tomidevlab.nuviojarvis.playstore"
             buildConfigField("boolean", "FEATURE_PLUGINS_ENABLED", "false")
             buildConfigField("boolean", "FEATURE_IN_APP_UPDATES_ENABLED", "false")
             buildConfigField("boolean", "FEATURE_IN_APP_TRAILERS_ENABLED", "false")
@@ -453,16 +455,17 @@ if (livetvIsTestBuild) {
 androidComponents {
     onVariants(selector().withBuildType("debug")) { variant ->
         val isPlaystore = variant.productFlavors.any { it.second == "playstore" }
-        variant.applicationId.set(if (isPlaystore) "com.nuvio.appdebug" else "com.nuvio.livetv")
+        variant.applicationId.set(if (isPlaystore) "com.tomidevlab.nuviojarvis.appdebug" else "com.tomidevlab.nuviojarvis")
     }
-    // Live TV fork: release builds get their own app ID too, so they install next to official
-    // Nuvio and update the fork's earlier builds in place.
+    // Nuvio Jarvis: release builds use com.tomidevlab.nuviojarvis so they install next to
+    // official Nuvio (different signature); sharing official Nuvio's ID made Android
+    // reject the APK as an invalid package on devices with official Nuvio installed.
     onVariants(selector().withBuildType("release")) { variant ->
         val isPlaystore = variant.productFlavors.any { it.second == "playstore" }
         // Test builds (-PlivetvTestBuild=true) get their own ID, so they install next to the
         // real app instead of replacing it.
         val testBuild = (findProperty("livetvTestBuild") as String?)?.toBoolean() == true
-        if (!isPlaystore) variant.applicationId.set(if (testBuild) "com.nuvio.livetv.test" else "com.nuvio.livetv")
+        if (!isPlaystore) variant.applicationId.set(if (testBuild) "com.tomidevlab.nuviojarvis.test" else "com.tomidevlab.nuviojarvis")
     }
     // Only the full flavor ships the in-app updater.
     onVariants(selector().withFlavor("distribution" to "full")) { variant ->

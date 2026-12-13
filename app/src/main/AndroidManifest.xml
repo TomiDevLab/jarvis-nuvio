@@ -181,6 +181,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="nuvio" />
+                <!-- Own scheme so Jarvis-generated links open Nuvio Jarvis, not official Nuvio. -->
+                <data android:scheme="nuviojarvis" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />

@@ -9,8 +9,8 @@ Android TV emulator. The example uses serial emulator-5588 and an x86_64 build:
   gradlew :app:assembleFullDebug :app:assembleFullDebugAndroidTest -PfastTsRewind=true -Pandroid.injected.build.abi=x86_64
   adb -s emulator-5588 install -r -t -g app/build/intermediates/apk/full/debug/app-full-universal-debug.apk
   adb -s emulator-5588 install -r -t -g app/build/intermediates/apk/androidTest/full/debug/app-full-debug-androidTest.apk
-  adb -s emulator-5588 shell am instrument -w -e class com.nuvio.tv.livetv.player.FastTuneEmulatorTest -e fixtureBase http://10.0.2.2:18961 -e fixtureLabel sample -e fixtureModes off,on,on,off -e fixtureSeconds 61 -e fixtureControls true com.nuvio.livetv.test/androidx.test.runner.AndroidJUnitRunner
-  adb -s emulator-5588 pull /sdcard/Android/data/com.nuvio.livetv/files/fast-rewind-sample.jsonl .
+  adb -s emulator-5588 shell am instrument -w -e class com.nuvio.tv.livetv.player.FastTuneEmulatorTest -e fixtureBase http://10.0.2.2:18961 -e fixtureLabel sample -e fixtureModes off,on,on,off -e fixtureSeconds 61 -e fixtureControls true com.tomidevlab.nuviojarvis.test/androidx.test.runner.AndroidJUnitRunner
+  adb -s emulator-5588 pull /sdcard/Android/data/com.tomidevlab.nuviojarvis/files/fast-rewind-sample.jsonl .
   curl http://127.0.0.1:18961/stats
 
 Use the generated full/debug output-metadata.json for the APK filename when ABI

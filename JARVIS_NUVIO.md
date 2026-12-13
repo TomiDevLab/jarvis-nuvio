@@ -23,6 +23,14 @@ APKs built by `.github/workflows/jarvis-nuvio-build.yml`:
 The x86 splits are built in a second pass (`-PjarvisAbis=x86_64,x86`) so the
 universal APK does not grow by the x86 native libraries.
 
+Application ID is `com.tomidevlab.nuviojarvis`, so Nuvio Jarvis installs
+beside official Nuvio on phone and TV (sharing official Nuvio's ID with a
+different signature made Android reject the APK as an invalid package).
+First install needs a fresh sign-in; Nuvio sync restores settings/library.
+Stable release assets: `JarvisNuvio-universal.apk` (Downloader/TV, biggest),
+`JarvisNuvio-arm64-v8a.apk` (smaller, most TVs/phones) and
+`JarvisNuvio-armeabi-v7a.apk` (32-bit TV boxes).
+
 Later stages (not in this codebase): iOS/iPadOS/Apple TV, desktop
 (Windows/macOS/Linux) and web.
 

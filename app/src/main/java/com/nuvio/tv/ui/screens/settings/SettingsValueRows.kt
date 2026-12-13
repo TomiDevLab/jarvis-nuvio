@@ -339,7 +339,7 @@ private fun SliderStepButton(
             .settingsClickable(enabled = enabled, onClick = onClick)
             .semantics {
                 role = Role.Button
-                contentDescription = contentDescription
+                this.contentDescription = contentDescription
             },
         contentAlignment = Alignment.Center
     ) {

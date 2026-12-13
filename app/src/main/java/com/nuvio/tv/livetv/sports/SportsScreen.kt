@@ -1741,12 +1741,13 @@ private fun NowPlayingPanel(
     val plays = rememberScoringPlays(ev, settings.hideScores, viewModel)
     val sport = SportsCatalog.league(ev.leagueId)?.sport ?: Sport.OTHER
     val compactPanel = isCompactSportsWidth()
-    if (compactPanel) Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(matches, settings, playingKey, plays, sport, match, Modifier.fillMaxWidth(), Modifier.fillMaxWidth()) }
-    else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(matches, settings, playingKey, plays, sport, match, Modifier.weight(1f), Modifier.width(132.dp)) }
+    if (compactPanel) Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(ev, matches, settings, playingKey, plays, sport, match, Modifier.fillMaxWidth(), Modifier.fillMaxWidth()) }
+    else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(ev, matches, settings, playingKey, plays, sport, match, Modifier.weight(1f), Modifier.width(132.dp)) }
 }
 
 @Composable
 private fun NowPlayingBoxes(
+    ev: SportsEvent,
     matches: Map<String, List<ChannelMatch>>,
     settings: SportsSettings,
     playingKey: String?,

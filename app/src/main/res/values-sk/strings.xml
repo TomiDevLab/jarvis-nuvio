@@ -406,6 +406,7 @@
     <string name="settings_layout">Rozloženie</string>
     <string name="settings_plugins">Pluginy</string>
     <string name="settings_plugins_subtitle">Repozitáre a poskytovatelia</string>
+    <string name="settings_accounts_title">Účty</string>
     <string name="settings_integration">Integrácie</string>
     <string name="settings_playback">Prehrávanie</string>
     <string name="settings_trakt_subtitle">Otvoriť obrazovku pripojenia Trakt</string>

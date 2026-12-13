@@ -112,6 +112,7 @@ class StreamScreenViewModel @Inject constructor(
     private val torrentService: TorrentService,
     private val usenetSourceSettings: com.nuvio.tv.core.usenet.UsenetSourceSettings,
     private val serverStreams: ServerStreams,
+    private val jarvisSourcesStreams: com.nuvio.tv.jarvis.sources.JarvisSourcesStreams,
     private val serverPlayback: ServerPlayback,
     party: com.nuvio.tv.core.party.PartyRepository,
     profileManager: com.nuvio.tv.core.profile.ProfileManager,
@@ -976,7 +977,7 @@ class StreamScreenViewModel @Inject constructor(
                 )
                 // Your provider's copies are listed for downloading too; picking one hands it to the
                 // On Demand downloader, which checks provider access itself.
-                val sources = OnDemandStreams.withOnDemand(
+                val onDemandSources = OnDemandStreams.withOnDemand(
                     context = context,
                     source = catalogSources,
                     type = contentType,
@@ -985,6 +986,15 @@ class StreamScreenViewModel @Inject constructor(
                     episode = episode,
                     title = contentName ?: title,
                     year = year
+                )
+                // CZ/SK sources the user connected in Settings -> Účty
+                // (Webshare.cz streams; Kra/Torrent/Hellspy search links).
+                val sources = jarvisSourcesStreams.withJarvisSources(
+                    source = onDemandSources,
+                    title = contentName ?: title,
+                    year = year,
+                    season = season,
+                    episode = episode
                 )
                 sources.collect { result ->
                     when (result) {

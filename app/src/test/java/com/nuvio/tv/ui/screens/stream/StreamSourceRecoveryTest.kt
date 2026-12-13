@@ -106,6 +106,9 @@ class StreamSourceRecoveryTest {
                     every { sources(any(), any(), any(), any(), any()) } returns emptyList()
                     every { preferredSourceNames(any(), any()) } returns emptySet()
                 },
+                jarvisSourcesStreams = mockk {
+                    every { withJarvisSources(any(), any(), any(), any(), any()) } answers { firstArg() }
+                },
                 serverPlayback = mockk(relaxed = true),
                 party = party,
                 profileManager = mockk { every { activeProfileId } returns MutableStateFlow(1) },

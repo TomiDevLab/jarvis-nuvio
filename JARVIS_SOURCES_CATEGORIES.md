@@ -13,10 +13,27 @@ v zariadení (Keystore/EncryptedSharedPreferences), nikdy sync ani repo.
 Žiadny bundlovaný obsah ani účty. Rešpektovať podmienky a rate limity;
 kde nie je použiteľné API, len search/link integrácia + úprimný report.
 
-- [ ] Webshare.cz — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
-- [ ] Kra.sk — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
-- [ ] Torrent.sk — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
-- [ ] Hellspy — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
+- [x] Webshare.cz — IMPLEMENTOVANÉ (feat/sources-accounts): prihlásenie vlastným
+  účtom cez Webshare API (salt → sha1(md5crypt(heslo, salt)) → token `wst`),
+  údaje aj token len šifrovane v zariadení (Android Keystore AES-GCM,
+  `SecureAccountStore`; bez deprecated security-crypto), hľadanie
+  `/api/search/` (video, sort rating, cache 10 min, serializované volania
+  min. 800 ms, timeouty), výsledky medzi zdrojmi streamov s kvalitou a
+  CZ/SK dabingom/titulkov z názvu súboru, priamy odkaz (`file_link`,
+  video_stream) len pre najlepších 6, ostatné otvárajú stránku súboru.
+  Bez VIP môže služba prehrávanie obmedziť. Neoverené na zariadení ani
+  s reálnym účtom — overiť prihlásenie, hľadanie a prehrávanie.
+- [~] Kra.sk — ČIASTOČNE: použiteľné verejné API sa nenašlo. Vlastné údaje
+  šifrovane v zariadení, medzi zdrojmi streamov odkaz na predvyplnené
+  hľadanie na webe (cesta best-effort, neoverená), úprimná poznámka v UI.
+  Priame prehrávanie v aplikácii nie je možné.
+- [~] Torrent.sk — ČIASTOČNE: ako Kra.sk (bez verejného API, search/link).
+- [~] Hellspy — ČIASTOČNE: ako Kra.sk; Hellspy je dnes vyhľadávač odkazov
+  bez použiteľného verejného API (search/link, poznámka v UI).
+
+Zdroje sa zapínajú pripojením v Nastavenia → Účty; nepripojený zdroj
+negeneruje žiadnu sieťovú prevádzku ani riadky v zozname streamov.
+Žiadny bundlovaný obsah ani účty.
 
 Každý titul zobrazuje zdroj, kvalitu a dabing/titulky. Automatický výber
 streamu s failoverom na ďalší zdroj, ak prehrávanie nezačne (existujúce
@@ -288,13 +305,23 @@ na zariadení (QR/link, e-mail, pokračovať bez účtu).
 
 ## Účty (Nastavenia → Účty) — stav
 
-Len oficiálne OAuth/prihlásenie, tokeny bezpečne len v zariadení, nikdy
-sync/repo, odpojenie/zmazanie. Existuje: Nuvio účet, Trakt nastavenia,
-YouTube Music účet v Music (OpenTune). Ďalšia etapa: jednotná stránka
-Nastavenia → Účty so stavom pripojenia pre Spotify (pozor: limity
-prehrávania cez Web API/SDK, Premium), YouTube Music, YouTube, Trakt,
-Last.fm/ListenBrainz, Subsonic, Webshare/Kra/Hellspy, Nuvio; kde nie je
-verejné API/oficiálne prihlásenie tretej strany, úprimne označiť limit.
+IMPLEMENTOVANÉ (feat/sources-accounts): jednotná stránka Nastavenia → Účty
+(sekcie Zdroje streamov + Účty a služby) so stavom Pripojené/Nepripojené/
+Len odkaz, pripojením aj odpojením/zmazaním pre: Spotify, YouTube Music,
+YouTube, TMDB, IMDb, ČSFD, Letterboxd, Simkl, Real-Debrid, Premiumize,
+Google Drive, Trakt, Last.fm, Jellyfin, Plex, Nuvio + Webshare.cz/Kra.sk/
+Torrent.sk/Hellspy. Tokeny/údaje len šifrovane v zariadení (Keystore
+AES-GCM), nikdy sync/repo. Existujúce toky sa neduplikujú: Trakt device
+flow, Simkl PIN, Real-Debrid/Premiumize API kľúče v Debrid nastaveniach,
+Jellyfin/Plex servery (vrátane Plex kódu), Nuvio účet. Kde oficiálne
+OAuth vyžaduje registrovanú aplikáciu/client secret (Spotify, YouTube/
+YouTube Music, Google Drive) alebo API nie je verejné (Letterboxd len na
+pozvanie, Last.fm vlastný API účet), je zadanie vlastného tokenu/kľúča +
+odkaz a úprimná poznámka; IMDb a ČSFD nemajú verejné prihlásenie/API —
+len odkaz, nič sa neukladá. Uložené tokeny Spotify/YouTube/Drive/TMDB/
+Letterboxd/Last.fm zatiaľ nie sú napojené na ďalšie funkcie (len bezpečné
+uloženie + stav) — napojenie je ďalšia etapa podľa konkrétnej funkcie.
+Neoverené na zariadení ani CI buildom v tejto etape.
 
 ## Ďalšie účty + Rotten Tomatoes
 

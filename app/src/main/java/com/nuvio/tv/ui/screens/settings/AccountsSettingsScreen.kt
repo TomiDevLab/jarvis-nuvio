@@ -1,0 +1,587 @@
+@file:OptIn(ExperimentalTvMaterial3Api::class)
+
+package com.nuvio.tv.ui.screens.settings
+
+import android.content.Intent
+import android.net.Uri
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.Link
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.text.style.TextDirection
+import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import androidx.tv.material3.Card
+import androidx.tv.material3.CardDefaults
+import androidx.tv.material3.ExperimentalTvMaterial3Api
+import androidx.tv.material3.MaterialTheme
+import androidx.tv.material3.Text
+import com.nuvio.tv.core.auth.AuthManager
+import com.nuvio.tv.core.debrid.DebridProviders
+import com.nuvio.tv.data.local.DebridSettingsDataStore
+import com.nuvio.tv.data.mediaserver.ServerConnection
+import com.nuvio.tv.domain.model.AuthState
+import com.nuvio.tv.domain.model.DebridSettings
+import com.nuvio.tv.jarvis.accounts.AccountKind
+import com.nuvio.tv.jarvis.accounts.AccountService
+import com.nuvio.tv.jarvis.accounts.AccountServices
+import com.nuvio.tv.jarvis.accounts.SecureAccountStore
+import com.nuvio.tv.jarvis.sources.WebshareClient
+import com.nuvio.tv.ui.components.NuvioDialog
+import com.nuvio.tv.ui.theme.NuvioTheme
+import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+
+/**
+ * Settings → Účty: one page with the connected state of every account the
+ * user asked for, plus the CZ/SK stream sources. Existing integrations
+ * (Trakt, Simkl, Real-Debrid, Premiumize, Jellyfin, Plex, Nuvio) expose
+ * their real state and flows here instead of being duplicated; the rest
+ * use encrypted-on-device token/credential entry or an honest link-only
+ * limit note (see AccountServices). Nothing is synced or bundled.
+ */
+@HiltViewModel
+class AccountsViewModel @Inject constructor(
+    val store: SecureAccountStore,
+    private val webshare: WebshareClient,
+    private val debridSettings: DebridSettingsDataStore,
+    private val authManager: AuthManager
+) : ViewModel() {
+    val storeVersion: StateFlow<Long> = store.version
+    val debrid: StateFlow<DebridSettings?> = MutableStateFlow<DebridSettings?>(null).also { flow ->
+        viewModelScope.launch { debridSettings.settings.collect { flow.value = it } }
+    }
+    val authState: StateFlow<AuthState> = authManager.authState
+
+    private val _status = MutableStateFlow<String?>(null)
+    val status: StateFlow<String?> = _status.asStateFlow()
+
+    fun isStored(service: AccountService): Boolean =
+        service.fields.isNotEmpty() && service.fields.all { store.has(service.id, it.key) }
+
+    fun storedValue(serviceId: String, field: String): String =
+        store.get("$serviceId.$field").orEmpty()
+
+    fun save(service: AccountService, values: Map<String, String>) {
+        values.forEach { (field, value) ->
+            if (value.isNotBlank()) store.put("${service.id}.$field", value.trim())
+        }
+        if (service.id == "webshare") {
+            _status.value = "Prihlasujem do Webshare.cz…"
+            viewModelScope.launch {
+                val error = webshare.login()
+                _status.value = error ?: "Webshare.cz: prihlásené vlastným účtom."
+            }
+        } else {
+            _status.value = "${service.name}: uložené šifrovane v zariadení."
+        }
+    }
+
+    fun disconnect(service: AccountService) {
+        when (service.id) {
+            "webshare" -> {
+                webshare.logout()
+                store.clearService(service.id)
+            }
+            "realdebrid" -> viewModelScope.launch {
+                debridSettings.setProviderApiKey(DebridProviders.REAL_DEBRID_ID, "")
+            }
+            "premiumize" -> viewModelScope.launch {
+                debridSettings.setProviderApiKey(DebridProviders.PREMIUMIZE_ID, "")
+            }
+            "nuvio" -> viewModelScope.launch { authManager.signOut() }
+            else -> store.clearService(service.id)
+        }
+        _status.value = "${service.name}: odpojené, údaje z zariadenia zmazané."
+    }
+
+    fun saveDebridKey(serviceId: String, key: String) {
+        val providerId = when (serviceId) {
+            "realdebrid" -> DebridProviders.REAL_DEBRID_ID
+            "premiumize" -> DebridProviders.PREMIUMIZE_ID
+            else -> return
+        }
+        viewModelScope.launch { debridSettings.setProviderApiKey(providerId, key.trim()) }
+        _status.value = "API kľúč uložený v zariadení."
+    }
+}
+
+@Composable
+internal fun AccountsSettingsContent(
+    initialFocusRequester: FocusRequester?,
+    onNavigateToAuthQrSignIn: () -> Unit,
+    viewModel: AccountsViewModel = hiltViewModel(),
+    traktViewModel: TraktViewModel = hiltViewModel(),
+    simklViewModel: SimklSettingsViewModel = hiltViewModel(),
+    mediaServersViewModel: MediaServersViewModel = hiltViewModel()
+) {
+    // Re-read encrypted-store state after every save/disconnect.
+    val storeVersion by viewModel.storeVersion.collectAsStateWithLifecycle()
+    val debrid by viewModel.debrid.collectAsStateWithLifecycle()
+    val authState by viewModel.authState.collectAsStateWithLifecycle()
+    val traktState by traktViewModel.uiState.collectAsStateWithLifecycle()
+    val simklState by simklViewModel.uiState.collectAsStateWithLifecycle()
+    val serversState by mediaServersViewModel.uiState.collectAsStateWithLifecycle()
+    val status by viewModel.status.collectAsStateWithLifecycle()
+    var selected by remember { mutableStateOf<AccountService?>(null) }
+    var serverSignIn by remember { mutableStateOf<ServerSignInRequest?>(null) }
+
+    fun connected(service: AccountService): Boolean? = when (service.id) {
+        "trakt" -> traktState.mode == TraktConnectionMode.CONNECTED
+        "simkl" -> simklState.mode.name == "CONNECTED"
+        "realdebrid" -> !debrid?.realDebridApiKey.isNullOrBlank()
+        "premiumize" -> !debrid?.premiumizeApiKey.isNullOrBlank()
+        "jellyfin", "plex" -> serversState.connections.any { it.providerId == service.id }
+        "nuvio" -> authState is AuthState.FullAccount
+        else -> if (service.kind == AccountKind.LINK_ONLY) null else viewModel.isStored(service)
+    }
+
+    fun detail(service: AccountService): String = when (service.id) {
+        "trakt" -> traktState.username?.let { "Prihlásený ako $it" } ?: service.limitNoteSk
+        "simkl" -> simklState.username?.let { "Prihlásený ako $it" } ?: service.limitNoteSk
+        "jellyfin", "plex" -> serversState.connections
+            .filter { it.providerId == service.id }
+            .takeIf { it.isNotEmpty() }
+            ?.joinToString { "${it.name} (${it.userName})" }
+            ?: service.limitNoteSk
+        "nuvio" -> (authState as? AuthState.FullAccount)?.email ?: service.limitNoteSk
+        else -> service.limitNoteSk
+    }
+
+    // Reading storeVersion subscribes this page to encrypted-store writes,
+    // so connected states refresh after save/disconnect.
+    val storeRefreshKey = storeVersion
+    check(storeRefreshKey >= 0)
+
+    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        SettingsDetailHeader(
+            title = "Účty",
+            subtitle = "Vlastné účty a zdroje. Údaje a tokeny zostávajú šifrovane len " +
+                "v tomto zariadení (Keystore), nikdy sa nesynchronizujú ani nepribaľujú."
+        )
+        status?.let {
+            Text(
+                text = it,
+                style = MaterialTheme.typography.bodyMedium,
+                color = JarvisCyanSoft,
+                modifier = Modifier.padding(horizontal = 4.dp)
+            )
+        }
+        SettingsGroupCard(
+            modifier = Modifier
+                .fillMaxWidth()
+                .weight(1f)
+        ) {
+            val listState = rememberLazyListState()
+            Box(modifier = Modifier.fillMaxSize()) {
+                LazyColumn(
+                    state = listState,
+                    modifier = Modifier.fillMaxSize(),
+                    contentPadding = PaddingValues(bottom = NuvioTheme.spacing.sm),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    item(key = "accounts_sources_label") {
+                        ServerSectionLabel("Zdroje streamov (CZ/SK)")
+                    }
+                    items(AccountServices.sources, key = { "source_${it.id}" }) { service ->
+                        AccountRow(
+                            service = service,
+                            connected = connected(service),
+                            detail = detail(service),
+                            icon = Icons.Default.CloudDownload,
+                            modifier = if (service == AccountServices.sources.first()) {
+                                initialFocusRequester?.let { Modifier.focusRequester(it) } ?: Modifier
+                            } else {
+                                Modifier
+                            },
+                            onClick = { selected = service }
+                        )
+                    }
+                    item(key = "accounts_label") { ServerSectionLabel("Účty a služby") }
+                    items(AccountServices.accounts, key = { "account_${it.id}" }) { service ->
+                        AccountRow(
+                            service = service,
+                            connected = connected(service),
+                            detail = detail(service),
+                            icon = if (service.kind == AccountKind.LINK_ONLY) {
+                                Icons.Default.Link
+                            } else {
+                                Icons.Default.Person
+                            },
+                            onClick = { selected = service }
+                        )
+                    }
+                }
+                SettingsVerticalScrollIndicators(state = listState)
+            }
+        }
+    }
+
+    selected?.let { service ->
+        AccountDialog(
+            service = service,
+            connected = connected(service),
+            viewModel = viewModel,
+            traktState = traktState,
+            simklState = simklState,
+            serverConnections = serversState.connections.filter { it.providerId == service.id },
+            onTraktConnect = { traktViewModel.onConnectClick() },
+            onTraktDisconnect = { traktViewModel.onDisconnectClick() },
+            onSimklConnect = { simklViewModel.onConnect() },
+            onSimklDisconnect = { simklViewModel.onDisconnect() },
+            onServerConnect = {
+                val provider = mediaServersViewModel.providers.firstOrNull { it.id == service.id }
+                if (provider != null) {
+                    selected = null
+                    serverSignIn = ServerSignInRequest(provider)
+                }
+            },
+            onServerDisconnect = {
+                serversState.connections
+                    .filter { it.providerId == service.id }
+                    .forEach { mediaServersViewModel.remove(it.id) }
+            },
+            onNuvioConnect = {
+                selected = null
+                onNavigateToAuthQrSignIn()
+            },
+            onDismiss = { selected = null }
+        )
+    }
+
+    serverSignIn?.let { request ->
+        ServerSignInRoute(
+            request = request,
+            viewModel = mediaServersViewModel,
+            onConnected = { serverSignIn = null },
+            onDismiss = { serverSignIn = null }
+        )
+    }
+}
+
+@Composable
+private fun AccountRow(
+    service: AccountService,
+    connected: Boolean?,
+    detail: String,
+    icon: ImageVector,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
+) {
+    SettingsActionRow(
+        title = service.name,
+        subtitle = detail,
+        value = when (connected) {
+            true -> "Pripojené"
+            false -> "Nepripojené"
+            null -> "Len odkaz"
+        },
+        onClick = onClick,
+        leadingIcon = icon,
+        modifier = modifier
+    )
+}
+
+@Composable
+private fun AccountDialog(
+    service: AccountService,
+    connected: Boolean?,
+    viewModel: AccountsViewModel,
+    traktState: TraktUiState,
+    simklState: SimklSettingsUiState,
+    serverConnections: List<ServerConnection>,
+    onTraktConnect: () -> Unit,
+    onTraktDisconnect: () -> Unit,
+    onSimklConnect: () -> Unit,
+    onSimklDisconnect: () -> Unit,
+    onServerConnect: () -> Unit,
+    onServerDisconnect: () -> Unit,
+    onNuvioConnect: () -> Unit,
+    onDismiss: () -> Unit
+) {
+    val context = LocalContext.current
+    fun openWeb() {
+        runCatching {
+            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(service.connectUrl)))
+        }
+    }
+    val values = remember(service.id) {
+        service.fields.associate { field ->
+            field.key to mutableStateOf(
+                if (field.secret) "" else viewModel.storedValue(service.id, field.key)
+            )
+        }
+    }
+    var debridKey by remember(service.id) { mutableStateOf("") }
+
+    NuvioDialog(
+        onDismiss = onDismiss,
+        title = service.name,
+        subtitle = when (connected) {
+            true -> "Pripojené"
+            false -> "Nepripojené"
+            null -> "Len odkaz na oficiálny web"
+        },
+        width = 560.dp,
+        suppressFirstKeyUp = false
+    ) {
+        Text(
+            text = service.limitNoteSk,
+            style = MaterialTheme.typography.bodyMedium,
+            color = JarvisTextSecondary
+        )
+
+        when {
+            service.id == "trakt" -> {
+                if (traktState.mode == TraktConnectionMode.AWAITING_APPROVAL) {
+                    Text(
+                        text = "Otvor ${traktState.verificationUrl ?: "trakt.tv/activate"} " +
+                            "a zadaj kód: ${traktState.deviceUserCode ?: "…"}",
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = JarvisTextPrimary
+                    )
+                }
+                traktState.errorMessage?.let {
+                    Text(it, style = MaterialTheme.typography.bodyMedium, color = NuvioTheme.colors.Error)
+                }
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odpojiť",
+                            onClick = { onTraktDisconnect(); onDismiss() }
+                        )
+                    } else {
+                        SettingsDialogActionButton(
+                            text = "Pripojiť",
+                            onClick = onTraktConnect,
+                            primary = true
+                        )
+                    }
+                }
+            }
+            service.id == "simkl" -> {
+                if (simklState.userCode != null) {
+                    Text(
+                        text = "Otvor ${simklState.verificationUri ?: "simkl.com"} " +
+                            "a zadaj kód: ${simklState.userCode}",
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = JarvisTextPrimary
+                    )
+                }
+                simklState.errorMessage?.let {
+                    Text(it, style = MaterialTheme.typography.bodyMedium, color = NuvioTheme.colors.Error)
+                }
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odpojiť",
+                            onClick = { onSimklDisconnect(); onDismiss() }
+                        )
+                    } else {
+                        SettingsDialogActionButton(
+                            text = "Pripojiť",
+                            onClick = onSimklConnect,
+                            primary = true
+                        )
+                    }
+                }
+            }
+            service.id == "jellyfin" || service.id == "plex" -> {
+                serverConnections.forEach { connection ->
+                    Text(
+                        text = "${connection.name} · ${connection.address} · ${connection.userName}",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = JarvisTextPrimary
+                    )
+                }
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odpojiť",
+                            onClick = { onServerDisconnect(); onDismiss() }
+                        )
+                    }
+                    SettingsDialogActionButton(
+                        text = "Pripojiť server",
+                        onClick = onServerConnect,
+                        primary = true
+                    )
+                }
+            }
+            service.id == "nuvio" -> {
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odhlásiť",
+                            onClick = { viewModel.disconnect(service); onDismiss() }
+                        )
+                    } else {
+                        SettingsDialogActionButton(
+                            text = "Prihlásiť",
+                            onClick = onNuvioConnect,
+                            primary = true
+                        )
+                    }
+                }
+            }
+            service.id == "realdebrid" || service.id == "premiumize" -> {
+                AccountTextField(
+                    label = if (connected == true) "Nový API kľúč (nahradí uložený)" else "API kľúč",
+                    value = debridKey,
+                    secret = true,
+                    onValueChange = { debridKey = it }
+                )
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odpojiť",
+                            onClick = { viewModel.disconnect(service); onDismiss() }
+                        )
+                    }
+                    SettingsDialogActionButton(
+                        text = "Uložiť",
+                        onClick = {
+                            if (debridKey.isNotBlank()) viewModel.saveDebridKey(service.id, debridKey)
+                            onDismiss()
+                        },
+                        primary = true
+                    )
+                }
+            }
+            service.kind == AccountKind.LINK_ONLY -> {
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(
+                        text = "Otvoriť oficiálny web",
+                        onClick = { openWeb() },
+                        primary = true
+                    )
+                }
+            }
+            else -> {
+                service.fields.forEach { field ->
+                    val state = values.getValue(field.key)
+                    AccountTextField(
+                        label = if (field.secret && connected == true) {
+                            "${field.labelSk} (uložené; vyplň len pri zmene)"
+                        } else {
+                            field.labelSk
+                        },
+                        value = state.value,
+                        secret = field.secret,
+                        onValueChange = { state.value = it }
+                    )
+                }
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = "Odpojiť",
+                            onClick = { viewModel.disconnect(service); onDismiss() }
+                        )
+                    }
+                    SettingsDialogActionButton(
+                        text = if (service.id == "webshare") "Uložiť a prihlásiť" else "Uložiť",
+                        onClick = {
+                            viewModel.save(
+                                service,
+                                values.mapValues { it.value.value }
+                            )
+                            onDismiss()
+                        },
+                        primary = true
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun AccountTextField(
+    label: String,
+    value: String,
+    secret: Boolean,
+    onValueChange: (String) -> Unit
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelLarge,
+            color = JarvisTextSecondary
+        )
+        Card(
+            onClick = {},
+            modifier = Modifier.fillMaxWidth(),
+            colors = CardDefaults.colors(
+                containerColor = NuvioTheme.colors.BackgroundElevated,
+                focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+            ),
+            shape = CardDefaults.shape(RoundedCornerShape(10.dp)),
+            scale = CardDefaults.scale(focusedScale = 1f)
+        ) {
+            Box(modifier = Modifier.padding(14.dp)) {
+                BasicTextField(
+                    value = value,
+                    onValueChange = onValueChange,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 24.dp),
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(
+                        keyboardType = if (secret) KeyboardType.Password else KeyboardType.Text
+                    ),
+                    visualTransformation = if (secret) {
+                        PasswordVisualTransformation()
+                    } else {
+                        VisualTransformation.None
+                    },
+                    textStyle = MaterialTheme.typography.bodyMedium.copy(
+                        color = NuvioTheme.colors.TextPrimary,
+                        textDirection = TextDirection.Content
+                    ),
+                    cursorBrush = SolidColor(NuvioTheme.colors.Primary)
+                )
+            }
+        }
+    }
+}

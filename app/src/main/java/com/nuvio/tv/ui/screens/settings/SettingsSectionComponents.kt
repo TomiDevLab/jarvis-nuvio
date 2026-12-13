@@ -24,6 +24,10 @@ import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.border
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
@@ -102,7 +106,7 @@ internal fun SettingsSectionLabel(
             text = text.uppercase(),
             style = MaterialTheme.typography.labelMedium,
             letterSpacing = 1.2.sp,
-            color = JarvisCyanSoft,
+            color = JarvisTextSecondary,
             softWrap = true
         )
         if (!description.isNullOrBlank()) {
@@ -171,37 +175,38 @@ internal fun SettingsResetButton(
     onFocused: () -> Unit = {}
 ) {
     val shape = settingsRowShape()
-    Button(
-        onClick = onClick,
+    var isFocused by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
+    Box(
         modifier = modifier
             .heightIn(min = 48.dp)
-            .onFocusChanged { if (it.isFocused) onFocused() },
-        shape = ButtonDefaults.shape(shape = shape),
-        colors = ButtonDefaults.colors(
-            containerColor = JarvisGlassFillStrong,
-            focusedContainerColor = JarvisCyan.copy(alpha = 0.34f),
-            contentColor = JarvisTextPrimary
-        ),
-        border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = BorderStroke(NuvioTheme.spacing.xxs, JarvisCyan),
+            .clip(shape)
+            .background(if (isFocused) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
+            .border(
+                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
+                color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
                 shape = shape
             )
-        ),
-        scale = ButtonDefaults.scale(focusedScale = 1f, pressedScale = 1f)
+            .onFocusChanged { state ->
+                isFocused = state.isFocused
+                if (state.isFocused) onFocused()
+            }
+            .settingsClickable(onClick = onClick)
+            .semantics { role = androidx.compose.ui.semantics.Role.Button }
+            .padding(horizontal = 18.dp, vertical = 12.dp),
+        contentAlignment = Alignment.Center
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
                 imageVector = Icons.Default.RestartAlt,
                 contentDescription = null,
-                tint = JarvisGold,
+                tint = if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                 modifier = Modifier.size(20.dp)
             )
             Spacer(modifier = Modifier.width(NuvioTheme.spacing.sm))
             Text(
                 text = text,
                 style = MaterialTheme.typography.labelLarge,
-                color = JarvisTextPrimary,
+                color = if (isFocused) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
                 softWrap = true
             )
         }

@@ -11,6 +11,8 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -74,6 +76,7 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -107,6 +110,12 @@ private val CARD_W = 208.dp
 /** Holding Up/Down in the List view moves one row this often (ms). */
 private const val HELD_ROW_MS = 180L
 private const val HERO_H = 212
+
+/** Phone / narrow window (<840dp): single-column Calendar, no TV two-pane. */
+@Composable
+@androidx.compose.runtime.ReadOnlyComposable
+private fun isCompactCalendarWidth(): Boolean =
+    LocalConfiguration.current.screenWidthDp < 840
 
 /** Nuvio's card focus: the theme's focus ring, 2 dp, and a 1.02 scale (same as ContentCard). */
 private const val FOCUS_SCALE = 1.02f
@@ -403,7 +412,7 @@ fun CalendarScreen(
                 )
             } else {
                 Spacer(Modifier.height(24.dp))
-                Row(Modifier.padding(start = 64.dp, end = 40.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.padding(start = if (isCompactCalendarWidth()) 12.dp else 64.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp), verticalAlignment = Alignment.CenterVertically) {
                     LiveText(
                         when (tab) { CalTab.FOLLOWING -> "Following"; CalTab.HIDDEN -> "Hidden shows"; else -> "Calendar" },
                         size = 28.sp, weight = FontWeight.ExtraBold
@@ -422,8 +431,11 @@ fun CalendarScreen(
                 Spacer(Modifier.height(12.dp))
             }
             // ---------------------------------------------------------------- where you are: tabs, view, refresh
+            val compactCal = isCompactCalendarWidth()
             Row(
-                Modifier.padding(start = 56.dp, end = 32.dp, bottom = 2.dp),
+                Modifier
+                    .then(if (compactCal) Modifier.horizontalScroll(rememberScrollState()) else Modifier)
+                    .padding(start = if (compactCal) 12.dp else 56.dp, end = if (compactCal) 12.dp else 32.dp, bottom = 2.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(4.dp)
             ) {
@@ -438,7 +450,7 @@ fun CalendarScreen(
                 TabPill("Airing today", tab == CalTab.AIRING, tabMod(tab == CalTab.AIRING)) { tab = CalTab.AIRING; heroKey = null }
                 TabPill("Following", tab == CalTab.FOLLOWING, tabMod(tab == CalTab.FOLLOWING)) { tab = CalTab.FOLLOWING }
                 if (hidden.isNotEmpty() || tab == CalTab.HIDDEN) TabPill("Hidden", tab == CalTab.HIDDEN, tabMod(tab == CalTab.HIDDEN)) { tab = CalTab.HIDDEN }
-                Spacer(Modifier.weight(1f))
+                Spacer(if (compactCal) Modifier.width(12.dp) else Modifier.weight(1f))
                 val hasFilters = tab == CalTab.UPCOMING || tab == CalTab.RECENT || tab == CalTab.AIRING
                 // Down from the buttons on the right: the end of the filter row under them (not
                 // straight into the cards, past the filters).
@@ -462,7 +474,9 @@ fun CalendarScreen(
             // ---------------------------------------------------------------- what you see: filters (quieter)
             if (tab == CalTab.UPCOMING || tab == CalTab.RECENT || tab == CalTab.AIRING) {
                 Row(
-                    Modifier.padding(start = 64.dp, end = 32.dp, bottom = 8.dp),
+                    Modifier
+                        .then(if (compactCal) Modifier.horizontalScroll(rememberScrollState()) else Modifier)
+                        .padding(start = if (compactCal) 12.dp else 64.dp, end = if (compactCal) 12.dp else 32.dp, bottom = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
@@ -593,7 +607,7 @@ fun CalendarScreen(
                     CalTab.HIDDEN -> {
                         if (hidden.isEmpty()) EmptyNote("No hidden shows.")
                         else LazyColumn(
-                            Modifier.padding(start = 64.dp, end = 40.dp),
+                            Modifier.padding(start = if (compactCal) 12.dp else 64.dp, end = if (compactCal) 12.dp else 40.dp),
                             verticalArrangement = Arrangement.spacedBy(6.dp),
                             contentPadding = PaddingValues(bottom = 30.dp)
                         ) {
@@ -842,7 +856,7 @@ private fun Hero(
     loading: Boolean
 ) {
     Column(
-        Modifier.fillMaxWidth().height(HERO_H.dp).padding(start = 64.dp, top = 26.dp, end = 40.dp),
+        Modifier.fillMaxWidth().height(if (isCompactCalendarWidth()) 176.dp else HERO_H.dp).padding(start = if (isCompactCalendarWidth()) 12.dp else 64.dp, top = if (isCompactCalendarWidth()) 16.dp else 26.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp)
     ) {
         if (e == null) {
@@ -855,14 +869,14 @@ private fun Hero(
         val onNow = e.live || (airMs != null && now in airMs until airMs + (e.runtimeMin ?: 30) * 60_000L)
         // A followed show with nothing announced: its name and a line about it (no date, no tags).
         val plain = e.key.startsWith("follow|")
-        if (!plain) Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (!plain) Row(Modifier.then(if (isCompactCalendarWidth()) Modifier.horizontalScroll(rememberScrollState()) else Modifier), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
             if (onNow) LiveTag("ON NOW", LIVE_RED, Color.White)
             e.tags.take(2).forEach { TagChip(it) }
             LiveTag(soonText(e, now, today).uppercase(), Color.White.copy(alpha = 0.16f), Color.White)
             if (e.watched) LiveTag("✓ WATCHED", Color.White.copy(alpha = 0.16f), Color.White)
             LiveBadges(st)
         }
-        LiveText(e.title.uppercase(), size = 28.sp, weight = FontWeight.ExtraBold, shadow = true, modifier = Modifier.width(560.dp))
+        LiveText(e.title.uppercase(), size = 28.sp, weight = FontWeight.ExtraBold, shadow = true, modifier = Modifier.widthIn(max = 560.dp))
         val line = if (plain) e.note.orEmpty() else when (e.kind) {
             CalendarKind.GAME -> listOfNotNull(e.league, e.note, e.score).joinToString(" · ")
             CalendarKind.MOVIE -> e.note ?: if (CalendarTag.AT_HOME in e.tags) "Out to watch at home" else ""
@@ -872,7 +886,7 @@ private fun Hero(
                 if (e.spoiler) "title hidden: you're not there yet" else e.episodeTitle
             ).joinToString(" · ")
         }
-        if (line.isNotBlank()) LiveText(line, size = 16.sp, weight = FontWeight.SemiBold, shadow = true, modifier = Modifier.width(560.dp))
+        if (line.isNotBlank()) LiveText(line, size = 16.sp, weight = FontWeight.SemiBold, shadow = true, modifier = Modifier.widthIn(max = 560.dp))
         val whenText = dayWord(e.day, today) + when {
             airMs != null && !e.streaming -> " " + formatClock(airMs, use24h)
             e.streaming && e.kind == CalendarKind.EPISODE -> " · streaming"
@@ -883,7 +897,7 @@ private fun Hero(
             size = 13.sp, color = NuvioTheme.colors.TextSecondary, shadow = true
         )
         val about = e.description?.takeIf { !e.spoiler && it.isNotBlank() }
-        if (about != null) LiveText(about, size = 13.sp, color = NuvioTheme.colors.TextSecondary, maxLines = 1, modifier = Modifier.width(560.dp))
+        if (about != null) LiveText(about, size = 13.sp, color = NuvioTheme.colors.TextSecondary, maxLines = 1, modifier = Modifier.widthIn(max = 560.dp))
         Spacer(Modifier.weight(1f))
         Spacer(Modifier.height(4.dp))
     }
@@ -975,14 +989,14 @@ private fun DayRows(
         itemsIndexed(rows, key = { _, r -> r.day.toString() }) { rowIndex, r ->
             val rowKey = r.day.toString()
             Row(verticalAlignment = Alignment.Top) {
-                DateBadge(r.day, today, Modifier.padding(start = 44.dp, top = 22.dp).width(64.dp))
+                DateBadge(r.day, today, Modifier.padding(start = if (isCompactCalendarWidth()) 8.dp else 44.dp, top = 22.dp).width(if (isCompactCalendarWidth()) 52.dp else 64.dp))
                 LazyRow(
                     // Right at the end of a row stays there (no jumping to a card in the next row).
                     modifier = Modifier.weight(1f).keepFocusIn(right = true),
                     state = rowStates.getOrPut(rowKey) {
                         LazyListState(restoreAt?.takeIf { it.second == rowKey }?.let { (it.third - 1).coerceAtLeast(0) } ?: 0)
                     },
-                    contentPadding = PaddingValues(start = 14.dp, end = 40.dp, top = 6.dp, bottom = 6.dp),
+                    contentPadding = PaddingValues(start = if (isCompactCalendarWidth()) 8.dp else 14.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp, top = 6.dp, bottom = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(16.dp)
                 ) {
                     itemsIndexed(r.list, key = { _, e -> e.key }) { i, e ->
@@ -1356,8 +1370,11 @@ private fun WeekView(
         runCatching { firstFocus.requestFocus() }
     }
     var focusedEntry by remember { mutableStateOf(restored) }
-    Column(Modifier.fillMaxSize().padding(start = 64.dp, end = 32.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+    Column(Modifier.fillMaxSize().padding(start = if (isCompactCalendarWidth()) 12.dp else 64.dp, end = if (isCompactCalendarWidth()) 12.dp else 32.dp)) {
+        Row(
+            Modifier.then(if (isCompactCalendarWidth()) Modifier.horizontalScroll(rememberScrollState()) else Modifier),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
             LiveText(
                 start.format(DateTimeFormatter.ofPattern("MMM d")) + " – " + start.plusDays(6).format(DateTimeFormatter.ofPattern("MMM d")),
                 size = 20.sp, weight = FontWeight.ExtraBold
@@ -1367,7 +1384,7 @@ private fun WeekView(
                 when (start) { thisWeek -> "This week"; thisWeek.plusWeeks(1) -> "Next week"; thisWeek.minusWeeks(1) -> "Last week"; else -> "" },
                 size = 13.sp, color = NuvioTheme.colors.TextSecondary
             )
-            Spacer(Modifier.weight(1f))
+            Spacer(if (isCompactCalendarWidth()) Modifier.width(12.dp) else Modifier.weight(1f))
             Pill("‹ Week", false, Modifier.focusRequester(prevWeekFocus)) { start = start.minusWeeks(1) }
             Spacer(Modifier.width(6.dp))
             if (start != thisWeek) {
@@ -1379,13 +1396,13 @@ private fun WeekView(
             Pill("Week ›", false) { start = start.plusWeeks(1) }
         }
         Spacer(Modifier.height(8.dp))
-        Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(Modifier.weight(1f).fillMaxWidth().then(if (isCompactCalendarWidth()) Modifier.horizontalScroll(rememberScrollState()) else Modifier), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             for (d in 0 until 7) {
                 val day = start.plusDays(d.toLong())
                 val list = byDay[day].orEmpty()
                 val isToday = day == today
                 Column(
-                    Modifier.weight(1f).fillMaxHeight()
+                    (if (isCompactCalendarWidth()) Modifier.width(148.dp) else Modifier.weight(1f)).fillMaxHeight()
                         .clip(RoundedCornerShape(10.dp))
                         .background(if (isToday) NuvioTheme.colors.Secondary.copy(alpha = 0.12f) else Color.Transparent)
                 ) {
@@ -1607,99 +1624,118 @@ private fun MonthView(
     }
     val list = byDay[selected].orEmpty()
     val next = remember(byDay, selected) { byDay.keys.filter { it.isAfter(selected) }.minOrNull() }
-    Row(
-        Modifier.fillMaxSize().padding(start = 56.dp, end = 32.dp, bottom = 14.dp),
-        horizontalArrangement = Arrangement.spacedBy(20.dp)
-    ) {
-        Column(Modifier.weight(1f).fillMaxHeight()) {
-            // ‹ December 2026 ›                                  Today
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Pill("‹", false) { showMonth(shown.minusMonths(1), null) }
+    val compact = isCompactCalendarWidth()
+    val monthGrid: @Composable (Modifier) -> Unit = { gridModifier ->
+        Column(gridModifier) {
+
+        // ‹ December 2026 ›                                  Today
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Pill("‹", false) { showMonth(shown.minusMonths(1), null) }
+            LiveText(
+                shown.format(DateTimeFormatter.ofPattern("MMMM yyyy", locale)), size = 18.sp, weight = FontWeight.SemiBold,
+                align = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.widthIn(min = if (isCompactCalendarWidth()) 120.dp else 180.dp).padding(horizontal = 8.dp)
+            )
+            Pill("›", false) { showMonth(shown.plusMonths(1), null) }
+            Spacer(Modifier.weight(1f))
+            Pill("Today", false) { showMonth(YearMonth.now(), today) }
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CELL_GAP)) {
+            for (d in 0 until 7) {
                 LiveText(
-                    shown.format(DateTimeFormatter.ofPattern("MMMM yyyy", locale)), size = 18.sp, weight = FontWeight.SemiBold,
-                    align = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.widthIn(min = 180.dp).padding(horizontal = 8.dp)
+                    firstDow.plus(d.toLong()).getDisplayName(java.time.format.TextStyle.SHORT, locale).uppercase(locale),
+                    size = 10.sp, weight = FontWeight.SemiBold, color = NuvioTheme.colors.TextSecondary,
+                    modifier = Modifier.weight(1f).padding(start = 4.dp)
                 )
-                Pill("›", false) { showMonth(shown.plusMonths(1), null) }
-                Spacer(Modifier.weight(1f))
-                Pill("Today", false) { showMonth(YearMonth.now(), today) }
             }
-            Spacer(Modifier.height(8.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CELL_GAP)) {
-                for (d in 0 until 7) {
-                    LiveText(
-                        firstDow.plus(d.toLong()).getDisplayName(java.time.format.TextStyle.SHORT, locale).uppercase(locale),
-                        size = 10.sp, weight = FontWeight.SemiBold, color = NuvioTheme.colors.TextSecondary,
-                        modifier = Modifier.weight(1f).padding(start = 4.dp)
-                    )
-                }
-            }
-            Spacer(Modifier.height(4.dp))
-            // Always six weeks, like Nuvio's (the grid doesn't jump in size between months).
-            val firstDay = shown.atDay(1)
-            val start = firstDay.minusDays(((firstDay.dayOfWeek.value - firstDow.value + 7) % 7).toLong())
-            // Coming into the days from above (the filters or the month buttons) lands on the day
-            // you were on (or today / the 1st), not whichever day sits under the button: that
-            // could be a faded day from the month before, which would switch the month.
-            Column(
-                Modifier.weight(1f).fillMaxWidth()
-                    .focusProperties {
-                        onEnter = {
-                            if (requestedFocusDirection != FocusDirection.Enter) {
-                                val target = when {
-                                    YearMonth.from(selected) == shown -> selected
-                                    shown == YearMonth.now() -> today
-                                    else -> shown.atDay(1)
-                                }
-                                runCatching { cell(target).requestFocus(FocusDirection.Enter) }
+        }
+        Spacer(Modifier.height(4.dp))
+        // Always six weeks, like Nuvio's (the grid doesn't jump in size between months).
+        val firstDay = shown.atDay(1)
+        val start = firstDay.minusDays(((firstDay.dayOfWeek.value - firstDow.value + 7) % 7).toLong())
+        // Coming into the days from above (the filters or the month buttons) lands on the day
+        // you were on (or today / the 1st), not whichever day sits under the button: that
+        // could be a faded day from the month before, which would switch the month.
+        Column(
+            Modifier.weight(1f).fillMaxWidth()
+                .focusProperties {
+                    onEnter = {
+                        if (requestedFocusDirection != FocusDirection.Enter) {
+                            val target = when {
+                                YearMonth.from(selected) == shown -> selected
+                                shown == YearMonth.now() -> today
+                                else -> shown.atDay(1)
                             }
+                            runCatching { cell(target).requestFocus(FocusDirection.Enter) }
                         }
                     }
-                    .focusGroup(),
-                verticalArrangement = Arrangement.spacedBy(CELL_GAP)
-            ) {
-                for (w in 0 until 6) {
-                    Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CELL_GAP)) {
-                        for (d in 0 until 7) {
-                            val day = start.plusDays((w * 7 + d).toLong())
-                            val dayList = byDay[day].orEmpty()
-                            DayCell(
-                                day = day,
-                                inMonth = day.month == shown.month,
-                                today = day == today,
-                                selected = day == selected,
-                                entries = dayList,
-                                statuses = { dayList.map(status) },
-                                modifier = Modifier.weight(1f).fillMaxHeight()
-                                    .focusRequester(cell(day))
-                                    .then(if (day == today && shown == YearMonth.now()) Modifier.focusRequester(firstFocus).homeMark() else Modifier)
-                                    .cardFocus(dayKey(day)),
-                                onFocus = {
-                                    selected = day
-                                    // A day from the month before or after: that month comes up.
-                                    if (day.month != shown.month) showMonth(YearMonth.from(day), day)
-                                },
-                                onClick = { if (dayList.isNotEmpty()) runCatching { panelFocus.requestFocus() } }
-                            )
-                        }
+                }
+                .focusGroup(),
+            verticalArrangement = Arrangement.spacedBy(CELL_GAP)
+        ) {
+            for (w in 0 until 6) {
+                Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CELL_GAP)) {
+                    for (d in 0 until 7) {
+                        val day = start.plusDays((w * 7 + d).toLong())
+                        val dayList = byDay[day].orEmpty()
+                        DayCell(
+                            day = day,
+                            inMonth = day.month == shown.month,
+                            today = day == today,
+                            selected = day == selected,
+                            entries = dayList,
+                            statuses = { dayList.map(status) },
+                            modifier = Modifier.weight(1f).fillMaxHeight()
+                                .focusRequester(cell(day))
+                                .then(if (day == today && shown == YearMonth.now()) Modifier.focusRequester(firstFocus).homeMark() else Modifier)
+                                .cardFocus(dayKey(day)),
+                            onFocus = {
+                                selected = day
+                                // A day from the month before or after: that month comes up.
+                                if (day.month != shown.month) showMonth(YearMonth.from(day), day)
+                            },
+                            onClick = { if (dayList.isNotEmpty()) runCatching { panelFocus.requestFocus() } }
+                        )
                     }
                 }
             }
         }
-        DayPanel(
-            day = selected,
-            today = today,
-            entries = list,
-            next = next,
-            use24h = use24h,
-            now = now,
-            firstFocus = panelFocus,
-            status = status,
-            onBackToGrid = { runCatching { cell(selected).requestFocus() } },
-            onJump = { d -> if (YearMonth.from(d) == shown) { selected = d; runCatching { cell(d).requestFocus() } } else showMonth(YearMonth.from(d), d) },
-            onOpen = onOpen,
-            onOptions = onOptions,
-            modifier = Modifier.width(PANEL_W).fillMaxHeight()
-        )
+
+        }
+    }
+    val dayPanel: @Composable (Modifier) -> Unit = { panelModifier ->
+    DayPanel(
+        day = selected,
+        today = today,
+        entries = list,
+        next = next,
+        use24h = use24h,
+        now = now,
+        firstFocus = panelFocus,
+        status = status,
+        onBackToGrid = { runCatching { cell(selected).requestFocus() } },
+        onJump = { d -> if (YearMonth.from(d) == shown) { selected = d; runCatching { cell(d).requestFocus() } } else showMonth(YearMonth.from(d), d) },
+        onOpen = onOpen,
+        onOptions = onOptions,
+        modifier = panelModifier
+    )
+    }
+    if (compact) {
+        // Phone: month grid full width, selected day below it. The TV
+        // two-pane gave the panel a fixed 340dp and squeezed the grid.
+        Column(
+            Modifier.fillMaxSize().padding(start = 12.dp, end = 12.dp, bottom = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            monthGrid(Modifier.weight(1f).fillMaxWidth())
+            dayPanel(Modifier.fillMaxWidth().height(280.dp))
+        }
+    } else Row(
+        Modifier.fillMaxSize().padding(start = 56.dp, end = 32.dp, bottom = 14.dp),
+        horizontalArrangement = Arrangement.spacedBy(20.dp)
+    ) {
+        monthGrid(Modifier.weight(1f).fillMaxHeight())
+        dayPanel(Modifier.width(PANEL_W).fillMaxHeight())
     }
 }
 
@@ -1997,8 +2033,8 @@ private fun PosterGrid(
     }
     LazyVerticalGrid(
         state = gridState,
-        columns = GridCells.Fixed(7),
-        contentPadding = PaddingValues(start = 64.dp, end = 40.dp, top = 6.dp, bottom = 60.dp),
+        columns = GridCells.Fixed(if (isCompactCalendarWidth()) 3 else 7),
+        contentPadding = PaddingValues(start = if (isCompactCalendarWidth()) 12.dp else 64.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp, top = 6.dp, bottom = 60.dp),
         horizontalArrangement = Arrangement.spacedBy(14.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
@@ -2043,8 +2079,8 @@ private fun FollowingGrid(
     }
     LazyVerticalGrid(
         state = gridState,
-        columns = GridCells.Fixed(7),
-        contentPadding = PaddingValues(start = 64.dp, end = 40.dp, top = 6.dp, bottom = 60.dp),
+        columns = GridCells.Fixed(if (isCompactCalendarWidth()) 3 else 7),
+        contentPadding = PaddingValues(start = if (isCompactCalendarWidth()) 12.dp else 64.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp, top = 6.dp, bottom = 60.dp),
         horizontalArrangement = Arrangement.spacedBy(14.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
@@ -2226,9 +2262,9 @@ private fun TagChip(tag: CalendarTag) {
 @Composable
 private fun EmptyNote(text: String, headline: String? = null, action: String? = null, actionFocus: FocusRequester? = null, onAction: () -> Unit = {}) {
     val theme = NuvioTheme.colors
-    Box(Modifier.fillMaxSize().padding(top = 24.dp, start = 64.dp, end = 40.dp), contentAlignment = Alignment.TopStart) {
+    Box(Modifier.fillMaxSize().padding(top = 24.dp, start = if (isCompactCalendarWidth()) 12.dp else 64.dp, end = if (isCompactCalendarWidth()) 12.dp else 40.dp), contentAlignment = Alignment.TopStart) {
         Column(
-            Modifier.clip(RoundedCornerShape(12.dp)).background(theme.BackgroundElevated).padding(horizontal = 20.dp, vertical = 16.dp).width(620.dp),
+            Modifier.clip(RoundedCornerShape(12.dp)).background(theme.BackgroundElevated).padding(horizontal = 20.dp, vertical = 16.dp).widthIn(max = 620.dp).fillMaxWidth(),
             verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             if (headline != null) LiveText(headline, size = 18.sp, weight = FontWeight.SemiBold)

@@ -1022,7 +1022,8 @@ private fun SportsHub(
     val sections = pageData?.sections ?: remember {
         DaySections(emptyList(), emptyList(), emptyList(), emptyList(), 0)
     }
-    val columns = if (videoOn) 1 else 2
+    val compact = isCompactSportsWidth()
+    val columns = if (compact || videoOn) 1 else 2
 
     // All Events: a bar above the games says how many leagues show (and how many you've hidden);
     // OK on it opens the list to turn leagues on and off.
@@ -1333,7 +1334,7 @@ private fun SportsHub(
                 onQuickWatch = onQuickWatch,
                 onPick = onPick
             )
-            LiveText(
+            if (!compact) LiveText(
                 if (videoOn) "OK: game info  ·  Hold OK: watch it in the window  ·  ◀ ▶ through a row" else "OK: game info  ·  Hold OK: watch it  ·  ◀ ▶ through a row",
                 color = NuvioTheme.colors.TextTertiary, size = 10.sp,
                 modifier = Modifier.align(Alignment.BottomStart).padding(start = 60.dp, bottom = 8.dp)
@@ -1344,7 +1345,27 @@ private fun SportsHub(
     }
 
     Box(Modifier.fillMaxSize()) {
-    if (videoOn) {
+    if (compact) {
+        // Phone: one column. The TV layout put a fixed 470dp list beside
+        // the video/idle pane, so on a ~412dp phone the right pane was
+        // squeezed to coloured slivers and team names were clipped.
+        // Here the video (only while something plays in it) sits on top
+        // at full width, then the day/sport bars and the full-width list.
+        Column(Modifier.fillMaxSize().padding(start = 12.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)) {
+            SportsHubHeader(now, use24h, filters)
+            Spacer(Modifier.height(SportsSpace.RowGap))
+            if (videoOn && windowInUse) {
+                videoSlot(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
+                Spacer(Modifier.height(8.dp))
+                NowPlayingPanel(events, matches, settings, now, use24h, playingKey, viewModel)
+                Spacer(Modifier.height(SportsSpace.RowGap))
+            }
+            dayBar(Modifier.fillMaxWidth())
+            sportBar()
+            Spacer(Modifier.height(SportsSpace.RowGap))
+            list(Modifier.weight(1f))
+        }
+    } else if (videoOn) {
         // The same top bar as every Sports page, then the list with the video window beside it.
         // Stops above the hint line at the bottom, so no game sits behind it.
         Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 28.dp, top = 20.dp, bottom = SportsSpace.Bottom)) {
@@ -1390,7 +1411,7 @@ private fun SportsHub(
             list(Modifier.weight(1f))
         }
     }
-    LiveText(
+    if (!compact) LiveText(
         if (videoOn) "OK: game info  ·  Hold OK: watch it in the window" else "OK: game info  ·  Hold OK: watch it",
         color = NuvioTheme.colors.TextTertiary, size = 10.sp,
         modifier = Modifier.align(Alignment.BottomStart).padding(start = 60.dp, bottom = 8.dp)
@@ -1436,7 +1457,7 @@ internal fun SportsHubHeader(
 ) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         filters(Modifier.weight(1f))
-        Box(
+        if (!isCompactSportsWidth()) Box(
             modifier = Modifier.padding(start = 12.dp).widthIn(min = if (use24h) 46.dp else 64.dp),
             contentAlignment = Alignment.CenterEnd
         ) {
@@ -1719,8 +1740,23 @@ private fun NowPlayingPanel(
     Spacer(Modifier.height(8.dp))
     val plays = rememberScoringPlays(ev, settings.hideScores, viewModel)
     val sport = SportsCatalog.league(ev.leagueId)?.sport ?: Sport.OTHER
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Column(Modifier.weight(1f).sportsFrame(false, accent = NuvioTheme.colors.Secondary).padding(horizontal = 11.dp, vertical = 9.dp)) {
+    val compactPanel = isCompactSportsWidth()
+    if (compactPanel) Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(matches, settings, playingKey, plays, sport, match, Modifier.fillMaxWidth(), Modifier.fillMaxWidth()) }
+    else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { NowPlayingBoxes(matches, settings, playingKey, plays, sport, match, Modifier.weight(1f), Modifier.width(132.dp)) }
+}
+
+@Composable
+private fun NowPlayingBoxes(
+    matches: Map<String, List<ChannelMatch>>,
+    settings: SportsSettings,
+    playingKey: String?,
+    plays: List<ScoringPlay>,
+    sport: Sport,
+    match: ChannelMatch?,
+    firstModifier: Modifier,
+    secondModifier: Modifier
+) {
+        Column(firstModifier.sportsFrame(false, accent = NuvioTheme.colors.Secondary).padding(horizontal = 11.dp, vertical = 9.dp)) {
             LiveText(stringResource(R.string.jarvis_hardcoded_latest_scoring_bbb6be), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
             Spacer(Modifier.height(4.dp))
             if (plays.isEmpty()) LiveText(if (settings.hideScores) "Scores are hidden" else "No scoring yet", color = SportsLook.Dim, size = 10.sp)
@@ -1733,7 +1769,7 @@ private fun NowPlayingPanel(
                 }
             }
         }
-        Column(Modifier.width(132.dp).sportsFrame(false, accent = NuvioTheme.colors.Secondary).padding(horizontal = 11.dp, vertical = 9.dp)) {
+        Column(secondModifier.sportsFrame(false, accent = NuvioTheme.colors.Secondary).padding(horizontal = 11.dp, vertical = 9.dp)) {
             LiveText(stringResource(R.string.jarvis_hardcoded_watching_on_3a8476), color = SportsLook.Dim, size = 9.sp, weight = FontWeight.Black)
             Spacer(Modifier.height(4.dp))
             OneLine(match?.channel?.name.orEmpty(), Color.White, 11.sp, FontWeight.ExtraBold)
@@ -1742,7 +1778,6 @@ private fun NowPlayingPanel(
                 OneLine("Also on ${it.channel.name}", SportsLook.Dim, 9.sp)
             }
         }
-    }
 }
 
 /** A game's two bands with the status column: the info under the video, the top of the game page. */
@@ -1793,8 +1828,8 @@ internal fun ScoreboardStrip(
                 EventBand(ev, league, sport, Modifier.fillMaxSize(), big = big)
             }
         }
-        if (pre) PreGameTimeColumn(ev, sides, extras, now, use24h, Modifier.width(if (wide) 210.dp else 150.dp), channel = channel)
-        else StatusColumn(ev, playing = false, now = now, use24h = use24h, hideScores = hideScores, modifier = Modifier.width(if (big) 150.dp else 124.dp))
+        if (pre) PreGameTimeColumn(ev, sides, extras, now, use24h, Modifier.width(if (isCompactSportsWidth()) 104.dp else if (wide) 210.dp else 150.dp), channel = channel)
+        else StatusColumn(ev, playing = false, now = now, use24h = use24h, hideScores = hideScores, modifier = Modifier.width(if (isCompactSportsWidth()) 92.dp else if (big) 150.dp else 124.dp))
     }
     }
 }
@@ -2504,31 +2539,54 @@ private fun GamePage(
         onStripFocused()
     }
     // Something playing: the two teams' colours wash across the top of the page and fade into it.
+    val compact = isCompactSportsWidth()
     Box(Modifier.fillMaxSize()) {
     if (showVideo && sides.size == 2) TeamColourWash(sides, Modifier.fillMaxWidth().height(TEAM_WASH_HEIGHT))
-    Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 28.dp, top = 14.dp)) {
+    Column(
+        Modifier.fillMaxSize().padding(
+            start = if (compact) 12.dp else 56.dp,
+            end = if (compact) 12.dp else 28.dp,
+            top = if (compact) 12.dp else 14.dp
+        )
+    ) {
         if (others.size > 1) {
             GamesStrip(others, ev.id, settings.hideScores, use24h, openReq = stripReq,
                 onOpen = { game -> leaveGame { onOpenFromStrip(game) } })
             Spacer(Modifier.height(6.dp))
         }
         top()
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            val watchWidth = minOf(WATCH_WIDTH, maxWidth * 0.42f)
-            Row(Modifier.fillMaxSize()) {
-                Column(Modifier.weight(1f).fillMaxHeight()) {
-                    if (showVideo) {
-                        GamePreviewHeader(ev, sides, settings.hideScores, now, use24h, sport, videoSlot)
-                    } else scoreboard()
-                    Spacer(Modifier.height(8.dp))
-                    actions()
-                    Spacer(Modifier.height(4.dp))
-                    tabRow()
-                    Spacer(Modifier.height(6.dp))
-                    tabContent(Modifier.weight(1f).fillMaxWidth().padding(start = 6.dp, bottom = 14.dp))
+        if (compact) {
+            // Phone: one column - score/video, actions, tabs, details,
+            // then the channels. The TV two-pane gave "Watch on" 42% of
+            // the width and squeezed the teams into the rest.
+            if (showVideo) {
+                GamePreviewHeader(ev, sides, settings.hideScores, now, use24h, sport, videoSlot)
+            } else scoreboard()
+            Spacer(Modifier.height(8.dp))
+            actions()
+            Spacer(Modifier.height(4.dp))
+            tabRow()
+            Spacer(Modifier.height(6.dp))
+            tabContent(Modifier.weight(1f).fillMaxWidth().padding(bottom = 8.dp))
+            watchOn(Modifier.fillMaxWidth().heightIn(max = 260.dp).padding(bottom = 12.dp))
+        } else {
+            BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+                val watchWidth = minOf(WATCH_WIDTH, maxWidth * 0.42f)
+                Row(Modifier.fillMaxSize()) {
+                    Column(Modifier.weight(1f).fillMaxHeight()) {
+                        if (showVideo) {
+                            GamePreviewHeader(ev, sides, settings.hideScores, now, use24h, sport, videoSlot)
+                        } else scoreboard()
+                        Spacer(Modifier.height(8.dp))
+                        actions()
+                        Spacer(Modifier.height(4.dp))
+                        tabRow()
+                        Spacer(Modifier.height(6.dp))
+                        tabContent(Modifier.weight(1f).fillMaxWidth().padding(start = 6.dp, bottom = 14.dp))
+                    }
+                    Spacer(Modifier.width(18.dp))
+                    watchOn(Modifier.width(watchWidth).fillMaxHeight().padding(bottom = 14.dp))
                 }
-                Spacer(Modifier.width(18.dp))
-                watchOn(Modifier.width(watchWidth).fillMaxHeight().padding(bottom = 14.dp))
             }
         }
     }
@@ -2560,7 +2618,12 @@ internal fun GamePreviewHeader(
 ) {
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val availableVideoWidth = maxWidth - GAME_SCORE_MIN_WIDTH - GAME_SCORE_GAP
-        if (availableVideoWidth >= GAME_VIDEO_MIN_WIDTH) {
+        if (isCompactSportsWidth()) {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                GameScoreColumn(ev, sides, hideScores, now, use24h, sport, Modifier.fillMaxWidth(), compact = true)
+                videoSlot(Modifier.fillMaxWidth().aspectRatio(GAME_VIDEO_ASPECT_RATIO))
+            }
+        } else if (availableVideoWidth >= GAME_VIDEO_MIN_WIDTH) {
             val videoWidth = minOf(GAME_VIDEO_HEIGHT * GAME_VIDEO_ASPECT_RATIO, availableVideoWidth)
             Row(Modifier.fillMaxWidth()) {
                 videoSlot(Modifier.width(videoWidth).aspectRatio(GAME_VIDEO_ASPECT_RATIO))

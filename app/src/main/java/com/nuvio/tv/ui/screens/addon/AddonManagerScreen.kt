@@ -540,7 +540,7 @@ fun AddonManagerScreen(
             if (viewModel.isReadOnly) {
                     Card(
                         modifier = Modifier.fillMaxWidth(),
-                        colors = CardDefaults.cardColors(containerColor = Color(0xFF1A3A5C)),
+                        colors = CardDefaults.cardColors(containerColor = NuvioTheme.colors.BackgroundCard),
                         shape = RoundedCornerShape(NuvioTheme.radii.md)
                     ) {
                         Text(
@@ -567,102 +567,112 @@ fun AddonManagerScreen(
                                 color = NuvioTheme.colors.TextPrimary,
                             )
                             Spacer(modifier = Modifier.height(NuvioTheme.spacing.md))
-                            Row(
+                            val compactAddons = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 840
+                            val installField: @Composable (Modifier) -> Unit = { fieldModifier ->
+// Surface always stays in the tree for stable D-pad focus
+Surface(
+    onClick = { isEditing = true },
+    modifier = fieldModifier.focusRequester(surfaceFocusRequester),
+    colors = ClickableSurfaceDefaults.colors(
+        containerColor = NuvioTheme.colors.BackgroundElevated,
+        focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+    ),
+    border = ClickableSurfaceDefaults.border(
+        border = Border(
+            border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
+            shape = RoundedCornerShape(NuvioTheme.radii.md)
+        ),
+        focusedBorder = Border(
+            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+            shape = RoundedCornerShape(NuvioTheme.radii.md)
+        )
+    ),
+    shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+    scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
+) {
+    Box(modifier = Modifier.padding(NuvioTheme.spacing.md)) {
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            BasicTextField(
+                value = uiState.installUrl,
+                onValueChange = viewModel::onInstallUrlChange,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .focusRequester(textFieldFocusRequester)
+                    .onFocusChanged {
+                        if (!it.isFocused && isEditing) {
+                            isEditing = false
+                            keyboardController?.hide()
+                        }
+                    },
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(
+                    keyboardType = KeyboardType.Uri,
+                    imeAction = ImeAction.Done
+                ),
+                keyboardActions = KeyboardActions(
+                    onDone = {
+                        viewModel.installAddon()
+                        isEditing = false
+                        keyboardController?.hide()
+                        installButtonFocusRequester.requestFocus()
+                    }
+                ),
+                textStyle = MaterialTheme.typography.bodyMedium.copy(
+                    color = NuvioTheme.colors.TextPrimary,
+                textDirection = TextDirection.Content
+                ),
+                cursorBrush = SolidColor(if (isEditing) NuvioTheme.colors.Primary else Color.Transparent),
+                decorationBox = { innerTextField ->
+                    if (uiState.installUrl.isEmpty()) {
+                        Text(
+                            text = stringResource(R.string.addon_install_placeholder),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = NuvioTheme.colors.TextTertiary
+                        )
+                    }
+                    innerTextField()
+                }
+            )
+        }
+    }
+}
+                            }
+                            val installButton: @Composable (Modifier) -> Unit = { buttonModifier ->
+Button(
+    onClick = {
+        viewModel.installAddon()
+        isEditing = false
+        keyboardController?.hide()
+        installButtonFocusRequester.requestFocus()
+    },
+    enabled = !uiState.isInstalling,
+    modifier = buttonModifier.focusRequester(installButtonFocusRequester)
+        .semantics { role = Role.Button },
+    colors = ButtonDefaults.colors(
+        containerColor = NuvioTheme.colors.BackgroundCard,
+        contentColor = NuvioTheme.colors.TextPrimary,
+        focusedContainerColor = NuvioTheme.colors.FocusBackground,
+        focusedContentColor = NuvioTheme.colors.Primary
+    ),
+    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+) {
+    Text(text = if (uiState.isInstalling) stringResource(R.string.addon_installing) else stringResource(R.string.addon_install_btn))
+}
+                            }
+                            if (compactAddons) {
+                                // Phone: field full width, Install below it
+                                // (side by side squeezed the URL field).
+                                Column(verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)) {
+                                    installField(Modifier.fillMaxWidth())
+                                    installButton(Modifier.fillMaxWidth())
+                                }
+                            } else Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
-                                // Surface always stays in the tree for stable D-pad focus
-                                Surface(
-                                    onClick = { isEditing = true },
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .focusRequester(surfaceFocusRequester),
-                                    colors = ClickableSurfaceDefaults.colors(
-                                        containerColor = NuvioTheme.colors.BackgroundElevated,
-                                        focusedContainerColor = NuvioTheme.colors.BackgroundElevated
-                                    ),
-                                    border = ClickableSurfaceDefaults.border(
-                                        border = Border(
-                                            border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
-                                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                        ),
-                                        focusedBorder = Border(
-                                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                        )
-                                    ),
-                                    shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
-                                    scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
-                                ) {
-                                    Box(modifier = Modifier.padding(NuvioTheme.spacing.md)) {
-                                        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-                                            BasicTextField(
-                                                value = uiState.installUrl,
-                                                onValueChange = viewModel::onInstallUrlChange,
-                                                modifier = Modifier
-                                                    .fillMaxWidth()
-                                                    .focusRequester(textFieldFocusRequester)
-                                                    .onFocusChanged {
-                                                        if (!it.isFocused && isEditing) {
-                                                            isEditing = false
-                                                            keyboardController?.hide()
-                                                        }
-                                                    },
-                                                singleLine = true,
-                                                keyboardOptions = KeyboardOptions(
-                                                    keyboardType = KeyboardType.Uri,
-                                                    imeAction = ImeAction.Done
-                                                ),
-                                                keyboardActions = KeyboardActions(
-                                                    onDone = {
-                                                        viewModel.installAddon()
-                                                        isEditing = false
-                                                        keyboardController?.hide()
-                                                        installButtonFocusRequester.requestFocus()
-                                                    }
-                                                ),
-                                                textStyle = MaterialTheme.typography.bodyMedium.copy(
-                                                    color = NuvioTheme.colors.TextPrimary,
-                                                textDirection = TextDirection.Content
-                                                ),
-                                                cursorBrush = SolidColor(if (isEditing) NuvioTheme.colors.Primary else Color.Transparent),
-                                                decorationBox = { innerTextField ->
-                                                    if (uiState.installUrl.isEmpty()) {
-                                                        Text(
-                                                            text = stringResource(R.string.addon_install_placeholder),
-                                                            style = MaterialTheme.typography.bodyMedium,
-                                                            color = NuvioTheme.colors.TextTertiary
-                                                        )
-                                                    }
-                                                    innerTextField()
-                                                }
-                                            )
-                                        }
-                                    }
-                                }
-
-                                Button(
-                                    onClick = {
-                                        viewModel.installAddon()
-                                        isEditing = false
-                                        keyboardController?.hide()
-                                        installButtonFocusRequester.requestFocus()
-                                    },
-                                    enabled = !uiState.isInstalling,
-                                    modifier = Modifier
-                                        .focusRequester(installButtonFocusRequester)
-                                        .semantics { role = Role.Button },
-                                    colors = ButtonDefaults.colors(
-                                        containerColor = NuvioTheme.colors.BackgroundCard,
-                                        contentColor = NuvioTheme.colors.TextPrimary,
-                                        focusedContainerColor = NuvioTheme.colors.FocusBackground,
-                                        focusedContentColor = NuvioTheme.colors.Primary
-                                    ),
-                                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
-                                ) {
-                                    Text(text = if (uiState.isInstalling) stringResource(R.string.addon_installing) else stringResource(R.string.addon_install_btn))
-                                }
+                                installField(Modifier.weight(1f))
+                                installButton(Modifier)
                             }
 
                             AnimatedVisibility(visible = uiState.error != null) {
@@ -1008,7 +1018,7 @@ private fun ManageFromPhoneCard(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
                 Icon(
                     imageVector = Icons.Default.QrCode2,
                     contentDescription = null,
@@ -1016,7 +1026,7 @@ private fun ManageFromPhoneCard(
                     tint = if (isFocused) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
                 )
                 Spacer(modifier = Modifier.width(NuvioTheme.spacing.lg))
-                Column {
+                Column(Modifier.weight(1f)) {
                     Text(
                         text = stringResource(R.string.addon_manage_from_phone_title),
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, textDirection = TextDirection.Content),
@@ -1074,7 +1084,7 @@ private fun CatalogOrderEntryCard(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
                 Icon(
                     imageVector = Icons.Default.Reorder,
                     contentDescription = null,
@@ -1082,7 +1092,7 @@ private fun CatalogOrderEntryCard(
                     tint = if (isFocused) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
                 )
                 Spacer(modifier = Modifier.width(NuvioTheme.spacing.lg))
-                Column {
+                Column(Modifier.weight(1f)) {
                     Text(
                         text = stringResource(R.string.addon_reorder_title),
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, textDirection = TextDirection.Content),
@@ -1140,7 +1150,7 @@ private fun CollectionsEntryCard(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
                 Icon(
                     imageVector = Icons.Default.FolderOpen,
                     contentDescription = null,
@@ -1148,7 +1158,7 @@ private fun CollectionsEntryCard(
                     tint = if (isFocused) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
                 )
                 Spacer(modifier = Modifier.width(NuvioTheme.spacing.lg))
-                Column {
+                Column(Modifier.weight(1f)) {
                     Text(
                         text = stringResource(R.string.collections_card_title),
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, textDirection = TextDirection.Content),
@@ -1206,7 +1216,7 @@ private fun RefreshAddonsEntryCard(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
                 Icon(
                     imageVector = Icons.Default.Refresh,
                     contentDescription = null,
@@ -1214,7 +1224,7 @@ private fun RefreshAddonsEntryCard(
                     tint = if (isFocused) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
                 )
                 Spacer(modifier = Modifier.width(NuvioTheme.spacing.lg))
-                Column {
+                Column(Modifier.weight(1f)) {
                     Text(
                         text = stringResource(R.string.addon_refresh_action),
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, textDirection = TextDirection.Content),

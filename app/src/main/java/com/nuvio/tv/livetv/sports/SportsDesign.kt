@@ -61,6 +61,7 @@ import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -89,6 +90,12 @@ import kotlinx.coroutines.launch
  * video window glows in the theme's accent instead. All of it is flat colour and gradients (no
  * blur, nothing that animates all the time), so it stays light on slower TV boxes.
  */
+
+/** Phone / narrow window (<840dp): single-column Sports, no TV two-pane. */
+@Composable
+@androidx.compose.runtime.ReadOnlyComposable
+internal fun isCompactSportsWidth(): Boolean =
+    LocalConfiguration.current.screenWidthDp < 840
 
 internal object SportsLook {
     // Translucent and a shade lighter (not flat near-black), so cards read as glass over the
@@ -377,6 +384,7 @@ internal fun TeamBand(
     trailing: (@Composable () -> Unit)? = null
 ) {
     val c = bandColor(teamColor(side.team))
+    val compact = isCompactSportsWidth()
     Row(
         modifier
             .fillMaxWidth()
@@ -388,11 +396,11 @@ internal fun TeamBand(
         Spacer(Modifier.width(9.dp))
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                LiveText(side.rankedName(), modifier = Modifier.weight(1f, fill = false), color = if (dim) Color.White.copy(alpha = 0.75f) else Color.White, size = name, weight = FontWeight.ExtraBold)
+                LiveText(side.rankedName(), modifier = Modifier.weight(1f, fill = false), color = if (dim) Color.White.copy(alpha = 0.75f) else Color.White, size = name, weight = FontWeight.ExtraBold, maxLines = if (compact) 2 else 1)
                 if (followed) LiveText(" ★", color = Color(0xFFF5C400), size = name * 0.8f)
                 if (inlineRecord) side.record?.let { LiveText("  $it", color = Color.White.copy(alpha = 0.7f), size = name * 0.82f) }
             }
-            extra?.takeIf { it.isNotBlank() }?.let { LiveText(it, color = Color.White.copy(alpha = 0.6f), size = name * 0.68f, weight = FontWeight.SemiBold) }
+            if (!compact) extra?.takeIf { it.isNotBlank() }?.let { LiveText(it, color = Color.White.copy(alpha = 0.6f), size = name * 0.68f, weight = FontWeight.SemiBold) }
         }
         if (side.onOffense) OffensiveMarker(offenseSport, side, name)
         if (showScore) ScoreLabel(eventId, side.score.orEmpty(), dim, score, teamId = side.team.id)
@@ -434,7 +442,7 @@ internal fun StatusColumn(ev: SportsEvent, playing: Boolean, now: Long, use24h: 
         modifier
             .fillMaxHeight()
             .drawBehind { drawRect(SportsLook.Divider, size = Size(1.dp.toPx(), size.height)) }
-            .padding(start = 11.dp, end = 20.dp),
+            .padding(start = 11.dp, end = if (isCompactSportsWidth()) 10.dp else 20.dp),
         verticalArrangement = Arrangement.Center
     ) {
         StateBadge(ev, playing, use24h)
@@ -509,10 +517,11 @@ internal fun GameCard(
     val sport = league?.sport ?: Sport.OTHER
     val sides = ev.ordered(sport)
     val premium = sides.size != 2 && eventLook(ev, league).premium
+    val compact = isCompactSportsWidth()
     Box(
         modifier
             .fillMaxWidth()
-            .height(86.dp)
+            .height(if (compact) 96.dp else 86.dp)
             // Big events (WrestleMania…): a gold border, same size as every other card.
             .sportsFrame(focused, premium, Color(0xFFFFCE54))
             .onFocusChanged { focused = it.isFocused; GameFocus.changed(focusOwner, ev, it.isFocused) }
@@ -525,7 +534,7 @@ internal fun GameCard(
     ) {
         Row(Modifier.fillMaxSize()) {
             Box(
-                Modifier.width(48.dp).fillMaxHeight().background(Color.White.copy(alpha = 0.03f))
+                Modifier.width(if (compact) 36.dp else 48.dp).fillMaxHeight().background(Color.White.copy(alpha = 0.03f))
                     .drawBehind { drawRect(SportsLook.Divider, topLeft = Offset(size.width - 1.dp.toPx(), 0f), size = Size(1.dp.toPx(), size.height)) },
                 contentAlignment = Alignment.Center
             ) { EventMark(ev, league, 28.dp) }
@@ -549,7 +558,7 @@ internal fun GameCard(
                     EventBand(ev, league, sport, Modifier.fillMaxSize(), scroll = focused)
                 }
             }
-            StatusColumn(ev, playing, now, use24h, hideScores, Modifier.width(118.dp))
+            StatusColumn(ev, playing, now, use24h, hideScores, Modifier.width(if (compact) 92.dp else 118.dp))
         }
         LiveText("›", color = SportsLook.Dim, size = 16.sp, modifier = Modifier.align(Alignment.CenterEnd).padding(end = 7.dp))
     }
@@ -668,10 +677,11 @@ internal fun UpcomingRow(
     val league = SportsCatalog.league(ev.leagueId)
     val sport = league?.sport ?: Sport.OTHER
     val sides = ev.ordered(sport)
+    val compact = isCompactSportsWidth()
     Row(
         modifier
             .fillMaxWidth()
-            .height(50.dp)
+            .height(if (compact) 64.dp else 50.dp)
             .sportsFrame(focused, false, accent, radius = 12.dp, clipContent = false)
             .onFocusChanged { focused = it.isFocused; GameFocus.changed(focusOwner, ev, it.isFocused) }
             .combinedClickable(
@@ -685,7 +695,7 @@ internal fun UpcomingRow(
     ) {
         val time = startLabel(ev, use24h)
         val ampm = time.takeLast(2).takeIf { it == "AM" || it == "PM" }
-        Row(Modifier.width(62.dp), verticalAlignment = Alignment.Bottom) {
+        Row(Modifier.width(if (compact) 50.dp else 62.dp), verticalAlignment = Alignment.Bottom) {
             LiveText(if (ampm != null) time.dropLast(2).trim() else time, color = Color.White, size = 14.sp, weight = FontWeight.Black)
             ampm?.let { LiveText(" $it", color = SportsLook.Dim, size = 8.sp, weight = FontWeight.Bold) }
         }
@@ -703,7 +713,7 @@ internal fun UpcomingRow(
         if (reminded) {
             LiveText("🔔", size = 12.sp, modifier = Modifier.padding(horizontal = 6.dp))
         }
-        channel?.let {
+        if (!compact) channel?.let {
             LiveText(
                 it,
                 modifier = Modifier.widthIn(max = 120.dp).background(Color.White.copy(alpha = 0.08f), RoundedCornerShape(7.dp)).padding(horizontal = 8.dp, vertical = 3.dp),
@@ -716,12 +726,17 @@ internal fun UpcomingRow(
 
 @Composable
 private fun UpcomingTeam(side: Side, followed: Boolean, modifier: Modifier) {
+    val compact = isCompactSportsWidth()
     Row(modifier, verticalAlignment = Alignment.CenterVertically) {
-        TeamLogo(side.team, 26.dp)
+        TeamLogo(side.team, if (compact) 24.dp else 26.dp)
         Spacer(Modifier.width(7.dp))
-        Column {
-            LiveText(side.rankedName() + if (followed) " ★" else "", color = Color.White, size = 11.sp, weight = FontWeight.ExtraBold)
-            side.record?.let { LiveText(it, color = SportsLook.Dim, size = 8.sp) }
+        Column(Modifier.weight(1f)) {
+            LiveText(
+                side.rankedName() + if (followed) " ★" else "",
+                color = Color.White, size = 11.sp, weight = FontWeight.ExtraBold,
+                maxLines = if (compact) 2 else 1
+            )
+            if (!compact) side.record?.let { LiveText(it, color = SportsLook.Dim, size = 8.sp) }
         }
     }
 }
@@ -736,7 +751,7 @@ internal fun DayTab(text: String, selected: Boolean, modifier: Modifier = Modifi
     // The same height as the buttons in the top bar, so the rows line up evenly.
     Box(
         modifier
-            .height(SportsSpace.Control)
+            .height(if (isCompactSportsWidth()) 40.dp else SportsSpace.Control)
             .clip(shape)
             .background(if (selected) NuvioTheme.colors.Secondary else Color.Transparent)
             .border(
@@ -778,12 +793,13 @@ internal fun FilterIcon(
     var focused by remember { mutableStateOf(false) }
     val shape = RoundedCornerShape(50)
     // [labelOnFocus]: a round icon button that only spells out its name while it has the highlight.
-    val showLabel = withLabel || (labelOnFocus && focused)
+    val showLabel = withLabel || (labelOnFocus && (focused || isCompactSportsWidth()))
     val tint = iconColor ?: if (selected) NuvioTheme.colors.OnSecondary else Color(0xFFD7DAE3)
+    val compact = isCompactSportsWidth()
     Row(
         modifier
-            .height(SportsSpace.Control)
-            .widthIn(min = SportsSpace.Control)
+            .height(if (compact) 40.dp else SportsSpace.Control)
+            .widthIn(min = if (compact) 40.dp else SportsSpace.Control)
             .clip(shape)
             .background(
                 when {

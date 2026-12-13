@@ -647,7 +647,7 @@ fun ContentCard(
                     JarvisRatingBadges(
                         item = item,
                         modifier = Modifier
-                            .align(Alignment.TopEnd)
+                            .align(Alignment.BottomEnd)
                             .padding(6.dp)
                             .zIndex(2f)
                     )

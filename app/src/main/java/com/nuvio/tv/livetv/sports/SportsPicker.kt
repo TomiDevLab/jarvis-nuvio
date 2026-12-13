@@ -24,7 +24,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -159,10 +161,33 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
     }
     LaunchedEffect(Unit) { delay(150); runCatching { firstSport.requestFocus() } }
 
+    val compact = isCompactSportsWidth()
     Box(Modifier.fillMaxSize().background(colors.Background)) {
-        Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 44.dp, top = 26.dp)) {
+        Column(
+            Modifier.fillMaxSize().padding(
+                start = if (compact) 12.dp else 56.dp,
+                end = if (compact) 12.dp else 44.dp,
+                top = if (compact) 12.dp else 26.dp
+            )
+        ) {
             // A way back that's on screen (Back works too): "‹ Sports" on the left, Done on the right.
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            if (compact) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    SportsAction("‹  Sports", onClick = onClose)
+                    Spacer(Modifier.weight(1f))
+                    SportsAction("↕  Arrange", onClick = { arrange = true })
+                    Spacer(Modifier.width(8.dp))
+                    SportsAction("✓  Done", selected = true, onClick = onClose)
+                }
+                Spacer(Modifier.height(8.dp))
+                LiveText(stringResource(R.string.jarvis_hardcoded_follow_teams_leagues_c4a7ca), size = 22.sp, weight = FontWeight.Black)
+                LiveText(
+                    "Teams: their games, reminders and scoring alerts. Leagues: their schedule on My Sports.",
+                    color = colors.TextSecondary, size = 13.sp, maxLines = 2
+                )
+                Spacer(Modifier.height(8.dp))
+                LiveTextField(value = query, onValueChange = { query = it }, hint = "Search teams and leagues", focusRequester = searchReq)
+            } else Row(verticalAlignment = Alignment.CenterVertically) {
                 SportsAction("‹  Sports", onClick = onClose)
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f)) {
@@ -185,7 +210,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
             Spacer(Modifier.height(14.dp))
             Row(Modifier.fillMaxSize()) {
                 // ---- sports
-                LazyColumn(Modifier.width(196.dp).fillMaxHeight().keepFocusWhileHeld(), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                LazyColumn(Modifier.width(if (compact) 118.dp else 196.dp).fillMaxHeight().keepFocusWhileHeld(), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     items(sports, key = { it.name }) { s ->
                         val count = follows.teams.count { SportsCatalog.league(it.leagueId)?.sport == s } +
                             follows.pins.count { SportsCatalog.league(it)?.sport == s }
@@ -200,7 +225,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
                         )
                     }
                 }
-                Spacer(Modifier.width(18.dp))
+                Spacer(Modifier.width(if (compact) 8.dp else 18.dp))
                 Column(Modifier.weight(1f)) {
                     val results = searchResults
                     if (query.trim().length >= 2) {
@@ -286,7 +311,7 @@ fun SportsPicker(viewModel: SportsViewModel, onClose: () -> Unit) {
                         LaunchedEffect(sourceAvailable) { if (sourceAvailable) sourceChoiceSeen = true }
                         // Resetting a saved choice must not remove the button that has focus.
                         val listingChoice = sourceAvailable || sourceChoiceSeen
-                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             // The whole sport at once: every league in the row above
                             // (then step into one and unfollow it, say the CFL, to take it back off).
                             val inSport = leagues
@@ -560,16 +585,16 @@ private fun SportRow(sport: Sport, selected: Boolean, count: Int, modifier: Modi
             )
             .onFocusChanged { focused = it.isFocused; if (it.isFocused) onFocused() }
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onClick)
-            .padding(horizontal = 10.dp),
+            .padding(horizontal = if (isCompactSportsWidth()) 6.dp else 10.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(
-            Modifier.size(28.dp).clip(CircleShape).background(SportsLook.Card)
+            Modifier.size(if (isCompactSportsWidth()) 24.dp else 28.dp).clip(CircleShape).background(SportsLook.Card)
                 .border(if (focused) NuvioTheme.focusRing.border(1.5.dp) else androidx.compose.foundation.BorderStroke(1.dp, SportsLook.Border), CircleShape),
             contentAlignment = Alignment.Center
         ) { LiveText(sport.icon, size = 14.sp) }
-        Spacer(Modifier.width(10.dp))
-        LiveText(sport.label, color = if (selected) NuvioTheme.colors.OnSecondary else Color.White, size = 13.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
+        Spacer(Modifier.width(if (isCompactSportsWidth()) 6.dp else 10.dp))
+        LiveText(sport.label, color = if (selected) NuvioTheme.colors.OnSecondary else Color.White, size = if (isCompactSportsWidth()) 11.sp else 13.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f), maxLines = 2)
         if (count > 0) SportsBadge("$count", if (selected) NuvioTheme.colors.OnSecondary else accent, if (selected) accent else NuvioTheme.colors.OnSecondary)
     }
 }
@@ -631,9 +656,10 @@ private fun TeamGrid(
             .toSortedMap()
     }
     // The teams in the first row (four across): Up from them leaves the list.
-    val topRow = remember(groups) { groups.values.firstOrNull()?.take(4)?.map { it.key }?.toSet().orEmpty() }
+    val gridColumns = if (isCompactSportsWidth()) 2 else 4
+    val topRow = remember(groups, gridColumns) { groups.values.firstOrNull()?.take(gridColumns)?.map { it.key }?.toSet().orEmpty() }
     LazyVerticalGrid(
-        columns = GridCells.Fixed(4),
+        columns = GridCells.Fixed(gridColumns),
         modifier = modifier.keepFocusWhileHeld(),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -670,7 +696,7 @@ private fun TeamTile(team: TeamInfo, followed: Boolean, showLeague: Boolean, mod
             TeamLogo(team, 36.dp)
             Spacer(Modifier.width(10.dp))
             Column(Modifier.weight(1f)) {
-                LiveText(team.name, color = Color.White, size = 13.sp, weight = FontWeight.ExtraBold)
+                LiveText(team.name, color = Color.White, size = 13.sp, weight = FontWeight.ExtraBold, maxLines = if (isCompactSportsWidth()) 2 else 1)
                 LiveText(
                     listOfNotNull(
                         if (showLeague) SportsCatalog.league(team.leagueId)?.short else null,

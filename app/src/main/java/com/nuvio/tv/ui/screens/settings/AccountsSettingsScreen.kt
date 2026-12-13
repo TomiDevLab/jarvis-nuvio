@@ -4,6 +4,8 @@ package com.nuvio.tv.ui.screens.settings
 
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -31,6 +33,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
@@ -244,7 +247,7 @@ internal fun AccountsSettingsContent(
             Text(
                 text = it,
                 style = MaterialTheme.typography.bodyMedium,
-                color = JarvisCyanSoft,
+                color = JarvisTextPrimary,
                 modifier = Modifier.padding(horizontal = 4.dp)
             )
         }
@@ -615,15 +618,14 @@ private fun AccountTextField(
             style = MaterialTheme.typography.labelLarge,
             color = JarvisTextSecondary
         )
-        Card(
-            onClick = {},
-            modifier = Modifier.fillMaxWidth(),
-            colors = CardDefaults.colors(
-                containerColor = NuvioTheme.colors.BackgroundElevated,
-                focusedContainerColor = NuvioTheme.colors.BackgroundElevated
-            ),
-            shape = CardDefaults.shape(RoundedCornerShape(10.dp)),
-            scale = CardDefaults.scale(focusedScale = 1f)
+        // Plain island box, not a clickable Card: a tap must reach the
+        // text field (focus + keyboard), not be consumed by the wrapper.
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(10.dp))
+                .background(JarvisGlassFillStrong)
+                .border(NuvioTheme.spacing.hairline, JarvisGlassBorder, RoundedCornerShape(10.dp))
         ) {
             Box(modifier = Modifier.padding(14.dp)) {
                 BasicTextField(
@@ -631,7 +633,7 @@ private fun AccountTextField(
                     onValueChange = onValueChange,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .heightIn(min = 24.dp),
+                        .heightIn(min = 48.dp),
                     singleLine = true,
                     keyboardOptions = KeyboardOptions(
                         keyboardType = if (secret) KeyboardType.Password else KeyboardType.Text

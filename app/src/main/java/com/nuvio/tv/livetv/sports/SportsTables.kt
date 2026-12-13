@@ -223,8 +223,23 @@ internal fun TablesPage(
 
     // The Sports top bar across the top (like My Sports), then the table, with the video window
     // beside it.
+    val compact = isCompactSportsWidth()
     Box(Modifier.fillMaxSize()) {
-        if (videoOn) {
+        if (compact) {
+            Column(Modifier.fillMaxSize().padding(start = 12.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)) {
+                header()
+                Spacer(Modifier.height(SportsSpace.RowGap))
+                if (videoOn) {
+                    videoSlot(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
+                    Spacer(Modifier.height(10.dp))
+                }
+                content(Modifier.weight(1f).fillMaxWidth())
+                if (table != null && !settings.hideScores) {
+                    Spacer(Modifier.height(8.dp))
+                    TableKey(table, view)
+                }
+            }
+        } else if (videoOn) {
             Column(Modifier.fillMaxSize().padding(start = 56.dp, end = 28.dp, top = 20.dp, bottom = SportsSpace.Bottom)) {
                 header()
                 Spacer(Modifier.height(SportsSpace.RowGap))
@@ -257,7 +272,7 @@ internal fun TablesPage(
                 }
             }
         }
-        LiveText(
+        if (!compact) LiveText(
             "OK on a team: its card  ·  ◀ ▶ on the leagues: another table",
             color = NuvioTheme.colors.TextTertiary, size = 10.sp,
             modifier = Modifier.align(Alignment.BottomStart).padding(start = 60.dp, bottom = 8.dp)

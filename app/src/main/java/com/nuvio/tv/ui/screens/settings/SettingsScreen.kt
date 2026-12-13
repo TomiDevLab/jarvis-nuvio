@@ -541,6 +541,13 @@ fun SettingsScreen(
 
     LaunchedEffect(pendingContentFocusRequestId) {
         val category = pendingContentFocusCategory ?: return@LaunchedEffect
+        // Phone: touch-first. Autofocus/moveFocus here stole the tap's
+        // result and could land focus on the bottom bar; the detail is
+        // already on screen and every row is directly tappable.
+        if (compact) {
+            pendingContentFocusCategory = null
+            return@LaunchedEffect
+        }
         delay(SETTINGS_DETAIL_FOCUS_DELAY_MS)
         // Asked once per frame until the pane takes focus or the window closes, rather than
         // betting on one fixed delay. The pane is not always laid out when the delay expires,
@@ -762,7 +769,7 @@ fun SettingsScreen(
                                     )
                                     .graphicsLayer { alpha = pillAlpha }
                                     .clip(RoundedCornerShape(SettingsPillRadius))
-                                    .background(JarvisCyan.copy(alpha = 0.34f))
+                                    .background(NuvioTheme.colors.Secondary)
                             )
                         }
                         LazyRow(

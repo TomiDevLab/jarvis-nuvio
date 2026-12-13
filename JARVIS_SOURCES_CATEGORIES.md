@@ -99,6 +99,46 @@ a správanie TV verzií aplikácií treba potvrdiť na mobile/TV.
 Dostupnosť CZ/SK dabingu/titulkov priamo na streaming kartách zatiaľ
 nie je (chýba legitímny zdroj týchto údajov bez scrapingu).
 
+## Top 10 krajiny + Netflix riadky — IMPLEMENTOVANÉ (feat/top10)
+
+Zlúčené s 13 kategóriami vyššie bez duplicitných riadkov (každý kľúč
+riadku existuje raz v `JarvisHomeRows.DEFAULT_ROW_ORDER`; tituly sa môžu
+opakovať naprieč riadkami ako na Netflixe, vnútri riadku sú unikátne).
+Predvolené poradie: Čo pozerám, Trendy teraz, Top 10 filmy, Top 10
+seriály, Nové vydania, Pretože si pozeral…, Najnovšie filmy, Najnovšie
+seriály a nové diely, CZ/SK dabing, CZ/SK titulky, 4K/HDR, Akčné,
+Komédie, Drámy, Horory, Romantické, Dokumenty, Ocenené, Kritikmi
+oceňované, ČSFD top, Detské a rodinné, Rozprávky, Anime, Medzinárodné,
+Krátke na jeden večer, Čoskoro, Vianočné, streaming riadky.
+Používateľ môže každý riadok v Nastaveniach (Layout/Home) posúvať
+hore/dole a skrývať/zobrazovať; poradie aj skrytie sa ukladá a po
+návrate na Home sa prejaví. Riadok bez dát sa skryje sám.
+
+Zdroj dát — úprimne: Top 10 NIE je rebríček Netflixu (Netflix také API
+iným aplikáciám nedáva a nescrapujeme ho). Ak má build TMDB kľúč
+(`TMDB_API_KEY` z local.properties/CI), `JarvisTmdbRows` ťahá: trending
+týždňa, now_playing/on_the_air pre krajinu, discover podľa popularity s
+`watch_region` = krajina a flatrate/free/ads pre Top 10 (pri tenkých
+dátach regiónu plain TMDB popularity), žánre/acclaimed (vote floor)/
+anime (Animation + ja)/medzinárodné (ne-sk/cs/en originál)/krátke
+(`with_runtime` 40–100 min). Cache v pamäti 6 h (krajina+jazyk), chyba
+sa neskúša znova 30 min, Home sa nikdy nečaká na sieť (katalógový
+fallback hneď, TMDB riadky po dobehnutí). Bez kľúča alebo pri chybe:
+signály z načítaných katalógov (počet riadkov, v ktorých sa titul
+objaví + pozícia, žánre sk/cs/de/en, runtime, hodnotenie, dátum,
+explicitné award/ČSFD/streaming zmienky). Ocenené má len katalógový
+signál (TMDB awards dáta nemá). ČSFD odznak je len odkaz na hľadanie
+(žiadne vymyslené %); RT % len z reálnych MDBList dát, inak len „RT“.
+
+Krajina: ručný výber v nastaveniach, inak automaticky SIM → mobilná
+sieť → locale región → časové pásmo. Žiadna presná poloha, žiadne
+oprávnenie, žiadny IP lookup. Top 10 karty majú veľké číslo 1–10
+(glass Jarvis overlay) a reálne plagáty vo všetkých layoutoch
+(Modern/Classic/Grid); odznaky neberú D-pad fokus, karty sú dotyk/OK.
+Názvy riadkov sk/cs/de/en. Neoverené na zariadení ani CI buildom
+(lokálne bez JDK) — overiť mobil (dotyk), TV (D-pad), krajinu CH/SK,
+poradie/skrývanie a či CI build nesie TMDB kľúč.
+
 ## „Čo pozerať dnes večer?" (po oprave mobilu)
 
 - [ ] Výrazný mood-based náhodný výber na Home: nálada, dostupný čas,

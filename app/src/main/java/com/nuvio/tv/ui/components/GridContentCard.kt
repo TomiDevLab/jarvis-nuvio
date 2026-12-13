@@ -72,6 +72,7 @@ fun GridContentCard(
     isWatched: Boolean = false,
     isInLibrary: Boolean? = null,
     availabilityBadge: String? = null,
+    rank: Int? = null,
     focusRequester: FocusRequester? = null,
     upFocusRequester: FocusRequester? = null,
     downFocusRequester: FocusRequester? = null,
@@ -353,6 +354,23 @@ fun GridContentCard(
                         modifier = Modifier
                             .align(Alignment.TopStart)
                             .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
+                    )
+                }
+
+                JarvisRatingBadges(
+                    item = item,
+                    modifier = Modifier
+                        .align(Alignment.BottomEnd)
+                        .padding(6.dp)
+                        .zIndex(2f)
+                )
+
+                if (rank != null) {
+                    JarvisRankBadge(
+                        rank = rank,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
                             .zIndex(2f)
                     )
                 }

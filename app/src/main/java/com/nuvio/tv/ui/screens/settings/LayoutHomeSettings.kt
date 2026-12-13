@@ -19,6 +19,12 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material.icons.filled.Visibility
+import androidx.compose.material.icons.filled.VisibilityOff
+import androidx.compose.foundation.layout.width
+import androidx.compose.ui.graphics.Color
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -117,9 +123,12 @@ internal fun LayoutHomeLayoutSection(
                         if (selected) selectedServiceIds - service.id
                         else selectedServiceIds + service.id
                     com.nuvio.tv.jarvis.home.JarvisHomeRows.setServiceSelected(ctx, service, !selected)
-                }
+                    JarvisHomeRowsSettings()
+    }
             )
-        }
+            JarvisHomeRowsSettings()
+    }
+        JarvisHomeRowsSettings()
     }
 
     run {
@@ -643,4 +652,261 @@ private fun DiscoverLocationDialog(
         width = 460.dp,
         maxHeight = 320.dp
     )
+}
+
+/**
+ * Jarvis home rows: Top 10 country (auto from SIM/network/locale/time
+ * zone, or manual) and reorder/hide for every Netflix-style row.
+ * Persisted in JarvisHomeRows prefs; Home refreshes on resume via
+ * JarvisHomeRows.settingsSignature. All controls are focusable Cards, so
+ * phone touch and TV D-pad/OK both work.
+ */
+@Composable
+private fun JarvisHomeRowsSettings() {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val rows = com.nuvio.tv.jarvis.home.JarvisHomeRows
+
+    Text(
+        text = stringResource(R.string.jarvis_home_country),
+        style = MaterialTheme.typography.titleMedium,
+        color = NuvioTheme.colors.TextPrimary,
+        modifier = Modifier.padding(top = NuvioTheme.spacing.md)
+    )
+    Text(
+        text = stringResource(R.string.jarvis_home_country_sub),
+        style = MaterialTheme.typography.bodyMedium,
+        color = NuvioTheme.colors.TextTertiary
+    )
+    var manualCountry by remember { mutableStateOf(rows.manualCountry(ctx)) }
+    val detected = remember { rows.detectedCountry(ctx) }
+    val locale = remember {
+        runCatching { ctx.resources.configuration.locales[0] }.getOrNull()
+            ?: java.util.Locale.getDefault()
+    }
+    val countryChoices = remember(detected, manualCountry) {
+        (listOf("CH", "SK", "CZ", "DE", "AT", "PL", "HU", "GB", "US", "FR",
+            "IT", "ES", "NL", "BE", "HR", "SI", "DK", "SE", "NO", "FI") +
+            listOfNotNull(detected, manualCountry)).distinct()
+    }
+    LazyRow(
+        horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
+        contentPadding = PaddingValues(vertical = NuvioTheme.spacing.sm)
+    ) {
+        item {
+            SettingsChoiceChip(
+                label = if (detected != null) {
+                    stringResource(
+                        R.string.jarvis_home_country_auto,
+                        rows.countryDisplayName(detected, locale)
+                    )
+                } else {
+                    stringResource(R.string.jarvis_home_country_unknown)
+                },
+                selected = manualCountry == null,
+                onClick = {
+                    manualCountry = null
+                    rows.setManualCountry(ctx, null)
+                },
+                multiSelect = false
+            )
+        }
+        itemsIndexed(countryChoices) { _, code ->
+            SettingsChoiceChip(
+                label = rows.countryDisplayName(code, locale),
+                selected = manualCountry == code,
+                onClick = {
+                    manualCountry = code
+                    rows.setManualCountry(ctx, code)
+                },
+                multiSelect = false
+            )
+        }
+    }
+
+    Text(
+        text = stringResource(R.string.jarvis_home_rows_order),
+        style = MaterialTheme.typography.titleMedium,
+        color = NuvioTheme.colors.TextPrimary,
+        modifier = Modifier.padding(top = NuvioTheme.spacing.md)
+    )
+    Text(
+        text = stringResource(R.string.jarvis_home_rows_order_sub),
+        style = MaterialTheme.typography.bodyMedium,
+        color = NuvioTheme.colors.TextTertiary
+    )
+    var order by remember { mutableStateOf(rows.rowOrder(ctx)) }
+    var hidden by remember { mutableStateOf(rows.hiddenRows(ctx)) }
+    var selectedServices by remember {
+        mutableStateOf(rows.selectedServices(ctx).map { it.id }.toSet())
+    }
+    order.forEachIndexed { index, rowKey ->
+        val service = rows.StreamingService.entries
+            .firstOrNull { "jarvis_streaming_${it.id}" == rowKey }
+        val isHidden = if (service != null) {
+            service.id !in selectedServices
+        } else {
+            rowKey in hidden
+        }
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(vertical = 2.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
+        ) {
+            Text(
+                text = jarvisRowTitle(rowKey, service?.displayName),
+                style = MaterialTheme.typography.bodyLarge,
+                color = if (isHidden) {
+                    NuvioTheme.colors.TextTertiary
+                } else {
+                    NuvioTheme.colors.TextPrimary
+                },
+                maxLines = 1,
+                modifier = Modifier.weight(1f)
+            )
+            JarvisRowIconButton(
+                icon = Icons.Filled.KeyboardArrowUp,
+                description = stringResource(R.string.jarvis_home_row_move_up),
+                enabled = index > 0,
+            ) {
+                val moved = order.toMutableList()
+                moved[index] = moved[index - 1].also { moved[index - 1] = moved[index] }
+                order = moved
+                rows.setRowOrder(ctx, moved)
+            }
+            JarvisRowIconButton(
+                icon = Icons.Filled.KeyboardArrowDown,
+                description = stringResource(R.string.jarvis_home_row_move_down),
+                enabled = index < order.lastIndex,
+            ) {
+                val moved = order.toMutableList()
+                moved[index] = moved[index + 1].also { moved[index + 1] = moved[index] }
+                order = moved
+                rows.setRowOrder(ctx, moved)
+            }
+            JarvisRowIconButton(
+                icon = if (isHidden) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
+                description = stringResource(
+                    if (isHidden) R.string.jarvis_home_row_show
+                    else R.string.jarvis_home_row_hide
+                ),
+                enabled = true,
+            ) {
+                if (service != null) {
+                    selectedServices = if (isHidden) {
+                        selectedServices + service.id
+                    } else {
+                        selectedServices - service.id
+                    }
+                    rows.setServiceSelected(ctx, service, isHidden)
+                } else {
+                    hidden = if (isHidden) hidden - rowKey else hidden + rowKey
+                    rows.setRowHidden(ctx, rowKey, !isHidden)
+                }
+            }
+        }
+    }
+    SettingsActionRow(
+        title = stringResource(R.string.jarvis_home_rows_reset),
+        subtitle = null,
+        value = null,
+        onClick = {
+            rows.resetRowOrder(ctx)
+            order = rows.rowOrder(ctx)
+            hidden = rows.hiddenRows(ctx)
+        }
+    )
+}
+
+@Composable
+private fun JarvisRowIconButton(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    description: String,
+    enabled: Boolean,
+    onClick: () -> Unit,
+) {
+    Card(
+        onClick = { if (enabled) onClick() },
+        modifier = Modifier.size(44.dp),
+        colors = CardDefaults.colors(
+            containerColor = Color(0xFF062A3A).copy(alpha = 0.55f),
+            focusedContainerColor = Color(0xFF00E5FF).copy(alpha = 0.35f),
+        ),
+        border = CardDefaults.border(
+            border = Border(
+                border = androidx.compose.foundation.BorderStroke(
+                    1.dp, Color(0xFF00E5FF).copy(alpha = if (enabled) 0.7f else 0.2f)
+                ),
+                shape = RoundedCornerShape(12.dp)
+            ),
+            focusedBorder = Border(
+                border = androidx.compose.foundation.BorderStroke(
+                    2.dp, Color(0xFF00E5FF)
+                ),
+                shape = RoundedCornerShape(12.dp)
+            )
+        ),
+        shape = CardDefaults.shape(RoundedCornerShape(12.dp)),
+        scale = CardDefaults.scale(focusedScale = 1.05f, pressedScale = 1f)
+    ) {
+        Box(modifier = Modifier.size(44.dp), contentAlignment = Alignment.Center) {
+            Icon(
+                imageVector = icon,
+                contentDescription = description,
+                tint = if (enabled) {
+                    NuvioTheme.colors.TextPrimary
+                } else {
+                    NuvioTheme.colors.TextTertiary
+                },
+                modifier = Modifier.size(22.dp)
+            )
+        }
+    }
+}
+
+@Composable
+private fun jarvisRowTitle(rowKey: String, serviceName: String?): String {
+    if (serviceName != null) return serviceName
+    val rows = com.nuvio.tv.jarvis.home.JarvisHomeRows
+    val res = when (rowKey) {
+        rows.ROW_WATCHING -> R.string.jarvis_home_watching
+        rows.ROW_TRENDING -> R.string.jarvis_home_trending
+        rows.ROW_TOP10_MOVIES -> R.string.jarvis_home_top10_movies
+        rows.ROW_TOP10_SERIES -> R.string.jarvis_home_top10_series
+        rows.ROW_NEW_RELEASES -> R.string.jarvis_home_new_releases
+        rows.ROW_BECAUSE -> R.string.jarvis_home_because_generic
+        rows.ROW_LATEST_MOVIES -> R.string.jarvis_home_latest_movies
+        rows.ROW_LATEST_SERIES -> R.string.jarvis_home_latest_series
+        rows.ROW_DUBBING -> R.string.jarvis_home_czsk_dubbing
+        rows.ROW_SUBTITLES -> R.string.jarvis_home_czsk_subtitles
+        rows.ROW_UHD -> R.string.jarvis_home_uhd
+        rows.ROW_ACTION -> R.string.jarvis_home_genre_action
+        rows.ROW_COMEDY -> R.string.jarvis_home_genre_comedy
+        rows.ROW_DRAMA -> R.string.jarvis_home_genre_drama
+        rows.ROW_HORROR -> R.string.jarvis_home_genre_horror
+        rows.ROW_ROMANCE -> R.string.jarvis_home_genre_romance
+        rows.ROW_DOCUMENTARY -> R.string.jarvis_home_genre_documentary
+        rows.ROW_AWARD -> R.string.jarvis_home_award
+        rows.ROW_ACCLAIMED -> R.string.jarvis_home_acclaimed
+        rows.ROW_CSFD -> R.string.jarvis_home_csfd
+        rows.ROW_KIDS -> R.string.jarvis_home_kids
+        rows.ROW_TALES -> R.string.jarvis_home_tales
+        rows.ROW_ANIME -> R.string.jarvis_home_anime
+        rows.ROW_INTERNATIONAL -> R.string.jarvis_home_international
+        rows.ROW_SHORT -> R.string.jarvis_home_short
+        rows.ROW_COMING_SOON -> R.string.jarvis_home_coming_soon
+        rows.ROW_CHRISTMAS -> R.string.jarvis_home_christmas
+        else -> return rowKey
+    }
+    // Top 10 titles carry a %1$s country placeholder on Home; in the
+    // order list the country is the one picked above, shown as-is.
+    return if (rowKey == rows.ROW_TOP10_MOVIES || rowKey == rows.ROW_TOP10_SERIES) {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        val code = rows.effectiveCountry(ctx)
+        val name = code?.let { rows.countryDisplayName(it) } ?: ""
+        stringResource(res, name)
+    } else {
+        stringResource(res)
+    }
 }

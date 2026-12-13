@@ -113,6 +113,7 @@ fun ContentCard(
     isWatched: Boolean = false,
     isInLibrary: Boolean? = null,
     availabilityBadge: String? = null,
+    rank: Int? = null,
     onFocus: (MetaPreview) -> Unit = {},
     onBackdropExpandedChanged: ((Boolean) -> Unit)? = null,
     expandedDownFocusRequester: FocusRequester? = null,
@@ -639,88 +640,17 @@ fun ContentCard(
                     )
                 }
 
-                // ČSFD badge: no legitimate free rating source, so the badge is a
-                // link affordance (tap opens the title's ČSFD search), not a %.
-                // pointerInput (not clickable) so TV D-pad focus never stops here.
+                // ČSFD/RT badges (RT % only from real MDBList data;
+                // ČSFD is a search link, no invented %). See
+                // JarvisRatingBadges.
                 if (!isPlaceholderItem) {
-                    val csfdContext = LocalContext.current
-                    Row(
+                    JarvisRatingBadges(
+                        item = item,
                         modifier = Modifier
                             .align(Alignment.TopEnd)
                             .padding(6.dp)
-                            .zIndex(2f),
-                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                    ) {
-                    Box(
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(50))
-                            .background(Color.Black.copy(alpha = 0.65f))
-                            .border(
-                                1.dp,
-                                Color(0xFFFA320A).copy(alpha = 0.8f),
-                                RoundedCornerShape(50)
-                            )
-                            .pointerInput(item.id) {
-                                detectTapGestures {
-                                    val year = item.releaseInfo
-                                        ?.let { YEAR_REGEX.find(it)?.value }
-                                    val query = listOfNotNull(item.name, year)
-                                        .joinToString(" ")
-                                    val url =
-                                        "https://www.rottentomatoes.com/search?search=" +
-                                            Uri.encode(query)
-                                    runCatching {
-                                        csfdContext.startActivity(
-                                            Intent(Intent.ACTION_VIEW, Uri.parse(url))
-                                        )
-                                    }
-                                }
-                            }
-                            .padding(horizontal = 8.dp, vertical = 4.dp)
-                    ) {
-                        Text(
-                            text = "RT",
-                            color = Color(0xFFFA320A),
-                            fontSize = 10.sp,
-                            fontWeight = FontWeight.Bold,
-                            maxLines = 1
-                        )
-                    }
-                    Box(
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(50))
-                            .background(Color.Black.copy(alpha = 0.65f))
-                            .border(
-                                1.dp,
-                                Color(0xFFFFC107).copy(alpha = 0.7f),
-                                RoundedCornerShape(50)
-                            )
-                            .pointerInput(item.id) {
-                                detectTapGestures {
-                                    val year = item.releaseInfo
-                                        ?.let { YEAR_REGEX.find(it)?.value }
-                                    val query = listOfNotNull(item.name, year)
-                                        .joinToString(" ")
-                                    val url = "https://www.csfd.cz/hledat/?q=" +
-                                        Uri.encode(query)
-                                    runCatching {
-                                        csfdContext.startActivity(
-                                            Intent(Intent.ACTION_VIEW, Uri.parse(url))
-                                        )
-                                    }
-                                }
-                            }
-                            .padding(horizontal = 8.dp, vertical = 4.dp)
-                    ) {
-                        Text(
-                            text = "ČSFD",
-                            color = Color(0xFFFFC107),
-                            fontSize = 10.sp,
-                            fontWeight = FontWeight.Bold,
-                            maxLines = 1
-                        )
-                    }
-                    }
+                            .zIndex(2f)
+                    )
                 }
 
                 if (!availabilityBadge.isNullOrBlank()) {
@@ -729,6 +659,15 @@ fun ContentCard(
                         modifier = Modifier
                             .align(Alignment.TopStart)
                             .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
+                    )
+                }
+
+                if (rank != null) {
+                    JarvisRankBadge(
+                        rank = rank,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
                             .zIndex(2f)
                     )
                 }

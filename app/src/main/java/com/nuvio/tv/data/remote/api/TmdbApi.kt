@@ -182,16 +182,23 @@ interface TmdbApi {
     suspend fun getTrending(
         @Path("media_type") mediaType: String,
         @Query("api_key") apiKey: String,
-        @Query("page") page: Int = 1
+        @Query("page") page: Int = 1,
+        @Query("language") language: String? = null
     ): Response<TmdbDiscoverResponse>
 
-    /** Live TV fork: TMDB's popular or top rated movies or shows ([list] "popular" or "top_rated"). */
+    /**
+     * Live TV fork: TMDB's popular or top rated movies or shows ([list]
+     * "popular" or "top_rated"). Jarvis home rows also use "now_playing"
+     * (movie) and "on_the_air" (tv) with [region] = the user's country.
+     */
     @GET("{media_type}/{list}")
     suspend fun getTitleList(
         @Path("media_type") mediaType: String,
         @Path("list") list: String,
         @Query("api_key") apiKey: String,
-        @Query("page") page: Int = 1
+        @Query("page") page: Int = 1,
+        @Query("language") language: String? = null,
+        @Query("region") region: String? = null
     ): Response<TmdbDiscoverResponse>
 
     @GET("discover/movie")
@@ -217,7 +224,9 @@ interface TmdbApi {
         @Query("without_companies") withoutCompanies: String? = null,
         @Query("without_genres") withoutGenres: String? = null,
         @Query("without_keywords") withoutKeywords: String? = null,
-        @Query("without_watch_providers") withoutWatchProviders: String? = null
+        @Query("without_watch_providers") withoutWatchProviders: String? = null,
+        @Query("with_runtime.gte") runtimeGte: Int? = null,
+        @Query("with_runtime.lte") runtimeLte: Int? = null
     ): Response<TmdbDiscoverResponse>
 
     @GET("discover/tv")
@@ -712,7 +721,10 @@ data class TmdbDiscoverResult(
     @Json(name = "vote_average") val voteAverage: Double? = null,
     @Json(name = "vote_count") val voteCount: Int? = null,
     @Json(name = "popularity") val popularity: Double? = null,
-    @Json(name = "genre_ids") val genreIds: List<Int>? = null
+    @Json(name = "genre_ids") val genreIds: List<Int>? = null,
+    @Json(name = "original_language") val originalLanguage: String? = null,
+    @Json(name = "origin_country") val originCountry: List<String>? = null,
+    @Json(name = "media_type") val mediaType: String? = null
 )
 
 @JsonClass(generateAdapter = true)

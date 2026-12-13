@@ -872,8 +872,13 @@ fun ClassicHomeContent(
                         posterCardStyle = classicCatalogPosterCardStyle,
                         showPosterLabels = uiState.posterLabelsEnabled,
                         showImdbRatings = uiState.homeImdbRatingsVisibility.showRatings,
-                        showAddonName = uiState.catalogAddonNameEnabled,
-                        showCatalogTypeSuffix = uiState.catalogTypeSuffixEnabled,
+                        // Jarvis category/streaming rows: no addon/type suffix, no See All.
+                        showAddonName = uiState.catalogAddonNameEnabled &&
+                            !com.nuvio.tv.jarvis.home.JarvisHomeRows.isJarvisRow(catalogRow.addonId),
+                        showCatalogTypeSuffix = uiState.catalogTypeSuffixEnabled &&
+                            !com.nuvio.tv.jarvis.home.JarvisHomeRows.isJarvisRow(catalogRow.addonId),
+                        showSeeAll = !com.nuvio.tv.jarvis.home.JarvisHomeRows.isJarvisRow(catalogRow.addonId) &&
+                            (catalogRow.hasMore || catalogRow.items.size >= 15),
                         focusedPosterBackdropExpandEnabled = uiState.focusedPosterBackdropExpandEnabled,
                         focusedPosterBackdropExpandDelaySeconds = uiState.focusedPosterBackdropExpandDelaySeconds,
                         focusedPosterBackdropTrailerEnabled = uiState.focusedPosterBackdropTrailerEnabled,

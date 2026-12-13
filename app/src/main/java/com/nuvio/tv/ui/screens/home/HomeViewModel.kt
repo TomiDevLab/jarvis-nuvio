@@ -1087,6 +1087,11 @@ class HomeViewModel @Inject constructor(
         }
     }
 
+    /** Rebuild home rows (Jarvis categories/streaming selection changed). */
+    fun refreshCategoryRows() {
+        scheduleUpdateCatalogRows()
+    }
+
     fun refreshHomeCatalogsIfStale() {
         if (addonsCache.isEmpty()) return
         val now = android.os.SystemClock.elapsedRealtime()

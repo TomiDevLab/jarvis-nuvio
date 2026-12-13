@@ -89,6 +89,37 @@ internal fun LayoutHomeLayoutSection(
                 com.nuvio.tv.jarvis.home.JarvisHomeRows.setEnabled(ctx, jarvisRowsOn)
             }
         )
+        // Streaming service rows: only selected services show on Home.
+        Text(
+            text = stringResource(R.string.jarvis_home_services),
+            style = MaterialTheme.typography.titleMedium,
+            color = NuvioTheme.colors.TextPrimary,
+            modifier = Modifier.padding(top = NuvioTheme.spacing.md)
+        )
+        Text(
+            text = stringResource(R.string.jarvis_home_services_sub),
+            style = MaterialTheme.typography.bodyMedium,
+            color = NuvioTheme.colors.TextTertiary
+        )
+        var selectedServiceIds by remember {
+            mutableStateOf(
+                com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(ctx).map { it.id }.toSet()
+            )
+        }
+        com.nuvio.tv.jarvis.home.JarvisHomeRows.StreamingService.entries.forEach { service ->
+            val selected = service.id in selectedServiceIds
+            SettingsToggleRow(
+                title = service.displayName,
+                subtitle = null,
+                checked = selected,
+                onToggle = {
+                    selectedServiceIds =
+                        if (selected) selectedServiceIds - service.id
+                        else selectedServiceIds + service.id
+                    com.nuvio.tv.jarvis.home.JarvisHomeRows.setServiceSelected(ctx, service, !selected)
+                }
+            )
+        }
     }
 
     run {

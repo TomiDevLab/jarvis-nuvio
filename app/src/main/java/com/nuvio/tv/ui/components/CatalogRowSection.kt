@@ -448,6 +448,8 @@ fun CatalogRowSection(
                     trailerPreviewAudioUrl = trailerPreviewAudioUrls[item.id],
                     onRequestTrailerPreview = latestOnRequestTrailerPreview,
                     isWatched = latestIsItemWatched(item),
+                    availabilityBadge = com.nuvio.tv.jarvis.home.JarvisHomeRows
+                        .serviceFromMarker(catalogRow.addonBaseUrl)?.displayName,
                     onFocus = onFocusStable,
                     onBackdropExpandedChanged = null,
                     onClick = onItemClickStable,

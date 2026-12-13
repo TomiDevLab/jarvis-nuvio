@@ -112,6 +112,7 @@ fun ContentCard(
     onRequestTrailerPreview: (MetaPreview) -> Unit = {},
     isWatched: Boolean = false,
     isInLibrary: Boolean? = null,
+    availabilityBadge: String? = null,
     onFocus: (MetaPreview) -> Unit = {},
     onBackdropExpandedChanged: ((Boolean) -> Unit)? = null,
     expandedDownFocusRequester: FocusRequester? = null,
@@ -720,6 +721,16 @@ fun ContentCard(
                         )
                     }
                     }
+                }
+
+                if (!availabilityBadge.isNullOrBlank()) {
+                    JarvisAvailabilityBadge(
+                        serviceName = availabilityBadge,
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
+                    )
                 }
 
                 if (isWatched) {

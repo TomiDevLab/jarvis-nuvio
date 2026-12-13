@@ -761,7 +761,8 @@ fun GridHomeContent(
                             "series" -> strTypeSeries
                             else -> gridItem.type.replaceFirstChar { it.uppercase() }
                         }
-                        val displayName = if (uiState.catalogTypeSuffixEnabled && typeLabel.isNotBlank()) {
+                        val displayName = if (uiState.catalogTypeSuffixEnabled && typeLabel.isNotBlank() &&
+                            !com.nuvio.tv.jarvis.home.JarvisHomeRows.isJarvisRow(gridItem.addonId)) {
                             "${gridItem.catalogName.replaceFirstChar { it.uppercase() }} - $typeLabel"
                         } else {
                             gridItem.catalogName.replaceFirstChar { it.uppercase() }
@@ -789,6 +790,8 @@ fun GridHomeContent(
                             posterCardStyle = posterCardStyle,
                             showLabel = uiState.posterLabelsEnabled,
                             isWatched = isCatalogItemWatched(gridItem.item),
+                            availabilityBadge = com.nuvio.tv.jarvis.home.JarvisHomeRows
+                                .serviceFromMarker(gridItem.addonBaseUrl)?.displayName,
                             onFocused = remember(itemKey, gridItem.item) {
                                 {
                                     lastFocusedGridItemKey.value = itemKey

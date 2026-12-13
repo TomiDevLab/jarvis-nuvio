@@ -71,6 +71,7 @@ fun GridContentCard(
     imageCrossfade: Boolean = true,
     isWatched: Boolean = false,
     isInLibrary: Boolean? = null,
+    availabilityBadge: String? = null,
     focusRequester: FocusRequester? = null,
     upFocusRequester: FocusRequester? = null,
     downFocusRequester: FocusRequester? = null,
@@ -343,6 +344,16 @@ fun GridContentCard(
                             .fillMaxWidth()
                             .heightIn(max = cardHeight * 0.35f)
                             .padding(horizontal = NuvioTheme.spacing.lg, vertical = 14.dp)
+                    )
+                }
+
+                if (!availabilityBadge.isNullOrBlank()) {
+                    JarvisAvailabilityBadge(
+                        serviceName = availabilityBadge,
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(start = 6.dp, top = 6.dp)
+                            .zIndex(2f)
                     )
                 }
 

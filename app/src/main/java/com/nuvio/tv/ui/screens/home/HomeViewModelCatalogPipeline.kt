@@ -790,34 +790,105 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                 add(HomeRow.CollectionRow(collection))
             }
         }
-        // Jarvis Nuvio: Netflix-style rows (coming soon / because you watched / recommended).
+        // Jarvis Nuvio: category + streaming rows from already-loaded
+        // catalogs/metadata (see JarvisHomeRows). Continue Watching is the
+        // existing row rendered before these; rows without a metadata
+        // signal are hidden by the builder.
         if (com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(appContext)) {
-            val watched = _uiState.value.continueWatchingItems.mapNotNull { item ->
+            val cwItems = _uiState.value.continueWatchingItems
+            val upcomingCwItems = _uiState.value.upcomingItems
+            val watched = cwItems.map { item ->
                 when (item) {
                     is ContinueWatchingItem.InProgress -> com.nuvio.tv.jarvis.home.JarvisHomeRows.Watched(
                         item.progress.contentId, item.progress.name, item.genres
                     )
                     is ContinueWatchingItem.NextUp -> com.nuvio.tv.jarvis.home.JarvisHomeRows.Watched(
-                        item.info.contentId, item.info.name, emptyList()
+                        item.info.contentId, item.info.name, item.info.genres
                     )
                 }
             }
-            val jarvisRowsSource = if (com.nuvio.tv.jarvis.features.JarvisPrefs.get(
-                    appContext, com.nuvio.tv.jarvis.features.JarvisPrefs.KIDS_MODE
-                )
-            ) displayRows.map { row ->
-                row.copy(items = row.items.filter { item ->
-                    item.genres.any { g -> g.equals("Family", true) || g.equals("Animation", true) || g.equals("Kids", true) }
-                })
+            fun cwPreview(
+                id: String, type: String, name: String, poster: String?,
+                backdrop: String?, logo: String?, genres: List<String>,
+                releaseInfo: String?, imdbRating: Float?, released: String?,
+            ) = MetaPreview(
+                id = id,
+                type = com.nuvio.tv.domain.model.ContentType.fromString(type),
+                rawType = type,
+                name = name,
+                poster = poster,
+                posterShape = com.nuvio.tv.domain.model.PosterShape.POSTER,
+                background = backdrop,
+                logo = logo,
+                description = null,
+                releaseInfo = releaseInfo,
+                imdbRating = imdbRating,
+                genres = genres,
+                released = released,
+            )
+            // Čo pozerám: series being watched. Nové diely: aired Next Up.
+            val watchingPreviews = cwItems.mapNotNull { item ->
+                when (item) {
+                    is ContinueWatchingItem.InProgress ->
+                        if (item.progress.contentType.contains("series", ignoreCase = true)) {
+                            cwPreview(
+                                item.progress.contentId, item.progress.contentType,
+                                item.progress.name, item.originalPoster ?: item.progress.poster,
+                                item.progress.backdrop, item.progress.logo, item.genres,
+                                item.releaseInfo, null, null,
+                            )
+                        } else null
+                    is ContinueWatchingItem.NextUp -> cwPreview(
+                        item.info.contentId, item.info.contentType, item.info.name,
+                        item.originalPoster ?: item.info.poster, item.info.backdrop,
+                        item.info.logo, item.info.genres, item.info.releaseInfo,
+                        item.info.imdbRating, item.info.released,
+                    )
+                }
+            }.distinctBy { it.id }
+            val newEpisodePreviews = (cwItems + upcomingCwItems)
+                .filterIsInstance<ContinueWatchingItem.NextUp>()
+                .filter { it.info.hasAired }
+                .map { item ->
+                    cwPreview(
+                        item.info.contentId, item.info.contentType, item.info.name,
+                        item.originalPoster ?: item.info.poster, item.info.backdrop,
+                        item.info.logo, item.info.genres, item.info.releaseInfo,
+                        item.info.imdbRating, item.info.released,
+                    )
+                }.distinctBy { it.id }
+            val kidsMode = com.nuvio.tv.jarvis.features.JarvisPrefs.get(
+                appContext, com.nuvio.tv.jarvis.features.JarvisPrefs.KIDS_MODE
+            )
+            fun kidsOk(genres: List<String>): Boolean = !kidsMode || genres.any { g ->
+                g.equals("Family", true) || g.equals("Animation", true) || g.equals("Kids", true)
+            }
+            val jarvisRowsSource = if (kidsMode) displayRows.map { row ->
+                row.copy(items = row.items.filter { item -> kidsOk(item.genres) })
             } else displayRows
+            fun str(id: Int) = appContext.getString(id)
             com.nuvio.tv.jarvis.home.JarvisHomeRows.build(
                 rows = jarvisRowsSource,
                 watched = watched,
-                comingSoonTitle = appContext.getString(com.nuvio.tv.R.string.jarvis_home_coming_soon),
-                becauseYouWatchedTitle = { name ->
-                    appContext.getString(com.nuvio.tv.R.string.jarvis_home_because_watched, name)
-                },
-                recommendedTitle = appContext.getString(com.nuvio.tv.R.string.jarvis_home_recommended)
+                titles = com.nuvio.tv.jarvis.home.JarvisHomeRows.Titles(
+                    watching = str(com.nuvio.tv.R.string.jarvis_home_watching),
+                    latestMovies = str(com.nuvio.tv.R.string.jarvis_home_latest_movies),
+                    latestSeries = str(com.nuvio.tv.R.string.jarvis_home_latest_series),
+                    czSkDubbing = str(com.nuvio.tv.R.string.jarvis_home_czsk_dubbing),
+                    czSkSubtitles = str(com.nuvio.tv.R.string.jarvis_home_czsk_subtitles),
+                    uhdHdr = str(com.nuvio.tv.R.string.jarvis_home_uhd),
+                    becauseYouWatched = { name ->
+                        appContext.getString(com.nuvio.tv.R.string.jarvis_home_because_watched, name)
+                    },
+                    comingSoon = str(com.nuvio.tv.R.string.jarvis_home_coming_soon),
+                    csfdTop = str(com.nuvio.tv.R.string.jarvis_home_csfd),
+                    kidsFamily = str(com.nuvio.tv.R.string.jarvis_home_kids),
+                    fairyTales = str(com.nuvio.tv.R.string.jarvis_home_tales),
+                    christmas = str(com.nuvio.tv.R.string.jarvis_home_christmas),
+                ),
+                watching = watchingPreviews.filter { kidsOk(it.genres) },
+                newEpisodes = newEpisodePreviews.filter { kidsOk(it.genres) },
+                selectedServices = com.nuvio.tv.jarvis.home.JarvisHomeRows.selectedServices(appContext),
             ).forEach { add(HomeRow.Catalog(it)) }
         }
         val liveRowsSnapshot = liveRowsCache.toMap()
@@ -930,7 +1001,8 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                             ))
                             // Show "See All" if there are more items than fit in the
                             // displayed rows, or the API indicates more pages exist.
-                            val showSeeAll = row.hasMore || row.items.size > maxDisplaySlots
+                            val showSeeAll = !com.nuvio.tv.jarvis.home.JarvisHomeRows.isJarvisRow(row.addonId) &&
+                                (row.hasMore || row.items.size > maxDisplaySlots)
                             val rawMax = if (showSeeAll) maxDisplaySlots - 1 else maxDisplaySlots
                             val displayItems = row.items.take(rawMax)
                             displayItems.forEach { item ->

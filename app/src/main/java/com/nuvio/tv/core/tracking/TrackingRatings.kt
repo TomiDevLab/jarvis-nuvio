@@ -2,6 +2,7 @@ package com.nuvio.tv.core.tracking
 
 import com.nuvio.tv.core.profile.ProfileManager
 import com.nuvio.tv.data.local.TraktSettingsDataStore
+import com.nuvio.tv.data.watchstats.WatchStatsRepository
 import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.coroutines.CancellationException
@@ -42,7 +43,8 @@ class TrackingRatings @Inject constructor(
     providers: Set<@JvmSuppressWildcards TrackingRatingProvider>,
     private val trackingProviders: TrackingProviderRegistry,
     private val settings: TraktSettingsDataStore,
-    private val profiles: ProfileManager
+    private val profiles: ProfileManager,
+    private val watchStats: WatchStatsRepository
 ) {
     private val providersById = providers.associateBy(TrackingRatingProvider::providerId)
     private val recent = MutableStateFlow<Map<String, Double?>>(emptyMap())
@@ -80,7 +82,11 @@ class TrackingRatings @Inject constructor(
         } catch (_: Exception) {
             false
         }
-        if (saved) recent.update { it + (media.ratingKey(provider.providerId) to rating?.toDouble()) }
+        if (saved) {
+            recent.update { it + (media.ratingKey(provider.providerId) to rating?.toDouble()) }
+            // Statistics counter (on-device, only while activity tracking is on; no title stored).
+            if (rating != null) watchStats.recordRating(profiles.activeProfileId.value, rating)
+        }
         saved
     }
 

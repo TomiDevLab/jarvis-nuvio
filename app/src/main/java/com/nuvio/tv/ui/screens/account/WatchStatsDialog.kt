@@ -174,7 +174,7 @@ private fun WatchStatsForAccount(
             )
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            WatchStatsRange.entries.forEach { item ->
+            listOf(WatchStatsRange.TODAY, WatchStatsRange.THIS_WEEK, WatchStatsRange.ALL_TIME).forEach { item ->
                 SettingsChoiceChip(
                     label = stringResource(item.labelRes),
                     selected = range == item,
@@ -418,6 +418,8 @@ private val WatchStatsRange.labelRes: Int
     get() = when (this) {
         WatchStatsRange.TODAY -> R.string.watch_stats_today
         WatchStatsRange.THIS_WEEK -> R.string.watch_stats_this_week
+        WatchStatsRange.THIS_MONTH -> R.string.watch_stats_this_month
+        WatchStatsRange.THIS_YEAR -> R.string.watch_stats_this_year
         WatchStatsRange.ALL_TIME -> R.string.watch_stats_all_time
     }
 

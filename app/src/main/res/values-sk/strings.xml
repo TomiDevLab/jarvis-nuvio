@@ -3721,6 +3721,8 @@
     <string name="module_recordings_desc">Nahrané relácie</string>
     <string name="module_downloads">Stiahnuté</string>
     <string name="module_downloads_desc">Tituly offline</string>
+    <string name="module_statistics">Štatistiky</string>
+    <string name="module_statistics_desc">Pozeranie, Music, YouTube, Live TV a stiahnutia na jednom mieste</string>
     <string name="module_music">Hudba</string>
     <string name="module_youtube">YouTube</string>
     <string name="module_podcasts">Podcasty</string>

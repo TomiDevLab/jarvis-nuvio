@@ -2000,6 +2000,12 @@ private fun PlaybackNavHost(
             )
         }
 
+        forkPageComposable(Screen.Statistics.route) {
+            com.nuvio.tv.ui.screens.statistics.StatisticsScreen(
+                onBack = { navController.popBackStack() }
+            )
+        }
+
         composable(Screen.Module.route) { entry ->
             com.nuvio.tv.modules.ModuleHostScreen(
                 moduleId = entry.arguments?.getString("moduleId").orEmpty(),

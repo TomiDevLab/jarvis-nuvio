@@ -7,6 +7,7 @@ import com.nuvio.tv.core.tmdb.TmdbService
 import com.nuvio.tv.data.local.TmdbSettingsDataStore
 import com.nuvio.tv.data.local.TrailerSettingsDataStore
 import com.nuvio.tv.data.remote.api.TmdbApi
+import com.nuvio.tv.data.remote.api.TmdbRecommendationResult
 import com.nuvio.tv.data.remote.api.TmdbVideoResult
 import com.nuvio.tv.data.remote.api.TrailerApi
 import java.time.Clock
@@ -87,7 +88,8 @@ class TrailerService(
         year: String? = null,
         tmdbId: String? = null,
         type: String? = null,
-        ignoreUseTrailersGate: Boolean = false
+        ignoreUseTrailersGate: Boolean = false,
+        bypassCache: Boolean = false
     ): TrailerPlaybackSource? = withContext(Dispatchers.IO) {
         if (!AppFeaturePolicy.youTubeTrailerPlaybackEnabled) return@withContext null
         // Read the TMDB settings once and reuse for both the "Disable Trailers"
@@ -107,7 +109,7 @@ class TrailerService(
 
         val cacheKey = "$title|$year|$tmdbId|$type|${maxTrailerVideoHeight()}"
 
-        cache[cacheKey]?.let { cached ->
+        if (!bypassCache) cache[cacheKey]?.let { cached ->
             val hit = cached !== NEGATIVE_CACHE
             Log.d(TAG, "Cache hit for $cacheKey: $hit")
             return@withContext if (hit) cached else null
@@ -129,11 +131,32 @@ class TrailerService(
                 cache[cacheKey] = tmdbSource
                 return@withContext tmdbSource
             }
+            // Fallback: many addon ids are neither IMDb nor TMDB ids, so
+            // ensureTmdbId returns null and the lookup above never runs —
+            // the poster then simply never got a trailer. Search TMDB by
+            // title (+year) and resolve that title's videos instead.
+            val searchedSource = searchTmdbIdByTitle(title, year, type)?.let { foundId ->
+                if (foundId.toString() == tmdbId) {
+                    null
+                } else {
+                    getTrailerPlaybackSourceFromTmdbId(
+                        tmdbId = foundId.toString(),
+                        type = type,
+                        title = title,
+                        year = year,
+                        languageOverride = tmdbLanguage
+                    )
+                }
+            }
+            if (searchedSource != null) {
+                cache[cacheKey] = searchedSource
+                return@withContext searchedSource
+            }
             Log.w(TAG, "TMDB path exhausted; no YouTube trailer key resolved for backend /trailer fallback")
-            // Only cache negative result if tmdbId was available — if null, enrichment
-            // may not have completed yet and a retry with tmdbId could succeed. A miss while
-            // YouTube is rate limiting says nothing about the title, so it isn't cached either.
-            if (tmdbId != null && !inAppYouTubeExtractor.isRateLimited()) {
+            // A miss while YouTube is rate limiting says nothing about the
+            // title, so it isn't cached; other misses are, keyed by
+            // title/year/id so a later enrichment with a real TMDB id retries.
+            if (!inAppYouTubeExtractor.isRateLimited()) {
                 cache[cacheKey] = NEGATIVE_CACHE
             }
             null
@@ -385,6 +408,49 @@ class TrailerService(
         )?.videoUrl
     }
 
+    /** TMDB title search used when the catalog id carries no IMDb/TMDB id. */
+    private suspend fun searchTmdbIdByTitle(
+        title: String,
+        year: String?,
+        type: String?
+    ): Int? {
+        val query = title.trim().takeIf { it.isNotBlank() } ?: return null
+        val yearInt = year?.trim()?.take(4)?.toIntOrNull()
+        val mediaType = normalizeTmdbMediaType(type)
+        suspend fun searchMovie(): List<TmdbRecommendationResult> = try {
+            val response = tmdbApi.searchMovies(
+                apiKey = tmdbService.apiKey(),
+                query = query,
+                year = yearInt
+            )
+            if (response.isSuccessful) response.body()?.results.orEmpty() else emptyList()
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            emptyList()
+        }
+        suspend fun searchTv(): List<TmdbRecommendationResult> = try {
+            val response = tmdbApi.searchTvByName(
+                apiKey = tmdbService.apiKey(),
+                query = query,
+                year = yearInt
+            )
+            if (response.isSuccessful) response.body()?.results.orEmpty() else emptyList()
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            emptyList()
+        }
+        val results = when (mediaType) {
+            "movie" -> searchMovie()
+            "tv" -> searchTv()
+            else -> searchMovie() + searchTv()
+        }
+        return pickTmdbSearchMatch(results, query, yearInt)?.also {
+            Log.d(TAG, "TMDB title search matched '$query' (${yearInt ?: "?"}) -> $it")
+        }
+    }
+
     private suspend fun fetchTmdbMovieVideos(tmdbId: Int, preferredLanguage: String): List<TmdbVideoResult> {
         val localized = fetchTmdbMovieVideosOnce(tmdbId, preferredLanguage)
         if (localized.isNotEmpty() || preferredLanguage.equals(TMDB_TRAILER_FALLBACK_LANGUAGE, ignoreCase = true)) {
@@ -634,4 +700,42 @@ private fun videoTypePriority(type: String?): Int {
 private fun parsePublishedAtEpoch(value: String?): Long {
     if (value.isNullOrBlank()) return Long.MIN_VALUE
     return runCatching { Instant.parse(value).toEpochMilli() }.getOrDefault(Long.MIN_VALUE)
+}
+
+
+/** Normalised title comparison for TMDB search matches (case/diacritic/punctuation-insensitive). */
+internal fun normalizeTrailerTitle(title: String?): String =
+    java.text.Normalizer.normalize(title.orEmpty(), java.text.Normalizer.Form.NFD)
+        .replace(Regex("\\p{Mn}+"), "")
+        .lowercase()
+        .replace(Regex("[^a-z0-9]+"), " ")
+        .trim()
+
+/**
+ * Picks the TMDB search result that is actually this title: exact normalised
+ * title (or original title) first, year agreement breaks ties, popularity
+ * (vote count) last. Returns null rather than guessing a different title's
+ * trailer when nothing matches the name.
+ */
+internal fun pickTmdbSearchMatch(
+    results: List<TmdbRecommendationResult>,
+    title: String,
+    year: Int?
+): Int? {
+    val wanted = normalizeTrailerTitle(title)
+    if (wanted.isBlank()) return null
+    fun resultYear(result: TmdbRecommendationResult): Int? =
+        (result.releaseDate ?: result.firstAirDate)?.take(4)?.toIntOrNull()
+    return results
+        .filter { result ->
+            normalizeTrailerTitle(result.title ?: result.name) == wanted ||
+                normalizeTrailerTitle(result.originalTitle ?: result.originalName) == wanted
+        }
+        .sortedWith(
+            compareByDescending<TmdbRecommendationResult> { result ->
+                if (year != null && resultYear(result) == year) 1 else 0
+            }.thenByDescending { it.voteCount ?: 0 }
+        )
+        .firstOrNull()
+        ?.id
 }

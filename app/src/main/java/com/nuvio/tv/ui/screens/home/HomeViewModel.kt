@@ -267,6 +267,8 @@ class HomeViewModel @Inject constructor(
     internal val trailerPreviewLoadingIds = mutableSetOf<String>()
     internal val trailerPreviewNegativeCache = mutableSetOf<String>()
     internal val trailerPreviewUrlsState = mutableStateMapOf<String, String>()
+    /** Items whose trailer lookup finished with no playable source. */
+    internal val trailerPreviewUnavailableState = mutableStateMapOf<String, Boolean>()
     internal val trailerPreviewAudioUrlsState = mutableStateMapOf<String, String>()
     internal val trailerPreviewYoutubeKeys = mutableMapOf<String, String>()
     internal var continueTrailerInDetails = false
@@ -386,6 +388,8 @@ class HomeViewModel @Inject constructor(
         get() = trailerPreviewUrlsState
     val trailerPreviewAudioUrls: Map<String, String>
         get() = trailerPreviewAudioUrlsState
+    val trailerPreviewUnavailableIds: Map<String, Boolean>
+        get() = trailerPreviewUnavailableState
 
     init {
         viewModelScope.launch {
@@ -717,7 +721,8 @@ class HomeViewModel @Inject constructor(
         }
     }
 
-    fun requestTrailerPreview(item: MetaPreview) = requestTrailerPreviewPipeline(item)
+    fun requestTrailerPreview(item: MetaPreview, force: Boolean = false) =
+        requestTrailerPreviewPipeline(item, force = force)
 
     fun beginTrailerHandoff(itemId: String) {
         if (!continueTrailerInDetails) return

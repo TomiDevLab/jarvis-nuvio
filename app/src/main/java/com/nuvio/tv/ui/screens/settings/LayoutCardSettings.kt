@@ -214,8 +214,7 @@ internal fun LayoutFocusedPosterSection(
     val isModern = uiState.selectedLayout == HomeLayout.MODERN
     val isLandscapeActive = uiState.modernLandscapePostersEnabled
     val isModernLandscape = isModern && isLandscapeActive
-    val showAutoplayRow = AppFeaturePolicy.inAppTrailerPlaybackEnabled &&
-        (uiState.focusedPosterBackdropExpandEnabled || isModernLandscape)
+    val showAutoplayRow = AppFeaturePolicy.inAppTrailerPlaybackEnabled
 
     if (!isModernLandscape) {
         SettingsToggleRow(

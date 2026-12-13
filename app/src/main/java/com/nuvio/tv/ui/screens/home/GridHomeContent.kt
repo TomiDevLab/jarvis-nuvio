@@ -383,8 +383,11 @@ fun GridHomeContent(
         val contentFocusRequester = LocalContentFocusRequester.current
         BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val gridWidth = maxWidth
+        val viewport = com.nuvio.tv.ui.util.rememberHomeViewportMetrics()
+        val gridStartPadding = if (viewport.compact) viewport.rowPadding else NuvioTheme.spacing.xxxl
+        val gridEndPadding = if (viewport.compact) viewport.rowPadding else NuvioTheme.spacing.xl
         // Calculate actual columns from available width (matching GridCells.Adaptive logic)
-        val horizontalPadding = NuvioTheme.spacing.xxxl + NuvioTheme.spacing.xl
+        val horizontalPadding = gridStartPadding + gridEndPadding
         val spacing = NuvioTheme.spacing.md
         val availableWidth = gridWidth - horizontalPadding
         val globalLandscape = LocalLandscapePosterMode.current
@@ -470,8 +473,8 @@ fun GridHomeContent(
                 }
                 .dpadRepeatThrottle(),
             contentPadding = PaddingValues(
-                start = NuvioTheme.spacing.xxxl,
-                end = NuvioTheme.spacing.xl,
+                start = gridStartPadding,
+                end = gridEndPadding,
                 top = topPadding,
                 bottom = NuvioTheme.spacing.xxl
             ),

@@ -123,6 +123,12 @@ fun GridContentCard(
                     onClick()
                 }
             },
+            onLongClick = onLongPress?.let { longPress ->
+                {
+                    longPressTriggered = true
+                    longPress()
+                }
+            },
             modifier = Modifier
                 .then(
                     if (globalLandscape) Modifier.fillMaxWidth().aspectRatio(PosterShape.LANDSCAPE.aspectRatio())

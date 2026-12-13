@@ -266,6 +266,7 @@
     <string name="detail_comments_error">Trakt recenzie sa momentálne nepodarilo načítať.</string>
     <string name="detail_trailer_loading">Načítava sa trailer...</string>
     <string name="detail_trailer_error">Trailer sa momentálne nepodarilo načítať.</string>
+    <string name="trailer_unavailable">Pre tento titul nie je k dispozícii žiadny trailer.</string>
     <string name="detail_comments_spoiler_hidden">Recenzia so spoilerom. Stlačte OK pre zobrazenie.</string>
     <string name="detail_comments_reveal_spoiler">Zobraziť spoiler</string>
     <string name="detail_comments_reveal_spoiler_hint">Stlačte OK pre zobrazenie spoileru.</string>

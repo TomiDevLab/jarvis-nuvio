@@ -314,7 +314,9 @@ class LayoutPreferenceDataStore @Inject constructor(
     }
 
     val focusedPosterBackdropTrailerEnabled: Flow<Boolean> = profileFlow { prefs ->
-        prefs[focusedPosterBackdropTrailerEnabledKey] ?: false
+        // On by default: resting focus on a poster loads its trailer preview
+        // in the hero. Only an explicit opt-out in Settings turns it off.
+        prefs[focusedPosterBackdropTrailerEnabledKey] ?: true
     }
 
     val focusedPosterBackdropTrailerMuted: Flow<Boolean> = profileFlow { prefs ->
@@ -686,10 +688,8 @@ class LayoutPreferenceDataStore @Inject constructor(
     suspend fun setFocusedPosterBackdropExpandEnabled(enabled: Boolean) {
         store().edit { prefs ->
             prefs[focusedPosterBackdropExpandEnabledKey] = enabled
-            if (!enabled) {
-                prefs[focusedPosterBackdropTrailerEnabledKey] = false
-                prefs[focusedPosterBackdropTrailerMutedKey] = true
-            }
+            // Card expansion and trailer preview are independent: turning
+            // expansion off must not silently disable hero trailers.
         }
     }
 

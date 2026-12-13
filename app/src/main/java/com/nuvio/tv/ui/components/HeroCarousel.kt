@@ -75,6 +75,7 @@ import coil3.request.colorSpace
 import coil3.request.crossfade
 import com.nuvio.tv.domain.model.MetaPreview
 import com.nuvio.tv.ui.util.contentTextDirection
+import com.nuvio.tv.ui.util.rememberHomeViewportMetrics
 import com.nuvio.tv.ui.util.formatHeroRuntime
 import com.nuvio.tv.ui.util.LocalRecompositionHighlighterEnabled
 import com.nuvio.tv.ui.util.localizedContentType
@@ -152,6 +153,7 @@ fun HeroCarousel(
         activeIndex = (safeActiveIndex + 1) % items.size
     }
 
+    val viewport = rememberHomeViewportMetrics()
     Box(
         modifier = modifier
             .then(
@@ -160,7 +162,9 @@ fun HeroCarousel(
                 else
                     Modifier.fillMaxWidth()
             )
-            .height(400.dp)
+            // Phone: hero sized to the viewport (portrait taller, landscape
+            // shorter) instead of a fixed TV 400dp that clipped the title.
+            .height(viewport.heroCarouselHeight)
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
             .onFocusChanged {
                 isFocused = it.hasFocus || it.isFocused
@@ -282,10 +286,13 @@ private fun HeroCarouselSlide(
     val highlighterEnabled = LocalRecompositionHighlighterEnabled.current
     val context = LocalContext.current
     val density = LocalDensity.current
-    val logoRequestWidthPx = remember(density) {
-        with(density) { 220.dp.roundToPx() }.coerceAtLeast(1)
+    val viewport = rememberHomeViewportMetrics()
+    val logoRequestWidthPx = remember(density, viewport.heroLogoMaxWidth) {
+        with(density) { viewport.heroLogoMaxWidth.roundToPx() }.coerceAtLeast(1)
     }
-    val logoRequestHeightPx = remember(density) { with(density) { 100.dp.roundToPx() }.coerceAtLeast(1) }
+    val logoRequestHeightPx = remember(density, viewport.heroLogoHeight) {
+        with(density) { viewport.heroLogoHeight.roundToPx() }.coerceAtLeast(1)
+    }
 
     val logoModel = remember(context, item.logo, logoRequestWidthPx, logoRequestHeightPx) {
         item.logo?.let {
@@ -350,8 +357,14 @@ private fun HeroCarouselSlide(
         Column(
             modifier = Modifier
                 .align(Alignment.BottomStart)
-                .padding(start = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl)
-                .fillMaxWidth(0.42f),
+                .padding(
+                    start = if (viewport.compact) viewport.rowPadding else NuvioTheme.spacing.xxxl,
+                    bottom = if (viewport.compact) NuvioTheme.spacing.xxl else NuvioTheme.spacing.xxxl,
+                    end = if (viewport.compact) viewport.rowPadding else NuvioTheme.spacing.xxxl
+                )
+                // 0.42 was a TV fraction: on a 412dp phone it clipped the
+                // logo and squeezed the synopsis into a ~140dp ribbon.
+                .fillMaxWidth(viewport.heroTextWidthFraction),
             verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
         ) {
             if (showLogo) {
@@ -360,8 +373,8 @@ private fun HeroCarouselSlide(
                     contentDescription = item.name,
                     onError = { logoLoadFailed = true },
                     modifier = Modifier
-                        .height(100.dp)
-                        .widthIn(min = 100.dp, max = 220.dp)
+                        .height(viewport.heroLogoHeight)
+                        .widthIn(min = 100.dp, max = viewport.heroLogoMaxWidth)
                         .fillMaxWidth(),
                     contentScale = ContentScale.Fit,
                     alignment = Alignment.CenterStart
@@ -451,7 +464,7 @@ private fun HeroCarouselSlide(
                         textDirection = description.contentTextDirection()
                     ),
                     color = NuvioTheme.colors.TextPrimary,
-                    maxLines = 4,
+                    maxLines = viewport.heroDescriptionMaxLines,
                     autoScrollEnabled = descriptionAutoScrollEnabled,
                     onScrollHoldChanged = onDescriptionScrollHoldChanged
                 )
@@ -502,8 +515,9 @@ internal fun HeroCarouselBackdrop(
     val requestWidthPx = remember(configuration.screenWidthDp, density) {
         with(density) { configuration.screenWidthDp.dp.roundToPx() }.coerceAtLeast(1)
     }
-    val requestHeightPx = remember(configuration.screenHeightDp, density, fullPage) {
-        val height = if (fullPage) configuration.screenHeightDp.dp else 400.dp
+    val viewport = rememberHomeViewportMetrics()
+    val requestHeightPx = remember(configuration.screenHeightDp, density, fullPage, viewport.heroCarouselHeight) {
+        val height = if (fullPage) configuration.screenHeightDp.dp else viewport.heroCarouselHeight
         with(density) { height.roundToPx() }.coerceAtLeast(1)
     }
     val backdropUrl = item.backdropUrl
@@ -528,8 +542,17 @@ internal fun HeroCarouselBackdrop(
                 compositingStrategy = CompositingStrategy.Offscreen
             }
             .drawWithCache {
-            val bottomStartFraction = if (fullPage) 0.55f else 0.30f
-            val leftEndFraction = if (fullPage) 0.66f else 0.72f
+            val bottomStartFraction = when {
+                fullPage -> 0.55f
+                viewport.portraitPhone -> 0.42f
+                else -> 0.30f
+            }
+            val leftEndFraction = when {
+                fullPage -> 0.66f
+                viewport.portraitPhone -> 0.55f
+                viewport.landscapePhone -> 0.78f
+                else -> 0.72f
+            }
             val bottomStartY = size.height * bottomStartFraction
             val leftEndX = size.width * leftEndFraction
             val bottomGradient = Brush.verticalGradient(

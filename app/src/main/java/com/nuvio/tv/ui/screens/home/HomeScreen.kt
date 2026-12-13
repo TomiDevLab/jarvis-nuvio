@@ -2,6 +2,7 @@ package com.nuvio.tv.ui.screens.home
 
 import com.nuvio.tv.ui.theme.NuvioTheme
 
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.ReportDrawnWhen
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.EnterTransition
@@ -10,7 +11,12 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.slideInVertically
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -25,6 +31,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -144,6 +151,8 @@ fun HomeScreen(
     // Track that catalog loading has started at least once (isLoading went true→false).
     var catalogLoadingStarted by rememberSaveable { mutableStateOf(false) }
     var posterOptionsTarget by remember { mutableStateOf<HomePosterOptionsTarget?>(null) }
+    // Manual trailer preview (long-press a poster -> Trailer), phone and TV.
+    var manualTrailerItem by remember { mutableStateOf<MetaPreview?>(null) }
 
     LaunchedEffect(uiState.homeLayout) {
         if (uiState.homeLayout != HomeLayout.MODERN) {
@@ -283,14 +292,18 @@ fun HomeScreen(
         }
     }
 
+    val homeViewport = com.nuvio.tv.ui.util.rememberHomeViewportMetrics()
     val posterCardStyle = remember(
         uiState.posterCardWidthDp,
-        uiState.posterCardCornerRadiusDp
+        uiState.posterCardCornerRadiusDp,
+        homeViewport
     ) {
-        val computedHeightDp = (uiState.posterCardWidthDp * 1.5f).roundToInt()
+        // Cap the TV poster size to the phone viewport (infinite on TV) so
+        // classic/grid rows show ~3.4 real posters instead of two huge ones.
+        val cappedWidth = minOf(uiState.posterCardWidthDp.dp, homeViewport.maxPosterCardWidth)
         PosterCardStyle(
-            width = uiState.posterCardWidthDp.dp,
-            height = computedHeightDp.dp,
+            width = cappedWidth,
+            height = cappedWidth * 1.5f,
             cornerRadius = uiState.posterCardCornerRadiusDp.dp,
             focusedBorderWidth = PosterCardDefaults.Style.focusedBorderWidth,
             focusedScale = PosterCardDefaults.Style.focusedScale
@@ -571,8 +584,23 @@ fun HomeScreen(
                 }
                 posterOptionsTarget = null
             },
+            onTrailer = {
+                posterOptionsTarget = null
+                manualTrailerItem = item
+                viewModel.requestTrailerPreview(item, force = true)
+            },
             onRemoveFromHome = playlist?.let { p -> { posterOptionsTarget = null; p.removeFromHome() } },
             removeLabel = if (playlist?.removeIsContinue == true) R.string.livetv_home_remove_continue else R.string.livetv_home_remove_home
+        )
+    }
+
+    manualTrailerItem?.let { trailerItem ->
+        HomeTrailerPreviewOverlay(
+            item = trailerItem,
+            trailerUrl = viewModel.trailerPreviewUrls[trailerItem.id],
+            trailerAudioUrl = viewModel.trailerPreviewAudioUrls[trailerItem.id],
+            unavailable = viewModel.trailerPreviewUnavailableIds[trailerItem.id] == true,
+            onDismiss = { manualTrailerItem = null }
         )
     }
 
@@ -824,6 +852,7 @@ private fun HomePosterOptionsDialog(
     onDownload: (() -> Unit)?,
     onToggleLibrary: () -> Unit,
     onToggleWatched: () -> Unit,
+    onTrailer: (() -> Unit)? = null,
     /** Live TV fork: On Demand cards can be taken off Home (or off Continue Watching). */
     onRemoveFromHome: (() -> Unit)? = null,
     removeLabel: Int = R.string.livetv_home_remove_home
@@ -850,6 +879,19 @@ private fun HomePosterOptionsDialog(
             )
         ) {
             Text(stringResource(R.string.cw_action_go_to_details))
+        }
+
+        onTrailer?.let { trailer ->
+            Button(
+                onClick = trailer,
+                modifier = Modifier.fillMaxWidth(),
+                colors = ButtonDefaults.colors(
+                    containerColor = NuvioTheme.colors.BackgroundCard,
+                    contentColor = NuvioTheme.colors.TextPrimary
+                )
+            ) {
+                Text(stringResource(R.string.hero_trailer))
+            }
         }
 
         onRemoveFromHome?.let { remove ->
@@ -920,3 +962,119 @@ private fun HomePosterOptionsDialog(
     }
 }
 
+
+
+/**
+ * Manual trailer preview from a poster long-press. Plays the resolved
+ * TMDB/YouTube trailer in a glass Jarvis panel; while resolving it shows a
+ * loading state and, when no trailer exists, a message in the app language
+ * instead of silently doing nothing.
+ */
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun HomeTrailerPreviewOverlay(
+    item: MetaPreview,
+    trailerUrl: String?,
+    trailerAudioUrl: String?,
+    unavailable: Boolean,
+    onDismiss: () -> Unit
+) {
+    var timedOut by remember(item.id) { mutableStateOf(false) }
+    LaunchedEffect(item.id, trailerUrl, unavailable) {
+        if (trailerUrl.isNullOrBlank() && !unavailable) {
+            delay(25_000L)
+            timedOut = true
+        }
+    }
+    BackHandler { onDismiss() }
+    val closeFocusRequester = remember { FocusRequester() }
+    LaunchedEffect(Unit) {
+        runCatching { closeFocusRequester.requestFocus() }
+    }
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(Color.Black.copy(alpha = 0.82f))
+            .padding(16.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .fillMaxHeight(0.92f)
+                .background(Color.White.copy(alpha = 0.06f), RoundedCornerShape(24.dp))
+                .border(
+                    width = 1.dp,
+                    color = Color(0xFF35E0E6).copy(alpha = 0.28f),
+                    shape = RoundedCornerShape(24.dp)
+                )
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Text(
+                text = item.name,
+                style = MaterialTheme.typography.titleLarge,
+                color = NuvioTheme.colors.TextPrimary,
+                maxLines = 1
+            )
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f)
+                    .background(Color.Black, RoundedCornerShape(16.dp)),
+                contentAlignment = Alignment.Center
+            ) {
+                when {
+                    !trailerUrl.isNullOrBlank() -> {
+                        key(trailerUrl) {
+                            com.nuvio.tv.ui.components.TrailerPlayer(
+                                trailerUrl = trailerUrl,
+                                trailerAudioUrl = trailerAudioUrl,
+                                isPlaying = true,
+                                onEnded = onDismiss,
+                                onError = onDismiss,
+                                muted = false,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .aspectRatio(16f / 9f)
+                            )
+                        }
+                    }
+                    unavailable || timedOut -> {
+                        Text(
+                            text = stringResource(R.string.trailer_unavailable),
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = NuvioTheme.colors.TextPrimary,
+                            modifier = Modifier.padding(24.dp)
+                        )
+                    }
+                    else -> {
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            LoadingIndicator()
+                            Text(
+                                text = stringResource(R.string.detail_trailer_loading),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = NuvioTheme.colors.TextPrimary
+                            )
+                        }
+                    }
+                }
+            }
+            Button(
+                onClick = onDismiss,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .focusRequester(closeFocusRequester),
+                colors = ButtonDefaults.colors(
+                    containerColor = NuvioTheme.colors.BackgroundCard,
+                    contentColor = NuvioTheme.colors.TextPrimary
+                )
+            ) {
+                Text(stringResource(R.string.action_close))
+            }
+        }
+    }
+}

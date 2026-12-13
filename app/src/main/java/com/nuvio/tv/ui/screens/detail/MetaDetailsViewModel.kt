@@ -176,6 +176,7 @@ class MetaDetailsViewModel @Inject constructor(
     private var trailerHasPlayed = false
     private var trailerHandoffActive = false
     private var trailerUrlIsExternal = false
+    private var trailerPlayWhenReady = false
     private var handoffTrailerYoutubeKey: String? = null
     private var suppressSeasonAutoSwitch = false
 
@@ -3249,8 +3250,17 @@ class MetaDetailsViewModel @Inject constructor(
         return meta.copy(trailers = listOf(MetaTrailer(type = "Trailer", ytId = key)) + meta.trailers)
     }
 
-    private fun fetchTrailerUrl() {
-        if (isServerItem) return
+    private fun fetchTrailerUrl(manual: Boolean = false) {
+        if (isServerItem) {
+            if (manual) {
+                trailerPlayWhenReady = false
+                showMessage(
+                    localizedContext.getString(R.string.trailer_unavailable),
+                    isError = true
+                )
+            }
+            return
+        }
         if (trailerHandoffActive) return
         val meta = _uiState.value.meta ?: return
 
@@ -3276,7 +3286,11 @@ class MetaDetailsViewModel @Inject constructor(
                     title = meta.name,
                     year = year,
                     tmdbId = tmdbId,
-                    type = meta.apiType
+                    type = meta.apiType,
+                    // An explicit Trailer tap resolves even if TMDB-enrichment
+                    // trailers are toggled off, and retries past a cached miss.
+                    ignoreUseTrailersGate = manual,
+                    bypassCache = manual
                 ) ?: meta.trailerUrls.firstOrNull()?.let { url ->
                     com.nuvio.tv.data.trailer.TrailerPlaybackSource(videoUrl = url)
                 } ?: meta.trailerYtIds.firstOrNull()?.let { ytId ->
@@ -3324,7 +3338,17 @@ class MetaDetailsViewModel @Inject constructor(
                 }
             }
 
-            if (url != null && isPlayButtonFocused && AppFeaturePolicy.inAppTrailerPlaybackEnabled && !trailerUrlIsExternal) {
+            if (manual && trailerPlayWhenReady) {
+                trailerPlayWhenReady = false
+                if (url.isNullOrBlank()) {
+                    showMessage(
+                        localizedContext.getString(R.string.trailer_unavailable),
+                        isError = true
+                    )
+                } else {
+                    handleTrailerButtonClick()
+                }
+            } else if (url != null && isPlayButtonFocused && AppFeaturePolicy.inAppTrailerPlaybackEnabled && !trailerUrlIsExternal) {
                 startIdleTimer()
             }
         }
@@ -3391,7 +3415,28 @@ class MetaDetailsViewModel @Inject constructor(
 
     private fun handleTrailerButtonClick() {
         val state = _uiState.value
-        if (state.trailerUrl.isNullOrBlank()) return
+        if (state.trailerUrl.isNullOrBlank()) {
+            // Resolve on demand (TMDB videos / YouTube, title search
+            // included) and play when ready; fetchTrailerUrl shows the
+            // unavailable message in the app language if there is none.
+            if (state.isTrailerLoading && !trailerPlayWhenReady) {
+                trailerPlayWhenReady = true
+                showMessage(localizedContext.getString(R.string.detail_trailer_loading))
+                // The in-flight fetch was not manual; if it misses, retry once
+                // manually so the gate/cache cannot swallow the explicit tap.
+                viewModelScope.launch {
+                    trailerFetchJob?.join()
+                    if (trailerPlayWhenReady && _uiState.value.trailerUrl.isNullOrBlank()) {
+                        fetchTrailerUrl(manual = true)
+                    }
+                }
+            } else if (!state.isTrailerLoading) {
+                trailerPlayWhenReady = true
+                showMessage(localizedContext.getString(R.string.detail_trailer_loading))
+                fetchTrailerUrl(manual = true)
+            }
+            return
+        }
         if (!AppFeaturePolicy.inAppTrailerPlaybackEnabled || trailerUrlIsExternal) {
             openExternalTrailer(state.trailerUrl)
             return

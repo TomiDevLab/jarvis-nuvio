@@ -189,13 +189,15 @@ fun ContinueWatchingSection(
         }
     }
 
+    val viewport = com.nuvio.tv.ui.util.rememberHomeViewportMetrics()
+    val rowPadding = if (viewport.compact) viewport.rowPadding else NuvioTheme.spacing.xxxl
     Column(modifier = modifier.then(
         if (entryFocusRequester != null) Modifier.focusRequester(entryFocusRequester) else Modifier
     )) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(start = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.lg),
+                .padding(start = rowPadding, end = rowPadding, bottom = NuvioTheme.spacing.lg),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -214,8 +216,8 @@ fun ContinueWatchingSection(
         val defaultBringIntoViewSpec = LocalBringIntoViewSpec.current
         val layoutDirection = LocalLayoutDirection.current
         val isRtl = layoutDirection == LayoutDirection.Rtl
-        val horizontalBringIntoViewSpec = remember(density, defaultBringIntoViewSpec, isRtl) {
-            val startPx = with(density) { NuvioTheme.spacing.xxxl.roundToPx() }
+        val horizontalBringIntoViewSpec = remember(density, defaultBringIntoViewSpec, isRtl, rowPadding) {
+            val startPx = with(density) { rowPadding.roundToPx() }
             @Suppress("DEPRECATION", "OVERRIDE_DEPRECATION")
             object : BringIntoViewSpec {
                 override val scrollAnimationSpec: AnimationSpec<Float> =
@@ -257,7 +259,7 @@ fun ContinueWatchingSection(
                         ?: FocusRequester.Default
                 }
                 .focusGroup(),
-            contentPadding = PaddingValues(horizontal = NuvioTheme.spacing.xxxl),
+            contentPadding = PaddingValues(horizontal = rowPadding),
             horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.lg),
             state = listState
         ) {
@@ -660,6 +662,10 @@ fun ContinueWatchingCard(
             } else {
                 onClick()
             }
+        },
+        onLongClick = {
+            longPressTriggered = true
+            onLongPress()
         },
         modifier = modifier
             .width(cardWidth)

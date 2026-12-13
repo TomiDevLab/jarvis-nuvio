@@ -413,14 +413,18 @@ internal fun HomeViewModel.observeExternalMetaPrefetchPreferencePipeline() {
     }
 }
 
-internal fun HomeViewModel.requestTrailerPreviewPipeline(item: MetaPreview) {
+internal fun HomeViewModel.requestTrailerPreviewPipeline(
+    item: MetaPreview,
+    force: Boolean = false
+) {
     requestTrailerPreviewPipeline(
         itemId = item.id,
         title = item.name,
         releaseInfo = item.releaseInfo,
         apiType = item.apiType,
         fallbackYtId = item.trailerYtIds.firstOrNull(),
-        fallbackUrl = item.trailerUrls.firstOrNull()
+        fallbackUrl = item.trailerUrls.firstOrNull(),
+        force = force
     )
 }
 
@@ -430,10 +434,17 @@ internal fun HomeViewModel.requestTrailerPreviewPipeline(
     releaseInfo: String?,
     apiType: String,
     fallbackYtId: String? = null,
-    fallbackUrl: String? = null
+    fallbackUrl: String? = null,
+    // Explicit user request (long-press -> Trailer): retry even after a
+    // previous miss, during the startup grace period, and regardless of the
+    // TMDB-enrichment trailer toggle.
+    force: Boolean = false
 ) {
-    if (!AppFeaturePolicy.inAppTrailerPlaybackEnabled) return
-    if (startupGracePeriodActive) return
+    if (!AppFeaturePolicy.inAppTrailerPlaybackEnabled) {
+        if (force) trailerPreviewUnavailableState[itemId] = true
+        return
+    }
+    if (startupGracePeriodActive && !force) return
     if (ServerItemRef.isServerId(itemId)) return
 
     // Resolve fallbackYtId from catalog item if not provided
@@ -445,8 +456,18 @@ internal fun HomeViewModel.requestTrailerPreviewPipeline(
     trailerPreviewRequestVersion++
     val requestVersion = trailerPreviewRequestVersion
 
-    if (trailerPreviewNegativeCache.contains(itemId)) return
-    if (trailerPreviewUrlsState.containsKey(itemId)) return
+    if (force) {
+        trailerPreviewNegativeCache.remove(itemId)
+        trailerPreviewUnavailableState.remove(itemId)
+    }
+    if (trailerPreviewNegativeCache.contains(itemId)) {
+        trailerPreviewUnavailableState[itemId] = true
+        return
+    }
+    if (trailerPreviewUrlsState.containsKey(itemId)) {
+        trailerPreviewUnavailableState.remove(itemId)
+        return
+    }
     if (!trailerPreviewLoadingIds.add(itemId)) return
 
     trailerPreviewJob?.cancel()
@@ -470,7 +491,8 @@ internal fun HomeViewModel.requestTrailerPreviewPipeline(
                 title = title,
                 year = extractYear(releaseInfo),
                 tmdbId = tmdbId,
-                type = apiType
+                type = apiType,
+                ignoreUseTrailersGate = force
             )
 
             withContext(Dispatchers.Main) {
@@ -485,6 +507,7 @@ internal fun HomeViewModel.requestTrailerPreviewPipeline(
                         )
                     }
                     if (fallbackSource?.videoUrl != null) {
+                        trailerPreviewUnavailableState.remove(itemId)
                         if (trailerPreviewUrlsState[itemId] != fallbackSource.videoUrl) {
                             trailerPreviewUrlsState[itemId] = fallbackSource.videoUrl
                         }
@@ -505,8 +528,10 @@ internal fun HomeViewModel.requestTrailerPreviewPipeline(
                         trailerPreviewUrlsState.remove(itemId)
                         trailerPreviewAudioUrlsState.remove(itemId)
                         trailerPreviewYoutubeKeys.remove(itemId)
+                        trailerPreviewUnavailableState[itemId] = true
                     }
                 } else {
+                    trailerPreviewUnavailableState.remove(itemId)
                     val videoUrl = trailerSource.videoUrl
                     if (trailerPreviewUrlsState[itemId] != videoUrl) {
                         trailerPreviewUrlsState[itemId] = videoUrl

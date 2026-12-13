@@ -89,6 +89,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nuvio.tv.ui.util.StableRef
 import com.nuvio.tv.ui.util.asStable
 import com.nuvio.tv.ui.util.formatHeroRuntime
+import com.nuvio.tv.ui.util.rememberHomeViewportMetrics
 import com.nuvio.tv.ui.util.recompositionHighlighter
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
@@ -100,6 +101,9 @@ import kotlin.math.roundToInt
 
 // Height of the wide card as a fraction of its width, matching the 2.5:1 shape of the mobile card.
 private const val WIDE_CARD_HEIGHT_RATIO = 0.4f
+
+/** How long focus must rest on a poster before its trailer starts in the hero. */
+private const val HERO_TRAILER_FOCUS_DELAY_MS = 900L
 
 private class ItemIdentitySnapshot(
     var byRow: Map<String, StableList<String>> = emptyMap()
@@ -159,9 +163,10 @@ fun ModernHomeContent(
     val alwaysShowLandscapeClearlogo = uiState.alwaysShowLandscapeClearlogo
     val fullScreenBackdrop = uiState.modernHeroFullScreenBackdropEnabled
     val trailerPlaybackTarget = uiState.focusedPosterBackdropTrailerPlaybackTarget
-    val effectiveAutoplayEnabled =
-        uiState.focusedPosterBackdropTrailerEnabled &&
-            (useLandscapePosters || uiState.focusedPosterBackdropExpandEnabled)
+    // Trailer preview is independent of the card style: it used to require
+    // landscape posters or poster expansion as well, so with the default
+    // portrait cards focusing a poster never loaded a trailer at all.
+    val effectiveAutoplayEnabled = uiState.focusedPosterBackdropTrailerEnabled
     val landscapeExpandedCardMode =
         useLandscapePosters &&
             effectiveAutoplayEnabled &&
@@ -266,6 +271,10 @@ fun ModernHomeContent(
     val isRapidHorizontalNav = remember { mutableStateOf(false) }
     val focusedCatalogSelection = remember { mutableStateOf<FocusedCatalogSelection?>(null) }
     var lastRequestedTrailerFocusKey by remember { mutableStateOf<String?>(null) }
+    // Focus key whose trailer may start playing in the hero. Set after a
+    // short settle delay, independent of the (3s default) card-expansion
+    // delay that used to gate hero trailer playback.
+    val trailerReadyFocusKey = remember { mutableStateOf<String?>(null) }
     val expandedCatalogFocusKey = remember { mutableStateOf<String?>(null) }
     val focusedHeroMediaNonce = remember { mutableIntStateOf(0) }
     var endedCollectionHeroVideoPlaybackKey by remember { mutableStateOf<String?>(null) }
@@ -390,6 +399,31 @@ fun ModernHomeContent(
                 payload.trailerApiType
             )
             lastRequestedTrailerFocusKey = selection.focusKey
+        }
+
+        LaunchedEffect(
+            focusedCatalogSelection.value?.focusKey,
+            effectiveAutoplayEnabled,
+            trailerPlaybackTarget,
+            verticalRowListState.isScrollInProgress,
+            isSidebarExpanded.value
+        ) {
+            trailerReadyFocusKey.value = null
+            if (!effectiveAutoplayEnabled) return@LaunchedEffect
+            if (trailerPlaybackTarget == FocusedPosterTrailerPlaybackTarget.EXPANDED_CARD) {
+                return@LaunchedEffect
+            }
+            if (verticalRowListState.isScrollInProgress || isSidebarExpanded.value) {
+                return@LaunchedEffect
+            }
+            val selection = focusedCatalogSelection.value ?: return@LaunchedEffect
+            if (selection.payload !is ModernPayload.Catalog) return@LaunchedEffect
+            delay(HERO_TRAILER_FOCUS_DELAY_MS)
+            if (focusedCatalogSelection.value?.focusKey == selection.focusKey &&
+                !verticalRowListState.isScrollInProgress && !isSidebarExpanded.value
+            ) {
+                trailerReadyFocusKey.value = selection.focusKey
+            }
         }
     }
 
@@ -693,23 +727,38 @@ fun ModernHomeContent(
         }
     }
 
+    val viewport = rememberHomeViewportMetrics(useLandscapePosters = useLandscapePosters)
     val portraitBaseWidth = uiState.posterCardWidthDp.dp
     val portraitBaseHeight = uiState.posterCardHeightDp.dp
     val portraitModernPosterScale = 1.08f
     val landscapeModernPosterScale = 1.34f
-    val portraitCatalogCardWidth = portraitBaseWidth * 0.84f * portraitModernPosterScale
-    val portraitCatalogCardHeight = portraitBaseHeight * 0.84f * portraitModernPosterScale
-    val landscapeCatalogCardWidth = portraitBaseWidth * 1.24f * landscapeModernPosterScale
+    // Cap card sizes to the phone viewport: TV-sized cards (and the 52dp row
+    // inset) left barely two oversized posters on a portrait phone. The cap
+    // is infinite on TV, so TV rows are unchanged. Real poster art is kept;
+    // only the card box shrinks, preserving the 2:3 / 16:9 ratios.
+    val portraitCatalogCardWidth = minOf(
+        portraitBaseWidth * 0.84f * portraitModernPosterScale,
+        viewport.maxPosterCardWidth
+    )
+    val portraitCatalogCardHeight =
+        portraitCatalogCardWidth * (portraitBaseHeight.value / portraitBaseWidth.value)
+    val landscapeCatalogCardWidth = minOf(
+        portraitBaseWidth * 1.24f * landscapeModernPosterScale,
+        viewport.maxLandscapeCardWidth
+    )
     val landscapeCatalogCardHeight = landscapeCatalogCardWidth / 1.77f
     // Poster style reuses the portrait catalog dimensions so its artwork matches the catalogs below it.
     val continueWatchingStyle = uiState.continueWatchingCardStyle
     val continueWatchingScale = 1.34f
-    val continueWatchingCardWidth = when (continueWatchingStyle) {
-        ContinueWatchingCardStyle.POSTER -> portraitCatalogCardWidth
-        // Wide still scales with the poster width setting so it matches the rest of the row.
-        ContinueWatchingCardStyle.WIDE -> portraitBaseWidth * 2.1f
-        ContinueWatchingCardStyle.CARD -> portraitBaseWidth * 1.24f * continueWatchingScale
-    }
+    val continueWatchingCardWidth = minOf(
+        when (continueWatchingStyle) {
+            ContinueWatchingCardStyle.POSTER -> portraitCatalogCardWidth
+            // Wide still scales with the poster width setting so it matches the rest of the row.
+            ContinueWatchingCardStyle.WIDE -> portraitBaseWidth * 2.1f
+            ContinueWatchingCardStyle.CARD -> portraitBaseWidth * 1.24f * continueWatchingScale
+        },
+        viewport.maxLandscapeCardWidth * 1.35f
+    )
     val continueWatchingCardHeight = when (continueWatchingStyle) {
         ContinueWatchingCardStyle.POSTER -> portraitCatalogCardHeight
         ContinueWatchingCardStyle.WIDE -> continueWatchingCardWidth * WIDE_CARD_HEIGHT_RATIO
@@ -730,7 +779,7 @@ fun ModernHomeContent(
             }
     ) {
             val posterCardCornerRadius = remember(uiState.posterCardCornerRadiusDp) { uiState.posterCardCornerRadiusDp.dp }
-            val rowHorizontalPadding = 52.dp
+            val rowHorizontalPadding = viewport.rowPadding
 
             val activeCarouselItemState = remember(carouselRows, rowByKey) {
                 derivedStateOf {
@@ -841,19 +890,19 @@ fun ModernHomeContent(
                 }
             }
 
-            val expandedFocusedSelectionState = remember {
-                derivedStateOf {
-                    focusedCatalogSelection.value
-                        ?.takeIf { it.focusKey == expandedCatalogFocusKey.value }
-                        ?.takeIf { it.payload is ModernPayload.Catalog }
-                }
-            }
-
             val heroTrailerUrlsState = remember(trailerPreviewUrls, trailerPreviewAudioUrls) {
                 derivedStateOf {
-                    val expandedFocusedSelection = expandedFocusedSelectionState.value
+                    // Hero trailers start once focus has settled briefly
+                    // (trailerReadyFocusKey); expanded-card trailers keep
+                    // waiting for the card expansion itself.
+                    val readySelection = focusedCatalogSelection.value
+                        ?.takeIf {
+                            it.focusKey == trailerReadyFocusKey.value ||
+                                it.focusKey == expandedCatalogFocusKey.value
+                        }
+                        ?.takeIf { it.payload is ModernPayload.Catalog }
                         ?.takeIf { it.focusKey != endedHeroTrailerFocusKey }
-                    val itemId = (expandedFocusedSelection?.payload as? ModernPayload.Catalog)?.itemId
+                    val itemId = (readySelection?.payload as? ModernPayload.Catalog)?.itemId
                     val url = itemId?.let { trailerPreviewUrls[it] }
                     val audioUrl = itemId?.let { trailerPreviewAudioUrls[it] }
                     url to audioUrl
@@ -1066,7 +1115,7 @@ fun ModernHomeContent(
             }
 
             val localDensity = LocalDensity.current
-            val rowsViewportHeightFraction = if (useLandscapePosters) 0.49f else 0.52f
+            val rowsViewportHeightFraction = viewport.rowsViewportHeightFraction
             val rowsViewportHeight = remember(screenHeight, rowsViewportHeightFraction) { screenHeight * rowsViewportHeightFraction }
             val rowTitleLineHeight = MaterialTheme.typography.titleMedium.lineHeight
             val rowTitleHeight = remember(rowTitleLineHeight, localDensity) {
@@ -1091,10 +1140,10 @@ fun ModernHomeContent(
                 }
             }
             val contentFocusRequester = LocalContentFocusRequester.current
-            val heroMediaWidthPx = remember(screenWidth, localDensity, fullScreenBackdrop) {
+            val heroMediaWidthPx = remember(screenWidth, localDensity, fullScreenBackdrop, viewport) {
                 with(localDensity) {
                     if (fullScreenBackdrop) screenWidth.roundToPx()
-                    else (screenWidth * MODERN_HERO_MEDIA_WIDTH_FRACTION).roundToPx()
+                    else (screenWidth * viewport.heroMediaWidthFraction).roundToPx()
                 }.coerceAtLeast(1)
             }
             val heroMediaHeightPx = remember(heroBackdropHeight, screenHeight, localDensity, fullScreenBackdrop) {
@@ -1104,11 +1153,19 @@ fun ModernHomeContent(
                 }.coerceAtLeast(1)
             }
 
-            val heroMediaModifier = remember(heroBackdropHeight, screenHeight, fullScreenBackdrop) {
-                if (fullScreenBackdrop) {
-                    Modifier.align(Alignment.TopStart).fillMaxWidth().height(screenHeight)
-                } else {
-                    Modifier.align(Alignment.TopEnd).offset(x = NuvioTheme.spacing.huge).fillMaxWidth(MODERN_HERO_MEDIA_WIDTH_FRACTION).height(heroBackdropHeight)
+            val heroMediaModifier = remember(heroBackdropHeight, screenHeight, fullScreenBackdrop, viewport) {
+                when {
+                    fullScreenBackdrop || viewport.compact -> {
+                        // Phone: full-bleed backdrop aligned to the screen
+                        // edges. The TV panel (72% wide, shifted 56dp past
+                        // the right edge) looked offset/clipped on a phone.
+                        Modifier.align(Alignment.TopStart).fillMaxWidth()
+                            .height(if (fullScreenBackdrop) screenHeight else heroBackdropHeight)
+                    }
+                    else -> {
+                        Modifier.align(Alignment.TopEnd).offset(x = viewport.heroMediaOffsetX)
+                            .fillMaxWidth(viewport.heroMediaWidthFraction).height(heroBackdropHeight)
+                    }
                 }
             }
 
@@ -1117,7 +1174,8 @@ fun ModernHomeContent(
                     if (shouldPlayCollectionHeroVideoState.value && collectionHeroVideoPlaybackKey != null) {
                         endedCollectionHeroVideoPlaybackKey = collectionHeroVideoPlaybackKey
                     } else {
-                        endedHeroTrailerFocusKey = expandedCatalogFocusKey.value
+                        endedHeroTrailerFocusKey = focusedCatalogSelection.value?.focusKey
+                            ?: expandedCatalogFocusKey.value
                     }
                 }
             }
@@ -1146,11 +1204,15 @@ fun ModernHomeContent(
                 onFirstFrameRendered = onFirstFrameRenderedLambda
             )
 
-            val heroMetadataModifier = remember(rowHorizontalPadding, rowsViewportHeight) {
+            val heroMetadataModifier = remember(rowHorizontalPadding, rowsViewportHeight, viewport) {
                 Modifier
                     .align(Alignment.BottomStart)
-                    .padding(start = rowHorizontalPadding, end = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.none + rowsViewportHeight + NuvioTheme.spacing.lg)
-                    .fillMaxWidth(MODERN_HERO_TEXT_WIDTH_FRACTION)
+                    .padding(
+                        start = rowHorizontalPadding,
+                        end = if (viewport.compact) rowHorizontalPadding else NuvioTheme.spacing.xxxl,
+                        bottom = NuvioTheme.spacing.none + rowsViewportHeight + NuvioTheme.spacing.lg
+                    )
+                    .fillMaxWidth(viewport.heroTextWidthFraction)
             }
 
             // Live TV fork: a highlighted Live TV or Sports card gets its own text block (LiveHeroTitle).

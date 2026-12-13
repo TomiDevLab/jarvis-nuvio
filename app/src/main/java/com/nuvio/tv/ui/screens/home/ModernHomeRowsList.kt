@@ -442,7 +442,7 @@ internal fun ModernHomeRowsList(
                 }
                 androidx.compose.foundation.layout.Column {
                 if (liveTvHere && (liveTvRowAbove == true || !hasContinueWatching)) {
-                    com.nuvio.tv.livetv.home.LiveTvHomeRow(hideUnlessFocused = true, above = liveTvRowAbove == true, startPadding = 52.dp, titleStyle = androidx.tv.material3.MaterialTheme.typography.titleMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold))
+                    com.nuvio.tv.livetv.home.LiveTvHomeRow(hideUnlessFocused = true, above = liveTvRowAbove == true, startPadding = com.nuvio.tv.ui.util.rememberHomeViewportMetrics().rowPadding, titleStyle = androidx.tv.material3.MaterialTheme.typography.titleMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold))
                 }
                 androidx.compose.runtime.CompositionLocalProvider(com.nuvio.tv.livetv.home.LocalLiveTvHintHere provides (liveTvHere && liveTvRowAbove == true)) {
                 // Live TV fork: a Live TV or Sports row, sized like this layout's cards.
@@ -455,7 +455,7 @@ internal fun ModernHomeRowsList(
                             portraitHeight = portraitCatalogCardHeight,
                             landscapeWidth = landscapeCatalogCardWidth,
                             landscapeHeight = landscapeCatalogCardHeight,
-                            startPadding = 52.dp,
+                            startPadding = com.nuvio.tv.ui.util.rememberHomeViewportMetrics().rowPadding,
                             cornerRadius = posterCardCornerRadius,
                             titleStyle = androidx.tv.material3.MaterialTheme.typography.titleMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold),
                             titleBottom = 14.dp
@@ -526,7 +526,7 @@ internal fun ModernHomeRowsList(
                 )
                 }
                 if (liveTvHere && liveTvRowAbove == false && hasContinueWatching) {
-                    com.nuvio.tv.livetv.home.LiveTvHomeRow(hideUnlessFocused = true, above = false, startPadding = 52.dp, titleStyle = androidx.tv.material3.MaterialTheme.typography.titleMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold))
+                    com.nuvio.tv.livetv.home.LiveTvHomeRow(hideUnlessFocused = true, above = false, startPadding = com.nuvio.tv.ui.util.rememberHomeViewportMetrics().rowPadding, titleStyle = androidx.tv.material3.MaterialTheme.typography.titleMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold))
                 }
                 }
             }

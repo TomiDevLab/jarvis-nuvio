@@ -6,7 +6,8 @@ import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.PressInteraction
@@ -67,9 +68,11 @@ import kotlinx.coroutines.launch
  * Here the same spring is only read while placing the card, so a focus change recomposes this
  * composable once.
  */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun LightweightCard(
     onClick: () -> Unit,
+    onLongClick: (() -> Unit)? = null,
     shape: Shape,
     containerColor: Color,
     modifier: Modifier = Modifier,
@@ -131,15 +134,24 @@ fun LightweightCard(
                     true
                 }
                 .focusable(interactionSource = interactionSource)
-                // Touch/mouse: the card used to react only to D-pad Enter and the
-                // accessibility onClick below, so tapping it on a phone did nothing.
-                .clickable(interactionSource = interactionSource, indication = null) { onClick() }
+                // Touch/mouse: tap opens, long-press opens the poster options
+                // (trailer preview etc.). Long-press used to be D-pad only, so
+                // on a phone there was no way to reach it.
+                .combinedClickable(
+                    interactionSource = interactionSource,
+                    indication = null,
+                    onClick = onClick,
+                    onLongClick = onLongClick
+                )
                 .semantics(mergeDescendants = true) {
                     onClick {
                         onClick()
                         true
                     }
-                    onLongClick { false }
+                    onLongClick {
+                        onLongClick?.invoke()
+                        onLongClick != null
+                    }
                 }
                 .graphicsLayer {
                     scaleX = scale.value

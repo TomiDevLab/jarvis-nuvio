@@ -57,6 +57,8 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.nuvio.tv.ui.util.LocalRecompositionHighlighterEnabled
 import com.nuvio.tv.ui.util.contentTextDirection
+import com.nuvio.tv.ui.util.rememberHomeViewportMetrics
+import androidx.compose.foundation.border
 import com.nuvio.tv.ui.util.recompositionHighlighter
 import coil3.request.transitionFactory
 import kotlinx.coroutines.delay
@@ -134,6 +136,7 @@ internal fun ModernHeroMediaLayer(
     requestWidthPx: Int,
     requestHeightPx: Int
 ) {
+    val viewport = rememberHomeViewportMetrics()
     val shouldPlay by remember { derivedStateOf { shouldPlayHeroTrailer() } }
     val trailerRendered by remember { derivedStateOf { heroTrailerFirstFrameRendered() } }
     val transitionProgressState = remember { Animatable(0f) }
@@ -219,7 +222,7 @@ internal fun ModernHeroMediaLayer(
                         alpha = 1f - transitionProgressState.value
                     },
                 contentScale = ContentScale.Crop,
-                alignment = Alignment.TopEnd
+                alignment = if (viewport.compact) Alignment.TopCenter else Alignment.TopEnd
             )
         }
         if (backgroundTrailerController != null) {
@@ -291,6 +294,7 @@ internal fun ModernHeroGradientLayer(
     modifier: Modifier
 ) {
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val viewport = rememberHomeViewportMetrics()
     Box(
         modifier = modifier
             .graphicsLayer {
@@ -298,7 +302,15 @@ internal fun ModernHeroGradientLayer(
             }
             .drawWithCache {
                 val fullScreen = isFullScreen()
-                val horizontalFadeEndX = size.width * if (fullScreen) 0.65f else 0.45f
+                // Portrait phone: text spans the width at the bottom, so the
+                // side fade shrinks and the bottom fade does the work; the
+                // backdrop itself is full-bleed and aligned (no offset).
+                val horizontalFadeEndX = size.width * when {
+                    viewport.portraitPhone -> 0.30f
+                    viewport.landscapePhone -> 0.72f
+                    fullScreen -> 0.65f
+                    else -> 0.45f
+                }
                 val colorStops = if (fullScreen) {
                     arrayOf(
                         0.0f to bgColor,
@@ -330,7 +342,12 @@ internal fun ModernHeroGradientLayer(
                     )
                 }
 
-                val bottomStripStartY = size.height * if (fullScreen) 0.64f else 0.82f
+                val bottomStripStartY = size.height * when {
+                    viewport.portraitPhone -> 0.48f
+                    viewport.landscapePhone -> 0.45f
+                    fullScreen -> 0.64f
+                    else -> 0.82f
+                }
                 val verticalGradient = Brush.verticalGradient(
                     colorStops = if (fullScreen) {
                         arrayOf(
@@ -436,7 +453,8 @@ private fun HeroTitleContent(
 ) {
     val preview = previewProvider() ?: return
     val highlighterEnabled = LocalRecompositionHighlighterEnabled.current
-    val descriptionMaxLines = 4
+    val viewport = rememberHomeViewportMetrics()
+    val descriptionMaxLines = viewport.heroDescriptionMaxLines
     val descriptionScale = if (portraitMode) 0.90f else 1f
     val titleScale = if (portraitMode) 0.92f else 1f
     val metaScale = 1f
@@ -448,8 +466,12 @@ private fun HeroTitleContent(
     val headlineLarge = MaterialTheme.typography.headlineLarge
     val labelMedium = MaterialTheme.typography.labelMedium
     val bodyMedium = MaterialTheme.typography.bodyMedium
-    val logoMaxWidthPx = remember(density) { with(density) { 220.dp.roundToPx() } }
-    val logoHeightPx = remember(density) { with(density) { 100.dp.roundToPx() } }
+    val logoMaxWidthPx = remember(density, viewport.heroLogoMaxWidth) {
+        with(density) { viewport.heroLogoMaxWidth.roundToPx() }
+    }
+    val logoHeightPx = remember(density, viewport.heroLogoHeight) {
+        with(density) { viewport.heroLogoHeight.roundToPx() }
+    }
 
     val logoModel = remember(context, preview.logo, logoMaxWidthPx, logoHeightPx) {
         preview.logo?.let {
@@ -482,7 +504,24 @@ private fun HeroTitleContent(
     }
 
     Column(
-        modifier = if (highlighterEnabled) Modifier.recompositionHighlighter() else Modifier,
+        modifier = (if (highlighterEnabled) Modifier.recompositionHighlighter() else Modifier)
+            .then(
+                if (viewport.compact) {
+                    // Glass Jarvis panel: keeps logo/meta/synopsis readable
+                    // over full-bleed art without hiding the backdrop.
+                    Modifier
+                        .clip(RoundedCornerShape(20.dp))
+                        .background(Color.White.copy(alpha = 0.06f))
+                        .border(
+                            width = 1.dp,
+                            color = Color(0xFF35E0E6).copy(alpha = 0.22f),
+                            shape = RoundedCornerShape(20.dp)
+                        )
+                        .padding(horizontal = 16.dp, vertical = 14.dp)
+                } else {
+                    Modifier
+                }
+            ),
         verticalArrangement = Arrangement.spacedBy(titleSpacing)
     ) {
         var logoLoadFailed by remember(preview.logo) { mutableStateOf(false) }
@@ -493,8 +532,8 @@ private fun HeroTitleContent(
                 contentDescription = preview.title,
                 onError = { logoLoadFailed = true },
                 modifier = Modifier
-                    .height(100.dp)
-                    .widthIn(min = 100.dp, max = 220.dp)
+                    .height(viewport.heroLogoHeight)
+                    .widthIn(min = 100.dp, max = viewport.heroLogoMaxWidth)
                     .fillMaxWidth(),
                 contentScale = ContentScale.Fit,
                 alignment = Alignment.CenterStart

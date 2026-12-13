@@ -135,7 +135,10 @@ fun ContentCard(
     }
     // Landscape cards are already 16:9 — expanded width equals base width (no size change).
     val expandedCardWidth = if (globalLandscape) baseCardWidth else baseCardHeight * BACKDROP_ASPECT_RATIO
-    val effectiveExpandEnabled = focusedPosterBackdropExpandEnabled
+    // Trailer preview expands the card even when backdrop expansion alone is
+    // off, otherwise focusing a poster never plays its trailer in Classic.
+    val effectiveExpandEnabled =
+        focusedPosterBackdropExpandEnabled || focusedPosterBackdropTrailerEnabled
 
     var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
@@ -171,7 +174,14 @@ fun ContentCard(
 
             isBackdropExpanded = false
             // Minimum debounce so rapid D-pad scrolling doesn't expand every card.
-            val backdropDelayMs = if (delaySeconds == 0) 370L else delaySeconds * 1000L
+            val backdropDelayMs = when {
+                delaySeconds == 0 -> 370L
+                // A trailer preview should start after a short rest on the
+                // poster, not the full expansion delay (3s by default).
+                focusedPosterBackdropTrailerEnabled ->
+                    minOf(delaySeconds * 1000L, 1_200L)
+                else -> delaySeconds * 1000L
+            }
             delay(backdropDelayMs)
             if (isFocused && effectiveExpandEnabled &&
                 lifecycleOwner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
@@ -322,6 +332,12 @@ fun ContentCard(
                     longPressTriggered = false
                 } else {
                     onClick()
+                }
+            },
+            onLongClick = onLongPress?.let { longPress ->
+                {
+                    longPressTriggered = true
+                    longPress()
                 }
             },
             modifier = Modifier

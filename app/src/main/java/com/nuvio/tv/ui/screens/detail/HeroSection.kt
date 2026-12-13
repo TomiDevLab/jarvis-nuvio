@@ -21,6 +21,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -109,7 +111,7 @@ import java.util.Locale
 
 private const val MAX_VISIBLE_HERO_GENRES = 6
 
-@OptIn(ExperimentalTvMaterial3Api::class)
+@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun HeroContentSection(
     meta: Meta,
@@ -196,8 +198,15 @@ fun HeroContentSection(
         animationSpec = tween(600),
         label = "logoPadding"
     )
+    val isNarrowForLogo = LocalConfiguration.current.screenWidthDp < 600
     val logoMaxWidth by animateFloatAsState(
-        targetValue = if (isTrailerPlaying) 0.25f else 0.4f,
+        targetValue = when {
+            isTrailerPlaying -> 0.25f
+            // 40% of a phone width clipped the clearlogo; give it most of
+            // the width (real logo art, Fit) on narrow screens.
+            isNarrowForLogo -> 0.78f
+            else -> 0.4f
+        },
         animationSpec = tween(600),
         label = "logoWidth"
     )
@@ -207,7 +216,11 @@ fun HeroContentSection(
     val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
     val heroHorizontalPadding = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xxxl
     val heroHeight by animateDpAsState(
-        targetValue = if (isTrailerPlaying) maxOf(540.dp, screenHeight) else 540.dp,
+        targetValue = when {
+            isTrailerPlaying -> maxOf(540.dp, screenHeight)
+            isNarrowScreen -> (screenHeight * 0.58f).coerceIn(360.dp, 540.dp)
+            else -> 540.dp
+        },
         animationSpec = tween(600),
         label = "heroHeight"
     )
@@ -276,9 +289,13 @@ fun HeroContentSection(
                 exit = fadeOut(tween(NuvioMotion.tokens.durations.overlay))
             ) {
                 Column {
-                    Row(
+                    // FlowRow: on a phone the action buttons (Play, library,
+                    // Trailer, ...) wrap instead of running off the edge;
+                    // on TV they still sit on one line.
+                    FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
-                        verticalAlignment = Alignment.CenterVertically
+                        verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
+                        itemVerticalAlignment = Alignment.CenterVertically
                     ) {
                         PlayButton(
                             text = if (isPlayEnabled) nextToWatch?.displayText else stringResource(R.string.playback_unavailable),

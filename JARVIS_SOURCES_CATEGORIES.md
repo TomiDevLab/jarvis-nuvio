@@ -1,0 +1,47 @@
+# Zdroje a kategórie (ďalšia etapa po oprave mobilného ovládania)
+
+Stav: **neimplementované** — zámerne až po uzavretí a otestovaní mobilnej
+opravy (dotyk/layout). Nič z tohto nie je v release s mobilnou opravou.
+
+## Zdroje (schválené používateľom)
+
+Používateľ sa prihlasuje vlastnými účtami; prihlasovacie údaje len bezpečne
+v zariadení (Keystore/EncryptedSharedPreferences), nikdy sync ani repo.
+Žiadny bundlovaný obsah ani účty. Rešpektovať podmienky a rate limity;
+kde nie je použiteľné API, len search/link integrácia + úprimný report.
+
+- [ ] Webshare.cz — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
+- [ ] Kra.sk — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
+- [ ] Torrent.sk — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
+- [ ] Hellspy — overiť oficiálne API/podmienky, prihlásenie vlastným účtom
+
+Každý titul zobrazuje zdroj, kvalitu a dabing/titulky. Automatický výber
+streamu s failoverom na ďalší zdroj, ak prehrávanie nezačne (existujúce
+pravidlo stream failoveru v aplikácii).
+
+## Kategórie na Home (presne tieto, žiadne iné)
+
+1. Pokračovať v pozeraní
+2. Čo pozerám
+3. Najnovšie filmy
+4. Najnovšie seriály a nové diely
+5. CZ/SK dabing (spolu)
+6. CZ/SK titulky (spolu)
+7. 4K/HDR
+8. Pretože si pozeral…
+9. Čoskoro
+10. ČSFD top
+11. Detské a rodinné (preferencia CZ/SK dabingu)
+12. Rozprávky (klasické CZ/SK rozprávky s dabingom, zvlášť od Detské a rodinné)
+13. Vianočné (vianočné filmy/rozprávky)
+
+Poznámky k realizácii:
+
+- ČSFD top: ČSFD nemá voľné verejné API; bez scrapingu len odkaz na
+  rebríček/hľadanie na csfd.cz, kým sa nenájde legitímny zdroj dát.
+  (V detaile titulu už je tlačidlo ČSFD otvárajúce hľadanie názov+rok.)
+- Riadky na Home sú dnes katalógové riadky z addonov + Continue Watching;
+  nové kategórie treba namapovať na existujúci systém riadkov, nie
+  duplikovať Home.
+- Implementovať po etapách a otestovať každú etapu zvlášť (mobil aj TV),
+  zdroje po jednom, až po potvrdení mobilnej opravy na zariadení.

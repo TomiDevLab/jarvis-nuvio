@@ -95,8 +95,23 @@ class UpdateDownloadStore @Inject constructor(
         updatePreferences.setDownloadedUpdate(null, null)
     }
 
+    /**
+     * Startup purge of stale update state: a downloaded APK that is not
+     * newer than the installed app (including legacy hash-tagged builds
+     * like ff4b00a), is missing, or does not verify as an update of this
+     * exact app is deleted with its banner state, so the next check
+     * starts clean and offers the real latest release.
+     */
     suspend fun clearIfInstalled() {
-        val (tag, _) = updatePreferences.downloadedUpdate.first() ?: return
-        if (!VersionUtils.isRemoteNewer(tag, BuildConfig.VERSION_NAME)) clear()
+        val (tag, path) = updatePreferences.downloadedUpdate.first() ?: run {
+            // No recorded download: any orphan files are stale leftovers.
+            updatesDir.listFiles()?.forEach { it.delete() }
+            return
+        }
+        val file = File(path)
+        val stale = !VersionUtils.isRemoteNewer(tag, BuildConfig.VERSION_NAME) ||
+            !file.exists() ||
+            runCatching { ApkInstaller.verifyUpdateApk(context, file) }.isFailure
+        if (stale) clear()
     }
 }

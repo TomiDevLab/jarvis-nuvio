@@ -62,4 +62,12 @@ class VersionUtilsTest {
         assertFalse(VersionUtils.isRemoteNewer("1.1.0-test.441000+beta.10", "1.1.0-test.441001+beta.9"))
         assertTrue(VersionUtils.isRemoteNewer("1.1.0-test.99999+beta.9", "1.1.0-test.9999+beta.9"))
     }
+
+    @Test
+    fun `legacy hash tag is not newer than numbered beta releases`() {
+        // Stuck ff4b00a banner: beta.6-ff4b00a must sort as beta.6.
+        assertFalse(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6-ff4b00a", "1.2.0-beta.6.144"))
+        assertFalse(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6-ff4b00a", "1.2.0-beta.6"))
+        assertTrue(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.144+1d7a0d9", "1.2.0-beta.6"))
+    }
 }

@@ -62,14 +62,30 @@ internal object VersionUtils {
         val extracted = Regex("\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?")
             .find(normalized)?.value ?: normalized
         val match = versionPattern.matchEntire(extracted) ?: return null
+        // Legacy tags embedded the git hash in the prerelease part:
+        // "jarvis-nuvio-1.2.0-beta.6-ff4b00a" parsed as prerelease
+        // [beta, 6, ff4b00a], and semver ranks an alphanumeric identifier
+        // above a numeric one — so that ancient build sorted NEWER than
+        // every beta.6.<run> release and the updater kept offering it
+        // (stuck ff4b00a banner, downgrade installs). A trailing hex hash
+        // identifier is build metadata, not a version step: drop it, so
+        // beta.6-ff4b00a == beta.6 < beta.6.144.
+        val prerelease = match.groupValues[4]
+            .takeIf(String::isNotEmpty)
+            ?.split('.')
+            .orEmpty()
+            .let { ids ->
+                val last = ids.lastOrNull()
+                if (ids.size >= 2 && last != null && last.length >= 7 &&
+                    last.all { it in '0'..'9' || it in 'a'..'f' } &&
+                    last.any { it in 'a'..'f' }
+                ) ids.dropLast(1) else ids
+            }
         return SemanticVersion(
             major = match.groupValues[1].toLongOrNull() ?: return null,
             minor = match.groupValues[2].toLongOrNull() ?: return null,
             patch = match.groupValues[3].toLongOrNull() ?: return null,
-            prerelease = match.groupValues[4]
-                .takeIf(String::isNotEmpty)
-                ?.split('.')
-                .orEmpty()
+            prerelease = prerelease
         )
     }
 

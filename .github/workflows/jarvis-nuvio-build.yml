@@ -175,6 +175,7 @@ jobs:
             --tests "com.nuvio.tv.updater.UpdateBannerPolicyTest" \
             --tests "com.nuvio.tv.jarvis.voice.JarvisVoiceTest" \
             --tests "com.nuvio.tv.jarvis.home.JarvisHomeRowsTest" \
+            --tests "com.nuvio.tv.updater.VersionUtilsTest" \
             --stacktrace 2>&1 | tee unit-tests.log
 
       - name: Build ARM APKs (universal, arm64-v8a, armeabi-v7a)

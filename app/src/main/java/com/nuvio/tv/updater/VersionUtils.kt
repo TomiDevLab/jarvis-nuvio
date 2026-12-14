@@ -75,11 +75,21 @@ internal object VersionUtils {
             ?.split('.')
             .orEmpty()
             .let { ids ->
-                val last = ids.lastOrNull()
-                if (ids.size >= 2 && last != null && last.length >= 7 &&
-                    last.all { it in '0'..'9' || it in 'a'..'f' } &&
-                    last.any { it in 'a'..'f' }
-                ) ids.dropLast(1) else ids
+                fun isHash(text: String) = text.length >= 7 &&
+                    text.all { it in '0'..'9' || it in 'a'..'f' } &&
+                    text.any { it in 'a'..'f' }
+                // "beta.6-ff4b00a" splits to [beta, "6-ff4b00a"]: strip a
+                // trailing "-<hash>" from the last identifier, and drop a
+                // whole trailing hash identifier ("beta.6.ff4b00a").
+                val cleaned = ids.mapIndexed { index, id ->
+                    if (index == ids.lastIndex && '-' in id &&
+                        isHash(id.substringAfter('-'))
+                    ) id.substringBefore('-') else id
+                }
+                val last = cleaned.lastOrNull()
+                if (cleaned.size >= 2 && last != null && isHash(last)) {
+                    cleaned.dropLast(1)
+                } else cleaned
             }
         return SemanticVersion(
             major = match.groupValues[1].toLongOrNull() ?: return null,

@@ -949,6 +949,9 @@ private fun YouTubeDetail(
     val player = remember(video.id, retry) {
         runCatching { ExoPlayer.Builder(context).build() }.getOrNull()
     }
+    // Car gate: while Android Auto/car mode is connected, YouTube on the
+    // phone is audio-only (no video surface, no fullscreen/PiP).
+    val carAudioOnly by com.nuvio.tv.jarvis.car.CarGate.audioOnly.collectAsState()
     var isPlaying by remember(video.id) { mutableStateOf(false) }
     DisposableEffect(player) {
         val active = player ?: return@DisposableEffect onDispose {}
@@ -995,6 +998,31 @@ private fun YouTubeDetail(
     }
 
     fun loadSource(active: ExoPlayer, urls: Pair<String, String?>, startMs: Long) {
+        if (carAudioOnly) {
+            // Audio-only: the separate audio stream when there is one, else
+            // the combined file with its video track disabled.
+            val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
+            val audioOnlyUrl = urls.second?.takeIf { it.isNotBlank() } ?: urls.first
+            runCatching {
+                active.trackSelectionParameters = active.trackSelectionParameters.buildUpon()
+                    .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_VIDEO, true)
+                    .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_TEXT, true)
+                    .build()
+            }
+            active.setMediaSource(
+                factory.createMediaSource(MediaItem.fromUri(audioOnlyUrl)),
+                startMs
+            )
+            active.prepare()
+            active.playWhenReady = true
+            runCatching { active.setPlaybackSpeed(speed) }
+            return
+        }
+        runCatching {
+            active.trackSelectionParameters = active.trackSelectionParameters.buildUpon()
+                .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_VIDEO, false)
+                .build()
+        }
         val track = captionTracks.firstOrNull { it.languageCode == subtitleLanguage }
         val itemBuilder = MediaItem.Builder().setUri(urls.first)
         if (track != null) {
@@ -1139,6 +1167,8 @@ private fun YouTubeDetail(
     // Fullscreen: landscape + hidden system bars; Back leaves it first.
     val activity = context as? android.app.Activity
     fun setFullscreen(on: Boolean) {
+        // No fullscreen video while a car is connected.
+        if (on && carAudioOnly) return
         fullscreen = on
         onFullscreenChange(on)
         controlsVisible = true
@@ -1162,6 +1192,18 @@ private fun YouTubeDetail(
         }
     }
     BackHandler(enabled = fullscreen) { setFullscreen(false) }
+    // Car connected/disconnected mid-video: rebuild the source audio-only
+    // (or back to video) at the current position.
+    var carGateApplied by remember(video.id) { mutableStateOf(carAudioOnly) }
+    LaunchedEffect(carAudioOnly) {
+        if (carAudioOnly == carGateApplied) return@LaunchedEffect
+        carGateApplied = carAudioOnly
+        if (carAudioOnly && fullscreen) setFullscreen(false)
+        val active = player ?: return@LaunchedEffect
+        val urls = sourceUrls ?: return@LaunchedEffect
+        val pos = runCatching { active.currentPosition }.getOrDefault(0L).coerceAtLeast(0L)
+        runCatching { loadSource(active, urls, pos) }
+    }
     DisposableEffect(Unit) {
         onDispose {
             onFullscreenChange(false)
@@ -1243,6 +1285,7 @@ private fun YouTubeDetail(
         onDispose { onRegisterCommandHandler(null) }
     }
     fun enterPip() {
+        if (carAudioOnly) return
         val act = activity ?: return
         if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
             runCatching {
@@ -1303,7 +1346,14 @@ private fun YouTubeDetail(
     // The video surface + our controls, used inline and fullscreen.
     val playerContent: @Composable (Modifier) -> Unit = { boxModifier ->
         Box(boxModifier.background(Color.Black)) {
-            if (playerView != null) {
+            if (carAudioOnly) {
+                // Audio-only while a car is connected: no video surface.
+                Text(
+                    com.nuvio.tv.jarvis.car.CarGate.MESSAGE_SK,
+                    color = Color.White, fontSize = 15.sp,
+                    modifier = Modifier.align(Alignment.Center).padding(24.dp)
+                )
+            } else if (playerView != null) {
                 AndroidView(
                     factory = { playerView },
                     update = { view ->

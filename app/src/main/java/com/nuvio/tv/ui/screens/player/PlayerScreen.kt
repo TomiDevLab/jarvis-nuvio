@@ -229,6 +229,20 @@ fun PlayerScreen(
     onOpenPartyMedia: (PartyMedia) -> Unit = {}
 ) {
     val uiState by viewModel.uiState.collectAsState()
+    // Car gate: while Android Auto/car mode is connected, film/series on
+    // the phone is audio-only — no video surface, video track disabled,
+    // Slovak explanation instead of the picture. Fullscreen video returns
+    // when the car disconnects (no parked/moving signal exists on phone).
+    val carAudioOnly by com.nuvio.tv.jarvis.car.CarGate.audioOnly.collectAsState()
+    LaunchedEffect(carAudioOnly, uiState.internalPlayerEngine) {
+        runCatching {
+            viewModel.exoPlayer?.let { player ->
+                player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()
+                    .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_VIDEO, carAudioOnly)
+                    .build()
+            }
+        }
+    }
     // Live TV fork: seek thumbnails (off unless turned on in Settings > Playback).
     PlayerSeekThumbsHook(viewModel)
     val playerBadges = rememberPlayerBadges(viewModel, uiState)
@@ -1321,7 +1335,20 @@ fun PlayerScreen(
                         subtitleDropTimedOut = true
                     }
                 }
-                if (uiState.internalPlayerEngine == InternalPlayerEngine.MVP_PLAYER) {
+                if (carAudioOnly) {
+                    // Audio-only while a car is connected (see CarGate).
+                    Box(
+                        modifier = Modifier.fillMaxSize()
+                            .background(androidx.compose.ui.graphics.Color.Black),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            com.nuvio.tv.jarvis.car.CarGate.MESSAGE_SK,
+                            color = androidx.compose.ui.graphics.Color.White,
+                            modifier = Modifier.padding(24.dp)
+                        )
+                    }
+                } else if (uiState.internalPlayerEngine == InternalPlayerEngine.MVP_PLAYER) {
                     MpvPlayerSurface(
                         viewModel = viewModel,
                         isPlaying = uiState.isPlaying,

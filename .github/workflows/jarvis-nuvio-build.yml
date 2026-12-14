@@ -162,6 +162,16 @@ jobs:
             echo "NUVIO_RELEASE_STORE_PASSWORD=livetvfork"
           } >> "$GITHUB_ENV"
 
+      - name: Unit tests (Android Auto car library/provider/gate)
+        run: |
+          chmod +x gradlew
+          ./gradlew :core:testDebugUnitTest \
+            --tests "com.opentune.playback.CarExternalTest" \
+            --tests "com.opentune.playback.CarLibraryTest" \
+            :app:testFullDebugUnitTest \
+            --tests "com.nuvio.tv.jarvis.car.CarExternalProviderTest" \
+            --stacktrace
+
       - name: Build ARM APKs (universal, arm64-v8a, armeabi-v7a)
         env:
           LIVETV_APP_KEY: ${{ secrets.LIVETV_APP_KEY }}

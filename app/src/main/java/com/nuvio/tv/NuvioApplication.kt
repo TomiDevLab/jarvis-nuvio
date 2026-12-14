@@ -149,6 +149,11 @@ class NuvioApplication : Application(), SingletonImageLoader.Factory {
         serverUserStateProjection.start()
         // Live TV fork: adult On Demand titles never stay in Continue watching.
         onDemandAdultGuard.start()
+        // Android Auto: register YouTube/film (audio-only) car provider with
+        // Music's media session and start the phone-side car video gate.
+        // Lightweight: no Music init, no network.
+        com.nuvio.tv.jarvis.car.CarExternalProviderImpl.register(this)
+        com.nuvio.tv.jarvis.car.CarGate.start(this)
         // Load locale synchronously so it's available before Activity.attachBaseContext.
         // SharedPreferences reads are fast (cached in memory after first access).
         val tag = getSharedPreferences("app_locale", Context.MODE_PRIVATE)

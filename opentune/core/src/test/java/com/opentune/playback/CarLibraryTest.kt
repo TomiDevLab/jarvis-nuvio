@@ -41,6 +41,8 @@ class CarLibraryTest {
 
     @Test
     fun rootHasHomeRecentAndLibrary() = runBlocking {
+        // No external provider in this test: exactly the Music tree.
+        CarExternalProviders.register(null)
         val tabs = car.children(CarLibrary.ROOT, null)
         assertEquals(listOf(CarLibrary.HOME, CarLibrary.RECENT, CarLibrary.LIBRARY), tabs.map { it.mediaId })
         assertTrue(tabs.all { it.mediaMetadata.isBrowsable == true && it.mediaMetadata.isPlayable == false })

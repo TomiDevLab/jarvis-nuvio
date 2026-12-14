@@ -308,6 +308,9 @@ class PlaybackService : MediaLibraryService() {
     override fun onCreate() {
         com.opentune.data.AppInUse.started.value = true
         super.onCreate()
+        // Started from Android Auto/the widget with no activity: let the app
+        // initialize the Music module (history, library, settings) first.
+        runCatching { CarExternalProviders.serviceInitHook?.invoke() }
         val context: Context = this
         PlaybackHooks.notificationProvider?.invoke(context)?.let { setMediaNotificationProvider(it) }
         // The app died last time while the phone's DAC or jack was being opened exclusively
@@ -1008,10 +1011,14 @@ class PlaybackService : MediaLibraryService() {
 
     /** The queue as [QueueStore] keeps it: the songs, each one's part of the queue, the place, shuffle and repeat. */
     private fun savedQueue(player: Player): QueueStore.Saved {
+        // External car items (YouTube/film audio) are not saved: their stream
+        // URLs expire and playback resumption is a Music queue.
         val items = (0 until player.mediaItemCount).map { player.getMediaItemAt(it) }
+            .filterNot { CarExternalProviders.isExternalId(it.mediaId) }
         val tiers = items.map { it.queueTier }
         return QueueStore.Saved(
-            items.map { SongRef.of(it.toSong()) }, player.currentMediaItemIndex, player.currentPosition,
+            items.map { SongRef.of(it.toSong()) },
+            player.currentMediaItemIndex.coerceIn(0, maxOf(0, items.size - 1)), player.currentPosition,
             source = items.getOrNull(player.currentMediaItemIndex)?.queueSource ?: items.firstNotNullOfOrNull { it.queueSource },
             tiers = tiers.takeIf { t -> t.any { it != QueueTier.CONTEXT } },
             shuffle = player.shuffleModeEnabled,
@@ -1175,6 +1182,12 @@ class PlaybackService : MediaLibraryService() {
                 .setAvailableSessionCommands(commands)
                 .setMediaButtonPreferences(remoteButtons(remotePlayer?.device))
                 .build()
+        }
+
+        override fun onDisconnected(session: MediaSession, controller: MediaSession.ControllerInfo) {
+            if (controller.packageName == CarConnectionSignal.GEARHEAD_PACKAGE) {
+                CarConnectionSignal.setGearheadConnected(false)
+            }
         }
 
         override fun onCustomCommand(
@@ -1390,6 +1403,9 @@ class PlaybackService : MediaLibraryService() {
 
         /** Every controller (notification, Android Auto, Bluetooth) also gets Like and Shuffle. */
         override fun onConnect(session: MediaSession, controller: MediaSession.ControllerInfo): MediaSession.ConnectionResult {
+            if (controller.packageName == CarConnectionSignal.GEARHEAD_PACKAGE) {
+                CarConnectionSignal.setGearheadConnected(true)
+            }
             val commands = MediaSession.ConnectionResult.DEFAULT_SESSION_AND_LIBRARY_COMMANDS.buildUpon()
                 .add(LIKE_COMMAND)
                 .add(SHUFFLE_COMMAND)
@@ -1408,7 +1424,10 @@ class PlaybackService : MediaLibraryService() {
         ): ListenableFuture<SessionResult> {
             val player = session.player
             when (customCommand.customAction) {
-                ACTION_LIKE -> player.currentMediaItem?.toSong()?.let { song ->
+                // Like is a Music action; a YouTube/film car item has no liked state.
+                ACTION_LIKE -> player.currentMediaItem
+                    ?.takeUnless { CarExternalProviders.isExternalId(it.mediaId) }
+                    ?.toSong()?.let { song ->
                     LibraryStore.setLiked(song, !LibraryStore.isLiked(song.videoId))
                 }
                 ACTION_SHUFFLE -> player.shuffleModeEnabled = !player.shuffleModeEnabled
@@ -1628,6 +1647,7 @@ class PlaybackService : MediaLibraryService() {
 
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             nowPlayingId = mediaItem?.mediaId
+            applyCarAudioOnly(mediaItem)
             if (mediaItem?.mediaId != videoModeSongId) videoModeSongId = null
             // A video picked to play as a video (a Home video card): onto its picture as it starts.
             PlaybackRequests.takeStartAsVideo(mediaItem?.mediaId)?.let { id -> scope.launch { switchVideo(id, true) } }
@@ -1788,7 +1808,10 @@ class PlaybackService : MediaLibraryService() {
 
     private fun startListen(song: Song?, playing: Boolean, uri: Uri? = null) {
         // A radio station isn't a song: it stays out of history and scrobbles.
-        listenSong = song?.takeUnless { Radio.isRadio(it.videoId) }
+        // Neither is an external car item (YouTube/film audio).
+        listenSong = song?.takeUnless {
+            Radio.isRadio(it.videoId) || CarExternalProviders.isExternalId(it.videoId)
+        }
         listenUri = uri
         val generation = historyGeneration
         youtubeListen = listenSong?.let { com.opentune.data.history.YouTubeHistory.session(it.videoId) { historyGeneration == generation } }
@@ -3616,6 +3639,26 @@ class PlaybackService : MediaLibraryService() {
     }
 
     /**
+     * External car items (YouTube/film) are audio-only in this session: the
+     * video track is disabled (no decoding, no surface — Android Auto shows
+     * only the media session) and films prefer Slovak/Czech audio. Music
+     * items restore the video track (music-video mode) and clear the
+     * language preference.
+     */
+    private fun applyCarAudioOnly(item: MediaItem?) {
+        val player = mediaSession?.player as? ExoPlayer ?: return
+        val external = item != null && CarExternalProviders.isExternalId(item.mediaId)
+        val film = item?.mediaId?.startsWith("car:film:") == true
+        player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()
+            .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, external)
+            .apply {
+                if (film) setPreferredAudioLanguages("sk", "cs", "slo", "ces")
+                else setPreferredAudioLanguages()
+            }
+            .build()
+    }
+
+    /**
      * Append radio for the last queued track once playback nears the end, so
      * the music doesn't stop. Starting a single song goes through here too:
      * a one-track queue is already "near the end". With repeat on the queue
@@ -3643,7 +3686,9 @@ class PlaybackService : MediaLibraryService() {
         // Radio is a YouTube feature; a local file has none. A song on your own
         // server carries on with more of the server's songs, picked at random.
         if (LocalMusic.isLocal(seed) || Radio.isRadio(seed) || com.opentune.data.audiobooks.Audiobooks.isChapter(seed) ||
-            com.opentune.data.podcasts.PodcastFeeds.isFeedEpisode(seed)) return
+            com.opentune.data.podcasts.PodcastFeeds.isFeedEpisode(seed) ||
+            // A YouTube/film car item ends when it ends; no music radio after it.
+            CarExternalProviders.isExternalId(seed)) return
         if (seed in exhaustedSeeds) return
         if (radioJob?.isActive == true && radioSeed == seed) return
 
@@ -3965,6 +4010,23 @@ class PlaybackService : MediaLibraryService() {
                     }
                 }
             }
+            return
+        }
+        // External car item: try its next failover candidate at the same
+        // place (next addon stream / the video URL's audio track) before
+        // giving up on it.
+        if (CarExternalProviders.isExternalId(mediaId)) {
+            val next = car.failoverItem(item)
+            if (next != null) {
+                Log.w(TAG, "Car item $mediaId failed (${error.errorCodeName}); trying next candidate")
+                val index = player.currentMediaItemIndex
+                val position = player.currentPosition
+                player.replaceMediaItem(index, next)
+                player.seekTo(index, position)
+                player.prepare()
+                return
+            }
+            Log.w(TAG, "Car item $mediaId failed (${error.errorCodeName}); no more candidates")
             return
         }
         val raw = item.localConfiguration?.uri

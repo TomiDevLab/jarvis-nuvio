@@ -381,3 +381,39 @@ Music (OpenTune):
 - Telemetry off; no personal data sharing between modules without consent.
 - Versions aligned to the host where they conflict (e.g. Media3); any
   feature disabled for compatibility is documented here.
+
+## Android Auto (Music + YouTube/filmy len zvuk)
+
+One media session (Music's `PlaybackService : MediaLibraryService`,
+`automotive_app_desc` media) serves the car. Root folders: Hudba – Domov /
+Nedávne / Knižnica (full Music tree, search, voice), **YouTube (len zvuk)**
+(História/Odbery/Playlisty/Domov) and **Filmy a seriály (len zvuk)**
+(Pokračovať v pozeraní + search). App content reaches core through the
+`CarExternalProvider` registry (dependency inversion; core cannot depend on
+the app module), registered in `NuvioApplication.onCreate`.
+
+- YouTube resolve prefers the extractor's audio-only URL, else the lowest
+  video URL's audio track. Films resolve addon streams ranked CZ/SK-audio
+  first, best quality (same `StreamQualityRank` as autoplay), up to 5
+  failover candidates tried in order on playback error, resuming at the
+  saved position. Only streams that become a direct HTTP URL in-app play in
+  the car (direct addon URL, cached direct-debrid, YouTube-id); torrent-only,
+  Usenet, media-server and external links are skipped — honest limit.
+- In the car there is no video surface at all and the session disables the
+  video track for YouTube/film items (films also prefer sk/cs audio).
+- Search mixes Music + YouTube + films; keywords route voice/search:
+  "pusti film …", "zahraj … na YouTube", plain queries stay Music-first.
+  Play/pause/next/seek work through the media session as before.
+- Phone video gate: while Android Auto/car mode is connected
+  (androidx.car.app `CarConnection`, UiMode car, or the AA host holding the
+  media session), film/series/YouTube on the phone is audio-only with a
+  Slovak message; no fullscreen/PiP. The phone cannot read parked/moving
+  state through public APIs and the AA host enforces driving restrictions
+  on the car display, so fullscreen video returns only after the car
+  disconnects. No override/bypass.
+- Device test: Android Auto desktop head unit (DHU) or car — browse all
+  five root folders, play a song, a YouTube history item and a
+  continue-watching film (audio only, controls + seek), voice "pusti film …"
+  and "zahraj … na YouTube", then with AA connected open a film/YouTube
+  video on the phone (audio + Slovak message, no fullscreen), disconnect
+  and confirm video/fullscreen return.

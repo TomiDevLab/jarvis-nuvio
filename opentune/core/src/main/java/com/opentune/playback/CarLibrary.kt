@@ -26,6 +26,8 @@ import com.opentune.data.model.Song
 import com.opentune.data.model.artworkAt
 import com.opentune.data.subsonic.Subsonic
 import java.util.concurrent.ConcurrentHashMap
+import kotlinx.coroutines.async
+import kotlinx.coroutines.coroutineScope
 
 /**
  * What Android Auto (and any other media browser) can browse and play:
@@ -34,7 +36,9 @@ import java.util.concurrent.ConcurrentHashMap
  *  - Recent: this device's listening history;
  *  - Library: Liked, Downloads, your own music server, playlists made in
  *    the app and the account's YouTube playlists;
- *  - search, typed or spoken.
+ *  - search, typed or spoken;
+ *  - YouTube and films/series folders (audio-only) when the app registered
+ *    a [CarExternalProvider]; see [CarExternalProviders].
  *
  * Albums, playlists and artists open as their own pages. A song carries the
  * list it was shown in (`<parent>|<videoId>`), so tapping it queues that list
@@ -51,7 +55,16 @@ class CarLibrary(private val context: Context) {
 
     private var homeCache: Pair<Long, List<HomeShelf>>? = null
 
-    fun root(): MediaItem = folder(ROOT, "NepTune", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_GRID_ITEM)
+    /** External (YouTube/film) entries last handed out, by id. */
+    private val externalEntries = ConcurrentHashMap<String, CarEntry>()
+
+    /** Failover candidates per external item id, from its last resolve. */
+    private val externalCandidates = ConcurrentHashMap<String, List<CarCandidate>>()
+
+    /** Last resolved queue item per external id, for add-to-queue requests. */
+    private val externalQueueItems = ConcurrentHashMap<String, MediaItem>()
+
+    fun root(): MediaItem = folder(ROOT, "Nuvio Jarvis", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_GRID_ITEM)
 
     /** Extras for the root: search is supported, folders show as a grid and songs as a list. */
     fun rootExtras(): Bundle = Bundle().apply {
@@ -64,11 +77,18 @@ class CarLibrary(private val context: Context) {
 
     suspend fun children(parentId: String, browser: MediaSession.ControllerInfo?): List<MediaItem> {
         val items = when {
-            parentId == ROOT -> listOf(
-                folder(HOME, "Home", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_GRID_ITEM),
-                folder(RECENT, "Recent"),
-                folder(LIBRARY, "Library", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_LIST_ITEM),
-            )
+            parentId == ROOT -> buildList {
+                add(folder(HOME, "Hudba – Domov", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_GRID_ITEM))
+                add(folder(RECENT, "Hudba – Nedávne"))
+                add(folder(LIBRARY, "Hudba – Knižnica", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_LIST_ITEM))
+                // YouTube/films only when the app registered its provider;
+                // audio-only while driving, which the folder name says.
+                if (CarExternalProviders.provider != null) {
+                    add(folder(YOUTUBE, "YouTube (len zvuk)", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_LIST_ITEM))
+                    add(folder(FILMS, "Filmy a seriály (len zvuk)", browsableStyle = MediaConstants.EXTRAS_VALUE_CONTENT_STYLE_LIST_ITEM))
+                }
+            }
+            CarExternalProviders.isExternalId(parentId) -> externalChildren(parentId)
             parentId == HOME -> homeItems()
             parentId == RECENT -> songs(RECENT, History.recents(History.records.value, MAX_SONGS))
             parentId == LIBRARY -> libraryItems()
@@ -93,18 +113,143 @@ class CarLibrary(private val context: Context) {
     }
 
     suspend fun search(query: String, browser: MediaSession.ControllerInfo): List<MediaItem> {
-        val results = MusicRepository.search(query, SearchFilter.ALL)
-        val tracks = results.mapNotNull(::songOf)
-        listed[SEARCH] = tracks
-        val items = results.mapNotNull { result ->
-            when (result) {
-                is SearchResult.TopTrack -> song(SEARCH, result.song)
-                is SearchResult.Track -> song(SEARCH, result.song)
-                is SearchResult.Browse -> browseFolder(result.item.browseId, result.item.title, result.item.subtitle, result.item.thumbnailUrl, null)
+        val provider = CarExternalProviders.provider
+        val parsed = CarVoiceQuery.parse(query)
+        // An explicit keyword ("film …", "… na YouTube") searches only there.
+        if (provider != null && parsed.kind != CarVoiceKind.MUSIC) {
+            val items = runCatching { provider.search(parsed.query, parsed.kind) }
+                .getOrDefault(emptyList())
+                .map { externalItem(it, group = if (parsed.kind == CarVoiceKind.YOUTUBE) "YouTube" else "Filmy a seriály") }
+            grantArtwork(items, browser)
+            return items
+        }
+        // Plain search: Music first (as before), then YouTube and films, so
+        // one typed/spoken query finds all three. External failures never
+        // take the Music results down with them.
+        return coroutineScope {
+            val music = async {
+                val results = MusicRepository.search(query, SearchFilter.ALL)
+                listed[SEARCH] = results.mapNotNull(::songOf)
+                results.mapNotNull { result ->
+                    when (result) {
+                        is SearchResult.TopTrack -> song(SEARCH, result.song)
+                        is SearchResult.Track -> song(SEARCH, result.song)
+                        is SearchResult.Browse -> browseFolder(result.item.browseId, result.item.title, result.item.subtitle, result.item.thumbnailUrl, null)
+                    }
+                }
             }
-        }.take(MAX_SONGS)
-        grantArtwork(items, browser)
-        return items
+            val youtube = async {
+                provider?.let { runCatching { it.search(query, CarVoiceKind.YOUTUBE) }.getOrDefault(emptyList()) }
+                    .orEmpty().take(MAX_EXTERNAL_SEARCH).map { externalItem(it, group = "YouTube (len zvuk)") }
+            }
+            val films = async {
+                provider?.let { runCatching { it.search(query, CarVoiceKind.FILM) }.getOrDefault(emptyList()) }
+                    .orEmpty().take(MAX_EXTERNAL_SEARCH).map { externalItem(it, group = "Filmy a seriály (len zvuk)") }
+            }
+            val items = (music.await() + youtube.await() + films.await()).take(MAX_SONGS)
+            grantArtwork(items, browser)
+            items
+        }
+    }
+
+    private suspend fun externalChildren(parentId: String): List<MediaItem> {
+        val provider = CarExternalProviders.provider ?: return emptyList()
+        val entries = runCatching { provider.children(parentId) }.getOrNull().orEmpty()
+        return entries.take(MAX_SONGS).map { externalItem(it) }
+    }
+
+    /** A provider entry as a car item; playable ones resolve on tap. */
+    internal fun externalItem(entry: CarEntry, group: String? = entry.group): MediaItem {
+        externalEntries[entry.id] = entry
+        val item = MediaItem.Builder()
+            .setMediaId(entry.id)
+            .setMediaMetadata(
+                MediaMetadata.Builder()
+                    .setTitle(entry.title)
+                    .setArtist(entry.subtitle)
+                    .setSubtitle(entry.subtitle)
+                    .setArtworkUri(CarArtwork.uriFor(context, null, entry.artworkUrl))
+                    .setIsPlayable(!entry.browsable)
+                    .setIsBrowsable(entry.browsable)
+                    .setMediaType(
+                        when {
+                            entry.browsable -> MediaMetadata.MEDIA_TYPE_FOLDER_MIXED
+                            entry.id.startsWith("car:film:") -> MediaMetadata.MEDIA_TYPE_MOVIE
+                            else -> MediaMetadata.MEDIA_TYPE_VIDEO
+                        },
+                    )
+                    .setExtras(groupExtras(group).apply {
+                        putBoolean(CarItemExtras.EXTERNAL, true)
+                    })
+                    .build(),
+            )
+            .build()
+        known[entry.id] = item
+        return item
+    }
+
+    /**
+     * Resolve an external entry to a queue item on its first candidate.
+     * Later candidates stay here for [failoverItem] when playback errors.
+     */
+    internal suspend fun resolveExternal(entryId: String): MediaSession.MediaItemsWithStartPosition? {
+        val provider = CarExternalProviders.provider ?: return null
+        val resolved = runCatching { provider.resolve(entryId) }.getOrNull() ?: return null
+        val first = resolved.candidates.firstOrNull() ?: return null
+        externalCandidates[entryId] = resolved.candidates
+        CarStreamHeaders.register(resolved.candidates)
+        val entry = externalEntries[entryId]
+        val item = externalQueueItem(entryId, entry, first, candidateIndex = 0)
+        externalQueueItems[entryId] = item
+        return MediaSession.MediaItemsWithStartPosition(
+            listOf(item), 0, resolved.startPositionMs.coerceAtLeast(0L),
+        )
+    }
+
+    private fun externalQueueItem(
+        entryId: String,
+        entry: CarEntry?,
+        candidate: CarCandidate,
+        candidateIndex: Int,
+    ): MediaItem = MediaItem.Builder()
+        .setMediaId(entryId)
+        .setUri(candidate.url)
+        .apply { candidate.mimeType?.let { setMimeType(it) } }
+        .setMediaMetadata(
+            MediaMetadata.Builder()
+                .setTitle(entry?.title ?: entryId)
+                .setArtist(entry?.subtitle)
+                .setSubtitle(entry?.subtitle)
+                .setArtworkUri(CarArtwork.uriFor(context, null, entry?.artworkUrl))
+                .setIsPlayable(true)
+                .setIsBrowsable(false)
+                .setMediaType(
+                    if (entryId.startsWith("car:film:")) MediaMetadata.MEDIA_TYPE_MOVIE
+                    else MediaMetadata.MEDIA_TYPE_VIDEO,
+                )
+                .setExtras(Bundle().apply {
+                    putBoolean(CarItemExtras.EXTERNAL, true)
+                    putInt(CarItemExtras.CANDIDATE_INDEX, candidateIndex)
+                })
+                .build(),
+        )
+        .build()
+
+    /**
+     * The same external item on its next failover candidate, or null when
+     * the candidates are exhausted. Called by the service on playback error.
+     */
+    fun failoverItem(current: MediaItem): MediaItem? {
+        if (!CarExternalProviders.isExternalId(current.mediaId)) return null
+        val candidates = externalCandidates[current.mediaId] ?: return null
+        val index = current.mediaMetadata.extras
+            ?.takeIf { it.containsKey(CarItemExtras.CANDIDATE_INDEX) }
+            ?.getInt(CarItemExtras.CANDIDATE_INDEX)
+            ?: candidates.indexOfFirst { it.url == current.localConfiguration?.uri?.toString() }
+        val next = candidates.getOrNull(index + 1) ?: return null
+        CarStreamHeaders.register(listOf(next))
+        return externalQueueItem(current.mediaId, externalEntries[current.mediaId], next, index + 1)
+            .also { externalQueueItems[current.mediaId] = it }
     }
 
     /**
@@ -117,6 +262,16 @@ class CarLibrary(private val context: Context) {
         if (single != null) {
             val query = single.requestMetadata.searchQuery
             if (single.mediaId.isEmpty() && query != null) return voice(query)
+            if (CarExternalProviders.isExternalId(single.mediaId)) {
+                resolveExternal(single.mediaId)?.let { resolved ->
+                    // Keep a caller-supplied start position (resume) over the
+                    // provider's own when the browser asked for one.
+                    return if (startPositionMs > 0) {
+                        MediaSession.MediaItemsWithStartPosition(resolved.mediaItems, 0, startPositionMs)
+                    } else resolved
+                }
+                return MediaSession.MediaItemsWithStartPosition(emptyList(), 0, 0L)
+            }
             val (parent, videoId) = split(single.mediaId) ?: (null to single.mediaId)
             if (parent != null) {
                 val songs = listed[parent] ?: run {
@@ -147,6 +302,12 @@ class CarLibrary(private val context: Context) {
 
     /** A queue item for anything a controller sends: the app's own, or a browsed song. */
     fun toQueueItem(item: MediaItem): MediaItem {
+        if (CarExternalProviders.isExternalId(item.mediaId)) {
+            // Add-to-queue cannot resolve (not suspend): reuse the last
+            // resolved item for this id, else hand the item back unchanged
+            // and let onSetMediaItems resolve it when it is played.
+            return externalQueueItems[item.mediaId] ?: item
+        }
         val videoId = split(item.mediaId)?.second ?: item.mediaId
         if (videoId == item.mediaId) return item.buildUpon().setUri(trackUri(videoId)).build()
         val known = listed.values.firstNotNullOfOrNull { list -> list.firstOrNull { it.videoId == videoId } }
@@ -160,6 +321,17 @@ class CarLibrary(private val context: Context) {
     }
 
     private suspend fun voice(query: String): MediaSession.MediaItemsWithStartPosition {
+        val parsed = CarVoiceQuery.parse(query)
+        val provider = CarExternalProviders.provider
+        if (provider != null && parsed.kind != CarVoiceKind.MUSIC) {
+            val entry = runCatching { provider.voice(parsed.query, parsed.kind) }.getOrNull()
+            if (entry != null) {
+                externalItem(entry)
+                resolveExternal(entry.id)?.let { return it }
+            }
+            Log.d(TAG, "voice request \"$query\" (${parsed.kind}): no external match")
+            return MediaSession.MediaItemsWithStartPosition(emptyList(), 0, 0L)
+        }
         val songs = if (query.isBlank()) {
             // "Play music": what was played lately, or the liked songs.
             History.recents(History.records.value, MAX_SONGS).ifEmpty { LibraryStore.liked.value.map { it.toSong() } }.shuffled()
@@ -342,12 +514,15 @@ class CarLibrary(private val context: Context) {
         private const val PLAYLIST = "playlist:"
         private const val COLLECTION = "collection:"
         private const val ARTIST = "artist:"
+        const val YOUTUBE = "car:yt:root"
+        const val FILMS = "car:film:root"
         const val SERVER = "server"
         const val RADIO = "radio"
         private const val SERVER_ALBUM = "server-album:"
         private const val SERVER_PLAYLIST = "server-playlist:"
         private const val SEP = '|'
         private const val MAX_SONGS = 100
+        private const val MAX_EXTERNAL_SEARCH = 10
         private const val MAX_SHELVES = 12
         private const val PER_SHELF = 8
         private const val HOME_FRESH_MS = 10 * 60 * 1000L

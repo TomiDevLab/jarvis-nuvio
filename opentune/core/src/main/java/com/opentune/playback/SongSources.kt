@@ -63,13 +63,21 @@ internal class SongSources(context: Context) {
     // refuse OkHttp's own "okhttp/…" agent, so their episodes wouldn't play. A request that
     // brings its own User-Agent keeps it.
     // Songs from Telegram stream through TDLib (see TelegramDataSource), in front of the rest.
-    val direct: DataSource.Factory = TelegramRoutingDataSource.Factory(
+    private val directPlain: DataSource.Factory = TelegramRoutingDataSource.Factory(
         TelegramDataSource.Factory(),
         DefaultDataSource.Factory(
             context,
             OkHttpDataSource.Factory(Http.client).setDefaultRequestProperties(mapOf("User-Agent" to DIRECT_AGENT)),
         ),
     )
+
+    // External car streams (YouTube/film audio from addons) may need the
+    // addon's proxy headers; they are registered per exact URL at resolve
+    // time (see CarStreamHeaders) and added here, only for those URLs.
+    val direct: DataSource.Factory = ResolvingDataSource.Factory(directPlain) { spec ->
+        val headers = CarStreamHeaders.headersFor(spec.uri.toString())
+        if (headers.isEmpty()) spec else spec.withAdditionalHeaders(headers)
+    }
 
     val routing: DataSource.Factory = SchemeRoutingDataSource.Factory(streams = cached, local = direct)
 }

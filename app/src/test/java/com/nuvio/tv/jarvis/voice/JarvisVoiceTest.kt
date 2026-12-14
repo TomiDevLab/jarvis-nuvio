@@ -60,6 +60,30 @@ class JarvisVoiceTest {
     }
 
     @Test
+    fun googleEngineNeverSelected() {
+        assertEquals(
+            listOf("com.github.olga_yakovleva.rhvoice.android", "com.reecedunn.espeak"),
+            JarvisVoice.orderEngines(
+                listOf(
+                    "com.google.android.tts",
+                    "com.github.olga_yakovleva.rhvoice.android",
+                    "com.reecedunn.espeak",
+                    "com.google.android.tts"
+                )
+            )
+        )
+        assertEquals(emptyList<String>(), JarvisVoice.orderEngines(listOf("com.google.android.tts")))
+    }
+
+    @Test
+    fun jarvisPronouncedDzervisInSpeechOnly() {
+        assertEquals(
+            "Dobrý deň, som Džervis. DŽERVIS, džervisovi to povedz.",
+            JarvisVoice.speechText("Dobrý deň, som Jarvis. JARVIS, jarvisovi to povedz.")
+        )
+    }
+
+    @Test
     fun genderNameHeuristics() {
         assertTrue(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#male_1-local"))
         assertFalse(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#female_1-local"))

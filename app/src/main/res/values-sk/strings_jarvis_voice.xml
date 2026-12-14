@@ -46,7 +46,7 @@
     <string name="jarvis_voice_rate">Rýchlosť</string>
     <string name="jarvis_voice_test">Vyskúšať hlas</string>
     <string name="jarvis_voice_sample">Dobrý deň, som Jarvis. Ako vám môžem pomôcť?</string>
-    <string name="jarvis_voice_fallback_note">Mužský hlas berie aplikácia z hlasového motora zariadenia. Ak v ňom pre slovenčinu mužský hlas nie je, použije sa predvolený hlas s hlbším Jarvis ladením. Ďalšie hlasy sa dajú doinštalovať v nastaveniach Androidu, Previesť text na reč.</string>
+    <string name="jarvis_voice_fallback_note">Mužský slovenský hlas berie aplikácia z hlasového motora v zariadení, nikdy nie z Google. Ak iný motor so slovenčinou chýba, asistent odpovedá textom; nainštaluj RHVoice alebo eSpeak NG so slovenským mužským hlasom. Písané Jarvis sa vyslovuje Džervis.</string>
     <string name="jarvis_assistant_reply_play_query">Púšťam: %1$s.</string>
     <string name="jarvis_assistant_reply_recommend_music">Tu máš hudobné odporúčania.</string>
     <string name="jarvis_assistant_reply_recommend_youtube">Tu máš odporúčané videá.</string>
@@ -63,4 +63,5 @@
     <string name="jarvis_voice_test_failed">Hlas sa nepodarilo prehrať. Skontroluj nastavenia Previesť text na reč nižšie.</string>
     <string name="jarvis_voice_open_tts_settings">Stiahnuť mužský slovenský hlas</string>
     <string name="jarvis_voice_open_tts_settings_sub">Otvorí nastavenia Androidu: Previesť text na reč → hlasový motor → Slovenčina → stiahnuť mužský hlas</string>
+    <string name="jarvis_voice_google_only">Google hlas sa nepoužíva. V zariadení nie je iný hlasový motor so slovenčinou, preto asistent zatiaľ odpovedá len textom. Nainštaluj napríklad RHVoice alebo eSpeak NG a v ňom slovenský mužský hlas, potom ho vyber v nastaveniach Previesť text na reč.</string>
 </resources>

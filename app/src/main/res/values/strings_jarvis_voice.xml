@@ -63,4 +63,5 @@
     <string name="jarvis_voice_test_failed">The voice could not play. Check the Text-to-speech settings below.</string>
     <string name="jarvis_voice_open_tts_settings">Download a male Slovak voice</string>
     <string name="jarvis_voice_open_tts_settings_sub">Opens Android Settings: Text-to-speech, speech engine, Slovak, download a male voice</string>
+    <string name="jarvis_voice_google_only">The Google voice is not used. This device has no other speech engine with Slovak, so the assistant replies in text for now. Install e.g. RHVoice or eSpeak NG with a Slovak male voice, then select it in Text-to-speech settings.</string>
 </resources>

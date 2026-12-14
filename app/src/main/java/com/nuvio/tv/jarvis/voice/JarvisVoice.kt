@@ -1,6 +1,7 @@
 package com.nuvio.tv.jarvis.voice
 
 import android.content.Context
+import android.content.Intent
 import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
 import com.nuvio.tv.jarvis.extras.ExtrasPrefs
@@ -96,7 +97,92 @@ object JarvisVoice {
             .firstOrNull()?.first
     }
 
-    data class Applied(val voiceName: String?, val maleFound: Boolean)
+    data class Applied(
+        val voiceName: String?,
+        val maleFound: Boolean,
+        val enginePackage: String? = null
+    )
+
+    /** Google TTS is never used for the assistant voice. */
+    const val GOOGLE_TTS_PACKAGE = "com.google.android.tts"
+
+    /**
+     * Engine candidates in try-order: every installed non-Google TTS engine.
+     * Google is excluded outright, never a silent fallback. Pure/testable.
+     */
+    fun orderEngines(packages: List<String>): List<String> =
+        packages.filter { it.isNotBlank() && it != GOOGLE_TTS_PACKAGE }.distinct()
+
+    fun installedEnginePackages(context: Context): List<String> =
+        runCatching {
+            context.packageManager.queryIntentServices(
+                Intent(TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE), 0
+            ).mapNotNull { it.serviceInfo?.packageName }
+        }.getOrDefault(emptyList())
+
+    /**
+     * Speech-only phonetic form: written "Jarvis" is pronounced Slovak
+     * "Džervis". UI text always stays "Jarvis"; only TTS input changes.
+     */
+    fun speechText(text: String): String =
+        Regex("(?i)jarvis").replace(text) { match ->
+            when {
+                match.value.all { it.isUpperCase() } -> "DŽERVIS"
+                match.value.first().isUpperCase() -> "Džervis"
+                else -> "džervis"
+            }
+        }
+
+    /**
+     * Create a TTS engine from a non-Google engine that can actually speak
+     * the assistant language (male voice preferred in Jarvis mode).
+     * [onUnavailable] reason: "google_only" when the only engine is Google,
+     * "no_slovak_voice" when non-Google engines lack the language,
+     * "no_engine" otherwise. Honest limit: no bundled Slovak male TTS model
+     * exists in the app (Sherpa here is speech recognition; Piper's Slovak
+     * voice is female), so an on-device engine such as RHVoice or eSpeak NG
+     * with Slovak data is needed instead of Google.
+     */
+    fun create(
+        context: Context,
+        languageTag: String?,
+        onReady: (TextToSpeech, Applied) -> Unit,
+        onUnavailable: (String) -> Unit
+    ) {
+        val installed = installedEnginePackages(context)
+        val candidates = orderEngines(installed)
+        if (candidates.isEmpty()) {
+            onUnavailable(if (GOOGLE_TTS_PACKAGE in installed) "google_only" else "no_engine")
+            return
+        }
+        fun tryNext(index: Int) {
+            if (index >= candidates.size) {
+                onUnavailable("no_slovak_voice")
+                return
+            }
+            val pkg = candidates[index]
+            var engine: TextToSpeech? = null
+            engine = TextToSpeech(context.applicationContext, { status ->
+                val e = engine
+                if (status != TextToSpeech.SUCCESS || e == null) {
+                    runCatching { e?.shutdown() }
+                    tryNext(index + 1)
+                    return@TextToSpeech
+                }
+                val applied = apply(context, e, languageTag)
+                val lang = effectiveLanguageTag(languageTag, mode(context))?.take(2)
+                val hasLanguageVoice = runCatching { e.voices }.getOrNull().orEmpty()
+                    .any { lang == null || it.locale?.language == lang }
+                if (hasLanguageVoice) {
+                    onReady(e, applied.copy(enginePackage = pkg))
+                } else {
+                    runCatching { e.shutdown() }
+                    tryNext(index + 1)
+                }
+            }, pkg)
+        }
+        tryNext(0)
+    }
 
     /**
      * Apply language, voice choice and pitch/rate to [engine].
@@ -134,47 +220,42 @@ object JarvisVoice {
 
     /**
      * Speak a short sample with the current settings (Settings test row).
-     * [onResult] reports (spoken, applied) so Settings can show whether a
-     * real male Slovak voice was found or the tuned fallback is in use.
+     * [onResult] reports (spoken, applied, unavailableReason) so Settings
+     * can show the real voice or the honest Google-only/no-Slovak limit.
      */
     fun speakSample(
         context: Context,
         text: String,
         languageTag: String?,
-        onResult: (Boolean, Applied?) -> Unit = { _, _ -> }
+        onResult: (Boolean, Applied?, String?) -> Unit = { _, _, _ -> }
     ) {
-        var engine: TextToSpeech? = null
-        engine = TextToSpeech(context.applicationContext) { status ->
-            val e = engine ?: return@TextToSpeech
-            if (status == TextToSpeech.SUCCESS) {
-                val applied = apply(context, e, languageTag)
-                val result = e.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-voice-sample")
-                onResult(result != TextToSpeech.ERROR, applied)
-                // Shut down after the sample had time to play.
+        create(
+            context, languageTag,
+            onReady = { engine, applied ->
+                val result = engine.speak(
+                    speechText(text), TextToSpeech.QUEUE_FLUSH, null, "jarvis-voice-sample"
+                )
+                onResult(result != TextToSpeech.ERROR, applied, null)
                 android.os.Handler(android.os.Looper.getMainLooper())
-                    .postDelayed({ runCatching { e.shutdown() } }, 15_000)
-            } else {
-                onResult(false, null)
-                runCatching { e.shutdown() }
-            }
-        }
+                    .postDelayed({ runCatching { engine.shutdown() } }, 15_000)
+            },
+            onUnavailable = { reason -> onResult(false, null, reason) }
+        )
     }
 
-    /** Probe the device engine without speaking (Settings status line). */
+    /** Probe available non-Google engines without speaking (Settings status). */
     fun probe(
         context: Context,
         languageTag: String?,
-        onResult: (Applied?) -> Unit
+        onResult: (Applied?, String?) -> Unit
     ) {
-        var engine: TextToSpeech? = null
-        engine = TextToSpeech(context.applicationContext) { status ->
-            val e = engine ?: return@TextToSpeech
-            if (status == TextToSpeech.SUCCESS) {
-                onResult(runCatching { apply(context, e, languageTag) }.getOrNull())
-            } else {
-                onResult(null)
-            }
-            runCatching { e.shutdown() }
-        }
+        create(
+            context, languageTag,
+            onReady = { engine, applied ->
+                onResult(applied, null)
+                runCatching { engine.shutdown() }
+            },
+            onUnavailable = { reason -> onResult(null, reason) }
+        )
     }
 }

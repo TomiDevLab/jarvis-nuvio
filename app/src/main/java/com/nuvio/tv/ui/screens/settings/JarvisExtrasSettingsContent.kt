@@ -449,11 +449,13 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
             val voiceFoundText = stringResource(R.string.jarvis_voice_found)
             val voiceFallbackText = stringResource(R.string.jarvis_voice_fallback_active)
             val voiceTestFailedText = stringResource(R.string.jarvis_voice_test_failed)
+            val voiceGoogleOnlyText = stringResource(R.string.jarvis_voice_google_only)
             LaunchedEffect(voiceMode) {
                 com.nuvio.tv.jarvis.voice.JarvisVoice.probe(
                     context, com.nuvio.tv.jarvis.voice.voiceLanguageTag()
-                ) { applied ->
+                ) { applied, unavailable ->
                     voiceStatus = when {
+                        unavailable != null -> voiceGoogleOnlyText
                         applied?.voiceName != null -> "$voiceFoundText ${applied.voiceName}"
                         applied != null && !applied.maleFound -> voiceFallbackText
                         else -> null
@@ -521,8 +523,9 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
                         com.nuvio.tv.jarvis.voice.JarvisVoice.speakSample(
                             context, sampleText,
                             com.nuvio.tv.jarvis.voice.voiceLanguageTag()
-                        ) { spoken, applied ->
+                        ) { spoken, applied, unavailable ->
                             voiceStatus = when {
+                                unavailable != null -> voiceGoogleOnlyText
                                 !spoken -> voiceTestFailedText
                                 applied?.voiceName != null ->
                                     "$voiceFoundText ${applied.voiceName}"

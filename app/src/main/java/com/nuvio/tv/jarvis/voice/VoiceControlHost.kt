@@ -221,7 +221,10 @@ fun JarvisVoiceHost(
     fun speakNow(engine: TextToSpeech, text: String) {
         applyVoice(engine)
         phase = AssistantPhase.SPEAKING
-        val result = engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-assistant")
+        // Written Jarvis, pronounced Slovak Džervis (speech only).
+        val result = engine.speak(
+            JarvisVoice.speechText(text), TextToSpeech.QUEUE_FLUSH, null, "jarvis-assistant"
+        )
         if (result == TextToSpeech.ERROR) {
             phase = AssistantPhase.IDLE
             reply = "$text\n$ttsUnavailableText"
@@ -238,18 +241,13 @@ fun JarvisVoiceHost(
         }
         pendingSpeech = clean
         if (engine == null) {
-            var created: TextToSpeech? = null
-            created = TextToSpeech(context.applicationContext) { status ->
-                mainHandler.post {
-                    val engineNow = created
-                    if (status == TextToSpeech.SUCCESS && engineNow != null) {
-                        val tag = voiceLanguageTag()
-                        val langResult = if (tag != null) {
-                            engineNow.language = Locale.forLanguageTag(tag)
-                        } else {
-                            TextToSpeech.LANG_AVAILABLE
-                        }
-                        // Male Jarvis voice + pitch/rate tuning (Settings).
+            // Non-Google engine only; Google TTS is never selected silently.
+            // Without a suitable engine the reply stays visible as text.
+            JarvisVoice.create(
+                context, voiceLanguageTag(),
+                onReady = { engineNow, _ ->
+                    mainHandler.post {
+                        tts = engineNow
                         appliedVoiceVersion = -1
                         applyVoice(engineNow)
                         engineNow.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
@@ -276,24 +274,18 @@ fun JarvisVoiceHost(
                         ttsReady = true
                         val pending = pendingSpeech
                         pendingSpeech = null
-                        if (pending != null) {
-                            if (langResult == TextToSpeech.LANG_MISSING_DATA ||
-                                langResult == TextToSpeech.LANG_NOT_SUPPORTED
-                            ) {
-                                // Still try the default voice; keep the text reply visible.
-                                reply = "$pending\n$ttsUnavailableText"
-                            }
-                            speakNow(engineNow, pending)
-                        }
-                    } else {
+                        if (pending != null) speakNow(engineNow, pending)
+                    }
+                },
+                onUnavailable = {
+                    mainHandler.post {
                         ttsReady = false
                         pendingSpeech?.let { reply = "$it\n$ttsUnavailableText" }
                         pendingSpeech = null
                         if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
                     }
                 }
-            }
-            tts = created
+            )
         }
     }
 

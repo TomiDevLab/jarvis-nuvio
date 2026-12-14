@@ -199,7 +199,7 @@ class JarvisHomeRowsTest {
         val result = build(
             listOf(
                 catalog("Popular", movies + series),
-                catalog("Trending", listOf(movies.last(), series.last())),
+                catalog("Trending", listOf(movies[11], series.last())), // m12, not noposter
             ),
             country = "CH",
         )

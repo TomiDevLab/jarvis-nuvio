@@ -270,3 +270,28 @@ fun UpdateUnknownSourcesDialog(
         }
     }
 }
+
+/** One-time explanation when a pre-rename copy of the app is still installed beside this one. */
+@Composable
+fun UpdateMigrationDialog(
+    legacyPackage: String,
+    onDismiss: () -> Unit
+) {
+    NuvioDialog(
+        onDismiss = onDismiss,
+        title = "Stará kópia aplikácie",
+        subtitle = "Na zariadení je aj stará kópia ($legacyPackage). Táto verzia sa nainštalovala vedľa nej, " +
+            "preto aktualizácie starej kópie hlásia, že patria inej aplikácii.\n\n" +
+            "1. Prihlás sa tu cez Nuvio – synchronizácia obnoví knižnicu a nastavenia.\n" +
+            "2. Skontroluj, že tu všetko funguje.\n" +
+            "3. Starú kópiu potom odinštaluj. Ďalšie aktualizácie už pôjdu normálne sem.",
+        width = 560.dp,
+        suppressFirstKeyUp = false
+    ) {
+        SettingsDialogActionButton(
+            text = stringResource(R.string.update_close),
+            onClick = onDismiss,
+            primary = true
+        )
+    }
+}

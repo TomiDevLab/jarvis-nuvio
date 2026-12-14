@@ -43,12 +43,32 @@ data class YtVideo(
         get() = thumbnail.ifBlank { "https://i.ytimg.com/vi/$id/hqdefault.jpg" }
 }
 
+data class YtChapter(val title: String, val startSec: Long)
+
+/** One comment (or reply) as the account-free InnerTube next endpoint serves it. */
+data class YtComment(
+    val id: String,
+    val author: String = "",
+    val authorAvatar: String = "",
+    val text: String = "",
+    val likesText: String = "",
+    val publishedText: String = "",
+    val replyCount: Int = 0,
+    /** Continuation token that loads this comment's replies; blank = none known. */
+    val repliesToken: String = ""
+)
+
 data class YtDetail(
     val category: String = "",
     val description: String = "",
     val viewsText: String = "",
     val channelId: String = "",
     val channelName: String = "",
+    val channelAvatar: String = "",
+    val subscriberText: String = "",
+    val chapters: List<YtChapter> = emptyList(),
+    /** Continuation token for the comments section; blank when YouTube sends none. */
+    val commentsToken: String = "",
     val related: List<YtVideo> = emptyList()
 )
 
@@ -172,6 +192,24 @@ class YouTubeApi(
         }.getOrNull()
     }
 
+    /**
+     * Comments for a video, via the continuation token the watch-next
+     * response carries. Account-free: reading works logged out, but posting,
+     * liking or replying on YouTube itself needs a Google account, which
+     * this module deliberately does not use — likes here are local only.
+     */
+    suspend fun comments(continuationToken: String): List<YtComment> {
+        if (continuationToken.isBlank()) return emptyList()
+        val body = JsonObject().apply {
+            add("context", context())
+            addProperty("continuation", continuationToken)
+        }
+        return parseComments(innertube("next", body))
+    }
+
+    /** Replies under one comment, same continuation mechanism as [comments]. */
+    suspend fun commentReplies(repliesToken: String): List<YtComment> = comments(repliesToken)
+
     private fun context(): JsonObject = JsonObject().apply {
         add("client", JsonObject().apply {
             addProperty("clientName", "WEB")
@@ -235,6 +273,10 @@ class YouTubeApi(
             var channelId = ""
             var channelName = ""
             var category = ""
+            var channelAvatar = ""
+            var subscriberText = ""
+            var commentsToken = ""
+            val chapters = mutableListOf<YtChapter>()
             fun walk(node: JsonElement) {
                 if (node.isJsonArray) {
                     node.asJsonArray.forEach(::walk)
@@ -251,6 +293,10 @@ class YouTubeApi(
                         ?.getAsJsonObject("videoOwnerRenderer")?.get("title")
                     channelName = textOf(ownerTitle)
                     channelId = browseIdOf(ownerTitle)
+                    val owner = secondary.getAsJsonObject("owner")
+                        ?.getAsJsonObject("videoOwnerRenderer")
+                    subscriberText = textOf(owner?.get("subscriberCountText"))
+                    channelAvatar = bestThumbnail(owner?.getAsJsonObject("thumbnail"))
                     description = textOf(secondary.get("description"))
                         .ifBlank {
                             textOf(
@@ -273,6 +319,27 @@ class YouTubeApi(
                     }
                     if (text.isNotBlank()) category = text.trim()
                 }
+                // Chapters from the engagement panel when present.
+                obj.getAsJsonObject("chapterRenderer")?.let { chapter ->
+                    val startMs = chapter.get("timeRangeStartMillis")
+                        ?.takeIf { it.isJsonPrimitive }?.asLong ?: -1L
+                    val title = textOf(chapter.get("title"))
+                    if (startMs >= 0 && title.isNotBlank()) {
+                        chapters += YtChapter(title, startMs / 1000)
+                    }
+                }
+                // The comments section is a continuation: an item section
+                // targeted at comments holding a continuation item.
+                obj.getAsJsonObject("itemSectionRenderer")?.let { section ->
+                    val target = section.get("targetId")
+                        ?.takeIf { it.isJsonPrimitive }?.asString.orEmpty()
+                    if (target.contains("comment", ignoreCase = true)) {
+                        val token = continuationTokenIn(section)
+                        if (token.isNotBlank() && commentsToken.isBlank()) {
+                            commentsToken = token
+                        }
+                    }
+                }
                 obj.entrySet().forEach { walk(it.value) }
             }
             walk(root)
@@ -282,7 +349,134 @@ class YouTubeApi(
                 viewsText = views,
                 channelId = channelId,
                 channelName = channelName,
+                channelAvatar = channelAvatar,
+                subscriberText = subscriberText,
+                // Panel chapters first; description timestamps are the
+                // fallback creators also use on youtube.com.
+                chapters = chapters.distinctBy { it.startSec }.sortedBy { it.startSec }
+                    .ifEmpty { parseDescriptionChapters(description) },
+                commentsToken = commentsToken,
                 related = parseVideos(root).filter { it.id != videoId }
+            )
+        }
+
+        /** First continuation token anywhere under [node] (comments/replies). */
+        fun continuationTokenIn(node: JsonElement): String {
+            if (node.isJsonArray) {
+                for (child in node.asJsonArray) {
+                    val token = continuationTokenIn(child)
+                    if (token.isNotBlank()) return token
+                }
+                return ""
+            }
+            if (!node.isJsonObject) return ""
+            val obj = node.asJsonObject
+            obj.getAsJsonObject("continuationCommand")?.get("token")
+                ?.takeIf { it.isJsonPrimitive }?.asString
+                ?.takeIf { it.isNotBlank() }?.let { return it }
+            for ((_, value) in obj.entrySet()) {
+                val token = continuationTokenIn(value)
+                if (token.isNotBlank()) return token
+            }
+            return ""
+        }
+
+        /** "0:00 Intro" style chapter lines from a description. */
+        fun parseDescriptionChapters(description: String): List<YtChapter> {
+            val pattern = Regex("""(?m)^\s*(?:[-–•]\s*)?(\d{1,2}(?::\d{2}){1,2})\s+[-–:]?\s*(\S.*)$""")
+            val found = pattern.findAll(description).mapNotNull { match ->
+                val parts = match.groupValues[1].split(":").mapNotNull { it.toLongOrNull() }
+                if (parts.size !in 2..3) return@mapNotNull null
+                val sec = parts.fold(0L) { acc, part -> acc * 60 + part }
+                val title = match.groupValues[2].trim()
+                if (title.isBlank()) null else YtChapter(title, sec)
+            }.toList()
+            // One timestamp is just a mention, not a chapter list.
+            return if (found.size >= 2) found.distinctBy { it.startSec }.sortedBy { it.startSec }
+            else emptyList()
+        }
+
+        /**
+         * Comments/replies from a next-continuation response. Handles both
+         * the older commentRenderer and the newer commentViewModel shapes;
+         * anything unrecognised is skipped rather than crashing the detail.
+         */
+        fun parseComments(root: JsonElement): List<YtComment> {
+            val out = LinkedHashMap<String, YtComment>()
+            fun add(comment: YtComment?) {
+                if (comment != null && comment.id.isNotBlank() && comment.id !in out) {
+                    out[comment.id] = comment
+                }
+            }
+            fun walk(node: JsonElement) {
+                if (node.isJsonArray) {
+                    node.asJsonArray.forEach(::walk)
+                    return
+                }
+                if (!node.isJsonObject) return
+                val obj = node.asJsonObject
+                obj.getAsJsonObject("commentThreadRenderer")?.let { thread ->
+                    val renderer = thread.getAsJsonObject("comment")
+                        ?.getAsJsonObject("commentRenderer")
+                    val replies = thread.getAsJsonObject("replies")
+                        ?.getAsJsonObject("commentRepliesRenderer")
+                    val replyCount = textOf(replies?.get("viewReplies"))
+                        .filter { it.isDigit() }.toIntOrNull() ?: 0
+                    add(
+                        renderer?.let {
+                            parseCommentRenderer(
+                                it,
+                                replyCount = replyCount,
+                                repliesToken = replies?.let(::continuationTokenIn).orEmpty()
+                            )
+                        }
+                    )
+                }
+                obj.getAsJsonObject("commentRenderer")?.let { add(parseCommentRenderer(it)) }
+                obj.getAsJsonObject("commentViewModel")?.let { add(parseCommentViewModel(it)) }
+                obj.entrySet().forEach { walk(it.value) }
+            }
+            walk(root)
+            return out.values.toList()
+        }
+
+        private fun parseCommentRenderer(
+            r: JsonObject,
+            replyCount: Int = 0,
+            repliesToken: String = ""
+        ): YtComment? {
+            val id = r.get("commentId")?.takeIf { it.isJsonPrimitive }?.asString ?: return null
+            val text = textOf(r.get("contentText"))
+            if (text.isBlank()) return null
+            return YtComment(
+                id = id,
+                author = textOf(r.get("authorText")),
+                authorAvatar = bestThumbnail(r.getAsJsonObject("authorThumbnail")),
+                text = text,
+                likesText = textOf(r.get("voteCount")),
+                publishedText = textOf(r.get("publishedTimeText")),
+                replyCount = replyCount,
+                repliesToken = repliesToken
+            )
+        }
+
+        private fun parseCommentViewModel(vm: JsonObject): YtComment? {
+            val id = vm.get("commentId")?.takeIf { it.isJsonPrimitive }?.asString ?: return null
+            fun content(key: String): String =
+                vm.getAsJsonObject(key)?.get("content")
+                    ?.takeIf { it.isJsonPrimitive }?.asString.orEmpty()
+            val text = content("content").ifBlank { textOf(vm.get("content")) }
+            if (text.isBlank()) return null
+            val avatar = vm.getAsJsonObject("avatar")
+                ?.getAsJsonObject("avatarViewModel")
+                ?.getAsJsonObject("image")
+            return YtComment(
+                id = id,
+                author = content("author").ifBlank { textOf(vm.get("author")) },
+                authorAvatar = bestThumbnail(avatar),
+                text = text,
+                likesText = content("likeCount").ifBlank { content("toolbar") },
+                publishedText = content("publishedTime")
             )
         }
 

@@ -38,6 +38,7 @@ fun UpdateBannerHost(
     onDismissUnknownSources: () -> Unit,
     onOpenUnknownSources: () -> Unit,
     onFeedbackShown: () -> Unit,
+    onDismissMigration: () -> Unit = {},
     content: @Composable () -> Unit
 ) {
     val context = LocalContext.current
@@ -116,6 +117,10 @@ fun UpdateBannerHost(
             onUseSystemInstaller = onUseSystemInstaller,
             onDismiss = onDismissOptimizedInstallNotice
         )
+    }
+
+    state.legacyCopyPackage?.let { legacy ->
+        UpdateMigrationDialog(legacyPackage = legacy, onDismiss = onDismissMigration)
     }
 
     if (state.showUnknownSourcesDialog) {

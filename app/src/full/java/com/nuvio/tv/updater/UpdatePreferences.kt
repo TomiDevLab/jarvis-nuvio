@@ -46,6 +46,7 @@ class UpdatePreferences @Inject constructor(
     private val autoInstallNoticeEnabledKey = booleanPreferencesKey("auto_install_notice_enabled")
     private val optimizeDuringInstallKey = booleanPreferencesKey("optimize_during_install")
     private val optimizedInstallNoticeShownKey = booleanPreferencesKey("optimized_install_notice_shown")
+    private val migrationNoticeShownKey = booleanPreferencesKey("migration_notice_shown")
 
     val ignoredTag: Flow<String?> = dataStore.data.map { prefs ->
         prefs[ignoredTagKey]
@@ -105,6 +106,14 @@ class UpdatePreferences @Inject constructor(
     /** Whether the user confirmed the notice before an optimized install since the setting was last turned on. */
     val optimizedInstallNoticeShown: Flow<Boolean> = dataStore.data.map { prefs ->
         prefs[optimizedInstallNoticeShownKey] ?: false
+    }
+
+    val migrationNoticeShown: Flow<Boolean> = dataStore.data.map { prefs ->
+        prefs[migrationNoticeShownKey] ?: false
+    }
+
+    suspend fun setMigrationNoticeShown() {
+        dataStore.edit { prefs -> prefs[migrationNoticeShownKey] = true }
     }
 
     suspend fun setOptimizeDuringInstall(enabled: Boolean) {

@@ -53,7 +53,9 @@ data class UpdateUiState(
     /** Asks before the first optimized install since the setting was turned on, as the app closes with nothing on screen. */
     val showOptimizedInstallNotice: Boolean = false,
     /** Release installed automatically since the last launch, shown in the banner until dismissed. */
-    val installedUpdate: AppUpdate? = null
+    val installedUpdate: AppUpdate? = null,
+    /** Package name of a pre-rename copy of this app still installed beside this one. */
+    val legacyCopyPackage: String? = null
 )
 
 @HiltViewModel
@@ -89,6 +91,7 @@ class UpdateViewModel @Inject constructor(
                 )
             }
             downloadStore.clearIfInstalled()
+            detectLegacyCopy()
             consumeAutoInstalledUpdate()
             syncBackgroundJobs()
             if (enabled && autoCheckEnabled && !BuildConfig.IS_DEBUG_BUILD) {
@@ -195,6 +198,27 @@ class UpdateViewModel @Inject constructor(
         } else {
             context.getString(R.string.update_latest_version)
         }
+
+    // One-time migration: builds before the own applicationId used com.nuvio.livetv, so
+    // the current app installs beside that copy instead of updating it. Explain once:
+    // sign in through Nuvio here (sync restores library/settings), then uninstall the old copy.
+    private suspend fun detectLegacyCopy() {
+        if (context.packageName != "com.tomidevlab.nuviojarvis") return
+        if (updatePreferences.migrationNoticeShown.first()) return
+        val legacy = listOf(
+            "com.nuvio.livetv",
+            "com.tomidevlab.nuviojarvis.playstore",
+            "com.tomidevlab.nuviojarvis.test"
+        ).firstOrNull { pkg ->
+            runCatching { context.packageManager.getPackageInfo(pkg, 0) }.isSuccess
+        } ?: return
+        _uiState.update { it.copy(legacyCopyPackage = legacy) }
+    }
+
+    fun dismissMigrationNotice() {
+        _uiState.update { it.copy(legacyCopyPackage = null) }
+        viewModelScope.launch { updatePreferences.setMigrationNoticeShown() }
+    }
 
     fun dismissBanner() {
         val state = _uiState.value

@@ -48,18 +48,22 @@ object ApkInstaller {
      */
     fun verifyUpdateApk(context: Context, apkFile: File) {
         val pm = context.packageManager
-        val flags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+        val flags = PackageManager.GET_META_DATA or if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             PackageManager.GET_SIGNING_CERTIFICATES
         } else {
             @Suppress("DEPRECATION") PackageManager.GET_SIGNATURES
         }
         val archive = pm.getPackageArchiveInfo(apkFile.absolutePath, flags)
-            ?: throw IllegalStateException("Stiahnutý súbor nie je platná aplikácia.")
+            ?: throw IllegalStateException("Stiahnutý súbor aktualizácie je poškodený, stiahne sa znova.")
+        if (archive.packageName.isNullOrBlank()) {
+            throw IllegalStateException("Stiahnutý súbor aktualizácie je poškodený, stiahne sa znova.")
+        }
         if (archive.packageName != context.packageName) {
             Log.w("UpdateInstall", "Refusing update: APK package ${archive.packageName} != ${context.packageName}")
             throw IllegalStateException(
-                "Aktualizácia patrí inej aplikácii (${archive.packageName}), preto sa nenainštaluje ako nová aplikácia. " +
-                    "Stiahni najnovšiu verziu ručne cez Downloader 2512880."
+                "Aktualizácia patrí inej aplikácii (${archive.packageName} ${archive.versionName}), " +
+                    "nainštalovaná je ${context.packageName}. Súbor sa zahodí a stiahne znova; " +
+                    "ak to nepomôže, nainštaluj najnovšiu verziu ručne cez Downloader 2512880 a starú kópiu potom odinštaluj."
             )
         }
         val installed = pm.getPackageInfo(context.packageName, flags)

@@ -237,6 +237,45 @@ class YouTubeStore(context: Context) {
         )
     }
 
+    // --- Local votes -------------------------------------------------------
+    // No Google account is used, so a like/dislike cannot be posted to
+    // YouTube; it is remembered on this device and shown next to the
+    // Return YouTube Dislike counts.
+    /** 1 = liked, -1 = disliked, 0 = no vote. */
+    fun vote(videoId: String): Int = prefs.getInt("vote_$videoId", 0)
+
+    fun setVote(videoId: String, vote: Int) {
+        if (vote == 0) prefs.edit().remove("vote_$videoId").apply()
+        else prefs.edit().putInt("vote_$videoId", vote).apply()
+    }
+
+    fun commentLiked(commentId: String): Boolean =
+        prefs.getBoolean("comment_like_$commentId", false)
+
+    fun setCommentLiked(commentId: String, liked: Boolean) {
+        prefs.edit().putBoolean("comment_like_$commentId", liked).apply()
+    }
+
+    // --- Player preferences (remembered across videos) ---------------------
+    /** Max video height for extraction; 0 = auto (tallest available). */
+    var qualityHeight: Int
+        get() = prefs.getInt("quality_height", 1080)
+        set(value) = prefs.edit().putInt("quality_height", value).apply()
+
+    var playbackSpeed: Float
+        get() = prefs.getFloat("playback_speed", 1f)
+        set(value) = prefs.edit().putFloat("playback_speed", value).apply()
+
+    /** 0..200; above 100 is the volume amplifier (LoudnessEnhancer). */
+    var volumePercent: Int
+        get() = prefs.getInt("volume_percent", 100)
+        set(value) = prefs.edit().putInt("volume_percent", value.coerceIn(0, 200)).apply()
+
+    /** Subtitle language code, "" = off. */
+    var subtitleLanguage: String
+        get() = prefs.getString("subtitle_language", "").orEmpty()
+        set(value) = prefs.edit().putString("subtitle_language", value).apply()
+
     companion object {
         private const val MAX_HISTORY = 200
         private const val MAX_WATCH_STATS = 500

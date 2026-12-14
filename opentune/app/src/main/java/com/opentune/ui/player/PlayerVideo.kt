@@ -769,12 +769,41 @@ private fun fitVideo(view: TextureView, video: VideoSize) {
     view.setTransform(matrix)
 }
 
-/** The player's Song | Video switch, shown only for songs that have a video. An episode or a chapter is no song: its side of the switch reads Audio. */
+/**
+ * The player's Audio | Video | Lyrics switch. The user picks audio only,
+ * the music video (when the song has one) or the lyrics text only; the
+ * choice is remembered (PlaybackSettings.playerViewMode) and the audio
+ * keeps playing in the background in every mode. An episode or a chapter
+ * is no song: its side of the switch reads Audio. Without [onLyrics] the
+ * switch keeps its old two segments (landscape/flying copies pass it too).
+ */
 @Composable
-internal fun SongVideoToggle(videoMode: Boolean, onSelect: (Boolean) -> Unit, modifier: Modifier = Modifier, isEpisode: Boolean = false) {
+internal fun SongVideoToggle(
+    videoMode: Boolean,
+    onSelect: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+    isEpisode: Boolean = false,
+    lyricsSelected: Boolean = false,
+    onLyrics: (() -> Unit)? = null,
+    onAudio: (() -> Unit)? = null,
+) {
     Row(modifier.clip(CircleShape).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
-        Segment(Tr.f(if (isEpisode) "Audio" else "Song"), selected = !videoMode) { if (videoMode) onSelect(false) }
-        Segment(Tr.f("Video"), selected = videoMode) { if (!videoMode) onSelect(true) }
+        Segment(
+            Tr.f(if (isEpisode) "Audio" else "Song"),
+            selected = !videoMode && !lyricsSelected,
+        ) {
+            if (lyricsSelected) onAudio?.invoke() ?: onSelect(false)
+            else if (videoMode) onSelect(false)
+        }
+        Segment(Tr.f("Video"), selected = videoMode && !lyricsSelected) {
+            if (lyricsSelected) onAudio?.invoke()
+            if (!videoMode) onSelect(true)
+        }
+        if (onLyrics != null) {
+            Segment(Tr.f("Lyrics"), selected = lyricsSelected) {
+                if (!lyricsSelected) onLyrics()
+            }
+        }
     }
 }
 

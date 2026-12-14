@@ -8,6 +8,10 @@
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
+        <!-- One-time migration: detect the pre-rename copy of this app -->
+        <package android:name="com.nuvio.livetv" />
+        <package android:name="com.tomidevlab.nuviojarvis.playstore" />
+        <package android:name="com.tomidevlab.nuviojarvis.test" />
         <!-- Jarvis streaming rows: detect/open official service apps -->
         <package android:name="com.netflix.mediaclient" />
         <package android:name="com.netflix.ninja" />

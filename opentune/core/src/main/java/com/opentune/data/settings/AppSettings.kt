@@ -523,6 +523,13 @@ data class PlaybackSettings(
      * a video at all.
      */
     val videoModeEnabled: Boolean = true,
+    /**
+     * The player's Audio / Video / Lyrics-text choice, remembered across
+     * songs and restarts: "audio", "video" or "lyrics". Video only takes
+     * effect on songs that have a music video; the audio itself keeps
+     * playing in the background in every mode (playback service).
+     */
+    val playerViewMode: String = "audio",
     /** Music-video size on Wi-Fi, by its short side (720 is 720p); 0 is Auto, the size the connection can feed. */
     val wifiVideoQuality: Int = 0,
     /** Music-video size on mobile data; see [wifiVideoQuality]. */

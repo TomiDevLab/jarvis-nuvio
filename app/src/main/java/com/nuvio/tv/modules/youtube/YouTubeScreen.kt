@@ -4,6 +4,7 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -36,7 +37,23 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.Forward10
+import androidx.compose.material.icons.filled.Fullscreen
+import androidx.compose.material.icons.filled.FullscreenExit
+import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.PictureInPictureAlt
+import androidx.compose.material.icons.filled.PlayCircle
+import androidx.compose.material.icons.filled.PlaylistAdd
+import androidx.compose.material.icons.filled.PlaylistPlay
+import androidx.compose.material.icons.filled.Replay10
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.Subscriptions
+import androidx.compose.material.icons.filled.ThumbDown
+import androidx.compose.material.icons.filled.ThumbUp
+import androidx.compose.material.icons.filled.VolumeOff
+import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -44,7 +61,8 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -54,6 +72,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -84,6 +103,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 // LibreTube (mobile) / SmartTube (TV) feature set in the Nuvio Jarvis
 // design: near-black blue glass, white selected pill, Jarvis logo/header.
@@ -113,6 +133,8 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     var queryText by remember { mutableStateOf("") }
     var searchQuery by remember { mutableStateOf<String?>(null) }
     var selected by remember { mutableStateOf<YtVideo?>(null) }
+    // True fullscreen in the detail hides this header too.
+    var detailFullscreen by remember { mutableStateOf(false) }
     var selectedPlaylistId by remember { mutableStateOf<String?>(null) }
     // Jarvis assistant: "hladaj na YouTube X" arrives via this bridge.
     val jarvisYoutubeQuery by com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubeQuery
@@ -217,6 +239,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     }
 
     Column(Modifier.fillMaxSize().background(YtBg).statusBarsPadding().navigationBarsPadding()) {
+        if (!detailFullscreen) {
         // Top bar: single Domov pill, YouTube wordmark, search.
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
@@ -275,6 +298,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
             )
         }
 
+        }
         val current = selected
         if (current != null) {
             YouTubeDetail(
@@ -283,37 +307,56 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 store = store,
                 onBackToList = { closeDetail() },
                 onOpenVideo = ::openVideo,
+                onFullscreenChange = { detailFullscreen = it },
                 modifier = Modifier.weight(1f)
             )
             return@Column
         }
 
-        // Tabs (YouTube-like chips).
-        Row(
-            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
-                .padding(horizontal = 12.dp, vertical = 4.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            if (searchQuery != null) {
+        // Active search chip (sections live in the bottom bar, like the
+        // Music section: header with Domov, cards, bottom navigation).
+        if (searchQuery != null) {
+            Row(
+                Modifier.fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 4.dp)
+            ) {
                 YtChipButton(
                     label = "✕  ${searchQuery.orEmpty()}",
                     selected = true
                 ) { searchQuery = null; queryText = "" }
             }
-            // No Domov tab: the header pill is the single Domov; the YouTube
-            // wordmark above returns to the home feed.
-            YtChipButton(
+        }
+
+        // Bottom sections, Music-style: Videá / Odbery / História /
+        // Playlisty. The header Domov pill stays the way back to the app.
+        val bottomBar: @Composable () -> Unit = {
+        Row(
+            Modifier.fillMaxWidth().background(YtSurface)
+                .padding(horizontal = 8.dp, vertical = 6.dp),
+            horizontalArrangement = Arrangement.SpaceEvenly,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            YtBottomItem(
+                Icons.Default.PlayCircle,
+                stringResource(R.string.youtube_tab_feed),
+                tab == YtTab.HOME && searchQuery == null
+            ) { tab = YtTab.HOME; searchQuery = null; queryText = ""; selectedPlaylistId = null }
+            YtBottomItem(
+                Icons.Default.Subscriptions,
                 stringResource(R.string.youtube_tab_subscriptions),
                 tab == YtTab.SUBSCRIPTIONS && searchQuery == null
-            ) { tab = YtTab.SUBSCRIPTIONS; searchQuery = null }
-            YtChipButton(
+            ) { tab = YtTab.SUBSCRIPTIONS; searchQuery = null; selectedPlaylistId = null }
+            YtBottomItem(
+                Icons.Default.History,
                 stringResource(R.string.youtube_tab_history),
                 tab == YtTab.HISTORY && searchQuery == null
-            ) { tab = YtTab.HISTORY; searchQuery = null }
-            YtChipButton(
+            ) { tab = YtTab.HISTORY; searchQuery = null; selectedPlaylistId = null }
+            YtBottomItem(
+                Icons.Default.PlaylistPlay,
                 stringResource(R.string.youtube_tab_playlists),
                 tab == YtTab.PLAYLISTS && searchQuery == null
             ) { tab = YtTab.PLAYLISTS; searchQuery = null; selectedPlaylistId = null }
+        }
         }
 
         // Tab-specific header actions.
@@ -350,6 +393,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                     onChanged = { refresh++ },
                     modifier = Modifier.weight(1f)
                 )
+                bottomBar()
                 return@Column
             }
             searchQuery == null && tab == YtTab.PLAYLISTS && selectedPlaylistId != null -> {
@@ -433,6 +477,36 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 }
             }
         }
+
+        bottomBar()
+    }
+}
+
+@Composable
+private fun YtBottomItem(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    label: String,
+    selected: Boolean,
+    onClick: () -> Unit
+) {
+    Column(
+        Modifier.clip(RoundedCornerShape(14.dp))
+            .background(if (selected) Color.White else Color.Transparent)
+            .clickable { onClick() }
+            .padding(horizontal = 16.dp, vertical = 7.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Icon(
+            icon, contentDescription = label,
+            tint = if (selected) Color.Black else Color.White,
+            modifier = Modifier.size(22.dp)
+        )
+        Text(
+            label,
+            color = if (selected) Color.Black else YtMuted,
+            fontSize = 12.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
+        )
     }
 }
 
@@ -634,13 +708,14 @@ private fun YouTubeDetail(
     store: YouTubeStore,
     onBackToList: () -> Unit,
     onOpenVideo: (YtVideo) -> Unit,
+    onFullscreenChange: (Boolean) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     var detail by remember(video.id) { mutableStateOf<YtDetail?>(null) }
     var subscribed by remember(video.id) { mutableStateOf(false) }
     var showPlaylists by remember { mutableStateOf(false) }
-    var sponsorEnabled by remember { mutableStateOf(true) }
     var segments by remember(video.id) { mutableStateOf<List<SponsorSegment>>(emptyList()) }
     var skippedNote by remember(video.id) { mutableStateOf<String?>(null) }
     var playError by remember(video.id) { mutableStateOf<String?>(null) }
@@ -648,7 +723,29 @@ private fun YouTubeDetail(
     var retry by remember(video.id) { mutableStateOf(0) }
     var votes by remember(video.id) { mutableStateOf<YtVotes?>(null) }
     var deArrow by remember(video.id) { mutableStateOf(DeArrowBranding()) }
-    var backgroundPlay by remember { mutableStateOf(true) }
+    var vote by remember(video.id) { mutableStateOf(store.vote(video.id)) }
+    var descriptionExpanded by remember(video.id) { mutableStateOf(false) }
+    var notice by remember(video.id) { mutableStateOf<String?>(null) }
+
+    // Player state. SponsorBlock and background playback are always on:
+    // there is deliberately no switch for them in the UI.
+    var fullscreen by remember(video.id) { mutableStateOf(false) }
+    var controlsVisible by remember(video.id) { mutableStateOf(true) }
+    var positionMs by remember(video.id) { mutableStateOf(0L) }
+    var durationMs by remember(video.id) { mutableStateOf(0L) }
+    var scrubbing by remember(video.id) { mutableStateOf(false) }
+    var ended by remember(video.id) { mutableStateOf(false) }
+    var buffering by remember(video.id) { mutableStateOf(false) }
+    var qualityHeight by remember { mutableStateOf(store.qualityHeight) }
+    var speed by remember { mutableStateOf(store.playbackSpeed) }
+    var volumePercent by remember { mutableStateOf(store.volumePercent) }
+    var subtitleLanguage by remember { mutableStateOf(store.subtitleLanguage) }
+    var captionTracks by remember(video.id) {
+        mutableStateOf<List<com.nuvio.tv.data.trailer.TrailerSubtitleTrack>>(emptyList())
+    }
+    var sourceUrls by remember(video.id) { mutableStateOf<Pair<String, String?>?>(null) }
+    var dialog by remember(video.id) { mutableStateOf<YtPlayerDialog?>(null) }
+    val extractor = remember { InAppYouTubeExtractor() }
 
     val effective = remember(video, detail) {
         video.copy(
@@ -665,11 +762,8 @@ private fun YouTubeDetail(
         // parse, local store) leaves the detail usable instead of crashing.
         try {
             val loaded = runCatching { api.detail(video) }.getOrNull()
-            // Empty detail, not null: null is the "still loading" spinner
-            // state below and would spin forever after a failed fetch.
             detail = loaded ?: YtDetail()
             if (loaded != null) {
-                // Category/channel learned here feed the local top lists.
                 runCatching {
                     store.updateWatchMetadata(
                         video.copy(
@@ -692,10 +786,29 @@ private fun YouTubeDetail(
         }
     }
 
+    // Comments load once the watch-next response gives a continuation token.
+    var comments by remember(video.id) { mutableStateOf<List<YtComment>>(emptyList()) }
+    var commentsLoading by remember(video.id) { mutableStateOf(false) }
+    var commentsTried by remember(video.id) { mutableStateOf(false) }
+    fun loadComments() {
+        val token = detail?.commentsToken.orEmpty()
+        if (token.isBlank() || commentsLoading) return
+        commentsLoading = true
+        commentsTried = true
+        scope.launch {
+            comments = runCatching { api.comments(token) }.getOrDefault(emptyList())
+            commentsLoading = false
+        }
+    }
+    LaunchedEffect(detail?.commentsToken) {
+        if (!detail?.commentsToken.isNullOrBlank() && comments.isEmpty() && !commentsTried) {
+            loadComments()
+        }
+    }
+
     // Player creation itself can fail on a device (codec/renderers/native
     // engine). That must surface as the play-error UI with retry/back, not
-    // as a crash while opening the video. Keyed on retry so "Try again"
-    // builds a fresh player after a creation/playback failure.
+    // as a crash while opening the video.
     val player = remember(video.id, retry) {
         runCatching { ExoPlayer.Builder(context).build() }.getOrNull()
     }
@@ -707,9 +820,18 @@ private fun YouTubeDetail(
                 isPlaying = playing
             }
 
+            override fun onPlaybackStateChanged(state: Int) {
+                buffering = state == Player.STATE_BUFFERING
+                if (state == Player.STATE_ENDED) {
+                    // End screen: YouTube's own end cards are not in the
+                    // account-free data, so the honest equivalent is an
+                    // "up next" card from the related list plus replay.
+                    ended = true
+                    controlsVisible = true
+                }
+            }
+
             override fun onPlayerError(error: PlaybackException) {
-                // Source/decoder failures used to have no listener at all:
-                // black screen, no way forward. Show retry/back instead.
                 resolving = false
                 playError = error.errorCodeName
             }
@@ -717,78 +839,147 @@ private fun YouTubeDetail(
         runCatching { active.addListener(listener) }
         onDispose { runCatching { active.removeListener(listener) } }
     }
-    // Background playback (LibreTube): keep audio going when the app is
-    // backgrounded unless the user turned it off in the detail actions.
-    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
-    DisposableEffect(lifecycleOwner, player, backgroundPlay) {
-        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
-            if (event == androidx.lifecycle.Lifecycle.Event.ON_STOP && !backgroundPlay) {
-                runCatching { player?.pause() }
-            }
-        }
-        lifecycleOwner.lifecycle.addObserver(observer)
-        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
-    }
+    // Background playback is always on: nothing pauses the player when the
+    // app leaves the foreground. Limit: without a foreground media service
+    // Android may still stop the process on some devices; PiP keeps it
+    // visibly alive. SponsorBlock below is likewise always on.
     val watchStartedAtMs = remember(video.id) { System.currentTimeMillis() }
+    var loudness by remember { mutableStateOf<android.media.audiofx.LoudnessEnhancer?>(null) }
     DisposableEffect(player) {
         onDispose {
             val active = player ?: return@onDispose
-            // Position reached is the honest watched-time proxy (seeks aside).
             val watchedMs = runCatching { active.currentPosition }.getOrDefault(0L)
                 .coerceAtLeast(0L)
             YouTubeStatsHook.recordDuration(context, effective, watchStartedAtMs, watchedMs)
+            runCatching { loudness?.release() }
+            loudness = null
             runCatching { active.release() }
         }
     }
-    LaunchedEffect(video.id, retry, player) {
-        resolving = true
-        playError = null
+
+    fun loadSource(active: ExoPlayer, urls: Pair<String, String?>, startMs: Long) {
+        val track = captionTracks.firstOrNull { it.languageCode == subtitleLanguage }
+        val itemBuilder = MediaItem.Builder().setUri(urls.first)
+        if (track != null) {
+            itemBuilder.setSubtitleConfigurations(
+                listOf(
+                    MediaItem.SubtitleConfiguration.Builder(android.net.Uri.parse(track.url))
+                        .setMimeType(androidx.media3.common.MimeTypes.TEXT_VTT)
+                        .setLanguage(track.languageCode)
+                        .setSelectionFlags(androidx.media3.common.C.SELECTION_FLAG_DEFAULT)
+                        .build()
+                )
+            )
+        }
+        runCatching {
+            active.trackSelectionParameters = active.trackSelectionParameters.buildUpon()
+                .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_TEXT, track == null)
+                .setPreferredTextLanguage(track?.languageCode)
+                .build()
+        }
+        val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
+        if (!urls.second.isNullOrBlank()) {
+            active.setMediaSource(
+                MergingMediaSource(
+                    factory.createMediaSource(itemBuilder.build()),
+                    factory.createMediaSource(MediaItem.fromUri(urls.second))
+                ),
+                startMs
+            )
+        } else {
+            active.setMediaItem(itemBuilder.build(), startMs)
+        }
+        active.prepare()
+        active.playWhenReady = true
+        runCatching { active.setPlaybackSpeed(speed) }
+    }
+
+    LaunchedEffect(video.id, retry, qualityHeight, player) {
         val active = player
         if (active == null) {
             resolving = false
             playError = "player"
             return@LaunchedEffect
         }
+        resolving = true
+        playError = null
+        ended = false
+        // Keep the place when only the quality changed.
+        val resumeMs = runCatching { active.currentPosition }.getOrDefault(0L)
+            .coerceAtLeast(0L)
         try {
-            val source = InAppYouTubeExtractor()
-                .extractPlaybackSource(video.watchUrl, maxVideoHeight = 1080)
+            val source = extractor.extractPlaybackSource(
+                video.watchUrl,
+                maxVideoHeight = if (qualityHeight == 0) Int.MAX_VALUE else qualityHeight
+            )
             if (source == null || source.videoUrl.isBlank()) {
                 resolving = false
                 playError = "extract"
                 return@LaunchedEffect
             }
-            val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
-            if (!source.audioUrl.isNullOrBlank()) {
-                active.setMediaSource(
-                    MergingMediaSource(
-                        factory.createMediaSource(MediaItem.fromUri(source.videoUrl)),
-                        factory.createMediaSource(MediaItem.fromUri(source.audioUrl))
-                    )
-                )
-            } else {
-                active.setMediaItem(MediaItem.fromUri(source.videoUrl))
-            }
-            active.prepare()
-            active.playWhenReady = true
+            captionTracks = runCatching { extractor.captionTracks(source.videoUrl) }
+                .getOrDefault(emptyList())
+            val urls = source.videoUrl to source.audioUrl
+            sourceUrls = urls
+            loadSource(active, urls, resumeMs)
             resolving = false
         } catch (e: CancellationException) {
-            // Leaving the detail (or opening a related video) cancels this
-            // effect and releases the player. The old runCatching swallowed
-            // that cancellation and then called setMediaSource/prepare on
-            // the released player, which throws and crashes the app.
+            // Leaving the detail cancels this effect and releases the
+            // player; never touch it after cancellation.
             throw e
         } catch (_: Exception) {
             resolving = false
             playError = "extract"
         }
     }
-    // SponsorBlock: jump over marked segments while playing.
-    LaunchedEffect(player, segments, sponsorEnabled) {
+    // Subtitle change rebuilds the source at the current position (the
+    // caption track is part of the media item, not a separate player).
+    var subtitleApplied by remember(video.id) { mutableStateOf(subtitleLanguage) }
+    LaunchedEffect(subtitleLanguage) {
+        if (subtitleLanguage == subtitleApplied) return@LaunchedEffect
+        subtitleApplied = subtitleLanguage
         val active = player ?: return@LaunchedEffect
-        if (!sponsorEnabled || segments.isEmpty()) return@LaunchedEffect
+        val urls = sourceUrls ?: return@LaunchedEffect
+        val pos = runCatching { active.currentPosition }.getOrDefault(0L).coerceAtLeast(0L)
+        runCatching { loadSource(active, urls, pos) }
+    }
+    LaunchedEffect(speed, player) {
+        runCatching { player?.setPlaybackSpeed(speed) }
+    }
+    // Volume 0-100% is the player volume; 100-200% is the amplifier
+    // (LoudnessEnhancer, capped at +15 dB so it cannot blast the output).
+    LaunchedEffect(volumePercent, player) {
+        val active = player ?: return@LaunchedEffect
+        runCatching { active.volume = volumePercent.coerceAtMost(100) / 100f }
+        if (volumePercent > 100) {
+            runCatching {
+                val enhancer = loudness ?: android.media.audiofx.LoudnessEnhancer(
+                    active.audioSessionId
+                ).also { loudness = it }
+                enhancer.setTargetGain(((volumePercent - 100) * 15).coerceAtMost(1500))
+                enhancer.enabled = true
+            }
+        } else {
+            runCatching { loudness?.enabled = false }
+        }
+    }
+    // Position/duration for the seek bar.
+    LaunchedEffect(player) {
+        val active = player ?: return@LaunchedEffect
         while (true) {
             delay(400)
-            // Guarded: polling a just-released player must not crash.
+            runCatching {
+                if (!scrubbing) positionMs = active.currentPosition.coerceAtLeast(0L)
+                durationMs = active.duration.coerceAtLeast(0L)
+            }
+        }
+    }
+    // SponsorBlock: always on, jump over marked segments while playing.
+    LaunchedEffect(player, segments) {
+        val active = player ?: return@LaunchedEffect
+        if (segments.isEmpty()) return@LaunchedEffect
+        while (true) {
+            delay(400)
             val posSec = runCatching {
                 if (!active.isPlaying) null else active.currentPosition / 1000.0
             }.getOrNull() ?: continue
@@ -799,16 +990,61 @@ private fun YouTubeDetail(
             }
         }
     }
+    // Controls fade out while playing, like YouTube's player.
+    LaunchedEffect(controlsVisible, isPlaying) {
+        if (controlsVisible && isPlaying && !ended) {
+            delay(4000)
+            controlsVisible = false
+        }
+    }
+
+    // Fullscreen: landscape + hidden system bars; Back leaves it first.
+    val activity = context as? android.app.Activity
+    fun setFullscreen(on: Boolean) {
+        fullscreen = on
+        onFullscreenChange(on)
+        controlsVisible = true
+        val act = activity ?: return
+        runCatching {
+            act.requestedOrientation = if (on) {
+                android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+            } else {
+                android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+            }
+            val controller = androidx.core.view.WindowCompat.getInsetsController(
+                act.window, act.window.decorView
+            )
+            controller.systemBarsBehavior =
+                androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            if (on) {
+                controller.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
+            } else {
+                controller.show(androidx.core.view.WindowInsetsCompat.Type.systemBars())
+            }
+        }
+    }
+    BackHandler(enabled = fullscreen) { setFullscreen(false) }
+    DisposableEffect(Unit) {
+        onDispose {
+            onFullscreenChange(false)
+            // Never leave the whole app landscape/bar-less behind us.
+            runCatching {
+                activity?.requestedOrientation =
+                    android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                activity?.let { act ->
+                    androidx.core.view.WindowCompat.getInsetsController(
+                        act.window, act.window.decorView
+                    ).show(androidx.core.view.WindowInsetsCompat.Type.systemBars())
+                }
+            }
+        }
+    }
 
     // The app ships a stripped res/layout/exo_player_view.xml override (no
-    // exo_controller / exo_buffering / exo_error_message) for its own
-    // players, and every other player in the app disables the stock media3
-    // controller (main player useController=false, trailer/Live TV layouts
-    // app:use_controller="false"). This detail was the only place asking
-    // PlayerView for the stock controller on top of that stripped layout,
-    // i.e. the only untested PlayerView path, and opening a video crashed.
-    // Use no stock controller here either: Compose controls below, and view
-    // creation itself is guarded so a failure shows the error UI.
+    // exo_controller / exo_buffering / exo_error_message) and every other
+    // player disables the stock media3 controller. Keep that here: Compose
+    // controls below, view creation guarded so failure shows the error UI.
+    // exo_subtitles is present in the layout, so caption tracks render.
     val playerView = remember(player) {
         val active = player ?: return@remember null
         runCatching {
@@ -823,94 +1059,286 @@ private fun YouTubeDetail(
         onDispose { runCatching { playerView?.player = null } }
     }
 
-    LazyColumn(modifier.fillMaxWidth()) {
-        item {
+    val chapters = detail?.chapters.orEmpty()
+    val currentChapter = chapters.lastOrNull { positionMs / 1000 >= it.startSec }
+    val nextVideo = detail?.related?.firstOrNull { it.id != video.id }
+
+    fun togglePlay() {
+        val active = player ?: return
+        runCatching {
+            if (active.isPlaying) active.pause() else active.play()
+        }
+        controlsVisible = true
+    }
+    fun seekBy(deltaMs: Long) {
+        val active = player ?: return
+        runCatching {
+            active.seekTo(
+                (active.currentPosition + deltaMs).coerceAtLeast(0L)
+            )
+        }
+        ended = false
+        controlsVisible = true
+    }
+    fun enterPip() {
+        val act = activity ?: return
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+            runCatching {
+                act.enterPictureInPictureMode(
+                    android.app.PictureInPictureParams.Builder()
+                        .setAspectRatio(android.util.Rational(16, 9))
+                        .build()
+                )
+            }
+        }
+    }
+    fun share() {
+        runCatching {
+            val intent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(android.content.Intent.EXTRA_SUBJECT, effective.title)
+                putExtra(android.content.Intent.EXTRA_TEXT, effective.watchUrl)
+            }
+            context.startActivity(
+                android.content.Intent.createChooser(intent, effective.title)
+            )
+        }
+    }
+    fun download() {
+        scope.launch {
+            // Adaptive streams are separate video/audio files; a download
+            // needs the progressive (combined) file, which YouTube serves
+            // at lower quality. That is the honest limit of one-file
+            // download without muxing on device.
+            val url = runCatching { extractor.extractSingleUrl(video.watchUrl) }
+                .getOrNull()
+                ?: sourceUrls?.takeIf { it.second.isNullOrBlank() }?.first
+            if (url.isNullOrBlank()) {
+                notice = "failed"
+                return@launch
+            }
+            val fileName = effective.title
+                .replace(Regex("[^\\p{L}\\p{N} _-]"), "").trim().take(60)
+                .ifBlank { video.id } + ".mp4"
+            val started = runCatching {
+                val manager = context.getSystemService(
+                    android.content.Context.DOWNLOAD_SERVICE
+                ) as android.app.DownloadManager
+                val request = android.app.DownloadManager.Request(android.net.Uri.parse(url))
+                    .setTitle(effective.title)
+                    .setNotificationVisibility(
+                        android.app.DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED
+                    )
+                    .setDestinationInExternalPublicDir(
+                        android.os.Environment.DIRECTORY_DOWNLOADS, fileName
+                    )
+                manager.enqueue(request)
+            }.isSuccess
+            notice = if (started) "started" else "failed"
+        }
+    }
+
+    // The video surface + our controls, used inline and fullscreen.
+    val playerContent: @Composable (Modifier) -> Unit = { boxModifier ->
+        Box(boxModifier.background(Color.Black)) {
+            if (playerView != null) {
+                AndroidView(
+                    factory = { playerView },
+                    update = { view ->
+                        if (view.player !== player) view.player = player
+                    },
+                    modifier = Modifier.fillMaxSize()
+                )
+            }
+            // Tap anywhere toggles the controls (touch); the chips below
+            // stay focusable/clickable for TV D-pad and mouse.
             Box(
-                Modifier.fillMaxWidth().aspectRatio(16f / 9f).background(Color.Black)
+                Modifier.fillMaxSize().clickable {
+                    controlsVisible = !controlsVisible
+                }
+            )
+            if ((resolving || buffering) && playError == null &&
+                player != null && playerView != null && !ended
             ) {
-                if (playerView != null) {
-                    AndroidView(
-                        factory = { playerView },
-                        update = { view ->
-                            if (view.player !== player) view.player = player
-                        },
-                        modifier = Modifier.fillMaxSize()
-                    )
-                }
-                if (resolving && playError == null && player != null && playerView != null) {
-                    CircularProgressIndicator(
-                        color = YtRed, modifier = Modifier.align(Alignment.Center)
-                    )
-                }
-                if (playError == null && player != null && playerView != null) {
-                    // Own controls instead of the stock media3 controller
-                    // (see playerView note above). Touch and TV focus both
-                    // work through the clickable chips.
-                    Row(
-                        Modifier.align(Alignment.BottomCenter)
-                            .padding(bottom = 10.dp)
-                            .clip(RoundedCornerShape(24.dp))
-                            .background(Color.Black.copy(alpha = 0.65f))
-                            .padding(horizontal = 8.dp, vertical = 4.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                CircularProgressIndicator(
+                    color = YtRed, modifier = Modifier.align(Alignment.Center)
+                )
+            }
+            if (playError == null && player != null && playerView != null && controlsVisible && !ended) {
+                // Top row: back, title, PiP, fullscreen.
+                Row(
+                    Modifier.align(Alignment.TopCenter).fillMaxWidth()
+                        .background(Color.Black.copy(alpha = 0.45f))
+                        .padding(horizontal = 8.dp, vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    YtPlayerIcon(
+                        Icons.AutoMirrored.Filled.ArrowBack,
+                        stringResource(R.string.youtube_back)
                     ) {
-                        Text(
-                            "-10s", color = Color.White, fontSize = 14.sp,
-                            modifier = Modifier.clip(CircleShape)
-                                .clickable {
-                                    runCatching {
-                                        player.seekTo(
-                                            (player.currentPosition - 10_000L)
-                                                .coerceAtLeast(0L)
-                                        )
-                                    }
-                                }
-                                .padding(horizontal = 10.dp, vertical = 8.dp)
+                        if (fullscreen) setFullscreen(false) else onBackToList()
+                    }
+                    Text(
+                        deArrow.title.ifBlank { effective.title },
+                        color = Color.White, fontSize = 14.sp, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f).padding(horizontal = 6.dp)
+                    )
+                    YtPlayerIcon(
+                        Icons.Default.PictureInPictureAlt,
+                        stringResource(R.string.youtube_pip)
+                    ) { enterPip() }
+                    YtPlayerIcon(
+                        if (fullscreen) Icons.Default.FullscreenExit
+                        else Icons.Default.Fullscreen,
+                        stringResource(
+                            if (fullscreen) R.string.youtube_exit_fullscreen
+                            else R.string.youtube_fullscreen
                         )
+                    ) { setFullscreen(!fullscreen) }
+                }
+                // Centre: -10s, play/pause, +10s.
+                Row(
+                    Modifier.align(Alignment.Center),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(18.dp)
+                ) {
+                    YtPlayerIcon(
+                        Icons.Default.Replay10,
+                        stringResource(R.string.youtube_seek_back), size = 40.dp
+                    ) { seekBy(-10_000L) }
+                    Box(
+                        Modifier.size(64.dp).clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.55f))
+                            .clickable { togglePlay() },
+                        contentAlignment = Alignment.Center
+                    ) {
                         Icon(
-                            if (isPlaying) Icons.Default.Pause
-                            else Icons.Default.PlayArrow,
-                            contentDescription = stringResource(R.string.hero_play),
-                            tint = Color.White,
-                            modifier = Modifier.clip(CircleShape)
-                                .clickable {
-                                    runCatching {
-                                        if (player.isPlaying) player.pause()
-                                        else player.play()
-                                    }
-                                }
-                                .padding(8.dp).size(28.dp)
-                        )
-                        Text(
-                            "+10s", color = Color.White, fontSize = 14.sp,
-                            modifier = Modifier.clip(CircleShape)
-                                .clickable {
-                                    runCatching {
-                                        player.seekTo(player.currentPosition + 10_000L)
-                                    }
-                                }
-                                .padding(horizontal = 10.dp, vertical = 8.dp)
+                            if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
+                            contentDescription = stringResource(
+                                if (isPlaying) R.string.youtube_pause else R.string.hero_play
+                            ),
+                            tint = Color.White, modifier = Modifier.size(40.dp)
                         )
                     }
+                    YtPlayerIcon(
+                        Icons.Default.Forward10,
+                        stringResource(R.string.youtube_seek_forward), size = 40.dp
+                    ) { seekBy(10_000L) }
                 }
-                if (playError != null || player == null || playerView == null) {
-                    Column(
-                        Modifier.align(Alignment.Center).padding(20.dp),
-                        horizontalAlignment = Alignment.CenterHorizontally
-                    ) {
+                // Bottom: seek bar + time, then quality/speed/CC/volume.
+                Column(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth()
+                        .background(Color.Black.copy(alpha = 0.45f))
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            stringResource(R.string.youtube_play_error),
-                            color = Color.White, fontSize = 16.sp
+                            "${formatYtTime(positionMs)} / ${formatYtTime(durationMs)}",
+                            color = Color.White, fontSize = 12.sp
                         )
-                        Spacer(Modifier.height(10.dp))
-                        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Button(onClick = { retry++ }) {
-                                Text(stringResource(R.string.youtube_retry))
+                        if (currentChapter != null) {
+                            Text(
+                                "  •  ${currentChapter.title}",
+                                color = YtMuted, fontSize = 12.sp, maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f)
+                            )
+                        } else {
+                            Spacer(Modifier.weight(1f))
+                        }
+                        YtPlayerChip(
+                            if (qualityHeight == 0) stringResource(R.string.youtube_quality_auto)
+                            else "${qualityHeight}p"
+                        ) { dialog = YtPlayerDialog.QUALITY }
+                        Spacer(Modifier.width(6.dp))
+                        YtPlayerChip(
+                            if (speed == 1f) "1×" else "${speed}×"
+                        ) { dialog = YtPlayerDialog.SPEED }
+                        Spacer(Modifier.width(6.dp))
+                        YtPlayerChip(
+                            "CC" + (if (subtitleLanguage.isNotBlank()) {
+                                " ${subtitleLanguage.uppercase()}"
+                            } else "")
+                        ) { dialog = YtPlayerDialog.SUBTITLES }
+                        Spacer(Modifier.width(6.dp))
+                        YtPlayerChip("$volumePercent%") {
+                            dialog = YtPlayerDialog.VOLUME
+                        }
+                    }
+                    Slider(
+                        value = if (durationMs > 0) {
+                            (positionMs.toFloat() / durationMs).coerceIn(0f, 1f)
+                        } else 0f,
+                        onValueChange = { fraction ->
+                            scrubbing = true
+                            controlsVisible = true
+                            if (durationMs > 0) {
+                                positionMs = (fraction * durationMs).toLong()
                             }
-                            OutlinedButton(onClick = onBackToList) {
+                        },
+                        onValueChangeFinished = {
+                            runCatching { player?.seekTo(positionMs) }
+                            ended = false
+                            scrubbing = false
+                            controlsVisible = true
+                        },
+                        colors = SliderDefaults.colors(
+                            thumbColor = YtRed,
+                            activeTrackColor = YtRed,
+                            inactiveTrackColor = Color.White.copy(alpha = 0.35f)
+                        ),
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+            if (ended && playError == null) {
+                // End screen (see listener note): up next + replay.
+                Column(
+                    Modifier.align(Alignment.Center)
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(Color.Black.copy(alpha = 0.75f))
+                        .padding(18.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    if (nextVideo != null) {
+                        Text(
+                            stringResource(R.string.youtube_up_next),
+                            color = YtMuted, fontSize = 13.sp
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        AsyncImage(
+                            model = nextVideo.thumbOrDefault,
+                            contentDescription = nextVideo.title,
+                            contentScale = ContentScale.Crop,
+                            modifier = Modifier.width(240.dp).aspectRatio(16f / 9f)
+                                .clip(RoundedCornerShape(10.dp))
+                                .clickable { onOpenVideo(nextVideo) }
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            nextVideo.title, color = Color.White, fontSize = 15.sp,
+                            fontWeight = FontWeight.Bold, maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.width(240.dp)
+                                .clickable { onOpenVideo(nextVideo) }
+                        )
+                        Spacer(Modifier.height(12.dp))
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Button(onClick = {
+                            ended = false
+                            runCatching {
+                                player?.seekTo(0L)
+                                player?.play()
+                            }
+                        }) {
+                            Text(stringResource(R.string.youtube_replay))
+                        }
+                        if (nextVideo != null) {
+                            OutlinedButton(onClick = { onOpenVideo(nextVideo) }) {
                                 Text(
-                                    stringResource(R.string.youtube_back),
+                                    stringResource(R.string.youtube_up_next),
                                     color = Color.White
                                 )
                             }
@@ -918,23 +1346,139 @@ private fun YouTubeDetail(
                     }
                 }
             }
-        }
-        item {
-            Column(Modifier.fillMaxWidth().padding(16.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = stringResource(R.string.youtube_back),
-                        tint = Color.White,
-                        modifier = Modifier.clip(CircleShape)
-                            .clickable { onBackToList() }.padding(8.dp)
-                    )
-                    Spacer(Modifier.width(8.dp))
+            if (playError != null || player == null || playerView == null) {
+                Column(
+                    Modifier.align(Alignment.Center).padding(20.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
                     Text(
-                        deArrow.title.ifBlank { effective.title }, color = Color.White, fontSize = 19.sp,
-                        fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f)
+                        stringResource(R.string.youtube_play_error),
+                        color = Color.White, fontSize = 16.sp
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Button(onClick = { retry++ }) {
+                            Text(stringResource(R.string.youtube_retry))
+                        }
+                        OutlinedButton(onClick = onBackToList) {
+                            Text(
+                                stringResource(R.string.youtube_back),
+                                color = Color.White
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Player dialogs (quality / speed / subtitles / volume).
+    when (dialog) {
+        YtPlayerDialog.QUALITY -> YtChoiceDialog(
+            title = stringResource(R.string.youtube_quality),
+            options = listOf(0, 2160, 1440, 1080, 720, 480, 360, 240, 144).map { height ->
+                (if (height == 0) stringResource(R.string.youtube_quality_auto)
+                else "${height}p") to (height == qualityHeight)
+            },
+            onPick = { index ->
+                qualityHeight = listOf(0, 2160, 1440, 1080, 720, 480, 360, 240, 144)[index]
+                store.qualityHeight = qualityHeight
+                dialog = null
+            },
+            onDismiss = { dialog = null }
+        )
+        YtPlayerDialog.SPEED -> YtChoiceDialog(
+            title = stringResource(R.string.youtube_speed),
+            options = YT_SPEEDS.map { value ->
+                (if (value == 1f) stringResource(R.string.youtube_speed_normal)
+                else "${value}×") to (value == speed)
+            },
+            onPick = { index ->
+                speed = YT_SPEEDS[index]
+                store.playbackSpeed = speed
+                dialog = null
+            },
+            onDismiss = { dialog = null }
+        )
+        YtPlayerDialog.SUBTITLES -> YtChoiceDialog(
+            title = stringResource(R.string.youtube_subtitles),
+            options = if (captionTracks.isEmpty()) {
+                listOf(stringResource(R.string.youtube_subtitles_none) to false)
+            } else {
+                listOf(
+                    stringResource(R.string.youtube_subtitles_off) to
+                        subtitleLanguage.isBlank()
+                ) + captionTracks.map { track ->
+                    val label = track.languageCode.uppercase() + (if (track.isAutoGenerated) {
+                        " (${stringResource(R.string.youtube_subtitles_auto)})"
+                    } else "")
+                    label to (track.languageCode == subtitleLanguage)
+                }
+            },
+            onPick = { index ->
+                if (captionTracks.isNotEmpty()) {
+                    subtitleLanguage = if (index == 0) "" else {
+                        captionTracks[index - 1].languageCode
+                    }
+                    store.subtitleLanguage = subtitleLanguage
+                }
+                dialog = null
+            },
+            onDismiss = { dialog = null }
+        )
+        YtPlayerDialog.VOLUME -> AlertDialog(
+            onDismissRequest = { dialog = null },
+            title = { Text(stringResource(R.string.youtube_volume)) },
+            text = {
+                Column {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            if (volumePercent == 0) Icons.Default.VolumeOff
+                            else Icons.Default.VolumeUp,
+                            contentDescription = null
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Text("$volumePercent%", fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                    }
+                    Slider(
+                        value = volumePercent.toFloat(),
+                        onValueChange = {
+                            volumePercent = it.toInt().coerceIn(0, 200)
+                            store.volumePercent = volumePercent
+                        },
+                        valueRange = 0f..200f,
+                        colors = SliderDefaults.colors(
+                            thumbColor = YtRed, activeTrackColor = YtRed
+                        )
+                    )
+                    Text(
+                        stringResource(R.string.youtube_volume_boost),
+                        color = YtMuted, fontSize = 13.sp
                     )
                 }
+            },
+            confirmButton = {
+                TextButton(onClick = { dialog = null }) {
+                    Text(stringResource(R.string.youtube_done))
+                }
+            }
+        )
+        null -> Unit
+    }
+
+    if (fullscreen) {
+        playerContent(Modifier.fillMaxSize())
+        return
+    }
+
+    LazyColumn(modifier.fillMaxWidth()) {
+        item { playerContent(Modifier.fillMaxWidth().aspectRatio(16f / 9f)) }
+        item {
+            Column(Modifier.fillMaxWidth().padding(16.dp)) {
+                Text(
+                    deArrow.title.ifBlank { effective.title }, color = Color.White,
+                    fontSize = 19.sp, fontWeight = FontWeight.Bold
+                )
                 val meta = listOf(effective.viewsText, effective.publishedText)
                     .filter { it.isNotBlank() }.joinToString(" • ")
                 if (meta.isNotBlank()) {
@@ -942,8 +1486,16 @@ private fun YouTubeDetail(
                     Text(meta, color = YtMuted, fontSize = 13.sp)
                 }
                 Spacer(Modifier.height(14.dp))
+                // Channel + subscribe, as on YouTube.
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    if (effective.channel.isNotBlank()) {
+                    val avatar = detail?.channelAvatar.orEmpty()
+                    if (avatar.isNotBlank()) {
+                        AsyncImage(
+                            model = avatar, contentDescription = effective.channel,
+                            contentScale = ContentScale.Crop,
+                            modifier = Modifier.size(40.dp).clip(CircleShape)
+                        )
+                    } else if (effective.channel.isNotBlank()) {
                         Box(
                             Modifier.size(40.dp).clip(CircleShape).background(YtChip),
                             contentAlignment = Alignment.Center
@@ -953,15 +1505,18 @@ private fun YouTubeDetail(
                                 color = Color.White, fontWeight = FontWeight.Bold
                             )
                         }
-                        Spacer(Modifier.width(10.dp))
+                    }
+                    Spacer(Modifier.width(10.dp))
+                    Column(Modifier.weight(1f)) {
                         Text(
                             effective.channel, color = Color.White, fontSize = 16.sp,
                             fontWeight = FontWeight.Bold, maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f)
+                            overflow = TextOverflow.Ellipsis
                         )
-                    } else {
-                        Spacer(Modifier.weight(1f))
+                        val subscribers = detail?.subscriberText.orEmpty()
+                        if (subscribers.isNotBlank()) {
+                            Text(subscribers, color = YtMuted, fontSize = 12.sp, maxLines = 1)
+                        }
                     }
                     if (effective.channelId.isNotBlank()) {
                         Button(
@@ -987,67 +1542,59 @@ private fun YouTubeDetail(
                     }
                 }
                 Spacer(Modifier.height(14.dp))
+                // Action row: like / dislike / share / download / save.
+                // Like counts come from Return YouTube Dislike; the vote
+                // itself is local (no Google account is used).
+                val likeCount = (votes?.likes ?: 0L) + (if (vote == 1) 1 else 0)
+                val dislikeCount = (votes?.dislikes ?: 0L) + (if (vote == -1) 1 else 0)
                 Row(
                     Modifier.horizontalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    OutlinedButton(onClick = { showPlaylists = true }) {
-                        Text(
-                            stringResource(R.string.youtube_save_to_playlist),
-                            color = Color.White
-                        )
+                    YtActionPill(
+                        icon = Icons.Default.ThumbUp,
+                        label = if (votes != null) formatYtCount(likeCount)
+                        else stringResource(R.string.youtube_like),
+                        selected = vote == 1
+                    ) {
+                        vote = if (vote == 1) 0 else 1
+                        store.setVote(video.id, vote)
                     }
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(
-                            stringResource(R.string.youtube_sponsorblock) +
-                                if (segments.isNotEmpty()) " (${segments.size})" else "",
-                            color = Color.White, fontSize = 14.sp
-                        )
-                        Spacer(Modifier.width(6.dp))
-                        Switch(
-                            checked = sponsorEnabled,
-                            onCheckedChange = { sponsorEnabled = it }
-                        )
+                    YtActionPill(
+                        icon = Icons.Default.ThumbDown,
+                        label = if (votes != null) formatYtCount(dislikeCount)
+                        else stringResource(R.string.youtube_dislike),
+                        selected = vote == -1
+                    ) {
+                        vote = if (vote == -1) 0 else -1
+                        store.setVote(video.id, vote)
                     }
+                    YtActionPill(
+                        icon = Icons.Default.Share,
+                        label = stringResource(R.string.youtube_share),
+                        selected = false
+                    ) { share() }
+                    YtActionPill(
+                        icon = Icons.Default.Download,
+                        label = stringResource(R.string.youtube_download),
+                        selected = false
+                    ) { download() }
+                    YtActionPill(
+                        icon = Icons.Default.PlaylistAdd,
+                        label = stringResource(R.string.youtube_save_to_playlist),
+                        selected = false
+                    ) { showPlaylists = true }
                 }
-                votes?.let { v ->
+                notice?.let { kind ->
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        "👍 ${v.likes}   👎 ${v.dislikes}",
-                        color = YtMuted, fontSize = 14.sp
+                        stringResource(
+                            if (kind == "started") R.string.youtube_download_started
+                            else R.string.youtube_download_failed
+                        ),
+                        color = JarvisCyan, fontSize = 13.sp
                     )
-                }
-                Row(
-                    Modifier.horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    OutlinedButton(onClick = {
-                        val activity = context as? android.app.Activity
-                        if (activity != null &&
-                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O
-                        ) {
-                            runCatching {
-                                activity.enterPictureInPictureMode(
-                                    android.app.PictureInPictureParams.Builder()
-                                        .setAspectRatio(android.util.Rational(16, 9))
-                                        .build()
-                                )
-                            }
-                        }
-                    }) { Text("PiP", color = Color.White) }
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(
-                            stringResource(R.string.youtube_background_play),
-                            color = Color.White, fontSize = 14.sp
-                        )
-                        Spacer(Modifier.width(6.dp))
-                        Switch(
-                            checked = backgroundPlay,
-                            onCheckedChange = { backgroundPlay = it }
-                        )
-                    }
                 }
                 skippedNote?.let { category ->
                     Spacer(Modifier.height(6.dp))
@@ -1056,21 +1603,98 @@ private fun YouTubeDetail(
                         color = JarvisCyan, fontSize = 13.sp
                     )
                 }
+                // Description, expandable like on YouTube.
                 val description = detail?.description.orEmpty()
                 if (description.isNotBlank()) {
                     Spacer(Modifier.height(14.dp))
                     Box(
                         Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
-                            .background(YtSurface).padding(14.dp)
+                            .background(YtSurface)
+                            .clickable { descriptionExpanded = !descriptionExpanded }
+                            .padding(14.dp)
                     ) {
-                        Text(description, color = Color.White, fontSize = 14.sp)
+                        Column {
+                            Text(
+                                description, color = Color.White, fontSize = 14.sp,
+                                maxLines = if (descriptionExpanded) Int.MAX_VALUE else 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                stringResource(
+                                    if (descriptionExpanded) R.string.youtube_show_less
+                                    else R.string.youtube_show_more
+                                ),
+                                color = YtMuted, fontSize = 13.sp,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
                     }
                 }
+                // Chapters.
+                if (chapters.isNotEmpty()) {
+                    Spacer(Modifier.height(16.dp))
+                    Text(
+                        stringResource(R.string.youtube_chapters),
+                        color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Row(
+                        Modifier.horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        chapters.forEach { chapter ->
+                            YtChipButton(
+                                "${formatYtTime(chapter.startSec * 1000)}  ${chapter.title}",
+                                selected = currentChapter == chapter
+                            ) {
+                                runCatching { player?.seekTo(chapter.startSec * 1000) }
+                                ended = false
+                                controlsVisible = true
+                            }
+                        }
+                    }
+                }
+                Spacer(Modifier.height(18.dp))
+                Text(
+                    stringResource(R.string.youtube_comments) +
+                        (if (comments.isNotEmpty()) "  ${comments.size}" else ""),
+                    color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold
+                )
+                if (commentsLoading) {
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        stringResource(R.string.youtube_comments_loading),
+                        color = YtMuted, fontSize = 14.sp
+                    )
+                } else if (comments.isEmpty()) {
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        stringResource(R.string.youtube_comments_none),
+                        color = YtMuted, fontSize = 14.sp
+                    )
+                    if (detail?.commentsToken?.isNotBlank() == true) {
+                        TextButton(onClick = { commentsTried = false; loadComments() }) {
+                            Text(
+                                stringResource(R.string.youtube_comments_retry),
+                                color = JarvisCyan
+                            )
+                        }
+                    }
+                }
+            }
+        }
+        items(comments, key = { "comment_" + it.id }) { comment ->
+            YtCommentRow(comment = comment, api = api, store = store)
+        }
+        item {
+            Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
                 Spacer(Modifier.height(18.dp))
                 Text(
                     stringResource(R.string.youtube_related),
                     color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold
                 )
+                Spacer(Modifier.height(6.dp))
             }
         }
         // Duplicate lazy keys crash composition; never trust the feed shape.
@@ -1084,7 +1708,7 @@ private fun YouTubeDetail(
                 }
             }
         }
-        items(related, key = { it.id }) { relatedVideo ->
+        items(related, key = { "related_" + it.id }) { relatedVideo ->
             Row(
                 Modifier.fillMaxWidth().clickable { onOpenVideo(relatedVideo) }
                     .padding(horizontal = 16.dp, vertical = 8.dp)
@@ -1185,5 +1809,283 @@ private fun YouTubeDetail(
                 }
             }
         )
+    }
+}
+
+private enum class YtPlayerDialog { QUALITY, SPEED, SUBTITLES, VOLUME }
+
+private val YT_SPEEDS = listOf(0.25f, 0.5f, 0.75f, 1f, 1.25f, 1.5f, 1.75f, 2f)
+
+private fun formatYtTime(ms: Long): String {
+    val totalSec = (ms / 1000).coerceAtLeast(0L)
+    val hours = totalSec / 3600
+    val minutes = (totalSec % 3600) / 60
+    val seconds = totalSec % 60
+    return if (hours > 0) {
+        "%d:%02d:%02d".format(hours, minutes, seconds)
+    } else {
+        "%d:%02d".format(minutes, seconds)
+    }
+}
+
+private fun formatYtCount(count: Long): String = when {
+    count >= 1_000_000_000 -> "%.1fB".format(count / 1_000_000_000.0)
+    count >= 1_000_000 -> "%.1fM".format(count / 1_000_000.0)
+    count >= 1_000 -> "%.1fK".format(count / 1_000.0)
+    else -> count.toString()
+}
+
+@Composable
+private fun YtPlayerIcon(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    description: String,
+    size: androidx.compose.ui.unit.Dp = 26.dp,
+    onClick: () -> Unit
+) {
+    Icon(
+        icon, contentDescription = description, tint = Color.White,
+        modifier = Modifier.clip(CircleShape).clickable { onClick() }
+            .padding(8.dp).size(size)
+    )
+}
+
+@Composable
+private fun YtPlayerChip(label: String, onClick: () -> Unit) {
+    Text(
+        label, color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+        modifier = Modifier.clip(RoundedCornerShape(14.dp))
+            .background(Color.White.copy(alpha = 0.18f))
+            .clickable { onClick() }
+            .padding(horizontal = 10.dp, vertical = 6.dp)
+    )
+}
+
+@Composable
+private fun YtActionPill(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    label: String,
+    selected: Boolean,
+    onClick: () -> Unit
+) {
+    Row(
+        Modifier.clip(RoundedCornerShape(20.dp))
+            .background(if (selected) Color.White else YtChip)
+            .clickable { onClick() }
+            .padding(horizontal = 14.dp, vertical = 9.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(
+            icon, contentDescription = label,
+            tint = if (selected) Color.Black else Color.White,
+            modifier = Modifier.size(18.dp)
+        )
+        Spacer(Modifier.width(7.dp))
+        Text(
+            label,
+            color = if (selected) Color.Black else Color.White,
+            fontSize = 14.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
+        )
+    }
+}
+
+@Composable
+private fun YtChoiceDialog(
+    title: String,
+    options: List<Pair<String, Boolean>>,
+    onPick: (Int) -> Unit,
+    onDismiss: () -> Unit
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                options.forEachIndexed { index, (label, selected) ->
+                    Row(
+                        Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp))
+                            .clickable { onPick(index) }
+                            .padding(horizontal = 10.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            if (selected) "●" else "○",
+                            color = if (selected) YtRed else YtMuted, fontSize = 16.sp
+                        )
+                        Spacer(Modifier.width(12.dp))
+                        Text(
+                            label, fontSize = 16.sp,
+                            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
+                        )
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) {
+                Text(stringResource(R.string.youtube_cancel))
+            }
+        }
+    )
+}
+
+@Composable
+private fun YtCommentRow(comment: YtComment, api: YouTubeApi, store: YouTubeStore) {
+    val scope = rememberCoroutineScope()
+    var expanded by remember(comment.id) { mutableStateOf(false) }
+    var liked by remember(comment.id) { mutableStateOf(store.commentLiked(comment.id)) }
+    var replies by remember(comment.id) { mutableStateOf<List<YtComment>>(emptyList()) }
+    var repliesShown by remember(comment.id) { mutableStateOf(false) }
+    var repliesLoading by remember(comment.id) { mutableStateOf(false) }
+
+    Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)) {
+        Row(verticalAlignment = Alignment.Top) {
+            if (comment.authorAvatar.isNotBlank()) {
+                AsyncImage(
+                    model = comment.authorAvatar, contentDescription = comment.author,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.size(36.dp).clip(CircleShape)
+                )
+            } else {
+                Box(
+                    Modifier.size(36.dp).clip(CircleShape).background(YtChip),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        comment.author.removePrefix("@").take(1).uppercase(),
+                        color = Color.White, fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                val header = listOf(comment.author, comment.publishedText)
+                    .filter { it.isNotBlank() }.joinToString("  •  ")
+                if (header.isNotBlank()) {
+                    Text(header, color = YtMuted, fontSize = 12.sp, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis)
+                }
+                Text(
+                    comment.text, color = Color.White, fontSize = 14.sp,
+                    maxLines = if (expanded) Int.MAX_VALUE else 3,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.clickable { expanded = !expanded }
+                )
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(16.dp),
+                    modifier = Modifier.padding(top = 6.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier.clip(RoundedCornerShape(12.dp))
+                            .clickable {
+                                liked = !liked
+                                store.setCommentLiked(comment.id, liked)
+                            }
+                            .padding(horizontal = 6.dp, vertical = 4.dp)
+                    ) {
+                        Icon(
+                            Icons.Default.ThumbUp,
+                            contentDescription = stringResource(R.string.youtube_like),
+                            tint = if (liked) Color.White else YtMuted,
+                            modifier = Modifier.size(15.dp)
+                        )
+                        if (comment.likesText.isNotBlank()) {
+                            Spacer(Modifier.width(5.dp))
+                            Text(comment.likesText, color = YtMuted, fontSize = 12.sp)
+                        }
+                    }
+                    if (comment.repliesToken.isNotBlank() || comment.replyCount > 0) {
+                        Text(
+                            if (repliesShown) {
+                                stringResource(R.string.youtube_hide_replies)
+                            } else {
+                                stringResource(R.string.youtube_replies) +
+                                    (if (comment.replyCount > 0) " (${comment.replyCount})" else "")
+                            },
+                            color = JarvisCyan, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                            modifier = Modifier.clip(RoundedCornerShape(12.dp))
+                                .clickable {
+                                    if (repliesShown) {
+                                        repliesShown = false
+                                    } else if (replies.isNotEmpty()) {
+                                        repliesShown = true
+                                    } else if (!repliesLoading) {
+                                        repliesLoading = true
+                                        scope.launch {
+                                            replies = runCatching {
+                                                api.commentReplies(comment.repliesToken)
+                                            }.getOrDefault(emptyList())
+                                            repliesLoading = false
+                                            repliesShown = true
+                                        }
+                                    }
+                                }
+                                .padding(horizontal = 6.dp, vertical = 4.dp)
+                        )
+                    }
+                }
+                if (repliesLoading) {
+                    Text(
+                        stringResource(R.string.youtube_comments_loading),
+                        color = YtMuted, fontSize = 13.sp,
+                        modifier = Modifier.padding(top = 6.dp)
+                    )
+                }
+                if (repliesShown) {
+                    replies.forEach { reply ->
+                        Row(
+                            Modifier.fillMaxWidth().padding(top = 10.dp),
+                            verticalAlignment = Alignment.Top
+                        ) {
+                            if (reply.authorAvatar.isNotBlank()) {
+                                AsyncImage(
+                                    model = reply.authorAvatar,
+                                    contentDescription = reply.author,
+                                    contentScale = ContentScale.Crop,
+                                    modifier = Modifier.size(28.dp).clip(CircleShape)
+                                )
+                            } else {
+                                Box(
+                                    Modifier.size(28.dp).clip(CircleShape).background(YtChip),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Text(
+                                        reply.author.removePrefix("@").take(1).uppercase(),
+                                        color = Color.White, fontSize = 12.sp,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                }
+                            }
+                            Spacer(Modifier.width(8.dp))
+                            Column(Modifier.weight(1f)) {
+                                val replyHeader = listOf(reply.author, reply.publishedText)
+                                    .filter { it.isNotBlank() }.joinToString("  •  ")
+                                if (replyHeader.isNotBlank()) {
+                                    Text(replyHeader, color = YtMuted, fontSize = 11.sp,
+                                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                }
+                                Text(reply.text, color = Color.White, fontSize = 13.sp)
+                                if (reply.likesText.isNotBlank()) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier.padding(top = 4.dp)
+                                    ) {
+                                        Icon(
+                                            Icons.Default.ThumbUp,
+                                            contentDescription = null, tint = YtMuted,
+                                            modifier = Modifier.size(13.dp)
+                                        )
+                                        Spacer(Modifier.width(4.dp))
+                                        Text(reply.likesText, color = YtMuted, fontSize = 11.sp)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
     }
 }

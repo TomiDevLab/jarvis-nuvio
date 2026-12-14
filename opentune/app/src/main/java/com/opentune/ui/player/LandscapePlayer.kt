@@ -97,6 +97,10 @@ internal fun LandscapePlayer(
     onSignal: () -> Unit,
     onLyrics: () -> Unit,
     onQueue: () -> Unit,
+    /** The Audio/Video/Lyrics switch state and actions (remembered choice). */
+    lyricsSelected: Boolean = false,
+    onAudioMode: () -> Unit = {},
+    onVideoMode: (Boolean) -> Unit = actions.setVideoMode,
     /** Lyrics or the queue, shown in the cover's place; null shows the cover. */
     side: (@Composable () -> Unit)? = null,
     /** Off while the full lyrics are on the left, so the lines aren't shown twice. */
@@ -210,15 +214,18 @@ internal fun LandscapePlayer(
                 }
                 TimeBar(position, state.durationMs, actions.seekTo)
                 // The Song | Video switch, as on the upright player, beside the quality.
-                if (state.ui.sourcePill || state.videoAvailable) Row(
+                Row(
                     Modifier.align(Alignment.CenterHorizontally),
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    if (state.videoAvailable) SongVideoToggle(
-                        state.videoMode, actions.setVideoMode,
+                    SongVideoToggle(
+                        state.videoMode, onVideoMode,
                         isEpisode = com.opentune.data.podcasts.Podcasts.isEpisode(song.videoId) || com.opentune.data.podcasts.PodcastFeeds.isFeedEpisode(song.videoId) ||
                             com.opentune.data.audiobooks.Audiobooks.isChapter(song.videoId),
+                        lyricsSelected = lyricsSelected,
+                        onLyrics = onLyrics,
+                        onAudio = onAudioMode,
                     )
                     if (state.ui.sourcePill) SourceQualityBadge(song.videoId, state.audioFormat, onClick = onSignal)
                 }

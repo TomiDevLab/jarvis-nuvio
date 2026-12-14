@@ -28,8 +28,12 @@ class UpdateDownloadStore @Inject constructor(
     private val downloadMutex = Mutex()
 
     fun destinationFor(update: AppUpdate): File {
+        // Asset names are identical across releases (JarvisNuvio-arm64-v8a.apk), so the
+        // release tag must be part of the file name: a stale APK from an older release
+        // (possibly with the pre-rename package identity) can then never be reused.
+        val safeTag = update.tag.replace(Regex("[^a-zA-Z0-9._-]"), "_")
         val safeName = update.assetName.replace(Regex("[^a-zA-Z0-9._-]"), "_")
-        return File(updatesDir, safeName)
+        return File(updatesDir, "$safeTag-$safeName")
     }
 
     /** Returns the already downloaded APK for this release, or null when it is missing or incomplete. */
@@ -38,7 +42,18 @@ class UpdateDownloadStore @Inject constructor(
         if (tag != update.tag) return null
         val file = File(path)
         val expectedSize = update.assetSizeBytes
-        return file.takeIf { it.exists() && (expectedSize == null || it.length() == expectedSize) }
+        val candidate = file.takeIf { it.exists() && (expectedSize == null || it.length() == expectedSize) }
+            ?: return null
+        // Self-heal: a cached file that does not update this exact app (wrong package,
+        // signature or not newer) is discarded so a fresh copy is downloaded instead of
+        // showing "update belongs to another app" forever.
+        return if (runCatching { ApkInstaller.verifyUpdateApk(context, candidate) }.isSuccess) {
+            candidate
+        } else {
+            candidate.delete()
+            updatePreferences.setDownloadedUpdate(null, null)
+            null
+        }
     }
 
     /** Returns the downloaded APK when it is for a version newer than the installed one. */
@@ -55,11 +70,23 @@ class UpdateDownloadStore @Inject constructor(
     ): Result<File> = downloadMutex.withLock {
         downloadedFileFor(update)?.let { return@withLock Result.success(it) }
         val destination = destinationFor(update)
-        apkDownloader.download(update.assetUrl, destination, update.assetSha256, onProgress)
-            .onSuccess { file ->
-                updatesDir.listFiles()?.filter { it != file }?.forEach { it.delete() }
-                updatePreferences.setDownloadedUpdate(update.tag, file.absolutePath)
+        var result = apkDownloader.download(update.assetUrl, destination, update.assetSha256, onProgress)
+        // Verify identity right after download; on mismatch discard and retry once fresh.
+        if (result.isSuccess && runCatching { ApkInstaller.verifyUpdateApk(context, destination) }.isFailure) {
+            destination.delete()
+            result = apkDownloader.download(update.assetUrl, destination, update.assetSha256, onProgress)
+            if (result.isSuccess) {
+                runCatching { ApkInstaller.verifyUpdateApk(context, destination) }
+                    .onFailure { error ->
+                        destination.delete()
+                        return@withLock Result.failure(error)
+                    }
             }
+        }
+        result.onSuccess { file ->
+            updatesDir.listFiles()?.filter { it != file }?.forEach { it.delete() }
+            updatePreferences.setDownloadedUpdate(update.tag, file.absolutePath)
+        }
     }
 
     /** Drops the downloaded APK once it is installed, outdated, or no longer wanted. */

@@ -235,6 +235,9 @@ jobs:
           APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
           BASE_CODE=$(grep -m1 -E "^\s*versionCode = " app/build.gradle.kts | grep -oE "[0-9]+")
           EXPECTED_CODE=$((BASE_CODE * 100 + ${{ github.run_number }}))
+          # Pinned signing certificate: if this ever changes, updates stop updating the
+          # installed app, so the build must fail instead of publishing.
+          EXPECTED_CERT="e2c9a67239c6297fb28a28b72a088ad32cff8aeb94e0157b02d22ee7aeb5cbd8"
           CERT=""
           for apk in out/*.apk; do
             BADGING=$("$AAPT2" dump badging "$apk" | head -1)
@@ -243,6 +246,7 @@ jobs:
             echo "$BADGING" | grep -q "versionCode='$EXPECTED_CODE'" || { echo "::error::$apk versionCode != $EXPECTED_CODE"; exit 1; }
             DIGEST=$("$APKSIGNER" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
             echo "$apk cert $DIGEST"
+            if [ "$DIGEST" != "$EXPECTED_CERT" ]; then echo "::error::$apk signing certificate changed ($DIGEST)"; exit 1; fi
             if [ -z "$CERT" ]; then CERT="$DIGEST"; elif [ "$CERT" != "$DIGEST" ]; then echo "::error::$apk signature differs"; exit 1; fi
           done
           echo "APK identity OK (code $EXPECTED_CODE)"

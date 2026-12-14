@@ -838,6 +838,45 @@ fun PlayerLayout(
             else -> paneName = next.name
         }
     }
+    // Audio / Video / Lyrics-text choice: one switch in the player,
+    // remembered across songs and restarts. Video needs a music video on
+    // the song; lyrics is text only. The audio itself never stops for a
+    // mode change and keeps playing in the background (playback service).
+    fun persistViewMode(mode: String) {
+        AppSettings.updatePlayback { it.copy(playerViewMode = mode) }
+    }
+    fun selectAudioMode() {
+        persistViewMode("audio")
+        actions.setVideoMode(false)
+        if (pane == Pane.LYRICS) toggle(Pane.LYRICS)
+    }
+    fun selectVideoMode(on: Boolean) {
+        persistViewMode(if (on) "video" else "audio")
+        if (on && pane == Pane.LYRICS) toggle(Pane.LYRICS)
+        // Only swap the stream when this song actually has a video; the
+        // remembered choice applies itself when one becomes available.
+        if (!on || state.videoAvailable) actions.setVideoMode(on)
+    }
+    fun selectLyricsMode() {
+        persistViewMode("lyrics")
+        actions.setVideoMode(false)
+        if (pane != Pane.LYRICS) toggle(Pane.LYRICS)
+    }
+    // Apply the remembered choice to each song (and when its video turns
+    // out to exist), without fighting a manual pane swipe in between.
+    LaunchedEffect(state.song.videoId, state.videoAvailable) {
+        when (AppSettings.playback.value.playerViewMode) {
+            "video" -> if (state.videoAvailable && !state.videoMode) {
+                if (pane == Pane.LYRICS) toggle(Pane.LYRICS)
+                actions.setVideoMode(true)
+            }
+            "lyrics" -> {
+                if (state.videoMode) actions.setVideoMode(false)
+                if (pane != Pane.LYRICS) toggle(Pane.LYRICS)
+            }
+            else -> if (state.videoMode) actions.setVideoMode(false)
+        }
+    }
     // The phone's back button steps out of a list pane to the cover first, the same
     // way the pane's own button does; only a press on the cover leaves the player.
     androidx.activity.compose.BackHandler(enabled = atRest && pane != Pane.COVER) {
@@ -1315,7 +1354,10 @@ fun PlayerLayout(
                             onLike = { LibraryStore.setLiked(current, !isLiked) },
                             onMore = { showMenu = true },
                             onSignal = { showSignal = true },
-                            onLyrics = { toggle(Pane.LYRICS) },
+                            onLyrics = { selectLyricsMode() },
+                            lyricsSelected = pane == Pane.LYRICS,
+                            onAudioMode = { selectAudioMode() },
+                            onVideoMode = { on -> selectVideoMode(on) },
                             onQueue = { toggle(Pane.QUEUE) },
                             showLines = state.ui.lyricsPreview && pane != Pane.LYRICS,
                             videoSurface = inlineVideo,
@@ -1750,12 +1792,12 @@ fun PlayerLayout(
                                             ) { videoPane() } else videoPane()
                                         }
                                     }
-                                    if (state.videoAvailable) {
+                                    run {
                                         Spacer(Modifier.height(14.dp))
                                         Box(Modifier.fillMaxWidth()) {
                                             SongVideoToggle(
                                                 state.videoMode,
-                                                actions.setVideoMode,
+                                                { on -> selectVideoMode(on) },
                                                 Modifier.align(Alignment.Center)
                                                     .swipeRegion(swipeRegions, "song/video toggle", on = pane == Pane.COVER)
                                                     .onGloballyPositioned {
@@ -1768,7 +1810,10 @@ fun PlayerLayout(
                                                     .graphicsLayer {
                                                         alpha = if (flight.active && toggleHome != null) 0f else 1f
                                                     },
-                                                isEpisode = isEpisode
+                                                isEpisode = isEpisode,
+                                                lyricsSelected = pane == Pane.LYRICS,
+                                                onLyrics = { selectLyricsMode() },
+                                                onAudio = { selectAudioMode() }
                                             )
                                             // The small window and the whole screen ride on the
                                             // picture itself now, in the cover pane.
@@ -2528,7 +2573,7 @@ fun PlayerLayout(
                             // way: like the title, it is drawn again here, over the flight, at
                             // the place it holds at rest, on the cover page's own fade. (The
                             // grab pill below is drawn over everything still.)
-                            if (flying && !landscape && state.videoAvailable) toggleHome?.let { home ->
+                            if (flying && !landscape) toggleHome?.let { home ->
                                 Box(
                                     Modifier
                                         .layout { measurable, _ ->
@@ -2544,7 +2589,13 @@ fun PlayerLayout(
                                             alpha = (1f - paneProgress() * 1.6f).coerceIn(0f, 1f)
                                         },
                                 ) {
-                                    SongVideoToggle(state.videoMode, actions.setVideoMode, isEpisode = isEpisode)
+                                    SongVideoToggle(
+                                        state.videoMode, { on -> selectVideoMode(on) },
+                                        isEpisode = isEpisode,
+                                        lyricsSelected = pane == Pane.LYRICS,
+                                        onLyrics = { selectLyricsMode() },
+                                        onAudio = { selectAudioMode() }
+                                    )
                                 }
                             }
                         }

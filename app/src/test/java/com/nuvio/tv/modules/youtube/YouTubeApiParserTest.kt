@@ -113,4 +113,65 @@ class YouTubeApiParserTest {
         val noCategory = YouTubeApi.parseDetail(JsonParser.parseString("{}"), "x")
         assertEquals("", noCategory.category)
     }
+
+    @Test
+    fun `comments with replies token are parsed`() {
+        val json = """
+        {"onResponseReceivedEndpoints":[{"appendContinuationItemsAction":{"continuationItems":[
+          {"commentThreadRenderer":{
+            "comment":{"commentRenderer":{
+              "commentId":"Ugw123",
+              "authorText":{"simpleText":"@fan"},
+              "contentText":{"runs":[{"text":"Great "},{"text":"video"}]},
+              "voteCount":{"simpleText":"1.2K"},
+              "publishedTimeText":{"runs":[{"text":"2 days ago"}]},
+              "authorThumbnail":{"thumbnails":[{"url":"https://example.com/a.jpg"}]}
+            }},
+            "replies":{"commentRepliesRenderer":{
+              "viewReplies":{"buttonRenderer":{"text":{"runs":[{"text":"3 replies"}]}}},
+              "contents":[{"continuationItemRenderer":{"continuationEndpoint":
+                {"continuationCommand":{"token":"REPLIES_TOKEN"}}}}]
+            }}
+          }}
+        ]}}]}
+        """.trimIndent()
+        val comments = YouTubeApi.parseComments(JsonParser.parseString(json))
+        assertEquals(1, comments.size)
+        assertEquals("@fan", comments[0].author)
+        assertEquals("Great video", comments[0].text)
+        assertEquals("1.2K", comments[0].likesText)
+        assertEquals(3, comments[0].replyCount)
+        assertEquals("REPLIES_TOKEN", comments[0].repliesToken)
+        assertTrue(YouTubeApi.parseComments(JsonParser.parseString("{}")).isEmpty())
+    }
+
+    @Test
+    fun `description chapters need at least two timestamps`() {
+        val chapters = YouTubeApi.parseDescriptionChapters(
+            "Intro text\n0:00 Start\n1:30 Middle part\n1:02:03 End"
+        )
+        assertEquals(3, chapters.size)
+        assertEquals(0L, chapters[0].startSec)
+        assertEquals(90L, chapters[1].startSec)
+        assertEquals(3723L, chapters[2].startSec)
+        assertTrue(YouTubeApi.parseDescriptionChapters("see 1:30 here").isEmpty())
+    }
+
+    @Test
+    fun `detail carries comments token and chapters`() {
+        val json = """
+        {"contents":[
+          {"itemSectionRenderer":{"targetId":"comments-section","contents":[
+            {"continuationItemRenderer":{"continuationEndpoint":
+              {"continuationCommand":{"token":"COMMENTS_TOKEN"}}}}
+          ]}},
+          {"chapterRenderer":{"title":{"simpleText":"Intro"},"timeRangeStartMillis":0}},
+          {"chapterRenderer":{"title":{"simpleText":"Main"},"timeRangeStartMillis":60000}}
+        ]}
+        """.trimIndent()
+        val detail = YouTubeApi.parseDetail(JsonParser.parseString(json), "dQw4w9WgXcQ")
+        assertEquals("COMMENTS_TOKEN", detail.commentsToken)
+        assertEquals(2, detail.chapters.size)
+        assertEquals(60L, detail.chapters[1].startSec)
+    }
 }

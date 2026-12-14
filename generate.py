@@ -166,7 +166,10 @@ for code,(name,lang) in COUNTRIES.items():
                              or 70<=m["_runtime"]<=155]
                         if len(fit)>=10: good=fit
                     if len(good)>=10: items=good
-                    items=sorted(items, key=lambda m:-(m.get("imdbRating") or 0))
+                    # Popularity order with a rating boost, so an obscure
+                    # 9.3 documentary does not outrank tonight's big title.
+                    items=[m for _,m in sorted(enumerate(items),
+                        key=lambda p:-((p[1].get("imdbRating") or 0)-p[0]*0.04))]
                 items=items[:limit]
                 if cid=="trendy": pool=items
             # dedupe keep order

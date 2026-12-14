@@ -106,23 +106,6 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt23148340",
-   "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nokturno",
@@ -155,6 +138,23 @@
     "Thriller"
    ],
    "runtime": "55 min"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt27995113",

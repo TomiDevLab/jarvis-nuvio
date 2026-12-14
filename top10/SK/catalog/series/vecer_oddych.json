@@ -32,6 +32,22 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt1632701",
+   "type": "series",
+   "name": "Kravaťáci",
+   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt8907334",
    "type": "series",
    "name": "The Lost Tapes",
@@ -51,20 +67,21 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt1632701",
+   "id": "tt13210838",
    "type": "series",
-   "name": "Kravaťáci",
-   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
-   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
-   "releaseInfo": "2011",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
+    "Krimi",
     "Dráma"
    ],
-   "runtime": "44 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt40197357",
@@ -81,23 +98,6 @@
     "Dráma"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt26933824",

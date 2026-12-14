@@ -1,40 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0103064",
-   "type": "movie",
-   "name": "Terminátor 2: Deň zúčtovania",
-   "poster": "https://images.justwatch.com/poster/292128109/s332/terminator-2-den-zuctovania.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307125771/s1920/terminator-2-den-zuctovania.jpg",
-   "description": "Desať rokov po neúspešnom pokuse zabiť Sarah Connorovú, matku budúceho vodcu ľudstva vo vojne proti strojom, sa do Los Angeles vracia z budúcnosti nový Terminátor, typ T-1000, aby zlikvidoval už narodeného Johna Connora. Dospelý Connor v roku 2029 na svoju ochranu posiela do minulosti druhého terminátora T-800. Oba stroje nezávisle od seba pátrajú tínedžerovi Johnovi, ktorý zakrátko zistí, že T-800 je naprogramovaný na jeho ochranu a s jeho pomocou oslobodí svoju matku z psychiatrického ústavu, kde ju liečia z údajnej schizofrénie. T-800 obom vysvetlí, čo prinesie budúcnosť - tú však možno zmeniť... Teda, samozrejme, len ak sa im podarí uniknúť nemilosrdnému a zdanlivo nezničiteľnému T-1000!",
-   "releaseInfo": "1991",
-   "imdbRating": 8.6,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "137 min"
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
-  },
-  {
    "id": "tt33764258",
    "type": "movie",
    "name": "Odysea",
@@ -52,6 +18,23 @@
    "runtime": "173 min"
   },
   {
+   "id": "tt0103064",
+   "type": "movie",
+   "name": "Terminátor 2: Deň zúčtovania",
+   "poster": "https://images.justwatch.com/poster/292128109/s332/terminator-2-den-zuctovania.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307125771/s1920/terminator-2-den-zuctovania.jpg",
+   "description": "Desať rokov po neúspešnom pokuse zabiť Sarah Connorovú, matku budúceho vodcu ľudstva vo vojne proti strojom, sa do Los Angeles vracia z budúcnosti nový Terminátor, typ T-1000, aby zlikvidoval už narodeného Johna Connora. Dospelý Connor v roku 2029 na svoju ochranu posiela do minulosti druhého terminátora T-800. Oba stroje nezávisle od seba pátrajú tínedžerovi Johnovi, ktorý zakrátko zistí, že T-800 je naprogramovaný na jeho ochranu a s jeho pomocou oslobodí svoju matku z psychiatrického ústavu, kde ju liečia z údajnej schizofrénie. T-800 obom vysvetlí, čo prinesie budúcnosť - tú však možno zmeniť... Teda, samozrejme, len ak sa im podarí uniknúť nemilosrdnému a zdanlivo nezničiteľnému T-1000!",
+   "releaseInfo": "1991",
+   "imdbRating": 8.6,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "137 min"
+  },
+  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Posledná šanca",
@@ -67,6 +50,23 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt1130884",
@@ -120,24 +120,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt0181689",
-   "type": "movie",
-   "name": "Minority Report",
-   "poster": "https://images.justwatch.com/poster/195351229/s332/minority-report.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324606453/s1920/minority-report.jpg",
-   "description": "Píše sa rok 2054. Washingtone DC je zbavený kriminality. Budúcnosť je svetlá. Vina je potrestaná skôr, než k zločinu vôbec dôjde. PreKrim, elitná jednotka Ministerstva spravodlivosti, dokáže vražde zabrániť vďaka trom jasnovidcom, psychotronickým osobnostiam, ktoré neomylne určia páchateľa. Je to najmodernejšia obrana proti zločinu, dokonalý systém. Veliteľ jednotky PreKrim John Andertona má dobrý dôvod pracovať na tejto vízii zo všetkých síl. Jeho motívom je ušetriť tisícky ľudí tragédie, akú sám prežil.",
-   "releaseInfo": "2002",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "145 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -170,6 +152,24 @@
     "Sci-Fi"
    ],
    "runtime": "142 min"
+  },
+  {
+   "id": "tt0181689",
+   "type": "movie",
+   "name": "Minority Report",
+   "poster": "https://images.justwatch.com/poster/195351229/s332/minority-report.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324606453/s1920/minority-report.jpg",
+   "description": "Píše sa rok 2054. Washingtone DC je zbavený kriminality. Budúcnosť je svetlá. Vina je potrestaná skôr, než k zločinu vôbec dôjde. PreKrim, elitná jednotka Ministerstva spravodlivosti, dokáže vražde zabrániť vďaka trom jasnovidcom, psychotronickým osobnostiam, ktoré neomylne určia páchateľa. Je to najmodernejšia obrana proti zločinu, dokonalý systém. Veliteľ jednotky PreKrim John Andertona má dobrý dôvod pracovať na tejto vízii zo všetkých síl. Jeho motívom je ušetriť tisícky ľudí tragédie, akú sám prežil.",
+   "releaseInfo": "2002",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "145 min"
   },
   {
    "id": "tt0457939",

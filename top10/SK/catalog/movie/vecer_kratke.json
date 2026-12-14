@@ -67,22 +67,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -97,6 +81,22 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt0319343",
@@ -135,6 +135,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -153,23 +170,6 @@
     "Európsky"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
   },
   {
    "id": "tt27681354",

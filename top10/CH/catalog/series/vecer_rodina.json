@@ -78,6 +78,26 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt4902964",
+   "type": "series",
+   "name": "Rapunzel - Die Serie",
+   "poster": "https://images.justwatch.com/poster/63655063/s332/Rapunzel-Die-Serie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/11991616/s1920/Rapunzel-Die-Serie.jpg",
+   "description": "Serienfortsetzung des Disneyfilms „Rapunzel – Neu verföhnt“: Nachdem Rapunzel durch ein mysteriöses Ereignis ihre magischen, langen blonden Haare wiederbekommen hat, versuchen sie und ihre Freunde herauszufinden, wie es dazu kommen konnte – und ob es eine Möglichkeit gibt, sie wieder loszuwerden. Denn der wallende Kopfschmuck erweist sich als ziemlich – nun ja – eigensinnig.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "25 min"
+  },
+  {
    "id": "tt0063950",
    "type": "series",
    "name": "Scooby Doo, wo bist du?",
@@ -113,26 +133,6 @@
     "Reality"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt4902964",
-   "type": "series",
-   "name": "Rapunzel - Die Serie",
-   "poster": "https://images.justwatch.com/poster/63655063/s332/Rapunzel-Die-Serie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/11991616/s1920/Rapunzel-Die-Serie.jpg",
-   "description": "Serienfortsetzung des Disneyfilms „Rapunzel – Neu verföhnt“: Nachdem Rapunzel durch ein mysteriöses Ereignis ihre magischen, langen blonden Haare wiederbekommen hat, versuchen sie und ihre Freunde herauszufinden, wie es dazu kommen konnte – und ob es eine Möglichkeit gibt, sie wieder loszuwerden. Denn der wallende Kopfschmuck erweist sich als ziemlich – nun ja – eigensinnig.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "25 min"
   },
   {
    "id": "tt1442464",
@@ -172,25 +172,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0414766",
-   "type": "series",
-   "name": "Rebelde",
-   "poster": "https://images.justwatch.com/poster/175370884/s332/Rebelde-2004.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/293493579/s1920/Rebelde-2004.jpg",
-   "description": "Sechs Teenager mit unterschiedlichen Lebenswegen und Persönlichkeiten besuchen ein angesehenes Privatgymnasium. Ihre gemeinsame Leidenschaft ist die Musik.\n",
-   "releaseInfo": "2004",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Hudobný",
-    "Romantický"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson: Die Serie",
@@ -208,6 +189,25 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt0414766",
+   "type": "series",
+   "name": "Rebelde",
+   "poster": "https://images.justwatch.com/poster/175370884/s332/Rebelde-2004.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/293493579/s1920/Rebelde-2004.jpg",
+   "description": "Sechs Teenager mit unterschiedlichen Lebenswegen und Persönlichkeiten besuchen ein angesehenes Privatgymnasium. Ihre gemeinsame Leidenschaft ist die Musik.\n",
+   "releaseInfo": "2004",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Hudobný",
+    "Romantický"
+   ],
+   "runtime": "43 min"
   }
  ]
 }

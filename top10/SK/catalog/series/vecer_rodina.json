@@ -20,29 +20,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt3718778",
-   "type": "series",
-   "name": "Za stenou záhrady",
-   "poster": "https://images.justwatch.com/poster/86693805/s332/over-the-garden-wall.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321029763/s1920/over-the-garden-wall.jpg",
-   "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.7,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Hudobný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "11 min"
-  },
-  {
    "id": "tt5421602",
    "type": "series",
    "name": "Anna zo Zeleného domu",
@@ -98,6 +75,29 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt3718778",
+   "type": "series",
+   "name": "Za stenou záhrady",
+   "poster": "https://images.justwatch.com/poster/86693805/s332/over-the-garden-wall.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321029763/s1920/over-the-garden-wall.jpg",
+   "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
+   "releaseInfo": "2014",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Hudobný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "11 min"
   },
   {
    "id": "tt0206512",
@@ -156,39 +156,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "The Amazing Race",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
-   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -208,6 +175,23 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "The Amazing Race",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
+   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt2580046",
@@ -230,24 +214,20 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt9018736",
+   "id": "tt1442464",
    "type": "series",
-   "name": "Avatar: Posledný vládca vetra",
-   "poster": "https://images.justwatch.com/poster/312101799/s332/avatar-the-last-airbender-2024.jpg",
+   "name": "Taká obyčajná rodinka",
+   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348353586/s1920/avatar-the-last-airbender-2024.jpg",
-   "description": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
+   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Rodinný"
    ],
-   "runtime": "59 min"
+   "runtime": "21 min"
   },
   {
    "id": "tt12324366",
@@ -267,6 +247,26 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt9018736",
+   "type": "series",
+   "name": "Avatar: Posledný vládca vetra",
+   "poster": "https://images.justwatch.com/poster/312101799/s332/avatar-the-last-airbender-2024.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348353586/s1920/avatar-the-last-airbender-2024.jpg",
+   "description": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "59 min"
   }
  ]
 }

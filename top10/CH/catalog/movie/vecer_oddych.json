@@ -34,22 +34,21 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt7131622",
+   "id": "tt14173636",
    "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dokumentárny",
     "Dráma",
-    "Thriller"
+    "Romantický"
    ],
-   "runtime": "162 min"
+   "runtime": "107 min"
   },
   {
    "id": "tt0314331",
@@ -69,21 +68,22 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt14173636",
+   "id": "tt7131622",
    "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
    "genres": [
     "Komédia",
+    "Dokumentárny",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "107 min"
+   "runtime": "162 min"
   },
   {
    "id": "tt1756855",
@@ -138,24 +138,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt12299608",
-   "type": "movie",
-   "name": "Mickey 17",
-   "poster": "https://images.justwatch.com/poster/328851746/s332/mickey-17.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331825161/s1920/mickey-17.jpg",
-   "description": "Mickey Barnes, der unvermutete Held der Geschichte, befindet sich in einer außergewöhnlichen Situation, denn sein Arbeitgeber verlangt von ihm die ultimative Hingabe an den Job: Mickey verdient sich seinen Lebensunterhalt, indem er stirbt ...",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "137 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Warrior Kid",
@@ -173,24 +155,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt4357198",
-   "type": "movie",
-   "name": "How to Make a Killing: Todsicheres Erbe",
-   "poster": "https://images.justwatch.com/poster/346650440/s332/how-to-make-a-killing-todsicheres-erbe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338965566/s1920/how-to-make-a-killing-todsicheres-erbe.jpg",
-   "description": "Ein junger Mann schmiedet einen mörderischen Plan, um an das Vermögen seiner Familie zu gelangen.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
   },
   {
    "id": "tt28996126",
@@ -211,6 +175,42 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt12299608",
+   "type": "movie",
+   "name": "Mickey 17",
+   "poster": "https://images.justwatch.com/poster/328851746/s332/mickey-17.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331825161/s1920/mickey-17.jpg",
+   "description": "Mickey Barnes, der unvermutete Held der Geschichte, befindet sich in einer außergewöhnlichen Situation, denn sein Arbeitgeber verlangt von ihm die ultimative Hingabe an den Job: Mickey verdient sich seinen Lebensunterhalt, indem er stirbt ...",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt4357198",
+   "type": "movie",
+   "name": "How to Make a Killing: Todsicheres Erbe",
+   "poster": "https://images.justwatch.com/poster/346650440/s332/how-to-make-a-killing-todsicheres-erbe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338965566/s1920/how-to-make-a-killing-todsicheres-erbe.jpg",
+   "description": "Ein junger Mann schmiedet einen mörderischen Plan, um an das Vermögen seiner Familie zu gelangen.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -223,22 +223,6 @@
    "genres": [
     "Komédia",
     "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
-   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
     "Romantický"
    ],
    "runtime": "110 min"
@@ -261,6 +245,22 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
+   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
+   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
   }
  ]
 }

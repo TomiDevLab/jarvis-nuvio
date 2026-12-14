@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -18,23 +35,6 @@
     "Fantasy"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "43 min"
   },
   {
    "id": "tt0121955",
@@ -70,21 +70,6 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt1439629",
-   "type": "series",
-   "name": " Community",
-   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
-   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -101,39 +86,19 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt1439629",
    "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "name": " Community",
+   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
+   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
    "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Komédia"
    ],
-   "runtime": "38 min"
-  },
-  {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "The Gentlemen",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
-   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
+   "runtime": "22 min"
   },
   {
    "id": "tt7587890",
@@ -171,6 +136,24 @@
    "runtime": "44 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -187,6 +170,23 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "The Gentlemen",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
+   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt13406094",
@@ -206,22 +206,21 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt22091076",
+   "id": "tt31710249",
    "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "name": "Stick",
+   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
+   "description": "Nachdem die Karriere und die Ehe eines ehemaligen Golfprofispielers gescheitert sind, heckt dieser den Plan aus, ein 17-jähriges Golftalent zu fördern.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
-    "Krimi",
     "Dráma",
-    "Thriller"
+    "Športový"
    ],
-   "runtime": "43 min"
+   "runtime": "33 min"
   },
   {
    "id": "tt15203646",
@@ -241,21 +240,22 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt31710249",
+   "id": "tt22091076",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Nachdem die Karriere und die Ehe eines ehemaligen Golfprofispielers gescheitert sind, heckt dieser den Plan aus, ein 17-jähriges Golftalent zu fördern.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
     "Komédia",
+    "Krimi",
     "Dráma",
-    "Športový"
+    "Thriller"
    ],
-   "runtime": "33 min"
+   "runtime": "43 min"
   }
  ]
 }

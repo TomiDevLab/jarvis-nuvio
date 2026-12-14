@@ -172,6 +172,23 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt32588798",
+   "type": "movie",
+   "name": "Magická posadnutosť 2",
+   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
+   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "130 min"
+  },
+  {
    "id": "tt37853455",
    "type": "movie",
    "name": "Na jednu noc",
@@ -203,23 +220,6 @@
     "Romantický"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Magická posadnutosť 2",
-   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
-   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "130 min"
   },
   {
    "id": "tt39316936",

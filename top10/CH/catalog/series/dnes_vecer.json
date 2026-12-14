@@ -120,22 +120,21 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt2531336",
+   "id": "tt8014982",
    "type": "series",
-   "name": "Lupin",
-   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
-   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
-    "Krimi",
     "Dráma",
+    "Horor",
     "Thriller"
    ],
-   "runtime": "46 min"
+   "runtime": "55 min"
   },
   {
    "id": "tt26598805",
@@ -155,21 +154,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt8014982",
+   "id": "tt2531336",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "name": "Lupin",
+   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
+   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
+    "Krimi",
     "Dráma",
-    "Horor",
     "Thriller"
    ],
-   "runtime": "55 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt27995113",

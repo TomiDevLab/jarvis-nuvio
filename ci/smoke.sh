@@ -7,7 +7,8 @@ if [ "$NAME" = "tv" ]; then
   adb shell wm size 1920x1080
   adb shell wm density 320
 fi
-APP_APK=$(find app/build/outputs/apk/full/debug -name "*.apk" | head -1)
+APP_APK=$(find app/build/outputs/apk/full/debug -name "*x86_64*.apk" | head -1)
+[ -z "$APP_APK" ] && APP_APK=$(find app/build/outputs/apk/full/debug -name "*universal*.apk" | head -1)
 TEST_APK=$(find app/build/outputs/apk/androidTest/full/debug -name "*.apk" | head -1)
 echo "APP_APK=$APP_APK TEST_APK=$TEST_APK"
 adb install -r -t "$APP_APK" > smoke-install.log 2>&1; echo "install app: $?"

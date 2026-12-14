@@ -58,4 +58,9 @@
     <string name="jarvis_chip_next_song">Next song</string>
     <string name="jarvis_chip_next_video">Next video</string>
     <string name="jarvis_chip_recommend">Recommend</string>
+    <string name="jarvis_voice_found">Using voice:</string>
+    <string name="jarvis_voice_fallback_active">No male Slovak voice on this device; the default voice is used with deeper Jarvis tuning. Download a male Slovak voice below.</string>
+    <string name="jarvis_voice_test_failed">The voice could not play. Check the Text-to-speech settings below.</string>
+    <string name="jarvis_voice_open_tts_settings">Download a male Slovak voice</string>
+    <string name="jarvis_voice_open_tts_settings_sub">Opens Android Settings: Text-to-speech, speech engine, Slovak, download a male voice</string>
 </resources>

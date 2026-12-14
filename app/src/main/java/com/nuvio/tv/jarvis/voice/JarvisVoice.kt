@@ -53,9 +53,19 @@ object JarvisVoice {
     fun isMaleVoiceName(name: String): Boolean {
         val n = name.lowercase()
         if (n.contains("female")) return false
-        return n.contains("male") || n.contains("#m-") || n.contains("-male") ||
-            n.contains("_male") || n.contains(" man") || n.endsWith("-m")
+        return n.contains("male") || n.contains("#m-") || n.contains("#m_") ||
+            n.contains("-male") || n.contains("_male") || n.contains(" man") ||
+            n.contains("+m") || n.endsWith("-m") || n.endsWith("_m")
     }
+
+    /**
+     * Language the assistant actually speaks. Jarvis male is Slovak by
+     * definition here: when the app language has no voice mapping, fall
+     * back to sk-SK instead of letting any-language male voice read Slovak
+     * text with foreign pronunciation.
+     */
+    fun effectiveLanguageTag(languageTag: String?, mode: JarvisVoiceMode): String? =
+        languageTag ?: if (mode == JarvisVoiceMode.JARVIS_MALE) "sk-SK" else null
 
     fun isFemaleVoiceName(name: String): Boolean {
         val n = name.lowercase()
@@ -100,13 +110,14 @@ object JarvisVoice {
         languageTag: String?
     ): Applied {
         val mode = mode(context)
-        if (languageTag != null) {
-            runCatching { engine.language = Locale.forLanguageTag(languageTag) }
+        val effectiveTag = effectiveLanguageTag(languageTag, mode)
+        if (effectiveTag != null) {
+            runCatching { engine.language = Locale.forLanguageTag(effectiveTag) }
         }
         val voices: List<Voice> = runCatching { engine.voices?.toList() }.getOrNull().orEmpty()
         val pickedName = pickVoiceName(
             voices.map { it.name to (it.locale?.toLanguageTag() ?: "") },
-            languageTag,
+            effectiveTag,
             mode
         )
         val picked = voices.firstOrNull { it.name == pickedName }
@@ -121,20 +132,49 @@ object JarvisVoice {
         )
     }
 
-    /** Speak a short sample with the current settings (Settings test row). */
-    fun speakSample(context: Context, text: String, languageTag: String?) {
+    /**
+     * Speak a short sample with the current settings (Settings test row).
+     * [onResult] reports (spoken, applied) so Settings can show whether a
+     * real male Slovak voice was found or the tuned fallback is in use.
+     */
+    fun speakSample(
+        context: Context,
+        text: String,
+        languageTag: String?,
+        onResult: (Boolean, Applied?) -> Unit = { _, _ -> }
+    ) {
         var engine: TextToSpeech? = null
         engine = TextToSpeech(context.applicationContext) { status ->
             val e = engine ?: return@TextToSpeech
             if (status == TextToSpeech.SUCCESS) {
-                apply(context, e, languageTag)
-                e.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-voice-sample")
+                val applied = apply(context, e, languageTag)
+                val result = e.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-voice-sample")
+                onResult(result != TextToSpeech.ERROR, applied)
                 // Shut down after the sample had time to play.
                 android.os.Handler(android.os.Looper.getMainLooper())
                     .postDelayed({ runCatching { e.shutdown() } }, 15_000)
             } else {
+                onResult(false, null)
                 runCatching { e.shutdown() }
             }
+        }
+    }
+
+    /** Probe the device engine without speaking (Settings status line). */
+    fun probe(
+        context: Context,
+        languageTag: String?,
+        onResult: (Applied?) -> Unit
+    ) {
+        var engine: TextToSpeech? = null
+        engine = TextToSpeech(context.applicationContext) { status ->
+            val e = engine ?: return@TextToSpeech
+            if (status == TextToSpeech.SUCCESS) {
+                onResult(runCatching { apply(context, e, languageTag) }.getOrNull())
+            } else {
+                onResult(null)
+            }
+            runCatching { e.shutdown() }
         }
     }
 }

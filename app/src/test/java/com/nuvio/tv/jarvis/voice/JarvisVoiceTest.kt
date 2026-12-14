@@ -39,6 +39,27 @@ class JarvisVoiceTest {
     }
 
     @Test
+    fun jarvisMaleDefaultsToSlovak() {
+        assertEquals(
+            "sk-SK",
+            JarvisVoice.effectiveLanguageTag(null, JarvisVoiceMode.JARVIS_MALE)
+        )
+        assertEquals(
+            "cs-CZ",
+            JarvisVoice.effectiveLanguageTag("cs-CZ", JarvisVoiceMode.JARVIS_MALE)
+        )
+        assertNull(JarvisVoice.effectiveLanguageTag(null, JarvisVoiceMode.DEVICE_DEFAULT))
+        // With the Slovak default, a foreign male voice is never picked.
+        assertNull(
+            JarvisVoice.pickVoiceName(
+                listOf("de-de-x-dea#male_1-local" to "de-DE"),
+                JarvisVoice.effectiveLanguageTag(null, JarvisVoiceMode.JARVIS_MALE),
+                JarvisVoiceMode.JARVIS_MALE
+            )
+        )
+    }
+
+    @Test
     fun genderNameHeuristics() {
         assertTrue(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#male_1-local"))
         assertFalse(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#female_1-local"))

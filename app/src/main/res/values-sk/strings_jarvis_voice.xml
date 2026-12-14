@@ -58,4 +58,9 @@
     <string name="jarvis_chip_next_song">Ďalšia pesnička</string>
     <string name="jarvis_chip_next_video">Ďalšie video</string>
     <string name="jarvis_chip_recommend">Odporuč</string>
+    <string name="jarvis_voice_found">Používa sa hlas:</string>
+    <string name="jarvis_voice_fallback_active">Mužský slovenský hlas v zariadení nie je, používa sa predvolený hlas s hlbším Jarvis ladením. Stiahni mužský hlas pre slovenčinu nižšie.</string>
+    <string name="jarvis_voice_test_failed">Hlas sa nepodarilo prehrať. Skontroluj nastavenia Previesť text na reč nižšie.</string>
+    <string name="jarvis_voice_open_tts_settings">Stiahnuť mužský slovenský hlas</string>
+    <string name="jarvis_voice_open_tts_settings_sub">Otvorí nastavenia Androidu: Previesť text na reč → hlasový motor → Slovenčina → stiahnuť mužský hlas</string>
 </resources>

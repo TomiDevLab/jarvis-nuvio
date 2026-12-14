@@ -444,6 +444,22 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
                 mutableStateOf(com.nuvio.tv.jarvis.voice.JarvisVoice.rate(context))
             }
             val sampleText = stringResource(R.string.jarvis_voice_sample)
+            // What the device engine really offers (male sk voice or fallback).
+            var voiceStatus by remember { mutableStateOf<String?>(null) }
+            val voiceFoundText = stringResource(R.string.jarvis_voice_found)
+            val voiceFallbackText = stringResource(R.string.jarvis_voice_fallback_active)
+            val voiceTestFailedText = stringResource(R.string.jarvis_voice_test_failed)
+            LaunchedEffect(voiceMode) {
+                com.nuvio.tv.jarvis.voice.JarvisVoice.probe(
+                    context, com.nuvio.tv.jarvis.voice.voiceLanguageTag()
+                ) { applied ->
+                    voiceStatus = when {
+                        applied?.voiceName != null -> "$voiceFoundText ${applied.voiceName}"
+                        applied != null && !applied.maleFound -> voiceFallbackText
+                        else -> null
+                    }
+                }
+            }
             SettingsGroupCard(
                 modifier = Modifier.fillMaxWidth(),
                 title = stringResource(R.string.jarvis_voice_settings_title),
@@ -500,12 +516,42 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
                 )
                 SettingsActionRow(
                     title = stringResource(R.string.jarvis_voice_test),
-                    subtitle = null, value = null,
+                    subtitle = voiceStatus, value = null,
                     onClick = {
                         com.nuvio.tv.jarvis.voice.JarvisVoice.speakSample(
                             context, sampleText,
                             com.nuvio.tv.jarvis.voice.voiceLanguageTag()
+                        ) { spoken, applied ->
+                            voiceStatus = when {
+                                !spoken -> voiceTestFailedText
+                                applied?.voiceName != null ->
+                                    "$voiceFoundText ${applied.voiceName}"
+                                applied != null && !applied.maleFound -> voiceFallbackText
+                                else -> voiceStatus
+                            }
+                        }
+                    }
+                )
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_voice_open_tts_settings),
+                    subtitle = stringResource(R.string.jarvis_voice_open_tts_settings_sub),
+                    value = null,
+                    onClick = {
+                        // Download a male Slovak voice in the system TTS settings.
+                        val intents = listOf(
+                            android.content.Intent("com.android.settings.TTS_SETTINGS"),
+                            android.content.Intent(
+                                android.speech.tts.TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA
+                            ),
+                            android.content.Intent(android.provider.Settings.ACTION_SETTINGS)
                         )
+                        intents.any { intent ->
+                            runCatching {
+                                context.startActivity(
+                                    intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+                                )
+                            }.isSuccess
+                        }
                     }
                 )
                 SettingsNote(stringResource(R.string.jarvis_voice_fallback_note))

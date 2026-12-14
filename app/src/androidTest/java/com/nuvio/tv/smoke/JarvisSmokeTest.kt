@@ -138,14 +138,20 @@ class JarvisSmokeTest {
             shot("08-music-home")
         }
 
-        // YouTube entry.
-        tap("more-youtube", "Viac", "More")
+        // YouTube entry: visible in bottom nav / sidebar like Music.
         val youtube = tap("youtube", "YouTube")
         shot("09-youtube")
         if (youtube) {
             tap("youtube-home", "Domov", "Home")
             shot("10-youtube-home")
         }
+
+        // AI assistant button: tap if visible, panel must show state/text fallback.
+        tap("assistant", "Jarvis", "Asistent", "Assistant")
+        shot("11-assistant")
+        val assistantKnown = find("Počúvam", "Napíš", "Write", "Pomoc", "Help", timeoutMs = 4_000)
+        log.appendLine("assistant panel visible=${assistantKnown != null}")
+        device.pressBack(); SystemClock.sleep(1_500)
 
         File(outDir, "smoke-log.txt").writeText(log.toString())
         assertTrue("App process died during smoke walk", device.hasObject(By.pkg(context.packageName)))

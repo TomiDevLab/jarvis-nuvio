@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -106,7 +110,7 @@ internal fun EpisodeShuffleDialog(
             readyPicker == null -> Text(stringResource(R.string.random_episode_loading))
             allCount == 0 -> {
                 Text(stringResource(R.string.random_episode_empty_subtitle))
-                Button(onClick = onDismiss, modifier = Modifier.focusRequester(focusRequester)) {
+                Button(onClick = onDismiss, modifier = Modifier.focusRequester(focusRequester), shape = jarvisTvButtonShape(), border = jarvisTvButtonBorder()) {
                     Text(stringResource(R.string.action_close))
                 }
             }
@@ -123,7 +127,9 @@ internal fun EpisodeShuffleDialog(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(stringResource(if (include) R.string.random_episode_include_watched else R.string.random_episode_unwatched))
                     }

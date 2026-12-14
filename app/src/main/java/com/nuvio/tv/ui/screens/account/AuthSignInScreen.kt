@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens.account
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.activity.compose.BackHandler
@@ -72,7 +74,7 @@ fun AuthSignInScreen(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                shape = ButtonDefaults.shape(JarvisButtons.shape),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Text(

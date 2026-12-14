@@ -376,7 +376,9 @@ private fun PosterPreviewDialog(
                             contentColor = Color.Black,
                             focusedContainerColor = Color(0xFF2DD4EE),
                             focusedContentColor = Color.Black
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Icon(
                             imageVector = Icons.Filled.PlayArrow,
@@ -398,7 +400,9 @@ private fun PosterPreviewDialog(
                             contentColor = NuvioTheme.colors.TextPrimary,
                             focusedContainerColor = Color(0xFF2DD4EE),
                             focusedContentColor = Color.Black
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Icon(
                             imageVector = Icons.Filled.Info,

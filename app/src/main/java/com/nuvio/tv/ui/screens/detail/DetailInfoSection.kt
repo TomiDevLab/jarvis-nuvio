@@ -1,5 +1,11 @@
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
+import com.nuvio.tv.ui.theme.JarvisButtonVariant
+
+import com.nuvio.tv.ui.components.JarvisPillButton
+
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.BorderStroke
@@ -304,7 +310,7 @@ fun DetailInfoSection(
                                     verticalAlignment = Alignment.CenterVertically,
                                     horizontalArrangement = Arrangement.spacedBy(6.dp),
                                     modifier = Modifier
-                                        .clip(RoundedCornerShape(999.dp))
+                                        .clip(JarvisButtons.shape)
                                         .background(Color.White.copy(alpha = 0.12f))
                                         .border(
                                             BorderStroke(1.dp, Color.White.copy(alpha = 0.25f)),
@@ -478,11 +484,11 @@ private fun InfoChip(text: String) {
         style = MaterialTheme.typography.bodyMedium,
         color = Color.White,
         modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
+            .clip(JarvisButtons.shape)
             .background(Color.White.copy(alpha = 0.12f))
             .border(
                 BorderStroke(1.dp, Color.White.copy(alpha = 0.25f)),
-                RoundedCornerShape(999.dp)
+                JarvisButtons.shape
             )
             .padding(horizontal = 12.dp, vertical = 7.dp)
     )
@@ -495,27 +501,16 @@ private fun InfoActionButton(
     downFocusRequester: FocusRequester? = null,
     onClick: () -> Unit
 ) {
-    // Foundation clickable (touch + D-pad), not TV Material3 Card.
-    var isFocused by remember { mutableStateOf(false) }
-    Box(
-        modifier = Modifier
-            .focusProperties {
-                if (upFocusRequester != null) up = upFocusRequester
-                if (downFocusRequester != null) down = downFocusRequester
-            }
-            .clip(RoundedCornerShape(999.dp))
-            .background(if (isFocused) Color.White else Color.White.copy(alpha = 0.14f))
-            .onFocusChanged { isFocused = it.isFocused }
-            .clickable(role = Role.Button, onClick = onClick)
-            .padding(horizontal = 18.dp, vertical = 10.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.titleMedium,
-            color = if (isFocused) Color.Black else Color.White
-        )
-    }
+    // The shared Music-style glass pill (touch + D-pad).
+    JarvisPillButton(
+        text = label,
+        onClick = onClick,
+        modifier = Modifier.focusProperties {
+            if (upFocusRequester != null) up = upFocusRequester
+            if (downFocusRequester != null) down = downFocusRequester
+        },
+        variant = JarvisButtonVariant.Glass
+    )
 }
 
 private fun kindLabelRes(kind: String): Int = when (kind) {

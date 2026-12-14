@@ -1193,7 +1193,9 @@ fun ContinueWatchingOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.cw_action_go_to_details))
             }
@@ -1208,7 +1210,9 @@ fun ContinueWatchingOptionsDialog(
                     colors = ButtonDefaults.colors(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
-                    )
+                    ),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     val label = if (isSeriesLikeType(item.contentType())) R.string.home_action_download_episode
                         else R.string.home_action_download_movie
@@ -1227,7 +1231,9 @@ fun ContinueWatchingOptionsDialog(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.jarvis_hardcoded_not_today_back_on_home_tomorrow_9c83d1))
                 }
@@ -1240,7 +1246,9 @@ fun ContinueWatchingOptionsDialog(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.play_manually))
                 }
@@ -1253,7 +1261,9 @@ fun ContinueWatchingOptionsDialog(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.cw_action_start_from_beginning))
                 }
@@ -1266,7 +1276,9 @@ fun ContinueWatchingOptionsDialog(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.hero_mark_watched))
                 }
@@ -1278,7 +1290,9 @@ fun ContinueWatchingOptionsDialog(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
-                modifier = Modifier.fillMaxWidth()
+                modifier = Modifier.fillMaxWidth(),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.cw_action_remove))
             }

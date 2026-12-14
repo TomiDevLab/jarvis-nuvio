@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -113,7 +117,9 @@ internal fun EpisodeShufflePreview(
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
                 Button(
                     onClick = { if (!starting) onBack() },
-                    modifier = Modifier.focusRequester(backFocus).focusProperties { down = playFocus }
+                    modifier = Modifier.focusRequester(backFocus).focusProperties { down = playFocus },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null, modifier = Modifier.size(18.dp))
                     Text(stringResource(R.string.action_back), modifier = Modifier.padding(start = 8.dp))
@@ -163,7 +169,9 @@ internal fun EpisodeShufflePreview(
                         if (canShuffleAgain) {
                             Button(
                                 onClick = { if (!starting) onShuffleAgain() },
-                                modifier = Modifier.focusProperties { up = backFocus; down = FocusRequester.Cancel }
+                                modifier = Modifier.focusProperties { up = backFocus; down = FocusRequester.Cancel },
+                                shape = jarvisTvButtonShape(),
+                                border = jarvisTvButtonBorder()
                             ) {
                                 Icon(Icons.Default.Shuffle, contentDescription = null, modifier = Modifier.size(18.dp))
                                 Text(stringResource(R.string.shuffle_again), modifier = Modifier.padding(start = 8.dp))

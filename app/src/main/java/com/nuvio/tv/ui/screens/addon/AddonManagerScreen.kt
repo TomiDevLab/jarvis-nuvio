@@ -1,5 +1,11 @@
 package com.nuvio.tv.ui.screens.addon
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
 
@@ -654,7 +660,7 @@ Button(
         focusedContainerColor = NuvioTheme.colors.FocusBackground,
         focusedContentColor = NuvioTheme.colors.Primary
     ),
-    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+    shape = ButtonDefaults.shape(JarvisButtons.shape)
 ) {
     Text(text = if (uiState.isInstalling) stringResource(R.string.addon_installing) else stringResource(R.string.addon_install_btn))
 }
@@ -896,7 +902,9 @@ Button(
                         onClick = dismissDeleteDialog,
                         modifier = Modifier
                             .focusRequester(deleteDialogFocusRequester)
-                            .semantics { role = Role.Button }
+                            .semantics { role = Role.Button },
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(stringResource(R.string.addon_delete_no))
                     }
@@ -913,7 +921,9 @@ Button(
                             viewModel.removeAddon(addonUrl)
                             addonUrlPendingDeletion = null
                         },
-                        modifier = Modifier.semantics { role = Role.Button }
+                        modifier = Modifier.semantics { role = Role.Button },
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(stringResource(R.string.addon_delete_yes))
                     }
@@ -1882,7 +1892,7 @@ private fun AddonCardContent(
                             ),
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Icon(
                             imageVector = Icons.Default.Delete,
@@ -1983,7 +1993,7 @@ private fun AddonReorderButton(
             ),
             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+        shape = ButtonDefaults.shape(JarvisButtons.shape)
     ) {
         Icon(
             imageVector = Icons.Default.Reorder,

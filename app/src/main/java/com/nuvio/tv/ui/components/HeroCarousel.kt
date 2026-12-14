@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.components
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.onClick
@@ -238,7 +240,7 @@ fun HeroCarousel(
         // Indicator dots — optimized to minimize recompositions and layout passes
         val focusRingBrush = NuvioTheme.focusRing.brush()
         val dotColorInactive = remember { Color.White.copy(alpha = 0.3f) }
-        val dotShape = remember { RoundedCornerShape(3.dp) }
+        val dotShape = JarvisButtons.shape // pill indicator, as the buttons
         Row(
             modifier = Modifier
                 .align(Alignment.BottomCenter)

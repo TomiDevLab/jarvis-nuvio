@@ -2,6 +2,7 @@
 
 package com.nuvio.tv.ui.screens.settings
 
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.background
@@ -27,6 +28,7 @@ import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.Link
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -45,7 +47,10 @@ import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import androidx.tv.material3.Card
@@ -62,6 +67,7 @@ import com.nuvio.tv.domain.model.DebridSettings
 import com.nuvio.tv.jarvis.accounts.AccountKind
 import com.nuvio.tv.jarvis.accounts.AccountService
 import com.nuvio.tv.jarvis.accounts.AccountServices
+import com.nuvio.tv.jarvis.accounts.MusicAccounts
 import com.nuvio.tv.jarvis.accounts.SecureAccountStore
 import com.nuvio.tv.core.network.NetworkResult
 import com.nuvio.tv.domain.repository.AddonRepository
@@ -72,6 +78,7 @@ import com.nuvio.tv.jarvis.sources.WebshareFolder
 import com.nuvio.tv.ui.components.NuvioDialog
 import com.nuvio.tv.ui.theme.NuvioTheme
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -81,13 +88,15 @@ import kotlinx.coroutines.launch
 /**
  * Settings → Účty: one page with the connected state of every account the
  * user asked for, plus the CZ/SK stream sources. Existing integrations
- * (Trakt, Simkl, Real-Debrid, Premiumize, Jellyfin, Plex, Nuvio) expose
- * their real state and flows here instead of being duplicated; the rest
+ * (Trakt, Simkl, Real-Debrid, Premiumize, Jellyfin, Plex, Nuvio, and the
+ * Music sign-ins YouTube / YouTube Music / Spotify) expose their real
+ * state and flows here instead of being duplicated; the rest
  * use encrypted-on-device token/credential entry or an honest link-only
  * limit note (see AccountServices). Nothing is synced or bundled.
  */
 @HiltViewModel
 class AccountsViewModel @Inject constructor(
+    @ApplicationContext private val context: Context,
     val store: SecureAccountStore,
     private val webshare: WebshareClient,
     private val addonRepository: AddonRepository,
@@ -102,6 +111,22 @@ class AccountsViewModel @Inject constructor(
 
     private val _status = MutableStateFlow<String?>(null)
     val status: StateFlow<String?> = _status.asStateFlow()
+
+    /**
+     * Loads the real Music sign-in state (YouTube / YouTube Music / Spotify)
+     * and deletes the unused token copies an earlier version of this page
+     * stored for them — the connection now lives in Music, so nothing
+     * credential-shaped for these three stays in the token store.
+     */
+    fun ensureMusicAccounts() {
+        MusicAccounts.ensureState(context)
+        val legacy = MusicAccounts.serviceIds.filter { store.has(it, "token") }
+        if (legacy.isNotEmpty()) {
+            legacy.forEach { store.clearService(it) }
+            _status.value = "Staré nepoužívané tokeny (YouTube, YouTube Music, " +
+                "Spotify) boli zmazané zo zariadenia; prihlásenie je teraz v Music."
+        }
+    }
 
     fun isStored(service: AccountService): Boolean =
         service.fields.isNotEmpty() && service.fields.all { store.has(service.id, it.key) }
@@ -161,6 +186,16 @@ class AccountsViewModel @Inject constructor(
                 debridSettings.setProviderApiKey(DebridProviders.PREMIUMIZE_ID, "")
             }
             "nuvio" -> viewModelScope.launch { authManager.signOut() }
+            "spotify" -> {
+                MusicAccounts.disconnectSpotify(context)
+                store.clearService(service.id)
+            }
+            "youtube_music", "youtube" -> {
+                MusicAccounts.disconnectYouTubeMusic()
+                // The Google account is shared: clear both rows' leftovers.
+                store.clearService("youtube_music")
+                store.clearService("youtube")
+            }
             else -> {
                 if (service.kind == AccountKind.ADDON_MANIFEST) {
                     JarvisAddonUrl.normalize(
@@ -172,7 +207,16 @@ class AccountsViewModel @Inject constructor(
                 store.clearService(service.id)
             }
         }
-        _status.value = "${service.name}: odpojené, údaje z zariadenia zmazané."
+        _status.value = when (service.id) {
+            "youtube" -> "Google účet odhlásený a zmazaný zo zariadenia " +
+                "(platí aj pre YouTube Music)."
+            "youtube_music" -> if (MusicAccounts.youtubeMusicSignedIn.value) {
+                "Aktívny účet zmazaný zo zariadenia; Music prepla na ďalší uložený účet."
+            } else {
+                "YouTube Music: odpojené, údaje z zariadenia zmazané."
+            }
+            else -> "${service.name}: odpojené, údaje z zariadenia zmazané."
+        }
     }
 
     /** Public Luna Webshare folder listing (no login needed, cached). */
@@ -207,6 +251,20 @@ internal fun AccountsSettingsContent(
     val simklState by simklViewModel.uiState.collectAsStateWithLifecycle()
     val serversState by mediaServersViewModel.uiState.collectAsStateWithLifecycle()
     val status by viewModel.status.collectAsStateWithLifecycle()
+    val ytmSignedIn by MusicAccounts.youtubeMusicSignedIn.collectAsStateWithLifecycle()
+    val ytmAccount by MusicAccounts.youtubeMusicAccount.collectAsStateWithLifecycle()
+    val spotifyConnected by MusicAccounts.spotifyConnected.collectAsStateWithLifecycle()
+    val spotifyProblem by MusicAccounts.spotifyProblem.collectAsStateWithLifecycle()
+
+    // Returning from the Google/Spotify sign-in page must show the new state.
+    val lifecycleOwner = LocalLifecycleOwner.current
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) viewModel.ensureMusicAccounts()
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
     var selected by remember { mutableStateOf<AccountService?>(null) }
     var serverSignIn by remember { mutableStateOf<ServerSignInRequest?>(null) }
 
@@ -217,6 +275,8 @@ internal fun AccountsSettingsContent(
         "premiumize" -> !debrid?.premiumizeApiKey.isNullOrBlank()
         "jellyfin", "plex" -> serversState.connections.any { it.providerId == service.id }
         "nuvio" -> authState is AuthState.FullAccount
+        "spotify" -> spotifyConnected
+        "youtube_music", "youtube" -> ytmSignedIn
         else -> if (service.kind == AccountKind.LINK_ONLY) null else viewModel.isStored(service)
     }
 
@@ -229,6 +289,25 @@ internal fun AccountsSettingsContent(
             ?.joinToString { "${it.name} (${it.userName})" }
             ?: service.limitNoteSk
         "nuvio" -> (authState as? AuthState.FullAccount)?.email ?: service.limitNoteSk
+        "spotify" -> if (spotifyConnected) {
+            "Pripojené v Music (playlisty a Canvas)"
+        } else {
+            if (spotifyProblem != null) {
+                "Odpojené: Spotify prihlásenie už neplatí, pripoj účet znova."
+            } else {
+                service.limitNoteSk
+            }
+        }
+        "youtube_music" -> ytmAccount?.let {
+            "Prihlásený ako ${it.name}" + if (it.email.isNotBlank()) " (${it.email})" else ""
+        } ?: service.limitNoteSk
+        "youtube" -> if (ytmSignedIn) {
+            "Google účet pripojený v Music" +
+                (ytmAccount?.name?.takeIf { it.isNotBlank() }?.let { " ($it)" } ?: "") +
+                "; modul YouTube funguje bez účtu"
+        } else {
+            service.limitNoteSk
+        }
         else -> service.limitNoteSk
     }
 
@@ -417,6 +496,53 @@ private fun AccountDialog(
         )
 
         when {
+            service.id in MusicAccounts.serviceIds -> {
+                SettingsDialogActionRow {
+                    SettingsDialogActionButton(text = "Otvoriť web", onClick = { openWeb() })
+                    if (connected == true) {
+                        SettingsDialogActionButton(
+                            text = if (service.id == "youtube") {
+                                "Odhlásiť Google účet"
+                            } else {
+                                "Odpojiť"
+                            },
+                            onClick = { viewModel.disconnect(service); onDismiss() }
+                        )
+                    }
+                    SettingsDialogActionButton(
+                        text = when (service.id) {
+                            "spotify" -> if (connected == true) {
+                                "Prihlásiť iný účet"
+                            } else {
+                                "Pripojiť Spotify"
+                            }
+                            "youtube" -> if (connected == true) {
+                                "Prihlásiť iný Google účet"
+                            } else {
+                                "Prihlásiť Google účet"
+                            }
+                            else -> if (connected == true) {
+                                "Prihlásiť iný účet"
+                            } else {
+                                "Prihlásiť sa cez Google"
+                            }
+                        },
+                        onClick = {
+                            runCatching {
+                                context.startActivity(
+                                    if (service.id == "spotify") {
+                                        MusicAccounts.spotifyConnectIntent(context)
+                                    } else {
+                                        MusicAccounts.youtubeMusicSignInIntent(context)
+                                    }
+                                )
+                            }
+                            onDismiss()
+                        },
+                        primary = true
+                    )
+                }
+            }
             service.id == "trakt" -> {
                 if (traktState.mode == TraktConnectionMode.AWAITING_APPROVAL) {
                     Text(

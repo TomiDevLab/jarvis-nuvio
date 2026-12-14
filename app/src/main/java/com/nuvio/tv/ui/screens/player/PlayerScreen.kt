@@ -5,6 +5,8 @@
 
 package com.nuvio.tv.ui.screens.player
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.remote.RemoteAction
 import com.nuvio.tv.remote.RemoteScreen
 import com.nuvio.tv.remote.host.RemoteActionHost
@@ -4814,7 +4816,7 @@ internal fun DialogButton(
                 shape = RoundedCornerShape(NuvioTheme.radii.md)
             )
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+        shape = ButtonDefaults.shape(JarvisButtons.shape),
         scale = ButtonDefaults.scale(focusedScale = 1f)
     ) {
         Text(

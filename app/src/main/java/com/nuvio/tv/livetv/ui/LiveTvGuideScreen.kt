@@ -127,6 +127,7 @@ import com.nuvio.tv.livetv.model.LiveChannel
 import com.nuvio.tv.livetv.model.LiveTvSettings
 import com.nuvio.tv.livetv.model.OpenGroup
 import com.nuvio.tv.livetv.model.effectiveGuideSize
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioTheme
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.hazeEffect
@@ -3029,7 +3030,8 @@ private fun GuideHeaderButton(
 ) {
     var focused by remember { mutableStateOf(false) }
     val cell = liveCellColors(focused, Color.White.copy(alpha = 0.10f))
-    val shape = RoundedCornerShape(12.dp)
+    // Music-style pill, with the guide's ring-on-focus treatment.
+    val shape = JarvisButtons.shape
     Row(
         modifier = Modifier.heightIn(min = 44.dp)
             .clip(shape)

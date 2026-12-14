@@ -1,5 +1,11 @@
 package com.nuvio.tv.ui.screens.collection
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import androidx.activity.compose.BackHandler
 import com.nuvio.tv.ui.theme.NuvioTheme
 
@@ -285,11 +291,11 @@ fun NuvioButton(
         border = ButtonDefaults.border(
             focusedBorder = Border(
                 border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
+                shape = JarvisButtons.shape
             ),
-            focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
+            focusedDisabledBorder = tvReorderDisabledFocusBorder(JarvisButtons.shape)
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+        shape = ButtonDefaults.shape(JarvisButtons.shape),
         content = { content() }
     )
 }
@@ -327,7 +333,9 @@ internal fun UnsavedChangesDialog(
                 onClick = onDiscard,
                 enabled = !isSaving,
                 modifier = (if (canSave) Modifier else Modifier.focusRequester(primaryFocusRequester))
-                    .semantics { role = Role.Button }
+                    .semantics { role = Role.Button },
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.collections_cancel))
             }
@@ -337,7 +345,9 @@ internal fun UnsavedChangesDialog(
                     enabled = !isSaving,
                     modifier = Modifier
                         .focusRequester(primaryFocusRequester)
-                        .semantics { role = Role.Button }
+                        .semantics { role = Role.Button },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.collections_editor_save))
                 }

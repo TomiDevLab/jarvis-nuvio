@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens.settings
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
@@ -654,7 +656,7 @@ private fun TabErrorState(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.action_retry))
             }
@@ -1115,7 +1117,7 @@ private fun SponsorDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.sponsors_open_channel))
             }
@@ -1128,7 +1130,7 @@ private fun SponsorDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }
@@ -1188,7 +1190,7 @@ private fun SupporterDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.supporters_open_donations))
             }
@@ -1201,7 +1203,7 @@ private fun SupporterDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }
@@ -1301,7 +1303,7 @@ private fun ContributorDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.contributors_open_github))
             }
@@ -1315,7 +1317,7 @@ private fun ContributorDetailsDialog(
                         contentColor = NuvioTheme.colors.TextPrimary,
                         focusedContentColor = NuvioTheme.colors.Primary
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                    shape = ButtonDefaults.shape(JarvisButtons.shape)
                 ) {
                     Text(
                         text = stringResource(
@@ -1337,7 +1339,7 @@ private fun ContributorDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }

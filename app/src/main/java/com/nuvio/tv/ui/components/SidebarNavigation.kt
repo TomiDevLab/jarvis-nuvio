@@ -41,11 +41,13 @@ import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioComponents
 import com.nuvio.tv.ui.theme.NuvioTheme
 
-private val NavItemShape = RoundedCornerShape(NuvioComponents.tokens.sidebar.panelRadius / 2)
-private val NavItemIconShape = RoundedCornerShape(NuvioComponents.tokens.sidebar.panelRadius / 3)
+// Music-style nav: pill item, round icon well.
+private val NavItemShape = JarvisButtons.shape
+private val NavItemIconShape = JarvisButtons.roundShape
 
 data class SidebarItem(
     val route: String,

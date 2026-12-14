@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.settings
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.view.KeyEvent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -142,7 +146,9 @@ internal fun HexColorEditor(
                                 .then(
                                     if (rowIndex == 0 && columnIndex == 0) Modifier.focusRequester(firstKeyFocusRequester)
                                     else Modifier
-                                )
+                                ),
+                            shape = jarvisTvButtonShape(),
+                            border = jarvisTvButtonBorder()
                         ) {
                             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                                 Text(character.toString(), style = MaterialTheme.typography.bodyMedium)
@@ -159,9 +165,11 @@ internal fun HexColorEditor(
         ) {
             Button(
                 onClick = { digits = ""; replaceOnInput = false },
-                modifier = Modifier.weight(1f).height(36.dp).focusRequester(clearFocusRequester)
+                modifier = Modifier.weight(1f).height(36.dp).focusRequester(clearFocusRequester),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) { Text(stringResource(R.string.custom_theme_hex_clear)) }
-            Button(onClick = ::delete, modifier = Modifier.weight(1f).height(36.dp)) {
+            Button(onClick = ::delete, modifier = Modifier.weight(1f).height(36.dp), shape = jarvisTvButtonShape(), border = jarvisTvButtonBorder()) {
                 Text(stringResource(R.string.custom_theme_hex_delete))
             }
         }
@@ -171,7 +179,9 @@ internal fun HexColorEditor(
         ) {
             Button(
                 onClick = onDismiss,
-                modifier = Modifier.weight(1f).height(36.dp).focusRequester(cancelFocusRequester)
+                modifier = Modifier.weight(1f).height(36.dp).focusRequester(cancelFocusRequester),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -184,7 +194,9 @@ internal fun HexColorEditor(
                     contentColor = Color.Black,
                     focusedContainerColor = Color.White,
                     focusedContentColor = Color.Black
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) { Text(stringResource(R.string.custom_theme_use_color)) }
         }
     }

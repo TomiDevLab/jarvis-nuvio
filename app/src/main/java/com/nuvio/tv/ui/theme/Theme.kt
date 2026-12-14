@@ -149,6 +149,10 @@ object NuvioTheme {
     val shapes: NuvioShapeTokens
         get() = NuvioShapes.tokens
 
+    /** The Music-style button tokens every section shares (see JarvisButtons). */
+    val buttons: JarvisButtons
+        get() = JarvisButtons
+
     val sizes: NuvioSizeTokens
         get() = NuvioSizes.tokens
 

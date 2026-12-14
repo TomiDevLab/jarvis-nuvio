@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.components
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
 
@@ -59,7 +61,7 @@ fun ErrorState(
                 focusedContainerColor = NuvioTheme.colors.FocusBackground,
                 focusedContentColor = NuvioTheme.colors.Primary
             ),
-            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+            shape = ButtonDefaults.shape(JarvisButtons.shape)
         ) {
             Text(stringResource(R.string.action_retry))
         }

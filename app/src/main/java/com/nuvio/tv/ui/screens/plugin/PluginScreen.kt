@@ -2,6 +2,12 @@
 
 package com.nuvio.tv.ui.screens.plugin
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
 
@@ -386,7 +392,9 @@ fun PluginScreenContent(
                     },
                     modifier = Modifier
                         .focusRequester(deleteDialogFocusRequester)
-                        .semantics { role = Role.Button }
+                        .semantics { role = Role.Button },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_no))
                 }
@@ -400,7 +408,9 @@ fun PluginScreenContent(
                         viewModel.onEvent(PluginUiEvent.RemoveRepository(repo.id))
                         repoPendingDeletion = null
                     },
-                    modifier = Modifier.semantics { role = Role.Button }
+                    modifier = Modifier.semantics { role = Role.Button },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_yes))
                 }
@@ -1301,7 +1311,7 @@ private fun RepositoryCard(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground,
                         focusedContentColor = NuvioTheme.colors.Primary
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                    shape = ButtonDefaults.shape(JarvisButtons.shape)
                 ) {
                     Icon(
                         imageVector = Icons.Default.Refresh,
@@ -1322,7 +1332,7 @@ private fun RepositoryCard(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground,
                         focusedContentColor = NuvioTheme.colors.Error
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                    shape = ButtonDefaults.shape(JarvisButtons.shape)
                 ) {
                     Icon(
                         imageVector = Icons.Default.Delete,
@@ -1433,7 +1443,7 @@ private fun ScraperCard(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground,
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         if (isTesting) {
                             LoadingIndicator(modifier = Modifier.size(NuvioTheme.spacing.lg))

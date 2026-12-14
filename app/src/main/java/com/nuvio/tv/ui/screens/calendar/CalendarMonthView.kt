@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.calendar
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.text.format.DateFormat
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
@@ -291,7 +295,9 @@ private fun MonthNavigation(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
-            modifier = Modifier.reportFocus(todayRequester, onFocusTarget)
+            modifier = Modifier.reportFocus(todayRequester, onFocusTarget),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(text = stringResource(R.string.calendar_today), style = MaterialTheme.typography.labelLarge)
         }

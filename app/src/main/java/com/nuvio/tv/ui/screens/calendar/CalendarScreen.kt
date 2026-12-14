@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.calendar
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.background
@@ -169,7 +173,9 @@ private fun ViewModeSwitcher(
                     .semantics {
                         role = Role.Tab
                         this.selected = isSelected
-                    }
+                    },
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Icon(
                     imageVector = when (mode) {

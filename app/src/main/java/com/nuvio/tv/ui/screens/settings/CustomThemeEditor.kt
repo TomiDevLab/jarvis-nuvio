@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.settings
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -241,7 +245,9 @@ internal fun CustomThemeEditor(
                 modifier = Modifier
                     .height(36.dp)
                     .focusRequester(cancelFocusRequester)
-                    .focusProperties { up = hexFocusRequester }
+                    .focusProperties { up = hexFocusRequester },
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -253,7 +259,9 @@ internal fun CustomThemeEditor(
                     contentColor = Color.Black,
                     focusedContainerColor = Color.White,
                     focusedContentColor = Color.Black
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) { Text(stringResource(R.string.custom_theme_save)) }
         }
     }

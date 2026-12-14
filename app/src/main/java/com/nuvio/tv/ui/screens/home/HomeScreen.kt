@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.home
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.activity.compose.BackHandler
@@ -904,7 +908,9 @@ private fun HomePosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(stringResource(R.string.cw_action_go_to_details))
         }
@@ -916,7 +922,9 @@ private fun HomePosterOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.hero_trailer))
             }
@@ -929,7 +937,9 @@ private fun HomePosterOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(removeLabel))
             }
@@ -942,7 +952,9 @@ private fun HomePosterOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(downloadLabel))
             }
@@ -955,7 +967,9 @@ private fun HomePosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(
                 if (showManageLists) {
@@ -977,7 +991,9 @@ private fun HomePosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(
                 if (isWatched) {
@@ -1099,7 +1115,9 @@ private fun HomeTrailerPreviewOverlay(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.action_close))
             }

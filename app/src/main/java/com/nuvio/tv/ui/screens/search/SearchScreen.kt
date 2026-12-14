@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.screens.search
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.util.isRtlLayout
 import com.nuvio.tv.ui.theme.NuvioTheme
 import com.nuvio.tv.ui.screens.home.HeroBackdropState
@@ -1211,7 +1213,7 @@ private fun RecentSearchesSection(
                     focusedContainerColor = NuvioTheme.colors.FocusBackground,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                shape = ButtonDefaults.shape(JarvisButtons.shape)
             ) {
                 Text(text = stringResource(R.string.search_recent_clear))
             }
@@ -1272,7 +1274,7 @@ private fun RecentSearchesSection(
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
                         scale = ButtonDefaults.scale(focusedScale = 1f),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Text(
                             text = recentQuery,
@@ -1319,7 +1321,7 @@ private fun RecentSearchesSection(
                                     Modifier.border(
                                         width = NuvioTheme.spacing.xxs,
                                         color = NuvioTheme.colors.FocusRing,
-                                        shape = RoundedCornerShape(NuvioTheme.radii.md)
+                                        shape = JarvisButtons.roundShape
                                     )
                                 } else {
                                     Modifier
@@ -1333,7 +1335,7 @@ private fun RecentSearchesSection(
                         ),
                         scale = TvIconButtonDefaults.scale(focusedScale = 1f),
                         shape = TvIconButtonDefaults.shape(
-                            shape = RoundedCornerShape(NuvioTheme.radii.md)
+                            shape = JarvisButtons.roundShape
                         )
                     ) {
                         Icon(

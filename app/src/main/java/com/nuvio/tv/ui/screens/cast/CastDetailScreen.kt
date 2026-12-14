@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.cast
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import com.nuvio.tv.ui.util.isRtlLayout
 import androidx.compose.ui.graphics.graphicsLayer
 import com.nuvio.tv.ui.theme.NuvioTheme
@@ -911,7 +915,9 @@ private fun CastDetailError(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContainerColor = NuvioTheme.colors.SecondaryVariant,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.cast_detail_retry))
             }

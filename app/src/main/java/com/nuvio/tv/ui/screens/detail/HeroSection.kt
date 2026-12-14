@@ -1,7 +1,12 @@
 package com.nuvio.tv.ui.screens.detail
 
 import com.nuvio.tv.core.util.formatRuntimeMinutes
+import com.nuvio.tv.ui.components.JarvisPillButton
+import com.nuvio.tv.ui.theme.JarvisButtonVariant
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioMotion
+import com.nuvio.tv.ui.theme.jarvisButtonColors
+import com.nuvio.tv.ui.theme.jarvisButtonFace
 
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.compose.animation.AnimatedVisibility
@@ -33,7 +38,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -594,8 +598,13 @@ internal fun PlayButton(
         }
     }
     val playPainter = rememberRawSvgPainter(rawIconRes = com.nuvio.tv.R.raw.ic_player_play)
-    val shape = RoundedCornerShape(NuvioTheme.spacing.xxl)
-    val contentColor = if (enabled) Color.Black else Color.Black.copy(alpha = 0.5f)
+    // Music's primary pill: accent fill, dark ink, light rim, focus ring.
+    val buttonColors = jarvisButtonColors(
+        JarvisButtonVariant.Primary,
+        focused = isFocused,
+        enabled = enabled
+    )
+    val contentColor = buttonColors.content
 
     Box(
         modifier = modifier
@@ -638,15 +647,8 @@ internal fun PlayButton(
                 false
             }
             .focusProperties { up = FocusRequester.Cancel }
-            .clip(shape)
-            .background(if (enabled) Color.White else Color.White.copy(alpha = 0.4f))
-            .then(
-                if (isFocused && enabled) {
-                    Modifier.border(NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs), shape)
-                } else {
-                    Modifier
-                }
-            )
+            .heightIn(min = JarvisButtons.primaryHeight)
+            .jarvisButtonFace(buttonColors)
             .combinedClickable(
                 enabled = enabled,
                 role = Role.Button,
@@ -667,12 +669,12 @@ internal fun PlayButton(
                     Modifier
                 }
             )
-            .padding(horizontal = NuvioTheme.spacing.xl, vertical = 14.dp),
+            .padding(horizontal = JarvisButtons.primaryHorizontalPadding, vertical = 14.dp),
         contentAlignment = Alignment.Center
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm),
+            horizontalArrangement = Arrangement.spacedBy(JarvisButtons.iconGap),
             modifier = Modifier.animateContentSize(
                 animationSpec = tween(
                     durationMillis = NuvioMotion.tokens.durations.fast,
@@ -684,7 +686,7 @@ internal fun PlayButton(
                 painter = playPainter,
                 contentDescription = null,
                 tint = contentColor,
-                modifier = Modifier.size(18.dp)
+                modifier = Modifier.size(JarvisButtons.iconSize)
             )
             AnimatedVisibility(
                 visible = text != null,
@@ -693,7 +695,7 @@ internal fun PlayButton(
             ) {
                 Text(
                     text = text ?: "",
-                    style = MaterialTheme.typography.labelLarge,
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
                     color = contentColor,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
@@ -721,11 +723,13 @@ private fun HeroLabelAction(
     onFocused: () -> Unit = {}
 ) {
     var isFocused by remember { mutableStateOf(false) }
-    val contentColor = when {
-        isFocused -> Color.Black
-        selected -> Color.White
-        else -> Color.White
-    }
+    // Music glass circle; selected/focused takes the accent fill.
+    val buttonColors = jarvisButtonColors(
+        JarvisButtonVariant.Glass,
+        selected = selected,
+        focused = isFocused
+    )
+    val contentColor = buttonColors.content
     Column(
         modifier = Modifier
             .widthIn(min = 56.dp)
@@ -746,18 +750,7 @@ private fun HeroLabelAction(
         Box(
             modifier = Modifier
                 .size(48.dp)
-                .clip(CircleShape)
-                .background(
-                    if (isFocused) Color.White
-                    else Color(0xE6121316)
-                )
-                .border(
-                    BorderStroke(
-                        1.dp,
-                        Color.White.copy(alpha = if (isFocused || selected) 0.9f else 0.35f)
-                    ),
-                    CircleShape
-                ),
+                .jarvisButtonFace(buttonColors, JarvisButtons.roundShape),
             contentAlignment = Alignment.Center
         ) {
             when {
@@ -778,7 +771,7 @@ private fun HeroLabelAction(
         Spacer(modifier = Modifier.height(4.dp))
         Text(
             text = label,
-            color = if (isFocused) Color.White else Color.White,
+            color = Color.White,
             fontSize = 12.sp,
             fontWeight = FontWeight.SemiBold,
             maxLines = 1,
@@ -799,46 +792,15 @@ private fun HeroPillButton(
     onClick: () -> Unit,
     onFocused: () -> Unit = {}
 ) {
-    var isFocused by remember { mutableStateOf(false) }
-    Row(
-        modifier = Modifier
-            .height(NuvioTheme.spacing.xxxl)
-            .clip(CircleShape)
-            .background(
-                if (isFocused) NuvioTheme.colors.Secondary
-                else NuvioTheme.colors.BackgroundCard
-            )
-            .onFocusChanged { state ->
-                isFocused = state.isFocused
-                if (state.isFocused) onFocused()
-            }
-            .clickable(role = Role.Button, onClick = onClick)
-            .semantics { this.contentDescription = contentDescription }
-            .padding(horizontal = 16.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        val contentColor = if (isFocused) {
-            NuvioTheme.colors.OnSecondary
-        } else {
-            NuvioTheme.colors.TextPrimary
-        }
-        if (painter != null) {
-            Icon(
-                painter = painter,
-                contentDescription = null,
-                tint = contentColor,
-                modifier = Modifier.size(18.dp)
-            )
-            Spacer(modifier = Modifier.width(8.dp))
-        }
-        Text(
-            text = label,
-            color = contentColor,
-            fontSize = 14.sp,
-            fontWeight = FontWeight.SemiBold,
-            maxLines = 1
-        )
-    }
+    // The shared Music-style glass pill over the backdrop.
+    JarvisPillButton(
+        text = label,
+        onClick = onClick,
+        variant = JarvisButtonVariant.Glass,
+        painter = painter,
+        contentDescription = contentDescription,
+        onFocused = onFocused
+    )
 }
 
 @OptIn(ExperimentalFoundationApi::class, ExperimentalComposeUiApi::class)
@@ -866,33 +828,21 @@ private fun ActionIconButton(
     var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
     val longPressKeyTracker = rememberLongPressKeyTracker()
-    val containerColor = when {
-        isFocused -> NuvioTheme.colors.Secondary
-        selected -> selectedContainerColor
-        else -> NuvioTheme.colors.BackgroundCard
+    // Music glass circle at rest, accent fill on focus; a selected toggle
+    // keeps its own semantic fill (e.g. watched green, library white).
+    val glassColors = jarvisButtonColors(JarvisButtonVariant.Glass, focused = isFocused)
+    val buttonColors = if (selected && !isFocused) {
+        glassColors.copy(container = selectedContainerColor, content = selectedContentColor)
+    } else {
+        glassColors
     }
-    val contentColor = when {
-        isFocused -> NuvioTheme.colors.OnSecondary
-        selected -> selectedContentColor
-        else -> NuvioTheme.colors.TextPrimary
-    }
+    val contentColor = buttonColors.content
 
     Box(
         modifier = Modifier
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
             .size(maxOf(NuvioTheme.spacing.xxxl, 48.dp))
-            .clip(CircleShape)
-            .background(containerColor)
-            .then(
-                if (isFocused) {
-                    Modifier.border(
-                        NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        CircleShape
-                    )
-                } else {
-                    Modifier
-                }
-            )
+            .jarvisButtonFace(buttonColors, JarvisButtons.roundShape)
             .onFocusChanged { state ->
                 isFocused = state.isFocused
                 if (state.isFocused) onFocused()

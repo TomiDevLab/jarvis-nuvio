@@ -2,6 +2,12 @@
 
 package com.nuvio.tv.ui.screens.settings
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.animation.Crossfade
@@ -702,7 +708,7 @@ private fun TrackingBrandPrimaryButton(
             disabledContentColor = Color.White.copy(alpha = 0.7f)
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.02f),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+        shape = ButtonDefaults.shape(JarvisButtons.shape),
         contentPadding = PaddingValues(0.dp)
     ) {
         Row(
@@ -753,7 +759,9 @@ private fun TrackingBrandFooterButton(
             disabledContentColor = Color.White.copy(alpha = 0.38f)
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.02f),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp)
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
+        shape = jarvisTvButtonShape(),
+        border = jarvisTvButtonBorder()
     ) {
         Box(
             modifier = if (fillContentWidth) Modifier.fillMaxWidth() else Modifier,

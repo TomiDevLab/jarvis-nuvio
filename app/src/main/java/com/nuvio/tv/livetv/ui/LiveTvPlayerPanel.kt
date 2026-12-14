@@ -69,6 +69,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.Icon
 import com.nuvio.tv.livetv.model.LiveChannel
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 /** What the bottom panel is showing. */
@@ -493,7 +494,7 @@ private fun MultiviewButton(focused: Boolean, onClick: () -> Unit) = PillButton(
 /** A small pill with an icon and a word (Game, Multiview): white when highlighted. */
 @Composable
 private fun PillButton(icon: ImageVector, label: String, focused: Boolean, onClick: () -> Unit = {}) {
-    val shape = RoundedCornerShape(15.dp)
+    val shape = JarvisButtons.shape
     val foreground = if (focused) Color(0xFF111111) else NuvioTheme.colors.TextPrimary
     Row(
         modifier = Modifier.height(29.dp).clip(shape)

@@ -2,6 +2,10 @@
 
 package com.nuvio.tv.ui.screens.party
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.view.KeyEvent
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
@@ -274,6 +278,8 @@ private fun KeypadButton(
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.04f),
         contentPadding = PaddingValues(0.dp),
+        shape = jarvisTvButtonShape(),
+        border = jarvisTvButtonBorder()
     ) {
         Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             content()

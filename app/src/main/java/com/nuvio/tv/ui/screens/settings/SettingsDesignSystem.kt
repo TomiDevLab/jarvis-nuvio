@@ -87,7 +87,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.res.stringResource
 import androidx.tv.material3.Border
 import androidx.tv.material3.Button
-import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Card
 import androidx.tv.material3.CardBorder
 import androidx.tv.material3.CardColors
@@ -100,9 +99,11 @@ import com.nuvio.tv.R
 import com.nuvio.tv.domain.model.SettingsUiStyle
 import com.nuvio.tv.ui.components.FocusMarqueeText
 import com.nuvio.tv.ui.components.BrandWordmark
-import com.nuvio.tv.ui.util.contentTextDirection
+import com.nuvio.tv.ui.components.JarvisChipButton
+import com.nuvio.tv.ui.components.JarvisPillButton
 import com.nuvio.tv.ui.components.NuvioDialog
 import com.nuvio.tv.ui.screens.detail.requestFocusAfterFrames
+import com.nuvio.tv.ui.theme.JarvisButtonVariant
 import com.nuvio.tv.ui.theme.NuvioComponents
 import com.nuvio.tv.ui.theme.NuvioRadii
 import com.nuvio.tv.ui.util.rememberRawSvgPainter
@@ -1297,40 +1298,18 @@ internal fun SettingsDialogActionButton(
     enabled: Boolean = true,
     modifier: Modifier = Modifier
 ) {
-    var isFocused by remember { mutableStateOf(false) }
-    val highlighted = (primary || isFocused) && enabled
-    val compact = isCompactSettingsWidth()
-    val buttonShape = if (compact) RoundedCornerShape(14.dp)
-        else RoundedCornerShape(SettingsPillRadius)
-    Box(
-        modifier = modifier
-            .heightIn(min = 52.dp)
-            .clip(buttonShape)
-            .background(if (highlighted) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
-            .border(
-                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
-                color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
-                shape = buttonShape
-            )
-            .onFocusChanged { isFocused = it.isFocused }
-            .settingsClickable(enabled = enabled, onClick = onClick)
-            .semantics {
-                if (!enabled) disabled()
-                role = Role.Button
-            }
-            .padding(horizontal = 20.dp, vertical = 12.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        Text(
-            text = text,
-            color = (if (highlighted) NuvioTheme.colors.OnSecondary else JarvisTextPrimary)
-                .copy(alpha = if (enabled) 1f else 0.4f),
-            // Phone: wrap instead of clipping (e.g. long file names).
-            maxLines = if (compact) Int.MAX_VALUE else 1,
-            overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
-            softWrap = true
-        )
-    }
+    // The shared Music-style pill (see JarvisButtons): accent-filled when
+    // primary or D-pad focused, raised island fill otherwise, on phone and
+    // TV alike. Long labels wrap on narrow phones instead of clipping.
+    JarvisPillButton(
+        text = text,
+        onClick = onClick,
+        modifier = modifier,
+        variant = if (primary) JarvisButtonVariant.Primary else JarvisButtonVariant.Tonal,
+        enabled = enabled,
+        minHeight = 52.dp,
+        wrapText = isCompactSettingsWidth()
+    )
 }
 
 @Composable
@@ -1342,49 +1321,16 @@ internal fun SettingsChoiceChip(
     onFocused: () -> Unit = {},
     multiSelect: Boolean = false
 ) {
-    var isFocused by remember { mutableStateOf(false) }
-    val highlighted = selected || isFocused
-    val chipShape = if (isCompactSettingsWidth()) RoundedCornerShape(14.dp)
-        else RoundedCornerShape(SettingsPillRadius)
-    Box(
-        modifier = modifier
-            .heightIn(min = 52.dp)
-            .clip(chipShape)
-            .background(if (highlighted) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
-            .border(
-                width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
-                color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
-                shape = chipShape
-            )
-            .onFocusChanged { state ->
-                val nowFocused = state.isFocused
-                if (isFocused != nowFocused) {
-                    isFocused = nowFocused
-                    if (nowFocused) onFocused()
-                }
-            }
-            .settingsClickable(onClick = onClick)
-            .semantics {
-                if (multiSelect) {
-                    role = Role.Checkbox
-                    toggleableState = if (selected) ToggleableState.On else ToggleableState.Off
-                } else {
-                    role = Role.RadioButton
-                    this.selected = selected
-                }
-            },
-        contentAlignment = Alignment.Center
-    ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelMedium.copy(
-                textDirection = label.contentTextDirection()
-            ),
-            color = if (highlighted) NuvioTheme.colors.OnSecondary else JarvisTextPrimary,
-            softWrap = true,
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.lg, vertical = 14.dp)
-        )
-    }
+    // The shared Music-style chip: accent-filled while selected or focused.
+    JarvisChipButton(
+        label = label,
+        selected = selected,
+        onClick = onClick,
+        modifier = modifier,
+        multiSelect = multiSelect,
+        minHeight = 52.dp,
+        onFocused = onFocused
+    )
 }
 
 @Composable

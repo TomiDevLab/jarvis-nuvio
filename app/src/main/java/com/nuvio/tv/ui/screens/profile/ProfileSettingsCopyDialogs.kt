@@ -2,6 +2,10 @@
 
 package com.nuvio.tv.ui.screens.profile
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
@@ -358,7 +362,9 @@ private fun SourceProfileButton(
             } else {
                 NuvioTheme.colors.FocusContent
             }
-        )
+        ),
+        shape = jarvisTvButtonShape(),
+        border = jarvisTvButtonBorder()
     ) {
         Text(
             text = text,

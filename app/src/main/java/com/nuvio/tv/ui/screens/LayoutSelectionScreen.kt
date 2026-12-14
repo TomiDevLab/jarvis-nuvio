@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.compose.foundation.BorderStroke
@@ -139,7 +141,7 @@ fun LayoutSelectionScreen(
                     .height(NuvioTheme.spacing.xxxl)
                     .focusRequester(continueFocusRequester),
                 shape = ButtonDefaults.shape(
-                    shape = RoundedCornerShape(NuvioTheme.spacing.xl)
+                    shape = JarvisButtons.shape
                 ),
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.Primary,
@@ -150,7 +152,7 @@ fun LayoutSelectionScreen(
                 border = ButtonDefaults.border(
                     focusedBorder = Border(
                         border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        shape = RoundedCornerShape(NuvioTheme.spacing.xl)
+                        shape = JarvisButtons.shape
                     )
                 )
             ) {

@@ -153,33 +153,42 @@ object AccountServices {
         AccountService(
             id = "spotify",
             name = "Spotify",
-            kind = AccountKind.TOKEN_ENTRY,
+            kind = AccountKind.EXISTING,
             connectUrl = "https://www.spotify.com/account/overview/",
-            limitNoteSk = "Oficiálne Spotify OAuth vyžaduje registrovanú aplikáciu s client ID " +
-                "a redirect URI; žiadny cudzí client secret sa do aplikácie nepribaľuje. " +
-                "Môžeš uložiť vlastný token/API údaje šifrovane v zariadení; prehrávanie " +
-                "cez Spotify Web API je navyše obmedzené na Premium a podmienky Spotify.",
-            fields = token
+            limitNoteSk = "Prihlásenie prebieha na oficiálnej stránke Spotify v sekcii " +
+                "Music; heslo zadávaš len Spotify, aplikácia si ho neukladá. Session " +
+                "cookie zostáva len v tomto zariadení (úložisko cookies WebView, nie " +
+                "je šifrovaná Keystore), nikdy sa nesynchronizuje. Slúži na prenesenie " +
+                "a synchronizáciu playlistov do Music a Canvas; prehrávanie obsahu " +
+                "Spotify v aplikácii neumožňuje. Oficiálne Spotify OAuth by vyžadovalo " +
+                "registrovanú aplikáciu s client ID — žiadna sa nepribaľuje ani " +
+                "neregistruje v tvojom mene. Odpojenie zmaže cookies a playlisty " +
+                "prenesené zo Spotify z knižnice Music."
         ),
         AccountService(
             id = "youtube_music",
             name = "YouTube Music",
-            kind = AccountKind.TOKEN_ENTRY,
+            kind = AccountKind.EXISTING,
             connectUrl = "https://music.youtube.com/",
-            limitNoteSk = "Účet YouTube Music sa spravuje v sekcii Music (OpenTune). Tu si môžeš " +
-                "uložiť vlastný token šifrovane v zariadení; Google nedáva aplikáciám " +
-                "tretích strán všeobecné prihlásenie do YouTube Music.",
-            fields = token
+            limitNoteSk = "Prihlásenie prebieha na oficiálnej stránke Google v sekcii " +
+                "Music; heslo zadávaš len Googlu, aplikácia si ho neukladá. Session " +
+                "cookie je uložená šifrovane (Android Keystore) len v tomto zariadení, " +
+                "nikdy sa nesynchronizuje. Dáva playlisty, obľúbené, históriu a " +
+                "odporúčania v Music. Odpojenie zmaže aktívny účet zo zariadenia; ak " +
+                "máš v Music uložených viac účtov, prepne sa na ďalší (správa účtov " +
+                "je v Music)."
         ),
         AccountService(
             id = "youtube",
             name = "YouTube",
-            kind = AccountKind.TOKEN_ENTRY,
+            kind = AccountKind.EXISTING,
             connectUrl = "https://www.youtube.com/",
-            limitNoteSk = "Google OAuth pre YouTube vyžaduje registrovaný Google projekt; " +
-                "žiadne cudzie prihlasovacie údaje sa nepribaľujú. Môžeš uložiť vlastný " +
-                "token/API kľúč šifrovane v zariadení.",
-            fields = token
+            limitNoteSk = "Modul YouTube funguje bez účtu (hľadanie, prehrávanie, lokálne " +
+                "odbery a lajky) a Google účet nepoužíva. Zobrazený stav je ten istý " +
+                "Google účet ako YouTube Music v sekcii Music — prihlásenie/odhlásenie " +
+                "tu platí pre obe. Oficiálne YouTube OAuth by vyžadovalo registrovaný " +
+                "Google projekt; žiadny sa nepribaľuje ani neregistruje v tvojom mene, " +
+                "preto lajky/komentáre na YouTube samotnom z aplikácie posielať nejdú."
         ),
         AccountService(
             id = "tmdb",

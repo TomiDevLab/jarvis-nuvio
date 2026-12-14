@@ -2,6 +2,12 @@
 
 package com.nuvio.tv.ui.screens.account
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import android.content.Intent
@@ -482,7 +488,7 @@ private fun AuthEmailLoginForm(
                 disabledContainerColor = Color.White.copy(alpha = 0.12f),
                 disabledContentColor = AuthTextPrimary.copy(alpha = 0.58f)
             ),
-            shape = ButtonDefaults.shape(RoundedCornerShape(16.dp))
+            shape = ButtonDefaults.shape(JarvisButtons.shape)
         ) {
             Box(
                 modifier = Modifier
@@ -563,13 +569,19 @@ private fun AuthQrCodeBlock(
                     runCatching {
                         context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(completeUrl)))
                     }
-                }) { Text(stringResource(R.string.auth_qr_open_link)) }
+                },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
+                ) { Text(stringResource(R.string.auth_qr_open_link)) }
             }
             if (!userCode.isNullOrBlank()) {
                 Button(onClick = {
                     val clipboard = context.getSystemService(android.content.ClipboardManager::class.java)
                     clipboard?.setPrimaryClip(android.content.ClipData.newPlainText("Nuvio code", userCode))
-                }) { Text(stringResource(R.string.auth_qr_copy_code)) }
+                },
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
+                ) { Text(stringResource(R.string.auth_qr_copy_code)) }
             }
         }
     }

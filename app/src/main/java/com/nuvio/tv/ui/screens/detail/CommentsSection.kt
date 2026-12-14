@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import com.nuvio.tv.ui.util.isRtlLayout
 import com.nuvio.tv.ui.theme.NuvioTheme
 
@@ -384,7 +388,9 @@ fun CommentsSection(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(stringResource(R.string.action_retry))
                     }
@@ -518,7 +524,9 @@ private fun CommentModeButton(
         colors = ButtonDefaults.colors(
             containerColor = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.BackgroundCard,
             contentColor = if (selected) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary
-        )
+        ),
+        shape = jarvisTvButtonShape(),
+        border = jarvisTvButtonBorder()
     ) {
         Text(text)
     }
@@ -730,7 +738,9 @@ private fun EpisodeCommentPickerDialog(
                                 } else {
                                     NuvioTheme.colors.TextPrimary
                                 }
-                            )
+                            ),
+                            shape = jarvisTvButtonShape(),
+                            border = jarvisTvButtonBorder()
                         ) {
                             Text(
                                 text = if (seasonNumber == 0) {
@@ -771,7 +781,9 @@ private fun EpisodeCommentPickerDialog(
                                 NuvioTheme.colors.BackgroundCard
                             },
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(
                             text = "${selectedEpisodeLabel(episode)}  ${episode.title.localizeEpisodeTitle(androidx.compose.ui.platform.LocalContext.current)}",

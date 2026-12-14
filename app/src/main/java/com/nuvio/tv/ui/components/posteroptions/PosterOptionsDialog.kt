@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.components.posteroptions
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.compose.foundation.layout.Arrangement
@@ -86,7 +90,9 @@ fun PosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(stringResource(R.string.cw_action_go_to_details))
         }
@@ -98,7 +104,9 @@ fun PosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(
                 if (showManageLists) {
@@ -120,7 +128,9 @@ fun PosterOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(bellLabel)
             }
@@ -133,7 +143,9 @@ fun PosterOptionsDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(extraLabel)
             }
@@ -146,7 +158,9 @@ fun PosterOptionsDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(
                 if (isWatched) {
@@ -217,7 +231,9 @@ fun PosterListPickerDialog(
                     colors = ButtonDefaults.colors(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
-                    )
+                    ),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(
                         text = tab.localizedMembershipTitle(),
@@ -248,7 +264,9 @@ fun PosterListPickerDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(if (isPending) stringResource(R.string.action_saving) else stringResource(R.string.action_save))
             }
@@ -377,7 +395,9 @@ fun TrackingRemovalConfirmationDialog(
         Button(
             onClick = onConfirm,
             enabled = !isPending,
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier.fillMaxWidth(),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(stringResource(R.string.action_remove_anyway))
         }
@@ -387,7 +407,9 @@ fun TrackingRemovalConfirmationDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(stringResource(R.string.action_cancel))
         }

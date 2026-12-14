@@ -6,6 +6,7 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioTheme
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.focusable
@@ -506,9 +507,9 @@ internal fun GearRow(modifier: Modifier, onClick: (() -> Unit)?, content: @Compo
     var focused by remember { mutableStateOf(false) }
     Row(
         modifier
-            .clip(RoundedCornerShape(10.dp))
+            .clip(JarvisButtons.rowShape)
             .background(if (focused) NuvioTheme.colors.FocusBackground else Color.Transparent)
-            .border(if (focused) NuvioTheme.focusRing.border(2.dp) else androidx.compose.foundation.BorderStroke(2.dp, Color.Transparent), RoundedCornerShape(10.dp))
+            .border(if (focused) NuvioTheme.focusRing.border(JarvisButtons.focusedBorderWidth) else androidx.compose.foundation.BorderStroke(2.dp, Color.Transparent), JarvisButtons.rowShape)
             .onFocusChanged { focused = it.isFocused }
             .then(
                 if (onClick == null) Modifier.focusable()
@@ -777,7 +778,7 @@ private fun GearArrow(icon: ImageVector, desc: String, enabled: Boolean, onClick
     Box(
         Modifier
             .size(34.dp)
-            .clip(RoundedCornerShape(10.dp))
+            .clip(JarvisButtons.roundShape)
             .background(if (focused) Color.White else Color.Transparent)
             .onFocusChanged { focused = it.isFocused }
             .combinedClickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = { if (enabled) onClick() }),

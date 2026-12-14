@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.screens.player
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import android.view.KeyEvent
@@ -369,7 +371,7 @@ private fun StreamInfoHudButton(
             focusedContainerColor = if (enabled) NuvioTheme.colors.Secondary else Color.White,
             focusedContentColor = if (enabled) NuvioTheme.colors.OnSecondary else Color.Black
         ),
-        shape = ButtonDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
+        shape = ButtonDefaults.shape(shape = JarvisButtons.shape),
         scale = ButtonDefaults.scale(focusedScale = 1.05f),
         border = ButtonDefaults.border(
             border = Border(

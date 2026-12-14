@@ -1,5 +1,7 @@
 package com.nuvio.tv.livetv.ui
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.R
 
 import androidx.compose.ui.res.stringResource
@@ -224,7 +226,7 @@ internal fun GuideGearPanel(
 internal fun GuideGearButton(modifier: Modifier = Modifier, onOpen: () -> Unit, onDown: () -> Unit) {
     var focused by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
     val cell = liveCellColors(focused, Color.White.copy(alpha = 0.10f))
-    val shape = RoundedCornerShape(10.dp)
+    val shape = JarvisButtons.roundShape
     Box(
         modifier = modifier
             .size(34.dp)
@@ -260,7 +262,7 @@ internal fun GuideGearButton(modifier: Modifier = Modifier, onOpen: () -> Unit, 
 internal fun GuideMultiviewButton(modifier: Modifier = Modifier, onOpen: () -> Unit, onDown: () -> Unit) {
     var focused by remember { androidx.compose.runtime.mutableStateOf(false) }
     val cell = liveCellColors(focused, Color.White.copy(alpha = 0.10f))
-    val shape = RoundedCornerShape(10.dp)
+    val shape = JarvisButtons.roundShape
     val tint = focusedTextColor(focused)
     Box(
         modifier.size(34.dp).clip(shape).background(cell.background)
@@ -308,7 +310,7 @@ internal fun GuideRecordingsButton(modifier: Modifier = Modifier, onOpen: () -> 
     val recordingNow = recorder?.recordings?.collectAsState()?.value.orEmpty()
         .any { it.status == com.nuvio.tv.livetv.record.RecordingStatus.RECORDING }
     val cell = liveCellColors(focused, Color.White.copy(alpha = 0.10f))
-    val shape = RoundedCornerShape(10.dp)
+    val shape = JarvisButtons.roundShape
     Box(
         modifier = modifier
             .size(34.dp)

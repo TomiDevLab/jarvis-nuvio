@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens.account
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.activity.compose.BackHandler
@@ -131,7 +133,7 @@ fun SyncCodeGenerateScreen(
                         contentColor = NuvioTheme.colors.OnSecondary,
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                    shape = ButtonDefaults.shape(JarvisButtons.shape),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(stringResource(R.string.sync_generate_done), modifier = Modifier.padding(vertical = NuvioTheme.spacing.xs))
@@ -178,7 +180,7 @@ fun SyncCodeGenerateScreen(
                         contentColor = NuvioTheme.colors.OnSecondary,
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                    shape = ButtonDefaults.shape(JarvisButtons.shape),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(

@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.calendar
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.text.format.DateFormat
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.compose.foundation.background
@@ -183,7 +187,9 @@ internal fun CalendarDayPanel(
                             containerColor = NuvioTheme.colors.SurfaceVariant,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
-                        modifier = Modifier.reportFocus(firstItemRequester, onFocusTarget)
+                        modifier = Modifier.reportFocus(firstItemRequester, onFocusTarget),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(
                             text = stringResource(R.string.calendar_next_airing, remember(nextDate) { formatShortDate(nextDate) }),

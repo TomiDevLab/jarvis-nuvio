@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.screens.collection
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import androidx.activity.compose.BackHandler
@@ -432,7 +434,7 @@ fun FolderEditorContent(
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             )
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) { Text(stringResource(R.string.collections_editor_cover_none)) }
 
                     Button(
@@ -462,7 +464,7 @@ fun FolderEditorContent(
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             )
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         if (hasEmoji) {
                             Text("${folder.coverEmoji}  ${stringResource(R.string.collections_editor_cover_emoji)}")
@@ -495,7 +497,7 @@ fun FolderEditorContent(
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             )
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) { Text(stringResource(R.string.collections_editor_cover_image_url)) }
                 }
 
@@ -713,7 +715,7 @@ fun FolderEditorContent(
                                     shape = RoundedCornerShape(NuvioTheme.radii.md)
                                 )
                             ),
-                            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                            shape = ButtonDefaults.shape(JarvisButtons.shape)
                         ) {
                             Text(label)
                         }
@@ -1003,7 +1005,7 @@ fun FolderEditorContent(
                                 ),
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
-                            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                            shape = ButtonDefaults.shape(JarvisButtons.shape)
                         ) {
                             Text(stringResource(R.string.collections_editor_choose_genre))
                         }
@@ -1024,7 +1026,7 @@ fun FolderEditorContent(
                             ),
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Icon(
                             imageVector = Icons.Default.Reorder,
@@ -1052,7 +1054,7 @@ fun FolderEditorContent(
                                 ),
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
-                            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                            shape = ButtonDefaults.shape(JarvisButtons.shape)
                         ) {
                             Icon(Icons.Default.Edit, stringResource(R.string.cd_edit))
                         }
@@ -1078,7 +1080,7 @@ fun FolderEditorContent(
                                 ),
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
-                            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                            shape = ButtonDefaults.shape(JarvisButtons.shape)
                         ) {
                             Icon(Icons.Default.Edit, stringResource(R.string.cd_edit))
                         }
@@ -1103,7 +1105,7 @@ fun FolderEditorContent(
                             ),
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Icon(Icons.Default.Close, stringResource(R.string.cd_remove))
                     }

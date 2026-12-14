@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.library
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -386,7 +390,9 @@ fun LibraryScreen(
                             colors = ButtonDefaults.colors(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
-                            )
+                            ),
+                            shape = jarvisTvButtonShape(),
+                            border = jarvisTvButtonBorder()
                         ) {
                             Text(
                                 if (uiState.cloudLibrary.isRefreshing) {
@@ -402,7 +408,9 @@ fun LibraryScreen(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        shape = jarvisTvButtonShape(),
+                        border = jarvisTvButtonBorder()
                     ) {
                         Text(stringResource(R.string.iptv_od_downloads))
                     }
@@ -768,7 +776,9 @@ private fun LibraryViewModeRow(
                     colors = ButtonDefaults.colors(
                         containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
-                    )
+                    ),
+                    shape = jarvisTvButtonShape(),
+                    border = jarvisTvButtonBorder()
                 ) {
                     Text(
                         text = when (mode) {
@@ -968,7 +978,9 @@ private fun CloudLibrarySearchRow(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.cloud_library_search_clear))
             }
@@ -1541,7 +1553,9 @@ private fun LibraryActionsRow(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                shape = jarvisTvButtonShape(),
+                border = jarvisTvButtonBorder()
             ) {
                 Text(stringResource(R.string.library_manage_lists))
             }
@@ -1552,7 +1566,9 @@ private fun LibraryActionsRow(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(if (isSyncing) stringResource(R.string.library_syncing_btn) else stringResource(R.string.library_sync_btn))
         }
@@ -1579,7 +1595,9 @@ private fun ConfirmDeleteDialog(
             colors = ButtonDefaults.colors(
                 containerColor = Color(0xFF4A2323),
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            shape = jarvisTvButtonShape(),
+            border = jarvisTvButtonBorder()
         ) {
             Text(stringResource(R.string.library_list_delete))
         }

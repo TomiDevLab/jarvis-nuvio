@@ -45,6 +45,17 @@ class AccountServicesTest {
             assertEquals(listOf("manifest_url"), service.fields.map { it.key })
             assertTrue(service.fields.all { it.secret })
         }
+        // YouTube / YouTube Music / Spotify use the real Music sign-ins:
+        // no token field is stored for them on this page.
+        listOf("youtube", "youtube_music", "spotify").forEach { id ->
+            val service = AccountServices.byId(id)!!
+            assertEquals(AccountKind.EXISTING, service.kind)
+            assertTrue(service.fields.isEmpty())
+        }
+        assertEquals(
+            setOf("youtube", "youtube_music", "spotify"),
+            MusicAccounts.serviceIds
+        )
         // Only Webshare claims a real in-app login among the sources.
         assertEquals(
             listOf("webshare"),

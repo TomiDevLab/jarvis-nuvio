@@ -50,6 +50,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nuvio.tv.livetv.model.EpgProgram
 import com.nuvio.tv.livetv.model.LiveChannel
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 data class LiveSearchHit(
@@ -365,20 +366,21 @@ fun LiveTvSearchRow(
 @Composable
 private fun ViewChip(label: String, modifier: Modifier, onClick: () -> Unit) {
     var focused by remember { mutableStateOf(false) }
-    val shape = RoundedCornerShape(50)
+    val shape = JarvisButtons.shape
     LiveText(
         label,
         modifier = modifier
             .clip(shape)
-            .background(if (focused) Color.White.copy(alpha = 0.16f) else Color.White.copy(alpha = 0.06f))
+            // Music chip: accent fill with dark ink while D-pad focused.
+            .background(if (focused) NuvioTheme.colors.Secondary else Color.White.copy(alpha = 0.06f))
             .border(
-                if (focused) NuvioTheme.focusRing.border(2.dp) else androidx.compose.foundation.BorderStroke(1.dp, Color.White.copy(alpha = 0.15f)),
+                if (focused) NuvioTheme.focusRing.border(JarvisButtons.focusedBorderWidth) else androidx.compose.foundation.BorderStroke(JarvisButtons.borderWidth, Color.White.copy(alpha = 0.15f)),
                 shape
             )
             .onFocusChanged { focused = it.isFocused }
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onClick)
-            .padding(horizontal = 14.dp, vertical = 6.dp),
-        color = Color.White,
+            .padding(horizontal = JarvisButtons.chipHorizontalPadding, vertical = 6.dp),
+        color = if (focused) NuvioTheme.colors.OnSecondary else Color.White,
         size = 12.sp,
         weight = FontWeight.Bold
     )

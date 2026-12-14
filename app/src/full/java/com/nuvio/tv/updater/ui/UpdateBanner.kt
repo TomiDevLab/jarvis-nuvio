@@ -21,7 +21,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
@@ -47,7 +46,6 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -58,7 +56,11 @@ import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.R
+import com.nuvio.tv.ui.theme.JarvisButtonVariant
+import com.nuvio.tv.ui.theme.JarvisButtons
 import com.nuvio.tv.ui.theme.NuvioTheme
+import com.nuvio.tv.ui.theme.jarvisButtonColors
+import com.nuvio.tv.ui.theme.jarvisButtonFace
 import com.nuvio.tv.ui.theme.ThemeColors
 import com.nuvio.tv.ui.theme.accentBrush
 import com.nuvio.tv.updater.UpdateUiState
@@ -217,14 +219,16 @@ internal fun UpdateBanner(
                 val downloadEnabled = state.isDownloading ||
                     state.downloadedApkPath != null ||
                     state.isUpdateAvailable
+                // Music-style primary pill, as everywhere else in the app.
+                val downloadColors = jarvisButtonColors(
+                    JarvisButtonVariant.Primary,
+                    focused = downloadFocused,
+                    enabled = downloadEnabled
+                )
                 Box(
                     modifier = Modifier
-                        .heightIn(min = 48.dp)
-                        .clip(RoundedCornerShape(50))
-                        .background(
-                            if (downloadFocused) NuvioTheme.colors.SecondaryVariant
-                            else NuvioTheme.colors.Secondary
-                        )
+                        .heightIn(min = JarvisButtons.minHeight)
+                        .jarvisButtonFace(downloadColors)
                         .onFocusChanged { downloadFocused = it.isFocused }
                         .clickable(enabled = downloadEnabled, role = Role.Button) {
                             when {
@@ -246,11 +250,7 @@ internal fun UpdateBanner(
                             state.errorMessage != null -> stringResource(R.string.action_retry)
                             else -> stringResource(R.string.update_download)
                         },
-                        color = if (downloadFocused) {
-                            NuvioTheme.colors.OnSecondaryVariant
-                        } else {
-                            NuvioTheme.colors.OnSecondary
-                        },
+                        color = downloadColors.content,
                         fontWeight = FontWeight.SemiBold,
                         maxLines = 1
                     )
@@ -331,28 +331,17 @@ private fun UpdateBannerIconButton(
     enabled: Boolean = true
 ) {
     // Foundation clickable (touch + D-pad OK), not TV IconButton.
+    // Music-style round button: raised fill, accent fill + ring on focus.
     var isFocused by remember { mutableStateOf(false) }
-    val focusRingColor = NuvioTheme.colors.FocusRing
+    val buttonColors = jarvisButtonColors(
+        JarvisButtonVariant.Tonal,
+        focused = isFocused,
+        enabled = enabled
+    )
     Box(
         modifier = Modifier
             .size(44.dp)
-            .clip(CircleShape)
-            .background(
-                if (isFocused) NuvioTheme.colors.Secondary
-                else NuvioTheme.colors.BackgroundCard
-            )
-            .then(
-                if (isFocused) {
-                    Modifier.drawBehind {
-                        drawCircle(
-                            color = focusRingColor,
-                            style = Stroke(width = 2.dp.toPx())
-                        )
-                    }
-                } else {
-                    Modifier
-                }
-            )
+            .jarvisButtonFace(buttonColors, JarvisButtons.roundShape)
             .onFocusChanged { isFocused = it.isFocused }
             .clickable(enabled = enabled, role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center
@@ -360,11 +349,7 @@ private fun UpdateBannerIconButton(
         Icon(
             imageVector = icon,
             contentDescription = contentDescription,
-            tint = if (isFocused) {
-                NuvioTheme.colors.OnSecondary
-            } else {
-                NuvioTheme.colors.TextPrimary
-            },
+            tint = buttonColors.content,
             modifier = Modifier.size(22.dp)
         )
     }

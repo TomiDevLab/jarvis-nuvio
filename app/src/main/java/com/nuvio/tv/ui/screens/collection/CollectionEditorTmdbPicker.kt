@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.screens.collection
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
@@ -199,7 +201,7 @@ fun TmdbSourcePickerContent(
                                 focusedContainerColor = NuvioTheme.colors.FocusBackground,
                                 focusedContentColor = NuvioTheme.colors.Primary
                             ),
-                            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+                            shape = ButtonDefaults.shape(JarvisButtons.shape),
                             scale = ButtonDefaults.scale(focusedScale = 1f)
                         ) {
                             Text(tmdbModeLabel(mode))
@@ -799,7 +801,7 @@ fun TmdbActionButton(
                 shape = RoundedCornerShape(NuvioTheme.radii.md)
             )
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+        shape = ButtonDefaults.shape(JarvisButtons.shape),
         scale = ButtonDefaults.scale(focusedScale = 1f)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1026,7 +1028,7 @@ fun TmdbChoiceButton(
             focusedContainerColor = NuvioTheme.colors.FocusBackground,
             focusedContentColor = NuvioTheme.colors.Primary
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+        shape = ButtonDefaults.shape(JarvisButtons.shape),
         scale = ButtonDefaults.scale(focusedScale = 1f)
     ) {
         Text(label)

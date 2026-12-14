@@ -171,8 +171,8 @@ object NuvioComponents {
         ),
         // Primary pill 72px / control 56px at 1080p; 48dp keeps the
         // phone touch target where this token is used on touch layouts.
-        buttonHeight = 48.dp,
-        chipHeight = 28.dp,
+        buttonHeight = JarvisButtons.minHeight,
+        chipHeight = JarvisButtons.chipMinHeight,
         badgeHeight = 20.dp,
         skeletonCornerRadius = 8.dp
     )

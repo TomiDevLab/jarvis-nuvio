@@ -1,5 +1,25 @@
 package com.nuvio.tv.modules.youtube
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
+import com.nuvio.tv.ui.theme.JarvisButtonVariant
+
+import com.nuvio.tv.ui.components.JarvisPillButton
+
+import com.nuvio.tv.ui.components.JarvisChipButton
+
+import androidx.compose.ui.semantics.semantics
+
+import androidx.compose.ui.semantics.selected
+
+import androidx.compose.ui.semantics.role
+
+import androidx.compose.ui.semantics.Role
+
+import androidx.compose.ui.focus.onFocusChanged
+
+import androidx.compose.foundation.border
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -106,13 +126,14 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 // LibreTube (mobile) / SmartTube (TV) feature set in the Nuvio Jarvis
-// design: near-black blue glass, white selected pill, Jarvis logo/header.
-// Not the original LibreTube/SmartTube design; red is only the YouTube mark.
-private val YtBg = Color(0xFF05070D)
-private val YtSurface = Color(0xFF141B2E)
-private val YtChip = Color(0xFF1D2742)
+// design: the Music section's near-black page, island surfaces and white
+// selected pill, Jarvis logo/header. Not the original LibreTube/SmartTube
+// design; red is only the YouTube mark.
+private val YtBg = Color(0xFF0D0D0D)
+private val YtSurface = Color(0xFF1A1C20)
+private val YtChip = Color(0xFF24262B)
 private val YtRed = Color(0xFFFF0033)
-private val YtMuted = Color(0xFF9AA7C2)
+private val YtMuted = Color(0xFFA3A19C)
 private val JarvisCyan = Color(0xFFFFFFFF)
 
 private enum class YtTab { HOME, SUBSCRIPTIONS, HISTORY, PLAYLISTS }
@@ -325,7 +346,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 colors = ButtonDefaults.buttonColors(
                     containerColor = JarvisCyan, contentColor = Color.Black
                 ),
-                shape = RoundedCornerShape(20.dp)
+                shape = JarvisButtons.shape
             ) {
                 Icon(Icons.Default.Home, contentDescription = null, Modifier.size(18.dp))
                 Spacer(Modifier.width(6.dp))
@@ -530,7 +551,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                     Spacer(Modifier.height(6.dp))
                     Text(error.orEmpty(), color = YtMuted, fontSize = 13.sp)
                     Spacer(Modifier.height(12.dp))
-                    Button(onClick = { refresh++ }) {
+                    Button(onClick = { refresh++ }, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color.Black), shape = JarvisButtons.shape) {
                         Text(stringResource(R.string.youtube_retry))
                     }
                 }
@@ -584,23 +605,37 @@ private fun YtBottomItem(
     selected: Boolean,
     onClick: () -> Unit
 ) {
+    var focused by remember { mutableStateOf(false) }
+    // Music-style pill: white fill with dark ink while selected or focused,
+    // so D-pad focus is visible in the bottom bar.
+    val highlighted = selected || focused
     Column(
-        Modifier.clip(RoundedCornerShape(14.dp))
-            .background(if (selected) Color.White else Color.Transparent)
+        Modifier.clip(JarvisButtons.shape)
+            .background(if (highlighted) Color.White else Color.Transparent)
+            .border(
+                if (focused) JarvisButtons.focusedBorderWidth else JarvisButtons.borderWidth,
+                if (focused) Color.White else Color.Transparent,
+                JarvisButtons.shape
+            )
+            .onFocusChanged { focused = it.isFocused }
             .clickable { onClick() }
+            .semantics {
+                role = Role.Tab
+                this.selected = selected
+            }
             .padding(horizontal = 16.dp, vertical = 7.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Icon(
             icon, contentDescription = label,
-            tint = if (selected) Color.Black else Color.White,
+            tint = if (highlighted) Color.Black else Color.White,
             modifier = Modifier.size(22.dp)
         )
         Text(
             label,
-            color = if (selected) Color.Black else YtMuted,
+            color = if (highlighted) Color.Black else YtMuted,
             fontSize = 12.sp,
-            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
+            fontWeight = if (highlighted) FontWeight.Bold else FontWeight.Normal
         )
     }
 }
@@ -639,19 +674,14 @@ private fun YtSearchField(
 
 @Composable
 private fun YtChipButton(label: String, selected: Boolean, onClick: () -> Unit) {
-    Box(
-        Modifier.clip(RoundedCornerShape(8.dp))
-            .background(if (selected) Color.White else YtChip)
-            .clickable { onClick() }
-            .padding(horizontal = 14.dp, vertical = 8.dp)
-    ) {
-        Text(
-            label,
-            color = if (selected) Color.Black else Color.White,
-            fontSize = 14.sp,
-            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
-        )
-    }
+    // The shared Music-style chip: white pill while selected or D-pad
+    // focused (focus had no visible state before), raised fill otherwise.
+    JarvisChipButton(
+        label = label,
+        selected = selected,
+        onClick = onClick,
+        announceSelection = false
+    )
 }
 
 @Composable
@@ -728,7 +758,7 @@ private fun PlaylistList(
     var showCreate by remember { mutableStateOf(false) }
     val playlists = remember(refresh) { store.playlists() }
     Column(modifier.fillMaxWidth().padding(12.dp)) {
-        Button(onClick = { showCreate = true }) {
+        Button(onClick = { showCreate = true }, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color.Black), shape = JarvisButtons.shape) {
             Text(stringResource(R.string.youtube_new_playlist))
         }
         Spacer(Modifier.height(12.dp))
@@ -773,11 +803,20 @@ private fun PlaylistList(
         var name by remember { mutableStateOf("") }
         AlertDialog(
             onDismissRequest = { showCreate = false },
+            shape = JarvisButtons.dialogShape,
+            containerColor = Color(0xFF121316),
+            titleContentColor = Color.White,
+            textContentColor = Color.White,
             title = { Text(stringResource(R.string.youtube_new_playlist)) },
             text = {
                 OutlinedTextField(
                     value = name, onValueChange = { name = it }, singleLine = true,
-                    placeholder = { Text(stringResource(R.string.youtube_playlist_name)) }
+                    placeholder = { Text(stringResource(R.string.youtube_playlist_name)) },
+                    colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                        focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+                        focusedBorderColor = Color.White, unfocusedBorderColor = Color(0xFF3A3D44),
+                        focusedPlaceholderColor = YtMuted, unfocusedPlaceholderColor = YtMuted
+                    )
                 )
             },
             confirmButton = {
@@ -785,10 +824,10 @@ private fun PlaylistList(
                     store.createPlaylist(name.trim())
                     showCreate = false
                     onChanged()
-                }) { Text(stringResource(R.string.youtube_create)) }
+                }) { Text(stringResource(R.string.youtube_create), color = Color.White) }
             },
             dismissButton = {
-                TextButton(onClick = { showCreate = false }) {
+                TextButton(onClick = { showCreate = false }, colors = ButtonDefaults.textButtonColors(contentColor = Color.White), shape = JarvisButtons.shape) {
                     Text(stringResource(R.string.youtube_cancel))
                 }
             }
@@ -1449,17 +1488,21 @@ private fun YouTubeDetail(
                         Spacer(Modifier.height(12.dp))
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Button(onClick = {
-                            ended = false
-                            runCatching {
-                                player?.seekTo(0L)
-                                player?.play()
-                            }
-                        }) {
+                        Button(
+                            onClick = {
+                                ended = false
+                                runCatching {
+                                    player?.seekTo(0L)
+                                    player?.play()
+                                }
+                            },
+                            colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color.Black),
+                            shape = JarvisButtons.shape
+                        ) {
                             Text(stringResource(R.string.youtube_replay))
                         }
                         if (nextVideo != null) {
-                            OutlinedButton(onClick = { onOpenVideo(nextVideo) }) {
+                            OutlinedButton(onClick = { onOpenVideo(nextVideo) }, colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White), border = androidx.compose.foundation.BorderStroke(JarvisButtons.borderWidth, Color.White.copy(alpha = 0.35f)), shape = JarvisButtons.shape) {
                                 Text(
                                     stringResource(R.string.youtube_up_next),
                                     color = Color.White
@@ -1480,10 +1523,10 @@ private fun YouTubeDetail(
                     )
                     Spacer(Modifier.height(10.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Button(onClick = { retry++ }) {
+                        Button(onClick = { retry++ }, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color.Black), shape = JarvisButtons.shape) {
                             Text(stringResource(R.string.youtube_retry))
                         }
-                        OutlinedButton(onClick = onBackToList) {
+                        OutlinedButton(onClick = onBackToList, colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White), border = androidx.compose.foundation.BorderStroke(JarvisButtons.borderWidth, Color.White.copy(alpha = 0.35f)), shape = JarvisButtons.shape) {
                             Text(
                                 stringResource(R.string.youtube_back),
                                 color = Color.White
@@ -1551,6 +1594,10 @@ private fun YouTubeDetail(
         )
         YtPlayerDialog.VOLUME -> AlertDialog(
             onDismissRequest = { dialog = null },
+            shape = JarvisButtons.dialogShape,
+            containerColor = Color(0xFF121316),
+            titleContentColor = Color.White,
+            textContentColor = Color.White,
             title = { Text(stringResource(R.string.youtube_volume)) },
             text = {
                 Column {
@@ -1581,7 +1628,7 @@ private fun YouTubeDetail(
                 }
             },
             confirmButton = {
-                TextButton(onClick = { dialog = null }) {
+                TextButton(onClick = { dialog = null }, colors = ButtonDefaults.textButtonColors(contentColor = Color.White), shape = JarvisButtons.shape) {
                     Text(stringResource(R.string.youtube_done))
                 }
             }
@@ -1652,7 +1699,7 @@ private fun YouTubeDetail(
                                 containerColor = if (subscribed) YtChip else Color.White,
                                 contentColor = if (subscribed) Color.White else Color.Black
                             ),
-                            shape = RoundedCornerShape(20.dp)
+                            shape = JarvisButtons.shape
                         ) {
                             Text(
                                 stringResource(
@@ -1884,6 +1931,10 @@ private fun YouTubeDetail(
         var newName by remember { mutableStateOf("") }
         AlertDialog(
             onDismissRequest = { showPlaylists = false },
+            shape = JarvisButtons.dialogShape,
+            containerColor = Color(0xFF121316),
+            titleContentColor = Color.White,
+            textContentColor = Color.White,
             title = { Text(stringResource(R.string.youtube_save_to_playlist)) },
             text = {
                 Column {
@@ -1912,7 +1963,12 @@ private fun YouTubeDetail(
                             placeholder = {
                                 Text(stringResource(R.string.youtube_playlist_name))
                             },
-                            modifier = Modifier.weight(1f)
+                            modifier = Modifier.weight(1f),
+                            colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                                focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+                                focusedBorderColor = Color.White, unfocusedBorderColor = Color(0xFF3A3D44),
+                                focusedPlaceholderColor = YtMuted, unfocusedPlaceholderColor = YtMuted
+                            )
                         )
                         Spacer(Modifier.width(8.dp))
                         TextButton(onClick = {
@@ -1922,12 +1978,12 @@ private fun YouTubeDetail(
                                 playlists = store.playlists()
                                 newName = ""
                             }
-                        }) { Text(stringResource(R.string.youtube_create)) }
+                        }) { Text(stringResource(R.string.youtube_create), color = Color.White) }
                     }
                 }
             },
             confirmButton = {
-                TextButton(onClick = { showPlaylists = false }) {
+                TextButton(onClick = { showPlaylists = false }, colors = ButtonDefaults.textButtonColors(contentColor = Color.White), shape = JarvisButtons.shape) {
                     Text(stringResource(R.string.youtube_done))
                 }
             }
@@ -1974,12 +2030,12 @@ private fun YtPlayerIcon(
 
 @Composable
 private fun YtPlayerChip(label: String, onClick: () -> Unit) {
-    Text(
-        label, color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold,
-        modifier = Modifier.clip(RoundedCornerShape(14.dp))
-            .background(Color.White.copy(alpha = 0.18f))
-            .clickable { onClick() }
-            .padding(horizontal = 10.dp, vertical = 6.dp)
+    JarvisPillButton(
+        text = label,
+        onClick = onClick,
+        variant = JarvisButtonVariant.Glass,
+        minHeight = 36.dp,
+        horizontalPadding = 14.dp
     )
 }
 
@@ -1990,26 +2046,13 @@ private fun YtActionPill(
     selected: Boolean,
     onClick: () -> Unit
 ) {
-    Row(
-        Modifier.clip(RoundedCornerShape(20.dp))
-            .background(if (selected) Color.White else YtChip)
-            .clickable { onClick() }
-            .padding(horizontal = 14.dp, vertical = 9.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Icon(
-            icon, contentDescription = label,
-            tint = if (selected) Color.Black else Color.White,
-            modifier = Modifier.size(18.dp)
-        )
-        Spacer(Modifier.width(7.dp))
-        Text(
-            label,
-            color = if (selected) Color.Black else Color.White,
-            fontSize = 14.sp,
-            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
-        )
-    }
+    JarvisChipButton(
+        label = label,
+        selected = selected,
+        onClick = onClick,
+        icon = icon,
+        announceSelection = false
+    )
 }
 
 @Composable
@@ -2019,25 +2062,49 @@ private fun YtChoiceDialog(
     onPick: (Int) -> Unit,
     onDismiss: () -> Unit
 ) {
+    var focusedIndex by remember { mutableStateOf(-1) }
     AlertDialog(
         onDismissRequest = onDismiss,
+        shape = JarvisButtons.dialogShape,
+        containerColor = Color(0xFF121316),
+        titleContentColor = Color.White,
+        textContentColor = Color.White,
         title = { Text(title) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 options.forEachIndexed { index, (label, selected) ->
+                    val focused = focusedIndex == index
                     Row(
-                        Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp))
+                        Modifier.fillMaxWidth().clip(JarvisButtons.rowShape)
+                            .background(
+                                when {
+                                    focused -> Color.White
+                                    selected -> YtChip
+                                    else -> Color.Transparent
+                                }
+                            )
+                            .onFocusChanged { if (it.isFocused) focusedIndex = index }
                             .clickable { onPick(index) }
-                            .padding(horizontal = 10.dp, vertical = 12.dp),
+                            .semantics {
+                                role = Role.RadioButton
+                                this.selected = selected
+                            }
+                            .padding(horizontal = 12.dp, vertical = 12.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text(
                             if (selected) "●" else "○",
-                            color = if (selected) YtRed else YtMuted, fontSize = 16.sp
+                            color = when {
+                                focused -> Color.Black
+                                selected -> YtRed
+                                else -> YtMuted
+                            },
+                            fontSize = 16.sp
                         )
                         Spacer(Modifier.width(12.dp))
                         Text(
                             label, fontSize = 16.sp,
+                            color = if (focused) Color.Black else Color.White,
                             fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
                         )
                     }
@@ -2045,7 +2112,11 @@ private fun YtChoiceDialog(
             }
         },
         confirmButton = {
-            TextButton(onClick = onDismiss) {
+            TextButton(
+                onClick = onDismiss,
+                colors = ButtonDefaults.textButtonColors(contentColor = Color.White),
+                shape = JarvisButtons.shape
+            ) {
                 Text(stringResource(R.string.youtube_cancel))
             }
         }

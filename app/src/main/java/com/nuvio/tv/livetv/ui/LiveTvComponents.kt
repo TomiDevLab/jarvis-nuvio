@@ -67,6 +67,8 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.drawscope.scale
 import coil3.request.allowHardware
 import com.nuvio.tv.R
+import com.nuvio.tv.ui.theme.JarvisButtons
+import com.nuvio.tv.ui.theme.jarvisRowButtonColors
 import com.nuvio.tv.ui.theme.NuvioTheme
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -425,13 +427,14 @@ internal fun LiveFocusRow(
 ) {
     var focused by remember { mutableStateOf(false) }
     val interaction = remember { MutableInteractionSource() }
-    // Selected = solid theme-colour fill (callers draw OnSecondary text on it when not focused).
-    val colors = liveCellColors(focused, if (selected) NuvioTheme.colors.Secondary else Color.Transparent)
+    // Selected = solid theme-colour fill (callers draw OnSecondary text on it when not focused);
+    // focus is the ring over the soft tint (see jarvisRowButtonColors).
+    val colors = jarvisRowButtonColors(selected = selected, focused = focused)
     Row(
         modifier = modifier
-            .clip(RoundedCornerShape(8.dp))
-            .background(colors.background)
-            .border(2.dp, colors.border, RoundedCornerShape(8.dp))
+            .clip(JarvisButtons.rowShape)
+            .background(colors.container)
+            .border(2.dp, colors.border, JarvisButtons.rowShape)
             .onFocusChanged {
                 focused = it.isFocused
                 if (it.isFocused) onFocused?.invoke()
@@ -679,7 +682,7 @@ internal fun LiveDialog(
      */
     anchor: androidx.compose.ui.geometry.Rect? = null,
     minWidth: Dp = 320.dp,
-    corner: Dp = 20.dp,
+    corner: Dp = JarvisButtons.dialogRadius,
     pad: Dp = 20.dp,
     content: @Composable () -> Unit
 ) {

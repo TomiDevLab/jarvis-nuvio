@@ -1,5 +1,7 @@
 package com.nuvio.tv.ui.components
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 import com.nuvio.tv.ui.util.contentTextDirection
 
@@ -110,7 +112,7 @@ fun SourceStatusFilterChip(
         border = FilterChipDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, if (isError) NuvioTheme.colors.Error.copy(alpha = 0.7f) else NuvioTheme.colors.Border),
-                shape = RoundedCornerShape(20.dp)
+                shape = JarvisButtons.shape
             ),
             focusedBorder = Border(
                 border = if (isError) {
@@ -118,11 +120,11 @@ fun SourceStatusFilterChip(
                 } else {
                     NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs)
                 },
-                shape = RoundedCornerShape(20.dp)
+                shape = JarvisButtons.shape
             ),
             selectedBorder = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, if (isError) NuvioTheme.colors.Error.copy(alpha = 0.75f) else NuvioTheme.colors.Primary),
-                shape = RoundedCornerShape(20.dp)
+                shape = JarvisButtons.shape
             ),
             focusedSelectedBorder = Border(
                 border = if (isError) {
@@ -130,10 +132,10 @@ fun SourceStatusFilterChip(
                 } else {
                     NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs)
                 },
-                shape = RoundedCornerShape(20.dp)
+                shape = JarvisButtons.shape
             )
         ),
-        shape = FilterChipDefaults.shape(shape = RoundedCornerShape(20.dp))
+        shape = FilterChipDefaults.shape(shape = JarvisButtons.shape)
     ) {
         Text(
             text = name,

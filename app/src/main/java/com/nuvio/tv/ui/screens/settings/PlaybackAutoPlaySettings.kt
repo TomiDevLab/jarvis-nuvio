@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens.settings
 
+import com.nuvio.tv.ui.theme.JarvisButtons
+
 import com.nuvio.tv.ui.theme.NuvioTheme
 
 import android.view.KeyEvent
@@ -925,7 +927,7 @@ private fun StreamRegexDialog(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground,
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
-                        shape = ButtonDefaults.shape(androidx.compose.foundation.shape.RoundedCornerShape(10.dp))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Text(stringResource(R.string.action_cancel))
                     }
@@ -941,7 +943,7 @@ private fun StreamRegexDialog(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground,
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
-                        shape = ButtonDefaults.shape(androidx.compose.foundation.shape.RoundedCornerShape(10.dp))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Text(stringResource(R.string.action_none))
                     }
@@ -964,7 +966,7 @@ private fun StreamRegexDialog(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground,
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
-                        shape = ButtonDefaults.shape(androidx.compose.foundation.shape.RoundedCornerShape(10.dp))
+                        shape = ButtonDefaults.shape(JarvisButtons.shape)
                     ) {
                         Text(stringResource(R.string.action_save))
                     }

@@ -1,5 +1,9 @@
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.components.jarvisTvButtonShape
+
+import com.nuvio.tv.ui.components.jarvisTvButtonBorder
+
 import com.nuvio.tv.ui.util.towardEnd
 import com.nuvio.tv.ui.util.isRtlLayout
 import android.content.Context
@@ -610,7 +614,9 @@ internal fun EpisodeOptionsOverlay(
                                     colors = ButtonDefaults.colors(
                                         containerColor = NuvioTheme.colors.BackgroundCard,
                                         contentColor = NuvioTheme.colors.TextPrimary
-                                    )
+                                    ),
+                                    shape = jarvisTvButtonShape(),
+                                    border = jarvisTvButtonBorder()
                                 ) {
                                     Text(action.label)
                                 }

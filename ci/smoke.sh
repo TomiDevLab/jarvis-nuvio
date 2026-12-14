@@ -27,3 +27,4 @@ mkdir -p "smoke-$NAME"
 adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis/files/smoke "smoke-$NAME/device" || true
 cp smoke-install.log smoke-instrument.log smoke-build.log "smoke-$NAME/" || true
 exit $CODE
+# trigger smoke after test compile fix

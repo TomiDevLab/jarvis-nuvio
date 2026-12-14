@@ -60,18 +60,7 @@ jobs:
           arch: x86_64
           profile: ${{ matrix.profile }}
           disable-animations: true
-          script: |
-            ${{ matrix.resize }}
-            set +e
-            ./gradlew :app:connectedFullDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.nuvio.tv.smoke.JarvisSmokeTest --stacktrace > smoke-gradle.log 2>&1
-            CODE=$?
-            tail -100 smoke-gradle.log
-            adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis.debug/files/smoke smoke-${{ matrix.name }} || adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis/files/smoke smoke-${{ matrix.name }} || true
-            mkdir -p smoke-${{ matrix.name }}
-            cp smoke-gradle.log smoke-${{ matrix.name }}/ || true
-            cp -r app/build/reports/androidTests smoke-${{ matrix.name }}/reports || true
-            cp -r app/build/outputs/androidTest-results smoke-${{ matrix.name }}/results || true
-            exit $CODE
+          script: bash ci/smoke.sh ${{ matrix.name }}
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v4

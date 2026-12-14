@@ -19,7 +19,7 @@ cat smoke-instrument.log
 CODE=1
 grep -q "^OK (" smoke-instrument.log && CODE=0
 if [ "$CODE" -ne 0 ]; then
-  tail -8 smoke-instrument.log | while IFS= read -r line; do
+  grep -E "INSTRUMENTATION|FAILURES|AssertionError|Exception|Error:|Caused by|No known|died|Unable|not found|INSTALL" smoke-instrument.log smoke-install.log | head -8 | while IFS= read -r line; do
     echo "::error title=smoke-$NAME::${line:0:300}"
   done
 fi

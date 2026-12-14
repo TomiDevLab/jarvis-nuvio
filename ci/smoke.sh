@@ -8,11 +8,12 @@ if [ "$NAME" = "tv" ]; then
 fi
 ./gradlew :app:connectedFullDebugAndroidTest \
   -Pandroid.testInstrumentationRunnerArguments.class=com.nuvio.tv.smoke.JarvisSmokeTest \
+  --max-workers=2 -Dorg.gradle.jvmargs='-Xmx6144m -XX:MaxMetaspaceSize=1024m' \
   --stacktrace > smoke-gradle.log 2>&1
 CODE=$?
 tail -120 smoke-gradle.log
 if [ "$CODE" -ne 0 ]; then
-  grep -E "FAILED|error:|Exception|Caused by|AssertionError|No tests|Task :app:" smoke-gradle.log | tail -8 | while IFS= read -r line; do
+  grep -E "FAILED|error:|OutOfMemory|GC overhead|Dex|What went wrong|Execution failed|AssertionError|No tests" smoke-gradle.log | tail -8 | while IFS= read -r line; do
     echo "::error title=smoke-$NAME::${line:0:300}"
   done
   tail -5 smoke-gradle.log | while IFS= read -r line; do

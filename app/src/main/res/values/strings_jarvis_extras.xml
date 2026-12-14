@@ -45,6 +45,11 @@
     <string name="jarvis_extras_ai_save">Save</string>
     <string name="jarvis_extras_ai_cancel">Cancel</string>
     <string name="jarvis_extras_ai_key_hint">Paste your key</string>
+    <string name="jarvis_extras_ai_ask">Ask the assistant</string>
+    <string name="jarvis_extras_ai_ask_hint">Type your question</string>
+    <string name="jarvis_extras_ai_send">Send</string>
+    <string name="jarvis_extras_ai_waiting">Waiting for the answer…</string>
+    <string name="jarvis_extras_ai_error">Could not get an answer. Check the key, consent and connection.</string>
     <string name="jarvis_extras_widget_label">NUVIO JARVIS</string>
     <string name="jarvis_extras_widget_desc">Continue watching and Music</string>
     <string name="jarvis_extras_widget_continue">▶ Continue</string>

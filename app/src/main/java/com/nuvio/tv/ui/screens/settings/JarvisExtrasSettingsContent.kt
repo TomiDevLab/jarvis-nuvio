@@ -30,6 +30,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import com.nuvio.tv.R
 import com.nuvio.tv.domain.model.AppTheme
 import com.nuvio.tv.jarvis.extras.AiAssistantStore
+import com.nuvio.tv.jarvis.extras.AiChatClient
 import com.nuvio.tv.jarvis.extras.AiProvider
 import com.nuvio.tv.jarvis.extras.DayNight
 import com.nuvio.tv.jarvis.extras.ExtrasBackup
@@ -151,6 +152,9 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
     var aiHasKey by remember { mutableStateOf(AiAssistantStore.hasKey(context)) }
     var aiConsent by remember { mutableStateOf(AiAssistantStore.hasConsent(context)) }
     var showKeyDialog by remember { mutableStateOf(false) }
+    var showAskDialog by remember { mutableStateOf(false) }
+    var aiAnswer by remember { mutableStateOf<String?>(null) }
+    var aiBusy by remember { mutableStateOf(false) }
 
     if (showKeyDialog) {
         var keyText by remember { mutableStateOf("") }
@@ -191,6 +195,47 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
             },
             dismissButton = {
                 TextButton(onClick = { showKeyDialog = false }) {
+                    Text(stringResource(R.string.jarvis_extras_ai_cancel))
+                }
+            }
+        )
+    }
+
+    if (showAskDialog) {
+        var prompt by remember { mutableStateOf("") }
+        val waiting = stringResource(R.string.jarvis_extras_ai_waiting)
+        val errorText = stringResource(R.string.jarvis_extras_ai_error)
+        AlertDialog(
+            onDismissRequest = { showAskDialog = false },
+            title = { Text(stringResource(R.string.jarvis_extras_ai_ask)) },
+            text = {
+                OutlinedTextField(
+                    value = prompt,
+                    onValueChange = { prompt = it },
+                    label = { Text(stringResource(R.string.jarvis_extras_ai_ask_hint)) },
+                    modifier = Modifier.fillMaxWidth()
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = prompt.isNotBlank() && !aiBusy,
+                    onClick = {
+                        val question = prompt
+                        showAskDialog = false
+                        aiBusy = true
+                        aiAnswer = waiting
+                        scope.launch {
+                            aiAnswer = when (val r = AiChatClient.ask(context, question)) {
+                                is AiChatClient.Result.Ok -> r.text
+                                is AiChatClient.Result.Error -> errorText
+                            }
+                            aiBusy = false
+                        }
+                    }
+                ) { Text(stringResource(R.string.jarvis_extras_ai_send)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { showAskDialog = false }) {
                     Text(stringResource(R.string.jarvis_extras_ai_cancel))
                 }
             }
@@ -435,6 +480,12 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
                     }
                 )
                 SettingsNote(stringResource(R.string.jarvis_extras_ai_consent_note))
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_extras_ai_ask),
+                    subtitle = null, value = null,
+                    onClick = { showAskDialog = true }
+                )
+                aiAnswer?.let { SettingsNote(it) }
             }
         }
     }

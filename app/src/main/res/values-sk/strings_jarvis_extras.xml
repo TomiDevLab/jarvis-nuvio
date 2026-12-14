@@ -45,6 +45,11 @@
     <string name="jarvis_extras_ai_save">Uložiť</string>
     <string name="jarvis_extras_ai_cancel">Zrušiť</string>
     <string name="jarvis_extras_ai_key_hint">Vlož svoj kľúč</string>
+    <string name="jarvis_extras_ai_ask">Opýtať sa asistenta</string>
+    <string name="jarvis_extras_ai_ask_hint">Napíš svoju otázku</string>
+    <string name="jarvis_extras_ai_send">Odoslať</string>
+    <string name="jarvis_extras_ai_waiting">Čakám na odpoveď…</string>
+    <string name="jarvis_extras_ai_error">Odpoveď sa nepodarilo získať. Skontroluj kľúč, súhlas a pripojenie.</string>
     <string name="jarvis_extras_widget_label">NUVIO JARVIS</string>
     <string name="jarvis_extras_widget_desc">Pokračovať v pozeraní a Music</string>
     <string name="jarvis_extras_widget_continue">▶ Pokračovať</string>

@@ -100,6 +100,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -334,7 +337,19 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
         selectedPlaylistId = null
     }
 
-    Column(Modifier.fillMaxSize().background(YtBg).statusBarsPadding().navigationBarsPadding()) {
+    // TV layout: bigger everything (density scale), overscan-safe side
+    // padding, visible D-pad focus on cards. Phone layout unchanged.
+    val isTv = (LocalConfiguration.current.uiMode and
+        android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+        android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
+    val baseDensity = LocalDensity.current
+    val tvDensity = if (isTv) Density(baseDensity.density * 1.3f, baseDensity.fontScale * 1.1f)
+        else baseDensity
+    CompositionLocalProvider(LocalDensity provides tvDensity) {
+    Column(
+        Modifier.fillMaxSize().background(YtBg).statusBarsPadding().navigationBarsPadding()
+            .padding(horizontal = if (isTv) 28.dp else 0.dp)
+    ) {
         if (!detailFullscreen) {
         // Top bar: single Domov pill, YouTube wordmark, search.
         Row(
@@ -596,6 +611,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
 
         bottomBar()
     }
+    }
 }
 
 @Composable
@@ -686,7 +702,20 @@ private fun YtChipButton(label: String, selected: Boolean, onClick: () -> Unit) 
 
 @Composable
 private fun YtVideoCard(video: YtVideo, onClick: () -> Unit, onRemove: (() -> Unit)? = null) {
-    Column(Modifier.fillMaxWidth().clickable { onClick() }) {
+    var focused by remember { mutableStateOf(false) }
+    Column(
+        Modifier.fillMaxWidth()
+            .clip(RoundedCornerShape(14.dp))
+            .background(if (focused) YtSurface else Color.Transparent)
+            .border(
+                if (focused) 3.dp else 0.dp,
+                if (focused) Color.White else Color.Transparent,
+                RoundedCornerShape(14.dp)
+            )
+            .onFocusChanged { focused = it.isFocused }
+            .clickable { onClick() }
+            .padding(6.dp)
+    ) {
         Box(
             Modifier.fillMaxWidth().aspectRatio(16f / 9f)
                 .clip(RoundedCornerShape(12.dp)).background(YtSurface)

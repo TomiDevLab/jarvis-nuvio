@@ -24,6 +24,15 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.foundation.border
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.LaunchedEffect
@@ -202,16 +211,38 @@ class MainActivity : ComponentActivity(), PipHost {
                     // returns to the main home. Kept composed in picture-in-picture
                     // too (HeldInPictureInPicture hides it there), so the pages
                     // below don't jump when the small window opens or closes.
-                    Column(Modifier.fillMaxSize()) {
+                    // Nuvio Jarvis TV layout: scale everything up on TV
+                    // (large readable text/cards), overscan-safe side
+                    // padding; phone layout unchanged.
+                    val isTv = (LocalConfiguration.current.uiMode and
+                        android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+                        android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
+                    val baseDensity = LocalDensity.current
+                    val tvDensity = if (isTv)
+                        Density(baseDensity.density * 1.35f, baseDensity.fontScale * 1.1f)
+                        else baseDensity
+                    CompositionLocalProvider(LocalDensity provides tvDensity) {
+                    Column(
+                        Modifier.fillMaxSize()
+                            .padding(horizontal = if (isTv) 24.dp else 0.dp)
+                    ) {
                         Row(
                             Modifier.fillMaxWidth().statusBarsPadding()
                                 .padding(horizontal = 12.dp, vertical = 8.dp),
                             verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
                         ) {
+                            var domovFocused by remember { mutableStateOf(false) }
                             androidx.compose.foundation.layout.Box(
                                 modifier = Modifier
                                     .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
                                     .background(androidx.compose.ui.graphics.Color.White)
+                                    .border(
+                                        if (domovFocused) 3.dp else 0.dp,
+                                        if (domovFocused) androidx.compose.ui.graphics.Color(0xFF35D6E8)
+                                        else androidx.compose.ui.graphics.Color.Transparent,
+                                        androidx.compose.foundation.shape.RoundedCornerShape(20.dp)
+                                    )
+                                    .onFocusChanged { domovFocused = it.isFocused }
                                     .clickable { finish() }
                                     .padding(horizontal = 16.dp, vertical = 10.dp)
                             ) {
@@ -236,10 +267,21 @@ class MainActivity : ComponentActivity(), PipHost {
                             // (this module cannot depend on it), so it is
                             // started by class name as a translucent overlay;
                             // voice/text commands search/play/pause/next here.
+                            var jarvisFocused by remember { mutableStateOf(false) }
                             androidx.compose.foundation.layout.Box(
                                 modifier = Modifier
                                     .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
-                                    .background(androidx.compose.ui.graphics.Color(0xFF24262B))
+                                    .background(
+                                        if (jarvisFocused) androidx.compose.ui.graphics.Color.White
+                                        else androidx.compose.ui.graphics.Color(0xFF24262B)
+                                    )
+                                    .border(
+                                        if (jarvisFocused) 3.dp else 0.dp,
+                                        if (jarvisFocused) androidx.compose.ui.graphics.Color.White
+                                        else androidx.compose.ui.graphics.Color.Transparent,
+                                        androidx.compose.foundation.shape.RoundedCornerShape(20.dp)
+                                    )
+                                    .onFocusChanged { jarvisFocused = it.isFocused }
                                     .clickable {
                                         runCatching {
                                             startActivity(
@@ -254,7 +296,8 @@ class MainActivity : ComponentActivity(), PipHost {
                             ) {
                                 androidx.compose.material3.Text(
                                     "\uD83C\uDFA4 Jarvis",
-                                    color = androidx.compose.ui.graphics.Color.White,
+                                    color = if (jarvisFocused) androidx.compose.ui.graphics.Color.Black
+                                        else androidx.compose.ui.graphics.Color.White,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
                                 )
                             }
@@ -293,6 +336,7 @@ class MainActivity : ComponentActivity(), PipHost {
                         }
                         com.opentune.ui.account.ConfirmPairing()
                         com.opentune.ui.account.ConfirmWatch()
+                    }
                     }
                     }
                     }

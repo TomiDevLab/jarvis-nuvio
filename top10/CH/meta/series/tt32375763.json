@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "id": "tt32375763",
+  "type": "series",
+  "name": "12 12 12",
+  "poster": "https://images.justwatch.com/poster/355644205/s332/12-12-12.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+  "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
+  "releaseInfo": "2026",
+  "imdbRating": 5.6,
+  "genres": [
+   "Akčný",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt32375763:1:1",
+    "title": "Einbruch zur Christmette",
+    "season": 1,
+    "episode": 1,
+    "overview": "Die Vorbereitungen für den größten Raubüberfall der europäischen Geschichte beginnen."
+   },
+   {
+    "id": "tt32375763:1:2",
+    "title": "Ich will meinen Heiligenschein zurück",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein übersehenes Detail bringt die Crew in Gefahr. Die Suche nach Serge bringt Paul und Jack zunehmend auf Konfrontationskurs."
+   },
+   {
+    "id": "tt32375763:1:3",
+    "title": "Einfach obergeil",
+    "season": 1,
+    "episode": 3,
+    "overview": "Geld und Loyalität verlieren tief in den Alpen ihre Bedeutung. Bobby denkt an Verrat."
+   },
+   {
+    "id": "tt32375763:1:4",
+    "title": "So macht man Jungs",
+    "season": 1,
+    "episode": 4,
+    "overview": "Jack und Paul nehmen denselben Informanten ins Visier. Paul gerät in eine heikle Situation und Jack bringt sich in große Gefahr."
+   },
+   {
+    "id": "tt32375763:1:5",
+    "title": "One for the Money, Two for the Show",
+    "season": 1,
+    "episode": 5,
+    "overview": "Severine erhält unerwarteten Besuch, während Paul und Bobby aneinandergeraten. Der Silvesterabend hält für Jack und Paul einige Überraschungen bereit."
+   },
+   {
+    "id": "tt32375763:1:6",
+    "title": "Ich weiß, wer du bist",
+    "season": 1,
+    "episode": 6,
+    "overview": "Die Bande muss eine interne Revolte bewältigen. Severine zweifelt an ihrer Loyalität, Jack geht eigene Wege und Paul setzt alles auf eine Karte."
+   },
+   {
+    "id": "tt32375763:1:7",
+    "title": "Schon immer einer von uns",
+    "season": 1,
+    "episode": 7,
+    "overview": "Für Jack und Paul ist der Moment der Wahrheit gekommen."
+   },
+   {
+    "id": "tt32375763:1:8",
+    "title": "Episode 8",
+    "season": 1,
+    "episode": 8,
+    "overview": ""
+   }
+  ]
+ }
+}

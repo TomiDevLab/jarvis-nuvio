@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "id": "tt36843594",
+  "type": "series",
+  "name": "DIG",
+  "poster": "https://images.justwatch.com/poster/354463094/s332/dig-2026.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/354463133/s1920/dig-2026.jpg",
+  "description": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.8,
+  "genres": [
+   "Komédia"
+  ],
+  "runtime": "31 min",
+  "videos": [
+   {
+    "id": "tt36843594:1:1",
+    "title": "Pilot",
+    "season": 1,
+    "episode": 1,
+    "overview": "Day one of a summer archaeological dig in Greece. Neville announces he's retiring and Elise will take over. Dylan returns after five years and learns her ex is newly engaged to Clare. Neville's assistant Patty is in over her head."
+   },
+   {
+    "id": "tt36843594:1:2",
+    "title": "Pretty Woman",
+    "season": 1,
+    "episode": 2,
+    "overview": "Elise tries to keep a secret from Neville. Patty and Clare track down missing equipment at a nearby hotel. Dylan finds herself caught between loyalty to Elise and her feelings for Gary."
+   },
+   {
+    "id": "tt36843594:1:3",
+    "title": "Dirt Crush",
+    "season": 1,
+    "episode": 3,
+    "overview": "Elise and Neville woo a potential donor. Clare sends Patty to spy on Dylan to see how she feels about Gary. Dylan helps Patty find a dirt crush."
+   },
+   {
+    "id": "tt36843594:1:4",
+    "title": "How to Tell If You Are a Demigod",
+    "season": 1,
+    "episode": 4,
+    "overview": "Elise and Patty go on a mission. Elise learns about her life before the dig. Clare and Dylan track down Stavros to try to find out why the dig doesn't have supplies."
+   },
+   {
+    "id": "tt36843594:1:5",
+    "title": "Hog's Best Day",
+    "season": 1,
+    "episode": 5,
+    "overview": "With Patty's help, Elise tries to give Neville a great day. Dylan has a surprise encounter with a linguistics professor. Clare tries to prove to Gary that she's whimsical."
+   },
+   {
+    "id": "tt36843594:1:6",
+    "title": "Best Person in the World",
+    "season": 1,
+    "episode": 6,
+    "overview": "Neville and Elise head to Athens to face the music. Clare and Dylan go drinking and get to the truth about Clare's mom. Patty and Gary go for gelato."
+   },
+   {
+    "id": "tt36843594:1:7",
+    "title": "Toss the Rooms",
+    "season": 1,
+    "episode": 7,
+    "overview": "Elise investigates her first real suspect. Dylan and Patty head out on a spy mission. Clare and Neville search the Ugg dorm rooms for contraband."
+   },
+   {
+    "id": "tt36843594:1:8",
+    "title": "To Catch a Branzino",
+    "season": 1,
+    "episode": 8,
+    "overview": "Elise and Dylan crash a garden party looking for their main suspect. Clare bonds with her mom, then gets a job offer. Patty finds an unexpected way to build her confidence. Neville and Gary chat about life."
+   },
+   {
+    "id": "tt36843594:1:9",
+    "title": "Only You",
+    "season": 1,
+    "episode": 9,
+    "overview": "On the last night of the dig, Elise, Dylan, Clare and Patty make a breakthrough in the case. Gary returns from a harrowing journey. Elise and Neville reminisce."
+   },
+   {
+    "id": "tt36843594:1:10",
+    "title": "Last Day",
+    "season": 1,
+    "episode": 10,
+    "overview": "The women put it all together, but might not be able to get out of this unscathed."
+   }
+  ]
+ }
+}

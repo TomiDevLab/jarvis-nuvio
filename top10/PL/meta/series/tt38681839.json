@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "id": "tt38681839",
+  "type": "series",
+  "name": "Bunt",
+  "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
+  "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.3,
+  "genres": [
+   "Dráma"
+  ],
+  "runtime": "54 min",
+  "videos": [
+   {
+    "id": "tt38681839:1:1",
+    "title": "Mroki",
+    "season": 1,
+    "episode": 1,
+    "overview": "Gwałtowne zdarzenie przerywa jubileusz w owianym złą sławą więzieniu Mroki, przyciągając uwagę ambitnego polityka, który ma do wyrównania pewne rachunki."
+   },
+   {
+    "id": "tt38681839:1:2",
+    "title": "Granda",
+    "season": 1,
+    "episode": 2,
+    "overview": "Reagan prosi więziennego psychologa o pomoc w powstrzymaniu rozlewu krwi, podczas gdy Janek próbuje dowieść, że został wrobiony."
+   },
+   {
+    "id": "tt38681839:1:3",
+    "title": "Wolność",
+    "season": 1,
+    "episode": 3,
+    "overview": "Brutalny atak stawia pod znakiem zapytania rozmowy na szczeblu ministerialnym, zmuszając Agnieszkę do porzucenia neutralności, a Duke’a – do znalezienia nowego celu."
+   },
+   {
+    "id": "tt38681839:1:4",
+    "title": "Lambada",
+    "season": 1,
+    "episode": 4,
+    "overview": "Agnieszka i Robson utknęli w samym środku zamieszek, Reagan próbuje zapanować nad osadzonymi, a Janek ściera się z Klimkem w kwestii stosowania brutalnych metod."
+   },
+   {
+    "id": "tt38681839:1:5",
+    "title": "Czuwaj",
+    "season": 1,
+    "episode": 5,
+    "overview": "W miarę eskalacji oblężenia życie zakładników staje się zagrożone, a podstępny plan Klumpkego zmusza Reagana do zmiany swojego stanowiska."
+   },
+   {
+    "id": "tt38681839:1:6",
+    "title": "Raport",
+    "season": 1,
+    "episode": 6,
+    "overview": "Walka o sprawiedliwość trwa, lecz prawda ulega wypaczeniu. Janek jest gotów zrobić wszystko, by położyć kres rzezi, podczas gdy Reagan staje przed niezwykle trudnym wyborem."
+   }
+  ]
+ }
+}

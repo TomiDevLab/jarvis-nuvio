@@ -1,0 +1,294 @@
+{
+ "meta": {
+  "id": "tt16358384",
+  "type": "series",
+  "name": "Tulsa King",
+  "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
+  "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
+  "releaseInfo": "2022",
+  "imdbRating": 7.9,
+  "genres": [
+   "Akčný",
+   "Krimi",
+   "Dráma"
+  ],
+  "runtime": "40 min",
+  "videos": [
+   {
+    "id": "tt16358384:1:1",
+    "title": "Nach Westen, alter Mann",
+    "season": 1,
+    "episode": 1,
+    "overview": "Dwight wird von der Nachricht überrascht, dass seine Mafiafamilie in New York nichts mehr für ihn übrig hat, und wird nach Tulsa, Oklahoma, geschickt. Während er sich einlebt und seine neue Umgebung begutachtet, verschwendet Dwight keine Zeit damit, neue Partner zu finden."
+   },
+   {
+    "id": "tt16358384:1:2",
+    "title": "Mittelpunkt des Universums",
+    "season": 1,
+    "episode": 2,
+    "overview": "Dwight, Tyson und Bodhi machen einen Ausflug, um einige Angelegenheiten zu erledigen. Stacy forscht in Dwights Vergangenheit nach."
+   },
+   {
+    "id": "tt16358384:1:3",
+    "title": "Willkür",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dwight wird auf eine mögliche neue Geschäftsmöglichkeit aufmerksam. Später hat eine Routine-Besorgung ein explosives, unerwartetes Ergebnis. Stacy offenbart Dwight, was sie nach Tulsa geführt hat."
+   },
+   {
+    "id": "tt16358384:1:4",
+    "title": "Besuchszeiten",
+    "season": 1,
+    "episode": 4,
+    "overview": "In der Tulsa Arena testen Dwight und Co. ihren neuen Plan, bis eine Straßensperre sie dazu zwingt, sich anzupassen und ihr Revier zu verteidigen. Tyson und sein Vater streiten sich über seine Zukunft. Dwight erhält einen unerwarteten Anruf."
+   },
+   {
+    "id": "tt16358384:1:5",
+    "title": "Maut-Joe",
+    "season": 1,
+    "episode": 5,
+    "overview": "Dwight kehrt unter unglücklichen Umständen nach New York zurück, wo sein Wiedersehen mit seiner Tochter und seiner Familie nicht ganz so verläuft wie erwartet. Zurück in Tulsa, gerät Tyson in einige Schwierigkeiten. Armand erhält Neuigkeiten von Roxy."
+   },
+   {
+    "id": "tt16358384:1:6",
+    "title": "Stallgeruch",
+    "season": 1,
+    "episode": 6,
+    "overview": "Dwight besucht Tina, bevor er nach Tulsa zurückkehrt. Pete stimmt zu, Goodie nach Oklahoma zu schicken, während Roxy versucht, das FBI in Schach zu halten. Dwight hat ein Angebot für Mitch."
+   },
+   {
+    "id": "tt16358384:1:7",
+    "title": "Verscharrt",
+    "season": 1,
+    "episode": 7,
+    "overview": "Stacy trifft eine Entscheidung, die schwerwiegende Folgen hat. Dwight und Armand beseitigen Beweise, und Bodhi schlägt einen neuen Plan vor. Tina denkt über ihre Zukunft nach."
+   },
+   {
+    "id": "tt16358384:1:8",
+    "title": "Die Ruhe vor der Schlacht",
+    "season": 1,
+    "episode": 8,
+    "overview": "Dwight und Bodhi legen den Casino-Plan für Jimmy fest. Als der Druck wächst, stellen Dwight, Mitch und Tyson ihr Team zusammen. Stacy Beale konfrontiert Waltrip."
+   },
+   {
+    "id": "tt16358384:1:9",
+    "title": "\"Mach's gut\"",
+    "season": 1,
+    "episode": 9,
+    "overview": "Es sind alle Hände voll zu tun, denn die Spannungen zwischen Dwights Crew und Waltrip eskalieren und es gibt kein Zurück mehr. An anderer Stelle enthüllt eine Rückblende, was Dwight vor 25 Jahren ins Gefängnis gebracht hat."
+   },
+   {
+    "id": "tt16358384:2:1",
+    "title": "Zurück im Sattel",
+    "season": 2,
+    "episode": 1,
+    "overview": "Als Dwight und seine Crew sich auf die Eröffnung ihres Casinos und ihres neuen Weed-Shops vorbereiten, klopft das Gesetz an."
+   },
+   {
+    "id": "tt16358384:2:2",
+    "title": "Kansas City Blues",
+    "season": 2,
+    "episode": 2,
+    "overview": "Ein Familienmitglied aus Dwights Vergangenheit überrascht ihn; sein Erfolg erregt Aufmerksamkeit."
+   },
+   {
+    "id": "tt16358384:2:3",
+    "title": "Oklahoma gegen Manfredi",
+    "season": 2,
+    "episode": 3,
+    "overview": "Dwight hat ein strittiges Treffen mit Bill Bevilaqua und erfährt später vor Gericht von seinem Schicksal."
+   },
+   {
+    "id": "tt16358384:2:4",
+    "title": "Helden und Schurken",
+    "season": 2,
+    "episode": 4,
+    "overview": "Dwight und Bodhi erkunden eine neue Investitionsmöglichkeit; Thresher lernt, wie weit er Menschen treiben kann."
+   },
+   {
+    "id": "tt16358384:2:5",
+    "title": "Kämpfen gegen Windmühlen",
+    "season": 2,
+    "episode": 5,
+    "overview": "Thresher macht sich an Dwights Crew heran, während die Spannungen innerhalb der New Yorker Mafiafamilie zunehmen."
+   },
+   {
+    "id": "tt16358384:2:6",
+    "title": "Navigator",
+    "season": 2,
+    "episode": 6,
+    "overview": "Dwight setzt sich mit Kansas City und New York zusammen; Tyson versucht, seine Familie stolz zu machen."
+   },
+   {
+    "id": "tt16358384:2:7",
+    "title": "Lebenserhaltung",
+    "season": 2,
+    "episode": 7,
+    "overview": "Dwight und seine Crew versuchen herauszufinden, wer für den jüngsten Anschlag verantwortlich ist. Die Machtverhältnisse innerhalb der New Yorker Mafia beginnen sich zu verschieben."
+   },
+   {
+    "id": "tt16358384:2:8",
+    "title": "Unter neuer Leitung",
+    "season": 2,
+    "episode": 8,
+    "overview": "Bevilaqua bereitet seine Rache vor. Thresher und Ming beraten über eine neue Vereinbarung."
+   },
+   {
+    "id": "tt16358384:2:9",
+    "title": "Triade",
+    "season": 2,
+    "episode": 9,
+    "overview": "Margaret wird in Dwights Angelegenheiten hineingezogen, als auf der Fennario Ranch Ärger aufkommt."
+   },
+   {
+    "id": "tt16358384:2:10",
+    "title": "Der Neuaufbau",
+    "season": 2,
+    "episode": 10,
+    "overview": "Dwight und seine Crew kümmern sich um offene Probleme, während ihr Imperium weiter wächst."
+   },
+   {
+    "id": "tt16358384:3:1",
+    "title": "Blut und Bourbon",
+    "season": 3,
+    "episode": 1,
+    "overview": "Dwight versucht eine Destillerie zu kaufen."
+   },
+   {
+    "id": "tt16358384:3:2",
+    "title": "Episode 2",
+    "season": 3,
+    "episode": 2,
+    "overview": "Dwight wird durch Dunmire und die Dixie Mafia bedroht."
+   },
+   {
+    "id": "tt16358384:3:3",
+    "title": "Auge um Auge",
+    "season": 3,
+    "episode": 3,
+    "overview": "Dwight geht mit Agent Musso einen Terroristen jagen."
+   },
+   {
+    "id": "tt16358384:3:4",
+    "title": "Die Waffe im Gesicht",
+    "season": 3,
+    "episode": 4,
+    "overview": "Dwight und Crew holen sich den Bourbon von Dunmire zurück."
+   },
+   {
+    "id": "tt16358384:3:5",
+    "title": "On the Rocks",
+    "season": 3,
+    "episode": 5,
+    "overview": "Dwight präsentiert seinen Bourbon, Dunmire stürmt das Event."
+   },
+   {
+    "id": "tt16358384:3:6",
+    "title": "Bubbles",
+    "season": 3,
+    "episode": 6,
+    "overview": "Dwight muss sich den Bedrohungen von Dunmire und Quiet Ray stellen."
+   },
+   {
+    "id": "tt16358384:3:7",
+    "title": "Die Kunst des Krieges",
+    "season": 3,
+    "episode": 7,
+    "overview": "Dwight will wieder eröffnen. Tyson, Goodie und Spencer sind im Einsatz."
+   },
+   {
+    "id": "tt16358384:3:8",
+    "title": "Nichts ist vorbei",
+    "season": 3,
+    "episode": 8,
+    "overview": "Dwight deckt Dunmires tödlichen Plan auf und muss ihn schnell vereiteln."
+   },
+   {
+    "id": "tt16358384:3:9",
+    "title": "Tote Last",
+    "season": 3,
+    "episode": 9,
+    "overview": "Während Dwight sein Imperium ausbaut, gerät Tysons Geschäft in Bedrängnis."
+   },
+   {
+    "id": "tt16358384:3:10",
+    "title": "Jesus-Echse",
+    "season": 3,
+    "episode": 10,
+    "overview": "Dwight und seine Crew bereiten den Krieg vor."
+   },
+   {
+    "id": "tt16358384:4:1",
+    "title": "W.W.D.T.",
+    "season": 4,
+    "episode": 1,
+    "overview": "Dwight expandiert mit seiner Crew das gemeinsame Imperium."
+   },
+   {
+    "id": "tt16358384:4:2",
+    "title": "Der blinde Gockel",
+    "season": 4,
+    "episode": 2,
+    "overview": "Nach einem persönlichen Verlust baut Dwight auf Bodhis Ehrlichkeit."
+   },
+   {
+    "id": "tt16358384:4:3",
+    "title": "Unterlassung",
+    "season": 4,
+    "episode": 3,
+    "overview": "Dwight wehrt sich gegen Gouverneurin Clark, die ihn und die Crew bekämpft."
+   },
+   {
+    "id": "tt16358384:4:4",
+    "title": "Alles auf Anfang",
+    "season": 4,
+    "episode": 4,
+    "overview": "Dwight organisiert sich neu, Mitch und Spencer planen einen riskanten Coup."
+   },
+   {
+    "id": "tt16358384:4:5",
+    "title": "Dinosaurier",
+    "season": 4,
+    "episode": 5,
+    "overview": "Dwights Feindesliste wächst. Es wird immer enger für ihn."
+   },
+   {
+    "id": "tt16358384:4:6",
+    "title": "Hoch gepokert",
+    "season": 4,
+    "episode": 6,
+    "overview": "Dwight wehrt sich gegen die Enteignung der Ranch durch Van Heusen."
+   },
+   {
+    "id": "tt16358384:4:7",
+    "title": "Schwarze Diamanten",
+    "season": 4,
+    "episode": 7,
+    "overview": "Dwight erweitert seine Aktivitäten und holt sich Unterstützung im Ausland."
+   },
+   {
+    "id": "tt16358384:4:8",
+    "title": "Gewitterfront",
+    "season": 4,
+    "episode": 8,
+    "overview": "Dwight bereitet sich auf einen Sturm vor, während er seine Geschäfte am Laufen halten muss. Van Heusen bietet an, den Dinosaurierschädel zu kaufen, aber Bodhi findet etwas Belastendes."
+   },
+   {
+    "id": "tt16358384:4:9",
+    "title": "Nerven aus Stahl",
+    "season": 4,
+    "episode": 9,
+    "overview": "Dwight zwingt Gouverneurin Clark in die Knie, bevor er nach New York aufbricht, um Quiet Ray zu konfrontieren. Bevilaqua spielt beide Seiten gegeneinander aus und entfacht einen tödlichen Showdown."
+   },
+   {
+    "id": "tt16358384:4:10",
+    "title": "Episode 10",
+    "season": 4,
+    "episode": 10,
+    "overview": "Momentan gibt es keine deutsche Übersetzung. Unterstütze uns indem du eine hinzufügst."
+   }
+  ]
+ }
+}

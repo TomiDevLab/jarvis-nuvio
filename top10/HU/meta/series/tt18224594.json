@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "id": "tt18224594",
+  "type": "series",
+  "name": "Szárnyas fejvadász 2099",
+  "poster": "https://images.justwatch.com/poster/358292331/s332/blade-runner-2099.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
+  "description": "Cora, a szökevényből lett Blade Runner, összefog Olwennel, a haldokló replikánssal, hogy felkutassanak egy szökevényt az újjászületett Los Angelesben. Együtt olyan igazságra bukkannak, amely azzal fenyeget, hogy elpusztítja törékeny városukat.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.5,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt18224594:1:1",
+    "title": "Hádész",
+    "season": 1,
+    "episode": 1,
+    "overview": "Egy brutális razzia után Cora beszivárog a Los Angeles-i rendőrséghez, hogy visszaszerezzen egy elkobzott tárgyat, ami eltemetett titkot rejt."
+   },
+   {
+    "id": "tt18224594:1:2",
+    "title": "Világok életadója",
+    "season": 1,
+    "episode": 2,
+    "overview": "A saját titkaik megőrzéséért küzdő Cora és Olwen együtt erednek egy szökevény kolléga nyomába."
+   },
+   {
+    "id": "tt18224594:1:3",
+    "title": "Álljon meg a menet!",
+    "season": 1,
+    "episode": 3,
+    "overview": "Cora a lebukást kockáztatja, amikor a tettei veszélybe sodorják az öccsét. Olwen a hibái miatt kénytelen felidézni a múltját egy eltűnt replikánssal."
+   },
+   {
+    "id": "tt18224594:1:4",
+    "title": "Jöjj, emlékezet!",
+    "season": 1,
+    "episode": 4,
+    "overview": "Cora és Olwen szökevények nyomában egy mexikóvárosi rejtekhelyre jut. Sötét célok és titkok csapnak össze, és mindkét nő szembenéz fájdalmas múltjával."
+   },
+   {
+    "id": "tt18224594:1:5",
+    "title": "Uram",
+    "season": 1,
+    "episode": 5,
+    "overview": "Cora a múltját kutatja, miközben Olwen új fenyegetésekkel néz szembe, és ez veszélyes leszámoláshoz vezet."
+   },
+   {
+    "id": "tt18224594:1:6",
+    "title": "Kinyírni a gyilkosokat!",
+    "season": 1,
+    "episode": 6,
+    "overview": "Cora és Olwen kényszerszövetségre lép egy elveszett ereklye felkutatására. Cora otthonában régi szellemek és új veszélyek közelítenek. Vadásznak rájuk, és dönteniük kell: versengjenek, vagy együtt éljék túl?"
+   },
+   {
+    "id": "tt18224594:1:7",
+    "title": "Még egy csókot, édes!",
+    "season": 1,
+    "episode": 7,
+    "overview": "Miután nincs ideje és nincs más választása, Olwen Corához fordul. Kelletlen szövetségükre próbatétel vár, amikor a múlt bekopogtat az ajtajukon."
+   },
+   {
+    "id": "tt18224594:1:8",
+    "title": "Éljük együtt az álmot!",
+    "season": 1,
+    "episode": 8,
+    "overview": "Olwen végső órái Cora elkeseredett vágyával állnak szemben, hogy örökséget hagyjon maga után. Ahol ambíciók ütköznek, ott senki nem marad ugyanaz."
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "id": "tt32375763",
+  "type": "series",
+  "name": "12 12 12",
+  "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+  "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+  "releaseInfo": "2026",
+  "imdbRating": 5.6,
+  "genres": [
+   "Akčný",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt32375763:1:1",
+    "title": "Kradnem v dome na Štedrý večer, kým je rodina na polnočnej",
+    "season": 1,
+    "episode": 1,
+    "overview": "Začne sa najväčšia lúpež v histórii Európy."
+   },
+   {
+    "id": "tt32375763:1:2",
+    "title": "Chcem späť svätožiaru",
+    "season": 1,
+    "episode": 2,
+    "overview": "Gangu unikol detail, ktorý predstavuje hrozbu. Rýchla snaha nájsť Sergea nasmeruje Paula a Jacka ku konfliktu."
+   },
+   {
+    "id": "tt32375763:1:3",
+    "title": "Einfach obergeil",
+    "season": 1,
+    "episode": 3,
+    "overview": "Hlboko v Alpách sa delia peniaze aj oddanosť. Bobby premýšľa nad zradou."
+   },
+   {
+    "id": "tt32375763:1:4",
+    "title": "Takto budeš mať chlapca, zlatko",
+    "season": 1,
+    "episode": 4,
+    "overview": "Jack a Paul sa zamerajú na rovnakého informátora. Paul rieši napätú situáciu. Jack ide nebezpečenstvu naproti."
+   },
+   {
+    "id": "tt32375763:1:5",
+    "title": "Jednu pre peniaze, druhú pre šou",
+    "season": 1,
+    "episode": 5,
+    "overview": "Severine navštívi niekto nečakaný. Paul a Bobby sa nezhodnú. Silvestrovský večer Jackovi a Paulovi niečo odhalí."
+   },
+   {
+    "id": "tt32375763:1:6",
+    "title": "Viem, kto si",
+    "season": 1,
+    "episode": 6,
+    "overview": "Gang lupičov prekonáva vzburu. Severine spochybňuje svoju oddanosť. Jack ide na vlastnú päsť. Paul sa odhodlá k akcii."
+   },
+   {
+    "id": "tt32375763:1:7",
+    "title": "Si jeden z nás, možno si ním vždy bol",
+    "season": 1,
+    "episode": 7,
+    "overview": "Jack a Paul konečne čelia pravde."
+   },
+   {
+    "id": "tt32375763:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": ""
+   }
+  ]
+ }
+}

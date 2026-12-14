@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "tt44079238",
+  "type": "series",
+  "name": "Prawo bestii",
+  "poster": "https://images.justwatch.com/poster/358364014/s332/prawo-bestii.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/350283220/s1920/prawo-bestii.jpg",
+  "description": "Gdy po 25 latach sprawa seryjnego mordercy dzieci powraca jako nierozwiązany problem prawny i społeczny, dwie dawne przyjaciółki zostają zmuszone do konfrontacji z wyborami, które rozbiły ich przyjaźń i naznaczyły ich życie.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.2,
+  "genres": [
+   "Krimi",
+   "Dráma"
+  ],
+  "runtime": "50 min",
+  "videos": [
+   {
+    "id": "tt44079238:1:1",
+    "title": "Odcinek 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Perspektywa zwolnienia z więzienia Mariusza Trynkiewicza w 2014 roku budzi oburzenie w całym kraju. Naczelniczka więzienia i była śledcza Anna wraca do tej sprawy."
+   },
+   {
+    "id": "tt44079238:1:2",
+    "title": "Odcinek 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "W 1988 roku Anna stoi pod presją znalezienia mordercy. Nowy ślad pozwala zajrzeć w jego przeszłość. W 2014 roku Agnieszka znów ocenia stan jego psychiki."
+   },
+   {
+    "id": "tt44079238:1:3",
+    "title": "Odcinek 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Trynkiewicz częściowo przyznaje się do zbrodni. Na Agnieszkę wywierana jest presja z powodu jej diagnozy. Wiele lat później nowa ustawa może wszystko zmienić."
+   },
+   {
+    "id": "tt44079238:1:4",
+    "title": "Odcinek 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "W 1988 roku potencjalna diagnoza powoduje spór między Anną a Agnieszką. W 2014 roku Agnieszka zwraca się do prawnika, żeby chronić swoją rzetelność zawodową."
+   }
+  ]
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "meta": {
+  "id": "tt5622316",
+  "type": "series",
+  "name": "A kiválasztottak",
+  "poster": "https://images.justwatch.com/poster/334978929/s332/a-kivalasztottak.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/250255497/s1920/a-kivalasztottak.jpg",
+  "description": "A sorozat Jézus életéről szól, azoknak az embereknek a szemszögéből elbeszélve, akik találkoztak vele - egy karizmatikus fiatal halász, aki adósságba fulladt, egy nő, akit valódi démonok gyötörtek, egy fiatal vámszedő, akit gyűlölt a környezete, és egy vallási vezető, akit kétségek gyötörtek saját hitének hagyományaival kapcsolatban.",
+  "releaseInfo": "2019",
+  "imdbRating": 9.1,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Historický"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt5622316:1:1",
+    "title": "Név szerint szólítottak",
+    "season": 1,
+    "episode": 1,
+    "overview": "Két testvér Róma felé fennálló adósságaival küszködik, miközben egy nő a Vörös Negyedben a démonjaival birkózik."
+   },
+   {
+    "id": "tt5622316:1:2",
+    "title": "Sábát",
+    "season": 1,
+    "episode": 2,
+    "overview": "Máté megerősíti Simon állításait Quintus praetorral, Nikodémus kivizsgálja a Vörös Negyedben jelentett csodát, és Mária meglepetésvendégeket fogad a sábáti vacsoráján."
+   },
+   {
+    "id": "tt5622316:1:3",
+    "title": "Jézus szereti a kisgyermekeket",
+    "season": 1,
+    "episode": 3,
+    "overview": "Jézus összebarátkozik és tanítja a gyermekek csoportját, akik felfedezik táborát Kapernaum külvárosában."
+   },
+   {
+    "id": "tt5622316:1:4",
+    "title": "A szikla, amelyre épült",
+    "season": 1,
+    "episode": 4,
+    "overview": "Mivel életét és családját Róma fenyegeti, Simon az utolsó éjszakát horgászással tölti, hogy kétségbeesetten próbálja kiegyenlíteni az adósságait. András ismerős arcot pillant meg, amely Galilea partjainál várja őket."
+   },
+   {
+    "id": "tt5622316:1:5",
+    "title": "A nászajándék",
+    "season": 1,
+    "episode": 5,
+    "overview": "Nikodémus kihallgatja Keresztelő Jánost, miközben Jézus és tanítványai egy esküvői ünnepségre indulnak Kánába. Amikor a bor kifogy, Mária megkéri a fiát, hogy lépjen közbe a vőlegény családjának nevében."
+   },
+   {
+    "id": "tt5622316:1:6",
+    "title": "Leírhatatlan együttérzés",
+    "season": 1,
+    "episode": 6,
+    "overview": "Miután szemtanúja volt egy leprás meggyógyításának a Kapernaumba vezető úton, egy nő átkényszeríti béna barátját a tömegen, hogy találkozzon Jézussal."
+   },
+   {
+    "id": "tt5622316:1:7",
+    "title": "Meghívók",
+    "season": 1,
+    "episode": 7,
+    "overview": "Máté igyekszik összeegyeztetni az általa látott csodákat a valósággal. Nikodémus éjszaka találkozik Jézussal."
+   },
+   {
+    "id": "tt5622316:1:8",
+    "title": "Én vagyok Ő",
+    "season": 1,
+    "episode": 8,
+    "overview": "Jézus és tanítványai befejezik az előkészületeket, és elhagyják Kapernaumot Samáriába. Jézus találkozik egy szenvedő asszonnyal Jákob kútjánál, és bejelenti, hogy Ő a Messiás."
+   },
+   {
+    "id": "tt5622316:1:9",
+    "title": "9. rész",
+    "season": 1,
+    "episode": 9,
+    "overview": "Miközben Máté Jézussal és a többi tanítvánnyal együtt vacsorázik az otthonában, Nikodémus őrlődik, hogy melyik utat válassza."
+   },
+   {
+    "id": "tt5622316:2:1",
+    "title": "Mennydörgés",
+    "season": 2,
+    "episode": 1,
+    "overview": "Feszültség alakul ki a tanítványok között, ahogy küzdenek Jézus növekvő hírnevével Samáriában. Jézus megdorgálja Nagy Jakabot és Jánost az előítéleteik miatt, és egy majdnem erőszakos találkozás után új becenevet ad nekik."
+   },
+   {
+    "id": "tt5622316:2:2",
+    "title": "Láttalak",
+    "season": 2,
+    "episode": 2,
+    "overview": "Egy titokzatos látogató szeretne találkozni Jézussal, de a tanítványok tétováznak. Feszültség alakul ki Simon és Máté között. Ahogy a csoport egy új városba tart, hírek érkeznek arról, hogy Jézus hírneve növekszik."
+   },
+   {
+    "id": "tt5622316:2:3",
+    "title": "Máté 4:24",
+    "season": 2,
+    "episode": 3,
+    "overview": "Egy hosszú, fárasztó nap éjszakává változik, amikor a tanítványok segítenek Jézusnak megbirkózni egy nagy tömeggel, akik abban reménykednek, hogy meggyógyulnak. A tábortűz körül, vacsora közben a csoport igyekezett jobban megismerni egymást. De a feszültség fokozódik."
+   },
+   {
+    "id": "tt5622316:2:4",
+    "title": "A tökéletes lehetőség",
+    "season": 2,
+    "episode": 4,
+    "overview": "Ahogy Jézus és a tanítványok Jeruzsálembe indulnak, hogy megünnepeljék a sátoros ünnepet, egy új ellenség követi őket, miközben egy ismerős ellenség vár rájuk."
+   },
+   {
+    "id": "tt5622316:2:5",
+    "title": "Spirit",
+    "season": 2,
+    "episode": 5,
+    "overview": "A víz felkavarása után Jézust most Zealot Simon, Atticus és Shmuel üldözi. Keresztelő János meglátogatja a csoportot, és elmondja Jézusnak veszélyes küldetését. Eközben a táborban Mária Magdolnát lesújtja egy titokzatos és veszélyes idegennel való találkozás."
+   },
+   {
+    "id": "tt5622316:2:6",
+    "title": "Jogellenes",
+    "season": 2,
+    "episode": 6,
+    "overview": "Máté és Simon megpróbálnak kijönni egymással, miközben sötét helyeken keresik Máriát. A csoport aggódik Máriáért, mivel ételhiánnyal és Keresztelő Jánosról szóló rossz hírekkel küzdenek. Eközben Jézus továbbra is felzaklatja a farizeusokat több régióban."
+   },
+   {
+    "id": "tt5622316:2:7",
+    "title": "Elszámolás",
+    "season": 2,
+    "episode": 7,
+    "overview": "Miután tudomást szerzett Jézus hollétéről, Quintus elküldi Gaiust, hogy tartóztassa le. A tanítványok elveszítik az irányítást, amikor arról vitatkoznak, hogyan reagáljanak. Miközben információt keresnek arról, hogy hová vitték Jézust, András és Fülöp régi barátokkal találkoznak."
+   },
+   {
+    "id": "tt5622316:2:8",
+    "title": "A hegyeken túl",
+    "season": 2,
+    "episode": 8,
+    "overview": "Miközben Jézus és Máté előkészítik a nagy prédikáció tartalmát, a tanítványok terjesztik az igét, miközben egymás között harcolnak. A Szanhedrin egy magas rangú tagját sokkolják Shmuel Jézusról szóló jelentései. Ezrek érkeznek a prédikációra, köztük ismerős arcok."
+   },
+   {
+    "id": "tt5622316:3:1",
+    "title": "Hazatérés",
+    "season": 3,
+    "episode": 1,
+    "overview": "Jézus a történelem legélethűbb prédikációját tartja. Az eredmény? Még több követő, még több ellenség és tanítvány, akik készek bárhová követni Jézust. Simon és Eden újra találkoznak, Máté szembenéz a múltjával, és András meglátogatja Keresztelő Jánost a börtönben."
+   },
+   {
+    "id": "tt5622316:3:2",
+    "title": "Kettő-kettő",
+    "season": 3,
+    "episode": 2,
+    "overview": "Jézus problémát jelent a rómaiaknak. A zarándokok mindenhonnan, akik sátorvárost állítottak fel Kapernaum kapui előtt, hogy lássák Jézust, fokozódott a feszültség. Jézus hivatalosan egy izgalmas, de veszélyes küldetésre küldi a tizenkét apostolt, ami arra készteti Kis Jakabot, hogy megkérdezze, miért nem gyógyult meg."
+   },
+   {
+    "id": "tt5622316:3:3",
+    "title": "Orvos, gyógyítsd meg magad",
+    "season": 3,
+    "episode": 3,
+    "overview": "Jézus visszatér gyermekkori otthonába a nagy zsidó újévi ünnepségre. Gyermekkori barátai és családja mindannyian zümmögnek attól, amit Jézusról hallottak…, amíg el nem mondja nekik az igazságot arról, hogy kicsoda Ő."
+   },
+   {
+    "id": "tt5622316:3:4",
+    "title": "Tiszta, 1. rész",
+    "season": 3,
+    "episode": 4,
+    "overview": "A tanítványok kettesével teljesítik Jézus küldetését, hogy meggyógyítsák, kiűzzék a démonokat, és prédikálják a szavait. De amikor visszatérnek, nehezen értik meg, hogy mi történt, miközben Simon és Eden küzd, hogy újra találkozzanak."
+   },
+   {
+    "id": "tt5622316:3:5",
+    "title": "Tiszta, 2. rész",
+    "season": 3,
+    "episode": 5,
+    "overview": "Ahogy egyre nő a feszültség otthon, Simon és Gaius együtt dolgoznak, hogy megoldják a kapernaumi vízproblémát. Eközben Jairus és Veronika egyaránt kétségbeesetten keresik Jézust, mint válságuk egyetlen reményét."
+   },
+   {
+    "id": "tt5622316:3:6",
+    "title": "Intenzitás Sátorvárosban",
+    "season": 3,
+    "episode": 6,
+    "overview": "Andrew és Philip felfedezik, hogy előző küldetésük pusztítást eredményezett, ami visszatérést igényel. Z Simon végül kénytelen szembenézni a múltjával, de aztán Keresztelő János két tanítványa jön Kapernaumba egy fontos kérdéssel Jézus számára."
+   },
+   {
+    "id": "tt5622316:3:7",
+    "title": "Hallható fülek",
+    "season": 3,
+    "episode": 7,
+    "overview": "András és Fülöp kétségbeesett hírekkel térnek vissza útjukról: szükségük van Jézus segítségére, hogy megoldjanak egy hatalmas válságot a Tízvárosban. Jézus elvezeti őket egy utazásra a veszélyes régióba, ahol minden oldalról ellenállásba ütköznek. Szó szerint. Eközben János azt a feladatot kapja, hogy egy dühös Simont vigyen Jézushoz."
+   },
+   {
+    "id": "tt5622316:3:8",
+    "title": "Fenntartás",
+    "season": 3,
+    "episode": 8,
+    "overview": "Ezrek érkeznek, hogy először vitatkozzanak, majd hallgassák Jézust, miközben prédikál. Shmuel és Atticus meghallják, mi történik, és elindulnak a Tízváros felé, hogy elkapják Jézust egy lehetséges lázadásban. Eközben, ahogy a prédikáció a következő napig tart, a tanítványok rájönnek, hogy jelentős problémájuk van: az ezrek éhesek, és nincs étel."
+   },
+   {
+    "id": "tt5622316:4:1",
+    "title": "Ígéretek",
+    "season": 4,
+    "episode": 1,
+    "overview": "Egy mámorító tánc arra készteti Heródest, hogy véget vessen Keresztelő Jánosnak, de senki sem tudja megállítani, hogy mit - vagy kit - vezetett be."
+   },
+   {
+    "id": "tt5622316:4:2",
+    "title": "Vallomások",
+    "season": 4,
+    "episode": 2,
+    "overview": "Jézus szentségtelen földön alapítja meg egyházát, és Simon nyilvánosságra hozza Jézus valódi identitását, és közben új nevet kap. De vajon az új „Péter” meg tudja bocsátani a régi sérelmeket?"
+   },
+   {
+    "id": "tt5622316:4:3",
+    "title": "Holdtól vérig",
+    "season": 4,
+    "episode": 3,
+    "overview": "Amikor Jézus szombaton meggyógyít egy vak embert, vallási vezetők szembeszállnak vele, és lázadó tömeget vonzanak. Gaius szembeszáll egy közvetlen paranccsal, ami arra készteti Quintust, hogy saját kezébe vegye a dolgokat - és valaki életét."
+   },
+   {
+    "id": "tt5622316:4:4",
+    "title": "Nyugodtság előtte",
+    "season": 4,
+    "episode": 4,
+    "overview": "A temetési menettől kezdve az idő gyorsan halad Jézus szolgálatának utolsó napjai felé. Míg a tanítványok maguknak keresik a státuszt, egy római uralkodó alázatos kéréssel érkezik."
+   },
+   {
+    "id": "tt5622316:4:5",
+    "title": "Ülés, kiszolgálás, cselszövés",
+    "season": 4,
+    "episode": 5,
+    "overview": "A római katonák azt követelik a tanítványoktól, hogy viseljék a páncéljukat, de Jézus egy lépéssel tovább megy. Júdás, Jézus szolgálatának irányítása miatt csalódottan, meglátogatja egy régi barátját, hogy tanácsot kérjen."
+   },
+   {
+    "id": "tt5622316:4:6",
+    "title": "Ajánlás",
+    "season": 4,
+    "episode": 6,
+    "overview": "Jézus és a tanítványok megünneplik a hanukát. Máté szembeszáll Júdással a szabálytalanságok miatt, és a fesztivál verekedéssé, majd meneküléssé változik. A tanítványok elmenekülnek az életükkel, de megtudják, hogy egy barátjuknak nem volt ilyen szerencséje."
+   },
+   {
+    "id": "tt5622316:4:7",
+    "title": "Az utolsó jel",
+    "season": 4,
+    "episode": 7,
+    "overview": "Jézus visszahozza Lázárt az életbe, és elindítja az események láncolatát, amely a saját halálához vezet."
+   },
+   {
+    "id": "tt5622316:4:8",
+    "title": "Szerény",
+    "season": 4,
+    "episode": 8,
+    "overview": "Jézus nem hajlandó úgy kinézni és cselekedni, mint a Messiás, akit mindenki elvár - bárányként érkezik oroszlán helyett, és szamáron lovagol harci ló helyett."
+   },
+   {
+    "id": "tt5622316:5:1",
+    "title": "Megjelenés",
+    "season": 5,
+    "episode": 1,
+    "overview": "A vallási vezetők figyelmeztetése ellenére Jézus és tanítványai rajongó tömegek és minden mozdulatukat figyelő kémek közt lépnek be Jeruzsálembe."
+   },
+   {
+    "id": "tt5622316:5:2",
+    "title": "Kártyavár",
+    "season": 5,
+    "episode": 2,
+    "overview": "Egyre tapinthatóbb a feszültség, amikor a prédikáló tanítványok kémeket látnak a tömegben, és egy jó barát tisztességtelen üzleti gyakorlattal találkozik a templomnál."
+   },
+   {
+    "id": "tt5622316:5:3",
+    "title": "Szomorúság",
+    "season": 5,
+    "episode": 3,
+    "overview": "Amikor Jézus lerombolja a piacot a templomnál, az aggódó vallási vezetők egyre jobban tartanak befolyásától, és igyekeznek ellene fordítani a közhangulatot."
+   },
+   {
+    "id": "tt5622316:5:4",
+    "title": "Az érem két oldala",
+    "season": 5,
+    "episode": 4,
+    "overview": "Egy Jézus elleni összeesküvéstől tartva Mária Magdolna Jusziftól kér segítséget. Júdás kétségeit fejezi ki Jézus adókról szóló prédikációjával kapcsolatban."
+   },
+   {
+    "id": "tt5622316:5:5",
+    "title": "Miattam",
+    "season": 5,
+    "episode": 5,
+    "overview": "Kajafás összeütközésbe kerül sógorával Jézus letartóztatása kapcsán, a tanítványok pedig megismerik a fügefa elátkozásának mélyebb jelentését."
+   },
+   {
+    "id": "tt5622316:5:6",
+    "title": "Találkozások",
+    "season": 5,
+    "episode": 6,
+    "overview": "Keresztelő János halálának híre megrázza Nikodémuszt. Amikor Mária Magdolna tanácsért fordul hozzá, figyelmezteti, hogy Jézusra hasonló sors várhat."
+   },
+   {
+    "id": "tt5622316:5:7",
+    "title": "A felső szoba: 1. rész",
+    "season": 5,
+    "episode": 7,
+    "overview": "A tanítványok pészahra készülnek. Amikor rájönnek, hogy követik őket, aggódni kezdenek biztonságuk felől, és Jézushoz fordulnak útmutatásért."
+   },
+   {
+    "id": "tt5622316:5:8",
+    "title": "A felső szoba: 2. rész",
+    "season": 5,
+    "episode": 8,
+    "overview": "Az utolsó vacsora után a tanítványok megvitatják a soraik közti megbúvó áruló személyét, majd a Getszemáni-kerthez indulnak. Pilátus összetűzésbe kerül Atticusszal."
+   },
+   {
+    "id": "tt5622316:6:1",
+    "title": "1. epizód",
+    "season": 6,
+    "episode": 1,
+    "overview": "Miközben a tanítványokat megrázza Jézus letartóztatása és Júdás árulása, Nikodémusz egyedül száll szembe Kajafás főpappal, káoszba taszítva a tanácsot."
+   },
+   {
+    "id": "tt5622316:6:2",
+    "title": "2. epizód",
+    "season": 6,
+    "episode": 2,
+    "overview": "Jézus nem védekezik Annás volt főpap előtt. Eközben Mária és az asszonyok Jeruzsálembe sietnek, Júdás pedig kétségbeesetten próbál magyarázatot adni tettére."
+   },
+   {
+    "id": "tt5622316:6:3",
+    "title": "3. epizód",
+    "season": 6,
+    "episode": 3,
+    "overview": "Miközben Péter háromszor is megtagadja Jézust, Kajafás vezetésével éjszakai koncepciós per zajlik ellene. Nikodémusz siet, hogy még időben felszólalhasson a védelmében."
+   },
+   {
+    "id": "tt5622316:6:4",
+    "title": "4. epizód",
+    "season": 6,
+    "episode": 4,
+    "overview": "Nikodémusz és Kajafás nyomására Jézus megtöri a hallgatását, megpecsételve ezzel a sorsát. Közben a tanítványok is célponttá válnak, Júdást pedig felemészti a bűntudat."
+   },
+   {
+    "id": "tt5622316:6:5",
+    "title": "5. epizód",
+    "season": 6,
+    "episode": 5,
+    "overview": "Felesége unszolására Pilátus Heródes elé utalja Jézus ügyét, ám Heródes visszaküldi. Pilátusnak a növekvő feszültség közepette kell döntenie Jézus sorsáról."
+   },
+   {
+    "id": "tt5622316:6:6",
+    "title": "6. epizód",
+    "season": 6,
+    "episode": 6,
+    "overview": "A megkorbácsolt Jézust arra kényszerítik, hogy a vonakodó cirénei Simon segítségével vigye a keresztet. A Golgotára vezető úton búcsúszavakat intéz az őt kísérő asszonyokhoz."
+   },
+   {
+    "id": "tt5622316:6:7",
+    "title": "7. epizód",
+    "season": 6,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt5622316:7:1",
+    "title": "1. epizód",
+    "season": 7,
+    "episode": 1,
+    "overview": "Depicts the resurrection of Jesus."
+   }
+  ]
+ }
+}

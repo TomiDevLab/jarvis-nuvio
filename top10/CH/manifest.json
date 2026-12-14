@@ -1,0 +1,32 @@
+{
+ "id": "com.tomidevlab.jarvis.top10.ch",
+ "version": "1.0.0",
+ "name": "Top 10 Švajčiarsko",
+ "description": "Top 10 filmov a seriálov podľa popularity v krajine Švajčiarsko (zdroj JustWatch). Nie je to rebríček Netflixu.",
+ "resources": [
+  "catalog",
+  "meta"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "top10_movies",
+   "name": "Top 10 filmov: Švajčiarsko"
+  },
+  {
+   "type": "series",
+   "id": "top10_series",
+   "name": "Top 10 seriálov: Švajčiarsko"
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false
+ }
+}

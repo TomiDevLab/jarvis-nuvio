@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "id": "tt9813792",
+  "type": "series",
+  "name": "From",
+  "poster": "https://images.justwatch.com/poster/321587621/s332/From.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/344518677/s1920/From.jpg",
+  "description": "Enträtseln Sie das Geheimnis einer albtraumhaften Stadt in Mittelamerika, die alle, die sie betreten, gefangen hält. Während die unfreiwilligen Bewohner darum kämpfen, ein Gefühl der Normalität zu bewahren und nach einem Ausweg zu suchen, müssen sie auch die Bedrohungen des umliegenden Waldes überleben – einschließlich der schrecklichen Kreaturen, die von dort kommen, wenn die Sonne untergeht.",
+  "releaseInfo": "2022",
+  "imdbRating": 7.7,
+  "genres": [
+   "Dráma",
+   "Fantasy",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt9813792:1:1",
+    "title": "Eine lange Reise in die Nacht",
+    "season": 1,
+    "episode": 1,
+    "overview": "Der Familienausflug der Matthews nimmt eine erschreckende Wendung, als sie in ein kleines Hirtenstädtchen umgeleitet werden, aus dem sie nicht mehr wegkommen."
+   },
+   {
+    "id": "tt9813792:1:2",
+    "title": "So wie die Dinge liegen",
+    "season": 1,
+    "episode": 2,
+    "overview": "Im Colony House müssen sich Tabitha und Julie mit ihrer albtraumhaften Realität auseinandersetzen, und im Wald kämpfen Jim, Boyd und Kristi darum, Ethans Verletzungen zu behandeln."
+   },
+   {
+    "id": "tt9813792:1:3",
+    "title": "Tag der Auswahl",
+    "season": 1,
+    "episode": 3,
+    "overview": "Die Familie Matthews muss sich entscheiden, welcher der beiden Siedlungen sie sich anschließen will. Währenddessen steht Boyd (Harold Perrineau) vor einer unmöglichen Entscheidung."
+   },
+   {
+    "id": "tt9813792:1:4",
+    "title": "Ein Stein und ein Zauberbaum",
+    "season": 1,
+    "episode": 4,
+    "overview": "Julie findet Trost bei ihren neuen Freunden, Ethan wagt sich mit Victor in den Wald, während Pater Khatri Boyd dazu drängt, seine Rolle als Anführer anzunehmen."
+   },
+   {
+    "id": "tt9813792:1:5",
+    "title": "Silhouetten",
+    "season": 1,
+    "episode": 5,
+    "overview": "Jim, Tabitha und Ethan stellen Fragen darüber, wo sie sind, in der Hoffnung, dass es sie nach Hause führt, und Jade kämpft darum, sich einen Reim auf ihre Situation zu machen."
+   },
+   {
+    "id": "tt9813792:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Boyds Plan, in den Wald zu gehen, ruft eine unerwartete Reaktion von Kenny hervor. Tabitha macht eine erschreckende Entdeckung, die sie auf einen einzigartigen Weg führt."
+   },
+   {
+    "id": "tt9813792:1:7",
+    "title": "Alle guten Dinge",
+    "season": 1,
+    "episode": 7,
+    "overview": "Pater Khatri erklärt Boyd, warum Sara nützlich sein könnte, und das Colony House feiert den Jahrestag von Fatimas Ankunft mit einer Party, die furchtbar schief geht."
+   },
+   {
+    "id": "tt9813792:1:8",
+    "title": "Fensterscherben, offene Türen",
+    "season": 1,
+    "episode": 8,
+    "overview": "Nach einem weiteren Todesfall stellt Boyd seine Entscheidung, das Haus zu verlassen, in Frage, und Fatima drängt Ellis, sich mit seinem Vater zu versöhnen, bevor es zu spät ist."
+   },
+   {
+    "id": "tt9813792:1:9",
+    "title": "In den Wald",
+    "season": 1,
+    "episode": 9,
+    "overview": "Boyd und Sara dringen tiefer in den Wald ein, als Boyd es je getan hat, und stoßen dabei auf erschreckende neue Geheimnisse."
+   },
+   {
+    "id": "tt9813792:1:10",
+    "title": "So viel werden wir sehen",
+    "season": 1,
+    "episode": 10,
+    "overview": "Jims Funkturm zieht Konsequenzen nach sich, die ihn bis ins Mark erschüttern. Währenddessen führt das Loch, das Tabitha gegraben hat, sie an einen Ort, den sie nie erwartet hätte."
+   },
+   {
+    "id": "tt9813792:2:1",
+    "title": "Fremde in einem fremden Land",
+    "season": 2,
+    "episode": 1,
+    "overview": "Donna und Kenny versuchen, das Chaos in den Griff zu bekommen, als ein Bus Neuankömmlinge eintrifft. Victor und Tabitha begeben sich auf eine gruselige Reise durch die Tunnel unter der Stadt."
+   },
+   {
+    "id": "tt9813792:2:2",
+    "title": "Die Freundlichkeit von Fremden",
+    "season": 2,
+    "episode": 2,
+    "overview": "Es ist eine angespannte Nacht im Diner, während alle auf den Sonnenaufgang warten. Unter dem Haus der Matthews geht die Angst um, als Jim und Tom versuchen, einen Buspassagier zu beruhigen."
+   },
+   {
+    "id": "tt9813792:2:3",
+    "title": "Am Ende der Kraft",
+    "season": 2,
+    "episode": 3,
+    "overview": "Kenny und Ellis machen eine grausige Entdeckung im Wald. Boyd kämpft mit der Realität dessen, was mit ihm geschieht."
+   },
+   {
+    "id": "tt9813792:2:4",
+    "title": "Dieser gewählte Weg",
+    "season": 2,
+    "episode": 4,
+    "overview": "Während Boyds Zustand immer besorgniserregender wird, bringt Saras Rückkehr in die Stadt ihn in eine schwierige Lage. Jim teilt eine beunruhigende neue Theorie über die Stadt."
+   },
+   {
+    "id": "tt9813792:2:5",
+    "title": "Wiegenlied",
+    "season": 2,
+    "episode": 5,
+    "overview": "Sara muss sich den Konsequenzen stellen, als sich die Nachricht ihrer Rückkehr in der Stadt verbreitet. Victor und Jade treffen eine unerwartete Abmachung."
+   },
+   {
+    "id": "tt9813792:2:6",
+    "title": "Tanz zu zweit",
+    "season": 2,
+    "episode": 6,
+    "overview": "Die Spannungen im Colony House nehmen zu, als die Nachricht von der bevorstehenden Lebensmittelknappheit durchsickert. Eine Nacht in der Klinik nimmt eine erschreckende Wendung."
+   },
+   {
+    "id": "tt9813792:2:7",
+    "title": "Böse bis aufs Mark",
+    "season": 2,
+    "episode": 7,
+    "overview": "Boyd und Kristi versuchen, aus dem scheinbaren Tod der Albtraumkreatur Kapital zu schlagen. Jim findet in dem flüchtigen Randall einen unwahrscheinlichen Verbündeten."
+   },
+   {
+    "id": "tt9813792:2:8",
+    "title": "Den Wald vor Lauter Bäumen Nicht",
+    "season": 2,
+    "episode": 8,
+    "overview": "Boyd und Kristi versuchen, aus dem scheinbaren Tod der Albtraumkreatur Kapital zu schlagen. Jim findet in dem flüchtigen Randall einen unwahrscheinlichen Verbündeten."
+   },
+   {
+    "id": "tt9813792:2:9",
+    "title": "Magischer Feuerball",
+    "season": 2,
+    "episode": 9,
+    "overview": "Panik breitet sich in der Stadt aus, als die Bewohner mit einer neuen Bedrohung konfrontiert werden. Jim erkennt das Ausmaß des Fehlers, als er Randall für seine Sache einspannte."
+   },
+   {
+    "id": "tt9813792:2:10",
+    "title": "Es War Einmal",
+    "season": 2,
+    "episode": 10,
+    "overview": "Boyd gehen die Antworten aus, während sich die Bewohner der Stadt auf das Ende vorbereiten. Tabitha klammert sich an den Glauben, dass die Kinder der Schlüssel zu ihrer Rettung sein könnten."
+   },
+   {
+    "id": "tt9813792:3:1",
+    "title": "Zerbrechen",
+    "season": 3,
+    "episode": 1,
+    "overview": "Boyd spürt, wie ihm die Stadt aus den Händen gleitet, während die Temperaturen sinken und die Bewohner immer verzweifelter werden."
+   },
+   {
+    "id": "tt9813792:3:2",
+    "title": "Wenn wir gehen",
+    "season": 3,
+    "episode": 2,
+    "overview": "Boyd ringt um eine Lösung, als die Stadt Abschied von einem ihrer Bewohner nimmt. Fatimas Zustand verschlechtert sich, während Tabitha Hilfe von einem unerwarteten Verbündeten erhält."
+   },
+   {
+    "id": "tt9813792:3:3",
+    "title": "Mausefalle",
+    "season": 3,
+    "episode": 3,
+    "overview": "Auf der Suche nach Nahrung führt Kenny eine Gruppe in den Wald, während Donna und Ellis versuchen, Boyd von einem riskanten Plan abzubringen. Tabitha macht eine unverhoffte Entdeckung."
+   },
+   {
+    "id": "tt9813792:3:4",
+    "title": "Hin und Zurück",
+    "season": 3,
+    "episode": 4,
+    "overview": "Boyd steht vor einer schweren Entscheidung, als bei Einbruch der Nacht Neuankömmlinge in der Stadt eintreffen. Victor gräbt in seiner Vergangenheit, um Antworten zu finden."
+   },
+   {
+    "id": "tt9813792:3:5",
+    "title": "Tageslicht",
+    "season": 3,
+    "episode": 5,
+    "overview": "Victor muss sich einer schmerzhaften Erinnerung an seine Vergangenheit stellen, während Boyd um die Sicherheit der Stadt kämpft. Doch die Bewohner beginnen, sein Urteilsvermögen zu hinterfragen."
+   },
+   {
+    "id": "tt9813792:3:6",
+    "title": "Narbengewebe",
+    "season": 3,
+    "episode": 6,
+    "overview": "Fatima und Ellis treffen eine Entscheidung bezüglich der Schwangerschaft, während Boyd um seine Familie bangt. Bei den Matthews brodelt die Stimmung. Randall vertraut sich Marielle an."
+   },
+   {
+    "id": "tt9813792:3:7",
+    "title": "Diese zerbrechlichen Leben",
+    "season": 3,
+    "episode": 7,
+    "overview": "Die Unsicherheit wächst, als die Sorgen um Fatimas Schwangerschaft zunehmen. Jade folgt einer Spur im Wald, während Julie und Randall sich um ein Stück Normalität bemühen."
+   },
+   {
+    "id": "tt9813792:3:8",
+    "title": "An der Schwelle",
+    "season": 3,
+    "episode": 8,
+    "overview": "Nach einer Tragödie hagelt es Schuldzuweisungen und Wahrheiten kommen ans Licht. Victor versucht, Geheimnisse über die Vergangenheit der Stadt zu lüften. Julie und Ethan suchen nach Antworten."
+   },
+   {
+    "id": "tt9813792:3:9",
+    "title": "Offenbarungen, Kapitel Eins",
+    "season": 3,
+    "episode": 9,
+    "overview": "Die Spannungen unter den Einwohnern der Stadt erreichen einen neuen Höhepunkt, als sie erfahren, dass einer von ihnen vermisst wird."
+   },
+   {
+    "id": "tt9813792:3:10",
+    "title": "Offenbarungen, Kapitel Zwei",
+    "season": 3,
+    "episode": 10,
+    "overview": "Im Finale der Staffel kommt Boyd an seine Grenzen. Ihm läuft die Zeit davon, und das für jemanden, den er liebt. Tabithas ungewöhnliche Reise nimmt eine dramatische Wendung."
+   },
+   {
+    "id": "tt9813792:4:1",
+    "title": "Die Ankunft",
+    "season": 4,
+    "episode": 1,
+    "overview": "Ein Neuankömmling stürzt die Stadt ins Chaos und Boyd kämpft mit den Folgen von Smileys Rückkehr."
+   },
+   {
+    "id": "tt9813792:4:2",
+    "title": "Lose Fäden",
+    "season": 4,
+    "episode": 2,
+    "overview": "Eine grausige Entdeckung schockiert die Stadt. Jade und Tabitha kämpfen mit ihrer Enthüllung."
+   },
+   {
+    "id": "tt9813792:4:3",
+    "title": "Heiter Weiter",
+    "season": 4,
+    "episode": 3,
+    "overview": "Die Suche nach Antworten führt eine Reihe von Einwohnern auf gefährliche und beunruhigende Wege."
+   },
+   {
+    "id": "tt9813792:4:4",
+    "title": "Von Mythen und Monstern",
+    "season": 4,
+    "episode": 4,
+    "overview": "Eine Entdeckung verheißt Unheil. Verlieren die Stadtbewohner den Kampf um ihre Rückkehr?"
+   },
+   {
+    "id": "tt9813792:4:5",
+    "title": "Was für ein langer und seltsamer Trip das war",
+    "season": 4,
+    "episode": 5,
+    "overview": "Boyd und Jade tauchen tief in die Vergangenheit ein. In der Siedlung wird die Lage unheimlich."
+   },
+   {
+    "id": "tt9813792:4:6",
+    "title": "Das Herz ist ein einsamer Jäger",
+    "season": 4,
+    "episode": 6,
+    "overview": "Boyd muss entscheiden, ob er dem Wissen in Jades Kopf trauen kann oder nicht."
+   },
+   {
+    "id": "tt9813792:4:7",
+    "title": "Die besten Pläne",
+    "season": 4,
+    "episode": 7,
+    "overview": "Boyd testet eine gefährliche Theorie, während das Leben eines Stadtbewohners aus den Fugen gerät."
+   },
+   {
+    "id": "tt9813792:4:8",
+    "title": "So schwer ist das Haupt",
+    "season": 4,
+    "episode": 8,
+    "overview": "Ein gefährlicher Plan nimmt Gestalt an. Was ist Boyd bereit zu riskieren, um alle zu retten?"
+   },
+   {
+    "id": "tt9813792:4:9",
+    "title": "Die Ruhe davor",
+    "season": 4,
+    "episode": 9,
+    "overview": "Die Stadt steht vor einer Entscheidung, als Boyd einen gefährlichen Plan in die Tat umsetzt."
+   },
+   {
+    "id": "tt9813792:4:10",
+    "title": "Wenn im Wald ein Baum umfällt...",
+    "season": 4,
+    "episode": 10,
+    "overview": "Boyds Bestreben, die Bewohner nach Hause zu führen, erreicht einen schrecklichen Scheideweg."
+   }
+  ]
+ }
+}

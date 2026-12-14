@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "id": "tt0103074",
+  "type": "movie",
+  "name": "Thelma & Louise",
+  "poster": "https://images.justwatch.com/poster/181262770/s332/thelma-and-louise.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/354782530/s1920/thelma-and-louise.jpg",
+  "description": "Taking a break from their dreary lives, close friends Thelma and Louise embark on a short weekend trip that ends in unforeseen incriminating circumstances. As fugitives, both women rediscover the strength of their bond and their newfound resilience.",
+  "releaseInfo": "1991",
+  "imdbRating": 7.6,
+  "genres": [
+   "Krimi",
+   "Dráma"
+  ],
+  "runtime": "130 min"
+ }
+}

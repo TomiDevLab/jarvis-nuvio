@@ -1,0 +1,240 @@
+{
+ "generated": "2026-12-14T23:00:52.400584+00:00",
+ "source": "JustWatch popularTitles by country; not Netflix ranking",
+ "countries": {
+  "SK": {
+   "movie": [
+    "Odysea",
+    "Hry o život",
+    "V srdci divočiny",
+    "Posledná šanca",
+    "Prisahám, že za to nemôžem",
+    "Resident Evil",
+    "The 90s Club",
+    "Oblivion: Nevedomí",
+    "Láska nebeská",
+    "Santove vrece darčekov"
+   ],
+   "series": [
+    "Krajina gangov",
+    "The Body",
+    "Blade Runner 2099",
+    "Nokturno",
+    "Mentalista",
+    "12 12 12",
+    "The Wire - Špina Baltimoru",
+    "Percy Jackson a bohovia Olympu",
+    "Pozlátený vek",
+    "Cesta von"
+   ]
+  },
+  "CZ": {
+   "movie": [
+    "The 90s Club",
+    "Odyssea",
+    "Hunger Games: Úsvit sklizně",
+    "Spider-Man: Zbrusu nový den",
+    "Spasitel",
+    "Vzhlížet ke hvězdám",
+    "Konec Oak Street",
+    "Sám doma",
+    "Hunger Games",
+    "V srdci divočiny"
+   ],
+   "series": [
+    "Pán prstenů: Prsteny moci",
+    "Země gangů",
+    "Campus Drivers",
+    "Blade Runner 2099",
+    "Dexter: Vzkříšení",
+    "Cesta ven",
+    "Tělo",
+    "Navy SEALS - BUDS Class 234",
+    "Percy Jackson a Olympané",
+    "Maxton Hall: Svět mezi námi"
+   ]
+  },
+  "CH": {
+   "movie": [
+    "Die Odyssee",
+    "Spider-Man: Brand New Day",
+    "Die Tribute von Panem - The Hunger Games",
+    "Eiserne Wildnis – Heart of the Beast",
+    "The End of Oak Street",
+    "Der Astronaut – Project Hail Mary",
+    "Das Ende der Sterne",
+    "Dune",
+    "Die Tribute von Panem - Catching Fire",
+    "Obsession – Du sollst mich lieben"
+   ],
+   "series": [
+    "Der Herr der Ringe: Die Ringe der Macht",
+    "MobLand: Familie bis aufs Blut",
+    "Blade Runner 2099",
+    "12 12 12",
+    "The Body",
+    "The Rookie",
+    "Trinity",
+    "VisionQuest",
+    "Black Doves",
+    "Nocturne"
+   ]
+  },
+  "DE": {
+   "movie": [
+    "Spider-Man: Brand New Day",
+    "Die Odyssee",
+    "Die Tribute von Panem - The Hunger Games",
+    "You Can See Everything",
+    "Geklaute Weihnachten",
+    "The End of Oak Street",
+    "Bill & Ted's verrückte Reise in die Zukunft",
+    "Detroit",
+    "Das Ende der Sterne",
+    "Fall 2: Deadpoint"
+   ],
+   "series": [
+    "Der Herr der Ringe: Die Ringe der Macht",
+    "Blade Runner 2099",
+    "Andromeda",
+    "MobLand: Familie bis aufs Blut",
+    "From",
+    "The Body",
+    "Trinity",
+    "Nocturne",
+    "Dexter: Wiedererwachen",
+    "Tulsa King"
+   ]
+  },
+  "AT": {
+   "movie": [
+    "Spider-Man: Brand New Day",
+    "Geklaute Weihnachten",
+    "Die Odyssee",
+    "Die Tribute von Panem - The Hunger Games",
+    "The End of Oak Street",
+    "Shelter",
+    "Das Ende der Sterne",
+    "Dune",
+    "Fall 2: Deadpoint",
+    "Der Astronaut – Project Hail Mary"
+   ],
+   "series": [
+    "Der Herr der Ringe: Die Ringe der Macht",
+    "Jonathan Strange & Mr Norrell",
+    "MobLand: Familie bis aufs Blut",
+    "Blade Runner 2099",
+    "The Body",
+    "From",
+    "Nocturne",
+    "12 12 12",
+    "Trinity",
+    "Tulsa King"
+   ]
+  },
+  "PL": {
+   "movie": [
+    "Odyseja",
+    "Gwiazdozbiór Psa",
+    "Koniec ulicy Dębowej",
+    "W sercu dziczy",
+    "Spider-Man: Całkiem nowy dzień",
+    "Zobaczysz wszystko",
+    "The Mosquito Bowl",
+    "Backrooms. Bez wyjścia",
+    "Obsesja",
+    "Projekt Hail Mary"
+   ],
+   "series": [
+    "Strefa gangsterów",
+    "Blade Runner 2099",
+    "The Chosen. Wybrani",
+    "Znieczulenie",
+    "Władca Pierścieni: Pierścienie Władzy",
+    "Ukryte w ciemności",
+    "Prawo bestii",
+    "Ciało",
+    "12 12 12",
+    "Bunt"
+   ]
+  },
+  "HU": {
+   "movie": [
+    "The 90s Club",
+    "Hogyan tudnék élni nélküled?",
+    "Bosszúállók: Doctor Doom ébredése",
+    "Odüsszeia",
+    "Pókember: Vadonatúj nap",
+    "A Kaptár",
+    "Kutya csillagkép",
+    "Matchbox",
+    "A vadon szíve",
+    "Verity"
+   ],
+   "series": [
+    "Gengsztervilág",
+    "A Gyűrűk Ura: A hatalom gyűrűi",
+    "Szárnyas fejvadász 2099",
+    "Tulsa királya",
+    "A test",
+    "Nocturne",
+    "Reacher",
+    "Dexter: Feltámadás",
+    "A kiválasztottak",
+    "Navy SEALS - BUDS Class 234"
+   ]
+  },
+  "GB": {
+   "movie": [
+    "You Can See Everything",
+    "Dune",
+    "The Odyssey",
+    "Elf",
+    "Rain Man",
+    "Thelma & Louise",
+    "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "Valkyrie",
+    "Spider-Man: Brand New Day",
+    "Obsession"
+   ],
+   "series": [
+    "MobLand",
+    "Fingersmith",
+    "Blade Runner 2099",
+    "FROM",
+    "Rivals",
+    "Black Doves",
+    "Nathan for You",
+    "Nocturne",
+    "Slow Horses",
+    "The Lord of the Rings: The Rings of Power"
+   ]
+  },
+  "US": {
+   "movie": [
+    "You Can See Everything",
+    "The Odyssey",
+    "Spider-Man: Brand New Day",
+    "The End of Oak Street",
+    "Heart of the Beast",
+    "Resident Evil",
+    "The Invite",
+    "Waves",
+    "Obsession",
+    "Coyote vs. Acme"
+   ],
+   "series": [
+    "FROM",
+    "The Body",
+    "Blade Runner 2099",
+    "Nocturne",
+    "MobLand",
+    "DIG",
+    "Yellowjackets",
+    "12 12 12",
+    "The Lord of the Rings: The Rings of Power",
+    "The Gilded Age"
+   ]
+  }
+ }
+}

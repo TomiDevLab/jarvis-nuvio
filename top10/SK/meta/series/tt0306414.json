@@ -1,0 +1,441 @@
+{
+ "meta": {
+  "id": "tt0306414",
+  "type": "series",
+  "name": "The Wire - Špina Baltimoru",
+  "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
+  "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
+  "releaseInfo": "2002",
+  "imdbRating": 9.3,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "59 min",
+  "videos": [
+   {
+    "id": "tt0306414:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Počas súdu s dílerom D'Angelom Barksdalom hlavná svedkyňa zmení svoju výpoveď a výsledkom je, že rozsudok znie: nevinnený."
+   },
+   {
+    "id": "tt0306414:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Svedok, ktorý svedčil proti D'Angelovi, sa stáva vražedným prípadom pre detektíva Bunka Morelanda."
+   },
+   {
+    "id": "tt0306414:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Po ranných rozhovoroch v teréne, ktoré viedli Herc, Carver a Prez sa spustili menšie pouličné nepokoje a s tým spojená zlá publicita pre políciu."
+   },
+   {
+    "id": "tt0306414:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Bodie sa chystá prekĺznuť okolo ochranky a uniknúť z väzenia. Medzitým Herc a Carver pokračujú v ceste do Marlbora."
+   },
+   {
+    "id": "tt0306414:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Avon je stále podozrievavejší a poprosí Wee-Beya, aby vymenil telefónne linky v jeho byte."
+   },
+   {
+    "id": "tt0306414:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Brandonovo skrvavené telo bolo nájdené na pozemku vedľa domu, kde zhodou okolností býva Poot a Wallace."
+   },
+   {
+    "id": "tt0306414:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Greggsová, Carver, Herc a Sydnor chytia bežca, ktorý má pri sebe zásielku drog pre sklad."
+   },
+   {
+    "id": "tt0306414:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "McNulty navrhne svojim synom, že sa budú hrať na špiónov. Objektom ich záujmu je Stringer Bell."
+   },
+   {
+    "id": "tt0306414:1:9",
+    "title": "Epizóda 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "Freamon nariadi Sydnorovi a Prezovi, aby začali pátrať po Barksdaleovom toku peňazí."
+   },
+   {
+    "id": "tt0306414:1:10",
+    "title": "Epizóda 10",
+    "season": 1,
+    "episode": 10,
+    "overview": "Potom, čo Bubbles vydrží tri dni bez drog, získa dobrú radu od bývalého narkomana Walona a zároveň prísľub pomoci od detektíva Greggsa."
+   },
+   {
+    "id": "tt0306414:1:11",
+    "title": "Epizóda 11",
+    "season": 1,
+    "episode": 11,
+    "overview": "Zatiaľ čo sa Greggsov život ocitá v krehkej rovnováhe, vysporiadajú sa policajti so šokom každý po svojom."
+   },
+   {
+    "id": "tt0306414:1:12",
+    "title": "Epizóda 12",
+    "season": 1,
+    "episode": 12,
+    "overview": "Potom, čo je odstránený Barksdaleov díler, nastolí Stringer pre jednotivé tímy nové pravidlá."
+   },
+   {
+    "id": "tt0306414:1:13",
+    "title": "Epizóda 13",
+    "season": 1,
+    "episode": 13,
+    "overview": "Greggs v sebe nájde odvahu označiť \"Little Mana\" za jedného zo strelcov, Daniels a McNulty idú za federálmi s dôkazmi..."
+   },
+   {
+    "id": "tt0306414:2:1",
+    "title": "Epizóda 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Detektív Jimmy McNulty objaví mŕtvolu ženy v baltimorskom prístave. Bodie mieri do Philadelphie, aby nadviazal kontakt s Barsdaleovou partiou."
+   },
+   {
+    "id": "tt0306414:2:2",
+    "title": "Epizóda 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "Fiasko s darčekom pre farnosť rozpúta spor medzi majorom Valchekom a Sobotkom. Valchek požiada komisára Burella, aby si na Sobotku posvietil."
+   },
+   {
+    "id": "tt0306414:2:3",
+    "title": "Epizóda 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "Bunk s Freamonom pokračujú vo vyšetrovaní nákladnej lode smerujúcej do Philadelphie, nikto z posádky však nerozumie anglicky."
+   },
+   {
+    "id": "tt0306414:2:4",
+    "title": "Epizóda 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "Sobotka sa hnevá na synovca Nicka za ukradnuté fotoaparáty, chce, aby zastavil celý obchod, ale už je príliš neskoro."
+   },
+   {
+    "id": "tt0306414:2:5",
+    "title": "Epizóda 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "Pretože Ziggy dlhuje dílerom za drogy, zoberú mu jeho milované auto - červené Camaro."
+   },
+   {
+    "id": "tt0306414:2:6",
+    "title": "Epizóda 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "McNulty sa v snahe zachrániť svoje manželstvo rozhodne skoncovať s policajnými záležitosťami a vzdá identifikáciu Jane Doeovej."
+   },
+   {
+    "id": "tt0306414:2:7",
+    "title": "Epizóda 7",
+    "season": 2,
+    "episode": 7,
+    "overview": "Sobotka tvrdo kritizuje lobistu za stav legislatívy v prístave. Russellová oznámi Sobotkovi, že vyšetrovanie sa skončilo."
+   },
+   {
+    "id": "tt0306414:2:8",
+    "title": "Epizóda 8",
+    "season": 2,
+    "episode": 8,
+    "overview": "McNulty sa vracia k starému spôsobu života a vydáva sa na alkoholový flám legendárnych rozmerov."
+   },
+   {
+    "id": "tt0306414:2:9",
+    "title": "Epizóda 9",
+    "season": 2,
+    "episode": 9,
+    "overview": "Pokus Bodieho o posilnenie predaja skončí katastrofálne, preto je Bell nútený prehodnotiť svoju stratégiu."
+   },
+   {
+    "id": "tt0306414:2:10",
+    "title": "Epizóda 10",
+    "season": 2,
+    "episode": 10,
+    "overview": "Bodie je nešťastný z toho, že Joeoví ľudia lezú do jeho revíru, obchod ide ďalej až do príchodu novej tváre z New Yorku."
+   },
+   {
+    "id": "tt0306414:2:11",
+    "title": "Epizóda 11",
+    "season": 2,
+    "episode": 11,
+    "overview": "Zvláštna jednotka sa v časovej tiesni odhodlá k zúfalému kroku. Daniel vynadá Landsmanovi za hlúpu chybu."
+   },
+   {
+    "id": "tt0306414:2:12",
+    "title": "Epizóda 12",
+    "season": 2,
+    "episode": 12,
+    "overview": "Zvláštna jednotka musí brzdiť, potrebuje nového spolupracovníka, Russell s Bunkom opäť zájdu za Phillym v snahe nájsť nové dôkazy."
+   },
+   {
+    "id": "tt0306414:3:1",
+    "title": "Epizóda 1",
+    "season": 3,
+    "episode": 1,
+    "overview": "Barksdaleova drogová partia si musí v západnom Baltimore hľadať nové útočisko, bytovky Franklin Terrace boli zbúrané pri plánovanej demolácii."
+   },
+   {
+    "id": "tt0306414:3:2",
+    "title": "Epizóda 2",
+    "season": 3,
+    "episode": 2,
+    "overview": "Omar podniká ďalšie odvážne útoky na Barksdalove ostro strážené sklady. McNulty rozbieha vlastné vyšetrovanie prípadu minuloročnej samovraždy."
+   },
+   {
+    "id": "tt0306414:3:3",
+    "title": "Epizóda 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Teror na veliteľstve nemá konca, pretože štatistiky jasne preukazujú, že velitelia jednotlivých okrskov nedokážu udržať zločinnosť v meste na uzde."
+   },
+   {
+    "id": "tt0306414:3:4",
+    "title": "Epizóda 4",
+    "season": 3,
+    "episode": 4,
+    "overview": "Greggsová a McNulty najmú Bubblesa, aby zistil, čo sa stalo s Barksdaleovými ľuďmi. Cutty stráca záujem o poctivý život."
+   },
+   {
+    "id": "tt0306414:3:5",
+    "title": "Epizóda 5",
+    "season": 3,
+    "episode": 5,
+    "overview": "Johnny presviedča Bubblesa, aby prestal donášať. Cutty klame babičke o tom, že sa chce napraviť."
+   },
+   {
+    "id": "tt0306414:3:6",
+    "title": "Epizóda 6",
+    "season": 3,
+    "episode": 6,
+    "overview": "Major Colvin prikazuje svojim mužom, aby na šírenie informácie o voľných zónach medzi dílermi neváhali použiť všetky donucovacie prostriedky."
+   },
+   {
+    "id": "tt0306414:3:7",
+    "title": "Epizóda 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "Zvláštna jednotka je presunutá pod Západné oddelenie, Daniels ide na balistiku."
+   },
+   {
+    "id": "tt0306414:3:8",
+    "title": "Epizóda 8",
+    "season": 3,
+    "episode": 8,
+    "overview": "Prez prekvapí zvláštnu jednotku tým, čo nájde v Bodieho mobile. McNulty s Greggom sa vydávajú na okružnú jazdu."
+   },
+   {
+    "id": "tt0306414:3:9",
+    "title": "Epizóda 9",
+    "season": 3,
+    "episode": 9,
+    "overview": "McNulty s Prezom reagujú na policajnú výzvu volania o pomoc, idú však zlou cestou s nečakanými následkami."
+   },
+   {
+    "id": "tt0306414:3:10",
+    "title": "Epizóda 10",
+    "season": 3,
+    "episode": 10,
+    "overview": "Do Baltimoru sa vracia Brother Mouzone, ktorý sa chce pomstiť a rozhadzuje siete, aby našiel Omara."
+   },
+   {
+    "id": "tt0306414:3:11",
+    "title": "Epizóda 11",
+    "season": 3,
+    "episode": 11,
+    "overview": "Odpočúvanie začína prinášať informácie o Barksdaleovej organizácii. Stringer s Avonom nostalgicky rozjímajú, akú dlhú sa im podarilo ujsť cestu."
+   },
+   {
+    "id": "tt0306414:3:12",
+    "title": "Epizóda 12",
+    "season": 3,
+    "episode": 12,
+    "overview": "Avon pripravuje svojich ľudí na zdanlivo nekonečnú vojnu s Marlom. Informácie získané z odpočúvania usvedčujú členov Barksdaleovej organizácie."
+   },
+   {
+    "id": "tt0306414:4:1",
+    "title": "Epizóda 1",
+    "season": 4,
+    "episode": 1,
+    "overview": "4 chlapci zo západného Baltimoru - Michael, Namond, Randy a Dukie - trávia posledné dni prázdnin v uliciach mesta."
+   },
+   {
+    "id": "tt0306414:4:2",
+    "title": "Epizóda 2",
+    "season": 4,
+    "episode": 2,
+    "overview": "Hercova práca v službách starostu naberie nečakaný obrat. Napriek risku, že by si mohla zničiť kariéru, vydá Pearlmanová predvolania."
+   },
+   {
+    "id": "tt0306414:4:3",
+    "title": "Epizóda 3",
+    "season": 4,
+    "episode": 3,
+    "overview": "Roycove volebné preferencie slabnú, preto sa uchýli k extrémnym opatreniam proti Carcettimu."
+   },
+   {
+    "id": "tt0306414:4:4",
+    "title": "Epizóda 4",
+    "season": 4,
+    "episode": 4,
+    "overview": "Freamon a Greggsová nastupujú v oddelení vrážd, Herc a Dozeman prechádzajú k Marimowovi do poloprázdneho oddelenia závažných trestných činov."
+   },
+   {
+    "id": "tt0306414:4:5",
+    "title": "Epizóda 5",
+    "season": 4,
+    "episode": 5,
+    "overview": "Valchek prezradí detaily Braddockovho prípadu Carcettimu, ten premýšľa, ako informácie odovzdať tlači."
+   },
+   {
+    "id": "tt0306414:4:6",
+    "title": "Epizóda 6",
+    "season": 4,
+    "episode": 6,
+    "overview": "Volebný deň sa blíži a všetci traja kandidáti na poslednú chvíľu robia, čo môžu. Carcetti zháňa hlasy a musí sa brániť pred falšovanými letákmi."
+   },
+   {
+    "id": "tt0306414:4:7",
+    "title": "Epizóda 7",
+    "season": 4,
+    "episode": 7,
+    "overview": "Omarovi ide o krk, volá z basy Bunkovi a žiada o pomoc. Napokon je po voľbách, Royce s Carcettim si podajú ruky a sľúbia si spoluprácu a podporu."
+   },
+   {
+    "id": "tt0306414:4:8",
+    "title": "Epizóda 8",
+    "season": 4,
+    "episode": 8,
+    "overview": "Carcetti jedná o sledovaní pouličného diania s členmi ozbrojených síl. Herc, ktorý má za chrbtom Marimowa, sa uchýli k násilnej taktike."
+   },
+   {
+    "id": "tt0306414:4:9",
+    "title": "Epizóda 9",
+    "season": 4,
+    "episode": 9,
+    "overview": "Poot sa vracia po pobyte vo väzení späť na roh, kde ho privíta Herc a Dozerman. Carcetti sa zapojí do podráždeného vyjednávania."
+   },
+   {
+    "id": "tt0306414:4:10",
+    "title": "Epizóda 10",
+    "season": 4,
+    "episode": 10,
+    "overview": "Burrell sa riadi radou Claya Davisa a snaží sa zvýšiť si reputáciu tým, že oddelení nariadi, aby zdvojnásobilo počet pouličných zatknutí."
+   },
+   {
+    "id": "tt0306414:4:11",
+    "title": "Epizóda 11",
+    "season": 4,
+    "episode": 11,
+    "overview": "Potom, čo si v meste upevní svoje postavenie, musí Carcetti čeliť prvej dileme, keď sa za ním príde skupinka duchovných sťažovať na Herca."
+   },
+   {
+    "id": "tt0306414:4:12",
+    "title": "Epizóda 12",
+    "season": 4,
+    "episode": 12,
+    "overview": "Freamon je v pátraní po mŕtvolách takmer na konci. Po Landsmanovom napomenutí sa obráti na vyššie inštancie."
+   },
+   {
+    "id": "tt0306414:4:13",
+    "title": "Epizóda 13",
+    "season": 4,
+    "episode": 13,
+    "overview": "V závere štvrtej série sú konečne odhalené dobre ukryté telá. Burrell ponúkne Danielsovi podporu."
+   },
+   {
+    "id": "tt0306414:5:1",
+    "title": "Epizóda 1",
+    "season": 5,
+    "episode": 1,
+    "overview": "McNulty sleduje každý pohyb Marloa a jeho ľudí. Čerstvý seržant Carver čelí útoku podriadených ohľadom nenaplnených sľubov o platení nadčasov."
+   },
+   {
+    "id": "tt0306414:5:2",
+    "title": "Epizóda 2",
+    "season": 5,
+    "episode": 2,
+    "overview": "Napriek tomu, že Freamon povedal Sydnorovi, že prípad Davis odštartuje ich kariéru, ďalej sleduje Marloa, ktorý sa vydal za Barksdaleom do väzenia."
+   },
+   {
+    "id": "tt0306414:5:3",
+    "title": "Epizóda 3",
+    "season": 5,
+    "episode": 3,
+    "overview": "Carcettiho policajný plán unikne do tlače, čo vyvolá paniku. Marlo potrebuje pomoc od Proposition Joa."
+   },
+   {
+    "id": "tt0306414:5:4",
+    "title": "Epizóda 4",
+    "season": 5,
+    "episode": 4,
+    "overview": "Campbellová sa pokúša zariadiť hladký priebeh zmien na policajnom oddelení. Noviny sa usilujú o potvrdenie prekvapivých správ z radnice."
+   },
+   {
+    "id": "tt0306414:5:5",
+    "title": "Epizóda 5",
+    "season": 5,
+    "episode": 5,
+    "overview": "Marlo uzavrie spojenectvo s drogovou spojkou, ktorá mu ukáže nové komunikačné triky. McNultyho prípad začína čoraz viac priťahovať pozornosť tlače."
+   },
+   {
+    "id": "tt0306414:5:6",
+    "title": "Epizóda 6",
+    "season": 5,
+    "episode": 6,
+    "overview": "Marlo a Chris sú zaskočení Omarovým zmiznutím. Potom, čo Carcetti vystúpi pred hŕstkou poslucháčov na ceremoniáli v prístave, prednesie svoju reč."
+   },
+   {
+    "id": "tt0306414:5:7",
+    "title": "Epizóda 7",
+    "season": 5,
+    "episode": 7,
+    "overview": "Nečakaný telefonát vracia Templetona späť na výslnie a zároveň prináša McNultymu oveľa viac pozornosti ako potrebuje. Bunks sa poháda."
+   },
+   {
+    "id": "tt0306414:5:8",
+    "title": "Epizóda 8",
+    "season": 5,
+    "episode": 8,
+    "overview": "Vďaka záväzkom baltimorskej polície prichádzajú na oddelenie vrážd k McNultymu a Danielsovi posily, medzi prvými dorazí Carver."
+   },
+   {
+    "id": "tt0306414:5:9",
+    "title": "Epizóda 9",
+    "season": 5,
+    "episode": 9,
+    "overview": "Zatiaľ čo si radnica žiada nižšiu kriminalitu, Freamonove pátranie prináša ovocie. Daniels je prekvapený, jeho nadšenie však narušia podozrivé dôkazy."
+   },
+   {
+    "id": "tt0306414:5:10",
+    "title": "Epizóda 10",
+    "season": 5,
+    "episode": 10,
+    "overview": "Carcetti čelí zásadnému rozhodnutiu, ktoré treba urobiť po tom, čo Daniels a Pearlmanová odhalia pravdu o postupe vyšetrovania."
+   }
+  ]
+ }
+}

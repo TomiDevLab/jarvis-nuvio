@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "id": "tt37433759",
+  "type": "series",
+  "name": "Trinity",
+  "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+  "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
+  "releaseInfo": "2026",
+  "imdbRating": 5,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Vojnový"
+  ],
+  "runtime": "37 min",
+  "videos": [
+   {
+    "id": "tt37433759:1:1",
+    "title": "Das Boot geht vor",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach einer Krise an Bord ihres Atom-U-Boots soll Commander Katherine Decker die Crew hinter sich vereinen, während Verteidigungsminister Webb Preston nach Antworten sucht."
+   },
+   {
+    "id": "tt37433759:1:2",
+    "title": "Folge dem Code",
+    "season": 1,
+    "episode": 2,
+    "overview": "Decker wendet sich an ihren zurückhaltenden Freund York, während Preston ihre Nähe sucht. Auf der USS Kansas lässt ein Stresstest Zweifel an einer Rückkehr auf See aufkommen."
+   },
+   {
+    "id": "tt37433759:1:3",
+    "title": "Der Rest der Welt",
+    "season": 1,
+    "episode": 3,
+    "overview": "Ein Trip nach Annapolis verschafft Decker neue Einblicke in Prestons Pläne. Vor einer folgenschweren Anordnung des Präsidenten taucht eine Schlüsselfigur mit brisanten Infos auf."
+   },
+   {
+    "id": "tt37433759:1:4",
+    "title": "Unser größter Gewaltakt",
+    "season": 1,
+    "episode": 4,
+    "overview": "Nach einem tödlichen Angriff auf See drängt Decker Preston dazu, seine Erfindung einzusetzen, um weitere Angriffe zu stoppen. Doch das Weiße Haus sieht darin Kriegspotenzial."
+   },
+   {
+    "id": "tt37433759:1:5",
+    "title": "Der Heilige Geist",
+    "season": 1,
+    "episode": 5,
+    "overview": "Ein knapp verhinderter Atomangriff löst weltweite Panik aus. Das alarmierte Weiße Haus setzt Decker auf Preston und das Herzstück seiner mächtigen Superwaffe an."
+   },
+   {
+    "id": "tt37433759:1:6",
+    "title": "Merken Sie sich diese Worte",
+    "season": 1,
+    "episode": 6,
+    "overview": "Nach der Explosion stehen Decker und Preston vor ganz unterschiedlichen Abrechnungen: Er verliert sein Lebenswerk, während sie auf ein beunruhigendes Familiengeheimnis stößt."
+   },
+   {
+    "id": "tt37433759:1:7",
+    "title": "Größer als Länder",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die USS Kansas wird von allen Seiten angegriffen. Decker, Preston und die Crew kämpfen ums Überleben, da Trinity Frieden nicht von Krieg unterscheiden kann."
+   }
+  ]
+ }
+}

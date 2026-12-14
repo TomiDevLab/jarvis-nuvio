@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "id": "tt7631058",
+  "type": "series",
+  "name": "The Lord of the Rings: The Rings of Power",
+  "poster": "https://images.justwatch.com/poster/260075695/s332/the-lord-of-the-rings-the-rings-of-power.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/320045052/s1920/the-lord-of-the-rings-the-rings-of-power.jpg",
+  "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+  "releaseInfo": "2022",
+  "imdbRating": 6.8,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Fantasy",
+   "Sci-Fi"
+  ],
+  "runtime": "67 min",
+  "videos": [
+   {
+    "id": "tt7631058:1:1",
+    "title": "A Shadow of the Past",
+    "season": 1,
+    "episode": 1,
+    "overview": "Galadriel is disturbed by signs of an ancient evil’s return; Arondir makes an unsettling discovery; Elrond is presented with an intriguing new venture; Nori breaks the Harfoot community’s most deeply-held rule."
+   },
+   {
+    "id": "tt7631058:1:2",
+    "title": "Adrift",
+    "season": 1,
+    "episode": 2,
+    "overview": "Galadriel finds a new ally; Elrond faces a cold reception from an old friend; Nori endeavors to help a Stranger; Arondir searches for answers while Bronwyn warns her people of a threat."
+   },
+   {
+    "id": "tt7631058:1:3",
+    "title": "Adar",
+    "season": 1,
+    "episode": 3,
+    "overview": "Arondir finds himself a captive. Galadriel and Halbrand explore a legendary kingdom. Elendil is given a new assignment. Nori faces the consequences."
+   },
+   {
+    "id": "tt7631058:1:4",
+    "title": "The Great Wave",
+    "season": 1,
+    "episode": 4,
+    "overview": "Queen Regent Míriel’s faith is tested. Isildur finds himself at a crossroads. Elrond uncovers a secret. Arondir is given an ultimatum. Theo disobeys Bronwyn."
+   },
+   {
+    "id": "tt7631058:1:5",
+    "title": "Partings",
+    "season": 1,
+    "episode": 5,
+    "overview": "Nori questions her instincts. Elrond struggles to stay true to his oath. Halbrand weighs his destiny. The Southlanders brace for attack."
+   },
+   {
+    "id": "tt7631058:1:6",
+    "title": "Udûn",
+    "season": 1,
+    "episode": 6,
+    "overview": "Adar and his army march on Ostirith."
+   },
+   {
+    "id": "tt7631058:1:7",
+    "title": "The Eye",
+    "season": 1,
+    "episode": 7,
+    "overview": "Survivors of a cataclysm try to find safety. The Harfoots confront evil. Durin is torn between friendship and duty. Adar considers a new name."
+   },
+   {
+    "id": "tt7631058:1:8",
+    "title": "Alloyed",
+    "season": 1,
+    "episode": 8,
+    "overview": "New alliances are forged."
+   },
+   {
+    "id": "tt7631058:2:1",
+    "title": "Elven Kings Under the Sky",
+    "season": 2,
+    "episode": 1,
+    "overview": "Sauron bargains with Adar. The Stranger and Nori venture into new lands. The Three Elven Rings face judgment."
+   },
+   {
+    "id": "tt7631058:2:2",
+    "title": "Where the Stars Are Strange",
+    "season": 2,
+    "episode": 2,
+    "overview": "Darkness falls over Khazad-dûm. Sauron and Galadriel each seek new allies. The Stranger and Harfoots encounter a growing threat."
+   },
+   {
+    "id": "tt7631058:2:3",
+    "title": "The Eagle and the Sceptre",
+    "season": 2,
+    "episode": 3,
+    "overview": "Isildur and an old friend reunite. Arondir grapples with change. Míriel faces rising opposition. Annatar counsels Celebrimbor."
+   },
+   {
+    "id": "tt7631058:2:4",
+    "title": "Eldest",
+    "season": 2,
+    "episode": 4,
+    "overview": "The Stranger finds what he's been searching for. Arondir and Isildur search for Theo. Galadriel and Elrond walk into a trap."
+   },
+   {
+    "id": "tt7631058:2:5",
+    "title": "Halls of Stone",
+    "season": 2,
+    "episode": 5,
+    "overview": "When Durin grows suspicious of the Dwarven Rings, Celebrimbor must reassess his priorities. Amidst Númenor's shifting currents, Elendil searches for hope."
+   },
+   {
+    "id": "tt7631058:2:6",
+    "title": "Where Is He?",
+    "season": 2,
+    "episode": 6,
+    "overview": "Galadriel considers a proposition. Elendil faces judgment. The Stranger finds himself at a crossroads. Sauron's plans bear fruit."
+   },
+   {
+    "id": "tt7631058:2:7",
+    "title": "Doomed to Die",
+    "season": 2,
+    "episode": 7,
+    "overview": "Eregion’s fate is decided."
+   },
+   {
+    "id": "tt7631058:2:8",
+    "title": "Shadow and Flame",
+    "season": 2,
+    "episode": 8,
+    "overview": "The free peoples of Middle-earth struggle against the forces of darkness."
+   },
+   {
+    "id": "tt7631058:3:1",
+    "title": "Marnûkh",
+    "season": 3,
+    "episode": 1,
+    "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest."
+   },
+   {
+    "id": "tt7631058:3:2",
+    "title": "The Gift of Men",
+    "season": 3,
+    "episode": 2,
+    "overview": "Tumult grips Númenor. Theo is offered a new path. The Dwarves weigh their options. The Elves learn of Sauron's plan - and debate a perilous mission."
+   },
+   {
+    "id": "tt7631058:3:3",
+    "title": "The Secret Fire",
+    "season": 3,
+    "episode": 3,
+    "overview": "Gandalf works to keep Rhûn out of the war. Elendil hunts a spy. Marnûkh leads Galadriel and Arondir to Gundabad as Sauron questions the orc's agenda."
+   },
+   {
+    "id": "tt7631058:3:4",
+    "title": "Gundabad",
+    "season": 3,
+    "episode": 4,
+    "overview": "At Gundabad, our heroes find less than they came for and more than they expected. Elrond brings Gil-galad an urgent mission. Durin defends his throne."
+   },
+   {
+    "id": "tt7631058:3:5",
+    "title": "The Lady of Lórien",
+    "season": 3,
+    "episode": 5,
+    "overview": "Galadriel catches up with a lost love; Sauron catches up to her. Elrond & Gil-galad reach Númenor. Gandalf seeks peace but gets a little carried away."
+   },
+   {
+    "id": "tt7631058:3:6",
+    "title": "From Valinor",
+    "season": 3,
+    "episode": 6,
+    "overview": "Galadriel finds unexpected help. Sauron presses his advantage. Númenor's tensions spark a surprising proposal. Thrain grows ruthless in his pursuit."
+   },
+   {
+    "id": "tt7631058:3:7",
+    "title": "Orodruin",
+    "season": 3,
+    "episode": 7,
+    "overview": "Sauron seeks to complete the One Ring."
+   },
+   {
+    "id": "tt7631058:3:8",
+    "title": "The Doom of Men",
+    "season": 3,
+    "episode": 8,
+    "overview": "With Sauron's victory at hand, the forces of good and evil assemble to decide the fate of Middle-earth."
+   }
+  ]
+ }
+}

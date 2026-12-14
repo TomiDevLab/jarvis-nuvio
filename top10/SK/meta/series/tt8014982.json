@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt8014982",
+  "type": "series",
+  "name": "The Body",
+  "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+  "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.3,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Thriller"
+  ],
+  "runtime": "55 min",
+  "videos": [
+   {
+    "id": "tt8014982:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "After dance team hopefuls Lisbeth and Grace audition for an open spot, the squad initiates their new teammate in a hell-raising Halloween ritual."
+   },
+   {
+    "id": "tt8014982:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Haunted by a guilty conscience, Anya tries to limit the fallout from Halloween night. Lisbeth exploits an opportunity to rise above her social status."
+   },
+   {
+    "id": "tt8014982:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Unsettling dreams shake the Lions' team spirit. Suspicion falls on a guilt-stricken Leo after his drawing of Grace makes the rounds at school."
+   },
+   {
+    "id": "tt8014982:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "As visions of Grace spread, Anya tries a hands-on approach to managing her anxiety. Elise leverages Leo's innocence to infiltrate Lisbeth's home life."
+   },
+   {
+    "id": "tt8014982:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "The Lions head to the country to prep for regionals, but when they try to save Grace by exorcising their demons, the weekend spirals into unholy chaos."
+   },
+   {
+    "id": "tt8014982:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Sidelined at regionals by a miraculous recovery, Lisbeth preys on a teammate's weakness. An electric performance reignites Anya and Elise's connection."
+   },
+   {
+    "id": "tt8014982:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Lisbeth copes with a change in circumstances. Steven makes a disturbing discovery. A shocking confession tests Father Franklin's limits."
+   },
+   {
+    "id": "tt8014982:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "Sinful secrets threaten to tear Anya's world apart as Father Franklin chases answers, Elise demands the truth and Lisbeth makes a cunning Hail Mary move."
+   }
+  ]
+ }
+}

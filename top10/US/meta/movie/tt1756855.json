@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "id": "tt1756855",
+  "type": "movie",
+  "name": "Coyote vs. Acme",
+  "poster": "https://images.justwatch.com/poster/348247945/s332/coyote-vs-acme.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/350612546/s1920/coyote-vs-acme.jpg",
+  "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.2,
+  "genres": [
+   "Animovaný",
+   "Komédia",
+   "Fantasy",
+   "Rodinný"
+  ],
+  "runtime": "103 min"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "id": "tt18224594",
+  "type": "series",
+  "name": "Blade Runner 2099",
+  "poster": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
+  "description": "Cora, uprchlice, která se stala Blade Runnerem, spojí síly s umírající replikantkou Olwen, aby v nově zrozeném Los Angeles vypátraly jiného uprchlíka. Společně odhalí pravdu, která hrozí zničením jejich křehkého města.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.5,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt18224594:1:1",
+    "title": "Hádes",
+    "season": 1,
+    "episode": 1,
+    "overview": "Cora je kvůli brutální razii donucena infiltrovat se do losangelské policie, aby získala předmět, který odhalí pečlivě utajovanou pravdu."
+   },
+   {
+    "id": "tt18224594:1:2",
+    "title": "Matka světů",
+    "season": 1,
+    "episode": 2,
+    "overview": "Cora a Olwen pátrají po zběhlém kolegovi, zatímco se obě snaží skrýt svá vlastní tajemství."
+   },
+   {
+    "id": "tt18224594:1:3",
+    "title": "Ho, ho, lidi",
+    "season": 1,
+    "episode": 3,
+    "overview": "Cora riskuje odhalení, když její dřívější lži ohrozí jejího bratra. Olwen je při hledání zmizelého replikanta donucena zkoumat vlastní minulost."
+   },
+   {
+    "id": "tt18224594:1:4",
+    "title": "Vzpomínko, navrať se",
+    "season": 1,
+    "episode": 4,
+    "overview": "Cora a Olwen sledují uprchlíky do úkrytu v Mexico City. Temné cíle a pečlivě střežená tajemství je přivedou tváří v tvář bolestné minulosti."
+   },
+   {
+    "id": "tt18224594:1:5",
+    "title": "Můj pán",
+    "season": 1,
+    "episode": 5,
+    "overview": "Cora musí prozkoumat svou minulost, zatímco Olwen bojuje s novými hrozbami, které vedou k nebezpečné odplatě."
+   },
+   {
+    "id": "tt18224594:1:6",
+    "title": "Zabij zabijáky",
+    "season": 1,
+    "episode": 6,
+    "overview": "Cora a Olwen se neochotně domluví na spolupráci a hledají ztracený předmět. U Cory doma je čekají duchové z minulosti i nová nebezpečí. Když se samy stanou kořistí, musí si vybrat, jestli soupeřit, nebo společně přežít."
+   },
+   {
+    "id": "tt18224594:1:7",
+    "title": "Poslední polibek, drahá",
+    "season": 1,
+    "episode": 7,
+    "overview": "Olwen dochází čas i možnosti, a tak se obrátí na Coru. Jejich křehké spojenectví je otestováno, když je dožene minulost."
+   },
+   {
+    "id": "tt18224594:1:8",
+    "title": "Vstupte do světa fantazie",
+    "season": 1,
+    "episode": 8,
+    "overview": "Olwen zbývá jen pár hodin života a Cora je odhodlaná bojovat za svůj odkaz. Jenže každý má své cíle a některé činy už nelze vzít zpátky."
+   }
+  ]
+ }
+}

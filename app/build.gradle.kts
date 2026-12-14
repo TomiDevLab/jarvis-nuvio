@@ -376,6 +376,19 @@ android {
         }
     }
 
+    androidResources {
+        // Player i18n JSON for languages the UI does not ship (keep cs/de).
+        // packaging.resources.excludes does not reach assets, aapt does.
+        ignoreAssetsPattern += listOf(
+            "ar.json", "bn.json", "el.json", "es.json", "fa.json", "fr.json",
+            "gu.json", "hi.json", "hu.json", "id.json", "it.json", "ja.json",
+            "kn.json", "ko.json", "ml.json", "mr.json", "ms.json", "nl.json",
+            "pa.json", "pl.json", "pt.json", "ro.json", "ru.json", "sv.json",
+            "ta.json", "te.json", "th.json", "tr.json", "uk.json", "ur.json",
+            "vi.json", "zh-CN.json", "zh-TW.json",
+        ).joinToString(":")
+    }
+
     packaging {
         jniLibs {
             useLegacyPackaging = true

@@ -43,6 +43,7 @@ object JarvisHomeRows {
 
     // Row keys (= catalogIds). Streaming rows are jarvis_streaming_<id>.
     const val ROW_WATCHING = "jarvis_watching"
+    const val ROW_EVENING = "jarvis_evening"
     const val ROW_TRENDING = "jarvis_trending"
     const val ROW_TOP10_MOVIES = "jarvis_top10_movies"
     const val ROW_TOP10_SERIES = "jarvis_top10_series"
@@ -72,7 +73,7 @@ object JarvisHomeRows {
 
     /** Default Netflix-like order; streaming rows come last. */
     val DEFAULT_ROW_ORDER: List<String> = listOf(
-        ROW_WATCHING, ROW_TRENDING, ROW_TOP10_MOVIES, ROW_TOP10_SERIES,
+        ROW_WATCHING, ROW_EVENING, ROW_TRENDING, ROW_TOP10_MOVIES, ROW_TOP10_SERIES,
         ROW_NEW_RELEASES, ROW_BECAUSE, ROW_LATEST_MOVIES, ROW_LATEST_SERIES,
         ROW_DUBBING, ROW_SUBTITLES, ROW_UHD,
         ROW_ACTION, ROW_COMEDY, ROW_DRAMA, ROW_HORROR, ROW_ROMANCE,
@@ -379,6 +380,7 @@ object JarvisHomeRows {
         val anime: String = "Anime",
         val international: String = "International",
         val shortEvening: String = "Short for one evening",
+        val evening: String = "What to watch tonight",
     )
 
     private const val MAX_ITEMS = 20
@@ -533,15 +535,54 @@ object JarvisHomeRows {
             all.filter(::isUhd).sortedWith(byNewest).map { it.item }, min = 1,
         )
 
-        // Pretože si pozeral… — shared genres with the most recent title.
+        // Pretože si pozeral… — on-device only: genres of the most recent
+        // watched titles (Continue Watching on this device) scored against
+        // already-loaded catalog items. Nothing about the watch history
+        // leaves the device; there is no server recommendation call.
         val watchedIds = watched.map { it.id }.toSet()
-        val seed = watched.firstOrNull { it.genres.isNotEmpty() }
-        if (seed != null) {
-            val similar = all.filter {
-                it.item.id !in watchedIds && it.item.genres.any { g -> g in seed.genres }
-            }.sortedWith(byRating).map { it.item }
-            add("jarvis_because_watched", titles.becauseYouWatched(seed.name), similar)
+        val seeds = watched.filter { it.genres.isNotEmpty() }.take(3)
+        if (seeds.isNotEmpty()) {
+            fun score(entry: Entry): Double {
+                val genres = entry.item.genres.map { canonicalGenre(it) }.toSet()
+                var total = 0.0
+                seeds.forEachIndexed { index, seed ->
+                    val shared = seed.genres.count { canonicalGenre(it) in genres }
+                    total += shared * (3 - index)
+                }
+                return total
+            }
+            val similar = all.filter { it.item.id !in watchedIds && score(it) > 0 }
+                .sortedWith(
+                    compareByDescending<Entry> { score(it) }
+                        .thenByDescending { it.item.imdbRating ?: 0f }
+                        .thenByDescending { it.appearances }
+                )
+                .map { it.item }
+            add(ROW_BECAUSE, titles.becauseYouWatched(seeds.first().name), similar)
         }
+
+        // Čo pozerať dnes večer — one-evening pick from loaded catalogs:
+        // popular + decently rated, movie runtime fits an evening when
+        // known, CZ/SK-dubbed signal first (stream itself is auto-selected
+        // CZ/SK in best quality at playback). Mood/company/time variants
+        // are catalog rows in the Katalógy addon (Dnes večer: …).
+        val evening = all.filter { entry ->
+            if (entry.item.id in watchedIds || isFuture(entry.item)) return@filter false
+            val rating = entry.item.imdbRating
+            if (rating != null && rating < 6.8f) return@filter false
+            val minutes = parseRuntimeMinutes(entry.item.runtime)
+            when (entry.item.type) {
+                ContentType.MOVIE -> minutes == null || minutes in 70..155
+                ContentType.SERIES -> minutes == null || minutes <= 65
+                else -> false
+            }
+        }.sortedWith(
+            compareByDescending<Entry> { isDubbing(it) }
+                .thenByDescending { it.appearances }
+                .thenBy { it.bestPosition }
+                .thenByDescending { it.item.imdbRating ?: 0f }
+        ).map { it.item }
+        add(ROW_EVENING, titles.evening, evening)
 
         // Čoskoro — future release date/year in loaded metadata.
         add(
@@ -851,6 +892,37 @@ object JarvisHomeRows {
             .replace(Regex("\\p{Mn}+"), "")
         return stripped.replace(Regex("[^a-z0-9]+"), " ").trim()
     }
+
+    /**
+     * Genre name canonicalized across sk/cs/de/en catalogs, so a watched
+     * "Drama" matches a catalog "Dráma" and "Action" matches "Akčný".
+     */
+    internal fun canonicalGenre(genre: String): String {
+        val g = normalize(genre)
+        return GENRE_ALIASES[g] ?: g
+    }
+
+    private val GENRE_ALIASES = mapOf(
+        "akcny" to "action", "akcne" to "action", "akcni" to "action",
+        "action adventure" to "action",
+        "komedia" to "comedy", "komedie" to "comedy", "komodie" to "comedy",
+        "dramaticky" to "drama",
+        "horor" to "horror",
+        "romanticky" to "romance", "romanticke" to "romance",
+        "romantisch" to "romance",
+        "rodinny" to "family", "detsky" to "family", "kids" to "family",
+        "children" to "family",
+        "animovany" to "animation", "animovane" to "animation",
+        "krimi" to "crime",
+        "dokumentarny" to "documentary", "dokumentarni" to "documentary",
+        "dokument" to "documentary",
+        "vedeckofantasticky" to "science fiction", "sci fi" to "science fiction",
+        "vojnovy" to "war", "valecny" to "war",
+        "mysteriozny" to "mystery",
+        "historicky" to "history",
+        "hudobny" to "music",
+        "dobrodruzny" to "adventure",
+    )
 
     /** Whole-word/phrase match on normalized text ("max" ≠ "maximum"). */
     internal fun containsPhrase(normalized: String, phrase: String): Boolean =

@@ -120,7 +120,7 @@ class JarvisHomeRowsTest {
         )
         assertEquals(
             listOf(
-                "jarvis_watching", "jarvis_trending", "jarvis_new_releases",
+                "jarvis_watching", "jarvis_evening", "jarvis_trending", "jarvis_new_releases",
                 "jarvis_because_watched", "jarvis_latest_movies",
                 "jarvis_latest_series", "jarvis_czsk_dubbing",
                 "jarvis_czsk_subtitles", "jarvis_4k_hdr", "jarvis_genre_drama",
@@ -307,6 +307,43 @@ class JarvisHomeRowsTest {
         assertEquals(88, JarvisHomeRows.parseRuntimeMinutes("88 min"))
         assertEquals(null, JarvisHomeRows.parseRuntimeMinutes(null))
         assertEquals(null, JarvisHomeRows.parseRuntimeMinutes("unknown"))
+    }
+
+    @Test fun eveningAndBecauseWatchedOnDevice() {
+        val rows = listOf(
+            catalog("Filmy CZ dabing", listOf(
+                item("dub", rating = 7.5f, runtime = "95 min", genres = listOf("Akčný")),
+                item("dub2", rating = 7.2f, runtime = "100 min", genres = listOf("Dráma")),
+                item("dub3", rating = 7.1f, runtime = "90 min", genres = listOf("Komédia")),
+            )),
+            catalog("Popular", listOf(
+                item("long", rating = 9f, runtime = "240 min", genres = listOf("Drama")),
+                item("weak", rating = 5f, runtime = "90 min", genres = listOf("Drama")),
+                item("seen", rating = 9f, runtime = "90 min", genres = listOf("Drama")),
+                item("sim1", rating = 8f, runtime = "110 min", genres = listOf("Dráma", "Romantický")),
+                item("sim2", rating = 8.5f, runtime = "110 min", genres = listOf("Drama")),
+                item("sim3", rating = 7f, runtime = "110 min", genres = listOf("Horor")),
+            )),
+        )
+        val result = build(
+            rows,
+            watched = listOf(
+                JarvisHomeRows.Watched("seen", "Videný film", listOf("Drama", "Romance")),
+                JarvisHomeRows.Watched("seen2", "Druhý film", listOf("Horror")),
+            ),
+        )
+        val byId = result.associateBy { it.catalogId }
+        val evening = byId.getValue(JarvisHomeRows.ROW_EVENING).items.map { it.id }
+        // CZ/SK-dubbed first; too-long, weak and already-watched excluded.
+        assertEquals(listOf("dub", "dub2", "dub3"), evening.take(3))
+        assertFalse(evening.any { it in setOf("long", "weak", "seen") })
+        val because = byId.getValue(JarvisHomeRows.ROW_BECAUSE)
+        assertEquals("Pretože si pozeral Videný film", because.catalogName)
+        // Slovak genre names match English watched genres; two shared
+        // genres with the most recent title rank first, watched excluded.
+        assertEquals("sim1", because.items.first().id)
+        assertFalse(because.items.any { it.id == "seen" })
+        assertTrue(because.items.any { it.id == "sim3" })
     }
 
     @Test fun freshTvCatalogsWithoutMetadataStillShowCategories() {

@@ -869,6 +869,7 @@ private fun jarvisRowTitle(rowKey: String, serviceName: String?): String {
     val rows = com.nuvio.tv.jarvis.home.JarvisHomeRows
     val res = when (rowKey) {
         rows.ROW_WATCHING -> R.string.jarvis_home_watching
+        rows.ROW_EVENING -> R.string.jarvis_home_evening
         rows.ROW_TRENDING -> R.string.jarvis_home_trending
         rows.ROW_TOP10_MOVIES -> R.string.jarvis_home_top10_movies
         rows.ROW_TOP10_SERIES -> R.string.jarvis_home_top10_series

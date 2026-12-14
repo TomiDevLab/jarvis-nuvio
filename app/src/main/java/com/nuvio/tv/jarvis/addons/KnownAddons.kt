@@ -103,6 +103,20 @@ object KnownAddons {
                 "Po nastavení skopíruj svoj manifest odkaz a vlož ho vyššie."
         ),
         KnownAddon(
+            id = "jarvis_katalogy_sk",
+            name = "Katalógy Slovensko (Jarvis)",
+            descriptionSk = "Naše katalógy podľa popularity na Slovensku: Čo pozerať " +
+                "dnes večer (oddych, napätie, romantika vo dvojici, s rodinou, " +
+                "krátke do 100 minút, dlhý film), Top 10 filmov a seriálov, trendy, " +
+                "nové vydania, žánre, detské, anime a vianočné. Aktualizuje sa " +
+                "každý deň. Pre Švajčiarsko zmeň v odkaze SK na CH.",
+            manifestUrl = "https://cdn.jsdelivr.net/gh/TomiDevLab/jarvis-nuvio@addons/top10/SK/manifest.json",
+            configureUrl = "https://github.com/TomiDevLab/jarvis-nuvio/tree/addons",
+            loginNeeded = false,
+            loginNoteSk = "Bez prihlásenia a bez účtu. Nie je to rebríček Netflixu; " +
+                "zdroj je popularita JustWatch pre krajinu."
+        ),
+        KnownAddon(
             id = "cz_dabing_katalog",
             name = "CZ Dabing & Streamovací služby",
             descriptionSk = "České katalógy a metadáta pre Stremio/Nuvio: Filmy/Seriály " +

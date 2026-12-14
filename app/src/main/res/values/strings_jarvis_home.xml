@@ -43,4 +43,5 @@
     <string name="jarvis_home_row_move_down">Move down</string>
     <string name="jarvis_home_row_hide">Hide row</string>
     <string name="jarvis_home_row_show">Show row</string>
+    <string name="jarvis_home_evening">What to watch tonight</string>
 </resources>

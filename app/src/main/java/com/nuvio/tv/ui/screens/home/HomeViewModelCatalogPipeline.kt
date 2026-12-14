@@ -947,6 +947,7 @@ internal suspend fun HomeViewModel.updateCatalogRowsPipeline() {
                     anime = str(com.nuvio.tv.R.string.jarvis_home_anime),
                     international = str(com.nuvio.tv.R.string.jarvis_home_international),
                     shortEvening = str(com.nuvio.tv.R.string.jarvis_home_short),
+                    evening = str(com.nuvio.tv.R.string.jarvis_home_evening),
                 ),
                 watching = watchingPreviews.filter { kidsOk(it.genres) },
                 newEpisodes = newEpisodePreviews.filter { kidsOk(it.genres) },

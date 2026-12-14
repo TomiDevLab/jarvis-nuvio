@@ -43,4 +43,5 @@
     <string name="jarvis_home_row_move_down">Posunúť dole</string>
     <string name="jarvis_home_row_hide">Skryť riadok</string>
     <string name="jarvis_home_row_show">Zobraziť riadok</string>
+    <string name="jarvis_home_evening">Čo pozerať dnes večer</string>
 </resources>

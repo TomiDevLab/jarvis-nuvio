@@ -1,0 +1,958 @@
+{
+ "meta": {
+  "id": "tt1632701",
+  "type": "series",
+  "name": "Kravaťáci",
+  "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+  "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+  "releaseInfo": "2011",
+  "imdbRating": 8.4,
+  "genres": [
+   "Komédia",
+   "Dráma"
+  ],
+  "runtime": "44 min",
+  "videos": [
+   {
+    "id": "tt1632701:1:1",
+    "title": "Pilotná časť 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Povýšenie Harveyho donúti, aby najal Mika Rossa z harvardskej právnickej fakulty, ale objaví sa jeden problém."
+   },
+   {
+    "id": "tt1632701:1:2",
+    "title": "Pilotná časť 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Povýšenie Harveyho donúti, aby najal Mika Rossa z Harvardskej právnickej fakulty, ale objaví sa jeden problém."
+   },
+   {
+    "id": "tt1632701:1:3",
+    "title": "Chyby a nedostatky",
+    "season": 1,
+    "episode": 3,
+    "overview": "Z klasického prípadu sa stane komplikovaná záležitosť, keď Harveyho obvinia z neprístojného pomeru."
+   },
+   {
+    "id": "tt1632701:1:4",
+    "title": "Vnútorná stopa",
+    "season": 1,
+    "episode": 4,
+    "overview": "Harvey privedie do spoločnosti nového klienta a keď vypukne kríza, pokúsi sa ju vyriešiť na vlastnú päsť."
+   },
+   {
+    "id": "tt1632701:1:5",
+    "title": "Hriešne malé tajomstvá",
+    "season": 1,
+    "episode": 5,
+    "overview": "Vzťah Harveyho a Jessiky je vystavený skúške, keď Harvey začne obhajovať niekoho z jej minulosti."
+   },
+   {
+    "id": "tt1632701:1:6",
+    "title": "Záchranná akcia",
+    "season": 1,
+    "episode": 6,
+    "overview": "Mikeov život sa skomplikuje, keď sa objaví starý priateľ a potrebuje jeho pomoc."
+   },
+   {
+    "id": "tt1632701:1:7",
+    "title": "Obchodné triky",
+    "season": 1,
+    "episode": 7,
+    "overview": "Harvey a Mike sa snažia zachrániť ženu, ktorá bola neprávom obvinená z obchodovania s dôvernými informáciami."
+   },
+   {
+    "id": "tt1632701:1:8",
+    "title": "Choď po ňom!",
+    "season": 1,
+    "episode": 8,
+    "overview": "Vo firme Pearson Hardman sa koná simulovaný súdny proces, v ktorom Mike čelí Kyleovi Durantovi."
+   },
+   {
+    "id": "tt1632701:1:9",
+    "title": "Kríza identity",
+    "season": 1,
+    "episode": 9,
+    "overview": "Mike má za úlohu zastaviť moderného Robina Hooda a jeho nezákonné činy."
+   },
+   {
+    "id": "tt1632701:1:10",
+    "title": "Neporazený",
+    "season": 1,
+    "episode": 10,
+    "overview": "Neporazený právnik sa vďaka svojej pochybnej taktike drží vždy krok pred Harveyom."
+   },
+   {
+    "id": "tt1632701:1:11",
+    "title": "Fiktívna spoločnosť",
+    "season": 1,
+    "episode": 11,
+    "overview": "Harveyho súcit s prepusteným manažérom by mohol ohroziť jedného z klientov firmy."
+   },
+   {
+    "id": "tt1632701:1:12",
+    "title": "Pravidlá hry",
+    "season": 1,
+    "episode": 12,
+    "overview": "Harveyho bývalý mentor ho požiada o pomoc, keď začnú vyšetrovať jeho firmu."
+   },
+   {
+    "id": "tt1632701:2:1",
+    "title": "Koniec tajomstva",
+    "season": 2,
+    "episode": 1,
+    "overview": "Mike je nadšený, keď mu Harvey zverí uzavretie dôležitého súdneho sporu."
+   },
+   {
+    "id": "tt1632701:2:2",
+    "title": "Voľba",
+    "season": 2,
+    "episode": 2,
+    "overview": "Jessica poverí Harveyho, aby jej pomohol získať podporu v rámci firmy."
+   },
+   {
+    "id": "tt1632701:2:3",
+    "title": "Zoznámte sa s novým šéfom",
+    "season": 2,
+    "episode": 3,
+    "overview": "Harvey sa hnevá na Daniela za to, že sa zapojil do súdneho sporu, na ktorom pracuje."
+   },
+   {
+    "id": "tt1632701:2:4",
+    "title": "Objav",
+    "season": 2,
+    "episode": 4,
+    "overview": "Louis a Mike sa konečne dohodnú, ale Louisova paranoja môže poškodiť ich priateľstvo."
+   },
+   {
+    "id": "tt1632701:2:5",
+    "title": "Bod zlomu",
+    "season": 2,
+    "episode": 5,
+    "overview": "Harvey sa zdráha, keď ho Jessica posadí na miesto spolujazdca v súdnom procese."
+   },
+   {
+    "id": "tt1632701:2:6",
+    "title": "Risk alebo zisk",
+    "season": 2,
+    "episode": 6,
+    "overview": "Harveyho osobný vzťah s klientom prinúti jeho a Mikea, aby sa ujali netradičného prípadu."
+   },
+   {
+    "id": "tt1632701:2:7",
+    "title": "Rana pod pás",
+    "season": 2,
+    "episode": 7,
+    "overview": "Harvey sa obráti na bývalého kolegu, aby mu pomohol dokázať, že firma má pravdu."
+   },
+   {
+    "id": "tt1632701:2:8",
+    "title": "Späť do minulosti",
+    "season": 2,
+    "episode": 8,
+    "overview": "Mike a Harvey premýšľajú nad tým, ako ich minulé rozhodnutia ovplyvnili ich súčasnú situáciu."
+   },
+   {
+    "id": "tt1632701:2:9",
+    "title": "Nečakaný obrat",
+    "season": 2,
+    "episode": 9,
+    "overview": "Harvey dostane za úlohu presvedčiť človeka, ktorého hlas rozhodne o budúcnosti firmy Pearson Hardman."
+   },
+   {
+    "id": "tt1632701:2:10",
+    "title": "Epizóda 10",
+    "season": 2,
+    "episode": 10,
+    "overview": "Harvey needs Mike's help as the battle for control of Pearson Hardman reaches its climax. But Mike drops off the grid following a dramatic turn in his personal life."
+   },
+   {
+    "id": "tt1632701:2:11",
+    "title": "Staré rany",
+    "season": 2,
+    "episode": 11,
+    "overview": "Harvey a Mike sa ujmú trestného konania, ktoré sa osobne dotýka Mikea."
+   },
+   {
+    "id": "tt1632701:2:12",
+    "title": "Šelmy útočia",
+    "season": 2,
+    "episode": 12,
+    "overview": "Harvey musí chrániť firmu pred súperom, ktorý má aj osobný motív."
+   },
+   {
+    "id": "tt1632701:2:13",
+    "title": "Zaneová verzus Zane",
+    "season": 2,
+    "episode": 13,
+    "overview": "Harvey sa postaví proti Rachelinmu otcovi v prípade rodovej diskriminácie."
+   },
+   {
+    "id": "tt1632701:2:14",
+    "title": "Daniel sa nevzdáva",
+    "season": 2,
+    "episode": 14,
+    "overview": "Daniel Hardman sa vráti s poburujúcou žalobou proti Jessice."
+   },
+   {
+    "id": "tt1632701:2:15",
+    "title": "Epizóda 15",
+    "season": 2,
+    "episode": 15,
+    "overview": "Dana “Scottie” Scott returns to complicate Harvey and Jessica's battle against Hardman. But this time, she's brought the full force of her British firm."
+   },
+   {
+    "id": "tt1632701:2:16",
+    "title": "Vojna",
+    "season": 2,
+    "episode": 16,
+    "overview": "Harveyho vízia budúcnosti firmy je v rozpore s Jessikinou víziou."
+   },
+   {
+    "id": "tt1632701:3:1",
+    "title": "Dohoda",
+    "season": 3,
+    "episode": 1,
+    "overview": "Harvey získa významnú klientku, ktorej hrozí, že stratí svoju spoločnosť."
+   },
+   {
+    "id": "tt1632701:3:2",
+    "title": "Je tvoj",
+    "season": 3,
+    "episode": 2,
+    "overview": "Harvey a Jessica spoja sily, aby porazili starého nepriateľa, ktorý im komplikuje prácu."
+   },
+   {
+    "id": "tt1632701:3:3",
+    "title": "Otvorená záležitosť",
+    "season": 3,
+    "episode": 3,
+    "overview": "Cameron Dennis sa pomstí Harveymu zatknutím jedného z jeho klientov za vraždu."
+   },
+   {
+    "id": "tt1632701:3:4",
+    "title": "Konflikt záujmov",
+    "season": 3,
+    "episode": 4,
+    "overview": "Harveyho obhajoba Avy narazí na prekážku v súvislosti s jej trestným stíhaním za vraždu."
+   },
+   {
+    "id": "tt1632701:3:5",
+    "title": "Tieň pochybnosti",
+    "season": 3,
+    "episode": 5,
+    "overview": "Medzi Harveyom a Stephenom, ktorí spoločne pracujú na Avinom prípade, sa začnú stierať hranice."
+   },
+   {
+    "id": "tt1632701:3:6",
+    "title": "Vtedy",
+    "season": 3,
+    "episode": 6,
+    "overview": "Avin prípad oživí spomienky na to, prečo Harvey opustil prokuratúru a začal pracovať pre Jessicu."
+   },
+   {
+    "id": "tt1632701:3:7",
+    "title": "Epizóda 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "Harvey and Stephen clash over Ava's case; Harvey and Jessica strategize; Louis gets Rachel's help with a broken contract."
+   },
+   {
+    "id": "tt1632701:3:8",
+    "title": "Záverečná fáza",
+    "season": 3,
+    "episode": 8,
+    "overview": "Začína sa súdny proces s Hessingtonom a Harvey, Mike a Jessica musia čeliť zrade."
+   },
+   {
+    "id": "tt1632701:3:9",
+    "title": "V zlej viere",
+    "season": 3,
+    "episode": 9,
+    "overview": "Mike požiada Rachel, aby v ich vzťahu urobila významný krok vpred."
+   },
+   {
+    "id": "tt1632701:3:10",
+    "title": "Starý nepriateľ",
+    "season": 3,
+    "episode": 10,
+    "overview": "Na scénu sa vracia starý nepriateľ, ktorý komplikuje rokovania s kanceláriou Pearson Darby."
+   },
+   {
+    "id": "tt1632701:3:11",
+    "title": "Pochované tajomstvá",
+    "season": 3,
+    "episode": 11,
+    "overview": "Veci sa skomplikujú, keď Harvey začne miešať prácu s osobným životom."
+   },
+   {
+    "id": "tt1632701:3:12",
+    "title": "Čo bolo, bolo",
+    "season": 3,
+    "episode": 12,
+    "overview": "Mike a Jessica požiadajú Harveyho o pomoc, keď ich rozrušia spomienky na minulosť."
+   },
+   {
+    "id": "tt1632701:3:13",
+    "title": "Sporný bod",
+    "season": 3,
+    "episode": 13,
+    "overview": "Mike pomáha Harveyovi, keď sa ocitne tvárou v tvár svojmu starému rivalovi z právnickej fakulty."
+   },
+   {
+    "id": "tt1632701:3:14",
+    "title": "Pálenie záhy",
+    "season": 3,
+    "episode": 14,
+    "overview": "Harvey a Mike musia robiť nepríjemnú prácu pre jedného zo svojich najväčších klientov."
+   },
+   {
+    "id": "tt1632701:3:15",
+    "title": "Vedieť, kedy zložiť karty",
+    "season": 3,
+    "episode": 15,
+    "overview": "Harvey čelí neúprosnému právnikovi, ktorý ide po jednom z jeho najväčších klientov."
+   },
+   {
+    "id": "tt1632701:3:16",
+    "title": "Epizóda 16",
+    "season": 3,
+    "episode": 16,
+    "overview": "Things are anything but business as usual when Harvey and Mike find themselves at odds with a tenacious U.S. Attorney. Scottie and Harvey can’t seem to get on the same page and Mike and Rachel clash over plans for the future."
+   },
+   {
+    "id": "tt1632701:4:1",
+    "title": "Tri,dva, jedna, štart...",
+    "season": 4,
+    "episode": 1,
+    "overview": "Mike a Harvey sa vyrovnávajú s novými podmienkami, pričom sa nedokážu dohodnúť na stratégii."
+   },
+   {
+    "id": "tt1632701:4:2",
+    "title": "Raňajky, obed a večera",
+    "season": 4,
+    "episode": 2,
+    "overview": "Mike a Harvey sa ocitnú na opačných stranách boja o ovládnutie spoločnosti."
+   },
+   {
+    "id": "tt1632701:4:3",
+    "title": "Epizóda 3",
+    "season": 4,
+    "episode": 3,
+    "overview": "Pearson Specter’s client, Logan Sanders, pushes Harvey to prove his relationship with Mike won’t hinder him from doing what it takes to win their takeover battle. Meanwhile, Louis attempts to mend his relationship with new colleague Jeff Malone, but their ensuing bonding leads to some misunderstandings."
+   },
+   {
+    "id": "tt1632701:4:4",
+    "title": "Na dlh",
+    "season": 4,
+    "episode": 4,
+    "overview": "Harvey a Louis chcú vyhrať boj o prevzatie spoločnosti a nezastavia sa pred ničím."
+   },
+   {
+    "id": "tt1632701:4:5",
+    "title": "Planý sľub",
+    "season": 4,
+    "episode": 5,
+    "overview": "Vzťah medzi Rachel a Loganom Sandersom sa začne nepríjemne vyostrovať."
+   },
+   {
+    "id": "tt1632701:4:6",
+    "title": "Kto z koho",
+    "season": 4,
+    "episode": 6,
+    "overview": "Mike naďalej robí problémy a Louis vidí príležitosť, ako sa presadiť."
+   },
+   {
+    "id": "tt1632701:4:7",
+    "title": "Máš padáka",
+    "season": 4,
+    "episode": 7,
+    "overview": "Keď Rachel prinesie znepokojujúce správy, Mike urobí unáhlené rozhodnutie."
+   },
+   {
+    "id": "tt1632701:4:8",
+    "title": "Slabiny",
+    "season": 4,
+    "episode": 8,
+    "overview": "Mike sa vráti do kancelárie Pearson Specter a znovu začne pracovať s Rachel."
+   },
+   {
+    "id": "tt1632701:4:9",
+    "title": "Odchod",
+    "season": 4,
+    "episode": 9,
+    "overview": "Vyšetrovanie komisie vrcholí, keď Sean Cahill začne so sériou výpovedí."
+   },
+   {
+    "id": "tt1632701:4:10",
+    "title": "Gladiátori",
+    "season": 4,
+    "episode": 10,
+    "overview": "Harvey a Jessica prijmú opatrenia, aby ochránili firmu pred osobou zvonku."
+   },
+   {
+    "id": "tt1632701:4:11",
+    "title": "Čo je veľa, to je veľa",
+    "season": 4,
+    "episode": 11,
+    "overview": "Keď sa Jessica snaží upokojiť Louisa po odhalení novej skutočnosti, nastane nový poriadok."
+   },
+   {
+    "id": "tt1632701:4:12",
+    "title": "Rešpekt",
+    "season": 4,
+    "episode": 12,
+    "overview": "Henry Gerard, profesor etiky na Harvarde, požiada Harveyho o pomoc pri jednom prípade."
+   },
+   {
+    "id": "tt1632701:4:13",
+    "title": "Rázcestie",
+    "season": 4,
+    "episode": 13,
+    "overview": "Harvey a Louis sa vyberú na cestu, aby pomohli klientovi z iného mesta, s ktorým majú obaja blízke vzťahy."
+   },
+   {
+    "id": "tt1632701:4:14",
+    "title": "Vykoľajenie",
+    "season": 4,
+    "episode": 14,
+    "overview": "Mike sa ujme humanitárneho prípadu, ktorý môže ohroziť podnikanie firmy."
+   },
+   {
+    "id": "tt1632701:4:15",
+    "title": "Zámer",
+    "season": 4,
+    "episode": 15,
+    "overview": "Víťazstvo nad Liberty Rail je anulované a Mike s Harveyom sa snažia zachrániť prípad."
+   },
+   {
+    "id": "tt1632701:4:16",
+    "title": "Viac než len pekná tvár",
+    "season": 4,
+    "episode": 16,
+    "overview": "Harvey sa musí vrátiť do svojej minulosti, aby dostal Erica Woodalla a Charlesa Forstmana za mreže."
+   },
+   {
+    "id": "tt1632701:5:1",
+    "title": "Popretie",
+    "season": 5,
+    "episode": 1,
+    "overview": "Mike a Rachel sa musia rozhodnúť, ako a kedy oznámiť svoju veľkú novinu."
+   },
+   {
+    "id": "tt1632701:5:2",
+    "title": "Kompenzácia",
+    "season": 5,
+    "episode": 2,
+    "overview": "Mike sa na prosbu ujme nového prípadu, za čo sa musí zodpovedať Jessike."
+   },
+   {
+    "id": "tt1632701:5:3",
+    "title": "Bez náhradnej náplne",
+    "season": 5,
+    "episode": 3,
+    "overview": "Harvey vnáša do svojho pretrvávajúceho konfliktu s Jackom novú silu."
+   },
+   {
+    "id": "tt1632701:5:4",
+    "title": "No Puedo Hacerlo",
+    "season": 5,
+    "episode": 4,
+    "overview": "Harvey preberá prípad klienta, ktorý má s firmou osobitný vzťah."
+   },
+   {
+    "id": "tt1632701:5:5",
+    "title": "Zoči-voči",
+    "season": 5,
+    "episode": 5,
+    "overview": "Harveyho úhlavný rival Travis Tanner sa objaví na druhej strane dôležitého prípadu."
+   },
+   {
+    "id": "tt1632701:5:6",
+    "title": "Privilégium",
+    "season": 5,
+    "episode": 6,
+    "overview": "Mike a Louis prevzali zodpovednosť za Harveyho najstaršieho klienta."
+   },
+   {
+    "id": "tt1632701:5:7",
+    "title": "Epizóda 7",
+    "season": 5,
+    "episode": 7,
+    "overview": "Mike teams with Jack Soloff on a case. Esther Litt returns to P.S.L. in hopes of discreetly solving a problem. Donna and Harvey try to return their friendship to normal."
+   },
+   {
+    "id": "tt1632701:5:8",
+    "title": "Mea Culpa",
+    "season": 5,
+    "episode": 8,
+    "overview": "Jessica sa snaží zmierniť škody po tom, čo Harvey udrel Louisa."
+   },
+   {
+    "id": "tt1632701:5:9",
+    "title": "Nezvaní hostia",
+    "season": 5,
+    "episode": 9,
+    "overview": "Rachel a jej matka plánujú svadbu, ale Rachel sa obáva, že pri tejto príležitosti vyjde najavo Mikeovo tajomstvo."
+   },
+   {
+    "id": "tt1632701:5:10",
+    "title": "Viera",
+    "season": 5,
+    "episode": 10,
+    "overview": "Jessica a Louis sa snažia získať podporu partnerov."
+   },
+   {
+    "id": "tt1632701:5:11",
+    "title": "Spätný úder",
+    "season": 5,
+    "episode": 11,
+    "overview": "Mikeova najhoršia nočná mora sa stáva skutočnosťou, keď ho zatknú a začnú vyšetrovať."
+   },
+   {
+    "id": "tt1632701:5:12",
+    "title": "Žiť pre boj...",
+    "season": 5,
+    "episode": 12,
+    "overview": "Mike a Louis musia identifikovať autora anonymného tipu aby zneškodnili dôkaz."
+   },
+   {
+    "id": "tt1632701:5:13",
+    "title": "Zelená Božia zem",
+    "season": 5,
+    "episode": 13,
+    "overview": "Harvey a Mike sa nedokážu dohodnúť na stratégii, zatiaľ čo sa prípad dostáva pred súd."
+   },
+   {
+    "id": "tt1632701:5:14",
+    "title": "Sebaobrana",
+    "season": 5,
+    "episode": 14,
+    "overview": "Mike chce zastupovať sám seba, zatiaľ čo Harvey chce viesť obhajobu v súdnom procese."
+   },
+   {
+    "id": "tt1632701:5:15",
+    "title": "Tik-tak",
+    "season": 5,
+    "episode": 15,
+    "overview": "Harvey a Mike zúfalo hľadajú novú stratégiu, s ktorou by mohli vyhrať prípad."
+   },
+   {
+    "id": "tt1632701:5:16",
+    "title": "25. hodina",
+    "season": 5,
+    "episode": 16,
+    "overview": "Bližší sa termín rozsudku a hrozí, že životy ľudí, ktorí sú Mikeovi najbližší, sa rozpadnú na kúsky."
+   },
+   {
+    "id": "tt1632701:6:1",
+    "title": "Po uši v problémoch",
+    "season": 6,
+    "episode": 1,
+    "overview": "Jessica, Louis, Donna a Rachel sa vyrovnávajú s následkami Mikeovej dohody o priznaní viny."
+   },
+   {
+    "id": "tt1632701:6:2",
+    "title": "Pohľadávky",
+    "season": 6,
+    "episode": 2,
+    "overview": "Mike sa dostane do konfliktu s iným väzňom z príčin, ktoré sú mimo jeho kontroly."
+   },
+   {
+    "id": "tt1632701:6:3",
+    "title": "Späť na scéne",
+    "season": 6,
+    "episode": 3,
+    "overview": "Mike sa snaží byť opatrný a neporušiť nepísané pravidlá v Danbury."
+   },
+   {
+    "id": "tt1632701:6:4",
+    "title": "Zvrat",
+    "season": 6,
+    "episode": 4,
+    "overview": "Mike zvažuje dohodu, ktorá by mu mohla pomôcť skrátiť trest."
+   },
+   {
+    "id": "tt1632701:6:5",
+    "title": "Dôvera",
+    "season": 6,
+    "episode": 5,
+    "overview": "Mike sa snaží získať Kevinovu dôveru, zatiaľ čo Harvey realizuje riskantný plán."
+   },
+   {
+    "id": "tt1632701:6:6",
+    "title": "Španielsko",
+    "season": 6,
+    "episode": 6,
+    "overview": "Harvey obhajuje Suttera pred Cahillom; Mikeova minulosť ohrozuje jeho poslanie."
+   },
+   {
+    "id": "tt1632701:6:7",
+    "title": "Stromy sa zatrasú",
+    "season": 6,
+    "episode": 7,
+    "overview": "Harvey, Louis a Donna hľadajú chýbajúci článok v Sutterovej internej obchodnej činnosti."
+   },
+   {
+    "id": "tt1632701:6:8",
+    "title": "Vypožičaný čas",
+    "season": 6,
+    "episode": 8,
+    "overview": "Harvey oponuje Cahillovmu hlavnému svedkovi, zatiaľ čo Mike sa snaží predviesť vlastného svedka."
+   },
+   {
+    "id": "tt1632701:6:9",
+    "title": "Ruka, ktorá ťa živí",
+    "season": 6,
+    "episode": 9,
+    "overview": "Jessica a Rachel dosiahnu znovuotvorenie Baileyinho prípadu, ale ich víťazstvo nie je zaručené."
+   },
+   {
+    "id": "tt1632701:6:10",
+    "title": "P.S.L.",
+    "season": 6,
+    "episode": 10,
+    "overview": "Harvey a Louis musia presvedčiť verného klienta, aby zostal, a zabrániť tak odchodu klientov PSL."
+   },
+   {
+    "id": "tt1632701:6:11",
+    "title": "Odchody a návraty",
+    "season": 6,
+    "episode": 11,
+    "overview": "Harvey, Louis a Donna plánujú budúcnosť, ktorá ich čaká po odchode Jessiky z PSL."
+   },
+   {
+    "id": "tt1632701:6:12",
+    "title": "Maľba",
+    "season": 6,
+    "episode": 12,
+    "overview": "Harvey sa snaží napraviť svoj vzťah a necháva Louisa, Donnu a Rachel, aby sa postarali o PSL."
+   },
+   {
+    "id": "tt1632701:6:13",
+    "title": "Zuby, nos, zuby",
+    "season": 6,
+    "episode": 13,
+    "overview": "Rachel dostane list, ktorý spôsobí nečakaný problém pre Harveyho a Louisa."
+   },
+   {
+    "id": "tt1632701:6:14",
+    "title": "Priznanie viny",
+    "season": 6,
+    "episode": 14,
+    "overview": "Harvey a Mike balansujú na tenkom ľade, keď sa spoločne zapoja do hromadnej žaloby."
+   },
+   {
+    "id": "tt1632701:6:15",
+    "title": "Niečo za niečo",
+    "season": 6,
+    "episode": 15,
+    "overview": "Mikeova hromadná žaloba narazí na problém, ktorý ho môže stáť viac ako samotný prípad."
+   },
+   {
+    "id": "tt1632701:6:16",
+    "title": "Charakter a zdravotná spôsobilosť",
+    "season": 6,
+    "episode": 16,
+    "overview": "Mike potrebuje pomoc Harveyho a Rachel, aby si mohol splniť sen a stať sa skutočným právnikom."
+   },
+   {
+    "id": "tt1632701:7:1",
+    "title": "Nová hra",
+    "season": 7,
+    "episode": 1,
+    "overview": "Louisa zničil rozchod s Tarou, a tak začne terorizovať spoločníkov. Rachel mu preto navrhne, že si ich radšej vezme na starosť namiesto neho. Poprosí o pomoc Donnu, aby si s Louisom pohovorila. Donna medzitým príde na to, čo vlastne chce, a výsledok oznámi Harveymu - chce byť partnerkou vo firme! Mike a Harvey musia dokázať, že ich advokátska kancelária dokže prežiť aj bez jej zakladateľky Jessicy. Harvey kontaktuje svoju bývalú terapeutku, tentoraz už nie ako pacient."
+   },
+   {
+    "id": "tt1632701:7:2",
+    "title": "Zastrašenie",
+    "season": 7,
+    "episode": 2,
+    "overview": "Harvey kontaktuje starého priateľa, právnika Alexa Williamsa, aby ho požiadal o pomoc s potenciálnym klientom. Alex súhlasí pod podmienkou, že ho Harvey menuje spoluvlastníkom advokátskej kancelárie Pearson-Specter-Litt, čo sa nepáči Louisovi a Donne, ktorá je teraz prevádzkovou riaditeľkou. Mike pracuje na svojom pro bono prípade, lenže ho dostihne minulosť, ktorú súperi radi využijú proti nemu. Harvey sa vydáva za Jessicou, aby ju požiadal o radu, ale nakoniec sa pohádajú."
+   },
+   {
+    "id": "tt1632701:7:3",
+    "title": "Nedôvera",
+    "season": 7,
+    "episode": 3,
+    "overview": "Louis sa bojí, že kvôli Alexovi príde o priateľstvo s Harveym. Jeho terapeut mu radí, aby sa s Alexom spriatelil. Keď však Alex uprednostní Harveyho kvôli spoločnému prípadu, Louis to zle pochopí. Rachel má problém so Stephanie, jednou z právničiek, ktorá neplní svoje povinnosti. Chce to s ňou potichu vyriešiť, lenže do problému sa vloží Donna, čo sa Rachel dotkne. Mike sa zaoberá prípadom podozrivého úmrtia väzňov, lenže zistí, že ide o stret záujmov, pretože ich advokátska kancelária zastupuje klienta, ktorý je do prípadu zapletený."
+   },
+   {
+    "id": "tt1632701:7:4",
+    "title": "Rozdeľuj a panuj",
+    "season": 7,
+    "episode": 4,
+    "overview": "Mike síce odovzdal svoj pro bono prípad Oliverovi, ale robí mu problém držať si od neho odstup. Harvey opäť kontaktuje Jessicu, aby mu pomohla v práci, zatiaľ čo sa všetci vo firme dozvedajú, že Bratton Gould sa im snaží prebrať klientov. Zdá sa, že niekto vynáša informácie a Donna si vezme za úlohu zistiť, kto je zradca. Harvey chce situáciu vyriešiť tým, že požiada Roberta, aby naoko oznámil, že sa jeho firma zlučuje s Harveyho kanceláriou PSL, ale tomu sa táto myšlienka nepáči."
+   },
+   {
+    "id": "tt1632701:7:5",
+    "title": "Vierolomnosť",
+    "season": 7,
+    "episode": 5,
+    "overview": "Mike tajne pomáha Oliverovi s prípadom na klinike a nie je Harveymu k dispozícii, keď ho potrebuje. Ukáže sa, že s prípadom by mu mohol pomôcť Gallo, a tak sa s ním Mike zíde. Paula má problémy so svojím bývalým priateľom a partnerom, ktorý ju žaluje. Harvey požiada Louisa, aby si vzal jej prípad na starosť. Harvey požiada Holly Cromwellovú, aby mu pomohla s prípadom. Holly si na oplátku vyžiada miesto v jeho firme, s čím nesúhlasí Donna."
+   },
+   {
+    "id": "tt1632701:7:6",
+    "title": "Odprosenie",
+    "season": 7,
+    "episode": 6,
+    "overview": "Stephanie, ktorú Donna vyhodila z firmy, podala na Louisa žalobu za sexuálne obťažovanie. Katrina sa s ňou chce porozprávať, ale neuspeje, a tak je na Louisovi, aby prinútil Stephanie žalobu stiahnuť. Mike a Oliver sa schádzajú s Frankom Gallom, ktorý im oznámi dôležité informácie k prípadu. Všetko sa ale zvrtne, keď sa do prípadu vloží Alex. Harvey sa pýta Rachel na Mikea, čo ju naštve, pretože mu musí klamať. Harvey sa rozhodne, že povie Donne o svojom vzťahu s Paulou."
+   },
+   {
+    "id": "tt1632701:7:7",
+    "title": "Karty na stôl",
+    "season": 7,
+    "episode": 7,
+    "overview": "Alex Williams sa rozhodol povedať Mikeovi svoje tajomstvo. Kedysi dávno sa Harvey nahneval, pretože Pearson namiesto neho povýšil Louisa. Alex vybavil pre seba a Harveyho miesto vo firme Bratton Gould. Harvey však z dohody vycúval, čo Alexovi spôsobilo problémy a Harvey mu sľúbil, že mu to raz vynahradí. Alexa vo firme zavalili prácou a jedinou priepustkou bolo uzavrieť špinavú dohodu s firmami Bratton, Masterson Construction a Reform Corp. A práve na tú narazil Mike, čo je dôvod, prečo Alex nechcel, aby na prípade pracoval. Mike žiada asistentku štátneho zástupcu Anitu Gibbsovú, aby prípad prevzala. Z ďalších tajomstiev minulosti sa ešte dozvieme o začiatkoch Louisovej terapie a Donninom bývalom priateľovi Markovi."
+   },
+   {
+    "id": "tt1632701:7:8",
+    "title": "Nemorálny návrh",
+    "season": 7,
+    "episode": 8,
+    "overview": "Harvey odovzdáva celý prípad s väznicami Robertovi. Frank Gallo, ktorý mal v kauze svedčiť, už nežije, zavraždili ho, aby mlčal. Harvey sa snaží za každú cenu dokázať, že do prípadu je zapletená spoločnosť Bratton, ale zároveň zachrániť Alexa. Donna kontaktuje svojho bývalého priateľa Marka, s ktorým sa veci trochu skomplikujú. Louis sa znova stretne so Sheilou Saszovou, ktorá je teraz zasnúbená a žije v New Yorku."
+   },
+   {
+    "id": "tt1632701:7:9",
+    "title": "Hanba",
+    "season": 7,
+    "episode": 9,
+    "overview": "Mike predhodí Harveymu nový prípad. Jeho oponentom je Andy Malick, žalobca, ktorý sa snaží zlikvidovať korupciu na Wall Street. Andy pozná Harveyho z minulosti a chce ho za každú cenu poraziť. Nikdy totiž neschvaľoval metódy, ktoré Harvey používal v kancelárii štátneho zástupcu, a chce sa mu pomstiť."
+   },
+   {
+    "id": "tt1632701:7:10",
+    "title": "Donna",
+    "season": 7,
+    "episode": 10,
+    "overview": "Žalobca Mallick pokračuje v honbe na Harveyho a predvolá Donnu ako svedkyňu na súde. Donna musí čeliť Mallickovým otázkam, ktoré sa prekvapivo týkajú ich starého prípadu, v ktorom Donna zničila jeden z dokumentov. Donna sa hnevá a zisťuje, odkiaľ vzal Mallick túto informáciu. Rachel a Robert medzitým pokračujú v práci na svojom prípade, aby usvedčili muža, ktorý pred rokmi obťažoval Robertovu zosnulú sestru."
+   },
+   {
+    "id": "tt1632701:7:11",
+    "title": "Roztržka",
+    "season": 7,
+    "episode": 11,
+    "overview": "Harvey je v šoku z bozku od Donny a ponúkne Paule, aby sa k nemu nasťahovala. Donna nabáda Harveyho, aby o bozku povedal Paule, pretože nič neznamenal. Renomovaná právnická kancelária P-S-L prežíva krízu, pretože Jessica prišla o licenciu aj o meno v branži. Donna prichádza s riešením najať nového partnera, ale Harvey jej nápad ihneď zamietne. S Louisom vymyslia plán, ako Jessicu vyplatiť. Na to je potrebný súhlas ich bývalého partnera, Gordona, ktorý však nikomu nepomôže len tak, bez protislužby."
+   },
+   {
+    "id": "tt1632701:7:12",
+    "title": "Reorganizácia",
+    "season": 7,
+    "episode": 12,
+    "overview": "Harvey prezradí Paule celú pravdu o Donne a Paula ho žiada, aby si medzi nimi vybral. Louisa kontaktuje Sheila, aby pokračovali v ich ľúbostnom romániku. Louisovi to pripomenie dávnu situáciu s jeho prvou láskou, Mitzi Goldfarbovou. Jessica požiada Harveya, aby časť peňazí jej vyplatil bokom. Harvey však preto bude musieť zrejme obetovať dedičstvo po otcovi. Oliver prichádza za Mikeom s prosbou o riešeniu prípadu, ale nakoniec sa nedohodnú. Oliver sa obráti proti Mikeovi a ženie ich prípad na súd."
+   },
+   {
+    "id": "tt1632701:7:13",
+    "title": "Čo je nevyhnutné",
+    "season": 7,
+    "episode": 13,
+    "overview": "Teddy žiada Harveya, aby zabránil predaju jeho firmy. Nechce, aby zamestnanci prišli o prácu. Harvey nájde možné riešenie, ale potrebuje pomoc Stua Buzziniho. Vyšle za ním Donnu, aby ho spracovala. Paula ide na večeru s Harveym a jeho matkou, počas ktorej sa Paula dozvedá nepríjemnú správu. Dáva Harveymu ultimátum - ak s ňou chce mať vzťah, musí prepustiť Donnu. Harvey sa snaží vyriešiť situáciu elegantne, ale Donna ho prekukne. Mike a Rachel sa stretnú s otcom Walkerom ohľadom svadby. Louis pokračuje vo flirte so Sheilou a zoznamuje sa s jej snúbencom Xanderom."
+   },
+   {
+    "id": "tt1632701:7:14",
+    "title": "Kohútie zápasy",
+    "season": 7,
+    "episode": 14,
+    "overview": "Vlastník budovy, kde sídli právnická kancelária Specter - Litt, oznámi Donne, že firma sa musí vysťahovať. Donna sa snaží vyriešiť situáciu sama, ale čoskoro si uvedomí, že je to nad jej sily a obráti sa na Rachel. Mikea požiada o pomoc sudkyňa Rallsová, ktorej hrozí strata práce v dôsledku údajného pochybenia. Mike s Harveyom sa snažia očistiť jej meno. Xander varuje Louisa, aby sa držal od jeho snúbenice Sheily čo najďalej. Louis sa poriadne nahnevá a dôkladne sa ponorí do prípadu, aby Xanderovi dokázal, že je lepší. Sheila prosí Louisa, aby Xanderovi nehovoril o ich afére."
+   },
+   {
+    "id": "tt1632701:7:15",
+    "title": "Najlepší partner",
+    "season": 7,
+    "episode": 15,
+    "overview": "Za Mikom príde Nathan, ktorý má pred sebou veľký prípad hromadnej žaloby detí otrávených olovom, ale potrebuje financovanie. Mike začne na prípade pracovať a čoskoro získa nečakanú pracovnú ponuku, ktorú preberá s Rachel. Gordon  oznamuje Harveyovi, že ho v zastúpení všetkých bývalých partnerov žaluje a požaduje vyplatenie pôvodného vkladu. Harvey sa snaží za každú cenu firmu zachrániť a súd vyhrať, a tak požiada o pomoc Scottie a Roberta. Čoskoro však zistí, že Gordon má v skutočnosti celkom iné plány."
+   },
+   {
+    "id": "tt1632701:7:16",
+    "title": "Rozlúčka",
+    "season": 7,
+    "episode": 16,
+    "overview": "Harvey odlieta do Chicaga, aby pomohol Jessice, ktorá má problémy s úradmi, radnicou a vedením mesta, pretože prišla o licenciu. Pracuje na prípade, ktorý je pre ňu veľmi osobný. Louis sa snaží presvedčiť Roberta, aby im pomohol zachrániť advokátsku kanceláriu. Alex však prichádza s nápadom, ako sa bývalých partnerov zbaviť a dokázať, že im povesť firmy nijako neuškodila. Mike usilovne pracuje na prípade detí otrávených olovom a hľadá dôkaz, ktorý by zabezpečil jeho klientom bohaté finančné odškodnenie. Mike a Rachel sa rozhodnú urýchliť svadbu a vziať sa čo najskôr."
+   },
+   {
+    "id": "tt1632701:8:1",
+    "title": "Pravá ruka",
+    "season": 8,
+    "episode": 1,
+    "overview": "Po zmenách v právnickej kancelárii a Mikeovom odchode sa Harvey a Zane sporia o to, kto z nich sa stane riadiacim spoločníkom firmy. Zároveň majú klientov, u ktorých dochádza k stretu záujmov a jedného z nich musia presvedčiť, aby sa dal zastupovať inou kanceláriou. Harvey si na túto prácu povolá Alexa, zatiaľ čo Zane o to isté požiada svoju pravú ruku, nekompromisnú právničku Samanthu Wheelerovú. Louis medzitým zadá Katrine úlohu, aby posúdila, ktorých desať právnikov budú musieť vyhodiť. Je medzi nimi aj Brian, čo Louisa mimoriadne rozčúli a Katrinu musí zachraňovať Donna."
+   },
+   {
+    "id": "tt1632701:8:2",
+    "title": "Spoločenská hierarchia",
+    "season": 8,
+    "episode": 2,
+    "overview": "Mikeov klient Max Loudan príde za Harveym so žiadosťou o pomoc. Tvrdí, že v jeho firme chýba 50 miliónov dolárov a má podozrenie, že jeho partner Nick Turner o tom niečo vie. Harvey si berie prípad na starosť, ale Zane sa obáva, že nebude dostatočne objektívny a pošle mu na pomoc Samanthu. Tá však rada rieši veci po svojom. A tak Harvey potrebuje Donnu, ktorá Samanthe neustupuje, a spoločne s Gretchen sa snažia vyriešiť situáciu. Alex chce urobiť dobrý dojem na Zanea a plánuje priviesť jedného z jeho bývalých klientov, ale Katrina ho varuje. Louis sa vyhýba konfliktu so Sheilou, ktorá na neho neustále tlačí, aby sa stal hlavným partnerom firmy."
+   },
+   {
+    "id": "tt1632701:8:3",
+    "title": "Sľuby, sľuby",
+    "season": 8,
+    "episode": 3,
+    "overview": "Harvey sa rozhodne pomôcť upratovačke Anne Reedovej, ktorú zamestnáva David Fox, prenajímateľ priestorov Harveyho právnickej kancelárie. Fox jej nevypláca peniaze za odpracované nadčasy, ktoré teraz Anna súrne potrebuje na operáciu svojej matky. Všetci vo firme Harveyho varujú, aby sa s Foxom nepúšťal do sporu. Alex zisťuje, že s Andrewsom šliapol vedľa, a prosí Samanthu o pomoc. Louis chce povýšiť Katrinu, ale Robert žiada, aby najskôr dokázala, že je schopnou manažérkou. Louis ju pridelí Brianovi. Pre migrénu však Katrina nepríde na stretnutie s dôležitým klientom a Brian, ktorý na ňu s klientom čakal, je v koncoch, pretože o prípade nemá dostatočné informácie."
+   },
+   {
+    "id": "tt1632701:8:4",
+    "title": "Plošný výnos",
+    "season": 8,
+    "episode": 4,
+    "overview": "Louis mešká na stretnutie s Robertom a navyše sa stane obeťou ozbrojeného prepadnutia. Udalosť ním otrasie, ale nechce vyzerať ako slaboch, preto o tom nikomu - okrem Gretchen - nepovie. Samantha však preberie jeho prípad. Robertovi sa nepáči, že si každý robí, čo chce, a tak začne vydávať rozkazy, aby mal svojich zamestnancov pod kontrolou. Alex nemá pevnú pôdu pod nohami. Ocitol sa niekde medzi Robertom a Harveyom, pričom každý z nich mu dáva rozdielne pokyny, ako postupovať so svojimi klientmi."
+   },
+   {
+    "id": "tt1632701:8:5",
+    "title": "Blahodarne bahno",
+    "season": 8,
+    "episode": 5,
+    "overview": "Harveyho požiada o pomoc jeho brat Marcus. Chce, aby ho zastupoval počas rozvodu, pretože nechce prísť o svoje deti. Harvey sa snaží celú situáciu urovnať. Sheila žiada Louisa, aby si dal otestovať svoje spermie. Ak chce počať dieťa, musí si odpustiť milované bahenné kúpele. Alexova dcéra má problémy v škole, a tak ju otec vezme so sebou do práce. Poprosí Samanthu, aby sa s ňou porozprávala, ale tá dievča zasvätí do svojho prípadu. Ale to sa Alexovi ani trochu nepáči."
+   },
+   {
+    "id": "tt1632701:8:6",
+    "title": "Mačky, balet a Harvey Specter",
+    "season": 8,
+    "episode": 6,
+    "overview": "Za Louisom príde jeho klientka Joan Walshová, ktorá má na krku žalobu. Louis však nemá čas, aby sa jej venoval, a tak si prípad berie na starosť Harvey. Louis a Harvey sa pohádajú a dr. Lipschitz navrhne, aby skúsili spoločnú terapiu. Katrina dostane prípad, ktorý jej má zaistiť povýšenie. Brian jej pomáha a Donna si všimne, že sa medzi nimi niečo deje. Donnna súhlasí, aby jej Samantha pomohla s prípadom charity, kde pracuje jej kamarátka. Donna a Samantha sa však nepohodnú a vznikne medzi nimi napätie."
+   },
+   {
+    "id": "tt1632701:8:7",
+    "title": "Trpké ovocie",
+    "season": 8,
+    "episode": 7,
+    "overview": "Sheila oznamuje Louisovi, že je tehotná, ale zatiaľ nechce túto radostnú správu šíriť ďalej. Čoskoro však vznikne problém s výchovou ich dieťaťa. Louis ho chce vychovávať ako žida, o čom Sheila nechce ani počuť. Za Harveym prichádza David Fox a požiada ho o pomoc. Harvey sa dozvedá o dohode, ktorú s Foxom uzavrela Donna bez jeho vedomia. Harvey na prípade pracovať nechce, a tak prichádza na pomoc Samantha. Alex vyráža z mesta za Robertom, ktorý potrebuje jeho právnickú pomoc."
+   },
+   {
+    "id": "tt1632701:8:8",
+    "title": "Coral Gables",
+    "season": 8,
+    "episode": 8,
+    "overview": "Samantha sa rozhodla prebrať Ericovi Kaldorovi klienta, lenže ten sa nevzdáva bez boja a pre konflikt záujmov Samantha nemôže pokračovať. Harvey sa jej síce rozhodne pomôcť, ale Samanthu dostihne minulosť a hrozí, že prípad prehrajú. Aj Alex má v práci problémy, pretože dokument, ktorý zaslal, nedoručili adresátovi včas. Gretchen si je istá, že papiere odoslala, a tak ide zistiť, čo sa s nimi stalo. Sheila a Louis sa vydávajú za odborníkom na umelé oplodnenie. Na veľké prekvapenie sa z neho vykľuje Louisov spolužiak Chaz, ktorý ho na strednej škole šikanoval."
+   },
+   {
+    "id": "tt1632701:8:9",
+    "title": "Návrh na odklad",
+    "season": 8,
+    "episode": 9,
+    "overview": "Gavin Andrews musí vyriešiť problém so zničeným obrazom v svojom lietadle, a tak zavolá Alexovi. Majiteľka obrazu, Nina Harfordová, je ale klientkou Samanthy, takže ide o konflikt záujmov. Alex a Samantha musia prinútiť klientov, aby pristúpili na dohodu. Medzitým Thomas Bratton žaluje advokátsku kanceláriu Zane-Specter-Litt za sprisahanie a požaduje kompenzáciu 20 miliónov dolárov. Louis chce využiť nahrávku Goulda, ktorého žiada, aby prinútil Brattona žalobu stiahnuť. Jeho plán však nevyjde a právnici musia vymyslieť niečo iné. Katrinu povýšia a spoločne s Brianom sa vrhne na svoj prvý veľký prípad. Čoskoro však zistí, že si odhryzla priveľké sústo, a bojí sa, že prípad prehrá a príde o všetku reputáciu."
+   },
+   {
+    "id": "tt1632701:8:10",
+    "title": "Správca spoločnosti",
+    "season": 8,
+    "episode": 10,
+    "overview": "Aj právnici Alex so Samanthou chcú mať svoje mená v názve advokátskej kancelárie a celá situácia sa vyhrotí natoľko, že partneri Robert Zane, Harvey Specter a Louis Litt sa musia konečne rozhodnúť, koho z nich vyberú. Rozhodnú sa im prideliť prípad zničeného obrazu pani Harfordovej, a ten, kto ho vyhrá, získa svoje meno v názve firmy. Alex bude zastupovať klienta Andrewsa a Samantha poškodenú klientku Harfordovú. Nesmú konať protizákonne a Harvey s Robertom im nesmú pomáhať. Pravidlá sa však začnú čoskoro ohýbať a porušovať a je na Donne, aby včas zasiahla. Medzitým Louis rieši osobné problémy so Sheilou, ktorú v práci povýšili, a tak nemôže ostať doma s dieťaťom."
+   },
+   {
+    "id": "tt1632701:8:11",
+    "title": "Rocky 8",
+    "season": 8,
+    "episode": 11,
+    "overview": "Skúsený Harvey Specter sa pripravuje na významný súdny duel so svojím dávnym nepriateľom. Louis Litt sa snaží udržať opraty právnickej firmy pevne v svojich rukách."
+   },
+   {
+    "id": "tt1632701:8:12",
+    "title": "Lov na veľrybu",
+    "season": 8,
+    "episode": 12,
+    "overview": "Louis Litt sa učí používať rafinovanejšie metódy komunikácie, aby udržal na uzde svojho firemného partnera Harveyho Spectera. Vo vzťahu k ženám uviazne Alex Williams v pasci medzi kolegyňou Samanthou Wheelerovou a svojou vlastnou manželkou."
+   },
+   {
+    "id": "tt1632701:8:13",
+    "title": "Vyššie dobro",
+    "season": 8,
+    "episode": 13,
+    "overview": "Stu Buzzini sa stane obeťou vydierania a Harvey Specter sa dostane do ostrého sporu s Donnou Paulsenovou, pretože sa nevedia dohodnúť, ako vyriešiť situáciu. Samantha Wheelerová má vysoké ambície, ale musí prehodnotiť svoju minulosť"
+   },
+   {
+    "id": "tt1632701:8:14",
+    "title": "Hrášok v struku",
+    "season": 8,
+    "episode": 14,
+    "overview": "Harvey Specter si musí vybrať, na čiu stranu sa prikloní, keď Samantha sa rozháda so Scottiem a prestanú spolupracovať. Louis Litt sa rozhodne obhajovať dr. Lipshitza."
+   },
+   {
+    "id": "tt1632701:8:15",
+    "title": "Zámienka",
+    "season": 8,
+    "episode": 15,
+    "overview": "Donnine súkromné vzťahy skomplikujú pracovné plány Harveyho Spectera a Alexa Williamsa. Samantha Wheelerová pomáha Louisovi Littovi vybojovať spravodlivosť."
+   },
+   {
+    "id": "tt1632701:8:16",
+    "title": "Harvey",
+    "season": 8,
+    "episode": 16,
+    "overview": "Do právnickej kancelárie prichádza David Hardman, aby si vzal, čo mu patrí. Pred končeným zúčtovaním sa však všetci zamestnanci a partneri zjednotia a spoločne sa postavia na obranu Harveyho Spectera."
+   },
+   {
+    "id": "tt1632701:9:1",
+    "title": "Všetko sa zmenilo",
+    "season": 9,
+    "episode": 1,
+    "overview": "Prestížna právnická kancelária na Manhattane čelí dôsledkom svojich nedávnych rozhodnutí. Jedného z partnerov, Roberta Zanea, nedávno vylúčili z advokátskej komory a musel z firmy odísť. Harvey a Donna si zvykajú na svoj nový vzťah. Samantha sa vyrovnáva so stratou Roberta a nechce dopustiť, aby jeho meno odstránili z názvu firmy. Harvey a Samantha bojujú o to, aby Roberta mohli znovu menovať partnerom firmy. Alex varuje Louisa o dôsledkoch, ktoré by táto akcia mohla mať pre spoločnosť."
+   },
+   {
+    "id": "tt1632701:9:2",
+    "title": "Nútená správa",
+    "season": 9,
+    "episode": 2,
+    "overview": "Do prestížnej advokátskej kancelárie na Mahanttane prichádza supervízorka Faye Richardsonová, aby dohliadla na vykonanie súdnych príkazov a rozhodnutí po tom, čo bývalého partnera firmy Roberta Zahna vylúčila advokátska komora zo zoznamu svojich členov. Kancelária čelí dôsledkom svojich nedávnych káuz a vedúci partner Louise Litt musí riešiť komplikovanú situáciu. Samantha požiada Katrinu, aby pomohla jej starému priateľovi, bývalému vojakovi, vyriešiť pracovné spory."
+   },
+   {
+    "id": "tt1632701:9:3",
+    "title": "Veterné mlyny",
+    "season": 9,
+    "episode": 3,
+    "overview": "V režime nútenej správy zosadia Louisa Litta z pozície vedúceho partnera prestížnej advokátskej kancelárie. Po svojom ponížení si hľadá novú pracovnú príležitosť. Harvey skúma možnosti, ako sa zbaviť súdnej správkyne Faye Richardsonovej, ktorá všetkým ničí život. Harvey s Donnou sa snažia skĺbiť partnerský vzťah s pracovným. Samantha spolupracuje s Alexom a bližšie spoznáva jeho rodinu. Katrina rieši svoj prípad s pomocou koncipientky, ktorá by od šéfky chcela viac než len profesionálnu spoluprácu."
+   },
+   {
+    "id": "tt1632701:9:4",
+    "title": "Káhira",
+    "season": 9,
+    "episode": 4,
+    "overview": "Všetci hlavní partneri advokátskej kancelárie chcú vyriešiť konflikt s Fay Richardsonovou, ktorá súdnym rozhodnutím prevzala nad firmou nútenú správu. Harvey sa snaží zmieriť s Donniným otcom, všetko sa ale vyvíja inak, než by si želal."
+   },
+   {
+    "id": "tt1632701:9:5",
+    "title": "Ak topánka vyhovuje",
+    "season": 9,
+    "episode": 5,
+    "overview": "Mike Ross navštívi svojho bývalého partnera a učiteľa Harveya Spectera, aby mu oznámil, že v najbližšom súdnom spore budú stáť proti sebe. Spočiatku priateľské súperenie sa trochu skomplikuje, keď sa do prípadu zapojí Samantha. Katrina sa snaží vyrovnať s Brianovým odchodom, ale potlačiť svoje city k nemu nedokáže ani s pomocou Donny. Louis sa snaží rozveseliť Sheilu."
+   },
+   {
+    "id": "tt1632701:9:6",
+    "title": "Za akúkoľvek cenu",
+    "season": 9,
+    "episode": 6,
+    "overview": "Faye Richardsonová, nútená správkyňa advokátskej kancelárie na Manhattane, odhalila spôsob, akým Samantha vyhrala prípad proti Mikeovi, a jednoducho ju vyhodila z firmy. Ostatní partneri sa snažia tento krok zvrátiť a chcú na Faye vypátrať nejaký kompromateriál, aby sa jej zbavili. Do ťaženia proti súdnej správkyni sa vkladá aj bývalý partner firmy, Robert Zane. Harvey Specter rozohrá šialenú hru, aby Samantha získala svoje miesto späť."
+   },
+   {
+    "id": "tt1632701:9:7",
+    "title": "Cesta s vyhliadkou",
+    "season": 9,
+    "episode": 7,
+    "overview": "Harvey so Samanthou vyrážajú na výlet, aby vypátrali biologického otca Samanthy a mohli sa s ním zoznámiť. Do advokátskej kancelárie prichádza starý známy Harold Gunderson. Louis sa mimoriadne natrápi, keď chce počas jedného dňa zastúpiť Harveyho a plniť jeho pracovné povinnosti. Sadne si síce za jeho stôl, ale hra na Harvyeho sa mu nevyplatí. Snaha získať potenciálneho klienta mu celkom prerastie cez hlavu."
+   },
+   {
+    "id": "tt1632701:9:8",
+    "title": "Väzňova dilema",
+    "season": 9,
+    "episode": 8,
+    "overview": "Harvey má v pätách starého známeho Andyho Malika, ktorý sa mu chce pomstiť za dávne rozhodnutia, a znovu otvára prípad, ktorý dostal Mikea do väznenia. Louis s pomocou Katriny a Samanthy pomáha svojej sestre Esther s biznisom. Doženú ich však problémy z minulosti, konkrétne prípad spred mnohých rokov, v ktorom Esther čelila obťažovaniu."
+   },
+   {
+    "id": "tt1632701:9:9",
+    "title": "Vzdialené hrmenie",
+    "season": 9,
+    "episode": 9,
+    "overview": "Po smrti matky Harveya Spencera sa všetci právnici z firmy stretnú na jej pohrebe. Svojho priateľa prichádza podporiť aj Mike Ross. Zároveň sa koná porada s cieľom navrhnúť plán, ako sa zbaviť nútenej správkyne Faye Richardsonovej a ukončiť jej pôsobenie vo firme. Plán sa však zrúti po tom, čo sa Mike a Harvey šokujúco postavia proti sebe."
+   },
+   {
+    "id": "tt1632701:9:10",
+    "title": "Posledný trik",
+    "season": 9,
+    "episode": 10,
+    "overview": "Právnická firma je na pokraji likvidácie, kam sa ju snaží dohnať nenávidená nútená správkyňa Faye Richardsonová. Všetci znesvárení partneri a zamestnanci firmy musia tentoraz držať spolu a ťahať za jeden povraz, aby sa zachránili."
+   }
+  ]
+ }
+}

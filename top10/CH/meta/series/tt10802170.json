@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "id": "tt10802170",
+  "type": "series",
+  "name": "The Rehearsal",
+  "poster": "https://images.justwatch.com/poster/331182073/s332/The-Rehearsal.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/331181897/s1920/The-Rehearsal.jpg",
+  "description": "Im Mittelpunkt der US-amerikanischen Serie „The Rehearsal“ steht Nathan Fielder (gespielt von sich selbst), der von sich selbst sagt, mit sozialen Interaktionen schlecht umgehen zu können. Deshalb hat er sich vorgenommen, verschiedenste Alltagssituationen zuvor zu simulieren. Diese Möglichkeit gibt er – mithilfe von aufwendig produzierten Sets und Statisten auch seinen Gästen. Angelegt ist die Serie als Meta-Format, in dem nicht klar ist, ob die Protagonisten wissen, ob die Szenen gestellt sind oder nicht.",
+  "releaseInfo": "2022",
+  "imdbRating": 8.5,
+  "genres": [
+   "Komédia",
+   "Dokumentárny"
+  ],
+  "runtime": "35 min",
+  "videos": [
+   {
+    "id": "tt10802170:1:1",
+    "title": "Testlauf fürs Leben",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nathan Fielder unterstützt einen in Brooklyn lebenden Quizfan dabei, seinem Teamkollegen endlich eine seit Langem gehütete Lüge zu gestehen."
+   },
+   {
+    "id": "tt10802170:1:2",
+    "title": "Eltern auf Probe",
+    "season": 1,
+    "episode": 2,
+    "overview": "Nathan hilft einer Frau aus Oregon, sich auf die Mutterschaft vorzubereiten, indem er die Erziehung von Kindern vom Säuglingsalter bis 18 simuliert."
+   },
+   {
+    "id": "tt10802170:1:3",
+    "title": "Bruderzwist",
+    "season": 1,
+    "episode": 3,
+    "overview": "Während Angela weiterhin ihren ‚Sohn' großzieht, versucht Nathan einem Mann zu helfen, sich auf ein besonders schwieriges Gespräch vorzubereiten."
+   },
+   {
+    "id": "tt10802170:1:4",
+    "title": "Die Fielder-Methode",
+    "season": 1,
+    "episode": 4,
+    "overview": "Nathan reist nach LA, um Schauspieler für seine Show zu trainieren."
+   },
+   {
+    "id": "tt10802170:1:5",
+    "title": "Apocalypto",
+    "season": 1,
+    "episode": 5,
+    "overview": "Nach einem Besuch seiner Eltern fällt es Nathan schwer, seinen Werten treu zu bleiben."
+   },
+   {
+    "id": "tt10802170:1:6",
+    "title": "Ich bin nicht dein Daddy",
+    "season": 1,
+    "episode": 6,
+    "overview": "Die Folgen einer Geburtstagsfeier veranlassen Nathan dazu, sein gesamtes Projekt kritisch zu hinterfragen."
+   },
+   {
+    "id": "tt10802170:2:1",
+    "title": "Gotta Have Fun",
+    "season": 2,
+    "episode": 1,
+    "overview": "Nathan fasst den Entschluss, ein größeres Projekt anzugehen."
+   },
+   {
+    "id": "tt10802170:2:2",
+    "title": "Star Potential",
+    "season": 2,
+    "episode": 2,
+    "overview": "Auf der Suche nach Antworten wendet sich Nathan seiner eigenen Vergangenheit zu."
+   },
+   {
+    "id": "tt10802170:2:3",
+    "title": "Pilot's Code",
+    "season": 2,
+    "episode": 3,
+    "overview": "Nathan experimentiert an Tieren - und an sich selbst."
+   },
+   {
+    "id": "tt10802170:2:4",
+    "title": "Kissme",
+    "season": 2,
+    "episode": 4,
+    "overview": "Das Liebesleben eines jungen Mannes stellt Nathan vor eine Herausforderung."
+   },
+   {
+    "id": "tt10802170:2:5",
+    "title": "Washington",
+    "season": 2,
+    "episode": 5,
+    "overview": "Nathan reist nach Washington."
+   },
+   {
+    "id": "tt10802170:2:6",
+    "title": "My Controls",
+    "season": 2,
+    "episode": 6,
+    "overview": "Nathan geht ein großes Risiko ein."
+   }
+  ]
+ }
+}

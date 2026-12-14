@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "id": "tt35538033",
+  "type": "movie",
+  "name": "Resident Evil",
+  "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+  "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
+  "releaseInfo": "2026",
+  "imdbRating": 7.4,
+  "genres": [
+   "Horor",
+   "Sci-Fi"
+  ],
+  "runtime": "94 min"
+ }
+}

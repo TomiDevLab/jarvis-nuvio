@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "id": "tt7493974",
+  "type": "series",
+  "name": "Bodyguard",
+  "poster": "https://images.justwatch.com/poster/245429943/s332/Bodyguard.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/316414360/s1920/Bodyguard.jpg",
+  "description": "Ein Kriegsveteran soll nach der Vereitelung eines Terrorangriffs eine Politikerin und passionierte Befürworterin des Konflikts beschützen, in dem er kämpfen musste.",
+  "releaseInfo": "2018",
+  "imdbRating": 8,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Vojnový",
+   "Európsky"
+  ],
+  "runtime": "60 min",
+  "videos": [
+   {
+    "id": "tt7493974:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Sergeant David Budd wird zum Bodyguard der britischen Innenministerin Julia Montague befördert, gerät jedoch schon bald mit der toughen Politikerin aneinander."
+   },
+   {
+    "id": "tt7493974:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Nach einem versuchten Anschlag auf die Schule, die auch Budds Kinder besuchen, vermutet Montague Verräter im Ministerium. Doch auch sie befindet sich in der Schusslinie."
+   },
+   {
+    "id": "tt7493974:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Montagues Image verschlechtert sich weiter und auf Budd steigt der Druck, sie auszuspionieren. Ermittler hinterfragen unterdessen seine Aussage zu der Schießerei."
+   },
+   {
+    "id": "tt7493974:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Nach einem weiteren Anschlag wächst bei den Ermittlern zunehmend der Verdacht gegenüber Budd, dessen gebrochene Persönlichkeit immer mehr zutage tritt."
+   },
+   {
+    "id": "tt7493974:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Budd kommt allmählich zu einer Überlegung, wer den Bombenanschlag verübt haben könnte. Doch seine Verdächtigen haben ihn ebenfalls im Visier."
+   },
+   {
+    "id": "tt7493974:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Als Budds Verbindung zum Schützen bekannt wird, gerät er ins Fadenkreuz der Polizei. Weitaus ernstere Probleme beschert ihm jedoch sein Wiedersehen mit Chanel."
+   }
+  ]
+ }
+}

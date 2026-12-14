@@ -1,0 +1,1525 @@
+{
+ "meta": {
+  "id": "tt1442464",
+  "type": "series",
+  "name": "The Middle",
+  "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
+  "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
+  "releaseInfo": "2009",
+  "imdbRating": 7.7,
+  "genres": [
+   "Komédia",
+   "Rodinný"
+  ],
+  "runtime": "21 min",
+  "videos": [
+   {
+    "id": "tt1442464:1:1",
+    "title": "Der neue Führerschein",
+    "season": 1,
+    "episode": 1,
+    "overview": "Das sind die Hecks - eine Familie, die um das Überleben miteinander und in der Mittelklasse kämpft."
+   },
+   {
+    "id": "tt1442464:1:2",
+    "title": "Das Schwimmteam",
+    "season": 1,
+    "episode": 2,
+    "overview": "Frankie versucht, ihre Stelle zu retten, Sue schafft es nicht in das Schwimm-Team und findet heraus, dass sie eine Brille braucht, Brick liest die gewagten Liebesromane seiner Mutter."
+   },
+   {
+    "id": "tt1442464:1:3",
+    "title": "Der Hochzeitstag",
+    "season": 1,
+    "episode": 3,
+    "overview": "Die romantischen Pläne von Frankie und Mike für ihren Hochzeitstag werden durch alle möglichen und unmöglichen Vorkommnisse vereitelt."
+   },
+   {
+    "id": "tt1442464:1:4",
+    "title": "Der Schulausflug",
+    "season": 1,
+    "episode": 4,
+    "overview": "Frankie drängt Sue, um ihr Recht auf eine Schulfahrt zu kämpfen, die sie sich schwer erarbeitet hatte. Brick findet seine erste Freundin."
+   },
+   {
+    "id": "tt1442464:1:5",
+    "title": "Das Straßenfest",
+    "season": 1,
+    "episode": 5,
+    "overview": "Bricks Lehrerin sagt den Eltern, dass er soziale Probleme hat, und Mike versucht, Brick zu helfen, Freunde zu finden. Frankie braucht das heiß geliebte Football-Trikot ihres Sohns."
+   },
+   {
+    "id": "tt1442464:1:6",
+    "title": "Die Haustür",
+    "season": 1,
+    "episode": 6,
+    "overview": "Mike besteht darauf, dass nur Axl die Tür repariert, weil er sie eingedrückt hat. Frankie muss ein Auto in einer Woche verkaufen, und es ist Zeit für das Schulfoto für die kaum fotogene Sue."
+   },
+   {
+    "id": "tt1442464:1:7",
+    "title": "Der Kratzer",
+    "season": 1,
+    "episode": 7,
+    "overview": "Frankie muss die Illusion einer perfekten Familie kreieren, als eine kleine Verletzung Bricks zu einem Besuch durch eine Sozialhelferin führt."
+   },
+   {
+    "id": "tt1442464:1:8",
+    "title": "Das Thanksgiving-Fest",
+    "season": 1,
+    "episode": 8,
+    "overview": "Frankies Traum von einem perfekten Thanksgiving verwandelt sich in einen Albtraum, als Ehlert die Angestellten zwingt, am Feiertag zu arbeiten. Axl verliert Brick in einem Irrgarten."
+   },
+   {
+    "id": "tt1442464:1:9",
+    "title": "Die Kindertherapie",
+    "season": 1,
+    "episode": 9,
+    "overview": "Frankie schwört sich, ihren Kindern das Streiten abzugewöhnen und sich als liebende Familie zu verhalten, während Mike Aunt Edie feuern will, weil sie einen teuren Fehler gemacht hat."
+   },
+   {
+    "id": "tt1442464:1:10",
+    "title": "Das harte Weihnachtsfest",
+    "season": 1,
+    "episode": 10,
+    "overview": "Bei den Proben für die Mitternachtsmesse wird Frankie eifersüchtig, als es den Anschein hat, dass Mike ein besserer Organisator der Heck-Weihnachtsfeier ist, als sie es hätte sein können."
+   },
+   {
+    "id": "tt1442464:1:11",
+    "title": "Die Jeans",
+    "season": 1,
+    "episode": 11,
+    "overview": "Frankie kauft der hormongesteuerten Sue ein teures Paar Jeans, so dass sie in ihren Freundeskreis passt, und Mike hilft Axl, ein Auto zu bekommen, damit er ein Mädchen beeindrucken kann."
+   },
+   {
+    "id": "tt1442464:1:12",
+    "title": "Die schrecklichen Nachbarn",
+    "season": 1,
+    "episode": 12,
+    "overview": "Frankie muss sich entscheiden, ob sie ihre schlampige Nachbarin und Feindin Rita Glossner nach einem Streit zwischen Sue und Ritas Söhnen konfrontieren soll."
+   },
+   {
+    "id": "tt1442464:1:13",
+    "title": "Das Vorstellungsgespräch",
+    "season": 1,
+    "episode": 13,
+    "overview": "Mike ist arbeitslos und ihm mangeln die Fähigkeiten, die für eine Stellensuche im 21. Jahrhundert nötig sind. Mit Frankies Hilfe lässt sich Brick für die Wahl zum Schulhistoriker aufstellen."
+   },
+   {
+    "id": "tt1442464:1:14",
+    "title": "Das ewige Geschrei",
+    "season": 1,
+    "episode": 14,
+    "overview": "Frankie verspricht, nicht mehr die Kinder anzuschreien, wenn diese dafür ihre Hausaufgaben und Pflichten erledigen. Mike nimmt widerwillig eine Stelle bei Bob an."
+   },
+   {
+    "id": "tt1442464:1:15",
+    "title": "Der Valentinstag",
+    "season": 1,
+    "episode": 15,
+    "overview": "Am Valentinstag sind Frankie und Mike unerwartet allein zu Hause und freuen sich auf einen romantischen Abend. Aber ihre Pläne fallen schnell ins Wasser."
+   },
+   {
+    "id": "tt1442464:1:16",
+    "title": "Der Buchstabierwettbewerb",
+    "season": 1,
+    "episode": 16,
+    "overview": "Frankie und Mike konzentrieren sich auf eine Fahrt nach Chicago für Bricks Spelling Bee, stellen aber mit Schrecken fest, dass sie Sues Geburtstag vergessen haben."
+   },
+   {
+    "id": "tt1442464:1:17",
+    "title": "Die Trennung",
+    "season": 1,
+    "episode": 17,
+    "overview": "Frankie und Mike müssen Axl trösten, dessen Freundin sein Herz gebrochen hat. Sue und Brick halten Ausschau nach Zombies, nachdem sie einen gruseligen Film gesehen haben."
+   },
+   {
+    "id": "tt1442464:1:18",
+    "title": "Das Spaßhaus",
+    "season": 1,
+    "episode": 18,
+    "overview": "Frankies Stelle scheint gefährdet zu sein, als eine Motivationstrainerin die Verkäufer auf Vordermann bringen soll. Mike muss sich mit den Problemen zu Hause beschäftigen."
+   },
+   {
+    "id": "tt1442464:1:19",
+    "title": "Die Final Four",
+    "season": 1,
+    "episode": 19,
+    "overview": "Frankie zwingt Mike zur Entscheidung zwischen zwei wichtigen Ereignissen: sie zur Beerdigung ihres Onkels zu begleiten oder zum großen Halbfinalspiel zu gehen."
+   },
+   {
+    "id": "tt1442464:1:20",
+    "title": "Die Stromrechnung",
+    "season": 1,
+    "episode": 20,
+    "overview": "Während sich die Kinder bald mit anderen Dingen beschäftigen, sind es Frankie und Mike, die sich nicht an das Leben ohne Kabel-TV gewöhnen können, das sie aus Kostengründen aufgegeben haben."
+   },
+   {
+    "id": "tt1442464:1:21",
+    "title": "Der Sorgendienst",
+    "season": 1,
+    "episode": 21,
+    "overview": "Frankie befürchtet, dass Axls Herz wieder gebrochen wird, als seine Ex-Freundin Morgan wieder in sein Leben tritt."
+   },
+   {
+    "id": "tt1442464:1:22",
+    "title": "Der Muttertag",
+    "season": 1,
+    "episode": 22,
+    "overview": "Frankie entgeht dem Muttertags-Chaos zu Hause und besucht ihre Mutter aber dort verursacht sie selbst ziemliches Chaos."
+   },
+   {
+    "id": "tt1442464:1:23",
+    "title": "Die Signale",
+    "season": 1,
+    "episode": 23,
+    "overview": "Zur Frühjahrs-Grillparty der Hecks beschließt Mike, dass er und Brick geselliger werden müssen, als Frankie Mike klar macht, dass dieser seine soziale Unbedarftheit an Brick vererbt hat."
+   },
+   {
+    "id": "tt1442464:1:24",
+    "title": "Die Durchschnittsfamilie",
+    "season": 1,
+    "episode": 24,
+    "overview": "Frankie und Mike stellen fest, dass die Schulbibliothekarin verhindern möchte, dass Brick in die dritte Klasse kommt, weil er einige überfällige Bücher schuldet."
+   },
+   {
+    "id": "tt1442464:2:1",
+    "title": "Das neue Schuljahr",
+    "season": 2,
+    "episode": 1,
+    "overview": "Im Auftakt der zweiten Staffel wird Frankie bezichtigt, eine überfürsorgliche Mutter zu sein, als sie versucht, Bricks neuer Lehrerin sein exzentrisches Wesen zu erklären."
+   },
+   {
+    "id": "tt1442464:2:2",
+    "title": "Das Homecoming",
+    "season": 2,
+    "episode": 2,
+    "overview": "Frankie und Mike müssen entscheiden, wer von ihnen Axl stolz auf das Football-Feld begleiten darf - oder warten muss, bis Sue in ihrem ersten Geländerennen über die Ziellinie stolpert."
+   },
+   {
+    "id": "tt1442464:2:3",
+    "title": "Das Windel-Fiasko",
+    "season": 2,
+    "episode": 3,
+    "overview": "Frankie ist zutiefst gedemütigt, als ein Verkäufer fälschlicherweise annimmt, dass sie Windeln für Erwachsene kaufen will, als sie nach Windeln für Sues Babysitting-Job sucht."
+   },
+   {
+    "id": "tt1442464:2:4",
+    "title": "Der Steinbruch",
+    "season": 2,
+    "episode": 4,
+    "overview": "Als Axl vom Unterricht suspendiert wird, nimmt Mike ihn mit in den Steinbruch, um ihm eine Lektion zu erteilen. Und Frankie fühlt sich schuldig, als Sues Geländelaufteam aufgelöst wird."
+   },
+   {
+    "id": "tt1442464:2:5",
+    "title": "Der Austauschschüler",
+    "season": 2,
+    "episode": 5,
+    "overview": "Frankie überzeugt Mike und die Kinder, einen Austauschschüler aus Japan aufzunehmen, damit dieser das Leben einer durchschnittlichen amerikanischen Familie miterleben kann."
+   },
+   {
+    "id": "tt1442464:2:6",
+    "title": "Das Halloween-Fest",
+    "season": 2,
+    "episode": 6,
+    "overview": "Frankie will, dass Mike sich für die Halloween-Party verkleidet, und Sues Stimmung hebt sich, als Pastor TimTom zurückkehrt, um eine Halloween-Veranstaltung zu organisieren."
+   },
+   {
+    "id": "tt1442464:2:7",
+    "title": "Die Geburtstagsgeschichte",
+    "season": 2,
+    "episode": 7,
+    "overview": "Zu seinem Geburtstag wünscht sich Brick, dass Frankie und Mike ihm die Wahrheit über den Tag seiner Geburt erzählen - der bisher ein Familiengeheimnis war."
+   },
+   {
+    "id": "tt1442464:2:8",
+    "title": "Die falsche Freundin",
+    "season": 2,
+    "episode": 8,
+    "overview": "Brick will seine Rolle als Frankies Wochenend-Laufjunge loswerden und fleht sie an, ihn allein zu Hause zu lassen. Axl versucht, sich einen Bart stehen zu lassen, mit gemischtem Erfolg."
+   },
+   {
+    "id": "tt1442464:2:9",
+    "title": "Die Heck-Männer",
+    "season": 2,
+    "episode": 9,
+    "overview": "Frankie will, dass die Machomänner der Hecks ihre Gefühle untereinander austauschen, als Mikes Vater und Bruder zum jährlichen Thanksgiving-Fest kommen."
+   },
+   {
+    "id": "tt1442464:2:10",
+    "title": "Das einfache Weihnachtsfest",
+    "season": 2,
+    "episode": 10,
+    "overview": "Frankies Pläne für eine einfache Weihnachtszeit werden bedroht, als ihre Eltern die 12 Tage um Weihnachten bei ihr verbringen wollen."
+   },
+   {
+    "id": "tt1442464:2:11",
+    "title": "Die Revolution",
+    "season": 2,
+    "episode": 11,
+    "overview": "Frankie und Mike sind entschlossen, die Kontrolle über ihr Leben und den Heck-Haushalt zurückzugewinnen, nachdem sie jahrelang nur für die Kinder da waren."
+   },
+   {
+    "id": "tt1442464:2:12",
+    "title": "Der Nebenjob",
+    "season": 2,
+    "episode": 12,
+    "overview": "Mike ist Frankie gegenüber sehr kühl, da er nicht versteht, wie sie versehentlich $200 für eine kleine Tube Augencreme bezahlen konnte, von der sie glaubte, dass sie $20 kosten würde."
+   },
+   {
+    "id": "tt1442464:2:13",
+    "title": "Der Super Bowl",
+    "season": 2,
+    "episode": 13,
+    "overview": "Der Superbowl kommt näher und Mike ist froh, dass Brick seinen Rat befolgt und sich ein Buch über Football vornimmt, damit er den Sport verstehen und mitreden kann."
+   },
+   {
+    "id": "tt1442464:2:14",
+    "title": "Der zweite Valentinstag",
+    "season": 2,
+    "episode": 14,
+    "overview": "Der Valentinstag kommt näher und Frankie ist begeistert, als Axl sie um Hilfe bittet, ein Geschenk und ein Restaurant auszusuchen, um seine geheimnisvolle neue Freundin zu beeindrucken."
+   },
+   {
+    "id": "tt1442464:2:15",
+    "title": "Der neue Freund",
+    "season": 2,
+    "episode": 15,
+    "overview": "Frankie befürchtet, dass Brick ohne Freunde seine Kindheit verpassen könnte, und macht es sich zur Aufgabe, einen passenden Freund für ihn zu finden."
+   },
+   {
+    "id": "tt1442464:2:16",
+    "title": "Die Flugreise",
+    "season": 2,
+    "episode": 16,
+    "overview": "Als Sue eine Familienreise nach New York gewinnt, geht beim Flug zum Big Apple so ziemlich alles schief."
+   },
+   {
+    "id": "tt1442464:2:17",
+    "title": "Die Mathestunde",
+    "season": 2,
+    "episode": 17,
+    "overview": "Frankie hat ein erneutes Duell mit Bricks Lehrerin Ms. Rinsky, als Brick eine schlechte Note erhält und Frankie sich sicher ist, dass schlechter Unterricht die Schuld daran trägt."
+   },
+   {
+    "id": "tt1442464:2:18",
+    "title": "Der Frühjahrsputz",
+    "season": 2,
+    "episode": 18,
+    "overview": "Während der Ferien räumen die Hecks den Ramsch weg, der sich im Haus angesammelt hat. Aber das Graben in der Vergangenheit bringt auch Dinge hervor, die besser vergessen geblieben wären."
+   },
+   {
+    "id": "tt1442464:2:19",
+    "title": "Das Vermächtnis",
+    "season": 2,
+    "episode": 19,
+    "overview": "Während der Ferien räumen die Hecks den Ramsch weg, der sich im Haus angesammelt hat. Aber das Graben in der Vergangenheit bringt auch Dinge hervor, die besser vergessen geblieben wären."
+   },
+   {
+    "id": "tt1442464:2:20",
+    "title": "Die königliche Hochzeit",
+    "season": 2,
+    "episode": 20,
+    "overview": "Besessen von der kommenden königlichen Hochzeit, behandelt Frankie das Ereignis wie den Superbowl und kauft eine Menge Gedenknippes - und einen teuren Fernseher."
+   },
+   {
+    "id": "tt1442464:2:21",
+    "title": "Der zweite Muttertag",
+    "season": 2,
+    "episode": 21,
+    "overview": "Der Muttertag wird alles andere als heiter für Frankie, als Mike und die Kinder ihr das perfekte Geschenk präsentieren - ein Tag für sich allein. Aber als ihr spezieller Tag schief geht, bietet Mike ihr einen Neuversuch mit der Familie an, der komplett mit neuen Problemen kommt."
+   },
+   {
+    "id": "tt1442464:2:22",
+    "title": "Der Schulball",
+    "season": 2,
+    "episode": 22,
+    "overview": "Als Axl per SMS das falsche Mädchen zum Schulball einlädt und sie sitzen lassen will, verlangen Frankie und Mike, dass er sich mit dem Mädchen trifft und persönlich absagt."
+   },
+   {
+    "id": "tt1442464:2:23",
+    "title": "Die Brücke",
+    "season": 2,
+    "episode": 23,
+    "overview": "Frankie und Mike versuchen, Brick von seinen irrationalen Ängsten vor der Überquerung von Brücken zu heilen."
+   },
+   {
+    "id": "tt1442464:2:24",
+    "title": "Die Sommerferien",
+    "season": 2,
+    "episode": 24,
+    "overview": "Es sind nur noch drei Tage bis zu den Sommerferien und Frankie ist begeistert, dass sie die Familie ein weiteres Schuljahr lang durchgebracht hat."
+   },
+   {
+    "id": "tt1442464:3:1",
+    "title": "Der Familienausflug (1)",
+    "season": 3,
+    "episode": 1,
+    "overview": "Im Auftakt der Staffel macht die Familie einen Campingurlaub, der Erinnerungen an ihre Camping-Flitterwochen wachruft, die ein Freund von Mike gründlich ruiniert hatte."
+   },
+   {
+    "id": "tt1442464:3:2",
+    "title": "Der Familienausflug (2)",
+    "season": 3,
+    "episode": 2,
+    "overview": "Als nur noch wenige Tage vor dem Schulbeginn verbleiben, erkennt Frankie, dass sie und Mike den ganzen Sommer kaum Zeit für die Kinder hatten, und besteht auf einem kurzen Familienurlaub."
+   },
+   {
+    "id": "tt1442464:3:3",
+    "title": "Die Heck-Ordnung",
+    "season": 3,
+    "episode": 3,
+    "overview": "Axl spielt Sue einen Streich, der sie in der Schule in Schwierigkeiten bringt. Mike hat eine Besprechung mit dem Lehrer von Brick, um herauszufinden, warum dieser vom Sport befreit ist."
+   },
+   {
+    "id": "tt1442464:3:4",
+    "title": "Der Neubeginn",
+    "season": 3,
+    "episode": 4,
+    "overview": "Frankie verlangt grundlegende Änderungen in jedem Aspekt des Haushalts und flieht zu ihrer Mutter, als sie durch die Aktionen von einem der Familienmitglieder gedemütigt wird."
+   },
+   {
+    "id": "tt1442464:3:5",
+    "title": "Der Test",
+    "season": 3,
+    "episode": 5,
+    "overview": "Frankie zwingt Axl, an seine Zukunft zu denken, als sie herausfindet, dass er nicht für die Uni-Vorbereitungstests gelernt hat, und Sue bewirbt sich hoffnungsvoll als Cheerleader."
+   },
+   {
+    "id": "tt1442464:3:6",
+    "title": "Das Chaos",
+    "season": 3,
+    "episode": 6,
+    "overview": "Frankie und Mike überlegen sich, das Eigenheim aufzugeben und in eine Mietwohnung zu ziehen, als das Haus der Hecks auseinanderzufallen droht."
+   },
+   {
+    "id": "tt1442464:3:7",
+    "title": "Das zweite Halloween-Fest",
+    "season": 3,
+    "episode": 7,
+    "overview": "Nach einem Fiasko bei einer Party möchte Sue sehnlichst von den Jungs bemerkt werden und bittet Mike um Rat. Frankie geht mit Bricks Sozialkompetenzgruppe zum Halloween-Trick-or-Treating."
+   },
+   {
+    "id": "tt1442464:3:8",
+    "title": "Die große Chance",
+    "season": 3,
+    "episode": 8,
+    "overview": "Frankie und Mike sind überzeugt, dass ihr Sohn Axl sein Gespräch mit einem Football-Scout, das für ihn ein College-Stipendium bedeuten könnte, vermasseln wird, und werden zu autoritär."
+   },
+   {
+    "id": "tt1442464:3:9",
+    "title": "Die Aufführung",
+    "season": 3,
+    "episode": 9,
+    "overview": "Frankie hat widersprüchliche Gefühle, als sie und Sue Rollen in einem Theaterstück bekommen, aber der Regisseur Frankie behalten und Sue feuern will."
+   },
+   {
+    "id": "tt1442464:3:10",
+    "title": "Das Kuscheltier",
+    "season": 3,
+    "episode": 10,
+    "overview": "Die Hecks verbringen Thanksgiving bei Frankies Eltern, und Frankie und ihre Schwester haben weit auseinandergehende Meinungen über die Erziehung ihrer Kinder."
+   },
+   {
+    "id": "tt1442464:3:11",
+    "title": "Das Weihnachtsgeschenk",
+    "season": 3,
+    "episode": 11,
+    "overview": "Gegen Mikes Wunsch beschließt Frankie, am Heiligabend eine Party zu veranstalten. Und Sue bittet Pastor TimTom, dem zweifelnden Brick die Bedeutung von Weihnachten zu erklären."
+   },
+   {
+    "id": "tt1442464:3:12",
+    "title": "Das Heck-Jahr",
+    "season": 3,
+    "episode": 12,
+    "overview": "Frankie beschließt, dass jedem Mitglied der Familie Heck anonym ein Neujahrsvorsatz zugeteilt wird, da sie festgestellt hat, dass sich niemand an die jährlichen Vorsätze hält."
+   },
+   {
+    "id": "tt1442464:3:13",
+    "title": "Das Schulprojekt",
+    "season": 3,
+    "episode": 13,
+    "overview": "Nach der Beerdigung von Tante Ginny schwört Frankie, alle wichtigen Momente im Leben ihrer Familie feiern zu wollen. Axl isst versehentlich Bricks gebackene Hausaufgabe."
+   },
+   {
+    "id": "tt1442464:3:14",
+    "title": "Das neue Auto",
+    "season": 3,
+    "episode": 14,
+    "overview": "Frankie ist alles andere als begeistert von ihrer Rolle als Freiwillige beim Superbowl, der in Indiana stattfindet. Die Hecks nutzen das neue Auto der Donahues aus."
+   },
+   {
+    "id": "tt1442464:3:15",
+    "title": "Der dritte Valentinstag",
+    "season": 3,
+    "episode": 15,
+    "overview": "Frankie und Mike gehen mit Freunden am Valentinstag zum Essen aus, aber der unbedarfte Mike weigert sich, Frankie eine romantische Geste zu erweisen, was sie verärgert."
+   },
+   {
+    "id": "tt1442464:3:16",
+    "title": "Das Konzert",
+    "season": 3,
+    "episode": 16,
+    "overview": "Frankie ist fest entschlossen, für Sue Karten für ein Justin-Bieber-Konzert zu besorgen, und Mike trainiert mit Brick für den Wettbewerb im Buchstabieren in der Schule."
+   },
+   {
+    "id": "tt1442464:3:17",
+    "title": "Der Rollentausch",
+    "season": 3,
+    "episode": 17,
+    "overview": "Axl, Sue und Brick berufen ein Gespräch mit Frankie und Mike ein und verlangen eine Chance, ihre Aufgaben erledigen zu können, ohne dabei von ihren Eltern genervt zu werden."
+   },
+   {
+    "id": "tt1442464:3:18",
+    "title": "Das Schaltjahr",
+    "season": 3,
+    "episode": 18,
+    "overview": "Sue will ihren Schaltjahr-Geburtstag groß feiern, aber angesichts der Erfahrungen mit Frankie und Mikes Organisation von Feiern muss sie wohl ihre Erwartungen herunterschrauben."
+   },
+   {
+    "id": "tt1442464:3:19",
+    "title": "Der Zeitungsjunge",
+    "season": 3,
+    "episode": 19,
+    "overview": "Brick nimmt einen Job als Zeitungsjunge von einem alten Zeitungsmann  an, und Sue überzeugt sich selbst davon, dass eine Fernbeziehung mit Matt funktionieren wird."
+   },
+   {
+    "id": "tt1442464:3:20",
+    "title": "Die Aufgabe",
+    "season": 3,
+    "episode": 20,
+    "overview": "Sue findet eine verwandte Seele in der linkischen Schulberaterin Jane Marsh die sie anregt, sich neu zu erfinden - als Suki."
+   },
+   {
+    "id": "tt1442464:3:21",
+    "title": "Die Vertrauenslehrerin",
+    "season": 3,
+    "episode": 21,
+    "overview": "Sue findet eine verwandte Seele in der linkischen Schulberaterin Jane Marsh  die sie anregt, sich neu zu erfinden - als Suki."
+   },
+   {
+    "id": "tt1442464:3:22",
+    "title": "Die Damenwahl",
+    "season": 3,
+    "episode": 22,
+    "overview": "Das Pech verfolgt Brick, nachdem er ein verwünschtes vierblättriges Kleeblatt findet, und Axl ist entsetzt, als sein Freund Darrin  Sue zum Schulball einlädt."
+   },
+   {
+    "id": "tt1442464:3:23",
+    "title": "Der Spitzel",
+    "season": 3,
+    "episode": 23,
+    "overview": "Es ist, als hätte Frankie Augen im Hinterkopf, denn sie erwischt Sue und Axl bei Missetaten, aber in Wirklichkeit ist Brick ihr Spion."
+   },
+   {
+    "id": "tt1442464:3:24",
+    "title": "Die Hochzeitsfeier",
+    "season": 3,
+    "episode": 24,
+    "overview": "Im Finale der Staffel finden Frankie und Mike schockiert heraus, dass Mikes Bruder das Haus der Hecks für seine schnell herannahende Hochzeit ausgewählt hat - ohne vorher zu fragen."
+   },
+   {
+    "id": "tt1442464:4:1",
+    "title": "Der Duft des Sommers (1)",
+    "season": 4,
+    "episode": 1,
+    "overview": "Zum Auftakt der vierten Staffel macht Mike Frankies Pläne, den Zauber der Sommer ihrer Kindheit neu aufleben zu lassen, dadurch zunichte, dass er durchblicken lässt, dass Axl sein Liebling ist; Frankie versucht, den Kindern zu entlocken, welches Elternteil sie lieber mögen."
+   },
+   {
+    "id": "tt1442464:4:2",
+    "title": "Der Duft des Sommers (2)",
+    "season": 4,
+    "episode": 2,
+    "overview": "Zum Auftakt der vierten Staffel macht Mike Frankies Pläne, den Zauber der Sommer ihrer Kindheit neu aufleben zu lassen, dadurch zunichte, dass er durchblicken lässt, dass Axl sein Liebling ist; Frankie versucht, den Kindern zu entlocken, welches Elternteil sie lieber mögen."
+   },
+   {
+    "id": "tt1442464:4:3",
+    "title": "Die fristlose Kündigung",
+    "season": 4,
+    "episode": 3,
+    "overview": "Als Frankie plötzlich bei Ehlert Motors rausfliegt, nimmt sie sich fest vor, die Fehler der Vergangenheit dadurch zu vermeiden, dass sie nicht jeden miesen Job annimmt; stattdessen will sie eine Berufsausbildung beginnen, um eine richtige Karriere anzustreben."
+   },
+   {
+    "id": "tt1442464:4:4",
+    "title": "Der neue Tick",
+    "season": 4,
+    "episode": 4,
+    "overview": "Als Brick einen neuen Tick entwickelt, der sogar sein Flüstern übertrifft, legt der Schultherapeut Dr. Fulton Frankie und Mike nahe, ihm ein Haustier zu besorgen, zu dem er eine Beziehung aufbauen kann, was ihm dann wiederum helfen könnte, Beziehungen zu Menschen aufzubauen."
+   },
+   {
+    "id": "tt1442464:4:5",
+    "title": "Der Gartenschlauch",
+    "season": 4,
+    "episode": 5,
+    "overview": "Rita Glossner, die verkommene Nachbarin, ist zurück und macht den Hecks die Hölle heiß, als sie Frankie beschuldigt, ihren Gartenschlauch gestohlen zu haben."
+   },
+   {
+    "id": "tt1442464:4:6",
+    "title": "Der Zuckerschock",
+    "season": 4,
+    "episode": 6,
+    "overview": "Halloween kommt näher und den Hecks fährt der Schrecken in die Knochen, als Sue ihren Führerschein für begleitetes Fahren bekommt, da es für Frankie und Mike Zeit wird, ihr Fahrstunden zu geben."
+   },
+   {
+    "id": "tt1442464:4:7",
+    "title": "Der Safe",
+    "season": 4,
+    "episode": 7,
+    "overview": "Frankie gibt an ihrem ersten Tag in der Ausbildung zur Zahnarzthelferin ein schlechtes Beispiel vor der gesamten Klasse und der strengen Ausbilderin Mrs. Armwood ab. Außerdem: Da Axl durch seinen gebrochenen Fuß jede Chance auf ein Sportstipendium an einem College verlieren könnte, bestehen Frankie und Mike darauf, dass er mit einem Nachhilfelehrer seine Noten verbessert."
+   },
+   {
+    "id": "tt1442464:4:8",
+    "title": "Die Wunderheilung",
+    "season": 4,
+    "episode": 8,
+    "overview": "Frankie will zu Thanksgiving eine gute Tat begehen und lädt zwei Marines  den Feiertag bei ihrer Familie zu verbringen."
+   },
+   {
+    "id": "tt1442464:4:9",
+    "title": "Die Weihnachtsfrau",
+    "season": 4,
+    "episode": 9,
+    "overview": "Zu Weihnachten hilft der ahnungslose Mike seinem Bruder Rusty beim Unterstellen gestohlener Möbel, während Frankie eine Teilzeitstelle annimmt, um den Mitarbeiterrabatt zu ergattern."
+   },
+   {
+    "id": "tt1442464:4:10",
+    "title": "Die ersten zwanzig Jahre",
+    "season": 4,
+    "episode": 10,
+    "overview": "Der 20. Hochzeitstag nähert sich und Frankie befürchtet, dass Mike ihrer überdrüssig sein könnte und ihr absichtlich aus dem Weg geht. Außerdem: Sue versucht mit allen Mitteln, Axl und Brick dazu zu bewegen, ihr beim Ausrichten einer Hochzeitstagfeier für die Eltern zu helfen."
+   },
+   {
+    "id": "tt1442464:4:11",
+    "title": "Der Kurs für’s Leben",
+    "season": 4,
+    "episode": 11,
+    "overview": "Axl ist schockiert: Er und Sue sitzen beim Lebenserfahrungs-Unterricht in derselben Klasse. Es kommt noch schlimmer für den \"Ax-Man\", als er zusammen mit seiner Schwester für ein umfangreiches Klassenprojekt eingeteilt wird. Außerdem: Dr. Fulton Bricks Schultherapeut, will ihm beibringen, wie man mit anderen Schülern Kontakt aufnimmt, um Freunde zu gewinnen."
+   },
+   {
+    "id": "tt1442464:4:12",
+    "title": "Der besondere Tag",
+    "season": 4,
+    "episode": 12,
+    "overview": "Geplagt von Schuldgefühlen, weil sie nicht genügend Zeit mit ihren Kindern verbringen, beschließen Frankie und Mike, sich an einem langen Wochenende jeweils einen Tag lang um eines der Kinder zu kümmern."
+   },
+   {
+    "id": "tt1442464:4:13",
+    "title": "Der Typ von nebenan",
+    "season": 4,
+    "episode": 13,
+    "overview": "Mike ist sauer auf Frankie, als er entdeckt, dass sie einen Termin für ihn vereinbart hat."
+   },
+   {
+    "id": "tt1442464:4:14",
+    "title": "Das Lächeln",
+    "season": 4,
+    "episode": 14,
+    "overview": "Andere Schüler erhalten Bestätigungsschreiben von Colleges, dass sie dort angenommen wurden, Axl jedoch nicht; Frankie und Mike fangen an, sich Sorgen zu machen, dass ihr Sohn eventuell kein Sportstipendium ergattern konnte."
+   },
+   {
+    "id": "tt1442464:4:15",
+    "title": "Der vierte Valentinstag",
+    "season": 4,
+    "episode": 15,
+    "overview": "Der Valentinstag steht vor der Tür und Axl nebst Partnern Sean und Darrin wagen den nächsten Schritt mit Boss Co."
+   },
+   {
+    "id": "tt1442464:4:16",
+    "title": "Die Klassenfahrt",
+    "season": 4,
+    "episode": 16,
+    "overview": "Während Frankie sich auf die lieb gewordene jährliche Tradition vorbereit, sich die Oscarverleihung im Fernsehen anzuschauen, macht sie sich dennoch Sorgen um Brick, der ihr mitteilt, dass die Schule einen dreitägigen Busausflug nach Chicago veranstaltet; sie befürchtet, dass er durch seine Ticks in der Gruppe zum Außenseiter werden könnte."
+   },
+   {
+    "id": "tt1442464:4:17",
+    "title": "Der sechzehnte Geburtstag",
+    "season": 4,
+    "episode": 17,
+    "overview": "Nachdem sie unbeabsichtigt das Wohnzimmerfenster zerbrochen haben, beschließen Axl, Sue und Brick, die Schuld den berüchtigten Glossner-Kindern in die Schuhe zu schieben."
+   },
+   {
+    "id": "tt1442464:4:18",
+    "title": "Der Name",
+    "season": 4,
+    "episode": 18,
+    "overview": "Frankie büffelt für ihren Abschluss ihrer Ausbildung als Zahnarzthelferin; Janet Frankies Schwester, bietet sich als rettender Engel an, um im Haushalt der Hecks zu helfen. Das Durcheinander im Haus verschlägt Janet jedoch den Atem."
+   },
+   {
+    "id": "tt1442464:4:19",
+    "title": "Der Bachelor",
+    "season": 4,
+    "episode": 19,
+    "overview": "Frankie kann ihre Enttäuschung darüber, wen \"Der Bachelor\" als Gewinnerin auserwählt hat, nicht verbergen und bläst deswegen tagelang Trübsal; Mike will Sue abhärten, als sie dem Tennisteam der Schule beitritt und ihren Gegnern beim Spiel ständig Komplimente macht."
+   },
+   {
+    "id": "tt1442464:4:20",
+    "title": "Der neue Job",
+    "season": 4,
+    "episode": 20,
+    "overview": "Nach dem erfolgreichen Abschluss der Ausbildung zur Zahnarzthelferin begibt Frankie sich auf Arbeitssuche, wobei sie entdeckt, dass sie nicht recht weiß, wie sie sich selbst beschreiben soll."
+   },
+   {
+    "id": "tt1442464:4:21",
+    "title": "Die Pyjama-Party",
+    "season": 4,
+    "episode": 21,
+    "overview": "Nachdem Frankie auf Facebook entdeckt, dass Sue nicht besonders beliebt ist, erstellt sie unter einem Alias ein Profil (oder zwei oder drei) und beginnt damit, ihre Tochter so beliebt wie möglich zu machen."
+   },
+   {
+    "id": "tt1442464:4:22",
+    "title": "Der Abschlussball",
+    "season": 4,
+    "episode": 22,
+    "overview": "Der Muttertag nähert sich und Frankie möchte sicherstellen, dass Mike ihr etwas schenkt, was sie sich auch tatsächlich wünscht; sie teilt ihren Wunsch den Kindern mit, in der Hoffnung, dass zumindest eines der drei dem ahnungslosen Mike einen Tipp gibt."
+   },
+   {
+    "id": "tt1442464:4:23",
+    "title": "Der Straßengraben",
+    "season": 4,
+    "episode": 23,
+    "overview": "Frankie hat gelogen und muss einen Patienten davon überzeugen, dass sie Zahnärztin ist, was ihren neuen Chef, Dr. Goodwin total verwirrt."
+   },
+   {
+    "id": "tt1442464:4:24",
+    "title": "Die Reifeprüfung",
+    "season": 4,
+    "episode": 24,
+    "overview": "Die Schulabschlussfeier rückt immer näher und zwischen Frankie und Axl kommt es zu Spannungen, da er sich weigert, mit ihr die Party durchzusprechen, die sie für diesen besonderen Tag geplant hat. Außerdem: Sue hofft, dass es ihr im sechsten Anlauf gelingen wird, ihre Führerscheinprüfung zu bestehen."
+   },
+   {
+    "id": "tt1442464:5:1",
+    "title": "Der erste Collegetag",
+    "season": 5,
+    "episode": 1,
+    "overview": "Gegen Axls Wünsche besteht Frankie darauf, dass die gesamte Familie mitfährt, als er im Finale der fünften Staffel ins Studentenwohnheim umzieht."
+   },
+   {
+    "id": "tt1442464:5:2",
+    "title": "Das Leben ohne Axl",
+    "season": 5,
+    "episode": 2,
+    "overview": "Sue fühlt sich frei, weil Axl aus dem Haus ist, Brick vermeidet die Toilette in der Schule und Frankie ist eifersüchtig, dass Axl Mikes Anrufe und SMS beantwortet, aber nicht ihre."
+   },
+   {
+    "id": "tt1442464:5:3",
+    "title": "Die Kartoffel",
+    "season": 5,
+    "episode": 3,
+    "overview": "Sue findet einen Job, damit sie sich ein Auto leisten kann, Axl schläft zu Hause, um seinen Zimmergenossen an der Uni zu vermeiden, und Frankie und Mike werden zu Bricks Rektor zitiert."
+   },
+   {
+    "id": "tt1442464:5:4",
+    "title": "Episode 4",
+    "season": 5,
+    "episode": 4,
+    "overview": "In der 100. Folge der Serie feiert die Stadt Orson den 100. Gründungstag. Frankie und Mike dirigieren beim Umzug eine riesige schwebende Kuh, und Axl und seine Freunde gründen Boss Co. neu."
+   },
+   {
+    "id": "tt1442464:5:5",
+    "title": "Die Geisterstunde",
+    "season": 5,
+    "episode": 5,
+    "overview": "Sue organisiert eine SÃ©ance mit Freundinnen, Axl wird vom Football-Team gemobbt und von seiner eigenen Party ausgeschlossen und Brick versucht, ein Mädchen zu einem Tanz einzuladen."
+   },
+   {
+    "id": "tt1442464:5:6",
+    "title": "Der Sprung",
+    "season": 5,
+    "episode": 6,
+    "overview": "Frankie findet Trost darin, einen entlaufenen Hund zu retten und aufzunehmen, Sue wird tatsächlich ins Volleyball Team aufgenommen, und Axl ruft Brick zur Hilfe mit seinen Uni-Klassen."
+   },
+   {
+    "id": "tt1442464:5:7",
+    "title": "Der Tag der Geständnisse",
+    "season": 5,
+    "episode": 7,
+    "overview": "Frankies Eltern - und einige nicht eingeladene Gäste - tauchen zum Thanksgiving-Essen auf, und Axl versucht, den perfekten Moment zu finden, seinen Eltern schlechten Nachrichten mitzuteilen."
+   },
+   {
+    "id": "tt1442464:5:8",
+    "title": "Der Kuss",
+    "season": 5,
+    "episode": 8,
+    "overview": "Frankie und Mike planen ein romantisches Wochenende als Haussitter, aber technische Probleme machen dies schwer, und die verdorbenen Glossner-Kinder dringen in den Heck-Haushalt ein."
+   },
+   {
+    "id": "tt1442464:5:9",
+    "title": "Der Weihnachtsbaum",
+    "season": 5,
+    "episode": 9,
+    "overview": "Auf Heimatbesuch vom College würde Axl lieber seine Zeit mit Freunden statt mit Familie verbringen, und Sues allergische Reaktion auf den Weihnachtsbaum droht, die Feiertage zu ruinieren."
+   },
+   {
+    "id": "tt1442464:5:10",
+    "title": "Die Schlafstörung",
+    "season": 5,
+    "episode": 10,
+    "overview": "Frankie und Mike werden besorgt, als Brick plötzlich eine Anzahl vernunftwidriger Ängste entwickelt. Sue wird von dem Rüpel des Viertels sowohl abgestoßen als auch angezogen."
+   },
+   {
+    "id": "tt1442464:5:11",
+    "title": "Der Krieg der Hecks",
+    "season": 5,
+    "episode": 11,
+    "overview": "Sue versucht, Axls Streich - den Diebstahl des Kopfes des Schulmaskottchens - zu übertrumpfen. Frankies Chef, Dr. Goodwin, sucht ihre Freundschaft."
+   },
+   {
+    "id": "tt1442464:5:12",
+    "title": "Die Fahrgemeinschaft",
+    "season": 5,
+    "episode": 12,
+    "overview": "Als Frankie an der Reihe ist, die Kinder in die Schule zu fahren, befürchten Brick und seine Freunde, dass das ihre Chance auf die Teilnahme an der \"Pünktlichkeits-Party\" ruinieren wird."
+   },
+   {
+    "id": "tt1442464:5:13",
+    "title": "Das Buffet",
+    "season": 5,
+    "episode": 13,
+    "overview": "Die Hecks könnten ihre Chance auf ein \"All-You-Can-Eat-Buffet\" verpassen, als der neue Pastor sie zu einer Aussprache zwingt, nachdem sie seine Predigt mit einem Streit unterbrochen hatten."
+   },
+   {
+    "id": "tt1442464:5:14",
+    "title": "Die Auszeichnung",
+    "season": 5,
+    "episode": 14,
+    "overview": "Mike soll für sein 20-jähriges Jubiläum ausgezeichnet werden, will aber nicht hingehen. Sue heckt einen Plan aus, wie sie in der Schule bemerkt werden soll. Axl spürt ein Mädchen auf."
+   },
+   {
+    "id": "tt1442464:5:15",
+    "title": "Die Urlaubstage",
+    "season": 5,
+    "episode": 15,
+    "overview": "Mike wird gezwungen, Urlaub zu nehmen, kann sich aber nicht entspannen, solange Brick dabei ist. Frankie entdeckt, dass Axl während der Frühjahrsferien bei den Donahues gewohnt hat."
+   },
+   {
+    "id": "tt1442464:5:16",
+    "title": "Das geliehene Buch",
+    "season": 5,
+    "episode": 16,
+    "overview": "Frankie wird verhaftet, weil Brick ein Buch nicht in die Bibliothek zurückgebracht hat, und Sue ist nicht beeindruckt von Pastorin Tammy, der neuen Freundin von Pastor TimTom."
+   },
+   {
+    "id": "tt1442464:5:17",
+    "title": "Der Spaziergang",
+    "season": 5,
+    "episode": 17,
+    "overview": "Frankie und Mike stellen fest, dass sie mit anderen charmanter sind und mehr Spaß haben als zu Hause. Sue hat mehrere Dates für den Prom-Ball und Brick bittet Axl um Hilfe für einen Aufsatz."
+   },
+   {
+    "id": "tt1442464:5:18",
+    "title": "Der seltsame Geruch",
+    "season": 5,
+    "episode": 18,
+    "overview": "Mike erklärt sich widerwillig bereit, Sues Fußballteam zu trainieren, und Frankie findet heraus, dass der entsetzliche Geruch im Haus von Brick kommt."
+   },
+   {
+    "id": "tt1442464:5:19",
+    "title": "Die Windspiele",
+    "season": 5,
+    "episode": 19,
+    "overview": "Frankie fleht ihre Nachbarfeindin Rita Glossner an, ihr entsetzliches Windspiel zu entfernen. Sue informiert die Familie, dass sie und Darrin wieder miteinander ausgehen."
+   },
+   {
+    "id": "tt1442464:5:20",
+    "title": "Der Optimist",
+    "season": 5,
+    "episode": 20,
+    "overview": "Sue versucht, sich ein Stipendium für die Studienkosten zu verdienen, und Frankie muss die Erinnerungskarten für Dr. Goodwins Termine, die sie vergessen hatte, heimlich abschicken."
+   },
+   {
+    "id": "tt1442464:5:21",
+    "title": "Die Sprechzeiten",
+    "season": 5,
+    "episode": 21,
+    "overview": "Frankie richtet eine Sprechstunde für die Belange ihrer Kinder täglich zwischen 17 und 18 Uhr ein, und Mike hält ein waches Auge auf Darrin, damit dieser sich nichts mit Sue erlaubt."
+   },
+   {
+    "id": "tt1442464:5:22",
+    "title": "Der Buchstabensalat",
+    "season": 5,
+    "episode": 22,
+    "overview": "Sue schreibt sich für einen Wettbewerb um ein Auto ein, und Mike und sein unstetiger Bruder Rusty fahren mit Brick zu einem Buchstabierwettbewerb nach Chicago."
+   },
+   {
+    "id": "tt1442464:5:23",
+    "title": "Die falsche Route",
+    "season": 5,
+    "episode": 23,
+    "overview": "Im ersten Teil des zweiteiligen Staffelfinales zählt Sue ungeduldig die Tage bis zur Abfahrt zum Familienurlaub in Disney World, während Axl unruhig auf seine Semesternoten wartet."
+   },
+   {
+    "id": "tt1442464:5:24",
+    "title": "Die wundervolle Welt der Hecks",
+    "season": 5,
+    "episode": 24,
+    "overview": "Im zweiten Teil des Finales kommen die Hecks bei Disney World an und versuchen, trotz einer Welle von Missgeschicken, die die Reise bedrohen, eine positive Einstellung zu bewahren."
+   },
+   {
+    "id": "tt1442464:6:1",
+    "title": "Das Jahr der Sue",
+    "season": 6,
+    "episode": 1,
+    "overview": "Sue und Brick müssen sich anstrengen, um aufzuholen, als Frankie entdeckt, dass sie den ersten Schultag verpasst haben. Sue wird in der 1. Folge der 6. Staffel endlich ihre Zahnspange los."
+   },
+   {
+    "id": "tt1442464:6:2",
+    "title": "Die Zweitjobs",
+    "season": 6,
+    "episode": 2,
+    "overview": "Frankie und Mike sind zu Nebenjobs gezwungen, um sich ein gutes College für Sue zu leisten. Sue und Brad bemühen sich, ein sinnvolles Theaterstück namens \"The Loneliest Locker\" zu schaffen."
+   },
+   {
+    "id": "tt1442464:6:3",
+    "title": "Der Kaffee-Alarm",
+    "season": 6,
+    "episode": 3,
+    "overview": "Brick will zu einem Schultanz gehen. Axl muss sich für sein College-Hauptfach entscheiden, hat aber absolut keine Ahnung, was. Sue beginnt, Kaffee zu trinken, um reifer zu wirken."
+   },
+   {
+    "id": "tt1442464:6:4",
+    "title": "Der Tisch",
+    "season": 6,
+    "episode": 4,
+    "overview": "Zu Ehren ihres irgendwas um den 20. Hochzeitstags kaufen Frankie und Mike ein neues Esszimmerset online zum Schnäppchenpreis, während Axl und Hutch ihre eigene Studentenverbindung gründen."
+   },
+   {
+    "id": "tt1442464:6:5",
+    "title": "Die etwas andere Nacht",
+    "season": 6,
+    "episode": 5,
+    "overview": "An Halloween erschrecken Frankie und Mike, als sie herausfinden, dass Brick ein Mädchen zu Besuch hat, einfach, um Zeit mit ihm zu verbringen. Axl wird abends in der Bibliothek eingesperrt."
+   },
+   {
+    "id": "tt1442464:6:6",
+    "title": "Die Spüle",
+    "season": 6,
+    "episode": 6,
+    "overview": "Frankie muss den Abwasch mit dem Gartenschlauch machen, da die Küchenspüle aufgibt, Sue muss für eine gute Sportnote Tanzen lernen, Brick macht den Mäher kaputt und nimmt Rat von Axl an."
+   },
+   {
+    "id": "tt1442464:6:7",
+    "title": "Das große Essen",
+    "season": 6,
+    "episode": 7,
+    "overview": "Die Hecks feiern das Erntedankfest mit einem Restaurantbuffet."
+   },
+   {
+    "id": "tt1442464:6:8",
+    "title": "Die College-Tour",
+    "season": 6,
+    "episode": 8,
+    "overview": "Mike begleitet Sue auf eine College-Tour am Wochenende, und Frankie beeilt sich, um Axl beim ersten College-Football-Spiel zu sehen. Freunde der Familie helfen Brick mit einem Schulprojekt."
+   },
+   {
+    "id": "tt1442464:6:9",
+    "title": "Die Weihnachtsblockade",
+    "season": 6,
+    "episode": 9,
+    "overview": "Frankie entscheidet sich dieses Jahr für ein minimalistisches Weihnachten. Axl ruft Boss Co. für die Feiertage wieder ins Leben. Brick versucht, einen Familienweihnachtsbrief zu schreiben."
+   },
+   {
+    "id": "tt1442464:6:10",
+    "title": "Der ganz normale Wahnsinn",
+    "season": 6,
+    "episode": 10,
+    "overview": "Frankie ist begeistert, als Pam Staggs- das beliebteste Mädchen in der High School, das Frankie noch nie angeschaut hat - wieder nach Orson zieht und sie nach Hause einlädt."
+   },
+   {
+    "id": "tt1442464:6:11",
+    "title": "Der Partyschreck",
+    "season": 6,
+    "episode": 11,
+    "overview": "Um einen alten Gehaltsscheck einzulösen, muss Frankie einen Tag bei Ehlert Motors arbeiten, während Sue Teilzeit im Steinbruch arbeitet und Mikes Vater versucht, Axl zu überreden, zu helfen."
+   },
+   {
+    "id": "tt1442464:6:12",
+    "title": "Die Zugfahrt",
+    "season": 6,
+    "episode": 12,
+    "overview": "Als die Hecks erfahren, dass Tante Edie verstorben ist, fahren sie mit dem Zug nach South Dakota, um sie zu ihrer letzten Ruhestätte zu bringen."
+   },
+   {
+    "id": "tt1442464:6:13",
+    "title": "Der sechste Valentinstag",
+    "season": 6,
+    "episode": 13,
+    "overview": "An Valentinstag sorgt sich Brick darüber, seine schrullige Freundin zu küssen. Darrin plant eine besondere Schnitzeljagd für Sue und Axl fragt sich, ob er Devin etwas schenken soll."
+   },
+   {
+    "id": "tt1442464:6:14",
+    "title": "Die Antwort",
+    "season": 6,
+    "episode": 14,
+    "overview": "Die Hecks erfahren von Darrins Heiratsantrag an Sue und ihre Antwort. Unterdessen versucht Axl, seinen Psych-Grundkurs zu verwenden, um Brick von allen seinen Eigenheiten zu heilen."
+   },
+   {
+    "id": "tt1442464:6:15",
+    "title": "Der vergessene Geburtstag",
+    "season": 6,
+    "episode": 15,
+    "overview": "Frankie fühlt sich schuldig, als sie merkt, dass sie und die Familie Bricks 13. Geburtstag vergessen haben, der vor drei Monaten war."
+   },
+   {
+    "id": "tt1442464:6:16",
+    "title": "Der Flirt",
+    "season": 6,
+    "episode": 16,
+    "overview": "Frankie hat Angst, dass ihr unschuldiger Flirt mit Axls Freund falsch ausgelegt wurde. Frankies Vater bittet Mike, ihm heimlich beim Lernen für die Führerscheinprüfung zu helfen."
+   },
+   {
+    "id": "tt1442464:6:17",
+    "title": "Das lange Warten",
+    "season": 6,
+    "episode": 17,
+    "overview": "Frankie und Sue warten ängstlich darauf, herauszufinden, ob Sue es ins College geschafft hat. Brick versucht, einen Roman zu schreiben. Die Familie erwischt Mike beim Rocken in seinem Auto."
+   },
+   {
+    "id": "tt1442464:6:18",
+    "title": "Der Infiltrator",
+    "season": 6,
+    "episode": 18,
+    "overview": "Während Frankie versucht, einem sozial unbeholfen Brick auf einem Schulausflug Freunde zu finden, versucht Axl, Devin zu beeindrucken, indem er vorgibt, dass er und Sue beste Freunde sind."
+   },
+   {
+    "id": "tt1442464:6:19",
+    "title": "Der Sombrero",
+    "season": 6,
+    "episode": 19,
+    "overview": "Frankie wählt einen unorthodoxen Ansatz, um einen heftigen Streit zwischen Sue und Axl zu schlichten. Mike ist schockiert, als er erfährt, dass Brick zum Sportler des Monats gekürt wurde."
+   },
+   {
+    "id": "tt1442464:6:20",
+    "title": "Das erkämpfte Bier",
+    "season": 6,
+    "episode": 20,
+    "overview": "Axl wird 21, benimmt sich aber wie ein Kind, als er sich weigert, nach Hause zu kommen, um Mike bei einem Projekt zu helfen. Brick wird zum Mini-Axl, als er Frankie gegenüber unhöflich ist."
+   },
+   {
+    "id": "tt1442464:6:21",
+    "title": "Der Heilungsprozess",
+    "season": 6,
+    "episode": 21,
+    "overview": "Frankie und Mike befinden sich in der Mitte eines Familienstreites zwischen Frankies Vater und seinem entfremdeten Bruder Dutch"
+   },
+   {
+    "id": "tt1442464:6:22",
+    "title": "Die Gebrüder Heck",
+    "season": 6,
+    "episode": 22,
+    "overview": "Frankie und Mike planen einen romantischen Abend, schlafen aber beim Film ein. Axl und Brick wollen den nächsten Hit erfinden. Sue wird von einem muskulösen Typen zum Schulball gebeten."
+   },
+   {
+    "id": "tt1442464:6:23",
+    "title": "Der große Ramsch",
+    "season": 6,
+    "episode": 23,
+    "overview": "Frankie hat Lust auf \"High Tea\" am Muttertag und Mike befiehlt den Kindern, sich bei der Auswahl eines tollen Geschenks für Frankie Mühe zu geben."
+   },
+   {
+    "id": "tt1442464:6:24",
+    "title": "Die Abschlussfeier",
+    "season": 6,
+    "episode": 24,
+    "overview": "Unerwartete Ereignisse drohen, Sues Abschluss zu ruinieren. Brick erhält die Chance, eine Klasse zu überspringen. Axl befürchtet zum Staffelende, seine Freundin habe das Interesse verloren."
+   },
+   {
+    "id": "tt1442464:7:1",
+    "title": "Das Überlebenstraining",
+    "season": 7,
+    "episode": 1,
+    "overview": "Sue und Brick müssen schleunigst aufholen, als Frankie feststellt, dass sie den ersten Schultag verpasst haben. Und Sue wird in der 1. Folge der 7. Staffel endlich ihre Zahnspange los."
+   },
+   {
+    "id": "tt1442464:7:2",
+    "title": "Der Nesthocker",
+    "season": 7,
+    "episode": 2,
+    "overview": "Während Sue nervös die Ankunft ihrer Uni-Zimmerkollegin erwartet, wird das Haus von Axl und Hutch von Ameisen überrannt. Brick bekommt einen eigenen Leibwächter für die Schule."
+   },
+   {
+    "id": "tt1442464:7:3",
+    "title": "Das Hawaii-Hemd",
+    "season": 7,
+    "episode": 3,
+    "overview": "Frankie ist schockiert, als der Flanell liebende Mike beschließt, ein Hawaiihemd zu tragen. Sue erschreckt Devin als sie versehentlich enthüllt, dass Axl in sie verliebt ist."
+   },
+   {
+    "id": "tt1442464:7:4",
+    "title": "Die Windel-Idee",
+    "season": 7,
+    "episode": 4,
+    "overview": "Frankie ist schockiert, als Mike sich an einem der verrückten Pläne seines Bruders beteiligen will, und Sue beschließt, in ihrem Auto zu wohnen, um von ihrer Zimmergenossin wegzukommen."
+   },
+   {
+    "id": "tt1442464:7:5",
+    "title": "Die Hoffnung stirbt zuletzt",
+    "season": 7,
+    "episode": 5,
+    "overview": "Als Mike noch stiller und reserviert als normal wird, bittet Frankie Pastor TimTom (PAUL HIPP), herauszufinden, was los ist. Sue verliert Brick am College."
+   },
+   {
+    "id": "tt1442464:7:6",
+    "title": "Der Zeitreisende und der Sensenmann",
+    "season": 7,
+    "episode": 6,
+    "overview": "An Halloween finden sich die Hecks in ihren eigenen Twilight Zone-Episoden wieder, wobei Brick jede Episode vorstellt."
+   },
+   {
+    "id": "tt1442464:7:7",
+    "title": "Das Magen-Darm-Virus",
+    "season": 7,
+    "episode": 7,
+    "overview": "Frankies Mutter beschließt, ihre Tochter zur Homecoming-Tailgateparty zu begleiten, und blamiert sie dabei. Und Mike hofft, dass Brick ihm helfen wird, den Beanbag-Wettbewerb zu gewinnen."
+   },
+   {
+    "id": "tt1442464:7:8",
+    "title": "Das ganz andere Thanksgiving",
+    "season": 7,
+    "episode": 8,
+    "overview": "Die Hecks feiern Thanksgiving nicht, als Frankie herausfindet, dass sie bis Januar keine Arbeit hat und während der Feiertage bei Heritage Village arbeiten muss."
+   },
+   {
+    "id": "tt1442464:7:9",
+    "title": "Die Tagung",
+    "season": 7,
+    "episode": 9,
+    "overview": "Frankie lädt Mike auf eine bezahlte Reise nach Des Moines ein, wo sie an einer Zahnarztkonvention teilnehmen muss. Axl sagt Sue, dass er in ihrem Zimmer im Studentenwohnheim wohnen wird."
+   },
+   {
+    "id": "tt1442464:7:10",
+    "title": "Der Foto-Kirchen-Weihnachtswahnsinn",
+    "season": 7,
+    "episode": 10,
+    "overview": "Frankie beschließt, nicht in die Kirche zu gehen und einen Weihnachtsgottesdienst im TV anzusehen, aber eine Serie von Ereignissen macht den Abend alles andere als friedlich."
+   },
+   {
+    "id": "tt1442464:7:11",
+    "title": "Der Beginn der Selbstständigkeit",
+    "season": 7,
+    "episode": 11,
+    "overview": "Sue nimmt in der Hoffnung auf soziale Akzeptanz am Aufnahmeritual in die Studentinnenverbindung des College teil, während Axl versucht, Mike in soziale Medien einzuführen."
+   },
+   {
+    "id": "tt1442464:7:12",
+    "title": "Die Jammerlappen",
+    "season": 7,
+    "episode": 12,
+    "overview": "Axl bekommt einen Eindruck von der realen Welt, als sein erster Tag als Praktikant nicht wie geplant verläuft. Sues Professor  fordert sie auf, ihre Denkweise zu erweitern."
+   },
+   {
+    "id": "tt1442464:7:13",
+    "title": "Der falsche Fuffziger",
+    "season": 7,
+    "episode": 13,
+    "overview": "Mike fühlt sich über schuldig darüber, Frankies 50. Geburtstag zu lange vergessen zu haben, und bittet Axl und Brick, ihm zu helfen, eine Überraschungsparty für sie zu schmeißen."
+   },
+   {
+    "id": "tt1442464:7:14",
+    "title": "Der Jungfilmer",
+    "season": 7,
+    "episode": 14,
+    "overview": "Brick wird zum tyrannischen Regisseur für ein Schulprojekt; Sues neue Mitbewohnerin geht auf Einkaufstour und Sue soll die Hälfte bezahlen. Axls Chef vertraut sich ihm an."
+   },
+   {
+    "id": "tt1442464:7:15",
+    "title": "Der Kinobesuch",
+    "season": 7,
+    "episode": 15,
+    "overview": "Frankie und Mike nehmen Brick zum ersten Mal ins Kino mit, während Sue meint, sie hätte eine Chance, Logans  Freundin zu werden."
+   },
+   {
+    "id": "tt1442464:7:16",
+    "title": "Die Männer-Jagd",
+    "season": 7,
+    "episode": 16,
+    "overview": "Mike versucht, Brick zu helfen, zu einem verantwortungsbewussten Mann zu werden. Sue versucht, einen Freund zu finden, und Axl und Hutch finden ein neues Zuhause - in einem Wohnmobil."
+   },
+   {
+    "id": "tt1442464:7:17",
+    "title": "Die Weisheit der Zähne",
+    "season": 7,
+    "episode": 17,
+    "overview": "Frankie freut sich darauf, ihre Beziehung zu Sue und Axl wieder zu verstärken und sie bemuttern zu können, da sie beide von ihren Weisheitszahnoperationen genesen müssen."
+   },
+   {
+    "id": "tt1442464:7:18",
+    "title": "Der Urlaub mit den Donahues",
+    "season": 7,
+    "episode": 18,
+    "overview": "Die Donahues fahren mit den Hecks in den Frühlingsurlaub nach Kentucky, aber das verläuft nicht so reibungslos wie geplant."
+   },
+   {
+    "id": "tt1442464:7:19",
+    "title": "Die Tiefschläge",
+    "season": 7,
+    "episode": 19,
+    "overview": "Sue verguckt sich in einen ihrer College-Professoren, während Frankie und Mike die ebenso skurrilen Eltern von Bricks Freundin Cindy kennenlernen."
+   },
+   {
+    "id": "tt1442464:7:20",
+    "title": "Die Produktbewertung",
+    "season": 7,
+    "episode": 20,
+    "overview": "Frankie nimmt eine defensive Haltung ein, als sie Sue und ihren neuen Freund Jeremy den Schulaktivisten, kennenlernt. Axl denkt darüber nach, mit dem Football aufzuhören."
+   },
+   {
+    "id": "tt1442464:7:21",
+    "title": "Die lang ersehnte Veranda",
+    "season": 7,
+    "episode": 21,
+    "overview": "Frankie findet es schwer, auf ihrer neuen Gartenveranda zu entspannen, als nebenan laute Nachbarn einziehen. Axl und Hutch machen aus ihrem Wohnmobil einen Käsesandwichstand auf Rädern."
+   },
+   {
+    "id": "tt1442464:7:22",
+    "title": "Der Nicht-Mutter-Tag",
+    "season": 7,
+    "episode": 22,
+    "overview": "Frankie erlässt ihrer Familie den diesjährigen Muttertag, aber besteht darauf, dass jeder den anderen etwas Gutes tun, nachdem sie von einem Fremden nett behandelt wird."
+   },
+   {
+    "id": "tt1442464:7:23",
+    "title": "Die Heck-Suche",
+    "season": 7,
+    "episode": 23,
+    "overview": "Axl und Sue kommen in den Sommerferien nach Hause. Frankie und Mike wollen ihnen vorschreiben, wann sie zuhause sein müssen. Brick will seine Konkurrenz für die Schul-Abschiedsrede kennen."
+   },
+   {
+    "id": "tt1442464:7:24",
+    "title": "Der Augenblick im Rampenlicht",
+    "season": 7,
+    "episode": 24,
+    "overview": "Im 7. Staffelfinale will Frankie sicherstellen, dass Brick zu seinem Mittelschulabschluss ein Lied vorsingt, während Axl von einer 10-jährigen Version seiner selbst verspottet wird."
+   },
+   {
+    "id": "tt1442464:8:1",
+    "title": "Der harte Kern",
+    "season": 8,
+    "episode": 1,
+    "overview": "In der 1. Folge der Staffel lernen Frankie und Mike endlich April, Axls Liebe seines Lebens, kennen; Sue will ihr Hauptfach zu Drama wechseln und Brick will sein Image in der Schule ändern."
+   },
+   {
+    "id": "tt1442464:8:2",
+    "title": "Die bittere Pille",
+    "season": 8,
+    "episode": 2,
+    "overview": "Sue ist an ihrem ersten College-Tag irritiert, weil ihr Name auf keiner der Kurslisten auftaucht und Hutch ist enttäuscht von Axl, weil der nur noch Zeit mit April verbringt. Kommt es nun zum Bruch zwischen den beiden Freunden?"
+   },
+   {
+    "id": "tt1442464:8:3",
+    "title": "Die überflüssige Farbe",
+    "season": 8,
+    "episode": 3,
+    "overview": "Axl ist bis über beide Ohren in April verliebt und genießt deshalb bei seinen Eltern Narrenfreiheit. Sue verbringt das Wochenende zu Hause bei ihrer Familie. Doch Brick weigert sich, Sues Zimmer, das er vorübergehend bezogen hat, zu räumen. Ein weiterer Streit bahnt sich an, als Frankie von ihren Kindern erfährt, dass diese im Fall einer Trennung ihrer Eltern lieber bei Mike wohnen würden als bei ihr. Frankie ist von der Aussage tief getroffen, was sie jedoch nie zugeben würde."
+   },
+   {
+    "id": "tt1442464:8:4",
+    "title": "Der Fehlkauf",
+    "season": 8,
+    "episode": 4,
+    "overview": "Sue hat genug vom Leben im Collegewohnheim. Außerdem will sie ihren Freund Jeremy loswerden. Dafür fragt sie Axl um Rat, der ein paar interessante Tipps auf Lager hat. Brick versucht derweil, in der High-School Anschluss zu finden. Doch sein Vorhaben gestaltet sich schwieriger als gedacht. Frankie hat sich neue Unterwäsche gekauft. Als sie die provokante Aufschrift bemerkt, will sie das Stück sofort umtauschen. Die Reaktion der Verkäuferin gefällt Frankie jedoch gar nicht."
+   },
+   {
+    "id": "tt1442464:8:5",
+    "title": "Der große Crash",
+    "season": 8,
+    "episode": 5,
+    "overview": "Brick ist überglücklich: Heute ist sein 15. Geburtstag, und er darf endlich in Begleitung Auto fahren. Bei einer rasanten Fahrt mit Bruder Axl kommt es allerdings zu einem Crash mit einer großen Plastik-Kuh, dem beliebten Wahrzeichen der Stadt Orson. Die Brüder verheimlichen jedoch den Unfall, woraufhin ein Bürger-Sonderkommando gegründet wird, das herausfinden soll, wer hinter dieser Gräueltat steckt."
+   },
+   {
+    "id": "tt1442464:8:6",
+    "title": "Das Familienfoto",
+    "season": 8,
+    "episode": 6,
+    "overview": "Kurz vor Thanksgiving ist Frankie wie jedes Jahr im Stress. Dazu kommt, dass Axl seine Freundin April mitbringen will. Als sie jedoch erfährt, dass die beiden lieber bei Aprils Familie feiern wollen, ist Frankie todunglücklich. Brick ergattert einen Job in dem Imbiss, in dem auch Sue arbeitet. Das gefällt Sue überhaupt nicht, und es kommt zu vielen Reibereien zwischen den Geschwistern."
+   },
+   {
+    "id": "tt1442464:8:7",
+    "title": "Das laute Schweigen",
+    "season": 8,
+    "episode": 7,
+    "overview": "Axl redet nicht mehr mit Frankie, die offen äußerte, seine Freundin nicht zu mögen. Obwohl sie stinksauer ist, versucht sie Axl eine versöhnliche Mail zu schreiben, was ihr schwerer fällt als gedacht. Die Streitigkeiten zu Hause belasten auch Brick, der einen neuen Tick entwickelt und zum Direktor zitiert wird. Derweil lebt Sue gemeinsam mit 20 Studenten in einem trostlosen Loch, das sie „Parkdeck“ nennen. Als ihr Freund Brad überraschend auftaucht, soll sich das ändern."
+   },
+   {
+    "id": "tt1442464:8:8",
+    "title": "Die Stufen",
+    "season": 8,
+    "episode": 8,
+    "overview": "Mike stolpert auf seiner Arbeitsstelle drei Stufen herunter und fällt hin. Obwohl er sich nicht verletzt, deutet ein Beauftragter der Berufsgenossenschaft dies als einen akuten Arbeitsunfall und setzt Sicherheitsvorkehrungen an. Währenddessen bittet Nachbarin Rita Frankie, sie zu einem geheimen Ort zu fahren. Aus der kurzen Fahrt werden 863 Kilometer und Frankie ist sich nicht sicher, ob es sich womöglich um eine Entführung handeln könnte."
+   },
+   {
+    "id": "tt1442464:8:9",
+    "title": "Der überraschte Bräutigam",
+    "season": 8,
+    "episode": 9,
+    "overview": "An Weihnachten versöhnt sich Axl endlich mit Frankie. Das Familienglück währt jedoch nicht lange, als Axls großes Geheimnis gelüftet wird. Die Nachbarin Dierdre liefert ihre drei kleinen Kinder bei den Hecks ab. Brick wird wider Willen zum neuen Babysitter auserkoren und versucht verzweifelt, sich dieser unliebsamen Aufgabe zu entledigen."
+   },
+   {
+    "id": "tt1442464:8:10",
+    "title": "Der Fluchtversuch",
+    "season": 8,
+    "episode": 10,
+    "overview": "Die Hecks nutzen die Neujahrsfeiertage, um einen bereits bezahlten Gutschein für ein „Escape Room“-Spiel einzulösen. Die spitzen Bemerkungen der Donahues wecken den Ehrgeiz in ihnen, die Bestzeit der Nachbarn in diesem Spiel zu unterbieten. Brick lernt dabei sein vermeintliches Idol kennen, Sue muss ein Geheimnis offenbaren, und Mike erfährt von Frankies Träumen, in denen sie mit Frank Sinatra rummacht."
+   },
+   {
+    "id": "tt1442464:8:11",
+    "title": "Die geschenkte Putzfrau",
+    "season": 8,
+    "episode": 11,
+    "overview": "Frankie gewinnt bei einem Preisausschreiben für einen Monat eine Gratis-Putzfrau. Die ersten Haushaltshilfen sind mit dem verwahrlosten Haus jedoch schnell überfordert und geben auf. Währenddessen macht sich Mike Sorgen um seinen Vater, der wie ein Messie haust und unzählige Dinge bunkert. Daher sucht er für ihn ein hübsches Pflegeheim, doch da hat er die Rechnung ohne seinen Vater gemacht…"
+   },
+   {
+    "id": "tt1442464:8:12",
+    "title": "Die Lala-Band",
+    "season": 8,
+    "episode": 12,
+    "overview": "Vier Monate vor seinem Abschluss ist Axl auf Jobsuche. Seine erste Absage zerstört jedoch sein Selbstbewusstsein derart, dass er sich im Wohnwagen dahinvegetieren sieht. Trotz Gesangsdefiziten will Sue mit ihrer Gruppe an einem Wettbewerb teilnehmen. Brad springt als Frontmann ein und versucht zu retten, was zu retten ist. Derweil versucht Brick, seiner Freundin Cindy das Lesen schmackhaft zu machen, denn wenn sie das nicht liebt, kann sie auch ihn nicht lieben.\n\nEnglish Suomeksi Deutsch Italiano Español Français"
+   },
+   {
+    "id": "tt1442464:8:13",
+    "title": "Die verschrumpelten Rosinen",
+    "season": 8,
+    "episode": 13,
+    "overview": "Frankie erfährt bei einer routinemäßigen Ultraschalluntersuchung, dass ihre Eierstöcke nicht mehr funktionsfähig sind. Daraufhin bricht sie zusammen, da sie keine Kinder mehr bekommen kann, obwohl die Kinderplanung schon längst abgeschlossen ist. Sue ist derweil in ihren Kumpel verknallt, der auf ihre beste Freundin zu stehen scheint, und Brick plagt sich mit den Mitgliedern seines Typographen-Clubs herum, die nur wegen eines positiven Eintrags im Zeugnis am Kurs teilnehmen."
+   },
+   {
+    "id": "tt1442464:8:14",
+    "title": "Der Aufstand der Kinder",
+    "season": 8,
+    "episode": 14,
+    "overview": "Bei den Hecks geht es wieder einmal drunter und drüber: Aufgrund eines Wasserschadens im Keller streiten sich Mike und Frankie ununterbrochen. Die Kinder versuchen, ihre Eltern zu belehren und sich aus der Situation Vorteile zu verschaffen. Keiner rechnet damit, zu welchen positiven Nebeneffekten die Panne führt."
+   },
+   {
+    "id": "tt1442464:8:15",
+    "title": "Die Verzahnung",
+    "season": 8,
+    "episode": 15,
+    "overview": "Frankie versucht Mike zu überreden, seine Zahnschmerzen bei Dr. Goodwin behandeln zu lassen. Um sich der Prozedur zu entziehen, verstrickt sich Mike gemeinsam mit dem Zahnarzt immer tiefer in einem Lügengebilde, aus dem sie nicht mehr herauskommen. Währenddessen versuchen Axl und seine Freunde, am Ende ihres letzten Jahres den legendären Winnebago zu verkaufen, und Sue gibt ihr Bestes, ihrem Schwarm deutlich zu machen, dass sie auf ihn steht."
+   },
+   {
+    "id": "tt1442464:8:16",
+    "title": "Die Bessere gewinnt",
+    "season": 8,
+    "episode": 16,
+    "overview": "Anstatt auf den Bahamas zu relaxen, verbringt Lexie ihre Frühlingsferien bei den Hecks. Schnell wird klar weshalb: Sie ist in Axl verknallt. Mike hat die High-School-Sportlehrerin Babbitt für das Steinbruch-Softball-Team engagiert, die prompt das Kommando übernimmt. Frankie versucht derweil verzweifelt, eine Andeutung der Nachbarin zu entschlüsseln. Was hat wohl ihre Familie geleistet, auf das sie stolz sein kann?"
+   },
+   {
+    "id": "tt1442464:8:17",
+    "title": "Der faule Zauber",
+    "season": 8,
+    "episode": 17,
+    "overview": "Auf einer Party trifft Axl auf seine Ex-Freundinnen Cassidy, Devin und Ashley. Mit allen dreien trifft er sich noch einmal, um herauszufinden, warum es damals nicht geklappt hat. Zu allem Übel will er auch mit April klar Schiff machen. Sue ist derweil auf einem Uni-Ball eingeladen. Obwohl sie zwei Kavaliere hat, verprellt sie beide und wird am Ende von einem unerwarteten Date ausgeführt."
+   },
+   {
+    "id": "tt1442464:8:18",
+    "title": "Der Klempner-Klau",
+    "season": 8,
+    "episode": 18,
+    "overview": "Nach einem Wasserrohrbruch suchen die Hecks händeringend nach einem Klempner, der höchstens 20 Dollar verlangt. Mikes Wahl fällt auf den Handwerker von Bill, der das allerdings gar nicht gut findet. Bevor Axl das College verlässt, möchte Brick mit seinem großen Bruder ein richtiges Party-Wochenende erleben, und Frankie versucht mit allen Mitteln herauszufinden, in wen Sue verknallt ist."
+   },
+   {
+    "id": "tt1442464:8:19",
+    "title": "Der vertauschte Brick",
+    "season": 8,
+    "episode": 19,
+    "overview": "Bricks Konfirmation findet mit zwei Jahren Verspätung doch noch statt. Ein Crashkurs in einem Bibelseminar soll ihm schnell alle Inhalte vermitteln. Dort lernt er Blake kennen, den Jungen, mit dem er bei der Geburt vertauscht wurde und daher die ersten vier Wochen seines Lebens bei anderen Eltern verbrachte. Sue versucht derweil, ihre beste Freundin Lexie vom vermeintlichen Liebeskummer abzulenken. Von einem entscheidenden Detail weiß sie allerdings noch nichts."
+   },
+   {
+    "id": "tt1442464:8:20",
+    "title": "Die Freischwimmer",
+    "season": 8,
+    "episode": 20,
+    "overview": "Mike richtet mit viel Mühe den Pool für die Kinder her, die aber nicht mehr daran interessiert sind, im Wasser zu planschen. Als er daraufhin den Pool entsorgen will, können sich Sue und Brick nicht von ihren Kindheitserinnerungen trennen. Währenddessen stehen bei Axl erneut Bewerbungsgespräche an und er leiht sich dafür den Beerdigungsanzug seines Vaters. Da er wieder ohne Job nach Hause kommt, beschließt Frankie, mit ihm shoppen zu gehen."
+   },
+   {
+    "id": "tt1442464:8:21",
+    "title": "Die Mucki-Bude",
+    "season": 8,
+    "episode": 21,
+    "overview": "Mike entpuppt sich wie jedes Jahr als echter Geburtstagsmuffel und möchte weder Gratulationen noch Geschenke entgegennehmen. Trotzdem lässt sich Sue etwas Besonderes einfallen und rechnet dabei nicht mit der Reaktion ihres Vaters. Brick hat es derweil satt, dass seine Freundin nicht nur größer, sondern auch stärker ist. Daher versucht er sich mit Hilfe von Axl, Muskeln anzutrainieren."
+   },
+   {
+    "id": "tt1442464:8:22",
+    "title": "Das allerletzte Ende",
+    "season": 8,
+    "episode": 22,
+    "overview": "Auf dem Campus herrscht ausgelassene Partylaune, denn alle haben ihre Abschlussprüfungen hinter sich gebracht – außer Axl. Der hat seine Prüfung verpasst und tut jetzt alles dafür, um sie nachschreiben zu dürfen. Beim Rest der Familie hingegen könnte es nicht besser laufen: Die angenehmen Dinge des Lebens fliegen ihnen nur so zu. Aber die Glückssträhne währt gerade einmal einen Tag."
+   },
+   {
+    "id": "tt1442464:8:23",
+    "title": "Der Kampf ums Fliegen",
+    "season": 8,
+    "episode": 23,
+    "overview": "Beim Einparken berührt Sue einen stehenden Wagen und hinterlässt einen kaum sichtbaren Kratzer. Gewissenhaft hinterlässt sie nicht nur einen, sondern gleich 15 Zettel und wartet angespannt auf den Anruf des Fahrers. Währenddessen erzählt Axl seinen Eltern von einer geplanten Europa-Reise. Mike ist strikt dagegen, doch Frankie schafft es, ihn davon zu überzeugen, dass Axl raus aus Orson und die Welt erkunden muss."
+   },
+   {
+    "id": "tt1442464:9:1",
+    "title": "Die Zeitkapsel",
+    "season": 9,
+    "episode": 1,
+    "overview": "Die Familie freut sich auf Axls Rückkehr von seiner Europa-Rundreise. Doch hat er einige Eigenarten dort angenommen, die Frankie und Mike in den Wahnsinn treiben. Auch seine fehlende Motivation, sich einen Job zu suchen, trägt dazu bei. Dabei sind Frankies Nerven sowieso schon angespannt, denn sie versucht, das Vermächtnis der Familie in einer Zeitkapsel zu hinterlassen, doch scheint keiner ihr Interesse daran zu teilen."
+   },
+   {
+    "id": "tt1442464:9:2",
+    "title": "Die Fress-Monster",
+    "season": 9,
+    "episode": 2,
+    "overview": "Axl hat einen Job gefunden: Er ist jetzt Busfahrer – was Mike und Frankie gar nicht gefällt. Doch Frankie wird schnell abgelenkt von ihrer Nachbarin Nancy, als sie herausfindet, dass sie ihre alten Sachen gegen leckeres Essen tauschen kann. Derweil hat Sue Probleme an der Uni, denn ihre neue Wohnung ist bereits belegt …"
+   },
+   {
+    "id": "tt1442464:9:3",
+    "title": "Das Schlammloch",
+    "season": 9,
+    "episode": 3,
+    "overview": "Mike will endlich das gigantische Schlammloch, das der Swimmingpool hinterlassen hat, zuschütten und bepflanzen. Das Wochenende ist jedoch komplett verplant. Axl möchte nämlich, dass seine und Lexies Eltern sich endlich kennenlernen. Die Freude über ein gemeinsames Essen hält sich allerdings in Grenzen, denn Frankie und Mike sind besorgt, dass die Unterschiede zwischen ihnen und den stinkreichen Brooks’ zu groß sind."
+   },
+   {
+    "id": "tt1442464:9:4",
+    "title": "Das Mörderhaus",
+    "season": 9,
+    "episode": 4,
+    "overview": "Es ist wieder Halloween und es wird gruseliger denn je: Frankie findet heraus, dass in ihrem eigenen Haus eine Frau gestorben ist. Frankie und Brick vermuten, dass es sich um Mord handelt, und da der Fall nie geklärt wurde, müssen sie die Aufklärung selbst in die Hand nehmen."
+   },
+   {
+    "id": "tt1442464:9:5",
+    "title": "Die Streithammel",
+    "season": 9,
+    "episode": 5,
+    "overview": "Fast hätten Mike und Frankie ihre Silberhochzeit vergessen, aber jetzt wird gefeiert! Sue hat die Planung übernommen, doch das erste Mal wehrt sie sich dagegen, immer wieder ausgenutzt zu werden, was in einen riesigen Streit ausartet, der sich auf alle überträgt."
+   },
+   {
+    "id": "tt1442464:9:6",
+    "title": "Der Haustyrann",
+    "season": 9,
+    "episode": 6,
+    "overview": "Frankies Mutter Pat wird aus dem Krankenhaus entlassen. Sie bleibt zunächst bei ihrer Tochter und deren Familie, und treibt sie langsam aber sicher in den Wahnsinn. Sue und Sean versuchen sich unterdessen zu verkuppeln. Merken sie noch rechtzeitig, dass sie eigentlich die Richtigen füreinander sind?"
+   },
+   {
+    "id": "tt1442464:9:7",
+    "title": "Der letzte Cent",
+    "season": 9,
+    "episode": 7,
+    "overview": "Axl, Sue und Brick müssen an Thanksgiving eine wichtige Entscheidung treffen: Einer von ihnen wird gefeuert, doch sie sollen selbst entscheiden, wer von ihnen daran glauben muss. Die Diskussion führen sie auf der Fahrt zum Thanksgiving-Dinner – doch natürlich ist die Fahrt keine gewöhnliche und kostet die Hecks ihren letzten Cent."
+   },
+   {
+    "id": "tt1442464:9:8",
+    "title": "Die magischen Hände",
+    "season": 9,
+    "episode": 8,
+    "overview": "Brick wittert seine Chance, Lilah, die neue Schülerin, für sich zu gewinnen und lädt sie zu sich nach Hause ein – aber erst nachdem er für seine Eltern eine Art Drehbuch geschrieben hat. Sue macht unterdessen den Fehler, sich einen gruseligen Film anzusehen, woraufhin sie an Schlaflosigkeit leidet. Auch Axl leidet, denn sein alter Kumpel stresst ihn mit seinem Putzwahn. Doch leider ist dieser Tick nicht das einzige, was sich geändert hat …"
+   },
+   {
+    "id": "tt1442464:9:9",
+    "title": "Der geplatzte Knoten",
+    "season": 9,
+    "episode": 9,
+    "overview": "Die Norwoods lassen sich scheiden. Das veranlasst Mike, sich richtig um Frankie zu bemühen und ihr seine ungeteilte Liebe zu schenken. Er übertreibt jedoch etwas. Auch bei Brick liegt Liebe in der Luft, denn er versucht Cindy zurückzugewinnen. Doch sie macht es ihm nicht einfach und er muss drei Mutproben bewältigen …"
+   },
+   {
+    "id": "tt1442464:9:10",
+    "title": "Der Budenzauber",
+    "season": 9,
+    "episode": 10,
+    "overview": "Die fehlende Begeisterung ihrer Kinder für Weihnachten veranlasst die Hecks, eine Christmas-Party mit den Donahues zu veranstalten, bei der sie zuerst wichteln und anschließend in die Kirche gehen werden. Axl bereitet seiner Mutter jedoch große Sorgen, als er ihr beichtet, dass er nicht mit in die Kirche gehen will. Frankie und Sue wollen ihm daraufhin helfen, zum Glauben zurückzufinden."
+   },
+   {
+    "id": "tt1442464:9:11",
+    "title": "Der alte Mann und der Baum",
+    "season": 9,
+    "episode": 11,
+    "overview": "Sue überredet ihre Mutter, eine Silvester-Party zu schmeißen, um erneut die Chance zu ergreifen, Sean zu küssen und damit zu beweisen, dass er sie wirklich mag. Mike ist mit den Jungs und seinem Vater auf einem Roadtrip. Doch hat sein Vater das Ziel noch nicht bekannt gegeben – aus gutem Grund, wie man bei der Ankunft sieht …"
+   },
+   {
+    "id": "tt1442464:9:12",
+    "title": "Der andere Mann",
+    "season": 9,
+    "episode": 12,
+    "overview": "Mike und Axl verstehen sich besser als jemals zuvor, doch anstatt sich darüber zu freuen, fühlt Frankie sich ausgeschlossen. Auch Brad versucht Aufmerksamkeit zu erregen, und zwar die von Luke, dem Drummer aus Aidans Band. Leider kann Sue deshalb nicht ihren Plan verfolgen, mit Aidan Schluss zu machen, was richtig gefährlich für sie wird…"
+   },
+   {
+    "id": "tt1442464:9:13",
+    "title": "Der Trockenbau",
+    "season": 9,
+    "episode": 13,
+    "overview": "Frankie sucht eine inspirierende Beschäftigung und findet die Erfüllung durch die Kirche. Ihren Kindern gefällt das gar nicht. Axl bekommt auch einige Wünsche erfüllt, jedoch nicht durch das Schicksal, sondern durch Lexi. Mike beschließt unterdessen, Sue und Brick das Loch in deren Wand selbst reparieren zu lassen, wieder einmal nicht seine beste Idee."
+   },
+   {
+    "id": "tt1442464:9:14",
+    "title": "Das liebe Geld",
+    "season": 9,
+    "episode": 14,
+    "overview": "Axl hält seinen ersten Gehaltscheck in den Händen und bekommt prompt Vorschläge, was damit zu tun ist. Mike möchte, dass er das Geld spart, Frankie ist allerdings der Meinung, dass er sich etwas gönnen sollte. Leider gönnt er sich zu viel und die beiden verfallen in Panik. Brick erhält derweil immer wieder neue Geschenke, nur von wem? Mike unterstellt unterdessen seinem Bruder, Diebesgut an Sue zu verschenken …"
+   },
+   {
+    "id": "tt1442464:9:15",
+    "title": "Die Feier-Biester",
+    "season": 9,
+    "episode": 15,
+    "overview": "Alle sind on Tour: Mike und Brick sind auf einer Convention, was Mike an seine Grenzen treibt. Axl und Hutch machen sich auf den Weg zu der Hochzeit eines Freundes, doch sie unterschätzen die Situation komplett. Und Sue feiert ihren 21. Geburtstag. Zur Feier des Tages geht sie mit ihrer Mutter in eine Bar, aber aus einem Drink werden mehr …"
+   },
+   {
+    "id": "tt1442464:9:16",
+    "title": "Das Gruppenkuscheln",
+    "season": 9,
+    "episode": 16,
+    "overview": "Brick denkt, dass seine Lehrerin ihn für die früheren Fehler seiner Geschwister büßen lässt, und bittet die beiden, sich bei der Lehrerin zu entschuldigen. Das Ergebnis ist für Brick leider nicht zufriedenstellend. Mike bekommt davon aber nichts mit, denn er hat alle Hände voll zu tun mit seiner neuen Beförderung. Aber warum ist er bei seinem Abschied so emotionslos zu seinen Arbeitskollegen?"
+   },
+   {
+    "id": "tt1442464:9:17",
+    "title": "Der Stinkstiefel",
+    "season": 9,
+    "episode": 17,
+    "overview": "Sue muss zurück zum College. Als sie losfahren will, bemerkt sie, dass ihr vollgepacktes Auto geklaut wurde. Schnell finden die Hecks heraus, dass die Glossners dahinterstecken. Schon bald entwickelt sich der Nachbarschaftskrieg des Jahrhunderts!"
+   },
+   {
+    "id": "tt1442464:9:18",
+    "title": "Der Liebeskampf",
+    "season": 9,
+    "episode": 18,
+    "overview": "Brick und Cindy sind bis über beide Ohren ineinander verliebt – sehr zum Leidwesen ihres Rektors. Nachdem er Mike und Frankie zu sich in die Sprechstunde zitiert hat, verlangt er, dass sie Brick dazu bringen, mit Cindy nicht mehr hemmungslos in der Schule herumzuknutschen. Das wirkt sich allerdings nicht nur auf Bricks Beziehung aus. Auch Sue arbeitet an einer Beziehung, und zwar mit der zu Sean."
+   },
+   {
+    "id": "tt1442464:9:19",
+    "title": "Die Fledermaus",
+    "season": 9,
+    "episode": 19,
+    "overview": "Axl muss lernen, sich gegen seinen Vater zu behaupten. Der Anlass ist ein neues Auto. Auch Sue wird erwachsen und möchte etwas aus ihrem Leben machen. Sie bewirbt sich daher bei einer großen Hotelkette. Sie setzt alles auf das Skype-Bewerbungsgespräch, doch dann kommt ihr eine Fledermaus in die Quere …"
+   },
+   {
+    "id": "tt1442464:9:20",
+    "title": "Der Riesenknall",
+    "season": 9,
+    "episode": 20,
+    "overview": "Der Abschlussball steht bevor, und Brick soll mit Cindy gehen, auch wenn sie beide keine Lust haben. Frankie ficht das nicht an, sie zwingt ihren Sohn dazu und findet dadurch etwas heraus, was sie länger beschäftigt. Sue und Axl sind ebenfalls beschäftigt, und zwar mit Sues Geburtstagsüberraschung. Doch leider ist es nicht das, was Sue erwartet."
+   },
+   {
+    "id": "tt1442464:9:21",
+    "title": "Der königliche Hauptgewinn",
+    "season": 9,
+    "episode": 21,
+    "overview": "Der Muttertag rückt näher und die Kinder haben noch keine Geschenke. Doch durch Bricks neues Hobby werden sie inspiriert: Sie wollen ein Quiz gewinnen, dessen Preis eine Reise nach London zur Royal Wedding ist. Jetzt müssen sie nur noch alle Fragen beantworten. Axl kann allerdings nicht helfen, denn er ist heimlich bei einem Vorstellungsgespräch in Denver …"
+   },
+   {
+    "id": "tt1442464:9:22",
+    "title": "Der lange Weg zum Nichts",
+    "season": 9,
+    "episode": 22,
+    "overview": "Axl hat endlich einen Job ergattert. Frankie hat indes Verlustängste, weshalb sie ihn davon überzeugen will, die Stelle nicht anzunehmen. Sue hat für die Probleme ihrer Mutter gerade keinen Kopf, denn Sean fliegt sehr bald nach Afrika und weiß immer noch nichts von ihren Gefühlen für ihn. Auch Brick hat ein laufendes Projekt: Sein Stuhl ist kaputt und er braucht einen neuen. Dabei übertreibt er jedoch ein bisschen …"
+   },
+   {
+    "id": "tt1442464:9:23",
+    "title": "Der verlorene Sohn",
+    "season": 9,
+    "episode": 23,
+    "overview": "Axl verkündet, dass er den Job in Denver annehmen wird. Die Familienmitglieder gehen alle sehr unterschiedlich mit dieser Nachricht um, und der Tag von Axls Abreise kommt schneller als erwartet."
+   },
+   {
+    "id": "tt1442464:9:24",
+    "title": "Die Zeit heilt",
+    "season": 9,
+    "episode": 24,
+    "overview": "Frankie Heck versucht immer noch cool zu bleiben, doch auf der langen Fahrt nach Denver platzt ihr endgültig der Kragen. Sean steht am Flughafen, als er Sues Schneekugel in seinem Gepäck findet. Ob es ein Happy End für die Hecks geben wird, bleibt zu hoffen."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "id": "tt2951788",
+  "type": "series",
+  "name": "Death Comes to Pemberley",
+  "poster": "https://images.justwatch.com/poster/354996020/s332/death-comes-to-pemberley.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/332253174/s1920/death-comes-to-pemberley.jpg",
+  "description": "A British television drama based on P. D. James' novel of the same name, a murder mystery sequel to Jane Austen's Pride and Prejudice. Six years after the union of Elizabeth Bennet and Mr. Darcy, Lydia Wickham barges into Pemberley screaming that her husband has been murdered.",
+  "releaseInfo": "2013",
+  "imdbRating": 7.1,
+  "genres": [
+   "Dráma",
+   "Thriller",
+   "Romantický",
+   "Európsky"
+  ],
+  "runtime": "60 min",
+  "videos": [
+   {
+    "id": "tt2951788:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "It's the eve of the Darcys' annual Lady Anne ball at their magnificent Pemberley home. Darcy and Elizabeth are relaxing with their guests after supper when the festivities are brought to an abrupt halt by an unexpected visitor and news of a murder in Pemberley Woods."
+   },
+   {
+    "id": "tt2951788:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "In the aftermath of the dramatic events in the woods and Wickham's arrest, Elizabeth reassures the staff at Pemberley that all will be well. However, it is becoming clear that Darcy feels everything is far from well and he starts to retreat from his wife as he seeks to protect the household against the scandal."
+   },
+   {
+    "id": "tt2951788:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "The trial draws to a close and Wickham's fate looks sealed, until a last-minute turn of events back at Pemberley reveals a surprising suspect much closer to home. It becomes a race against time to prove the real culprit and save an innocent man from death by hanging."
+   }
+  ]
+ }
+}

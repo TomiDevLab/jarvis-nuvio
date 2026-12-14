@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "id": "tt35435624",
+  "type": "series",
+  "name": "Surviving Black Hawk Down",
+  "poster": "https://images.justwatch.com/poster/326074367/s332/surviving-black-hawk-down.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/324138245/s1920/surviving-black-hawk-down.jpg",
+  "description": "Documents the real 1993 Battle of Mogadishu through firsthand accounts from U.S. soldiers and Somali civilians, detailing the mission to capture warlord Aidid and the downing of two helicopters.",
+  "releaseInfo": "2025",
+  "imdbRating": 7.4,
+  "genres": [
+   "Dokumentárny",
+   "Historický",
+   "Vojnový"
+  ],
+  "runtime": "52 min",
+  "videos": [
+   {
+    "id": "tt35435624:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Somalia, 1993. An effort to end famine and civil war turns violent when a US mission to take out a rebel leader ends in the death of multiple civilians."
+   },
+   {
+    "id": "tt35435624:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "A routine raid to capture two of Aidid's lieutenants turns into a chaotic rescue operation when the Army Rangers are met with fierce Somali counterfire."
+   },
+   {
+    "id": "tt35435624:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "As news of the botched Black Hawk operation rattles America, video of a captive pilot shocks the globe. Will he be rescued?"
+   }
+  ]
+ }
+}

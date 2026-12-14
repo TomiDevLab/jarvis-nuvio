@@ -1,0 +1,2319 @@
+{
+ "meta": {
+  "id": "tt0460681",
+  "type": "series",
+  "name": "Hrozba z temnoty",
+  "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
+  "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
+  "releaseInfo": "2005",
+  "imdbRating": 8.4,
+  "genres": [
+   "Dráma",
+   "Fantasy",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "45 min",
+  "videos": [
+   {
+    "id": "tt0460681:1:1",
+    "title": "Mrtvá na mostě",
+    "season": 1,
+    "episode": 1,
+    "overview": "Bratia Winchesterovci stretnú v kalifornskom mestečku lovcov duchov."
+   },
+   {
+    "id": "tt0460681:1:2",
+    "title": "Wendigo",
+    "season": 1,
+    "episode": 2,
+    "overview": "Bratia vyšetrujú v Colorade prípad supersilného Wendiga."
+   },
+   {
+    "id": "tt0460681:1:3",
+    "title": "Jezero smrti",
+    "season": 1,
+    "episode": 3,
+    "overview": "Nahnevaný duch, ktorý cestuje po vode, sa mstí vo Wisconsine."
+   },
+   {
+    "id": "tt0460681:1:4",
+    "title": "Démon v letadle",
+    "season": 1,
+    "episode": 4,
+    "overview": "Sam a Dean bojujú s prízrakom počas letu."
+   },
+   {
+    "id": "tt0460681:1:5",
+    "title": "Krvavá Mary",
+    "season": 1,
+    "episode": 5,
+    "overview": "Bloody Mary môže prechádzať reflexnými povrchmi a zabíjať."
+   },
+   {
+    "id": "tt0460681:1:6",
+    "title": "Druhá kůže",
+    "season": 1,
+    "episode": 6,
+    "overview": "Vraždiaci meňavec na seba vezme Deanovu podobu."
+   },
+   {
+    "id": "tt0460681:1:7",
+    "title": "Muž s hákem",
+    "season": 1,
+    "episode": 7,
+    "overview": "V univerzitnom mestečku v Iowe sa Sam a Dean stretávajú s Hook Manom."
+   },
+   {
+    "id": "tt0460681:1:8",
+    "title": "Kletba",
+    "season": 1,
+    "episode": 8,
+    "overview": "Stavebného robotníka zabije hmyz v mozgu."
+   },
+   {
+    "id": "tt0460681:1:9",
+    "title": "Znovu doma",
+    "season": 1,
+    "episode": 9,
+    "overview": "V rodnom dome bratov sa usídli poltergeist."
+   },
+   {
+    "id": "tt0460681:1:10",
+    "title": "Rooseveltova léčebna",
+    "season": 1,
+    "episode": 10,
+    "overview": "Sam a Dean sú dohnaní k šialenstvu duchmi."
+   },
+   {
+    "id": "tt0460681:1:11",
+    "title": "Strašák",
+    "season": 1,
+    "episode": 11,
+    "overview": "Dean sa dozvie, že farmári obetujú páry pohanskému bohu."
+   },
+   {
+    "id": "tt0460681:1:12",
+    "title": "Víra",
+    "season": 1,
+    "episode": 12,
+    "overview": "Potom, čo je Dean zasiahnutý elektrickým prúdom, kontaktuje Sam kazateľa s liečiteľskými schopnosťami."
+   },
+   {
+    "id": "tt0460681:1:13",
+    "title": "Silnice 666",
+    "season": 1,
+    "episode": 13,
+    "overview": "Deana požiada jeho prvá láska, aby vyšetril rasové vraždy."
+   },
+   {
+    "id": "tt0460681:1:14",
+    "title": "Noční můra",
+    "season": 1,
+    "episode": 14,
+    "overview": "Samotársky syn použije telekinézu, aby zabil svoju násilnícku rodinu."
+   },
+   {
+    "id": "tt0460681:1:15",
+    "title": "Benderova rodina",
+    "season": 1,
+    "episode": 15,
+    "overview": "Únoscovia využívajú bratov ako ľudskú korisť na lov."
+   },
+   {
+    "id": "tt0460681:1:16",
+    "title": "Neviditelný zabiják",
+    "season": 1,
+    "episode": 16,
+    "overview": "Meg vypustí tieňových duchov, aby zaútočili na Sama a Deana."
+   },
+   {
+    "id": "tt0460681:1:17",
+    "title": "Pekelný dům",
+    "season": 1,
+    "episode": 17,
+    "overview": "Bratia objavia webovú stránku, ktorá vyvoláva duchov."
+   },
+   {
+    "id": "tt0460681:1:18",
+    "title": "Striga",
+    "season": 1,
+    "episode": 18,
+    "overview": "Čarodejnica chodí do izbičiek detí, aby im ukradla životnú silu."
+   },
+   {
+    "id": "tt0460681:1:19",
+    "title": "Obraz",
+    "season": 1,
+    "episode": 19,
+    "overview": "Každý, kto si kúpi určitý obraz, je zavraždený."
+   },
+   {
+    "id": "tt0460681:1:20",
+    "title": "Nebožtíkova krev",
+    "season": 1,
+    "episode": 20,
+    "overview": "Winchesterovci sa vydávajú zničiť démona zo svojej minulosti."
+   },
+   {
+    "id": "tt0460681:1:21",
+    "title": "Salvation",
+    "season": 1,
+    "episode": 21,
+    "overview": "Winchesterovci sa snažia zachrániť rodinu a zabiť démona."
+   },
+   {
+    "id": "tt0460681:1:22",
+    "title": "Ďáblova past",
+    "season": 1,
+    "episode": 22,
+    "overview": "Sam a Dean hľadajú pomoc, aby zachránili svojho otca."
+   },
+   {
+    "id": "tt0460681:2:1",
+    "title": "Ve chvíli mé smrti",
+    "season": 2,
+    "episode": 1,
+    "overview": "Jeden z bratov Winchesterovcov balansuje medzi životom a smrťou a preživší členovia rodiny sa musia postaviť mocnému nepriateľovi."
+   },
+   {
+    "id": "tt0460681:2:2",
+    "title": "Klauna má každý rád",
+    "season": 2,
+    "episode": 2,
+    "overview": "Sam a Dean si na Johnovom mobile vypočujú správu od ženy menom Ellen a rozhodnú sa ju vypátrať."
+   },
+   {
+    "id": "tt0460681:2:3",
+    "title": "Chuť krve",
+    "season": 2,
+    "episode": 3,
+    "overview": "Sam a Dean sa stretávajú s Gordonom, ďalším lovcom duchov, ktorý v mestečku zabíja upírov."
+   },
+   {
+    "id": "tt0460681:2:4",
+    "title": "Ona je zombie",
+    "season": 2,
+    "episode": 4,
+    "overview": "Dean a Sam vyšetrujú vraždu študentky, ktorá vstala z mŕtvych, aby sa pomstila."
+   },
+   {
+    "id": "tt0460681:2:5",
+    "title": "Slepá poslušnost",
+    "season": 2,
+    "episode": 5,
+    "overview": "Sam sa stretáva s ďalším z \"jemu podobných\" detí - tulákom, ktorý má jasnovidecké presvedčovacie schopnosti."
+   },
+   {
+    "id": "tt0460681:2:6",
+    "title": "Není úniku",
+    "season": 2,
+    "episode": 6,
+    "overview": "Sam a Dean sa stretávajú s duchom prvého amerického sériového vraha."
+   },
+   {
+    "id": "tt0460681:2:7",
+    "title": "Obvyklí podezřelí",
+    "season": 2,
+    "episode": 7,
+    "overview": "Sam a Dean vyšetrujú vraždu manželského páru, ktorý tvrdil, že tesne pred smrťou videl ducha."
+   },
+   {
+    "id": "tt0460681:2:8",
+    "title": "Křižovatka blues",
+    "season": 2,
+    "episode": 8,
+    "overview": "Keď zomrú dvaja veľmi úspešní profesionáli, ktorí tvrdia, že ich prenasledujú pekelné psy, Sam a Dean začnú vyšetrovať miestny bar."
+   },
+   {
+    "id": "tt0460681:2:9",
+    "title": "Smrtící nákaza",
+    "season": 2,
+    "episode": 9,
+    "overview": "Potom, čo má Sam videnie, ako Dean zabíja mladého muža, sa obaja bratia vydávajú do Oregonu hľadať odpovede."
+   },
+   {
+    "id": "tt0460681:2:10",
+    "title": "Kořist",
+    "season": 2,
+    "episode": 10,
+    "overview": "Lovec upírov Gordon sa vracia, aby Sama zabil."
+   },
+   {
+    "id": "tt0460681:2:11",
+    "title": "Návrat do dětství",
+    "season": 2,
+    "episode": 11,
+    "overview": "Bratia vyšetrujú dve podivné úmrtia v malom hostinci, ktorý vedie slobodná matka, ktorej dcérka sa hrá s imaginárnym kamarátom."
+   },
+   {
+    "id": "tt0460681:2:12",
+    "title": "Změna podoby",
+    "season": 2,
+    "episode": 12,
+    "overview": "Sam a Dean vyšetrujú sériu lúpeží so znepokojivým priebehom."
+   },
+   {
+    "id": "tt0460681:2:13",
+    "title": "Anděl pomsty",
+    "season": 2,
+    "episode": 13,
+    "overview": "Sam a Dean vyšetrujú niekoľko vrážd, ktorých páchateľmi sú ľudia, ktorí tvrdia, že plnia Božiu vôľu."
+   },
+   {
+    "id": "tt0460681:2:14",
+    "title": "Zrozen ve zlém znamení",
+    "season": 2,
+    "episode": 14,
+    "overview": "Potom, čo Dean dostane zúfalý telefonát od Sama, ktorý je už viac ako týždeň nezvestný, ponáhľa sa za svojim bratom. Keď Sama nájde, je celý od krvi, ale nie je schopný si spomenúť na nič z toho, čo sa stalo."
+   },
+   {
+    "id": "tt0460681:2:15",
+    "title": "Drby",
+    "season": 2,
+    "episode": 15,
+    "overview": "Sam a Dean požiadajú o pomoc svojho rodinného priateľa a kolegu Bobbyho po tom, čo sú zaskočení nevysvetliteľnými udalosťami na univerzitnej pôde."
+   },
+   {
+    "id": "tt0460681:2:16",
+    "title": "Bouračka",
+    "season": 2,
+    "episode": 16,
+    "overview": "Pri jazde po opustenej ceste sa Sam a Dean vydesia, keď sa objaví žena menom Molly, ktorá volá o pomoc."
+   },
+   {
+    "id": "tt0460681:2:17",
+    "title": "Srdce",
+    "season": 2,
+    "episode": 17,
+    "overview": "Po vyšetrovaní smrti právnika, ktorého zrejme zabilo divoké zviera, si Sam a Dean uvedomia, že sú na stope vlkolaka."
+   },
+   {
+    "id": "tt0460681:2:18",
+    "title": "Hollywoodský babylon",
+    "season": 2,
+    "episode": 18,
+    "overview": "Sam a Dean sa vydajú do Hollywoodu, aby vyšetrili smrť jedného z hercov na natáčaní hororového filmu po tom, čo sa začalo hovoriť, že ho zabil duch."
+   },
+   {
+    "id": "tt0460681:2:19",
+    "title": "Vězeňské blues",
+    "season": 2,
+    "episode": 19,
+    "overview": "Potom, čo sa Sam a Dean dopočujú o duchovi, ktorý zabíja väzňov, rozhodnú sa, že ho preskúmajú zblízka a nechajú sa zavrieť do štátnej väznice."
+   },
+   {
+    "id": "tt0460681:2:20",
+    "title": "Co je a co nikdy nemělo být",
+    "season": 2,
+    "episode": 20,
+    "overview": "Počas lovu džina menom Djinn je Dean napadnutý a prenesený do sveta, kde vidí, \"čo by sa mohlo stať\"."
+   },
+   {
+    "id": "tt0460681:2:21",
+    "title": "Otevřelo se samo peklo (1. část)",
+    "season": 2,
+    "episode": 21,
+    "overview": "Sam je unesený žltookým démonom a ocitá sa v meste duchov s ďalšími deťmi so zvláštnymi schopnosťami."
+   },
+   {
+    "id": "tt0460681:2:22",
+    "title": "Otevřelo se samo peklo (2. část)",
+    "season": 2,
+    "episode": 22,
+    "overview": "Dean sa musí vysporiadať s následkami bitky medzi Samom a Jakeom a za svoju účasť zaplatí vysokú cenu."
+   },
+   {
+    "id": "tt0460681:3:1",
+    "title": "Sedm smrtelných hříchů",
+    "season": 3,
+    "episode": 1,
+    "overview": "Sam a Dean si uvedomia, že majú pred sebou obrovskú úlohu."
+   },
+   {
+    "id": "tt0460681:3:2",
+    "title": "Nejsou děti jako děti",
+    "season": 3,
+    "episode": 2,
+    "overview": "Dean navštívi so Samom v Indiane svoju dávnu lásku."
+   },
+   {
+    "id": "tt0460681:3:3",
+    "title": "Epizóda 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "The Winchesters are called regarding a robbery of their father's storage unit, and track down the robbers to find the item stolen is a cursed rabbit's foot, which provides great luck until lost, and once lost the previous owner dies within a week."
+   },
+   {
+    "id": "tt0460681:3:4",
+    "title": "Město hříchu",
+    "season": 3,
+    "episode": 4,
+    "overview": "Sam a Dean vyšetrujú sériu násilných úmrtí v Ohiu."
+   },
+   {
+    "id": "tt0460681:3:5",
+    "title": "Dobrou noc, děti",
+    "season": 3,
+    "episode": 5,
+    "overview": "Sam a Dean vyšetrujú vraždy pripomínajúce rozprávky."
+   },
+   {
+    "id": "tt0460681:3:6",
+    "title": "Loď duchů",
+    "season": 3,
+    "episode": 6,
+    "overview": "Sam a Dean sa dozvedia, že utopení videli loď duchov."
+   },
+   {
+    "id": "tt0460681:3:7",
+    "title": "Krev za krev",
+    "season": 3,
+    "episode": 7,
+    "overview": "Upírka tvrdí, že nevie, ako sa ňou stala."
+   },
+   {
+    "id": "tt0460681:3:8",
+    "title": "Velmi nadpřirozené Vánoce",
+    "season": 3,
+    "episode": 8,
+    "overview": "Na Vianoce sa Sam a Dean stretávajú s odporcom Santu."
+   },
+   {
+    "id": "tt0460681:3:9",
+    "title": "Kladivo na čarodějnice",
+    "season": 3,
+    "episode": 9,
+    "overview": "Sam a Dean sa stretnú s hlavnou čarodejnicou."
+   },
+   {
+    "id": "tt0460681:3:10",
+    "title": "Ať se ti o mně zdá",
+    "season": 3,
+    "episode": 10,
+    "overview": "Bratia vstúpia do Bobbyho sna a snažia sa ho zachrániť."
+   },
+   {
+    "id": "tt0460681:3:11",
+    "title": "Časová smyčka",
+    "season": 3,
+    "episode": 11,
+    "overview": "Sam sa snaží zabrániť Deanovej smrti."
+   },
+   {
+    "id": "tt0460681:3:12",
+    "title": "Právo na spravedlivou válku",
+    "season": 3,
+    "episode": 12,
+    "overview": "Sam a Dean sú zatknutí, keď sa snažia získať Colta späť."
+   },
+   {
+    "id": "tt0460681:3:13",
+    "title": "Mortonův dům",
+    "season": 3,
+    "episode": 13,
+    "overview": "Sam a Dean vystupujú v reality šou \"Ghostfacers\"."
+   },
+   {
+    "id": "tt0460681:3:14",
+    "title": "Epizóda 14",
+    "season": 3,
+    "episode": 14,
+    "overview": "Deanovi volá jeho otec; Sam pochybuje, že je to on."
+   },
+   {
+    "id": "tt0460681:3:15",
+    "title": "Nesmrtelný doktor",
+    "season": 3,
+    "episode": 15,
+    "overview": "Dean a Bela sa naposledy stretnú."
+   },
+   {
+    "id": "tt0460681:3:16",
+    "title": "Hříšníci nenaleznou pokoje",
+    "season": 3,
+    "episode": 16,
+    "overview": "Deanov čas vypršal, čaká ho boj na život a na smrť."
+   },
+   {
+    "id": "tt0460681:4:1",
+    "title": "Lazarovo vzkříšení",
+    "season": 4,
+    "episode": 1,
+    "overview": "Dean sa prebudí v truhle a je vyslobodený z pekla - ale ako?"
+   },
+   {
+    "id": "tt0460681:4:2",
+    "title": "Jsi tam, Bože?",
+    "season": 4,
+    "episode": 2,
+    "overview": "Meg a agent Henricksen sa vracajú, aby prenasledovali Sama a Deana."
+   },
+   {
+    "id": "tt0460681:4:3",
+    "title": "Na začátku",
+    "season": 4,
+    "episode": 3,
+    "overview": "Dean sa dozvedá o svojich rodičoch."
+   },
+   {
+    "id": "tt0460681:4:4",
+    "title": "Proměna",
+    "season": 4,
+    "episode": 4,
+    "overview": "Sam a Dean sa hádajú o zabití muža so zmyslom pre rodinu, ktorý sa stal zvieraťom."
+   },
+   {
+    "id": "tt0460681:4:5",
+    "title": "Návrat hraběte Drákuly",
+    "season": 4,
+    "episode": 5,
+    "overview": "Démon, ktorý mení podobu, sa objavuje ako monštrum zo starých filmov."
+   },
+   {
+    "id": "tt0460681:4:6",
+    "title": "Žlutá horečka",
+    "season": 4,
+    "episode": 6,
+    "overview": "Dean je nakazený chorobou, ktorá by ho mohla hrôzou zabiť."
+   },
+   {
+    "id": "tt0460681:4:7",
+    "title": "Pekelný Halloween",
+    "season": 4,
+    "episode": 7,
+    "overview": "Robert Wisdom hosťuje v úlohe anjela."
+   },
+   {
+    "id": "tt0460681:4:8",
+    "title": "Studna přání",
+    "season": 4,
+    "episode": 8,
+    "overview": "Studňa prianí v malom meste, ktorá skutočne funguje, spôsobí chaos."
+   },
+   {
+    "id": "tt0460681:4:9",
+    "title": "Tajemství loňského léta",
+    "season": 4,
+    "episode": 9,
+    "overview": "Sam a Dean sa stretávajú s Annou, ktorá počuje anjelov."
+   },
+   {
+    "id": "tt0460681:4:10",
+    "title": "Nebe proti peklu",
+    "season": 4,
+    "episode": 10,
+    "overview": "Alastair a jeho démoni sa stále približujú."
+   },
+   {
+    "id": "tt0460681:4:11",
+    "title": "O rodičích a dětech",
+    "season": 4,
+    "episode": 11,
+    "overview": "Sam a Dean vyšetrujú výskyt mladého ducha."
+   },
+   {
+    "id": "tt0460681:4:12",
+    "title": "Nesmrtelnost",
+    "season": 4,
+    "episode": 12,
+    "overview": "Barry Bostwick v úlohe starnúceho kúzelníka."
+   },
+   {
+    "id": "tt0460681:4:13",
+    "title": "Duch ze střední",
+    "season": 4,
+    "episode": 13,
+    "overview": "Sam a Dean si spomínajú na dobu, kedy chodili na strednú školu."
+   },
+   {
+    "id": "tt0460681:4:14",
+    "title": "Epizóda 14",
+    "season": 4,
+    "episode": 14,
+    "overview": "In a small town in Iowa, three loving husbands kill their wives. Turns out these guys believe in spreading their love around: Each is spending plenty of the family income on strippers at a nearby nudie bar."
+   },
+   {
+    "id": "tt0460681:4:15",
+    "title": "Smrt má dovolenou",
+    "season": 4,
+    "episode": 15,
+    "overview": "Sam a Dean sa odoberú do duchovného sveta."
+   },
+   {
+    "id": "tt0460681:4:16",
+    "title": "Na špičce jehly",
+    "season": 4,
+    "episode": 16,
+    "overview": "Niekto zabíja anjelov. Deana rozruší šokujúca správa."
+   },
+   {
+    "id": "tt0460681:4:17",
+    "title": "Život je pes",
+    "season": 4,
+    "episode": 17,
+    "overview": "Čo by sa stalo, keby Winchesterovci neboli lovci?"
+   },
+   {
+    "id": "tt0460681:4:18",
+    "title": "Prorok Boží",
+    "season": 4,
+    "episode": 18,
+    "overview": "Lilith prichádza a má so Samom plány."
+   },
+   {
+    "id": "tt0460681:4:19",
+    "title": "Hůř už být nemůže",
+    "season": 4,
+    "episode": 19,
+    "overview": "Ďalší Winchester? Je to devätnásťročný Adam."
+   },
+   {
+    "id": "tt0460681:4:20",
+    "title": "Extáze",
+    "season": 4,
+    "episode": 20,
+    "overview": "Castiel sa vracia do svojej ľudskej podoby."
+   },
+   {
+    "id": "tt0460681:4:21",
+    "title": "Když se protrhne hráz",
+    "season": 4,
+    "episode": 21,
+    "overview": "Dean a Bobby uväznia Sama v úkryte."
+   },
+   {
+    "id": "tt0460681:4:22",
+    "title": "Poslední pečeť",
+    "season": 4,
+    "episode": 22,
+    "overview": "Sam a Dean sa na apokalypsu pripravujú rôznymi spôsobmi."
+   },
+   {
+    "id": "tt0460681:5:1",
+    "title": "Soucit s ďáblem",
+    "season": 5,
+    "episode": 1,
+    "overview": "Sam a Dean sledujú, ako Lucifer povstáva z pekla."
+   },
+   {
+    "id": "tt0460681:5:2",
+    "title": "Bůh je dobrý, lidičky",
+    "season": 5,
+    "episode": 2,
+    "overview": "Castiel sa vydáva hľadať Boha v boji proti Luciferovi."
+   },
+   {
+    "id": "tt0460681:5:3",
+    "title": "Svoboda být sám sebou",
+    "season": 5,
+    "episode": 3,
+    "overview": "Sam rezignuje na lov a Dean sa spojí s Castielom."
+   },
+   {
+    "id": "tt0460681:5:4",
+    "title": "Konec",
+    "season": 5,
+    "episode": 4,
+    "overview": "Dean nahliadne do budúcnosti, kde \"koniec\" predstavuje démonický vírus."
+   },
+   {
+    "id": "tt0460681:5:5",
+    "title": "Padlé idoly",
+    "season": 5,
+    "episode": 5,
+    "overview": "Sam a Dean sa znova stretávajú, aby porazili démonickú Paris Hilton."
+   },
+   {
+    "id": "tt0460681:5:6",
+    "title": "Věřím, že děti jsou naše budoucnost",
+    "season": 5,
+    "episode": 6,
+    "overview": "Detské strašidelné rozprávky sa stávajú skutočnosťou."
+   },
+   {
+    "id": "tt0460681:5:7",
+    "title": "Podivuhodný případ Deana Winchestera",
+    "season": 5,
+    "episode": 7,
+    "overview": "Sam a Dean stavia svoje životy v čarodejníckom pokri."
+   },
+   {
+    "id": "tt0460681:5:8",
+    "title": "Přepínání kanálů",
+    "season": 5,
+    "episode": 8,
+    "overview": "Trickster uväzní Sama a Deana v televíznom pekle."
+   },
+   {
+    "id": "tt0460681:5:9",
+    "title": "Skuteční krotitelé duchů",
+    "season": 5,
+    "episode": 9,
+    "overview": "Sam a Dean sa zúčastňujú zrazu fanúšikov seriálu."
+   },
+   {
+    "id": "tt0460681:5:10",
+    "title": "Vzdejte se vší naděje",
+    "season": 5,
+    "episode": 10,
+    "overview": "Sam, Dean a Castiel sa stretnú s Luciferom."
+   },
+   {
+    "id": "tt0460681:5:11",
+    "title": "Sam, přerušeno",
+    "season": 5,
+    "episode": 11,
+    "overview": "Sam a Dean bojujú so svojimi vnútornými démonmi v psychiatrickej liečebni."
+   },
+   {
+    "id": "tt0460681:5:12",
+    "title": "Výměna těl",
+    "season": 5,
+    "episode": 12,
+    "overview": "Dospievajúci šprt si pomocou kúzla vymení telo so Samom."
+   },
+   {
+    "id": "tt0460681:5:13",
+    "title": "Stále stejná písnička",
+    "season": 5,
+    "episode": 13,
+    "overview": "Anjeli sa vrátia v čase, aby zabili Sama pred jeho narodením."
+   },
+   {
+    "id": "tt0460681:5:14",
+    "title": "Krvavý Valentýn",
+    "season": 5,
+    "episode": 14,
+    "overview": "Winchesterovci lovia Amora na Valentína."
+   },
+   {
+    "id": "tt0460681:5:15",
+    "title": "Mrtví muži nenosí skotskou sukni",
+    "season": 5,
+    "episode": 15,
+    "overview": "Sam a Dean čelia invázii zombie v Bobbyho rodnom meste."
+   },
+   {
+    "id": "tt0460681:5:16",
+    "title": "Odvrácená strana měsíce",
+    "season": 5,
+    "episode": 16,
+    "overview": "Sam a Dean sú zabití a poslaní do neba!"
+   },
+   {
+    "id": "tt0460681:5:17",
+    "title": "Devadesát devět problémů",
+    "season": 5,
+    "episode": 17,
+    "overview": "Sam a Dean navštívia náboženské mesto pripravené na apokalypsu."
+   },
+   {
+    "id": "tt0460681:5:18",
+    "title": "Není návratu",
+    "season": 5,
+    "episode": 18,
+    "overview": "V stej časti seriálu sa Sam a Dean stretnú s anjelmi!"
+   },
+   {
+    "id": "tt0460681:5:19",
+    "title": "Kladivo bohů",
+    "season": 5,
+    "episode": 19,
+    "overview": "Skupina bohov drží Sama a Deana ako rukojemníkov!"
+   },
+   {
+    "id": "tt0460681:5:20",
+    "title": "Ďábel, víte",
+    "season": 5,
+    "episode": 20,
+    "overview": "Sam a Dean sa stretnú s Jazdcami apokalypsy!"
+   },
+   {
+    "id": "tt0460681:5:21",
+    "title": "Za dvě minuty dvanáct",
+    "season": 5,
+    "episode": 21,
+    "overview": "Bobby zapredá svoju dušu, aby zastavil Apokalypsu!"
+   },
+   {
+    "id": "tt0460681:5:22",
+    "title": "Labutí píseň",
+    "season": 5,
+    "episode": 22,
+    "overview": "V záverečnej časti piatej série prichádza Apokalypsa!"
+   },
+   {
+    "id": "tt0460681:6:1",
+    "title": "Exil na předměstí",
+    "season": 6,
+    "episode": 1,
+    "overview": "Mitch Pileggi sa vracia ako starý otec bratov Winchesterovcov."
+   },
+   {
+    "id": "tt0460681:6:2",
+    "title": "Dva a půl chlapa",
+    "season": 6,
+    "episode": 2,
+    "overview": "Sam požiada Deana o pomoc v prípade stratených detí."
+   },
+   {
+    "id": "tt0460681:6:3",
+    "title": "Ten třetí",
+    "season": 6,
+    "episode": 3,
+    "overview": "Sam a Dean privolajú Castiela, aby sa postavil starému nepriateľovi."
+   },
+   {
+    "id": "tt0460681:6:4",
+    "title": "Bobbyho víkend",
+    "season": 6,
+    "episode": 4,
+    "overview": "Bobby odhalí jedno z Crowleyho najhlbších tajomstiev."
+   },
+   {
+    "id": "tt0460681:6:5",
+    "title": "Trochu jiné Stmívání",
+    "season": 6,
+    "episode": 5,
+    "overview": "Dean je uhryznutý a premení sa na upíra."
+   },
+   {
+    "id": "tt0460681:6:6",
+    "title": "Chci slyšet pravdu",
+    "season": 6,
+    "episode": 6,
+    "overview": "Dean povie pravdu o Samovom návrate z pekla."
+   },
+   {
+    "id": "tt0460681:6:7",
+    "title": "Rodinná záležitost",
+    "season": 6,
+    "episode": 7,
+    "overview": "Dean začne mať pochybnosti o dedkových motívoch."
+   },
+   {
+    "id": "tt0460681:6:8",
+    "title": "Všichni psi přijdou do nebe",
+    "season": 6,
+    "episode": 8,
+    "overview": "Sam a Dean chytia skinwalkera, ktorý sa vydáva za rodinného psa."
+   },
+   {
+    "id": "tt0460681:6:9",
+    "title": "Ať zatleská, kdo tomu věří",
+    "season": 6,
+    "episode": 9,
+    "overview": "Dean je unesený vílami - ktoré vidí len on!"
+   },
+   {
+    "id": "tt0460681:6:10",
+    "title": "Uvězněný žár",
+    "season": 6,
+    "episode": 10,
+    "overview": "Sam a Dean uzavrú spojenectvo s Meg, aby Crowleyho ulovili."
+   },
+   {
+    "id": "tt0460681:6:11",
+    "title": "Schůzka v Samaře",
+    "season": 6,
+    "episode": 11,
+    "overview": "Dean vyhľadá Smrť, aby mu pomohla získať Samovu dušu späť."
+   },
+   {
+    "id": "tt0460681:6:12",
+    "title": "Jako panna",
+    "season": 6,
+    "episode": 12,
+    "overview": "Dean čaká, či sa Smrti podarí obnoviť Samovu dušu."
+   },
+   {
+    "id": "tt0460681:6:13",
+    "title": "Mstitel",
+    "season": 6,
+    "episode": 13,
+    "overview": "Dean sa dozvie o Samovom živote, keď lovil so Samuelom."
+   },
+   {
+    "id": "tt0460681:6:14",
+    "title": "Figurína 3: Zúčtování",
+    "season": 6,
+    "episode": 14,
+    "overview": "Dean opustí Sama a ponáhľa domov zachrániť Lisu."
+   },
+   {
+    "id": "tt0460681:6:15",
+    "title": "Jiná realita",
+    "season": 6,
+    "episode": 15,
+    "overview": "Sam a Dean sú poslaní do alternatívneho vesmíru."
+   },
+   {
+    "id": "tt0460681:6:16",
+    "title": "… až nezůstal nikdo",
+    "season": 6,
+    "episode": 16,
+    "overview": "Samuel a Bobby sa pohádajú."
+   },
+   {
+    "id": "tt0460681:6:17",
+    "title": "Mé srdce bude bít dál",
+    "season": 6,
+    "episode": 17,
+    "overview": "Sam a Dean pokúšajú Osud...a potom ho zabijú!"
+   },
+   {
+    "id": "tt0460681:6:18",
+    "title": "Na Divokém západě",
+    "season": 6,
+    "episode": 18,
+    "overview": "Sam a Dean sa vracajú na Divoký západ!"
+   },
+   {
+    "id": "tt0460681:6:19",
+    "title": "Nejdražší maminka",
+    "season": 6,
+    "episode": 19,
+    "overview": "Eva privádza späť Mary Winchesterovú...ako démona!"
+   },
+   {
+    "id": "tt0460681:6:20",
+    "title": "Ten, který bude králem",
+    "season": 6,
+    "episode": 20,
+    "overview": "Castiel rozpráva Samovi, Deanovi a Bobbymu o vojne v nebi."
+   },
+   {
+    "id": "tt0460681:6:21",
+    "title": "Až na krev",
+    "season": 6,
+    "episode": 21,
+    "overview": "Démon unesie Bena a Lisu, aby sa dostal k Deanovi."
+   },
+   {
+    "id": "tt0460681:6:22",
+    "title": "Muž, který věděl příliš mnoho",
+    "season": 6,
+    "episode": 22,
+    "overview": "V Samovej mysli sa zbúra múr a rozpúta sa peklo."
+   },
+   {
+    "id": "tt0460681:7:1",
+    "title": "Seznamte se s novým šéfem",
+    "season": 7,
+    "episode": 1,
+    "overview": "Castiel sa v úvode série ujíma svojej novej úlohy Boha."
+   },
+   {
+    "id": "tt0460681:7:2",
+    "title": "Ahoj, krutý světe",
+    "season": 7,
+    "episode": 2,
+    "overview": "Keď sa múr prelomí, Sam si vybaví záblesky z pekla."
+   },
+   {
+    "id": "tt0460681:7:3",
+    "title": "Holka odvedle",
+    "season": 7,
+    "episode": 3,
+    "overview": "Sam sa stretáva s démonom, ktorého pred rokmi porazil."
+   },
+   {
+    "id": "tt0460681:7:4",
+    "title": "Když jde o život",
+    "season": 7,
+    "episode": 4,
+    "overview": "Dean je Osirisom postavený pred súd za svoje minulé hriechy."
+   },
+   {
+    "id": "tt0460681:7:5",
+    "title": "Buďte zticha, doktore Phile",
+    "season": 7,
+    "episode": 5,
+    "overview": "Charisma Carpenter a James Marsters v hlavných úlohách dvoch čarodejníc."
+   },
+   {
+    "id": "tt0460681:7:6",
+    "title": "Dvojníci",
+    "season": 7,
+    "episode": 6,
+    "overview": "Dvaja Leviatani sa vydávajú na vražednú výpravu...ako Sam a Dean!"
+   },
+   {
+    "id": "tt0460681:7:7",
+    "title": "Mentalisti",
+    "season": 7,
+    "episode": 7,
+    "overview": "Winchesterovci vyšetrujú vraždy v meste senzibilov."
+   },
+   {
+    "id": "tt0460681:7:8",
+    "title": "Čas na svatbu",
+    "season": 7,
+    "episode": 8,
+    "overview": "Super fanúšička Becky Rosenová sa vracia, aby sa Samovi dvorila!"
+   },
+   {
+    "id": "tt0460681:7:9",
+    "title": "Jak získat přátele a ovlivnit zrůdy",
+    "season": 7,
+    "episode": 9,
+    "overview": "Sam a Dean vystopujú v lese diabla z Jersey."
+   },
+   {
+    "id": "tt0460681:7:10",
+    "title": "Dveře ke smrti",
+    "season": 7,
+    "episode": 10,
+    "overview": "Bobby vyhľadá pomoc starého priateľa."
+   },
+   {
+    "id": "tt0460681:7:11",
+    "title": "Dobrodružství při hlídání",
+    "season": 7,
+    "episode": 11,
+    "overview": "Sam pomáha dospievajúcemu dievčaťu nájsť jej strateného otca, lovca duchov."
+   },
+   {
+    "id": "tt0460681:7:12",
+    "title": "Epizoda 12",
+    "season": 7,
+    "episode": 12,
+    "overview": "Dean se v l. 1944 priduži Eliotu Nessu pri lovu na boga časa."
+   },
+   {
+    "id": "tt0460681:7:13",
+    "title": "Vražedné dívky",
+    "season": 7,
+    "episode": 13,
+    "overview": "Deanovo stretnutie s Amazonkou sprevádzajú vážne komplikácie."
+   },
+   {
+    "id": "tt0460681:7:14",
+    "title": "Kouzelný zvěřinec Pluckyho Pennywhistla",
+    "season": 7,
+    "episode": 14,
+    "overview": "Sam čelí svojmu dávnemu strachu z klaunov."
+   },
+   {
+    "id": "tt0460681:7:15",
+    "title": "Opětovné převzetí",
+    "season": 7,
+    "episode": 15,
+    "overview": "Sam a Dean vyšetrujú opätovné zjavenie démona."
+   },
+   {
+    "id": "tt0460681:7:16",
+    "title": "Haraburdí",
+    "season": 7,
+    "episode": 16,
+    "overview": "Sam a Dean navštívia mesto plné prekliatych predmetov."
+   },
+   {
+    "id": "tt0460681:7:17",
+    "title": "Znovuzrození",
+    "season": 7,
+    "episode": 17,
+    "overview": "Misha Collins sa vracia na pomoc Samovi a Deanovi."
+   },
+   {
+    "id": "tt0460681:7:18",
+    "title": "Mejdan s Garthem",
+    "season": 7,
+    "episode": 18,
+    "overview": "Hunter Garth je späť a potrebuje pomoc Sama a Deana."
+   },
+   {
+    "id": "tt0460681:7:19",
+    "title": "Smrtelně vážné",
+    "season": 7,
+    "episode": 19,
+    "overview": "Starý priateľ lovec sa znova stretáva so Samom a Deanom."
+   },
+   {
+    "id": "tt0460681:7:20",
+    "title": "Dívka s vytetovanými kobkami a draky",
+    "season": 7,
+    "episode": 20,
+    "overview": "Felicia Day hosťuje v úlohe hackera Dicka Romana."
+   },
+   {
+    "id": "tt0460681:7:21",
+    "title": "Čtení je základ",
+    "season": 7,
+    "episode": 21,
+    "overview": "Castiel sa prebúdza z kómy."
+   },
+   {
+    "id": "tt0460681:7:22",
+    "title": "Až na krev",
+    "season": 7,
+    "episode": 22,
+    "overview": "Sam a Dean zhromažďujú zásoby pre boj s Leviatanmi."
+   },
+   {
+    "id": "tt0460681:7:23",
+    "title": "Přežije ten nejschopnější",
+    "season": 7,
+    "episode": 23,
+    "overview": "V záverečnej časti sa Winchesterovi stretnú s Dickom Romanom."
+   },
+   {
+    "id": "tt0460681:8:1",
+    "title": "Promluvme si o Kevinovi",
+    "season": 8,
+    "episode": 1,
+    "overview": "Sam a Dean sa znovu stretávajú v úvode ôsmej série."
+   },
+   {
+    "id": "tt0460681:8:2",
+    "title": "Přísná matka",
+    "season": 8,
+    "episode": 2,
+    "overview": "Kevinova matka sa ujíma Crowleyho."
+   },
+   {
+    "id": "tt0460681:8:3",
+    "title": "Bolavé srdce",
+    "season": 8,
+    "episode": 3,
+    "overview": "Príbeh o prekliate darcovi orgánov režíruje Jensen Ackles."
+   },
+   {
+    "id": "tt0460681:8:4",
+    "title": "Kousnutí",
+    "season": 8,
+    "episode": 4,
+    "overview": "Winchesterovci nájdu záznam útoku monštra."
+   },
+   {
+    "id": "tt0460681:8:5",
+    "title": "Pokrevní bratr",
+    "season": 8,
+    "episode": 5,
+    "overview": "Benny požiada Deana o pomoc v boji proti svojmu Stvoriteľovi."
+   },
+   {
+    "id": "tt0460681:8:6",
+    "title": "Jižanské pohodlí",
+    "season": 8,
+    "episode": 6,
+    "overview": "Garth sa vracia, aby pomohol s duchárskym prípadom."
+   },
+   {
+    "id": "tt0460681:8:7",
+    "title": "Malý kousek Kevina",
+    "season": 8,
+    "episode": 7,
+    "overview": "Castiel záhadne unikne z Očistca."
+   },
+   {
+    "id": "tt0460681:8:8",
+    "title": "Lovcus hrdinus",
+    "season": 8,
+    "episode": 8,
+    "overview": "Winchesterovci vyšetrujú sériu úmrtí ako z komiksu."
+   },
+   {
+    "id": "tt0460681:8:9",
+    "title": "Spořádaný občan",
+    "season": 8,
+    "episode": 9,
+    "overview": "Dean je v rozpore so Samom, ktorý podozrieva Bennyho z korupcie."
+   },
+   {
+    "id": "tt0460681:8:10",
+    "title": "Rozpolcený a rozervaný",
+    "season": 8,
+    "episode": 10,
+    "overview": "Castiel musí zachrániť kolegu anjela...z Crowleyho pazúrov."
+   },
+   {
+    "id": "tt0460681:8:11",
+    "title": "LARP a pravá dívka",
+    "season": 8,
+    "episode": 11,
+    "overview": "Castiel musí zachrániť kolegu anjela...z Crowleyho pazúrov."
+   },
+   {
+    "id": "tt0460681:8:12",
+    "title": "Tak jde čas",
+    "season": 8,
+    "episode": 12,
+    "overview": "Sam a Dean sa stretávajú so svojim dedkom cestujúcim v čase."
+   },
+   {
+    "id": "tt0460681:8:13",
+    "title": "Každý nenávidí Hitlera",
+    "season": 8,
+    "episode": 13,
+    "overview": "Sam a Dean sa stretnú s Golemom."
+   },
+   {
+    "id": "tt0460681:8:14",
+    "title": "Pokus omyl",
+    "season": 8,
+    "episode": 14,
+    "overview": "Kevin rozlúšti text tabuľky o uzavretí pekelnej brány."
+   },
+   {
+    "id": "tt0460681:8:15",
+    "title": "Nejlepší přítel člověka s výhodami",
+    "season": 8,
+    "episode": 15,
+    "overview": "Sam a Dean diskutujú o tom, či majú pomôcť čarodejnici v ťažkostiach."
+   },
+   {
+    "id": "tt0460681:8:16",
+    "title": "Pamatuj na Titány",
+    "season": 8,
+    "episode": 16,
+    "overview": "Sam a Dean sa stretávajú s prekliatym titánom Prométheom."
+   },
+   {
+    "id": "tt0460681:8:17",
+    "title": "Sbohem, cizinče",
+    "season": 8,
+    "episode": 17,
+    "overview": "Crowley sa vydáva hľadať Luciferovu hrobku."
+   },
+   {
+    "id": "tt0460681:8:18",
+    "title": "Zrůdy a šprti",
+    "season": 8,
+    "episode": 18,
+    "overview": "Sam a Dean sa stretávajú so skupinou skúsených dospievajúcich lovcov."
+   },
+   {
+    "id": "tt0460681:8:19",
+    "title": "Taxikář",
+    "season": 8,
+    "episode": 19,
+    "overview": "Sam a Dean čelia druhej skúške...so smrtkou."
+   },
+   {
+    "id": "tt0460681:8:20",
+    "title": "Pac-Manova horečka",
+    "season": 8,
+    "episode": 20,
+    "overview": "Dean učí Charlieho Bradburyho životu lovca."
+   },
+   {
+    "id": "tt0460681:8:21",
+    "title": "Velký útěk",
+    "season": 8,
+    "episode": 21,
+    "overview": "Sam a Dean sa vydávajú hľadať Metatrona kvôli skúške."
+   },
+   {
+    "id": "tt0460681:8:22",
+    "title": "Návrat do minulosti",
+    "season": 8,
+    "episode": 22,
+    "overview": "S blížiacou sa treťou skúškou sa vracajú známe tváre."
+   },
+   {
+    "id": "tt0460681:8:23",
+    "title": "Oběť",
+    "season": 8,
+    "episode": 23,
+    "overview": "Čo musí Sam, Dean a Castiel obetovať, aby navždy uzavreli peklo?"
+   },
+   {
+    "id": "tt0460681:9:1",
+    "title": "Tady se mi bude líbit",
+    "season": 9,
+    "episode": 1,
+    "overview": "Sam v úvodnej časti bojuje so smrťou."
+   },
+   {
+    "id": "tt0460681:9:2",
+    "title": "Ďábel se možná postará",
+    "season": 9,
+    "episode": 2,
+    "overview": "Abaddon túži po krvi, a tak Sam a Dean Crowleyho unesú."
+   },
+   {
+    "id": "tt0460681:9:3",
+    "title": "Nejsem anděl",
+    "season": 9,
+    "episode": 3,
+    "overview": "Sam a Dean musia nájsť Castiela... skôr ako anjeli."
+   },
+   {
+    "id": "tt0460681:9:4",
+    "title": "Pyžamový večírek",
+    "season": 9,
+    "episode": 4,
+    "overview": "Felicia Day sa vracia v úlohe hackerky/lovkyne Charlie Bradburyovej."
+   },
+   {
+    "id": "tt0460681:9:5",
+    "title": "Deanovo psí odpoledne",
+    "season": 9,
+    "episode": 5,
+    "overview": "Dean používa kúzlo pre komunikáciu so psami."
+   },
+   {
+    "id": "tt0460681:9:6",
+    "title": "Nebe nečeká",
+    "season": 9,
+    "episode": 6,
+    "overview": "Castiel si užíva život ako človek."
+   },
+   {
+    "id": "tt0460681:9:7",
+    "title": "Ničemové",
+    "season": 9,
+    "episode": 7,
+    "overview": "Deanov priateľ z minulosti ho požiada o pomoc s duchom."
+   },
+   {
+    "id": "tt0460681:9:8",
+    "title": "Temné místo",
+    "season": 9,
+    "episode": 8,
+    "overview": "Sam a Dean sa znova stretávajú so šerifom Millsom."
+   },
+   {
+    "id": "tt0460681:9:9",
+    "title": "Svatá válka",
+    "season": 9,
+    "episode": 9,
+    "overview": "V polovici sezóny začína vojna anjelov."
+   },
+   {
+    "id": "tt0460681:9:10",
+    "title": "Výlet",
+    "season": 9,
+    "episode": 10,
+    "overview": "Najlepšiu šancu na záchranu Sama má Dean s Crowleym."
+   },
+   {
+    "id": "tt0460681:9:11",
+    "title": "Prvorozený",
+    "season": 9,
+    "episode": 11,
+    "overview": "Crowley požiada Deana o pomoc v boji proti Abaddonovi."
+   },
+   {
+    "id": "tt0460681:9:12",
+    "title": "Ostré zuby",
+    "season": 9,
+    "episode": 12,
+    "overview": "Garth sa vracia, ale dlho sa nezdrží."
+   },
+   {
+    "id": "tt0460681:9:13",
+    "title": "Očista",
+    "season": 9,
+    "episode": 13,
+    "overview": "Sam a Dean idú v prestrojení do luxusných kúpeľov."
+   },
+   {
+    "id": "tt0460681:9:14",
+    "title": "Zajatci",
+    "season": 9,
+    "episode": 14,
+    "overview": "Sam a Dean zjistí, že v bunkru straší."
+   },
+   {
+    "id": "tt0460681:9:15",
+    "title": "Hashtag Thinman",
+    "season": 9,
+    "episode": 15,
+    "overview": "Ghostfacers sa vracia."
+   },
+   {
+    "id": "tt0460681:9:16",
+    "title": "Pračepel",
+    "season": 9,
+    "episode": 16,
+    "overview": "Crowley sa prepadá hlbšie do svojej závislosti."
+   },
+   {
+    "id": "tt0460681:9:17",
+    "title": "Matčina pomocnice",
+    "season": 9,
+    "episode": 17,
+    "overview": "Hviezda seriálu Misha Collins debutuje ako režisér."
+   },
+   {
+    "id": "tt0460681:9:18",
+    "title": "Meta-fikce",
+    "season": 9,
+    "episode": 18,
+    "overview": "Metatron ponúkne Castielovi dohodu."
+   },
+   {
+    "id": "tt0460681:9:19",
+    "title": "Alex, Annie, Alexis, Ann",
+    "season": 9,
+    "episode": 19,
+    "overview": "Šerif Mills sa snaží zachrániť mladé dievča z upírieho hniezda."
+   },
+   {
+    "id": "tt0460681:9:20",
+    "title": "Krevní pouto",
+    "season": 9,
+    "episode": 20,
+    "overview": "Sam a Dean objavia rodiny príšer, ktoré vládnu Chicagu."
+   },
+   {
+    "id": "tt0460681:9:21",
+    "title": "Král zatracených",
+    "season": 9,
+    "episode": 21,
+    "overview": "Abaddon vydiera Crowleyho, aby jej pomohol zabiť Sama a Deana."
+   },
+   {
+    "id": "tt0460681:9:22",
+    "title": "Schody do nebe",
+    "season": 9,
+    "episode": 22,
+    "overview": "Smrtka Tessa je súčasťou sprisahania anjelov."
+   },
+   {
+    "id": "tt0460681:9:23",
+    "title": "Věříte na zázraky",
+    "season": 9,
+    "episode": 23,
+    "overview": "Sam, Dean a Castiel sa vo finále série stretnú s Metatronom."
+   },
+   {
+    "id": "tt0460681:10:1",
+    "title": "Černá",
+    "season": 10,
+    "episode": 1,
+    "overview": "V úvode desiatej série Dean vyčíňa ako démon."
+   },
+   {
+    "id": "tt0460681:10:2",
+    "title": "Reichenbach",
+    "season": 10,
+    "episode": 2,
+    "overview": "Crowley povie Deanovi, že Kainovo znamenie treba živiť."
+   },
+   {
+    "id": "tt0460681:10:3",
+    "title": "Jediný přeživší",
+    "season": 10,
+    "episode": 3,
+    "overview": "Crowley požiada Castiela, aby mu pomohol zastaviť Deana."
+   },
+   {
+    "id": "tt0460681:10:4",
+    "title": "Papírový měsíc",
+    "season": 10,
+    "episode": 4,
+    "overview": "Nedávna séria útokov ukazuje na vlkolaka Kate."
+   },
+   {
+    "id": "tt0460681:10:5",
+    "title": "Fanfikce",
+    "season": 10,
+    "episode": 5,
+    "overview": "Seriál Hrozba z temnoty uvádza 200. časť."
+   },
+   {
+    "id": "tt0460681:10:6",
+    "title": "Zeptej se Jeveese",
+    "season": 10,
+    "episode": 6,
+    "overview": "Dean dostane prekvapivú správu z Bobbyho mobilu."
+   },
+   {
+    "id": "tt0460681:10:7",
+    "title": "Holky, holky, holky",
+    "season": 10,
+    "episode": 7,
+    "overview": "Sam a Dean sa stretávajú s čarodejnicou Rowenou."
+   },
+   {
+    "id": "tt0460681:10:8",
+    "title": "Hibbing 911",
+    "season": 10,
+    "episode": 8,
+    "overview": "Šerifka Jody Millsová požiada Sama a Deana o pomoc."
+   },
+   {
+    "id": "tt0460681:10:9",
+    "title": "Co jsme opustili",
+    "season": 10,
+    "episode": 9,
+    "overview": "Castiel sa znova stretáva s dcérou svojho hostiteľa."
+   },
+   {
+    "id": "tt0460681:10:10",
+    "title": "Hra lovců",
+    "season": 10,
+    "episode": 10,
+    "overview": "Sam, Dean a Castiel hľadajú liek na Kainovo znamenie."
+   },
+   {
+    "id": "tt0460681:10:11",
+    "title": "Nikde není jako doma",
+    "season": 10,
+    "episode": 11,
+    "overview": "Charlie Bradbury sa vracia zo zeme Oz... s poslaním."
+   },
+   {
+    "id": "tt0460681:10:12",
+    "title": "O chlapci",
+    "season": 10,
+    "episode": 12,
+    "overview": "Čarodejnica premení Deana na jeho štrnásťročné ja."
+   },
+   {
+    "id": "tt0460681:10:13",
+    "title": "Zastav a vzplaň",
+    "season": 10,
+    "episode": 13,
+    "overview": "Duch zabíja ľudí prostredníctvom rôznych elektronických zariadení."
+   },
+   {
+    "id": "tt0460681:10:14",
+    "title": "Katova píseň",
+    "season": 10,
+    "episode": 14,
+    "overview": "Sam, Dean a Castiel sa vyrovnávajú s návratom Kaina."
+   },
+   {
+    "id": "tt0460681:10:15",
+    "title": "Věci, které si nesli",
+    "season": 10,
+    "episode": 15,
+    "overview": "Cole sa spojí s Winchesterovcami."
+   },
+   {
+    "id": "tt0460681:10:16",
+    "title": "Nabarvi to na černo",
+    "season": 10,
+    "episode": 16,
+    "overview": "Rowena má v pláne získať späť svoju mágiu."
+   },
+   {
+    "id": "tt0460681:10:17",
+    "title": "Spojka",
+    "season": 10,
+    "episode": 17,
+    "overview": "Dean a Rowena sa ocitnú proti sebe."
+   },
+   {
+    "id": "tt0460681:10:18",
+    "title": "Kniha zatracených",
+    "season": 10,
+    "episode": 18,
+    "overview": "Felicia Dayová sa vracia ako Charlie, aby pomohla Samovi a Deanovi."
+   },
+   {
+    "id": "tt0460681:10:19",
+    "title": "Projekt Werther",
+    "season": 10,
+    "episode": 19,
+    "overview": "Sam sa snaží zachrániť Deana pomocou artefaktu."
+   },
+   {
+    "id": "tt0460681:10:20",
+    "title": "Srdce anděla",
+    "season": 10,
+    "episode": 20,
+    "overview": "Castiel pomáha Claire Novakovej stretnúť sa s jej matkou."
+   },
+   {
+    "id": "tt0460681:10:21",
+    "title": "Temná dynastie",
+    "season": 10,
+    "episode": 21,
+    "overview": "Winchesterovci sa stretávajú s rodinou Styneovcov."
+   },
+   {
+    "id": "tt0460681:10:22",
+    "title": "Vězeň",
+    "season": 10,
+    "episode": 22,
+    "overview": "Keď dôjde na Stynesovcov, Dean začne vyčíňať."
+   },
+   {
+    "id": "tt0460681:10:23",
+    "title": "Bratrův ochránce",
+    "season": 10,
+    "episode": 23,
+    "overview": "Na konci série urobí Dean šokujúce rozhodnutie."
+   },
+   {
+    "id": "tt0460681:10:100",
+    "title": "Epizóda 100",
+    "season": 10,
+    "episode": 100,
+    "overview": ""
+   },
+   {
+    "id": "tt0460681:11:1",
+    "title": "Časť 1",
+    "season": 11,
+    "episode": 1,
+    "overview": "V úvodnej časti jedenástej série sa rozpúta Temnota."
+   },
+   {
+    "id": "tt0460681:11:2",
+    "title": "Časť 2",
+    "season": 11,
+    "episode": 2,
+    "overview": "Sam a Dean čelia svojim vlastným bojom."
+   },
+   {
+    "id": "tt0460681:11:3",
+    "title": "Časť 3",
+    "season": 11,
+    "episode": 3,
+    "overview": "Sam a Dean hľadajú stratené dieťa."
+   },
+   {
+    "id": "tt0460681:11:4",
+    "title": "Časť 4",
+    "season": 11,
+    "episode": 4,
+    "overview": "Lovecký výlet s bratmi Winchesterovcami."
+   },
+   {
+    "id": "tt0460681:11:5",
+    "title": "Časť 5",
+    "season": 11,
+    "episode": 5,
+    "overview": "Winchesterovci vyšetrujú vraždy v dome Lizzie Bordenovej."
+   },
+   {
+    "id": "tt0460681:11:6",
+    "title": "Časť 6",
+    "season": 11,
+    "episode": 6,
+    "overview": "Castiel požiada Metatrona o pomoc v boji proti Temnote."
+   },
+   {
+    "id": "tt0460681:11:7",
+    "title": "Časť 7",
+    "season": 11,
+    "episode": 7,
+    "overview": "Šerifka Donna požiada Sama a Deana o pomoc s prípadom."
+   },
+   {
+    "id": "tt0460681:11:8",
+    "title": "Časť 8",
+    "season": 11,
+    "episode": 8,
+    "overview": "Sama navštívi jeho imaginárny kamarát z detstva."
+   },
+   {
+    "id": "tt0460681:11:9",
+    "title": "Časť 9",
+    "season": 11,
+    "episode": 9,
+    "overview": "Amara uvoľní svoju silu."
+   },
+   {
+    "id": "tt0460681:11:10",
+    "title": "Časť 10",
+    "season": 11,
+    "episode": 10,
+    "overview": "Lucifer urobí Samovi ponuku."
+   },
+   {
+    "id": "tt0460681:11:11",
+    "title": "Časť 11",
+    "season": 11,
+    "episode": 11,
+    "overview": "Záhadná pieseň spôsobuje násilné úmrtia."
+   },
+   {
+    "id": "tt0460681:11:12",
+    "title": "Časť 12",
+    "season": 11,
+    "episode": 12,
+    "overview": "Sam a Dean navštívia šerifku Jody Millsovú."
+   },
+   {
+    "id": "tt0460681:11:13",
+    "title": "Časť 13",
+    "season": 11,
+    "episode": 13,
+    "overview": "Sam a Dean skúmajú prastarú valentínsku kliatbu."
+   },
+   {
+    "id": "tt0460681:11:14",
+    "title": "Časť 14",
+    "season": 11,
+    "episode": 14,
+    "overview": "Lucifer/Castiel pošle Deana späť v čase do druhej svetovej vojny."
+   },
+   {
+    "id": "tt0460681:11:15",
+    "title": "Časť 15",
+    "season": 11,
+    "episode": 15,
+    "overview": "Sam a Dean vyšetrujú smrť vo wrestlingovom ringu."
+   },
+   {
+    "id": "tt0460681:11:16",
+    "title": "Časť 16",
+    "season": 11,
+    "episode": 16,
+    "overview": "Bobby Singer sa vracia, aby pomohol Samovi a Deanovi."
+   },
+   {
+    "id": "tt0460681:11:17",
+    "title": "Časť 17",
+    "season": 11,
+    "episode": 17,
+    "overview": "Sam je postrelený pri útoku vlkolaka."
+   },
+   {
+    "id": "tt0460681:11:18",
+    "title": "Časť 18",
+    "season": 11,
+    "episode": 18,
+    "overview": "Lucifer sa snaží presadiť na nebesiach."
+   },
+   {
+    "id": "tt0460681:11:19",
+    "title": "Časť 19",
+    "season": 11,
+    "episode": 19,
+    "overview": "Sam a Dean sa stretávajú s novou dvojicou lovcov."
+   },
+   {
+    "id": "tt0460681:11:20",
+    "title": "Časť 20",
+    "season": 11,
+    "episode": 20,
+    "overview": "Chuck sa vracia s návrhom."
+   },
+   {
+    "id": "tt0460681:11:21",
+    "title": "Časť 21",
+    "season": 11,
+    "episode": 21,
+    "overview": "Sam a Dean sa snažia zachrániť Castiela/Lucifera pred Amarou."
+   },
+   {
+    "id": "tt0460681:11:22",
+    "title": "Časť 22",
+    "season": 11,
+    "episode": 22,
+    "overview": "Rowena urobí ďalší krok, zatiaľ čo Sam a Dean čelia koncu."
+   },
+   {
+    "id": "tt0460681:11:23",
+    "title": "Časť 23",
+    "season": 11,
+    "episode": 23,
+    "overview": "Boh konfrontuje Amaru v závere 11. série."
+   },
+   {
+    "id": "tt0460681:12:1",
+    "title": "Časť 1",
+    "season": 12,
+    "episode": 1,
+    "overview": "Dean sa stretáva so svojou matkou."
+   },
+   {
+    "id": "tt0460681:12:2",
+    "title": "Časť 2",
+    "season": 12,
+    "episode": 2,
+    "overview": "Dean, Castiel a Mary sa vydávajú zachrániť Sama."
+   },
+   {
+    "id": "tt0460681:12:3",
+    "title": "Epizóda 3",
+    "season": 12,
+    "episode": 3,
+    "overview": "Castiel se spojí s Crowleym, aby našli Lucifera."
+   },
+   {
+    "id": "tt0460681:12:4",
+    "title": "Časť 4",
+    "season": 12,
+    "episode": 4,
+    "overview": "Sam a Dean vyšetrujú rodinu žijúcu mimo komunitu."
+   },
+   {
+    "id": "tt0460681:12:5",
+    "title": "Časť 5",
+    "season": 12,
+    "episode": 5,
+    "overview": "Sam a Dean zabránia vzkrieseniu Hitlera."
+   },
+   {
+    "id": "tt0460681:12:6",
+    "title": "Časť 6",
+    "season": 12,
+    "episode": 6,
+    "overview": "Winchesterovci oslavujú život lovca."
+   },
+   {
+    "id": "tt0460681:12:7",
+    "title": "Časť 7",
+    "season": 12,
+    "episode": 7,
+    "overview": "Lucifer si ako rocková hviezda vychutnáva svoj vplyv na fanúšikov."
+   },
+   {
+    "id": "tt0460681:12:8",
+    "title": "Časť 8",
+    "season": 12,
+    "episode": 8,
+    "overview": "Americký prezident nevedomky uzatvára dohodu s diablom."
+   },
+   {
+    "id": "tt0460681:12:9",
+    "title": "Časť 9",
+    "season": 12,
+    "episode": 9,
+    "overview": "Po pokuse o atentát sú Sam a Dean prenasledovaní."
+   },
+   {
+    "id": "tt0460681:12:10",
+    "title": "Časť 10",
+    "season": 12,
+    "episode": 10,
+    "overview": "Castiel by sa mohol stať obeťou čiernej mágie."
+   },
+   {
+    "id": "tt0460681:12:11",
+    "title": "Časť 11",
+    "season": 12,
+    "episode": 11,
+    "overview": "Deana zasiahne kúzlo, ktoré mu rýchlo vymaže pamäť."
+   },
+   {
+    "id": "tt0460681:12:12",
+    "title": "Epizóda 12",
+    "season": 12,
+    "episode": 12,
+    "overview": "Mary asks Sam, Dean and Castiel for help on a case she’s working but neglects to mention the British Men of Letters are involved. When Mary is double crossed, everything is revealed."
+   },
+   {
+    "id": "tt0460681:12:13",
+    "title": "Časť 13",
+    "season": 12,
+    "episode": 13,
+    "overview": "Sam a Dean požiadajú Rowenu, aby našla Crowleyho syna."
+   },
+   {
+    "id": "tt0460681:12:14",
+    "title": "Časť 14",
+    "season": 12,
+    "episode": 14,
+    "overview": "Mary s Mužmi z listov prepadne hniezdo upírov."
+   },
+   {
+    "id": "tt0460681:12:15",
+    "title": "Epizóda 15",
+    "season": 12,
+    "episode": 15,
+    "overview": "Crowleyho démoni odhalí, co skrýval."
+   },
+   {
+    "id": "tt0460681:12:16",
+    "title": "Časť 16",
+    "season": 12,
+    "episode": 16,
+    "overview": "Claire Novakovú uhryzne vlkolak."
+   },
+   {
+    "id": "tt0460681:12:17",
+    "title": "Časť 17",
+    "season": 12,
+    "episode": 17,
+    "overview": "Sam a Dean sa dostanú na stopu Kelly Klineovej."
+   },
+   {
+    "id": "tt0460681:12:18",
+    "title": "Časť 18",
+    "season": 12,
+    "episode": 18,
+    "overview": "Sam a Dean vyšetrujú prípad nezvestnej osoby v malom meste."
+   },
+   {
+    "id": "tt0460681:12:19",
+    "title": "Časť 19",
+    "season": 12,
+    "episode": 19,
+    "overview": "Kelly sa rozhoduje o budúcnosti Luciferovho dieťaťa."
+   },
+   {
+    "id": "tt0460681:12:20",
+    "title": "Časť 20",
+    "season": 12,
+    "episode": 20,
+    "overview": "Mary začína mať pochybnosti o britských literátoch."
+   },
+   {
+    "id": "tt0460681:12:21",
+    "title": "Časť 21",
+    "season": 12,
+    "episode": 21,
+    "overview": "Mary čelí smrtiacej Toni Bevellovej."
+   },
+   {
+    "id": "tt0460681:12:22",
+    "title": "Časť 22",
+    "season": 12,
+    "episode": 22,
+    "overview": "Sam a Dean sa môžu spoľahnúť iba jeden na druhého."
+   },
+   {
+    "id": "tt0460681:12:23",
+    "title": "Časť 23",
+    "season": 12,
+    "episode": 23,
+    "overview": "Lucifer bojuje s Winchesterovcami o svoje nenarodené dieťa."
+   },
+   {
+    "id": "tt0460681:13:1",
+    "title": "Časť 1",
+    "season": 13,
+    "episode": 1,
+    "overview": "Zatiaľ čo sa Mary vysporiadava s Luciferom, Sam a Dean čelia jeho synovi."
+   },
+   {
+    "id": "tt0460681:13:2",
+    "title": "Časť 2",
+    "season": 13,
+    "episode": 2,
+    "overview": "V meste je nové knieža pekiel - Asmodeus."
+   },
+   {
+    "id": "tt0460681:13:3",
+    "title": "Epizóda 3",
+    "season": 13,
+    "episode": 3,
+    "overview": "When her friend is murdered by a wraith with a taste for psychics, Missouri enlists the help of Dean and Jody to protect her granddaughter, Patience, who has no idea she shares her grandmother’s trait and could be next on the wraith’s hit list. Meanwhile, Sam continues to work with Jack on learning how to control his powers."
+   },
+   {
+    "id": "tt0460681:13:4",
+    "title": "Časť 4",
+    "season": 13,
+    "episode": 4,
+    "overview": "Sam, Dean a Jack sa vyrovnávajú s neutíchajúcim zármutkom."
+   },
+   {
+    "id": "tt0460681:13:5",
+    "title": "Časť 5",
+    "season": 13,
+    "episode": 5,
+    "overview": "Smrtka Billie sa vracia...ale zďaleka nie taká ako predtým."
+   },
+   {
+    "id": "tt0460681:13:6",
+    "title": "Časť 6",
+    "season": 13,
+    "episode": 6,
+    "overview": "Castiel sa znova stretáva s Jackom."
+   },
+   {
+    "id": "tt0460681:13:7",
+    "title": "Časť 7",
+    "season": 13,
+    "episode": 7,
+    "overview": "Lucifer nájde spojencov a unikne z Michaelových pazúrov."
+   },
+   {
+    "id": "tt0460681:13:8",
+    "title": "Časť 8",
+    "season": 13,
+    "episode": 8,
+    "overview": "Sam a Dean zinscenujú lúpež démonovho kufra."
+   },
+   {
+    "id": "tt0460681:13:9",
+    "title": "Časť 9",
+    "season": 13,
+    "episode": 9,
+    "overview": "Jack a Kaia narušia svet, aby našli Mary Winchesterovú."
+   },
+   {
+    "id": "tt0460681:13:10",
+    "title": "Časť 10",
+    "season": 13,
+    "episode": 10,
+    "overview": "Jody Millsová zhromaždí tím, ktorý bude pátrať po Samovi a Deanovi."
+   },
+   {
+    "id": "tt0460681:13:11",
+    "title": "Časť 11",
+    "season": 13,
+    "episode": 11,
+    "overview": "Donna zavolá Samovi a Deanovi, keď sa stratí jej neter."
+   },
+   {
+    "id": "tt0460681:13:12",
+    "title": "Časť 12",
+    "season": 13,
+    "episode": 12,
+    "overview": "Rowena vstane z mŕtvych."
+   },
+   {
+    "id": "tt0460681:13:13",
+    "title": "Časť 13",
+    "season": 13,
+    "episode": 13,
+    "overview": "Lucifer uzavrie dohodu s liečiteľom viery."
+   },
+   {
+    "id": "tt0460681:13:14",
+    "title": "Časť 14",
+    "season": 13,
+    "episode": 14,
+    "overview": "Bobby Singer sa vracia do apokalyptického sveta."
+   },
+   {
+    "id": "tt0460681:13:15",
+    "title": "Časť 15",
+    "season": 13,
+    "episode": 15,
+    "overview": "Sam a Dean navštívi čierny trh s náboženskými relikviami."
+   },
+   {
+    "id": "tt0460681:13:16",
+    "title": "Časť 16",
+    "season": 13,
+    "episode": 16,
+    "overview": "Sam, Dean a Castiel sú uväznení vo svete Scooby-Doo!"
+   },
+   {
+    "id": "tt0460681:13:17",
+    "title": "Časť 17",
+    "season": 13,
+    "episode": 17,
+    "overview": "Ketch urobí šokujúce rozhodnutie ohľadom Gabriela."
+   },
+   {
+    "id": "tt0460681:13:18",
+    "title": "Časť 18",
+    "season": 13,
+    "episode": 18,
+    "overview": "Lucifer vládne nebu, ale nie úplne podľa plánu."
+   },
+   {
+    "id": "tt0460681:13:19",
+    "title": "Časť 19",
+    "season": 13,
+    "episode": 19,
+    "overview": "Castiel hľadá v nebi anjelov pre inváziu."
+   },
+   {
+    "id": "tt0460681:13:20",
+    "title": "Časť 20",
+    "season": 13,
+    "episode": 20,
+    "overview": "Jacka vedie jeho sebadôvera k neuváženým rozhodnutiam."
+   },
+   {
+    "id": "tt0460681:13:21",
+    "title": "Časť 21",
+    "season": 13,
+    "episode": 21,
+    "overview": "Sam, Dean, Castiel a Gabriel musia spolupracovať."
+   },
+   {
+    "id": "tt0460681:13:22",
+    "title": "Časť 22",
+    "season": 13,
+    "episode": 22,
+    "overview": "Jack sa stretáva s dôsledkami svojich rozhodnutí."
+   },
+   {
+    "id": "tt0460681:13:23",
+    "title": "Časť 23",
+    "season": 13,
+    "episode": 23,
+    "overview": "Impulzívne rozhodnutie môže navždy zmeniť životy Sama a Deana."
+   },
+   {
+    "id": "tt0460681:14:1",
+    "title": "Časť 1",
+    "season": 14,
+    "episode": 1,
+    "overview": "Sam požiada všetkých o pomoc pri pátraní po Deanovi."
+   },
+   {
+    "id": "tt0460681:14:2",
+    "title": "Časť 2",
+    "season": 14,
+    "episode": 2,
+    "overview": "Castiel poskytne Jackovi múdru radu."
+   },
+   {
+    "id": "tt0460681:14:3",
+    "title": "Časť 3",
+    "season": 14,
+    "episode": 3,
+    "overview": "Kim Rhodesová sa vracia ako šerifka Jody Millsová."
+   },
+   {
+    "id": "tt0460681:14:4",
+    "title": "Časť 4",
+    "season": 14,
+    "episode": 4,
+    "overview": "Sam a Dean sa ocitnú v skutočnom horore."
+   },
+   {
+    "id": "tt0460681:14:5",
+    "title": "Časť 5",
+    "season": 14,
+    "episode": 5,
+    "overview": "Sam, Dean, Mary a Bobby čelia svojim najhorším nočným morám."
+   },
+   {
+    "id": "tt0460681:14:6",
+    "title": "Časť 6",
+    "season": 14,
+    "episode": 6,
+    "overview": "Sam sa spojí s Charliom Bradburym."
+   },
+   {
+    "id": "tt0460681:14:7",
+    "title": "Časť 7",
+    "season": 14,
+    "episode": 7,
+    "overview": "Jack sa obracia na Deana, aby mu pomohol s ľudskou skúsenosťou."
+   },
+   {
+    "id": "tt0460681:14:8",
+    "title": "Byzantium",
+    "season": 14,
+    "episode": 8,
+    "overview": "Nebesa čelí útoku temných sil."
+   },
+   {
+    "id": "tt0460681:14:9",
+    "title": "Časť 9",
+    "season": 14,
+    "episode": 9,
+    "overview": "Sam a Dean požiadajú Gartha o dôverné informácie o Michaelovi."
+   },
+   {
+    "id": "tt0460681:14:10",
+    "title": "Časť 10",
+    "season": 14,
+    "episode": 10,
+    "overview": "Bitka s Michaelom na Hitomi Plaza pokračuje."
+   },
+   {
+    "id": "tt0460681:14:11",
+    "title": "Časť 11",
+    "season": 14,
+    "episode": 11,
+    "overview": "Nick konečne nájde odpoveď, ktorú dlho hľadal."
+   },
+   {
+    "id": "tt0460681:14:12",
+    "title": "Časť 12",
+    "season": 14,
+    "episode": 12,
+    "overview": "Nick sa stretáva tvárou v tvár so svojou minulosťou."
+   },
+   {
+    "id": "tt0460681:14:13",
+    "title": "Časť 13",
+    "season": 14,
+    "episode": 13,
+    "overview": "Jeffery Dean Morgan sa vracia v 300. časti."
+   },
+   {
+    "id": "tt0460681:14:14",
+    "title": "Časť 14",
+    "season": 14,
+    "episode": 14,
+    "overview": "Sam a Dean požiadajú Rowenu o pomoc s hladným polobohom."
+   },
+   {
+    "id": "tt0460681:14:15",
+    "title": "Časť 15",
+    "season": 14,
+    "episode": 15,
+    "overview": "Sam a Castiel sledujú prípad v mestečku obostrenom tajomstvom."
+   },
+   {
+    "id": "tt0460681:14:16",
+    "title": "Časť 16",
+    "season": 14,
+    "episode": 16,
+    "overview": "Sam a Dean sa stretávajú s príšerou, o ktorej nikdy predtým nepočuli."
+   },
+   {
+    "id": "tt0460681:14:17",
+    "title": "Časť 17",
+    "season": 14,
+    "episode": 17,
+    "overview": "Castiel požiada Jo o pomoc pri hľadaní zázraku."
+   },
+   {
+    "id": "tt0460681:14:18",
+    "title": "Časť 18",
+    "season": 14,
+    "episode": 18,
+    "overview": "Sam a Dean sa obávajú o stav Jackovej duše."
+   },
+   {
+    "id": "tt0460681:14:19",
+    "title": "Časť 19",
+    "season": 14,
+    "episode": 19,
+    "overview": "Winchesterovci a Castiel vyšetrujú niekoľko biblických úmrtí."
+   },
+   {
+    "id": "tt0460681:14:20",
+    "title": "Časť 20",
+    "season": 14,
+    "episode": 20,
+    "overview": "Vo finále štrnástej série sa rozpúta peklo."
+   },
+   {
+    "id": "tt0460681:15:1",
+    "title": "Časť 1",
+    "season": 15,
+    "episode": 1,
+    "overview": "V úvode sezóny sú prepustené všetky duše z Pekla."
+   },
+   {
+    "id": "tt0460681:15:2",
+    "title": "Časť 2",
+    "season": 15,
+    "episode": 2,
+    "overview": "Sam, Dean a Castiel požiadajú Rowenu a Ketcha o pomoc."
+   },
+   {
+    "id": "tt0460681:15:3",
+    "title": "Časť 3",
+    "season": 15,
+    "episode": 3,
+    "overview": "Castiel nemôže odpustiť arogantnú zradu."
+   },
+   {
+    "id": "tt0460681:15:4",
+    "title": "Časť 4",
+    "season": 15,
+    "episode": 4,
+    "overview": "Sam a Dean vyšetrujú záhadné úmrtie a zmiznutie."
+   },
+   {
+    "id": "tt0460681:15:5",
+    "title": "Časť 5",
+    "season": 15,
+    "episode": 5,
+    "overview": "Z rutinného prípadu Sama a Deana sa vykľuje niečo iné."
+   },
+   {
+    "id": "tt0460681:15:6",
+    "title": "Časť 6",
+    "season": 15,
+    "episode": 6,
+    "overview": "Sama a Deana navštívi starý priateľ."
+   },
+   {
+    "id": "tt0460681:15:7",
+    "title": "Časť 7",
+    "season": 15,
+    "episode": 7,
+    "overview": "Sam a Castiel pátrajú po Bohu, zatiaľ čo Dean pracuje na prípade sám."
+   },
+   {
+    "id": "tt0460681:15:8",
+    "title": "Časť 8",
+    "season": 15,
+    "episode": 8,
+    "overview": "Winchesterovci a Castiel hľadajú spôsob, ako Chucka poraziť."
+   },
+   {
+    "id": "tt0460681:15:9",
+    "title": "Časť 9",
+    "season": 15,
+    "episode": 9,
+    "overview": "Sam a Eileen čelia krutej pravde."
+   },
+   {
+    "id": "tt0460681:15:10",
+    "title": "Časť 10",
+    "season": 15,
+    "episode": 10,
+    "overview": "Sam a Dean sa vydávajú na cestu, aby pomohli starému priateľovi."
+   },
+   {
+    "id": "tt0460681:15:11",
+    "title": "Časť 11",
+    "season": 15,
+    "episode": 11,
+    "overview": "Sam a Dean pokúšajú šťastie v biliardovej hre s vysokými stávkami."
+   },
+   {
+    "id": "tt0460681:15:12",
+    "title": "Časť 12",
+    "season": 15,
+    "episode": 12,
+    "overview": "Kim Rhodesová sa vracia v úlohe šerifky Jody Millsovej."
+   },
+   {
+    "id": "tt0460681:15:13",
+    "title": "Časť 13",
+    "season": 15,
+    "episode": 13,
+    "overview": "Danneel Ackles a Genevieve Padalecki sa vracajú ako Jo a Ruby."
+   },
+   {
+    "id": "tt0460681:15:14",
+    "title": "Časť 14",
+    "season": 15,
+    "episode": 14,
+    "overview": "Sam a Dean objavia v bunkri ochrannú lesnú nymfu."
+   },
+   {
+    "id": "tt0460681:15:15",
+    "title": "Časť 15",
+    "season": 15,
+    "episode": 15,
+    "overview": "Sam a Dean sa vydávajú hľadať Amaru."
+   },
+   {
+    "id": "tt0460681:15:16",
+    "title": "Časť 16",
+    "season": 15,
+    "episode": 16,
+    "overview": "Sam a Dean vyšetrujú vraždu kamaráta z detstva."
+   },
+   {
+    "id": "tt0460681:15:17",
+    "title": "Časť 17",
+    "season": 15,
+    "episode": 17,
+    "overview": "Dean sa vydáva s Jackom na cestu, aby dokončil posledný rituál."
+   },
+   {
+    "id": "tt0460681:15:18",
+    "title": "Časť 18",
+    "season": 15,
+    "episode": 18,
+    "overview": "Sam, Dean, Castiel a Jack uvedú konečný plán do pohybu."
+   },
+   {
+    "id": "tt0460681:15:19",
+    "title": "Časť 19",
+    "season": 15,
+    "episode": 19,
+    "overview": "V boji proti Bohovi ide o všetko."
+   },
+   {
+    "id": "tt0460681:15:20",
+    "title": "Časť 20",
+    "season": 15,
+    "episode": 20,
+    "overview": "Po 15 sezónach prichádza posledná časť seriálu."
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "id": "tt39980704",
+  "type": "series",
+  "name": "Yaga",
+  "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
+  "description": "Ein Privatdetektiv untersucht das Verschwinden eines jungen Fischerei-Erben und gerät in Konflikt mit einem Detektiv, einem charismatischen Professor und einem Labyrinth rätselhafter Verdächtiger und alter Magie.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.4,
+  "genres": [
+   "Dráma",
+   "Fantasy",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "30 min",
+  "videos": [
+   {
+    "id": "tt39980704:1:1",
+    "title": "Der vermisste Sohn",
+    "season": 1,
+    "episode": 1,
+    "overview": "Ein Privatdetektiv kommt nach Whittock, um das Verschwinden eines vermissten Milliardärs Sohns zu untersuchen, und soll dafür mit einer skeptischen Polizistin zusammenarbeiten."
+   },
+   {
+    "id": "tt39980704:1:2",
+    "title": "Die Knochen-Dozentin",
+    "season": 1,
+    "episode": 2,
+    "overview": "Rapps und Carsons Ermittlungen führen sie in ein Diner, zu einer Vorlesung an der Universität und auf eine heiße, von Drogen geprägte Party, auf der der Tod schon hinter der nächsten Ecke lauert."
+   },
+   {
+    "id": "tt39980704:1:3",
+    "title": "Gestohlene Identität",
+    "season": 1,
+    "episode": 3,
+    "overview": "Der Vermisstenfall ist jetzt ein Mordfall, Carson und Rapp müssen zusammenarbeiten, um herauszufinden, wer ein Motiv für den Mord an dem Opfer haben könnte."
+   },
+   {
+    "id": "tt39980704:1:4",
+    "title": "Die mit dem Teufel tanzt",
+    "season": 1,
+    "episode": 4,
+    "overview": "Drogen, Tonaufnahmen von Sex und uralte Symbole führen Carson und Rapp zu einer mysteriösen Naturheilpraktikerin, die möglicherweise ein entscheidender Teil des Puzzles sein könnte."
+   },
+   {
+    "id": "tt39980704:1:5",
+    "title": "Hexengeschichten",
+    "season": 1,
+    "episode": 5,
+    "overview": "Rapp nähert sich Katherine an, während sich bei ihm alles um die Frage dreht: Wer ist Baba Yaga?"
+   },
+   {
+    "id": "tt39980704:1:6",
+    "title": "Lilys Geheimnis",
+    "season": 1,
+    "episode": 6,
+    "overview": "Rapp und Carson nehmen Geena und Lily Sandeson ins Visier, um herauszufinden, ob sie etwas mit Henrys Verschwinden zu tun haben."
+   },
+   {
+    "id": "tt39980704:1:7",
+    "title": "Die drei Yagas",
+    "season": 1,
+    "episode": 7,
+    "overview": "Eine Leiche, eine geheimnisvolle Tochter und das unter Beschuss geratene Vermächtnis der Parks werfen eine brennende Frage auf: Wer ist Anna und hat sie Henry umgebracht?"
+   },
+   {
+    "id": "tt39980704:1:8",
+    "title": "Wir alle sind Yaga",
+    "season": 1,
+    "episode": 8,
+    "overview": "Rapp kämpft um sein Leben. Carson trifft eine schwierige Entscheidung. Baba Yaga bestraft den bösen Hund."
+   }
+  ]
+ }
+}

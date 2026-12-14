@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "id": "tt48343927",
+  "type": "series",
+  "name": "Der Junge, der Milliarden gestohlen hat?",
+  "poster": "https://images.justwatch.com/poster/356245652/s332/the-boy-who-stole-billions.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/356322984/s1920/the-boy-who-stole-billions.jpg",
+  "description": "Mit 30 führte Sam Bankman-Fried ein 32 Milliarden Dollar schweres Krypto-Imperium, bis er des Diebstahls von historischen 8 Milliarden Dollar an Kundengeldern überführt wurde. Erstmals erzählt er im Gefängnis seine Geschichte. War es Betrug oder entgleiste Risikofreude? Die Serie erforscht SBFs Turbo-Welt, seine Vertrauten und seine toxische Beziehung zu Freundin und CEO Caroline Ellison.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.4,
+  "genres": [
+   "Krimi",
+   "Dokumentárny"
+  ],
+  "runtime": "46 min",
+  "videos": [
+   {
+    "id": "tt48343927:1:1",
+    "title": "Zu schlau zum Scheitern",
+    "season": 1,
+    "episode": 1,
+    "overview": "Vor seinem Krypto-Ruhm ist Sam Bankman-Fried ein Außenseiter. Im Effektiven Altruismus findet er seine Lebensaufgabe. Er gründet ein Krypto-Unternehmen und setzt darauf, mit hohen Risiken mehr Mittel für die Weltrettung zu erwirtschaften. Als SBFs Führungsteam von seiner Risikofreude zunehmend alarmiert ist, fordert es seinen Rücktritt, was sein Unternehmen an den Rand des Zerfalls treibt."
+   },
+   {
+    "id": "tt48343927:1:2",
+    "title": "Es lief so gut",
+    "season": 1,
+    "episode": 2,
+    "overview": "Sam gründet die Krypto-Börse FTX, die bald 32 Milliarden Dollar wert ist. Der frühere Außenseiter wird nun von Promis hofiert und lebt mit Caroline Ellison, seiner Freundin und CEO seiner Tradingfirma, in einer toxischen Beziehung in einem Penthouse auf den Bahamas. Als sein Förderer Changpeng Zhao sich gegen ihn wendet, zeigen sich Risse in seinem Unternehmen, die sein Imperium bedrohen."
+   },
+   {
+    "id": "tt48343927:1:3",
+    "title": "Ein kleines Liquiditätsproblem",
+    "season": 1,
+    "episode": 3,
+    "overview": "Nach einem Tweet von Sams Rivalen heben Kunden in Scharen ihre Gelder von FTX ab. Die Börse gerät in eine tagelange Talfahrt und Sam kämpft um ihr Fortbestehen. Enge Mitarbeiter enthüllen den Diebstahl von Kundengeldern für seine Wetten. Seine Angestellten fühlen sich betrogen, einer von ihnen wird suizidal. Im Prozess sagen seine Vertrauten gegen ihn aus. Seine Zukunft steht auf dem Spiel."
+   }
+  ]
+ }
+}

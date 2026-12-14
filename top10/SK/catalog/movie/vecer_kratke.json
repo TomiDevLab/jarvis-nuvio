@@ -1,0 +1,242 @@
+{
+ "metas": [
+  {
+   "id": "tt18225078",
+   "type": "movie",
+   "name": "The 90s Club",
+   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
+   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.3,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt10218112",
+   "type": "movie",
+   "name": "Courageous Warriors Beauty from the Ashes",
+   "poster": "https://images.justwatch.com/poster/354526450/s332/courageous-warriors-beauty-from-the-ashes.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324323740/s1920/courageous-warriors-beauty-from-the-ashes.jpg",
+   "description": "Courageous Warriors, Beauty from the Ashes documentary explores the obstacles that women face while battling breast cancer. It is the journey of extraordinary women, young and old, who took their life altering circumstances and recovery from breast cancer, a leap beyond medical diagnosis. They created new paths of wholeness through body, mind, and spirit. Now they offer those gifts to others.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.3,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Polárny expres",
+   "poster": "https://images.justwatch.com/poster/302300568/s332/polarny-expres.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/polarny-expres.jpg",
+   "description": "Je Štedrý večer, vonku plno snehu. Malý chlapec leží vo svojej posteli, ale nespí. Načúva, či nezačuje zvuk, ktorý ešte nikdy predtým nepočul, roľničky na Santových saniach. Zostáva päť minút do polnoci. Chlapec je náhle vyľakaný búrlivým hlukom. Utrie zahmlené okno a naskytne sa mu úžasný pohľad. Trblietavý čierny vlak s burácaním zastavuje pred ich domom, para z jeho motora syčí na nočnej oblohe posiatej miliónmi snehových vločiek. Chlapec vybehne von a stretne sa so sprievodcom vlaku, ktorý akoby čakal iba na neho. Tak začína zázračný vianočný príbeh o výlete do Zeme Santa Clausa na Severnom póle. Nastúpite do polárneho expresu tiež?",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "Grinch",
+   "poster": "https://images.justwatch.com/poster/105876650/s332/grinch-2018.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/51155658/s1920/grinch-2018.jpg",
+   "description": "Grinch je večne namosúrený zelený chlpáč, ktorému celkom vyhovuje samotárstvo v jaskyni, kde sa necháva obskakovať svojím psom Maxom. Do civilizácie vychádza len v tých najnutnejších prípadoch, napríklad keď jeho chladnička a komora začnú zívať prázdnotou. Háčik je v tom, že v mestečku, kam za nákupmi vyráža, žijú samí nechutne pozitívni obyvatelia, ktorí sú tím nadšenejší a dychtivejší, čím viac sa blíži Štedrý deň. Keď sa potom ešte dopočuje, že tohtoročné vianočné sviatky by mali byť trikrát opulentnejšie ako po iné roky, rozhodne sa to celé zaraziť a vianočnú atmosféru ľuďom ukradnúť doslova z pred nosa. Ale aj ten, kto počíta doslova so všetkým, sa môže raz prepočítať. V mestečku žije dievčatko Cindy, ktorá sa rozhodla nastražiť na Santu pascu, len aby ho mohla poprosiť o nejaký výnimočný darček pre upracovanú mamičku. Prvé stretnutie Grincha a Cindy bude trošku bolieť, ale obom veľmi nečakane zmení život.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.4,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt27681354",
+   "type": "movie",
+   "name": "Šedá zóna",
+   "poster": "https://images.justwatch.com/poster/346330435/s332/untitled-guy-ritchie-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335775898/s1920/untitled-guy-ritchie-project.jpg",
+   "description": "Akčný thriller kultového režiséra Guya Ritchieho sleduje tajnú elitnú jednotku, ktorá s mocou, vplyvom a informáciami narába rovnako suverénne ako s automatickými zbraňami či výbušninami. Keď bezohľadný despota ukradne majetok v hodnote miliardy dolárov, tím dostane úlohu získať ho späť – v misii, ktorá by pre kohokoľvek iného znamenala istú smrť. To, čo sa začína ako nemožná lúpež, sa rýchlo zmení na nekompromisnú hru plnú stratégie, klamstva a boja o prežitie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus: Choď do Čerta",
+   "poster": "https://images.justwatch.com/poster/314529359/s332/krampus-chod-do-certa.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/krampus-chod-do-certa.jpg",
+   "description": "Temný protipól všetkých pekných symbolov najkrajších sviatkov v roku dokáže spoľahlivo vystrašiť nie len deti, ale aj neveriacich dospelých. K tomu, aby sa vám zjavil a strčil vás do mechu, pritom stačí tak veľmi málo. Pubertálny Max žije v obyčajnej rodine, kde sú vzťahy a emócie ako na hojdačke, teda chvíľu hore a chvíľu dole. Aktuálne sú na bode mrazu, pretože sa blíži trochu vypäté obdobie Štedrého dňa a navyše ešte dorazila rodina mamky sestra, ktorá patrí k trochu inému civilizačnému okruhu, diplomaticky povedané. Miesto kľudu, tieto sviatky prenasleduje nepokoj, na čo Max zareagujeme vyhlásením, žeby najradšej Vianoce zrušil. V tej chvíli začne  metelica, po ktorej už nič nebude také ako predtým. Nie len, že nejde elektrina a nedá sa nikde dovolať. Za oknami sa im začnú objavovať strašidelné tiene, ktoré získavajú čím ďalej strašidelnejšie obrysy. Krampus sa rozhodol potrestať všetkých, ktorí zavrhli Vianoce, a nikto netuší, ako ich zastaviť.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt32093575",
+   "type": "movie",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.8,
+   "genres": [
+    "Komédia",
+    "Horor"
+   ],
+   "runtime": "95 min"
+  }
+ ]
+}

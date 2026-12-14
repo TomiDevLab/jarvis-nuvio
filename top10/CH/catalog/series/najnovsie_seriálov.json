@@ -1,0 +1,248 @@
+{
+ "metas": [
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
+   "description": "Die Serie spielt 50 Jahre nach den Ereignissen von „Blade Runner 2049“.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 6.5,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/355644205/s332/12-12-12.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
+   "releaseInfo": "2026",
+   "imdbRating": 5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "37 min"
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "54 min"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
+   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "47 min"
+  },
+  {
+   "id": "tt36786185",
+   "type": "series",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "56 min"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt23734948",
+   "type": "series",
+   "name": "The Pendragon Cycle: Rise of the Merlin",
+   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "64 min"
+  },
+  {
+   "id": "tt31842126",
+   "type": "series",
+   "name": "The Good Daughter",
+   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+   "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt37972251",
+   "type": "series",
+   "name": "War",
+   "poster": "https://images.justwatch.com/poster/354890779/s332/war.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347995039/s1920/war.jpg",
+   "description": "Zwei der renommiertesten rivalisierenden Kanzleien Londons – Cathcarts und Taylor & Byrne – stehen sich in der Scheidungsklage des Jahrhunderts gegenüber: Tech-Gigant Morgan Henderson und seine getrennt lebende Frau, die internationale Filmstar Carla Duval. Beide Seiten sind sich sicher, dass sie gewinnen werden. Doch als sich der Fall zuspitzt und Loyalitäten bröckeln, steht der Ruf aller Beteiligten auf dem Spiel, und jeder kämpft um den Sieg.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "49 min"
+  },
+  {
+   "id": "tt31614143",
+   "type": "series",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
+   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt39201866",
+   "type": "series",
+   "name": "100 Days of Deception",
+   "poster": "https://images.justwatch.com/poster/354995295/s332/100-days-of-deception.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356382154/s1920/100-days-of-deception.jpg",
+   "description": "Die historische Spionage-Serie 100 Days of Deception (2026) (auch bekannt als 100 Days of Lies) spielt im Gyeongseong der 1930er Jahre während der japanischen Kolonisation Koreas.\n\nIm Mittelpunkt steht Lee Ga-gyeong (Kim You-jung), die geschickteste Taschendiebin und Betrügerin der Stadt. Ihr einziger Traum ist es, genug Geld zu stehlen, um Korea zu verlassen. Für diesen Traum lässt sie sich auf einen gefährlichen Deal mit der Unabhängigkeitsbewegung ein: Sie soll für genau 100 Tage verdeckt als Dolmetscher-Anwärterin in der japanischen Kolonialregierung spionieren. Dort trifft sie auf den Elite-Dolmetscher Kim Tae-woong (Park Jin-young), der ein Netz aus Geheimnissen hütet. Zwischen Spionage, Lebensgefahr und politischen Intrigen geraten die beiden tief in den Strudel des koreanischen Freiheitskampfes.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.7,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Historický",
+    "Thriller",
+    "Romantický",
+    "Reality"
+   ],
+   "runtime": "71 min"
+  }
+ ]
+}

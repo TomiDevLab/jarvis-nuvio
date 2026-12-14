@@ -1,0 +1,1342 @@
+{
+ "meta": {
+  "id": "tt0386676",
+  "type": "series",
+  "name": "Kancel",
+  "poster": "https://images.justwatch.com/poster/305242125/s332/kancel.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/178104813/s1920/kancel.jpg",
+  "description": "Pod vedením komicky neschopného Michaela Scotta hrdlačia zamestnanci pobočky papierenskej spoločnosti Dunder Mifflin v Scrantone. Ich slabosti, šarvátky a kancelárske romániky sa odvíjajú pred očami večne prítomného štábu dokumentaristov.",
+  "releaseInfo": "2005",
+  "imdbRating": 9,
+  "genres": [
+   "Komédia"
+  ],
+  "runtime": "24 min",
+  "videos": [
+   {
+    "id": "tt0386676:1:1",
+    "title": "Kancelária",
+    "season": 1,
+    "episode": 1,
+    "overview": "Keď do Dunder Mifflin príde štáb dokumentaristov, Michael Scott sa pokúsi namaľovať šťastný obrázok."
+   },
+   {
+    "id": "tt0386676:1:2",
+    "title": "Deň odlišností",
+    "season": 1,
+    "episode": 2,
+    "overview": "Michael opovrhuje školením o diverzite a zavádza v kancelárii vlastnú verziu."
+   },
+   {
+    "id": "tt0386676:1:3",
+    "title": "Zdravotná starostlivosť",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dwight sa snaží narušiť plán zdravotnej starostlivosti spoločnosti, ale Jim jeho snahu vtipne prekazí."
+   },
+   {
+    "id": "tt0386676:1:4",
+    "title": "Spojenci",
+    "season": 1,
+    "episode": 4,
+    "overview": "Michael sa snaží pozdvihnúť morálku zamestnancov narodeninovou oslavou uprostred fám o znižovaní počtu zamestnancov."
+   },
+   {
+    "id": "tt0386676:1:5",
+    "title": "Basketbal",
+    "season": 1,
+    "episode": 5,
+    "overview": "Michael sa vsádza, že jeho tím vyhrá basketbalový zápas medzi zamestnancami kancelárie a skladníkmi."
+   },
+   {
+    "id": "tt0386676:1:6",
+    "title": "Krásavica",
+    "season": 1,
+    "episode": 6,
+    "overview": "Firma pre kancelárske potreby Dunder Mifflin je plná sporov a kancelárskych románikov."
+   },
+   {
+    "id": "tt0386676:2:1",
+    "title": "Ceny Dundie",
+    "season": 2,
+    "episode": 1,
+    "overview": "Zamestnanci sa chystajú na výročné ocenenia, kým Michael zisťuje, že firma ich neuhradí."
+   },
+   {
+    "id": "tt0386676:2:2",
+    "title": "Sexuálne harašenie",
+    "season": 2,
+    "episode": 2,
+    "overview": "Michaela navštívi chlipný obchodný zástupca. Michael sa zapletie do problémov s vulgárnymi e-mailmi."
+   },
+   {
+    "id": "tt0386676:2:3",
+    "title": "Olympijské hry",
+    "season": 2,
+    "episode": 3,
+    "overview": "Dwight sa snaží pomôcť Michaelovi uzavrieť zmluvu na byt. Jim a Pam organizujú v práci súťaž."
+   },
+   {
+    "id": "tt0386676:2:4",
+    "title": "Požiar",
+    "season": 2,
+    "episode": 4,
+    "overview": "Neplánovaná evakuácia kancelárie spôsobí časový prestoj a nevhodné improvizované hry."
+   },
+   {
+    "id": "tt0386676:2:5",
+    "title": "Halloween",
+    "season": 2,
+    "episode": 5,
+    "overview": "Kým sa zamestnanci pripravujú na halloweensku párty, Michael sa nevie rozhodnúť, koho má prepustiť."
+   },
+   {
+    "id": "tt0386676:2:6",
+    "title": "Boj",
+    "season": 2,
+    "episode": 6,
+    "overview": "Dwight sa chváli fialovým opaskom v karate a udrie Michaela do brucha. Jim zorganizuje odvetu."
+   },
+   {
+    "id": "tt0386676:2:7",
+    "title": "Klient",
+    "season": 2,
+    "episode": 7,
+    "overview": "Jen sú Michaelove metódy na získanie nového klienta proti srsti."
+   },
+   {
+    "id": "tt0386676:2:8",
+    "title": "Hodnotenie výkonu",
+    "season": 2,
+    "episode": 8,
+    "overview": "Michael opráši firemnú škatuľku s návrhmi v snahe nájsť nápady, ktoré by mohol ukradnúť a predniesť Jan."
+   },
+   {
+    "id": "tt0386676:2:9",
+    "title": "Nezvaný hosť",
+    "season": 2,
+    "episode": 9,
+    "overview": "Michael sleduje zamestnancom e-maily a zistí pritom, že nie je pozvaný na grilovačku u Jima."
+   },
+   {
+    "id": "tt0386676:2:10",
+    "title": "Šťastné a veselé",
+    "season": 2,
+    "episode": 10,
+    "overview": "Tajná výmena Santov sa zvrhne na darčekovú burzu a osobné darčeky sa dostanú do nesprávnych rúk."
+   },
+   {
+    "id": "tt0386676:2:11",
+    "title": "Michaelova lodná prezentácia",
+    "season": 2,
+    "episode": 11,
+    "overview": "Michael sa pokúsi zlepšiť morálku osadenstva kancelárie nečakanou plavbou na jachte."
+   },
+   {
+    "id": "tt0386676:2:12",
+    "title": "Úraz",
+    "season": 2,
+    "episode": 12,
+    "overview": "Michaelovi si v posteli popáliť nohu a od všetkých v kancelárii potom vyžaduje, aby ho obskakovali."
+   },
+   {
+    "id": "tt0386676:2:13",
+    "title": "Tajnosti",
+    "season": 2,
+    "episode": 13,
+    "overview": "Jim sa nechá nahovoriť na návštevu reštaurácie, len aby Michael neprezradil tajomstvo o Pam."
+   },
+   {
+    "id": "tt0386676:2:14",
+    "title": "Koberec",
+    "season": 2,
+    "episode": 14,
+    "overview": "Michael nájde na dlážke v kancelárii nemilé prekvapenie a vezme to ako prejav nenávisti voči svojej osobe."
+   },
+   {
+    "id": "tt0386676:2:15",
+    "title": "Chlapci a dievčatá",
+    "season": 2,
+    "episode": 15,
+    "overview": "Janin seminár \"Ženy na pracovisku\" podnieti Michaela, aby usporiadal podobné stretnutie s mužmi."
+   },
+   {
+    "id": "tt0386676:2:16",
+    "title": "Na svätého Valentína",
+    "season": 2,
+    "episode": 16,
+    "overview": "Pam márne dúfa, že dostane od Roya valentínsky darček. Jan a Michael idú do New Yorku."
+   },
+   {
+    "id": "tt0386676:2:17",
+    "title": "Dwightova reč",
+    "season": 2,
+    "episode": 17,
+    "overview": "Nervózny Dwight prijíma pochybné rady od Michaela a Jima, aby dokázal predniesť svoju veľkú reč."
+   },
+   {
+    "id": "tt0386676:2:18",
+    "title": "Vezmi dcéru do práce",
+    "season": 2,
+    "episode": 18,
+    "overview": "Michael nadviaže nečakané priateľstvo s Tobyho päťročnou dcérou."
+   },
+   {
+    "id": "tt0386676:2:19",
+    "title": "Michaelove narodeniny",
+    "season": 2,
+    "episode": 19,
+    "overview": "Kým kolegovia čakajú na výsledky Kevinových zdravotných testov, Michael dotiahne všetkých na svoju narodeninovú oslavu."
+   },
+   {
+    "id": "tt0386676:2:20",
+    "title": "Drogové testy",
+    "season": 2,
+    "episode": 20,
+    "overview": "Dwight nachádza na parkovisku pol jointa a okamžite rozbieha vyšetrovanie."
+   },
+   {
+    "id": "tt0386676:2:21",
+    "title": "Riešenie konfliktov",
+    "season": 2,
+    "episode": 21,
+    "overview": "Keď sa Michael snaží uplatniť v tíme personalistov zásady riešenia konfliktov, nastane chaos."
+   },
+   {
+    "id": "tt0386676:2:22",
+    "title": "Večer v kasíne",
+    "season": 2,
+    "episode": 22,
+    "overview": "Keď pobočka zorganizuje charitatívny večer v kasíne, zamestnanci vsadia veľa peňazí."
+   },
+   {
+    "id": "tt0386676:3:1",
+    "title": "Lovci gejov",
+    "season": 3,
+    "episode": 1,
+    "overview": "Jim si ťažko zvyká v pobočke v Stamfore. Michael z nedbalosti prezradí jedného zo zamestnancov."
+   },
+   {
+    "id": "tt0386676:3:2",
+    "title": "Konferencia",
+    "season": 3,
+    "episode": 2,
+    "overview": "Dwight, Michael, Jan a Jim sa opäť stretávajú na konferencii; Pam sa pripravuje na dvojité rande."
+   },
+   {
+    "id": "tt0386676:3:3",
+    "title": "Podraz",
+    "season": 3,
+    "episode": 3,
+    "overview": "Jan sa hnevá na Michaela, ktorý vyhlásil „filmové pondelky“. Dwight bojuje o Michaelovo miesto."
+   },
+   {
+    "id": "tt0386676:3:4",
+    "title": "Smútočné poradenstvo",
+    "season": 3,
+    "episode": 4,
+    "overview": "Michael zápasí so svojím strachom, keď sa dozvie o smrti svojho bývalého šéfa."
+   },
+   {
+    "id": "tt0386676:3:5",
+    "title": "Zasvätenie",
+    "season": 3,
+    "episode": 5,
+    "overview": "Ryan dostáva od Dwighta na rodinnej farme lekciu. Stanley a Michael sa chystajú na Deň praclíkov."
+   },
+   {
+    "id": "tt0386676:3:6",
+    "title": "Díválí",
+    "season": 3,
+    "episode": 6,
+    "overview": "Kelly pozve kolegov na hinduistickú slávnosť. Michael využije túto príležitosť na stmelenie tímu."
+   },
+   {
+    "id": "tt0386676:3:7",
+    "title": "Zatvorenie pobočky",
+    "season": 3,
+    "episode": 7,
+    "overview": "Keď sa zamestnanci dozvedia o blížiacom sa zatvorení scrantonskej pobočky, premýšľajú o svojej budúcnosti."
+   },
+   {
+    "id": "tt0386676:3:8",
+    "title": "Spojenie pobočiek",
+    "season": 3,
+    "episode": 8,
+    "overview": "Kim a Pam sa znovu stretnú, keď sa spoja dve pobočky. Michael uvíta Andy a Karen."
+   },
+   {
+    "id": "tt0386676:3:9",
+    "title": "Väzeň",
+    "season": 3,
+    "episode": 9,
+    "overview": "Keď pracovníci zistia, že jeden z nových zamestnancov bol vo väzení, začnú vychvaľovať väzenský život."
+   },
+   {
+    "id": "tt0386676:3:10",
+    "title": "Vianoce v Benihane",
+    "season": 3,
+    "episode": 10,
+    "overview": "Dwight a Andy sa všemožne snažia rozveseliť Michaela po jeho problémoch vo vzťahu. Karen a Pam poriadajú karaoke večierok s alkoholom v snahe odlákať ľudí z Angelininej párty."
+   },
+   {
+    "id": "tt0386676:3:11",
+    "title": "Návrat z dovolenky",
+    "season": 3,
+    "episode": 11,
+    "overview": "Michael nechtiac zverejní šteklivú fotografiu. Karen vybuchne, keď sa Jim odmietne priznať."
+   },
+   {
+    "id": "tt0386676:3:12",
+    "title": "Obchodní cestujúci",
+    "season": 3,
+    "episode": 12,
+    "overview": "Jim a Dwight sa neochotne púšťajú do spolupráce. Dwight prichádza na pomoc Angele."
+   },
+   {
+    "id": "tt0386676:3:13",
+    "title": "Dwightovo víťazstvo",
+    "season": 3,
+    "episode": 13,
+    "overview": "Zamestnanci plánujú párty na oslavu Oscarovho návratu; kancelársky žartík naberie nečakaný spád."
+   },
+   {
+    "id": "tt0386676:3:14",
+    "title": "Rozlúčková párty",
+    "season": 3,
+    "episode": 14,
+    "overview": "Dospelí zabávači bavia zamestnancov pri príležitosti blížiacej sa Phyllisinej svadby. Karen sa porozpráva s Pam."
+   },
+   {
+    "id": "tt0386676:3:15",
+    "title": "Phyllisina svadba",
+    "season": 3,
+    "episode": 15,
+    "overview": "Phyllis ľutuje, že poverila Michaela úlohou pri obrade. Dwight odhaľuje nepozvaných hostí."
+   },
+   {
+    "id": "tt0386676:3:16",
+    "title": "Škola života",
+    "season": 3,
+    "episode": 16,
+    "overview": "Pam pozýva kanceláriu na svoju výstavu. Michael má prednášku v Ryanovej obchodnej škole."
+   },
+   {
+    "id": "tt0386676:3:17",
+    "title": "Verejné tajomstvá",
+    "season": 3,
+    "episode": 17,
+    "overview": "Michael a Jan všetkým prezradia, že spolu chodia. Pam sa zverí Royovi."
+   },
+   {
+    "id": "tt0386676:3:18",
+    "title": "Vyjednávanie",
+    "season": 3,
+    "episode": 18,
+    "overview": "Roy chce pomstu. Darryl žiada vyšší plat. Angela chce počuť o Dwightovom hrdinskom čine."
+   },
+   {
+    "id": "tt0386676:3:19",
+    "title": "Školenie bezpečnosti práce",
+    "season": 3,
+    "episode": 19,
+    "overview": "Andy sa vracia z kurzov zvládania hnevu; Michael sa všemožne snaží dokázať, že má pravdu."
+   },
+   {
+    "id": "tt0386676:3:20",
+    "title": "Reklamácia",
+    "season": 3,
+    "episode": 20,
+    "overview": "Lascívna vodotlač na balíkoch papiera uvrhne pobočku do krízového režimu. Kelly sa snaží zaškoliť Angelu."
+   },
+   {
+    "id": "tt0386676:3:21",
+    "title": "Ženské práva",
+    "season": 3,
+    "episode": 21,
+    "overview": "Phyllis prekvapí exhibicionista a ženy z kancelárie si podajú Michaela kvôli jeho plánom."
+   },
+   {
+    "id": "tt0386676:3:22",
+    "title": "Plážové hry",
+    "season": 3,
+    "episode": 22,
+    "overview": "V očakávaní povýšenia usporiada Michael súťaž, aby našiel svojho vhodného nástupcu."
+   },
+   {
+    "id": "tt0386676:3:23",
+    "title": "Nová práca",
+    "season": 3,
+    "episode": 23,
+    "overview": "Jim a Karen idú do New Yorku, aby sa uchádzali o povýšenie. Michael zverí vedenie Dwightovi. Dwight zavádza nové reformy. Pam si užíva vzniknutú situáciu."
+   },
+   {
+    "id": "tt0386676:4:1",
+    "title": "Skvělá jízda, 1. část",
+    "season": 4,
+    "episode": 1,
+    "overview": "Po podivnej nehode sa Michael rozhodne zorganizovať charitatívny beh pre zamestnancov. Jim a Pam už sú oficiálne spolu. Dwight zničí Angele jej osobný majetok."
+   },
+   {
+    "id": "tt0386676:4:2",
+    "title": "Skvělá jízda, 2. část",
+    "season": 4,
+    "episode": 2,
+    "overview": "Po podivnej nehode sa Michael rozhodne zorganizovať charitatívny beh pre zamestnancov. Jim a Pam už sú oficiálne spolu. Dwight zničí Angele jej osobný majetok."
+   },
+   {
+    "id": "tt0386676:4:3",
+    "title": "Velká modernizace, 1. část",
+    "season": 4,
+    "episode": 3,
+    "overview": "Čerstvo povýšený Ryan sa vracia do pobočky v Scrantone a hneď všetkým povie, že sa chystá nový firemný web. Jeho oznámenie sa ale stretne s veľmi chladným prijatím."
+   },
+   {
+    "id": "tt0386676:4:4",
+    "title": "Velká modernizace, 2. část",
+    "season": 4,
+    "episode": 4,
+    "overview": "Čerstvo povýšený Ryan sa vracia do pobočky v Scrantone a hneď všetkým povie, že sa chystá nový firemný web. Jeho oznámenie sa ale stretne s veľmi chladným prijatím."
+   },
+   {
+    "id": "tt0386676:4:5",
+    "title": "Oslava nového začiatku, časť 1",
+    "season": 4,
+    "episode": 5,
+    "overview": "Dwight sa snaží poraziť počítač v online predaji papiera."
+   },
+   {
+    "id": "tt0386676:4:6",
+    "title": "Oslava nového začátku, 2. část",
+    "season": 4,
+    "episode": 6,
+    "overview": "Dwight sa snaží za jeden deň predať viac tovaru, než sa predá cez nový web. Michael sa pomstí za to, že nedostal pozvánku na oslavu spustenia stránok v New Yorku."
+   },
+   {
+    "id": "tt0386676:4:7",
+    "title": "Druhá práce, 1. část",
+    "season": 4,
+    "episode": 7,
+    "overview": "Jan tak strašne rozhadzuje, až tým Michaelovi spôsobí vážne finančné problémy. Jim a Pam strávia u Dwighta na farme naozaj nezabudnuteľnú noc."
+   },
+   {
+    "id": "tt0386676:4:8",
+    "title": "Druhá práce, 2. část",
+    "season": 4,
+    "episode": 8,
+    "overview": "Jan tak strašne rozhadzuje, až tým Michaelovi spôsobí vážne finančné problémy. Jim a Pam strávia u Dwighta na farme naozaj nezabudnuteľnú noc."
+   },
+   {
+    "id": "tt0386676:4:9",
+    "title": "Michaelova reklama",
+    "season": 4,
+    "episode": 9,
+    "overview": "Michael napíše scenár k reklame na pobočku v Scrantone a vo vlastnej produkcii ju aj natočí. Zdrvený Dwight sa o Angele dozvie zaujímavé tajomstvo."
+   },
+   {
+    "id": "tt0386676:4:10",
+    "title": "Válka o zaměstnance",
+    "season": 4,
+    "episode": 10,
+    "overview": "Karen ponúkne Stanleymu miesto vo svojej pobočke v a pekne tým naštve Michaela. Ten potom zlanári Jima s Dwightom a spoločne s nimi si potom z Karen vystrelia."
+   },
+   {
+    "id": "tt0386676:4:11",
+    "title": "Trosečník",
+    "season": 4,
+    "episode": 11,
+    "overview": "Michael nedostane pozvánku na relaxačný pobyt v prírode s ostatnými manažérmi, a tak sa ako správny dobrodruh vypraví do divočiny sám."
+   },
+   {
+    "id": "tt0386676:4:12",
+    "title": "Proces",
+    "season": 4,
+    "episode": 12,
+    "overview": "Jan zmanipuluje Michaela, aby proti firme svedčil v podivnom procese. Kelly má škodoradostnú radosť z doťahovačky medzi Jimom a Darrylom a naštve tým Pam."
+   },
+   {
+    "id": "tt0386676:4:13",
+    "title": "Divoký večírek",
+    "season": 4,
+    "episode": 13,
+    "overview": "Zamestnanci si na večierku u Michaela a Jan všimnú, že to medzi nimi dvoma škrípe. Dwight si privedie divnú partnerku, aby donútil Angelu žiarliť."
+   },
+   {
+    "id": "tt0386676:4:14",
+    "title": "Krásná neznámá",
+    "season": 4,
+    "episode": 14,
+    "overview": "Firma Dunder Mifflin príde o dve parkovacie miesta. Michael sa zakuká do modelky z katalógu a prehodnotí svoj vzťah s Jan."
+   },
+   {
+    "id": "tt0386676:5:1",
+    "title": "Hubnutí, 1. část",
+    "season": 5,
+    "episode": 1,
+    "overview": "Kvôli firemnej súťaži v chudnutí začnú všetci riešiť jedlo. Michael sa chce spriateliť s novou HR manažérkou a Jim požiada Pam o ruku."
+   },
+   {
+    "id": "tt0386676:5:2",
+    "title": "Hubnutí, 2. část",
+    "season": 5,
+    "episode": 2,
+    "overview": "Partia z kanclu ďalej chudne kvôli prvej cene vo firemnej súťaži. Jimovi chýba Pam, ktorá chodí v New Yorku na umeleckú školu."
+   },
+   {
+    "id": "tt0386676:5:3",
+    "title": "Etika",
+    "season": 5,
+    "episode": 3,
+    "overview": "Seminár o etickom podnikaní sa Holly vymkne z rúk, pretože Michael nechá všetkých otvorene rozprávať o tom, ako a kedy sa v práci zachovali neeticky."
+   },
+   {
+    "id": "tt0386676:5:4",
+    "title": "Mimino",
+    "season": 5,
+    "episode": 4,
+    "overview": "Michael sa pripravuje na dieťa tým, že s Dwightom nacvičujú rôzne scenáre pôrodu. Tiež povie Holly, že sa bude tváriť, že ju nemá rád, pretože to Jan prospeje."
+   },
+   {
+    "id": "tt0386676:5:5",
+    "title": "Pomoc obětem zločinu",
+    "season": 5,
+    "episode": 5,
+    "overview": "Michael s Holly vyrazia na veľmi skoré rande. Do kanclu sa niekto vláme. Michael preto usporiada aukciu, aby dal dokopy peniaze na veci, o ktoré prišli."
+   },
+   {
+    "id": "tt0386676:5:6",
+    "title": "Převod zaměstnankyně",
+    "season": 5,
+    "episode": 6,
+    "overview": "Pam príde na Halloween ako jediná v kostýme. Holly s Michaelom dostanú od vedenia firmy nepríjemné správy a vyrazia až do Nashuy."
+   },
+   {
+    "id": "tt0386676:5:7",
+    "title": "Průzkum",
+    "season": 5,
+    "episode": 7,
+    "overview": "Dwight a Jim sú nepríjemne prekvapení výsledky každoročného prieskumu spokojnosti zákazníkov. Pam s Jimom spolu trávia všetok čas cez Bluetooth."
+   },
+   {
+    "id": "tt0386676:5:8",
+    "title": "Obchodní cesta",
+    "season": 5,
+    "episode": 8,
+    "overview": "Michael má ísť na služobku a je nadšením bez seba. Priberie ešte Andyho s Oscarom, ktorí sa prekvapivo spriatelia."
+   },
+   {
+    "id": "tt0386676:5:9",
+    "title": "Bouda na Tobyho",
+    "season": 5,
+    "episode": 9,
+    "overview": "Niekto nechal v mikrovlnke poriadny bordel a nemá sa k tomu, aby ho upratal. Michael si všimne, že v tíme došlo k zmenám bez jeho vedomia."
+   },
+   {
+    "id": "tt0386676:5:10",
+    "title": "Přebytek",
+    "season": 5,
+    "episode": 10,
+    "overview": "Michael zistí, že jeho kancelária musí minúť prebytočných 4 300 dolárov, inak o ne príde. Všetci naraz niečo chcú a vypukne úplný chaos."
+   },
+   {
+    "id": "tt0386676:5:11",
+    "title": "Marocké Vánoce",
+    "season": 5,
+    "episode": 11,
+    "overview": "Večierok u Phyllis sa poriadne zvrtne, keď Meredith začnú horieť vlasy. Dwight rieši, ktorá hračka tento rok cez Vianoce najviac frčí."
+   },
+   {
+    "id": "tt0386676:5:12",
+    "title": "Souboj",
+    "season": 5,
+    "episode": 12,
+    "overview": "Andy stále nevie o Angeliných pletkách s Dwightom. Keď sa Michael preriekne, vezmú Dwight s Andym veci do svojich rúk."
+   },
+   {
+    "id": "tt0386676:5:13",
+    "title": "Rodinná firma Prince Paper",
+    "season": 5,
+    "episode": 13,
+    "overview": "Michael s Dwightom potajomky špehujú u konkurencie. Ostatní sa nemôžu zhodnúť na zásadnej otázke, či je Hilary Swank sexy."
+   },
+   {
+    "id": "tt0386676:5:14",
+    "title": "Úleva od stresu, 1. část",
+    "season": 5,
+    "episode": 14,
+    "overview": "Dwight má na starosť požiarne cvičenie, pri ktorom Stanley dostane infarkt. Dwight si potom musí udobriť ostatných kolegov, ktorých to solídne rozhodilo."
+   },
+   {
+    "id": "tt0386676:5:15",
+    "title": "Úleva od stresu, 2. část",
+    "season": 5,
+    "episode": 15,
+    "overview": "Zamestnanci sú úplne hotoví a za hlavný dôvod stresu v práci označia Michaela. Ten preto usporiada akciu, kde s ním majú všetci na rovinu hovoriť."
+   },
+   {
+    "id": "tt0386676:5:16",
+    "title": "Přednáškové turné, 1. část",
+    "season": 5,
+    "episode": 16,
+    "overview": "Michael obchádza ďalšie pobočky a vysvetľuje, čomu v Scrantone vďačí za svoje relatívne úspechy. Plánovací výbor tvorený Dwightom a Jimom zabudne na narodeniny."
+   },
+   {
+    "id": "tt0386676:5:17",
+    "title": "Přednáškové turné, 2. část",
+    "season": 5,
+    "episode": 17,
+    "overview": "Michael a Pam ďalej obchádzajú pobočky. Dwight s Jimom si lámu hlavu s programom večierka. Angelina nová mačka spôsobí rozruch."
+   },
+   {
+    "id": "tt0386676:5:18",
+    "title": "Darování krve",
+    "season": 5,
+    "episode": 18,
+    "overview": "Michael sa na Valentína zoznámi so záhadnou ženou. Dwight s Kevinom si nájdu nezadané partnerky a Jim s Pam dostanú zákaz prejavovať si náklonnosť pred ostatnými."
+   },
+   {
+    "id": "tt0386676:5:19",
+    "title": "Zlatý lístek",
+    "season": 5,
+    "episode": 19,
+    "overview": "Michaela napadne, že by mohol dať do baliaceho papiera pre zákazníkov zlaté zľavové kupóny. Spôsobí tým ale obrovský problém."
+   },
+   {
+    "id": "tt0386676:5:20",
+    "title": "Nový šéf",
+    "season": 5,
+    "episode": 20,
+    "overview": "Michael má veľkolepé plány na oslavu svojho 15. výročia. Lenže tie sa veľmi nezlučujú s nápadmi nového, veľmi racionálneho zástupcu riaditeľa."
+   },
+   {
+    "id": "tt0386676:5:21",
+    "title": "Dva týdny",
+    "season": 5,
+    "episode": 21,
+    "overview": "Michaelove vzťahy s novým zástupcom riaditeľa sú čím ďalej napätejšie. Pam zápasí s novou kopírkou a Kelly sa zamiluje."
+   },
+   {
+    "id": "tt0386676:5:22",
+    "title": "Tým snů",
+    "season": 5,
+    "episode": 22,
+    "overview": "Jim urobí zlý dojem na nového šéfa a potom na neho narazí pri futbale na parkovisku. Michael sa bojí vyjsť z domu."
+   },
+   {
+    "id": "tt0386676:5:23",
+    "title": "Papírenská firma Michael Scott",
+    "season": 5,
+    "episode": 23,
+    "overview": "Dwight s Andym plánujú vyraziť na lov. Jim dostane nejasné zadanie a celý deň rieši, čo má vlastne robiť. Na obed Michael všetkým upečie palacinky."
+   },
+   {
+    "id": "tt0386676:5:24",
+    "title": "Silná konkurence",
+    "season": 5,
+    "episode": 24,
+    "overview": "Dwight sa uvidí v Charlesovi a prechádza kvôli tomu skúškou lojality k Michaelovi. Andy sa snaží uspokojiť všetky Jimove citové potreby."
+   },
+   {
+    "id": "tt0386676:5:25",
+    "title": "Na mizině",
+    "season": 5,
+    "episode": 25,
+    "overview": "Michaelovej novej firme sa nedarí doručovať tovar skoro ráno. V kancli sa všetci snažia včas dodať prehľady svojich výdavkov."
+   },
+   {
+    "id": "tt0386676:5:26",
+    "title": "Až moc neformální pátek",
+    "season": 5,
+    "episode": 26,
+    "overview": "Michael urovná rozpory v novom tíme predajcov. V kancli sa potom pár ľudí poháda pre to, čo vlastne znamená „neformálny piatok“."
+   },
+   {
+    "id": "tt0386676:6:1",
+    "title": "Drby",
+    "season": 6,
+    "episode": 1,
+    "overview": "Partia z kanclu klebetí o letných stážistoch a Michael sa cíti odstrčený. Andymu potom robí vrásky heterosexualita."
+   },
+   {
+    "id": "tt0386676:6:2",
+    "title": "Schůzka",
+    "season": 6,
+    "episode": 2,
+    "overview": "Michael, ktorého zneistí Jimova požiadavka, sa začne brániť. Pam rieši zoznam hostí na svadbu."
+   },
+   {
+    "id": "tt0386676:6:3",
+    "title": "Povýšení",
+    "season": 6,
+    "episode": 3,
+    "overview": "David Wallace príde so zlou správu o tom, že na každého sa tento rok so zvýšením platu nedostane. A Dwight už začína mať Jima dosť."
+   },
+   {
+    "id": "tt0386676:6:4",
+    "title": "Niagarské vodopády, 1. část",
+    "season": 6,
+    "episode": 4,
+    "overview": "V prvej časti tejto časti vyrazí osadenstvo kanclu k Niagarským vodopádom osláviť svadbu Jima a Pam. Nikto ale nesmie prepovedať, že je Pam tehotná."
+   },
+   {
+    "id": "tt0386676:6:5",
+    "title": "Niagarské vodopády, 2. část",
+    "season": 6,
+    "episode": 5,
+    "overview": "V druhej časti tejto časti chcú Michael, Dwight a Andy na svadbe Jima s Pam niekoho zbaliť. A Michael s Dwightom tam narazia na dvojčatá."
+   },
+   {
+    "id": "tt0386676:6:6",
+    "title": "Mafie",
+    "season": 6,
+    "episode": 6,
+    "overview": "Michael sa v kancli zíde s poisťovákom. Dwight s Andym si ale o ňom myslia, že je mafián."
+   },
+   {
+    "id": "tt0386676:6:7",
+    "title": "Milenka",
+    "season": 6,
+    "episode": 7,
+    "overview": "Michael prezradí, s kým teraz chodí, a prekvapí tým Jima s Pam. Dwight sa ospravedlní Jimovi a zvláštnym spôsobom mu ponúkne zmier."
+   },
+   {
+    "id": "tt0386676:6:8",
+    "title": "Jezírko",
+    "season": 6,
+    "episode": 8,
+    "overview": "Michael na schôdzke nešťastne upadne a všetci si z neho potom uťahujú. Pam s Andym spoločne vyrazia k zákazníkovi."
+   },
+   {
+    "id": "tt0386676:6:9",
+    "title": "Dvojrande",
+    "season": 6,
+    "episode": 9,
+    "overview": "Jim s Pam nemajú na výber a musia na dvojité rande s Michaelom a Helene. Dwight sa ku kolegom v kancli správa podozrivo pekne."
+   },
+   {
+    "id": "tt0386676:6:10",
+    "title": "Vražda",
+    "season": 6,
+    "episode": 10,
+    "overview": "Michael sa snaží všetkých rozptýliť, ale robí to tak podivne, že tým akurát rozhodí Jima, a ostatní si o ňom začnú myslieť, že sa zbláznil."
+   },
+   {
+    "id": "tt0386676:6:11",
+    "title": "Valná hromada",
+    "season": 6,
+    "episode": 11,
+    "overview": "Michael dostane od Davida Wallacea pozvánku na stretnutie akcionárov firmy Dunder Mifflin v New Yorku, kde ho čaká pochvala pred plnou sálou, a je z toho v siedmom nebi."
+   },
+   {
+    "id": "tt0386676:6:12",
+    "title": "Scottovi caparti",
+    "season": 6,
+    "episode": 12,
+    "overview": "Michael nemôže splniť sľub, ktorý dal skupinke detí pred desiatimi rokmi. Jim potom rozbehne program Zamestnanec mesiaca, ktorý má zlepšiť morálku v tíme."
+   },
+   {
+    "id": "tt0386676:6:13",
+    "title": "Tajný Santa",
+    "season": 6,
+    "episode": 13,
+    "overview": "Jim zverí Phyllis úlohu Santu na vianočnom večierku, ale Michael to zle znáša. Jim s Dwightom sa snaží vytvoriť pravú vianočnú atmosféru."
+   },
+   {
+    "id": "tt0386676:6:14",
+    "title": "Bankéř",
+    "season": 6,
+    "episode": 14,
+    "overview": "Do kanclu dorazí potenciálny investor a Michael, Dwight, Andy a Pam sa rýchlo snažia naňho urobiť dojem svojimi dobrými kontaktmi."
+   },
+   {
+    "id": "tt0386676:6:15",
+    "title": "Firma Sabre",
+    "season": 6,
+    "episode": 15,
+    "overview": "Michaelovi sa veľmi nepáčia nové zásady spoločnosti. Pam s Jimom idú na pohovor do prestížnej škôlky. Andy s Erin skladajú uvítaciu pieseň."
+   },
+   {
+    "id": "tt0386676:6:16",
+    "title": "Ředitel a prodejce",
+    "season": 6,
+    "episode": 16,
+    "overview": "Riaditeľku firmy Sabre Jo Bennettovú majú všetci radi. Kým neoznámi, že pobočka nemôže mať dvoch šéfov, takže buď Michael, alebo Jim bude musieť späť do predaja."
+   },
+   {
+    "id": "tt0386676:6:17",
+    "title": "Porod, 1. část",
+    "season": 6,
+    "episode": 17,
+    "overview": "Pam dostane prvé kontrakcie a zvyšok osadenstva kancelárie sa ju snaží rozptýliť jedlom a zábavou."
+   },
+   {
+    "id": "tt0386676:6:18",
+    "title": "Porod, 2. část",
+    "season": 6,
+    "episode": 18,
+    "overview": "Pam bude rodiť, a nikto tým pádom nepracuje. Dwight sa rozhodne opraviť skrinky v kuchyni u Pam a Jima."
+   },
+   {
+    "id": "tt0386676:6:19",
+    "title": "Den svatého Patrika",
+    "season": 6,
+    "episode": 19,
+    "overview": "Michael si naivne myslí, že urobil dojem na Jo. Dwight naruší Jimov prvý deň po návrate z otcovskej dovolenky. Andy a Erin zažijú neobvyklé prvé rande."
+   },
+   {
+    "id": "tt0386676:6:20",
+    "title": "Noví zákazníci",
+    "season": 6,
+    "episode": 20,
+    "overview": "Firma Sabre razí nové heslo „obchodník je kráľ“, ktoré ale osadenstvu kanclu stúpne do hlavy. Michael preto pred ostatnými schová cenný zoznam potenciálnych zákazníkov."
+   },
+   {
+    "id": "tt0386676:6:21",
+    "title": "Happy Hour",
+    "season": 6,
+    "episode": 21,
+    "overview": "Michael sa snaží zapôsobiť na kamarátku Jima a Pam, ale vyhodia ho kvôli tomu z baru. Andy s Erin taja svoj vzťah."
+   },
+   {
+    "id": "tt0386676:6:22",
+    "title": "Den sekretářek",
+    "season": 6,
+    "episode": 22,
+    "overview": "Na Deň sekretárok sa Andy zo všetkých síl snaží urobiť dojem na Erin. Tu ale vezme na obed Michael a ešte jej pritom prezradí, že to Andy ťahal s Angelou."
+   },
+   {
+    "id": "tt0386676:6:23",
+    "title": "Řeč těla",
+    "season": 6,
+    "episode": 23,
+    "overview": "Pam s Jimom pracujú na svojej prvej spoločnej ponuke pre miestnu reštauráciu. Dwight nabáda Kelly, aby sa prihlásila na manažérske školenie pre menšiny."
+   },
+   {
+    "id": "tt0386676:6:24",
+    "title": "Zastírací manévr",
+    "season": 6,
+    "episode": 24,
+    "overview": "Michael podozrieva Donnu, že ho podvádza, a nasadí na ňu Dwighta. Andyho štve, že sťažnosť jeho zákazníka nikto neberie vážne."
+   },
+   {
+    "id": "tt0386676:6:25",
+    "title": "Naivka",
+    "season": 6,
+    "episode": 25,
+    "overview": "Michael má zvláštnu radosť zo zlej správy, ktorou sa dozvie o Donne. Na novopečených rodičov Pam a Jima padá driemota. Dwight odmieta dodržiavať zmluvu s Angelou."
+   },
+   {
+    "id": "tt0386676:6:26",
+    "title": "Únik informací",
+    "season": 6,
+    "episode": 26,
+    "overview": "V novinách sa objaví správa, že sa tlačiarne Sabre môžu samy vznietiť, a Jo začne riešiť, kto to vykecal. Všetci podozrievajú Andyho, ten to ale popiera."
+   },
+   {
+    "id": "tt0386676:7:1",
+    "title": "Protekce",
+    "season": 7,
+    "episode": 1,
+    "overview": "Michael odmieta vyhodiť nového asistenta. Erin sa začne zaujímať o iného muža a Andy sa tvári, že mu to nevadí. Pam nachystá v kancelárii malý fór."
+   },
+   {
+    "id": "tt0386676:7:2",
+    "title": "Konzultace",
+    "season": 7,
+    "episode": 2,
+    "overview": "Michael ide na konzultáciu k Tobymu. Dwight prisahá pomstu majiteľovi obchodu, ktorý ho urazil. Pam kuje pikle, aby zmenila názov svojej pozície v práci."
+   },
+   {
+    "id": "tt0386676:7:3",
+    "title": "Andyho představení",
+    "season": 7,
+    "episode": 3,
+    "overview": "Andy všetkých pozve na predstavenie „Sweeney Todd“ u nich v divadle a Jim s Pam riešia problémy s neschopnou pestúnkou."
+   },
+   {
+    "id": "tt0386676:7:4",
+    "title": "Sexuální výchova",
+    "season": 7,
+    "episode": 4,
+    "overview": "Michael si myslí, že má opar, a tak obvolá všetky bývalky. Andy to s Erin chce uhrať na súcit, a zvolá preto schôdzku na tému sexuálna výchova."
+   },
+   {
+    "id": "tt0386676:7:5",
+    "title": "Podraz",
+    "season": 7,
+    "episode": 5,
+    "overview": "Konkurenčný predajca pretiahne firme klienta. Michael, Jim a Dwight preto vymyslia diabolský plán, ako odhaliť jeho tajomstvo. Andy si založí kapelu."
+   },
+   {
+    "id": "tt0386676:7:6",
+    "title": "Soutěž kostýmů",
+    "season": 7,
+    "episode": 6,
+    "overview": "Michael vyvádza, pretože ho Darryl obišiel a svoj nápad predložil priamo vedeniu firmy. Začína súťaž o najlepší halloweensky kostým a každý chce vyhrať."
+   },
+   {
+    "id": "tt0386676:7:7",
+    "title": "Křtiny",
+    "season": 7,
+    "episode": 7,
+    "overview": "Michael pozve osadenstvo kanclu na krstiny malej Cece, ktorá sa narodila Pam a Jimovi."
+   },
+   {
+    "id": "tt0386676:7:8",
+    "title": "Glee party",
+    "season": 7,
+    "episode": 8,
+    "overview": "Erin a Gabe pozvú všetkých kolegov, aby sa spolu pozreli na seriál „Glee“. Michael ale zle znáša, keď sa o Gabeovi hovorí, že je jeho šéf a Andy na Gabea žiarli."
+   },
+   {
+    "id": "tt0386676:7:9",
+    "title": "WUPHF.com",
+    "season": 7,
+    "episode": 9,
+    "overview": "Michael pomáha zohnať investície pre Ryanov start-up, pretože ide o viac ako iba o peniaze. Dwight usporiada na parkovisku festival sena."
+   },
+   {
+    "id": "tt0386676:7:10",
+    "title": "Čína",
+    "season": 7,
+    "episode": 10,
+    "overview": "Michael si prečíta, že Čína je čím ďalej tým významnejšia svetová mocnosť, a rozhodne sa ju zastaviť, než porazí USA."
+   },
+   {
+    "id": "tt0386676:7:11",
+    "title": "Luxusní Vánoce, 1. část",
+    "season": 7,
+    "episode": 11,
+    "overview": "Toby si musí vziať voľno a vedenie firmy rozhodne, že ho nahradí Holly Flaxová. Michael prinúti Pam, aby usporiadala druhý vianočný večierok."
+   },
+   {
+    "id": "tt0386676:7:12",
+    "title": "Luxusní Vánoce, 2. část",
+    "season": 7,
+    "episode": 12,
+    "overview": "Michael chce zorganizovať druhý vianočný večierok na oslavu návratu Holly do Scrantonu. Jim kývne na Dwightovu výzvu na guľovačku, ale potom to trpko ľutuje."
+   },
+   {
+    "id": "tt0386676:7:13",
+    "title": "Ultimátum",
+    "season": 7,
+    "episode": 13,
+    "overview": "Michael sa pripravuje na správu o tom, ako to vyzerá s Holly a jej priateľom. Pam pripraví nástenku, na ktorú sa majú vystaviť novoročné predsavzatia."
+   },
+   {
+    "id": "tt0386676:7:14",
+    "title": "Seminář",
+    "season": 7,
+    "episode": 14,
+    "overview": "Predaj nestojí za nič, a Andy preto s niekoľkými hosťami usporiada špeciálny seminár. Michael s Holly potom z celej akcie urobia jednu veľkú improvizáciu."
+   },
+   {
+    "id": "tt0386676:7:15",
+    "title": "Pátrání",
+    "season": 7,
+    "episode": 15,
+    "overview": "Jim sa ponáhľa za Helene, ktorá je v núdzi, a nechá pritom Michaela na toaletách na benzínke. Holly, Erin a Dwight sa vypravia Michaela hľadať."
+   },
+   {
+    "id": "tt0386676:7:16",
+    "title": "VPN",
+    "season": 7,
+    "episode": 16,
+    "overview": "Michael s Holly sa na Valentína v kancli stále muckajú a ostatným to nie je vôbec príjemné. Šampanské na obed sa potom ukáže ako nie práve najlepší nápad."
+   },
+   {
+    "id": "tt0386676:7:17",
+    "title": "Stav ohrožení: půlnoc",
+    "season": 7,
+    "episode": 17,
+    "overview": "Michael po dlhých jedenástich rokoch dokončil svoj film „Stav ohrozenia: polnoc“ a rád by ho pustil kolegom aj milovanej Holly."
+   },
+   {
+    "id": "tt0386676:7:18",
+    "title": "Todd Packer",
+    "season": 7,
+    "episode": 18,
+    "overview": "Po dlhých rokoch strávených po rôznych moteloch by obchodný cestujúci a zároveň Michaelov najlepší kamarát Todd rád konečne zasadol k stolu v kancelárii."
+   },
+   {
+    "id": "tt0386676:7:19",
+    "title": "Garážový výprodej",
+    "season": 7,
+    "episode": 19,
+    "overview": "Osadenstvo kanclu a skladu usporiada výpredaj. Michael rieši zásadnú vec a požiada kolegov o radu."
+   },
+   {
+    "id": "tt0386676:7:20",
+    "title": "Školení",
+    "season": 7,
+    "episode": 20,
+    "overview": "Všetci sa snažia urobiť dobrý dojem na nového šéfa. Andy sa zasekne na stereotypoch a Jim s Pam sa boja, že trochu veľmi tlačili na pílu."
+   },
+   {
+    "id": "tt0386676:7:21",
+    "title": "Michaelovi poslední Oskaři",
+    "season": 7,
+    "episode": 21,
+    "overview": "Michael ukáže Deangelovi, ako odovzdávať firemné ceny Dundie. Erin rieši, že nemá rada svojho priateľa Gabea."
+   },
+   {
+    "id": "tt0386676:7:22",
+    "title": "Sbohem, Michaele, 1. část",
+    "season": 7,
+    "episode": 22,
+    "overview": "Michael sa pred odchodom do Colorada rozlúči s každým z kolegov. Deangelo s Andym sa snažia udržať Michaelových najväčších klientov."
+   },
+   {
+    "id": "tt0386676:7:23",
+    "title": "Sbohem, Michaele, 2. část",
+    "season": 7,
+    "episode": 23,
+    "overview": "Michael sa pred odchodom do Colorada rozlúči s každým z kolegov. Deangelo s Andym sa snaží udržať Michaelových najväčších klientov."
+   },
+   {
+    "id": "tt0386676:7:24",
+    "title": "Klub vyvolených",
+    "season": 7,
+    "episode": 24,
+    "overview": "Napokon sa ukáže, aký štýl vedenia Deangelo vlastne vyznáva."
+   },
+   {
+    "id": "tt0386676:7:27",
+    "title": "Seznam",
+    "season": 7,
+    "episode": 27,
+    "overview": "Jim predsedá výberovej komisii, ktorá vedie pohovory s kandidátmi na riaditeľa. V užšom výbere sú aj Andy a Darryl, o svoju šancu bojuje aj Dwight."
+   },
+   {
+    "id": "tt0386676:8:1",
+    "title": "Zoznam",
+    "season": 8,
+    "episode": 1,
+    "overview": "Jedna pohroma stíha druhú. Scrantonská pobočka totiž dostane nového oblastného manažéra a Robert California nastúpi na miesto riaditeľa divízie Dunder Mifflin Sabre."
+   },
+   {
+    "id": "tt0386676:8:2",
+    "title": "Motivace",
+    "season": 8,
+    "episode": 2,
+    "overview": "Robert California chce zdvojnásobiť obrat. Andy preto vymyslí neobvyklý systém odmien, aby tím motivoval."
+   },
+   {
+    "id": "tt0386676:8:3",
+    "title": "Loterie",
+    "season": 8,
+    "episode": 3,
+    "overview": "Borci zo skladu vyhrajú v lotérii a svorne dajú výpoveď. Partia z kanclu preto musí zabrať, aby firma mohla fungovať ďalej."
+   },
+   {
+    "id": "tt0386676:8:4",
+    "title": "Zahradní párty",
+    "season": 8,
+    "episode": 4,
+    "overview": "Andy by si rád vyslúžil rešpekt novej rodiny a nového šéfa, a tak usporiada party na farme Schruteovcov."
+   },
+   {
+    "id": "tt0386676:8:5",
+    "title": "Halloweenská párty",
+    "season": 8,
+    "episode": 5,
+    "overview": "Erin sa zúfalo snaží usporiadať tú najlepšiu halloweensku party. Lenže Robert California, Andy aj ostatní zamestnanci majú o akcii svoju vlastnú predstavu."
+   },
+   {
+    "id": "tt0386676:8:6",
+    "title": "Soudný den",
+    "season": 8,
+    "episode": 6,
+    "overview": "Dwight má zvýšiť produktivitu, a tak vyvinie takzvaný „posilňovač zodpovednosti“. Kvôli tomuto programu by ale všetci mohli dostať padáka."
+   },
+   {
+    "id": "tt0386676:8:7",
+    "title": "Náhrada za Pam",
+    "season": 8,
+    "episode": 7,
+    "overview": "Pam má pocit, že dievča, čo za ňu zaskakuje, padlo Jimovi do oka. Robert California má pre Andyho, Darryla a Kevina zaujímavú hudobnú ponuku."
+   },
+   {
+    "id": "tt0386676:8:8",
+    "title": "Gettysburg",
+    "season": 8,
+    "episode": 8,
+    "overview": "Andy sa snaží vniesť do tímu novú energiu a zorganizuje výlet do Gettysburgu. Robert California vyzve osadenstvo kanclu, aby vymyslelo nejaké revolučné inovácie."
+   },
+   {
+    "id": "tt0386676:8:9",
+    "title": "Paní Californiová",
+    "season": 8,
+    "episode": 9,
+    "overview": "Robert California nejasne naznačuje, že by možno chcel do tímu zobrať svoju manželku a dostane tým Andyho do prekérnej situácie."
+   },
+   {
+    "id": "tt0386676:8:10",
+    "title": "Vánoční přání",
+    "season": 8,
+    "episode": 10,
+    "overview": "Andy chce všetkým zamestnancom splniť vianočné priania bez ohľadu na to, ako veľmi je kto z nich práve mimo."
+   },
+   {
+    "id": "tt0386676:8:11",
+    "title": "Kvíz",
+    "season": 8,
+    "episode": 11,
+    "overview": "Andy musí pri predaji trochu zatlačiť na pílu a ide na to od lesa. Dwight sa odíde porozhliadnuť po vedúcich pozíciách mimo Scranton."
+   },
+   {
+    "id": "tt0386676:8:12",
+    "title": "Párty u bazénu",
+    "season": 8,
+    "episode": 12,
+    "overview": "Robert predáva dom. Predtým tam ale pozve osadenstvo kanclu na poslednú akciu."
+   },
+   {
+    "id": "tt0386676:8:13",
+    "title": "Porotce",
+    "season": 8,
+    "episode": 13,
+    "overview": "Jim predstieral, že má zasadať na súde v porote, aby mohol stráviť trochu času s Pam a bábätkom. V práci sa to ale prevalí a ostatní mu to dajú pekne zožrať."
+   },
+   {
+    "id": "tt0386676:8:14",
+    "title": "Zvláštní projekt",
+    "season": 8,
+    "episode": 14,
+    "overview": "Dwight má veliť tímu, ktorý ide na Floridu založiť reťazec kamenných obchodov firmy Sabre."
+   },
+   {
+    "id": "tt0386676:8:15",
+    "title": "Tallahassee",
+    "season": 8,
+    "episode": 15,
+    "overview": "Dwight by rád upútal pozornosť vedenia firmy. Vezme preto osadenstvo kanclu do Tallahassee, aby tam vymysleli plán na nový reťazec obchodov firmy Sabre."
+   },
+   {
+    "id": "tt0386676:8:16",
+    "title": "Přesčas",
+    "season": 8,
+    "episode": 16,
+    "overview": "Nellie poštve Packera proti Dwightovi v boji o kreslo šéfovho zástupcu. Jim sa bráni zvádzaniu od neodbytnej votrelkyne a Andy robí so scrantonským tímom nadčas."
+   },
+   {
+    "id": "tt0386676:8:17",
+    "title": "Testovací obchod",
+    "season": 8,
+    "episode": 17,
+    "overview": "Dwight plánuje pôsobivú prezentáciu pre obchod Sabre a Andy má kvôli svojmu zraneniu z hanby kabát."
+   },
+   {
+    "id": "tt0386676:8:18",
+    "title": "Poslední den na Floridě",
+    "season": 8,
+    "episode": 18,
+    "overview": "Robertovi sa nepáči obchodný plán od Nellie. Jim sa snaží zachrániť Dwighta pred vyhadzovom a Andy sa dozvie, že sa Erin už do Scrantonu nevráti."
+   },
+   {
+    "id": "tt0386676:8:19",
+    "title": "Neodbytný ctitel",
+    "season": 8,
+    "episode": 19,
+    "overview": "Andy mieri na Floridu ohromiť Erin a Nellie sa v jeho kancelárii v Scrantone začne správať ako doma."
+   },
+   {
+    "id": "tt0386676:8:20",
+    "title": "Uvítací párty",
+    "season": 8,
+    "episode": 20,
+    "overview": "Erin s Andym rieši, ako sa má Andy rozísť s Jessicou. Robert California nariadi osadenstvu kanclu usporiadať uvítací večierok pre Nellie."
+   },
+   {
+    "id": "tt0386676:8:21",
+    "title": "Andyho blikanec",
+    "season": 8,
+    "episode": 21,
+    "overview": "Andy sa s Erin vracia do Scrantonu a začne sa riešiť otázka, akú dobrú prácu Andy vlastne odvádza. V kancli aj v posteli."
+   },
+   {
+    "id": "tt0386676:8:22",
+    "title": "Charitativní večírek",
+    "season": 8,
+    "episode": 22,
+    "overview": "Nezamestnaný Andy sa votrie na dobročinnú akciu miestneho senátora a stane sa nečakaným majiteľom svorky postihnutých psov."
+   },
+   {
+    "id": "tt0386676:8:23",
+    "title": "Boj o teritorium",
+    "season": 8,
+    "episode": 23,
+    "overview": "Robert California sa opije a zavrie jednu z pobočiek. Kvôli tomu ale vypukne vojna medzi predajcami."
+   },
+   {
+    "id": "tt0386676:8:24",
+    "title": "Focení",
+    "season": 8,
+    "episode": 24,
+    "overview": "Dwightova ponuka portrétov zadarmo vzbudí veľké podozrenie. Andy sa vracia s novinkou, ktorá ho potešila."
+   },
+   {
+    "id": "tt0386676:9:1",
+    "title": "Noví parťáci",
+    "season": 9,
+    "episode": 1,
+    "overview": "Jima s Dwightom rozhodia dvaja mladí nováčikovia, ktorým ostatní začnú hovoriť „nový Jim“ a „Dwight mladší“. Andy sa vracia zo školenia."
+   },
+   {
+    "id": "tt0386676:9:2",
+    "title": "Roy se žení",
+    "season": 9,
+    "episode": 2,
+    "overview": "Pam s Jimom idú Royovi na svadbu. Ten ale prednesie tak prekvapivý prípitok, že sa aj sa oni dvaja musia zamyslieť nad svojim vzťahom."
+   },
+   {
+    "id": "tt0386676:9:3",
+    "title": "Andyho příbuzní",
+    "season": 9,
+    "episode": 3,
+    "overview": "Správa o tom, že Andy je príbuzný Michelle Obamovej, spôsobí v kancli poriadny rozruch. Jim si vystrelí z Dwighta a presvedčí ho o tom, že je vlastne Aziat."
+   },
+   {
+    "id": "tt0386676:9:4",
+    "title": "Kancl v autobusu",
+    "season": 9,
+    "episode": 4,
+    "overview": "Jim presvedčí Dwighta, že budova, v ktorej pracujú, nie je bezpečná. Dwight preto najme autobus a kancel do neho presťahuje. A nakoniec všetci vyrazia na výlet."
+   },
+   {
+    "id": "tt0386676:9:5",
+    "title": "Trable s kapelou",
+    "season": 9,
+    "episode": 5,
+    "overview": "Je Halloween a Andy pozve do kanclu zaspievať kapelu z vysokej, na ktorú chodil."
+   },
+   {
+    "id": "tt0386676:9:6",
+    "title": "Loď",
+    "season": 9,
+    "episode": 6,
+    "overview": "Andyho otec rozhádzal rodinné úspory a Andy sa musí pochlapiť. Dwighta si pozve na rozhovor miestna rozhlasová stanica a Jim do programu volá s trápnymi otázkami."
+   },
+   {
+    "id": "tt0386676:9:7",
+    "title": "Velryba",
+    "season": 9,
+    "episode": 7,
+    "overview": "Predaj tovaru ženám je Dwightova najväčšia slabina. Pam so zvyškom dámskeho osadenstva ho preto naučia, ako sa správne správať k zákazníčkam."
+   },
+   {
+    "id": "tt0386676:9:8",
+    "title": "Epizóda 8",
+    "season": 9,
+    "episode": 8,
+    "overview": "Angela zjistí pravdu."
+   },
+   {
+    "id": "tt0386676:9:9",
+    "title": "Vánoce u Dwighta",
+    "season": 9,
+    "episode": 9,
+    "overview": "Výbor oznámi, že tento rok žiadny vianočný večierok nebude. Dwight preto všetkých zlanári, aby Vianoce oslávili pekne v duchu nemeckých tradícií."
+   },
+   {
+    "id": "tt0386676:9:10",
+    "title": "Vši",
+    "season": 9,
+    "episode": 10,
+    "overview": "Pam dotiahne do kanclu vši, ale nechá si to odskákať Meredith. Jim sa uchádza o priazeň potenciálneho obchodného partnera."
+   },
+   {
+    "id": "tt0386676:9:11",
+    "title": "Sklad obleků",
+    "season": 9,
+    "episode": 11,
+    "overview": "Dwight s Clarkom predstierajú, že sú otec a syn, aby uzavreli obchod. Darryl ide na pohovor do Jimovej firmy a Pam vyrazí na neohlásenú návštevu."
+   },
+   {
+    "id": "tt0386676:9:12",
+    "title": "Věrní zákazníci",
+    "season": 9,
+    "episode": 12,
+    "overview": "Dwight sa pokúsi zabrániť tomu, aby Darryl prešiel do Athlead. Jim kvôli odchodu veľkého investora z jeho novej firmy nestihne prvé vystúpenie malej Cece."
+   },
+   {
+    "id": "tt0386676:9:13",
+    "title": "Nováček",
+    "season": 9,
+    "episode": 13,
+    "overview": "David Wallace poverí Dwighta, aby našiel nového predajcu na polovičný úväzok ako náhradu za Jima. Dwight povolá tím snov zložený z jeho parťákov na čele s Mosom."
+   },
+   {
+    "id": "tt0386676:9:14",
+    "title": "Vandalismus",
+    "season": 9,
+    "episode": 14,
+    "overview": "Niekto počmáral Paminu maľbu v sklade a Dwight s Nellie idú do akcie. Darryl si ťažko zvyká na spolubývanie s Jimom."
+   },
+   {
+    "id": "tt0386676:9:15",
+    "title": "Sleva pro páry",
+    "season": 9,
+    "episode": 15,
+    "overview": "Osadenstvo kanclu sa spáruje kvôli valentínskej zľave v obchodnom dome. Erin sľúbi Peteovi, že sa rozíde s Andym."
+   },
+   {
+    "id": "tt0386676:9:16",
+    "title": "Popojedem, 1. část",
+    "season": 9,
+    "episode": 16,
+    "overview": "Pam sa uchádza o miesto, ale tamojší šéf jej niekoho nápadne pripomína. Dwight zlanári Angelu, aby mu pomohla umyť starú tetu Shirley."
+   },
+   {
+    "id": "tt0386676:9:17",
+    "title": "Popojedem, 2. část",
+    "season": 9,
+    "episode": 17,
+    "overview": "Pam sa uchádza o miesto, ale tamojší šéf jej niekoho nápadne pripomína. Dwight zlanári Angelu, aby mu pomohla umyť starú tetu Shirley."
+   },
+   {
+    "id": "tt0386676:9:18",
+    "title": "Farma",
+    "season": 9,
+    "episode": 18,
+    "overview": "Dwight musí domov na pohreb, ktorý sa koná podľa tradícií ich rodiny. So súrodencami potom nečakane dostanú dedičstvo, o ktoré nikto z nich veľmi nestojí."
+   },
+   {
+    "id": "tt0386676:9:19",
+    "title": "Upoutávky",
+    "season": 9,
+    "episode": 19,
+    "overview": "Všetci sú nadšení, keď sa v televízii objavia upútavky na dokument o ich kancli. Dwight si niečo začne s farmárkou, čo pestuje ružičkový kel, a Angela žiarli."
+   },
+   {
+    "id": "tt0386676:9:20",
+    "title": "Armaschodon",
+    "season": 9,
+    "episode": 20,
+    "overview": "V budove nefunguje výťah a všetci musia chodiť po schodoch. Dwight núti Stanleyho, aby šiel na dôležitú obchodnú schôdzku."
+   },
+   {
+    "id": "tt0386676:9:21",
+    "title": "Papírové vlaštovky",
+    "season": 9,
+    "episode": 21,
+    "overview": "Dwight s Angelou súperia v kancli v hádzaní lastovičkou. Agent hercov pomôže Andymu zohnať prvú rolu v inštruktážnom videu."
+   },
+   {
+    "id": "tt0386676:9:22",
+    "title": "Jdi za svým snem, 1. část",
+    "season": 9,
+    "episode": 22,
+    "overview": "Andy zbiera odvahu dať výpoveď a ísť si za svojim snom o veľkej sláve. Dwight od nového trénera konečne získa čierny opasok v karate."
+   },
+   {
+    "id": "tt0386676:9:23",
+    "title": "Jdi za svým snem, 2. část",
+    "season": 9,
+    "episode": 23,
+    "overview": "Andy zbiera odvahu dať výpoveď a ísť si za svojim snom o veľkej sláve. Dwight od nového trénera konečne získa čierny opasok v karate."
+   }
+  ]
+ }
+}

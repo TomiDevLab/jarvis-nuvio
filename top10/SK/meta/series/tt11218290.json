@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "id": "tt11218290",
+  "type": "series",
+  "name": "Sweetpea",
+  "poster": "https://images.justwatch.com/poster/321537502/s332/sweetpea.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/321537519/s1920/sweetpea.jpg",
+  "description": "Rhiannon, tichá, nenápadná dievčina, sa vydá na opojnú cestu sebapoznávania so smrteľnými následkami.",
+  "releaseInfo": "2024",
+  "imdbRating": 7.2,
+  "genres": [
+   "Komédia",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "45 min",
+  "videos": [
+   {
+    "id": "tt11218290:1:1",
+    "title": "Mrzí ma tvoja strata",
+    "season": 1,
+    "episode": 1,
+    "overview": "Keď jej zomrie otec a do mesta sa vráti školský tyran, Rhiannon sa prestane ovládať."
+   },
+   {
+    "id": "tt11218290:1:2",
+    "title": "Takéto niečo potrebuje ženskú energiu",
+    "season": 1,
+    "episode": 2,
+    "overview": "Keď sa nájde Rhiannonina obeť, musí zistiť, či si to zaslúžil."
+   },
+   {
+    "id": "tt11218290:1:3",
+    "title": "Čierne škvrny v garáži",
+    "season": 1,
+    "episode": 3,
+    "overview": "Rhiannon, plná sily a spravodlivosti, sa vydá za svojím ďalším cieľom: Juliou Blenkingsoppovou."
+   },
+   {
+    "id": "tt11218290:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Rhiannon sets out to prove she's not the loser she once was."
+   },
+   {
+    "id": "tt11218290:1:5",
+    "title": "Niekto bol nezbedné dievča",
+    "season": 1,
+    "episode": 5,
+    "overview": "Keď sa objavia podozrenia v súvislosti s Rhiannon, uzavrie s Juliou neľahké prímerie."
+   },
+   {
+    "id": "tt11218290:1:6",
+    "title": "Život 2.0",
+    "season": 1,
+    "episode": 6,
+    "overview": "Rhiannon by mohlo prejsť to, čo urobila, pretože nevie, o čo môže prísť."
+   },
+   {
+    "id": "tt11218290:2:1",
+    "title": "Prečo si musel všetko pokaziť?",
+    "season": 2,
+    "episode": 1,
+    "overview": "Rhiannonin plán zabudnúť na AJ-a a presadiť sa ako samozvaná vykonávateľka spravodlivosti je ohrozený."
+   },
+   {
+    "id": "tt11218290:2:2",
+    "title": "Robím to oveľa dlhšie ako ty",
+    "season": 2,
+    "episode": 2,
+    "overview": "Rhiannon strávi noc ukrytá v garáži pred vrahom, ktorý napodobňuje jej činy."
+   },
+   {
+    "id": "tt11218290:2:3",
+    "title": "Bola som vždy čudná?",
+    "season": 2,
+    "episode": 3,
+    "overview": "Rhiannon sa ocitá v komplikovanej situácii, ktorá ju ešte viac zapletá s vrahom napodobňujúcim jej činy."
+   },
+   {
+    "id": "tt11218290:2:4",
+    "title": "Epizóda 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "Pressure is mounting in the search for AJ, and Rhiannon accepts Gabriel's offer of help."
+   },
+   {
+    "id": "tt11218290:2:5",
+    "title": "Nevyvádzaš niečo nekalé?",
+    "season": 2,
+    "episode": 5,
+    "overview": "Rhiannon má dostať ocenenie, no namiesto toho sa dostane do pasce."
+   },
+   {
+    "id": "tt11218290:2:6",
+    "title": "Epizóda 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "Rhiannon and Gabriel start their new life together - but is this what she wants?"
+   }
+  ]
+ }
+}

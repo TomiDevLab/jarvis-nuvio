@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt35934755",
+  "type": "series",
+  "name": "Below",
+  "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
+  "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.2,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Thriller"
+  ],
+  "runtime": "40 min",
+  "videos": [
+   {
+    "id": "tt35934755:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Calvin Penney welcomes his family home for a long-awaited reunion as an unexpected arrival makes waves throughout the coastal town of Snooks Arm."
+   },
+   {
+    "id": "tt35934755:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Calvin teams up with marine researcher Dr. Fonda Howander to investigate strange events, while his son Wade tries to make sense of unsettling dreams."
+   },
+   {
+    "id": "tt35934755:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Wade and Calvin encounter mysterious newcomers. Fonda warns the town's residents about a nautical threat as unease spreads through the community."
+   },
+   {
+    "id": "tt35934755:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "As outsiders draw Calvin into a dangerous hunt for the creature, an unseen danger begins closing in on his family and everyone else in town."
+   },
+   {
+    "id": "tt35934755:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Calvin uncovers shocking truths about his past. Fonda makes a startling discovery as unexpected company arrives."
+   },
+   {
+    "id": "tt35934755:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "As the true motives behind the crisis become clear and an evacuation begins, Calvin, his family and Fonda devise a risky plan to save their town."
+   }
+  ]
+ }
+}

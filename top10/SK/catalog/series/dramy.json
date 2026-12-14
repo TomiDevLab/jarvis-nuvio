@@ -1,0 +1,262 @@
+{
+ "metas": [
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Krajina gangov",
+   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Harriganovcom sa nedarí ťahať za jeden povraz a zatiaľ noví rivali ohrozujú ich naštrbené zločinecké impérium. Harry Da Souza, ich prešibaný a prvotriedny „riešiteľ problémov“, sa ocitá v nebezpečnej situácii, pretože napätie v rodine stúpa. Násilie preniká do každej sféry ich života, lojalita sa otriasa v základoch, bezpečnosť je len dočasná a boj o moc nedovoľuje prejaviť ani štipku zhovievavosti.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
+   "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
+   "releaseInfo": "2026",
+   "imdbRating": 6.5,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nokturno",
+   "poster": "https://images.justwatch.com/poster/355256963/s332/nocturne.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
+   "description": "Keď sa obeť známeho sériového vraha Jureka Waltera nečakane zjaví živá, detektív Jonah Lynn bojuje s časom, aby čo najskôr našiel poslednú nezvestnú osobu, zatiaľ čo jeho chránenkyňa Saga Bauerová ide do utajenia, aby získala odpovede priamo od vraha.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "47 min"
+  },
+  {
+   "id": "tt1196946",
+   "type": "series",
+   "name": "Mentalista",
+   "poster": "https://images.justwatch.com/poster/176049752/s332/mentalista.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8592169/s1920/mentalista.jpg",
+   "description": "Patrick Jane, nezávislý konzultant CBI, ma pozoruhodnú schopnosť riešiť zločiny, k čomu mu dopomáhajú jeho vynikajúce pozorovacie schopnosti. Jane je notoricky známy tým, že sa nespráva podľa protokolu, no napriek tomu je jeho rola v riešení prípadov vysoko oceňovaná jeho kolegami. Avšak agentka Teresa Lisbon odoláva zobrať Janea do svojho tímu; na jednej strane neochotne priznáva, že je užitočný, no na druhej strane jej nevyhovuje jeho teatrálnosť, narcizmus a pracovné prešľapy. Do tímu Lisbonovej patria aj agenti Kimball Cho, Wayne Rigsby a nováčik Grace Van Pelt, ktorí obdivujú jeho šarm a talent riešiť prípady napriek tomu, že ho považujú za stratený prípad.",
+   "releaseInfo": "2008",
+   "imdbRating": 8.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire - Špina Baltimoru",
+   "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
+   "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
+   "releaseInfo": "2002",
+   "imdbRating": 9.3,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "59 min"
+  },
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson a bohovia Olympu",
+   "poster": "https://images.justwatch.com/poster/334342199/s332/percy-jackson-a-bohovia-olympu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-a-bohovia-olympu.jpg",
+   "description": "Percy Jackson sa vydáva na nebezpečnú výpravu. Na svojej ceste naprieč Amerikou musí premôcť obludy a prekabátiť bohov, aby priniesol späť Diov majstrovský blesk a zabránil vypuknutiu vojny. Po smrti jeho matky sa Percy ocitne v Tábore polokrvných, v útočisku pre detských polobohov. Keď zistí, že aj on je poloboh, musí sa počas riskantnej cesty do podsvetia plného nepriateľov vyrovnať so svojím pôvodom a dokázať svoje schopnosti. S pomocou svojich kamarátov Annabeth a Grovera sa Percy na ceste priblíži k odpovediam, ktoré hľadá: ako zapadnúť do sveta, kde sa cíti nesvoj, či ešte niekedy uvidí svoju matku a či vôbec zistí, kým je mu súdené sa stať.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "Pozlátený vek",
+   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
+   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt9813792",
+   "type": "series",
+   "name": "Cesta von",
+   "poster": "https://images.justwatch.com/poster/304461287/s332/from.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344518677/s1920/from.jpg",
+   "description": "Seriál odhaľuje tajomstvá desivého mesta, ktoré uväzní každého, kto doň vstúpi. Zúfalí obyvatelia sa snažia viesť aspoň zdanlivo normálny život a hľadajú cestu von. Musia však čeliť hrozbám okolitého lesa vrátane desivých príšer, ktoré sa objavujú po západe slnka.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "51 min"
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "Pán prsteňov: Prstene moci",
+   "poster": "https://images.justwatch.com/poster/341349534/s332/pan-prstenov-prstene-moci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/320045052/s1920/pan-prstenov-prstene-moci.jpg",
+   "description": "Náš príbeh sa odohráva v Druhom veku Stredozeme, tisíce rokov pred udalosťami z filmových trilógií Hobit a Pán prsteňov, kedy známi aj noví hrdinovia čelia obávanému návratu zla do Stredozeme. Vraciame sa do čias, keď vznikali veľké mocnosti, kráľovstvá impozantne rástli a opäť dramaticky upadali, nečakaní hrdinovia museli dokázať svoju odvahu a nádej visela na vlásku, zatiaľ čo najmocnejší zloduch a najväčší nepriateľ slobody hrozil zahaliť celý svet temnotou.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "67 min"
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Kráľ Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Čierna holubica",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt1632701",
+   "type": "series",
+   "name": "Kravaťáci",
+   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "44 min"
+  },
+  {
+   "id": "tt5875444",
+   "type": "series",
+   "name": "Slow Horses",
+   "poster": "https://images.justwatch.com/poster/349310634/s332/slow-horses.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/272750278/s1920/slow-horses.jpg",
+   "description": "Táto dôvtipná špionážna dráma sleduje nefunkčný tím agentov MI5 a ich nepríjemného šéfa, známeho Jacksona Lamba, ktorí sa pohybujú v podfukoch špionážneho sveta, aby ochránili Anglicko pred zlovestnými silami.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "46 min"
+  }
+ ]
+}

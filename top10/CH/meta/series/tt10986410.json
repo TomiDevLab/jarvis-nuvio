@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "id": "tt10986410",
+  "type": "series",
+  "name": "Ted Lasso",
+  "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+  "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+  "releaseInfo": "2020",
+  "imdbRating": 8.7,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Športový"
+  ],
+  "runtime": "43 min",
+  "videos": [
+   {
+    "id": "tt10986410:1:1",
+    "title": "Der Mann aus Kansas",
+    "season": 1,
+    "episode": 1,
+    "overview": "Der amerikanische Football-Trainer Ted Lasso wird von einer wohlhabenden geschiedenen Vereinsbesitzerin als Trainer der englischen Fußballmannschaft AFC Richmond engagiert."
+   },
+   {
+    "id": "tt10986410:1:2",
+    "title": "Süßigkeiten",
+    "season": 1,
+    "episode": 2,
+    "overview": "Es ist Teds erster Trainingstag, und die Fans sind nicht glücklich. Er kommt kaum voran, bleibt aber unbeirrt, während die Mannschaft ihr erstes Spiel bestreitet."
+   },
+   {
+    "id": "tt10986410:1:3",
+    "title": "Trent Crimm, Reporterkönig",
+    "season": 1,
+    "episode": 3,
+    "overview": "Um eine ausführliche Reportage zu bekommen, verkuppelt Rebecca Ted für einen Tag mit dem zynischen Journalisten Trent Crimm. Ted und Roy statten gemeinsam einer Schule einen Besuch ab."
+   },
+   {
+    "id": "tt10986410:1:4",
+    "title": "Für die Kinder",
+    "season": 1,
+    "episode": 4,
+    "overview": "Rebecca ist Gastgeberin der jährlichen Wohltätigkeitsveranstaltung des Teams, bei der Ted eine Versöhnung zwischen Roy und Jamie anstrebt."
+   },
+   {
+    "id": "tt10986410:1:5",
+    "title": "Bikinistreifen",
+    "season": 1,
+    "episode": 5,
+    "overview": "Seine Frau und sein Sohn aus Amerika sind zu Besuch und Ted nimmt während eines kritischen Spiels drastische Änderungen an der Aufstellung vor."
+   },
+   {
+    "id": "tt10986410:1:6",
+    "title": "Zwei Asse",
+    "season": 1,
+    "episode": 6,
+    "overview": "Als Jamie sich weigert zu trainieren, setzt Ted auf die Neuverpflichtung, den talentierten Dani Rojas - und das Team wird von einem uralten Fluch getroffen."
+   },
+   {
+    "id": "tt10986410:1:7",
+    "title": "Rebecca ganz groß",
+    "season": 1,
+    "episode": 7,
+    "overview": "Rebecca feiert ihren ersten Jahrestag als Geschiedene, während die Mannschaft ein Spiel in Liverpool austrägt."
+   },
+   {
+    "id": "tt10986410:1:8",
+    "title": "Die Diamond Dogs",
+    "season": 1,
+    "episode": 8,
+    "overview": "Ted und Roy haben beide Beziehungsprobleme. Ted wendet sich an die Diamond Dogs, während Roy ein Gespräch mit Keeley führt."
+   },
+   {
+    "id": "tt10986410:1:9",
+    "title": "Abbitte",
+    "season": 1,
+    "episode": 9,
+    "overview": "Auf dem Spielfeld häufen sich Roys Fehler und der Druck steigt, ihn auf die Bank zu schicken. Was Rebecca zu beichten hat, schlägt ein wie eine Bombe."
+   },
+   {
+    "id": "tt10986410:1:10",
+    "title": "Die Hoffnung bringt dich um",
+    "season": 1,
+    "episode": 10,
+    "overview": "Richmond bestreitet ein dramatisches Spiel, das über das Schicksal von Ted und seinem Verein entscheiden wird."
+   },
+   {
+    "id": "tt10986410:2:1",
+    "title": "Mach's gut, Earl",
+    "season": 2,
+    "episode": 1,
+    "overview": "Der AFC Richmond engagiert eine Sportpsychologin, in der Hoffnung, dass das Team die Serie von sieben Unentschieden in Folge endlich beenden kann."
+   },
+   {
+    "id": "tt10986410:2:2",
+    "title": "Lavendel",
+    "season": 2,
+    "episode": 2,
+    "overview": "Ted ist überrascht über die Rückkehr eines bekannten Gesichts. Roy versucht sich an einer neuen Aufgabe."
+   },
+   {
+    "id": "tt10986410:2:3",
+    "title": "Das Richtige tun",
+    "season": 2,
+    "episode": 3,
+    "overview": "Rebecca hat einen besonderen Besucher, der ihr bei der Arbeit über die Schulter schaut. Die Rückkehr eines Spielers führt derweil zu Unmut im Team."
+   },
+   {
+    "id": "tt10986410:2:4",
+    "title": "Glockengesang",
+    "season": 2,
+    "episode": 4,
+    "overview": "Es ist Weihnachten in Richmond. Rebecca bauftragt Ted mit einer geheimen Mission, Roy und Keeley suchen nach einem Wunder und die Familie Higgins öffnet die Tür zu ihrem Zuhause."
+   },
+   {
+    "id": "tt10986410:2:5",
+    "title": "Regenbogen",
+    "season": 2,
+    "episode": 5,
+    "overview": "Nate lernt von Keeley und Rebecca, wie man sich durchsetzt. Ted bittet Roy um einen Gefallen."
+   },
+   {
+    "id": "tt10986410:2:6",
+    "title": "Das Zeichen",
+    "season": 2,
+    "episode": 6,
+    "overview": "Ted ist hochmotiviert, denn die neue Team-Dynamik scheint Früchte zu tragen. Aber hat Richmond deshalb auch eine Chance, das Viertelfinale zu gewinnen?"
+   },
+   {
+    "id": "tt10986410:2:7",
+    "title": "Kopfsache",
+    "season": 2,
+    "episode": 7,
+    "overview": "Nachdem es für Richmond wieder aufwärts geht, ist es an der Zeit für alle, sich persönlichen Problemen zu widmen, wie Teds Unbehagen, Nates Selbstbewusstsein und Roys Bedarf an Zuwendung."
+   },
+   {
+    "id": "tt10986410:2:8",
+    "title": "Man City",
+    "season": 2,
+    "episode": 8,
+    "overview": "Ted und Dr. Sharon wird klar, dass sie sich auf halbem Weg entgegenkommen müssen. Die Anspannung ist groß, während sich das Team auf das Halbfinale gegen Manchester City vorbereitet."
+   },
+   {
+    "id": "tt10986410:2:9",
+    "title": "Beards Feierabend",
+    "season": 2,
+    "episode": 9,
+    "overview": "Nach dem Halbfinale begibt sich Beard auf eine nächtliche Odyssee durch London, um sich zu sammeln."
+   },
+   {
+    "id": "tt10986410:2:10",
+    "title": "Keine Hochzeit und ein Todesfall",
+    "season": 2,
+    "episode": 10,
+    "overview": "Rebecca ist nach einem plötzlichen Verlust fassungslos. Das Team unterstützt sie nach Kräften, aber Ted hat einen Teil seiner Vergangenheit zu bewältigen."
+   },
+   {
+    "id": "tt10986410:2:11",
+    "title": "Nachtzug nach Royston",
+    "season": 2,
+    "episode": 11,
+    "overview": "Während ein milliardenschwerer Fußballnarr aus Ghana Sam ein unfassbares Angebot macht, plant Ted etwas ganz Besonderes zu Dr. Sharons Abschied vom Team."
+   },
+   {
+    "id": "tt10986410:2:12",
+    "title": "Die umgedrehte Erfolgspyramide",
+    "season": 2,
+    "episode": 12,
+    "overview": "Richmond hat die Chance, sich den Aufstieg zu sichern, während Ted mit den Folgen von Trent Crimms schmerzhaft ehrlichem Enthüllungsbericht kämpft."
+   },
+   {
+    "id": "tt10986410:3:1",
+    "title": "Smells Like Mean Spirit",
+    "season": 3,
+    "episode": 1,
+    "overview": "Der frisch aufgestiegene AFC Richmond erntet Spott, als alle Experten voraussagen, dass der Club die Saison auf dem letzten Platz beenden wird."
+   },
+   {
+    "id": "tt10986410:3:2",
+    "title": "Ich will nicht zu Chelsea",
+    "season": 3,
+    "episode": 2,
+    "overview": "Nachrichten über einen Starspieler, der nach London ziehen will, versetzen die englischen Clubs in Extase. Richmond bestreitet das erste Spiel nach der Rückkehr in die Premier League."
+   },
+   {
+    "id": "tt10986410:3:3",
+    "title": "Episode 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Richmond muss sich einer aufregenden Veränderung anpassen, doch Jamie hat Vorbehalte. Ted erfährt, dass es auch zuhause in Kansas Neuerungen gibt."
+   },
+   {
+    "id": "tt10986410:3:4",
+    "title": "Das große Spiel",
+    "season": 3,
+    "episode": 4,
+    "overview": "Alle in Richmond stehen unter Druck vor dem wichtigen Spiel gegen West Ham. Ted feiert Wiedersehen mit einer alten Bekanntschaft."
+   },
+   {
+    "id": "tt10986410:3:5",
+    "title": "Zeichen",
+    "season": 3,
+    "episode": 5,
+    "overview": "Richmonds Saison-Erfolge trudeln abwärts, doch das Spiel gegen Manchester City soll alles wieder richten. Jenseits des Spielfelds hat jeder mit eigenen Niederlagen zu kämpfen."
+   },
+   {
+    "id": "tt10986410:3:6",
+    "title": "Sonnenblumen",
+    "season": 3,
+    "episode": 6,
+    "overview": "Ein Freundschaftsspiel verschlägt das Team nach Amsterdam, wo am Abend vielen Mitreisenden so manche Einblicke gewährt werden."
+   },
+   {
+    "id": "tt10986410:3:7",
+    "title": "Sehr verbunden",
+    "season": 3,
+    "episode": 7,
+    "overview": "Die Greyhounds versuchen sich an einer neuen Strategie, wobei die Spieler ihr Schubladendenken ablegen müssen. Sam bereitet sich darauf vor, einen besonderen Gast im Ola's willkommen zu heißen."
+   },
+   {
+    "id": "tt10986410:3:8",
+    "title": "Vergiss Paris",
+    "season": 3,
+    "episode": 8,
+    "overview": "Während er auf Henry aufpasst, versucht Ted nicht durchzudrehen, als Michelle und Dr. Jacob einen romantischen Kurzurlaub machen. Ein Leak im Netz hat schwerwiegende Folgen für Keeley."
+   },
+   {
+    "id": "tt10986410:3:9",
+    "title": "Eine Umkleide voller Narren",
+    "season": 3,
+    "episode": 9,
+    "overview": "Die Freundschaft von Colin und Isaac wird auf die Probe gestellt. Roy wird gebeten, eine Pressekonferenz zu leiten."
+   },
+   {
+    "id": "tt10986410:3:10",
+    "title": "Spielpause",
+    "season": 3,
+    "episode": 10,
+    "overview": "Einige Spieler fahren nach Hause, um für ihre jeweiligen Nationalmannschaften zu spielen. Edwin Akufo schlägt Rebecca ein Geschäft vor."
+   },
+   {
+    "id": "tt10986410:3:11",
+    "title": "Mom City",
+    "season": 3,
+    "episode": 11,
+    "overview": "Ein unerwarteter Gast macht Ted zu schaffen. Als Richmond zu einem bedeutenden Spiel nach Manchester reist, machen sich Roy und Keeley Sorgen um Jamie."
+   },
+   {
+    "id": "tt10986410:3:12",
+    "title": "Bis dann, macht's gut!",
+    "season": 3,
+    "episode": 12,
+    "overview": "Der AFC Richmond spielt sein letztes Spiel der Saison."
+   },
+   {
+    "id": "tt10986410:4:1",
+    "title": "Zuhause",
+    "season": 4,
+    "episode": 1,
+    "overview": "Ein paar Jahre, nachdem Ted Richmond verlassen hat, besuchen ihn einige bekannte Gesichter in Kansas ... oder ist es etwa Missouri?"
+   },
+   {
+    "id": "tt10986410:4:2",
+    "title": "Immer seltsamer und seltsamer",
+    "season": 4,
+    "episode": 2,
+    "overview": "Ted kehrt nach Richmond zurück, um die Lady Greyhounds zu treffen, doch nicht alle freuen sich, ihn zu sehen."
+   },
+   {
+    "id": "tt10986410:4:3",
+    "title": "Richmond sucht den Superstar",
+    "season": 4,
+    "episode": 3,
+    "overview": "Die Gesellschafter von Richmond sind sich bezüglich der Frauenmannschaft unsicher. Die Trainer halten Probetrainings ab, um Talente zu finden."
+   },
+   {
+    "id": "tt10986410:4:4",
+    "title": "Die Ladies sind so frei",
+    "season": 4,
+    "episode": 4,
+    "overview": "Die Trainer müssen herausfinden, wie sie die Cliquenbildung im Team beenden könnten. Ted gewöhnt sich an ein Leben außerhalb der Kabine."
+   },
+   {
+    "id": "tt10986410:4:5",
+    "title": "Füllhorn der Peinlichkeiten",
+    "season": 4,
+    "episode": 5,
+    "overview": "Die Ladies treten gegen Chelsea an. Alice spürt den Druck. Rebecca muss sich in einer komplizierten Situation zurechtfinden."
+   },
+   {
+    "id": "tt10986410:4:6",
+    "title": "Vorsicht beim Springen!",
+    "season": 4,
+    "episode": 6,
+    "overview": "Es ist Silvester! Das Team feiert heftig. Rebecca, Roy und Keeley läuten das neue Jahr gemeinsam mit einem alten Freund ein."
+   },
+   {
+    "id": "tt10986410:4:7",
+    "title": "Ja und, Baby",
+    "season": 4,
+    "episode": 7,
+    "overview": "Alice und Ted versuchen, über ihre eigenen Schatten zu springen. Zelda hilft bei einem neuen Problem im Klub."
+   },
+   {
+    "id": "tt10986410:4:8",
+    "title": "Die Spur der Wut",
+    "season": 4,
+    "episode": 8,
+    "overview": "Die Lady Greyhounds müssen sich mit einem schweren Rückschlag abfinden. Roy und Keeley bereiten sich auf den Besuch der Ruhmeshalle vor."
+   },
+   {
+    "id": "tt10986410:4:9",
+    "title": "Mae fährt Bus",
+    "season": 4,
+    "episode": 9,
+    "overview": "Die Stimmung ist schlecht, doch es steht mehr auf dem Spiel denn je. Mae steigt mit in den Mannschaftsbus. Keeley hat Neuigkeiten."
+   },
+   {
+    "id": "tt10986410:4:10",
+    "title": "Es lebe das Leben",
+    "season": 4,
+    "episode": 10,
+    "overview": "Jede Menge große Veränderungen."
+   }
+  ]
+ }
+}

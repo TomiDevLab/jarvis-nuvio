@@ -1,0 +1,442 @@
+{
+ "meta": {
+  "id": "tt26743760",
+  "type": "series",
+  "name": "Kusuriya no hitorigoto",
+  "poster": "https://images.justwatch.com/poster/353462385/s332/the-apothecary-diaries.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/330893103/s1920/the-apothecary-diaries.jpg",
+  "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
+  "releaseInfo": "2023",
+  "imdbRating": 8.6,
+  "genres": [
+   "Animovaný",
+   "Dráma",
+   "Historický",
+   "Romantický"
+  ],
+  "runtime": "23 min",
+  "videos": [
+   {
+    "id": "tt26743760:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Maomao becomes an imperial palace maid and investigates a rumored curse causing the princes' deaths, spurred by her insatiable curiosity when she overhears two consorts arguing about \"medicine\" and \"poison\"."
+   },
+   {
+    "id": "tt26743760:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Maomao, who became the High Consort Gyokuyou's pharmaceutical attendant and poison tester, is tasked by Jinshi to create an unusual medicine."
+   },
+   {
+    "id": "tt26743760:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Maomao investigates rumors of a female ghost dancing on the city walls."
+   },
+   {
+    "id": "tt26743760:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Maomao is appointed by the Emperor himself as a special attendant to the High Consort Lihua with the sole purpose of finding the disturbing truth behind Lihua's illness."
+   },
+   {
+    "id": "tt26743760:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "After High Consort Lihua recovers, Maomao returns to her usual life in the palace of High Consort Gyokuyou. However, a frightened eunuch comes in asking Maomao to help him break a curse."
+   },
+   {
+    "id": "tt26743760:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "The grand and glamorous Garden Party begins. Maomao, the poison tester, becomes suspicious of High Consort Lishu's reaction to the dishes she has just tested."
+   },
+   {
+    "id": "tt26743760:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Maomao uses the hairpin she received at the garden party to go back to her hometown for a few days while Jinshi is troubled by the continuing series of incidents inside the palace."
+   },
+   {
+    "id": "tt26743760:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "During her visit home, Maomao is asked to investigate a case of a poisoned courtesan and her customer at the brothel she grew up in, this time with her father's help."
+   },
+   {
+    "id": "tt26743760:1:9",
+    "title": "Epizóda 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "Jinshi questions the apparent alcohol-induced death of a military officer and seeks answers from Maomao, leading her to deduce the true cause of death."
+   },
+   {
+    "id": "tt26743760:1:10",
+    "title": "Epizóda 10",
+    "season": 1,
+    "episode": 10,
+    "overview": "Rumors spread in the court that the culprit who poisoned Princess Lishu at the garden party was a courtesan who committed suicide. However, Jinshi doubts a servant's motive and tasks Maomao to investigate."
+   },
+   {
+    "id": "tt26743760:1:11",
+    "title": "Epizóda 11",
+    "season": 1,
+    "episode": 11,
+    "overview": "Curious about the death of Lady Ah Duo's son and its connection to her adoptive father Luomen, Maomao approaches Lady Ah Duo's maid-in-waiting, Fengming, to uncover the truth about the incident."
+   },
+   {
+    "id": "tt26743760:1:12",
+    "title": "Epizóda 12",
+    "season": 1,
+    "episode": 12,
+    "overview": "Maomao is dismissed due to the recent events with Fengming and returns home, where she starts working at the Verdigris House. However, one night at a noble's banquet, she meets an unexpected old companion."
+   },
+   {
+    "id": "tt26743760:1:13",
+    "title": "Epizóda 13",
+    "season": 1,
+    "episode": 13,
+    "overview": "Maomao is brought to Jinshi's house and assigned to work in the outer court, to her surprise. As the new hire, she has much to learn and many eyes upon her."
+   },
+   {
+    "id": "tt26743760:1:14",
+    "title": "Epizóda 14",
+    "season": 1,
+    "episode": 14,
+    "overview": "Ah-Duo's replacement has arrived in the rear palace, and Maomao is assigned to give a certain lecture to all four high concubines. Later, Maomao helps Lihaku investigate a warehouse explosion."
+   },
+   {
+    "id": "tt26743760:1:15",
+    "title": "Epizóda 15",
+    "season": 1,
+    "episode": 15,
+    "overview": "When a poisoning occurs in the palace, Gaoshun seeks help from Maomao to get to the truth. Simultaneously, Jinshi faces an unwelcome guest looming in his quarters."
+   },
+   {
+    "id": "tt26743760:1:16",
+    "title": "Epizóda 16",
+    "season": 1,
+    "episode": 16,
+    "overview": "Upon a metalworker's death, he leaves his three sons only a shack, chest of drawers, and fishbowl. Maomao investigates how these odd inheritances connect."
+   },
+   {
+    "id": "tt26743760:1:17",
+    "title": "Epizóda 17",
+    "season": 1,
+    "episode": 17,
+    "overview": "Covering up Jinshi's otherworldly beauty is no easy task, but after Maomao takes the challenge head-on, she's surprised when she's also asked to don the disguise of a noblewoman and escort \"Jinka\" outside the palace."
+   },
+   {
+    "id": "tt26743760:1:18",
+    "title": "Epizóda 18",
+    "season": 1,
+    "episode": 18,
+    "overview": "Back at home, Maomao visits an annex building at the Verdigris House that hides one of the brothel's secrets. Lakan continues to antagonize Jinshi as his connection to Maomao becomes clear."
+   },
+   {
+    "id": "tt26743760:1:19",
+    "title": "Epizóda 19",
+    "season": 1,
+    "episode": 19,
+    "overview": "A discussion with Lihaku about recent events leads Maomao to realize that the mysteries she's helped to solve are connected. As the final piece of the puzzle falls into place, she rushes to stop impending disaster."
+   },
+   {
+    "id": "tt26743760:1:20",
+    "title": "Epizóda 20",
+    "season": 1,
+    "episode": 20,
+    "overview": "Maomao was able to stop the assassination attempt, but was heavily injured in the process. However, the injuries aren't enough to stop her curiosity, driving her to confront the culprit behind the incident."
+   },
+   {
+    "id": "tt26743760:1:21",
+    "title": "Epizóda 21",
+    "season": 1,
+    "episode": 21,
+    "overview": "Back to work at the rear palace, Maomao listens to Guen talk about his family's business. Meanwhile, Lihaku hears a rumor that that whips him into action."
+   },
+   {
+    "id": "tt26743760:1:22",
+    "title": "Epizóda 22",
+    "season": 1,
+    "episode": 22,
+    "overview": "Lakan challenges Jinshi to produce blue roses to present at the upcoming garden party, forcing Jinshi to turn once again to Maomao for her help."
+   },
+   {
+    "id": "tt26743760:1:23",
+    "title": "Epizóda 23",
+    "season": 1,
+    "episode": 23,
+    "overview": "Maomao confronts her biological father and challenges him with a game of Xiangqi with one condition - if she wins, he will accept a courtesan from the Verdigris House as his bride in order to redeem her."
+   },
+   {
+    "id": "tt26743760:1:24",
+    "title": "Epizóda 24",
+    "season": 1,
+    "episode": 24,
+    "overview": "Defeated, Lakan chooses a courtesan at the Verdigris House but abruptly leaves upon hearing a familiar voice. At Jinshi's house, Maomao discusses her complex feelings toward her father. A few night later, she dances on the castle wall."
+   },
+   {
+    "id": "tt26743760:2:1",
+    "title": "Epizóda 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Maomao, a food taster, resumes work after a party. Novels rise in popularity in the palace's rear section despite lower-class stigma. Jinshi, the palace manager, appears to manipulate events covertly, suggesting ulterior motives."
+   },
+   {
+    "id": "tt26743760:2:2",
+    "title": "Epizóda 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "The caravan stirs up excitement in the inner palace. The merchants bring all kinds of goods. However, something gives Maomao a bad feeling."
+   },
+   {
+    "id": "tt26743760:2:3",
+    "title": "Epizóda 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "A concubine passes away, and a woman goes missing. Jinshi sends Maomao to investigate - not these incidents, but mushrooms growing in the rear palace."
+   },
+   {
+    "id": "tt26743760:2:4",
+    "title": "Epizóda 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "The special envoy from a foreign land gifts mirrors - a rarity in this country - to the high concubines. However, they bring mysteries as well."
+   },
+   {
+    "id": "tt26743760:2:5",
+    "title": "Epizóda 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "In order to realize the seemingly impossible request from the foreign envoy, Maomao speaks to the \"Moon Fairy\" herself."
+   },
+   {
+    "id": "tt26743760:2:6",
+    "title": "Epizóda 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "The woman from the clinic finds out that Maomao knows a thing or two about medicine, and asks for her help."
+   },
+   {
+    "id": "tt26743760:2:7",
+    "title": "Epizóda 7",
+    "season": 2,
+    "episode": 7,
+    "overview": "Maomao directs her curiosity towards an old, oddly-shaped building."
+   },
+   {
+    "id": "tt26743760:2:8",
+    "title": "Epizóda 8",
+    "season": 2,
+    "episode": 8,
+    "overview": "Maomao's reputation for resolving conflicts reaches the empress dowager, who will ask for her help to unravel a mystery that won't leave her mind."
+   },
+   {
+    "id": "tt26743760:2:9",
+    "title": "Epizóda 9",
+    "season": 2,
+    "episode": 9,
+    "overview": "Maomao's investigation of the \"curse\" reveals more about the late emperor than anticipated."
+   },
+   {
+    "id": "tt26743760:2:10",
+    "title": "Epizóda 10",
+    "season": 2,
+    "episode": 10,
+    "overview": "Maomao joins some women exchanging scary stories on a hot summer night to provide chills."
+   },
+   {
+    "id": "tt26743760:2:11",
+    "title": "Epizóda 11",
+    "season": 2,
+    "episode": 11,
+    "overview": "Jinshi goes on a hunting trip, and brings Maomao along. He seems ready to share his secret with her."
+   },
+   {
+    "id": "tt26743760:2:12",
+    "title": "Epizóda 12",
+    "season": 2,
+    "episode": 12,
+    "overview": "In the cave, Maomao discovers Jinshi's long held secret. Later, she hatches a cunning plan to lure the men who shot at her and Jinshi out of hiding."
+   },
+   {
+    "id": "tt26743760:2:13",
+    "title": "Epizóda 13",
+    "season": 2,
+    "episode": 13,
+    "overview": "After hearing Xiaolan ask Maomao for advise on finding work, Shisui invites them to a bathhouse so Xiaolan can build connections with the women there."
+   },
+   {
+    "id": "tt26743760:2:14",
+    "title": "Epizóda 14",
+    "season": 2,
+    "episode": 14,
+    "overview": "Concubine Lishu reports sightings of a ghost in the baths in her pavilion. Maomao goes to investigate."
+   },
+   {
+    "id": "tt26743760:2:15",
+    "title": "Epizóda 15",
+    "season": 2,
+    "episode": 15,
+    "overview": "When Xiaolan damages a costly ice block, Maomao devises a tasty alternative solution."
+   },
+   {
+    "id": "tt26743760:2:16",
+    "title": "Epizóda 16",
+    "season": 2,
+    "episode": 16,
+    "overview": "Luomen goes back to the rear palace and what he notices sparks Maomao's interest."
+   },
+   {
+    "id": "tt26743760:2:17",
+    "title": "Epizóda 17",
+    "season": 2,
+    "episode": 17,
+    "overview": "Uirei helps Maomao and Shisui escape the rear palace while Jinshi starts looking for Maomao."
+   },
+   {
+    "id": "tt26743760:2:18",
+    "title": "Epizóda 18",
+    "season": 2,
+    "episode": 18,
+    "overview": "Maomao has been missing for ten days now. Jinshi's investigations lead him to a forgetten graveyard."
+   },
+   {
+    "id": "tt26743760:2:19",
+    "title": "Epizóda 19",
+    "season": 2,
+    "episode": 19,
+    "overview": "Festival"
+   },
+   {
+    "id": "tt26743760:2:20",
+    "title": "Epizóda 20",
+    "season": 2,
+    "episode": 20,
+    "overview": "Maomao is taken to a mountain stronghold, where many of the secrets of the Shi clan are revealed to her."
+   },
+   {
+    "id": "tt26743760:2:21",
+    "title": "Epizóda 21",
+    "season": 2,
+    "episode": 21,
+    "overview": "Maomao is accused of attempting to escape and is tossed into an ancient method of torture and execution."
+   },
+   {
+    "id": "tt26743760:2:22",
+    "title": "Epizóda 22",
+    "season": 2,
+    "episode": 22,
+    "overview": "The royal guard, led by Jinshi, arrives, sealing the Shi clan's fate. Maomao wants to save her friend, Shisui."
+   },
+   {
+    "id": "tt26743760:2:23",
+    "title": "Epizóda 23",
+    "season": 2,
+    "episode": 23,
+    "overview": "Jinshi and his forces infiltrate the stronghold, cornering the remaining Shi clan members."
+   },
+   {
+    "id": "tt26743760:2:24",
+    "title": "Epizóda 24",
+    "season": 2,
+    "episode": 24,
+    "overview": "After the war, Jinshi's work piles up and Maomao returns to the pleasure district."
+   },
+   {
+    "id": "tt26743760:3:1",
+    "title": "Epizóda 1",
+    "season": 3,
+    "episode": 1,
+    "overview": "A locust plague is looming, and mysteriously, a book on insects belonging to the Shi clan appears."
+   },
+   {
+    "id": "tt26743760:3:2",
+    "title": "Epizóda 2",
+    "season": 3,
+    "episode": 2,
+    "overview": "An interesting cloak points Maomao's imagination towards international politics."
+   },
+   {
+    "id": "tt26743760:3:3",
+    "title": "Epizóda 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Maomao treats a sick girl, but food poisoning and malnutrition are not the true problems that need solving."
+   },
+   {
+    "id": "tt26743760:3:4",
+    "title": "Epizóda 4",
+    "season": 3,
+    "episode": 4,
+    "overview": "Searching for the missing final book, Maomao pays a visit to Suirei, who now lives with Ah-Duo."
+   },
+   {
+    "id": "tt26743760:3:5",
+    "title": "Epizóda 5",
+    "season": 3,
+    "episode": 5,
+    "overview": "Lahan brings his stepsister Maomao to a popular show that might be more than it seems."
+   },
+   {
+    "id": "tt26743760:3:6",
+    "title": "Epizóda 6",
+    "season": 3,
+    "episode": 6,
+    "overview": "Maomao searches for someone to cover for her during a trip with Jinshi—and a promising candidate appears."
+   },
+   {
+    "id": "tt26743760:3:7",
+    "title": "Epizóda 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "As paper makers and farmers hold discussions, Maomao and Jinshi notice something unusual."
+   },
+   {
+    "id": "tt26743760:3:8",
+    "title": "Epizóda 8",
+    "season": 3,
+    "episode": 8,
+    "overview": "Maomao, Jinshi, and Basen continue their journey west, but they aren't the only ones heading that way."
+   },
+   {
+    "id": "tt26743760:3:9",
+    "title": "Epizóda 9",
+    "season": 3,
+    "episode": 9,
+    "overview": "Watch the new episode now."
+   },
+   {
+    "id": "tt26743760:3:10",
+    "title": "Epizóda 10",
+    "season": 3,
+    "episode": 10,
+    "overview": "Watch the new episode now."
+   },
+   {
+    "id": "tt26743760:3:11",
+    "title": "Epizóda 11",
+    "season": 3,
+    "episode": 11,
+    "overview": "Watch the new episode now."
+   },
+   {
+    "id": "tt26743760:3:12",
+    "title": "Epizóda 12",
+    "season": 3,
+    "episode": 12,
+    "overview": ""
+   }
+  ]
+ }
+}

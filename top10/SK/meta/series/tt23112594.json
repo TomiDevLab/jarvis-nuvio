@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt23112594",
+  "type": "series",
+  "name": "VisionQuest",
+  "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+  "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.6,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Sci-Fi"
+  ],
+  "runtime": "54 min",
+  "videos": [
+   {
+    "id": "tt23112594:1:1",
+    "title": "Bez záväzkov",
+    "season": 1,
+    "episode": 1,
+    "overview": "Vision sa vydáva spoznať samého seba. Čoskoro sa však ocitá na úteku pred smrtonosným nepriateľom."
+   },
+   {
+    "id": "tt23112594:1:2",
+    "title": "Tézeus",
+    "season": 1,
+    "episode": 2,
+    "overview": "Vision sa pri zisťovaní, či je Tommy Shepherd jeho synom, stretne so svojím prenasledovateľom."
+   },
+   {
+    "id": "tt23112594:1:3",
+    "title": "Reštart",
+    "season": 1,
+    "episode": 3,
+    "overview": "Vision a Tommy Shepherd spoja sily, aby prežili, zatiaľ čo desivý vrah opäť udrie."
+   },
+   {
+    "id": "tt23112594:1:4",
+    "title": "Malware",
+    "season": 1,
+    "episode": 4,
+    "overview": "Zatiaľ čo Vision čelí novému nepriateľovi, Ultron a Tommy Shepherd sa stretnú tvárou v tvár."
+   },
+   {
+    "id": "tt23112594:1:5",
+    "title": "Firewall",
+    "season": 1,
+    "episode": 5,
+    "overview": "Ultron a Jocasta spoja sily. Lisa pomôže Visionovi, aby sa vyhol zajatiu."
+   },
+   {
+    "id": "tt23112594:1:6",
+    "title": "Zacyklenie",
+    "season": 1,
+    "episode": 6,
+    "overview": "Vision a Paladin uzavrú krehké spojenectvo, zatiaľ čo Thomas odhalí pravdu o svojej minulosti."
+   },
+   {
+    "id": "tt23112594:1:7",
+    "title": "Sebaupálenie",
+    "season": 1,
+    "episode": 7,
+    "overview": "Ťažko skúšaný vzťah Visiona a Ultrona sa rozpadá."
+   },
+   {
+    "id": "tt23112594:1:8",
+    "title": "Navždy",
+    "season": 1,
+    "episode": 8,
+    "overview": "Vision sa pomaly zmieruje so svojím vlastným digitálnym ja."
+   }
+  ]
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "meta": {
+  "id": "tt2306299",
+  "type": "series",
+  "name": "Vikings",
+  "poster": "https://images.justwatch.com/poster/239555577/s332/Vikings.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/177959234/s1920/Vikings.jpg",
+  "description": "Inspiriert von den überlieferten Sagen des legendären Wikingerkönigs Ragnar Lothbrok entführt die gefeierte Hitserie in den eisigen Norden des europäischen Kontinents im 8. Jahrhundert: Krieger Ragnar glaubt, dass jenseits des wilden Ozeans im unerforschten Westen ein neues Land mit reichen Schätzen auf die Wikingerhorden wartet. Für seine Überzeugungen setzt er alles auf eine Karte, lässt ein neues Schiff bauen und macht sich in den packenden neun Episoden der ersten Staffel auf, um Geschichte zu schreiben.",
+  "releaseInfo": "2013",
+  "imdbRating": 8.5,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Historický",
+   "Vojnový",
+   "Európsky"
+  ],
+  "runtime": "45 min",
+  "videos": [
+   {
+    "id": "tt2306299:1:1",
+    "title": "Initiationsriten",
+    "season": 1,
+    "episode": 1,
+    "overview": "Die Welt der Wikinger wird durch die Reise von Ragnar Lothbrok zum Leben erweckt. Unsere Geschichte beginnt im 8. Jahrhundert in Skandinavien, wo Ragnar Lodbrok, ein Krieger und Bauer, davon träumt, Reichtümer zu finden, indem er mit der Tradition, im Osten zu plündern, bricht. Ragnar hat heimlich an einem Projekt gearbeitet, das die Wikingerwelt auf den Kopf stellen wird."
+   },
+   {
+    "id": "tt2306299:1:2",
+    "title": "Der Zorn der Wikinger",
+    "season": 1,
+    "episode": 2,
+    "overview": "Indem er eine Crew gefunden hat, die bereit ist, ihr Leben auf einer Reise ins Ungewisse zu riskieren, schafft Ragnar Lothbrok die Grundlage für die erste Reise gen Westen; Earl Haraldsons Paranoia erreicht einen neuen Höhepunkt als klar wird, dass Vertrauen in diesem dunklen Zeitalter schwer zu bekommen ist."
+   },
+   {
+    "id": "tt2306299:1:3",
+    "title": "Enteignet",
+    "season": 1,
+    "episode": 3,
+    "overview": "Ein Kloster in Lindisfarne steht kurz davor, eine erste Demonstration der Vorgehensweise der Wikinger zu erhalten. Ragnar und seine Mannschaft plündern alles, was das Kloster hergibt, von Schätzen bis hin zu den Mönchen, die als Sklaven verkauft werden können. Earl Haraldson, der die geplünderten Reichtümer nicht ignorieren kann, muss den Kriegern eine zweite Reise erlauben."
+   },
+   {
+    "id": "tt2306299:1:4",
+    "title": "Der Prozess",
+    "season": 1,
+    "episode": 4,
+    "overview": "Die Wikinger sind auf dem Weg nach England um herauszufinden, welche Schätze ihnen diese neue Welt noch bieten kann. Dieses Mal segeln Ragnar und seine Mannschaft mit der Billigung von Earl Haraldson...und haben dessen Spion mit an Bord. Nach einem Blutvergießen am Strand wählen die Wikinger den Sabbat, um die Stadt Hexam zu überfallen und eine Welle der Gewalt und Panik auszulösen."
+   },
+   {
+    "id": "tt2306299:1:5",
+    "title": "Der Überfall",
+    "season": 1,
+    "episode": 5,
+    "overview": "Haraldsons Männer überfallen Ragnars Hof und seine Familie. Als Ragnar heimkehrt, entbrennt ein tödlicher Kampf."
+   },
+   {
+    "id": "tt2306299:1:6",
+    "title": "Das Begräbnis",
+    "season": 1,
+    "episode": 6,
+    "overview": "Ein angeschlagener Ragnar schwört Earl Haraldson Rache und fordert ihn zu einem Duell heraus, das über die Zukunft des Dorfs entscheidet und darüber, wer der nächste Earl sein wird."
+   },
+   {
+    "id": "tt2306299:1:7",
+    "title": "Ein Vermögen",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die Wikinger führen eine blutige Schlacht gegen die Angelsachsen, nach der König Aelle Ragnar ewige Rache schwört."
+   },
+   {
+    "id": "tt2306299:1:8",
+    "title": "Das Opfer",
+    "season": 1,
+    "episode": 8,
+    "overview": "Die traditionelle Wallfahrt nach Uppsalla, um den Göttern zu danken, hält eine Sturzflut der Gefühle für Ragnar, Lagertha und Athelstan bereit. Ragnar, der sich weiter von seiner Frau zurückzieht, macht Frieden mit dem Tod seines ungeborenen Sohnes. Lagertha, noch immer durch die Fehlgeburt geschwächt, möchte von den Göttern erfahren, ob die Zukunft weitere Söhne für sie bereithält."
+   },
+   {
+    "id": "tt2306299:1:9",
+    "title": "Veränderungen",
+    "season": 1,
+    "episode": 9,
+    "overview": "Ragnar gerät in Konflikt mit Rollo wegen des Streits um ein Stück Land, den er im Auftrag von König Horik schlichten soll. Kattegat wird von einem tödlichen Fieber heimgesucht, das das Leben von Ragnars Frau und das seiner Tochter bedroht."
+   },
+   {
+    "id": "tt2306299:2:1",
+    "title": "Bruderkrieg",
+    "season": 2,
+    "episode": 1,
+    "overview": "Die Schlacht zwischen Ragnar und König Horiks Truppen gegen Jarl Borg beginnt. Borg wird von Rollo unterstützt, Wikinger kämpft gegen Wikinger, Bruder gegen Bruder und nur einer kann gewinnen. Unterdessen reist Prinzessin Aslaug ins Kattegat, im Gepäck eine Überraschung, die Ragnar in eine prekäre Lage bringt."
+   },
+   {
+    "id": "tt2306299:2:2",
+    "title": "Invasion",
+    "season": 2,
+    "episode": 2,
+    "overview": "Vier friedliche Jahre mit Ragnar als Earl sind vergangen. Die Zeit ist jetzt reif, eine ungewöhnliche Allianz zu schmieden, um ein gemeinsames Ziel zu erreichen - einen weiteren Raubzug nach England. Ein Sturm zwingt die Wikingerflotte, ein neues Ziel anzulaufen und am Strand von Wessex treffen Ragnar und seine Männer auf einen anscheinend übermächtigen Gegner."
+   },
+   {
+    "id": "tt2306299:2:3",
+    "title": "Verrat",
+    "season": 2,
+    "episode": 3,
+    "overview": "Der Raubzug der Wikinger nach Wessex ist in vollem Gang und König Ecbert sieht sich einem völlig neuen Feind gegenüber. Während Ragnar den Westen unterwerfen will, entwirft Jarl Borg neue Pläne für die Zukunft des Kattegat."
+   },
+   {
+    "id": "tt2306299:2:4",
+    "title": "Auge um Auge",
+    "season": 2,
+    "episode": 4,
+    "overview": "Ein Treffen zwischen zwei großen Männern könnte den Weg für einen zukünftigen Kompromiss ebnen, denn Ragnar und König Ecbert treffen sich persönlich. Jarl Borg regiert das Kattegat mit eiserner Faust und Rollo muss während Ragnars Abwesenheit der dringend benötigte Führer seines Volkes werden."
+   },
+   {
+    "id": "tt2306299:2:5",
+    "title": "Antworten in Blut",
+    "season": 2,
+    "episode": 5,
+    "overview": "Lagertha und Ragner werden wiedervereint, während Aslaug der Wahrheit ihrer Prophezeiungen ins Auge sehen muss. Athelstan hat Schwierigkeiten damit, seinen Glauben zu definieren und Bjorn muss einmal mehr eine schwierige Entscheidung treffen."
+   },
+   {
+    "id": "tt2306299:2:6",
+    "title": "Unverziehen",
+    "season": 2,
+    "episode": 6,
+    "overview": "König Horik kehrt mit einem überraschenden Vorschlag für Ragnar ins Kattegat zurück. Lagertha wird von ihrem frischgebackenen Ehemann alles andere als enthusiastisch empfangen. Athelstan, der mit seinen inneren Dämonen ringt, wird zum Vertrauten von König Ecbert."
+   },
+   {
+    "id": "tt2306299:2:7",
+    "title": "Blutadler",
+    "season": 2,
+    "episode": 7,
+    "overview": "Ragnar und König Horik streiten darüber, wie Jarl Borg zur Rechenschaft gezogen werden soll. König Aelle trifft in Wessex ein und Ecbert fasst eine neue Allianz ins Auge."
+   },
+   {
+    "id": "tt2306299:2:8",
+    "title": "Der Knochenlose",
+    "season": 2,
+    "episode": 8,
+    "overview": "Prinzessin Aslaugs letzte Prophezeihung wird Wirklichkeit, während sie sich auf die bevorstehende Geburt vorbereitet. Ragnar, Horik und ihre neue Verbündete Lagertha segeln gen Wessex - Ragnar und Horik jedoch haben unterschiedliche Ansichten über den wahren Grund dieser Reise."
+   },
+   {
+    "id": "tt2306299:2:9",
+    "title": "Die Wahl",
+    "season": 2,
+    "episode": 9,
+    "overview": "Ragnars Wikinger marschieren gen König Ecberts Landsitz und werden von einem schlagkräftigen Empfangskomitee überrascht. Nach einer blutigen Schlacht müssen beide Seiten sich neu ordnen."
+   },
+   {
+    "id": "tt2306299:2:10",
+    "title": "Das Gebet des Herrn",
+    "season": 2,
+    "episode": 10,
+    "overview": "Ragnar und König Horik kehren ins Kattegat zurück und die Entscheidungsschlacht zwischen den Wikingerführern steht bevor. Ragnar vertraut denen, die ihm beigestanden haben und jetzt ist es an der Zeit, neue Allianzen zu schmieden."
+   },
+   {
+    "id": "tt2306299:3:1",
+    "title": "Söldner",
+    "season": 3,
+    "episode": 1,
+    "overview": "Ragnars und Lagerthas Flotten verlassen Kattegat erneut in Richtung Wessex, und diesmal bringen sie eine Gruppe mit, um dort eine Kolonie zu gründen."
+   },
+   {
+    "id": "tt2306299:3:2",
+    "title": "Der Wanderer",
+    "season": 3,
+    "episode": 2,
+    "overview": "Lagertha und Athelstan helfen, die Wikingersiedlung in Wessex aufzubauen. Harbard, ein geheimnisvoller Wanderer, kommt nach Kattegat und erfüllt so die düstere Vorwarnung aus den Träumen von Aslaug, Siggy und Helga."
+   },
+   {
+    "id": "tt2306299:3:3",
+    "title": "Das Schicksal eines Kriegers",
+    "season": 3,
+    "episode": 3,
+    "overview": "König Ecbert besucht die wachsende Wikingersiedlung, als die erste Ernte ausgesät wird, und weist die Kritik seiner führenden Edelmänner zurück."
+   },
+   {
+    "id": "tt2306299:3:4",
+    "title": "Gezeichnet",
+    "season": 3,
+    "episode": 4,
+    "overview": "Siegreich kehren die Truppen von Wessex und die der Wikinger nach Wessex zurück, doch im Wikingerlager gibt es Unfrieden - Floki ist verärgert über die Allianz mit Ecbert und nimmt Athelstan seinen scheinbaren Einfluss über Ragnar übel."
+   },
+   {
+    "id": "tt2306299:3:5",
+    "title": "Der Thronräuber",
+    "season": 3,
+    "episode": 5,
+    "overview": "Die Flotte kehrt nach Kattegat zurück, wo tragische Umstände sie erwarten. Lagertha erfährt, dass jemand ihr Fürstentum an sich gerissen hat, und überzeugt Ragnar, mit ihr nach Hederby zu reisen, um ihren Titel zurückzuerobern. Ragnar stößt auf Überraschung, als er das Ziel das nächsten Überfalls ankündigt. Der Seer hat interessante Weissagungen für Rollo."
+   },
+   {
+    "id": "tt2306299:3:6",
+    "title": "Wiedergeboren",
+    "season": 3,
+    "episode": 6,
+    "overview": "Die Vorbereitungen für den Überfall auf Paris schreiten voran, und Rollo grübelt über die Weissagung des Seers über sein Schicksal nach. Kalf kommt in Kattegat an, um sich am Überfall zu beteiligen. Die Wikingerflotte segelt Seine-aufwärts und erblickt zum ersten Mal Paris. Porun und Judith bringen ihre Kinder zur Welt, doch der Tod geht mit dem neuen Leben Hand in Hand."
+   },
+   {
+    "id": "tt2306299:3:7",
+    "title": "Paris",
+    "season": 3,
+    "episode": 7,
+    "overview": "Das Auftauchen der Wikingerflotte versetzt die Bevölkerung von Paris in Panik."
+   },
+   {
+    "id": "tt2306299:3:8",
+    "title": "Zu den Toren!",
+    "season": 3,
+    "episode": 8,
+    "overview": "Die Wikingerarmee segelt los und Paris wird abgeriegelt. Graf Odo überwacht die Vorbereitungen für die Verteidigung. Die Wikinger sind entschlossen, durch die Tore von Paris einzudringen und die Stadt zu erobern; von diesem Ziel werden sie sich durch nichts abhalten lassen."
+   },
+   {
+    "id": "tt2306299:3:9",
+    "title": "Das letzte Wort",
+    "season": 3,
+    "episode": 9,
+    "overview": "Die Wikinger setzen für einen zweiten Angriff auf Paris alles aufs Spiel. Kaiser Charles erkennt, in welch verzweifelter Lage sich seine Stadt befindet, und steht vor einer schweren Entscheidung. In Wessex muss Judith eine ganz andere schwere Entscheidung treffen."
+   },
+   {
+    "id": "tt2306299:3:10",
+    "title": "Die Toten",
+    "season": 3,
+    "episode": 10,
+    "overview": "Rollos Schicksal wird klar, und Björn folgt ihm als Anführer. Ragnar bleibt nur noch eine Chance, Paris einzunehmen, und er geht mit seinen Wikingertruppen ein großes Wagnis ein."
+   },
+   {
+    "id": "tt2306299:4:1",
+    "title": "Ein Winter in der Wildnis",
+    "season": 4,
+    "episode": 1,
+    "overview": "Die Wikinger sind mit reicher Beute im Gepäck aus Paris zurückgekehrt; Ragnar schwebt immer noch in Lebensgefahr; Björn beschließt, Ragnars Geschäfte zu übernehmen. Er lässt Floki in Ketten legen, um ihn für den Mord an Athelstan zu bestrafen. Ragnar erholt sich nur langsam, und sieht sich durch Björns Urteil über Floki vor vollendete Tatsachen gestellt. Er wirft seinem Sohn vor, die falsche Entscheidung getroffen zu haben. Björn beschließt daraufhin, Kattegat zu verlassen … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:2",
+    "title": "Tod der Königin!",
+    "season": 4,
+    "episode": 2,
+    "overview": "König Egbert von Wessex erhält die Nachricht, dass die verbündete Königin Kwenthrith in Mercia gestürzt wurde und in einem Turm mit ihrem Sohn Magnus gefangen gehalten wird. Egbert berät sich mit seinen Edelleuten und Aethelwulf, der beschließt, zusammen mit einigen der besten Krieger aus Wessex die Königin und ihren Sohn zu befreien. Derweil gelingt Floki die Flucht aus Kattegat; Ragnar schickt Übbe und Hvitserk los, um ihn zu finden. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:3",
+    "title": "Tränen der Freude",
+    "season": 4,
+    "episode": 3,
+    "overview": "Erlendur besteht darauf, die Vereinbarung, die er mit Kalf getroffen hat, in die Tat umzusetzen: Als Rache für Horiks Tod soll die Lothbrok-Familie ausgelöscht werden; Björn soll das erste Ziel sein. Kalf und Erlendur heuern einen wilden Berserker an, um Björn zu töten. Floki ist indessen immer noch in der Höhle gefesselt und wird gefoltert … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:4",
+    "title": "Die dunklen Tage",
+    "season": 4,
+    "episode": 4,
+    "overview": "Die Wikinger bereiten alles für das Julfest vor. Aslaug gibt Ragnar die Erlaubnis, die chinesische Sklavin Yidu als Geliebte zu nehmen. Björn macht in der Wildnis unterdessen Bekanntschaft mit dem Berserker, den Erlendur und Kalf geschickt haben. Er kann ihn besiegen und findet den Ring, den Erlendur dem Berserker gegeben hat; schließlich wandert er nach Hedeby, um Erlendurs Frau Torvi für sich zu beanspruchen … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:5",
+    "title": "König von Norwegen",
+    "season": 4,
+    "episode": 5,
+    "overview": "In Hedeby teilt Lagertha Kalf mit, dass sie ein Kind von ihm erwartet; Kalf macht ihr daraufhin einen Heiratsantrag. Erlendur schmiedet derweil mit Kalf Pläne, wie sie den verhassten Lodbrok-Clan auslöschen können. Egbert, Aelle und Kwenthrith beschließen endgültig, nach Mercia einzumarschieren. Doch zunächst reitet Aelle samt Gefolge wieder zurück nach Nurthumbria. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:6",
+    "title": "Das Rabenbanner",
+    "season": 4,
+    "episode": 6,
+    "overview": "Frühling in Kattegat: Ragnar verleiht seinen Söhnen Übbe und Hvitserk feierlich die Armringe. Er kündigt außerdem den nächsten Raubzug nach Paris an, gemeinsam mit Übbe und Hvitserk. In Wessex schickt König Egbert Judiths „auserwählten“ Sohn Alfred zusammen mit Aethelwulf und Bruder Prudentius auf lange Pilgerschaft nach Rom. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:7",
+    "title": "Der Fluss aus Blut",
+    "season": 4,
+    "episode": 7,
+    "overview": "Ragnar setzt seinen Plan, zwei Festungen an der Seine gleichzeitig vom Fluss und vom Land aus anzugreifen, in die Tat um. Lagertha soll die Kämpfer zu Fuß anführen. In einem Sumpfgebiet geraten sie ins Stocken, was Rollo und Odo die Gelegenheit gibt, die Kette, die zwischen den Festungen im Fluss liegt, ungehindert hochzuziehen und die vordersten Wikingerschiffe zum Kentern zu bringen … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:8",
+    "title": "Der Landweg",
+    "season": 4,
+    "episode": 8,
+    "overview": "Während die Wikinger flussabwärts Richtung Heimat segeln, kehrt König Egbert nach Wessex zurück. Kwenthrith ist sich sicher, ihren Platz auf dem Thron in Mercia wieder einzunehmen, doch Egbert macht ihr klar, dass er dank Lord Wigstan nun König von Mercia und von Wessex ist. Derweil überrascht Ragnar seine Leute: Er befiehlt in der Nähe einer Felswand, ein Lager aufzuschlagen, um die Wikingerschiffe über den Landweg hinter die unüberwindbaren Seinefestungen zu transportieren. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:9",
+    "title": "Mit Axt und Schwert",
+    "season": 4,
+    "episode": 9,
+    "overview": "Alfred erreicht zusammen mit Aethelwulf und Prudentius Rom und wird wohlwollend von Papst Leo empfangen. Als zu Alfreds Ehren ein Gottesdienst abgehalten wird, erklärt ihm der Papst, dass es seine Aufgabe sein wird, die Feinde der Christen auszulöschen … Während in England Egbert zum König von Wessex und Mercia gekrönt wird, verhilft Karl Roland zu einem Adelstitel und trägt ihm auf, Paris zu verteidigen. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:10",
+    "title": "Der alte König",
+    "season": 4,
+    "episode": 10,
+    "overview": "Das bisher gut gehütete Geheimnis um Ragnar kann nicht länger gewahrt werden: Nachdem der König bereits seit Jahren nicht mehr in Erscheinung getreten ist, stellt sich nun heraus, dass Ragnar ein Kind mit Königin Kwenthrith gezeugt hat. Der Krieger Thorall erzählt Björn und Aslaug davon und berichtet außerdem, dass die von Ragnar gegründete englische Bauernsiedlung zerstört wurde. Björn und dessen Halbbrüder können ihre Bestürzung über diese neuen Informationen nicht verbergen. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:11",
+    "title": "Der Außenseiter",
+    "season": 4,
+    "episode": 11,
+    "overview": "Angekommen in Kattegat, bittet Ragnar seine Söhne, mit ihm nach England zu reisen und dort Rache für die zerstörte Bauernsiedlung zu üben. Doch in ihrer Wut und Enttäuschung um die Vernachlässigung seiner Pflichten als Vater, aber auch als König erteilen ihm seine Söhne eine Absage. Nur einer kann seinem Vater offenbar verzeihen … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:12",
+    "title": "Die Vision",
+    "season": 4,
+    "episode": 12,
+    "overview": "Ragnar braucht Anhänger, die bereit sind, mit ihm nach England zu segeln. Seine Söhne, aber auch sein Volk tragen ihm die Vernachlässigung seiner Pflichten noch immer nach. Nur Ivar hält zu ihm. Doch Aslaug möchte Ivars Reise verhindern. Sie hat geträumt, dass er bei einem Sturm ums Leben kommt. Ivar will die Chance allerdings nutzen, um endlich zu beweisen, wer er wirklich ist und was er leisten kann … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:13",
+    "title": "Fremde Küsten",
+    "season": 4,
+    "episode": 13,
+    "overview": "Zwar sind Ragnar, Ivar und ein paar ihrer Krieger dem Sturm lebendig entkommen, doch die nächste Gefahr droht bereits: Sie müssen sich vor König Egberts Soldaten versteckt halten. Ragnar sieht sich gezwungen, seine eigenen Männer umzubringen, um von sich abzulenken und doch noch vor den König Englands treten zu können. Unterdessen will Björn einen Waffenstillstand mit Rollo vereinbaren – doch die Verhandlungen gestalten sich schwieriger als gedacht … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:14",
+    "title": "Wie ein Tier im Käfig",
+    "season": 4,
+    "episode": 14,
+    "overview": "Aslaug wurde von Lagertha bei der Schlacht um Kattegat geschlagen. Doch der Sieg und der damit verbundene Thron reichen Lagertha nicht – sie will Aslaugs Tod. Daraufhin schwören deren Söhne Sigurd und Übbe blutige Rache. Ragnar und Ivar geraten derweil in England in die Gefangenschaft von Aethelwulf. Als es dann endlich zu einem Wiedersehen der Könige Egbert und Ragnar kommt, schließen die beiden einen alles entscheidenden Pakt … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:15",
+    "title": "Die Schlangengrube",
+    "season": 4,
+    "episode": 15,
+    "overview": "Ragnar hat sich scheinbar seinem Schicksal ergeben. Er wird an König Aelle ausgeliefert, der die Hinrichtung Ragnars seit Jahren herbeisehnt. Um seine Rache auszukosten, lässt er den Wikingerkönig zwei Tage lang quälen, um ihn daraufhin in eine Schlangengrube zu werfen. Unterdessen kehrt Ivar nach Kattegat zurück und klärt seine Brüder über die jüngsten Geschehnisse auf. Als er erfährt, dass Lagertha nun Königin ist, hat er nur noch ein Ziel: blutige Rache – für Mutter und Vater. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:16",
+    "title": "Am Mittelmeer",
+    "season": 4,
+    "episode": 16,
+    "overview": "Sowohl Lagertha in Norwegen als auch Aethelwulf in Wessex überlegen sich die Konsequenzen, die Ragnars Tod nach sich zieht. Und Ragnars Sohn Ivar schmiedet seinerseits bereits Pläne, um seinen Vater und seine Mutter zu rächen. Daher beginnt Lagertha mit ersten Verteidigungsvorbereitungen rund um Kattegat. In der Zwischenzeit erreichen Bjorn und Rollo Spanien, und Floki kommt zum ersten Mal mit Gläubigen des Islam in Berührung … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:17",
+    "title": "Böses Blut",
+    "season": 4,
+    "episode": 17,
+    "overview": "Lagertha rechnet mit einem Racheakt für die Ermordung Aslaugs und lässt Kattegat sichern und aufrüsten. Doch Ivar und dessen Brüder wollen nicht nur Lagerthas Tod. Sie planen, England den Krieg zu erklären, um ihren Vater zu rächen. Dafür benötigen sie allerdings eine enorme Streitmacht und die Unterstützung ihres Volkes. Die Engländer erwarten unterdessen bereits einen Angriff von Ragnars Anhängern und bereiten sich auf eine mögliche Schlacht vor. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:18",
+    "title": "Schrei nach Rache",
+    "season": 4,
+    "episode": 18,
+    "overview": "Bevor Ragnars Söhne mit ihrer Streitmacht nach England vordringen, soll zur Besänftigung der Götter eine Opferzeremonie in Kattegat abgehalten werden. Außerdem müssen sich die Brüder noch einigen, wer ihre Streitmacht anführen soll. Während Ivar in Übbe den Kommandanten sieht, erhebt auch Björn Anspruch auf den Posten. Unterdessen gerät Aethelwulf mit seinem Vater aneinander. Der wird zusehends unsicherer und überlässt daher seinem Sohn die Befehlsgewalt über seine Streitkräfte. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:19",
+    "title": "Katz und Maus",
+    "season": 4,
+    "episode": 19,
+    "overview": "Eine geheimnisvolle Schar von Kriegern sorgt in Kattegat für Unruhe. Dabei werden Lagerthas Bollwerke auf die Probe gestellt, als ein groß angelegter Überfall auf den Handelsplatz stattfindet. Lagertha kann den Anführer der Truppe jedoch entlarven. Derweil in England: König Egbert erteilt seinem Sohn Aethelwulf das Kommando über das Heer. Aethelwulf verlangt daraufhin von seinem Vater, von nun an selbst zu entscheiden, wie der Schlachtplan aussehen soll. (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:4:20",
+    "title": "Die letzte Reise",
+    "season": 4,
+    "episode": 20,
+    "overview": "Aethelwulf steckt in der Bredouille: Seine Armee unterliegt dem Heer der Nordmänner, sodass sie den Rückzug antreten müssen. Daraufhin plant Aethelwulf, König Egbert sowie Judith und die Kinder in Sicherheit zu bringen und das königliche Anwesen zu verlassen. Der König hat jedoch einen anderen Plan … (Text: ProSieben Fun)"
+   },
+   {
+    "id": "tt2306299:5:1",
+    "title": "Der Fischerkönig",
+    "season": 5,
+    "episode": 1,
+    "overview": "Zwischen den Söhnen von Ragnar Lodbrok entstehen während der bedrohlichen Anwesenheit der Wikinger im Herzen Englands Spannungen. Die Große Armee schickt sich an, York zu erobern und König Aethelwulf hält sich mit seiner Familie versteckt. Der Kriegerbischof Heahmund ist damit beschäftigt, die Sachsen für die Verteidigung des Königreichs zu gewinnen."
+   },
+   {
+    "id": "tt2306299:5:2",
+    "title": "Die Verstorbenen",
+    "season": 5,
+    "episode": 2,
+    "overview": "Während die Wikinger ihre Herrschaft über York festigen, entschließt sich Ivar zur Führung über die Große Armee. Unterdessen schätzt Lagertha König Harald in Kattegat falsch ein und bezahlt dafür einen hohen Preis. Floki betritt ein mysteriöses Land."
+   },
+   {
+    "id": "tt2306299:5:3",
+    "title": "Heimatland",
+    "season": 5,
+    "episode": 3,
+    "overview": "Die Feierlichkeiten im Nachgang an die Schlacht um York halten nicht lange an, denn das angespannte Verhältnis zwischen den Lodbrok-Brüdern eskaliert. Dies zwingt sie dazu, sich für eine Seite zu entscheiden."
+   },
+   {
+    "id": "tt2306299:5:4",
+    "title": "Der Plan",
+    "season": 5,
+    "episode": 4,
+    "overview": "Von Bischof Heahmunds Visionen inspiriert, tüfteln die Sachsen einen Plan aus. Auch Ivar bedarf eines solchen, nachdem die Wikinger mehr und mehr unter Druck geraten. Bjorn Eisenseite landet auf Sizilien und muss den lokalen Befehlshaber davon überzeugen, dass er kein Räuber, sondern ein Händler ist."
+   },
+   {
+    "id": "tt2306299:5:5",
+    "title": "Der Gefangene",
+    "season": 5,
+    "episode": 5,
+    "overview": "Ivar der Knochenlose findet in Bischof Heahmund einen ebenbürtigen Gegner. Floki kehrt nach Kattegat zurück. Bjorn wird in Nordafrika ein prunkvoller Empfang bereitet."
+   },
+   {
+    "id": "tt2306299:5:6",
+    "title": "Die Botschaft",
+    "season": 5,
+    "episode": 6,
+    "overview": "Lagertha sieht sich in Kattegat und auch ihrer Heimat mit Verrat konfrontiert und Bjorn Eisenseite muss einen Weg finden, der belagerten Königin zur Hilfe zu kommen. Floki und seine Siedler erreichen Neuland, aber es ist weit von ihren Erwartungen entfernt."
+   },
+   {
+    "id": "tt2306299:5:7",
+    "title": "Vollmond",
+    "season": 5,
+    "episode": 7,
+    "overview": "Bjorn kehrt nach Kattegat zurück, nur um zu erfahren, dass der Angriff auf die Stadt am nächsten Vollmond stattfinden soll. Ivar muss sich entscheiden, ob er einem früheren Widersacher auf dem Schlachtfeld vertrauen kann."
+   },
+   {
+    "id": "tt2306299:5:8",
+    "title": "Der Witz",
+    "season": 5,
+    "episode": 8,
+    "overview": "Der Tag der Schlacht um Kattegat ist gekommen und während sich die beiden Armeen für den Kampf in Aufstellung bringen, stehen die Lodbrok-Brüder vor endgültigen Entscheidung, um Frieden zu bitten oder einen Totalkrieg zu beginnen. Floki bemerkt Zwietracht zwischen den Siedlern."
+   },
+   {
+    "id": "tt2306299:5:9",
+    "title": "Eine einfache Geschichte",
+    "season": 5,
+    "episode": 9,
+    "overview": "Die Armeeführer bedenken ihre Handlungsmöglichkeiten im Nachgang der Schlacht. Alle Hoffnungen auf ein friedvolles Zusammenleben der Gemeinschaft in Flokis Siedlung zerschlagen sich, als sich eine Tragödie ereignet."
+   },
+   {
+    "id": "tt2306299:5:10",
+    "title": "Momente und Visionen",
+    "season": 5,
+    "episode": 10,
+    "overview": "In Kattegat herrscht Untergangsstimmung und im darauffolgenden Blutbad werden sich die Prophezeiungen vom Brudermord bewahrheiten. Nachdem die besiegte Armee im Angesicht der Sieger flieht, findet ein legendärer Krieger seinen Weg zurück nach Hause."
+   },
+   {
+    "id": "tt2306299:5:11",
+    "title": "Land der Steine",
+    "season": 5,
+    "episode": 11,
+    "overview": "Rollo wird in Kattegat willkommen geheißen, nachdem Ivar zum neuen König gekrönt wird. Björn, Lagertha und Ubba müssen Ivars mörderischen Kräften entkommen und sich auf instabile Bündnisse verlassen, um zu überleben."
+   },
+   {
+    "id": "tt2306299:5:12",
+    "title": "Mord am Altar",
+    "season": 5,
+    "episode": 12,
+    "overview": "Heahmunds Loyalität wird geprüft, was ein ungewisses Schicksal für seine Begleitung schafft. In Island kämpft Floki damit, den Willen der Götter zu verstehen, und der neue Herrscher von Kattegat könnte seinen Meister gefunden haben."
+   },
+   {
+    "id": "tt2306299:5:13",
+    "title": "Das Schwert Gottes",
+    "season": 5,
+    "episode": 13,
+    "overview": "Heahmund kämpft damit, König Alfred von seinen religiösen Absichten in der Verteidigung der Krone zu überzeugen. Ubba und Torvi stärken die Position der Wikinger, aber nicht jeder unterstützt ihre Strategie. Noch ein Siedler verschwindet in Island."
+   },
+   {
+    "id": "tt2306299:5:14",
+    "title": "Alles ist dunkel",
+    "season": 5,
+    "episode": 14,
+    "overview": "Im Gegensatz zu den Feiern im Kattegat herrscht Kummer in Island, und Floki muss jetzt eine schicksalhafte Entscheidung treffen. Haralds Armee nähert sich Wessex, und vor Gericht wächst eine Verschwörung gegen König Alfred."
+   },
+   {
+    "id": "tt2306299:5:15",
+    "title": "Verbrannte Erde",
+    "season": 5,
+    "episode": 15,
+    "overview": "Bischof Heahmund ist voller Schuldgefühle, als er damit kämpft, seinen Leidenschaften zu entsagen. Die Wikinger werden mit den Sachsen auf dem Schlachtfeld zusammenstoßen und eine Schlüsselfigur in der Katastrophe zurücklassen."
+   },
+   {
+    "id": "tt2306299:5:16",
+    "title": "Der Buddha",
+    "season": 5,
+    "episode": 16,
+    "overview": "Björn vollbringt einen von Ragnars Träumen, und König Alfred tritt seiner bisher größten Bedrohung gegenüber. Ein neuer Plan wird entworfen, während Ivar sich auf eine göttliche Ankunft vorbereitet und ein Siedler in schrecklichem Zustand nach Island zurückkehrt."
+   },
+   {
+    "id": "tt2306299:5:17",
+    "title": "Das Schlimmste",
+    "season": 5,
+    "episode": 17,
+    "overview": "In York schließt Björn einen strategischen Handel ab. Wessex wird erneut von einer Wikinger-Truppe bedroht, mit der Besorgnis, wer die sächsische Armee zur Verteidigung des Reiches führen wird. Eine unerwartete Wendung unter den Siedlern nimmt Floki die Macht."
+   },
+   {
+    "id": "tt2306299:5:18",
+    "title": "Baldur",
+    "season": 5,
+    "episode": 18,
+    "overview": "Ivar wird überrascht, Hvitserk wird ernsthaft getestet und Floki macht eine erstaunliche Entdeckung. Drei dänische Könige versammelten ihre Armeen in Reading, und Ubbas Verhandlungen könnten ein gefährliches Ergebnis bringen."
+   },
+   {
+    "id": "tt2306299:5:19",
+    "title": "Die Höhle",
+    "season": 5,
+    "episode": 19,
+    "overview": "Ubbe ist dazu gezwungen, sich in einem Zweikampf zu beweisen, in dem es um Leben und Tod geht. Floki erreicht derweil neue Tiefen und macht eine schockierende Entdeckung. Bjorn bricht indes an der Seite eines alten Rivalen nach Skandinavien auf."
+   },
+   {
+    "id": "tt2306299:5:20",
+    "title": "Ragnarok",
+    "season": 5,
+    "episode": 20,
+    "overview": "Ein neuer Kampf um Kattegat entbrennt und nur die Götter wissen, wer am Ende dieser Schlacht als Gewinner hervorgehen wird."
+   },
+   {
+    "id": "tt2306299:6:1",
+    "title": "Im Reich der Rus",
+    "season": 6,
+    "episode": 1,
+    "overview": "Der Kampf um Kattegat ist seit sechs Monaten vorbei, und Björn ist König. Doch die königlichen Pflichten bereiten ihm Probleme, und er kann sich nicht auf seine Mutter verlassen, die andere Pläne hat. Ivar fällt den Kiever Rus in die Hände."
+   },
+   {
+    "id": "tt2306299:6:2",
+    "title": "Der Prophet",
+    "season": 6,
+    "episode": 2,
+    "overview": "Während Bjorn als Herrscher von Kattegat das Richtige tun will, scheint Prinz Oleg von Kiew von seinem Gewissen unbehelligt. Selbst Ivar ist von Olegs Bösartigkeit schockiert, während er um die Kontrolle über den Thronerben des Rus-Imperiums ringt."
+   },
+   {
+    "id": "tt2306299:6:3",
+    "title": "Meer in Flammen",
+    "season": 6,
+    "episode": 3,
+    "overview": "Lagerthas neue Gemeinde wird von schockierenden Ereignissen erschüttert, die sie zum Handeln zwingen. In Kiew erkennt Ivar die Gefahr, die Oleg darstellt. Björn eilt einem alten Feind zu Hilfe. Doch seine Streitkräfte erwartet eine Katastrophe."
+   },
+   {
+    "id": "tt2306299:6:4",
+    "title": "Das brennende Dorf",
+    "season": 6,
+    "episode": 4,
+    "overview": "Lagertha führt den Gegenschlag ihres Dorfes auf die neusten Angriffe an. Olaf hat große Pläne für die Zukunft Norwegens. Auch wenn Ivar Olegs Ansprüche auf Skandinavien anregt, ist er mehr an Igor interessiert, dem Thronerben, den Oleg kontrolliert."
+   },
+   {
+    "id": "tt2306299:6:5",
+    "title": "Wahltag",
+    "season": 6,
+    "episode": 5,
+    "overview": "Als sich Norwegens Könige und Jarle in Haralds Gebiet einfinden, um den König von Norwegen zu wählen, ist König Olaf zuversichtlich. Lagerthas Dorf bereitet sich auf weitere Angriffe der Räuber vor. In Kiew treiben Ivar und Igor ein riskantes Spiel."
+   },
+   {
+    "id": "tt2306299:6:6",
+    "title": "Lagerthas Lied",
+    "season": 6,
+    "episode": 6,
+    "overview": "Björn muss nach der Wahl zum König von ganz Norwegen schnell handeln. Im Glauben an einen sicheren Sieg greifen die Räuber Lagerthas Dorf erneut an. In Kattegat gerät ein ruheloser und paranoider Hvitserk in eine Abwärtsspirale."
+   },
+   {
+    "id": "tt2306299:6:7",
+    "title": "Die Mutter von Norwegen",
+    "season": 6,
+    "episode": 7,
+    "overview": "Björn hat eine Vision und kehrt nach Kattegat zurück. Harald rächt sich an Olaf. In Kiew erreichen Ivar und Igor interessante Neuigkeiten über Prinz Dir."
+   },
+   {
+    "id": "tt2306299:6:8",
+    "title": "Die Hälfte des Himmels",
+    "season": 6,
+    "episode": 8,
+    "overview": "Björn steht vor einer schweren Entscheidung. Ubbe und Torvi verlassen Kattegat auf der Suche nach neuen Ländern und alten Freunden. Olegs Pläne für die Invasion Skandinaviens nehmen Gestalt an. König Harald ist ratlos, woher eine Räubertruppe kommt."
+   },
+   {
+    "id": "tt2306299:6:9",
+    "title": "Am Rande der Welt",
+    "season": 6,
+    "episode": 9,
+    "overview": "In Island treffen Ubbe und Torvi schließlich auf einen geheimnisvollen Wanderer. Bjorn ist gezwungen, neu zu überdenken, wer seine Feinde sind, als Erik mit beunruhigenden Informationen von einer Aufklärungsmission zurückkehrt. Bjorn wird Verbündete brauchen, aber kann er seinen alten Feind, König Harald, davon überzeugen, sich angesichts der neuen Bedrohung zusammenzuschließen? Ivar ist wieder mit jemandem vereint, der ihm nahe steht."
+   },
+   {
+    "id": "tt2306299:6:10",
+    "title": "Blutiger Strand",
+    "season": 6,
+    "episode": 10,
+    "overview": "Ivar und Igor mögen zwar gegen Oleg ein Komplott schmieden, aber sie sind immer noch Teil der Truppe, die von Kiew auszieht, um in Skandinavien einzufallen. König Harald und König Bjorn beginnen mit den wütenden Vorbereitungen für die Invasion. Aber kann man genug tun, um der Rus-Truppe zu widerstehen?"
+   },
+   {
+    "id": "tt2306299:6:11",
+    "title": "Der Mann, der nicht sterben konnte",
+    "season": 6,
+    "episode": 11,
+    "overview": "In Island erfährt Ubbe die Wahrheit über Kjetill und muss eine schwierige Entscheidung treffen. In Norwegen hatte die Schlacht gegen die Rus gravierende Folgen. Doch Verstärkung ist eingetroffen und Björn hat eine Idee, die die Lage retten könnte."
+   },
+   {
+    "id": "tt2306299:6:12",
+    "title": "Der verwaiste Thron",
+    "season": 6,
+    "episode": 12,
+    "overview": "Die Stimmung schlägt um, als die Armee der Rus nach Kiew zurückkehrt und Oleg Ivar isoliert. Doch Dir will Kräfte zusammenziehen, um Oleg zu stürzen, und Ivar ist Teil seines Plans. Ubbe verlässt Island auf der Suche nach dem goldenen Land."
+   },
+   {
+    "id": "tt2306299:6:13",
+    "title": "Karfreitag in Kiew",
+    "season": 6,
+    "episode": 13,
+    "overview": "Es ist Wahltag in Kattegat und alle Augen sind auf die Abstimmung gerichtet. Doch die Ankunft von Fremden kann ein unerwartetes Ergebnis erzwingen. Währenddessen signalisiert Prinz Dir Ivar, dass seine Streitkräfte bereit sind, Oleg herauszufordern."
+   },
+   {
+    "id": "tt2306299:6:14",
+    "title": "Das leere Land",
+    "season": 6,
+    "episode": 14,
+    "overview": "Prinz Igor wird in Nowgorod als Held empfangen, doch in Kiew ist die Stimmung düsterer: Prinz Oleg ist nicht bereit, den Kampf aufzugeben. Unterdessen sind Ubbes Siedler überglücklich, als sie auf Land treffen, doch es ist nicht das erhoffte."
+   },
+   {
+    "id": "tt2306299:6:15",
+    "title": "Der rettende Regen",
+    "season": 6,
+    "episode": 15,
+    "overview": "In Grönland brechen Kämpfe aus und Ubbe, Torvi und Othere entrinnen nur knapp dem Tod… in einem leckenden Boot und ohne Vorräte. In Kattegat wagt Gunnhild einen kühnen Schachzug."
+   },
+   {
+    "id": "tt2306299:6:16",
+    "title": "Ivars Schatten",
+    "season": 6,
+    "episode": 16,
+    "overview": "Auf offener See sind Ubbe und die Siedler den Elementen ausgeliefert. Die Spannungen zwischen Ubbe und Othere nehmen zu. Als die Kräfte des kleinen Ragnar schwinden, bringt das das Fass zum Überlaufen. Ivar und Hvitserk kehren nach Kattegat zurück."
+   },
+   {
+    "id": "tt2306299:6:17",
+    "title": "Der Königsmacher",
+    "season": 6,
+    "episode": 17,
+    "overview": "Als König Alfred von Wessex von der Ankunft der Söhne Ragnars mit einer Streitmacht erfährt, weiß er, dass er zu drastischen Mitteln greifen muss. Als das Heer der Wikinger das Lager aufschlägt, marschiert ihnen Alfred mit seinen Truppen entgegen."
+   },
+   {
+    "id": "tt2306299:6:18",
+    "title": "Die Hexe",
+    "season": 6,
+    "episode": 18,
+    "overview": "Ubbe und die Siedler finden Land, merken jedoch bald, dass sie nicht allein sind. In Wessex stellt sich König Alfred den Wikingern mit einem großen Heer entgegen. Währenddessen wird Erik in Kattegat klar, dass Ingrid gegen ihn intrigiert."
+   },
+   {
+    "id": "tt2306299:6:19",
+    "title": "Der Mann im Wald",
+    "season": 6,
+    "episode": 19,
+    "overview": "Umringt von den Einheimischen setzen Ubbe und die Siedler im neuen Land auf Diplomatie. In Wessex locken die Wikinger das Heer der Angelsachsen in einen Hinterhalt, doch Alfred, überzeugt, dass der Herr seine Armee beschützt, verweigert den Rückzug."
+   },
+   {
+    "id": "tt2306299:6:20",
+    "title": "Die neue Welt",
+    "season": 6,
+    "episode": 20,
+    "overview": "Das Epos, das mit dem legendären Wikingerhelden Ragnar Lothbrok seinen Anfang nahm, geht in einem spektakulären und schockierenden Serienfinale zu Ende, in dem das Schicksal sowohl im neuen Land als auch in England noch einmal zuschlägt."
+   }
+  ]
+ }
+}

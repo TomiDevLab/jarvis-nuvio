@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "id": "tt2960144",
+  "type": "series",
+  "name": "Badhotellet",
+  "poster": "https://images.justwatch.com/poster/324752161/s332/seaside-hotel.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/4305268/s1920/seaside-hotel.jpg",
+  "description": "Das kleine, an der Nordsee gelegene Strandhotel Andersen öffnet seine Türen für die Sommersaison. Es kommen Gäste aus Kopenhagen und das Hotelpersonal arbeitet hart daran, die Besucher aus der Stadt zufriedenzustellen.",
+  "releaseInfo": "2013",
+  "imdbRating": 8.1,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Romantický",
+   "Európsky"
+  ],
+  "runtime": "47 min",
+  "videos": [
+   {
+    "id": "tt2960144:1:1",
+    "title": "Ein Sommer an der See",
+    "season": 1,
+    "episode": 1,
+    "overview": "Die heranwachsende Fie wird an ihrem ersten Tag zum Zimmermädchen befördert, was zu Unmut führt. Zu den Gästen gehören auch Amanda und ihre Eltern, die auf dem Weg zum Hotel mit dem Bauern Morten aneinandergeraten."
+   },
+   {
+    "id": "tt2960144:1:2",
+    "title": "Herrenbesuch",
+    "season": 1,
+    "episode": 2,
+    "overview": "Graf Ditmar kommt mit seinen Eltern im Hotel an und scheint auf der Suche nach einem Geschäftspartner zu sein."
+   },
+   {
+    "id": "tt2960144:1:3",
+    "title": "Fatale Folgen",
+    "season": 1,
+    "episode": 3,
+    "overview": "Fie wacht aus einem Albtraum auf, in dem jemand in Gefahr ist. Der Graf erhält einen verdächtigen Anruf und muss abreisen, doch seine Abreise wird verzögert, als Herr Andersen schwer verletzt wird."
+   },
+   {
+    "id": "tt2960144:1:4",
+    "title": "Ein Sturm zieht auf",
+    "season": 1,
+    "episode": 4,
+    "overview": "Im Hotel bricht Panik aus, als niemand weiß, wie man den Tresor öffnet, und der Lebensmittelhändler vorzeitig bezahlt werden will. Als Frau Andersen aus dem Krankenhaus zurückkehrt, liest sie einen beunruhigenden Brief."
+   },
+   {
+    "id": "tt2960144:1:5",
+    "title": "Ein Sommernachtsabenteuer",
+    "season": 1,
+    "episode": 5,
+    "overview": "Nach der Beerdigung von Herrn Andersen denken die Gäste an eine Abreise. Der Graf trifft sich mit seinem mysteriösen Anrufer, und die Dreiecksbeziehung zwischen Amanda, Fie und Morten wird immer komplizierter."
+   },
+   {
+    "id": "tt2960144:1:6",
+    "title": "Saisonende",
+    "season": 1,
+    "episode": 6,
+    "overview": "Der Graf befindet sich in einer heiklen Situation, da Herr Madsen und der neue Gast kompromittierende Infos über ihn haben. Doch das Blatt wendet sich, als die Polizei alarmierende Nachrichten über den neuen Gast bringt."
+   },
+   {
+    "id": "tt2960144:2:1",
+    "title": "Amandas Entscheidung",
+    "season": 2,
+    "episode": 1,
+    "overview": "Amanda Madsen und die anderen Stammgäste aus Kopenhagen sind zurück in Andersens Strandhotel. Nach den Ereignissen des letzten Sommers sieht Fie der Ankunft von Amanda jedoch mit gemischten Gefühlen entgegen."
+   },
+   {
+    "id": "tt2960144:2:2",
+    "title": "Das große Fest",
+    "season": 2,
+    "episode": 2,
+    "overview": "Im Hotel sind alle sehr beschäftigt, um die Verlobungsfeier von Amanda und Graf Ditmar vorzubereiten. Alle sind aufgeregt, außer Max, der sich aus gutem Grund nicht auf die Party freut."
+   },
+   {
+    "id": "tt2960144:2:3",
+    "title": "Besuch aus Amerika",
+    "season": 2,
+    "episode": 3,
+    "overview": "Zehn Jahre nach seiner wütenden Abreise kehrt Poul aus Amerika nach Hause zurück, um mit seiner Stiefmutter Molly Andersen ein für alle Mal die Frage seines Erbes zu klären. Das Überleben des Hotels steht auf dem Spiel."
+   },
+   {
+    "id": "tt2960144:2:4",
+    "title": "Liebe",
+    "season": 2,
+    "episode": 4,
+    "overview": "Einige der weiblichen Gäste sind es leid, von den Männern ignoriert zu werden und machen einen Ausflug nach Skagen, aber die Männer können auch ohne sie eine Party veranstalten."
+   },
+   {
+    "id": "tt2960144:2:5",
+    "title": "Der Kaufvertrag",
+    "season": 2,
+    "episode": 5,
+    "overview": "Molly Andersen wird ein Deal angeboten, der es dem Personal und ihr selbst ermöglicht, im Hotel weiterzuarbeiten, aber sie muss dazu dem Verkauf des Hotels zustimmen."
+   },
+   {
+    "id": "tt2960144:2:6",
+    "title": "Reiner Wein",
+    "season": 2,
+    "episode": 6,
+    "overview": "Der Moment der Wahrheit ist gekommen und die persönlichen Geheimnisse der Gäste und Angestellten werden gelüftet."
+   },
+   {
+    "id": "tt2960144:2:7",
+    "title": "Der Sturm",
+    "season": 2,
+    "episode": 7,
+    "overview": "Nachdem Madsen an der Börse Geld gemacht hat, lädt er die Bewohner des Hotels zu einem Jagdausflug ein. Doch nichts läuft wie geplant, als ein heftiger Sturm aufzieht."
+   },
+   {
+    "id": "tt2960144:3:1",
+    "title": "Amandas Gäste",
+    "season": 3,
+    "episode": 1,
+    "overview": "Frau Andersen und ihre Mädchen eröffnen das Strandhotel für eine neue Saison. Wir schreiben das Jahr 1930 und die Weltkrise erreicht schleichend die Landesgrenzen, aber die Gäste sind mit ganz anderen Dingen beschäftigt."
+   },
+   {
+    "id": "tt2960144:3:2",
+    "title": "Der Vagabund",
+    "season": 3,
+    "episode": 2,
+    "overview": "Eine Person mit Nachrichten über den vermissten Morten taucht auf. Amanda und Ditmar kehren nach der Beerdigung mit der Mutter von Ditmar ins Hotel zurück. Madsen versucht, neue Geldgeber für sein Bauprojekt zu finden."
+   },
+   {
+    "id": "tt2960144:3:3",
+    "title": "Frau Madsens Schmuck",
+    "season": 3,
+    "episode": 3,
+    "overview": "Madsen verpfändet den Schmuck seiner Frau, was zu einer Ehekrise führt. Weyse tut sein Bestes, um Kitty zu schützen, als Frigh sich dem Mädchen nähert. Molly und Fie finden einen Grund, Morten zu kontaktieren."
+   },
+   {
+    "id": "tt2960144:3:4",
+    "title": "Strandgut",
+    "season": 3,
+    "episode": 4,
+    "overview": "Amanda und Ditmar einigen sich darauf, wie sie mit ihrer Ehe hinter den Kulissen umgehen wollen. Weyse erhält einen anonymen Brief, der seine Karriere am Theater bedroht."
+   },
+   {
+    "id": "tt2960144:3:5",
+    "title": "Stauning",
+    "season": 3,
+    "episode": 5,
+    "overview": "Max und Frigh leiden beide unter Liebeskummer. Max, weil Amanda nach seinem Streit mit Ditmars Mutter kalt zu ihm ist, und Frigh, weil Kitty Hansen zurück nach Kopenhagen gereist ist."
+   },
+   {
+    "id": "tt2960144:3:6",
+    "title": "Die Karten kommen auf den Tisch",
+    "season": 3,
+    "episode": 6,
+    "overview": "Frigh besucht Kitty in Kopenhagen und beschließt, ins Hotel zurückzukehren und reinen Tisch zu machen. Aber wie sagt man seiner Frau, dass man sie verlässt? Frigh holt sich Rat bei Weyse."
+   },
+   {
+    "id": "tt2960144:3:7",
+    "title": "Fußspuren aus dem Meer",
+    "season": 3,
+    "episode": 7,
+    "overview": "Es ist Herbst geworden. Edward Weyse wurde beim Theater gefeuert. Er wird von Amanda angesprochen, die eine Stelle als Assistentin bei dem selbstverliebten und mürrischen Filmregisseur Gerhard Flügelhorn hat."
+   },
+   {
+    "id": "tt2960144:4:1",
+    "title": "Mittsommernacht",
+    "season": 4,
+    "episode": 1,
+    "overview": "Die Zeitungen sind voll von Konkursen und einer Weltkrise, aber das hält die Kopenhagener Stammgäste nicht davon ab, in das kleine Hotel zurückzukehren, in dem Fie das Tagesgeschäft übernommen hat."
+   },
+   {
+    "id": "tt2960144:4:2",
+    "title": "Weyses Fluch",
+    "season": 4,
+    "episode": 2,
+    "overview": "Fie übernimmt die Verantwortung für ihre kleine Schwester Ane, aber es ist nicht leicht, Ane im Auge zu behalten. Amanda lockt Max schließlich in das Hotel, wo Weyse langsam die Nerven verliert."
+   },
+   {
+    "id": "tt2960144:4:3",
+    "title": "Ein Irrenhaus",
+    "season": 4,
+    "episode": 3,
+    "overview": "Ane möchte Jesper im Hotel Udsigten spielen hören, aber Fie will sie nicht gehen lassen. Ane plant, trotzdem zu gehen, was Edith vor ein Problem stellt. Währenddessen erhält Weyse ein Traumangebot."
+   },
+   {
+    "id": "tt2960144:4:4",
+    "title": "Das Ferienkind",
+    "season": 4,
+    "episode": 4,
+    "overview": "Frau Frigh wird von ihrer Tochter Bertha und dem Gouverneur begleitet, als sie in Kopenhagen ankommen. Am Bahnhof treffen sie einen armen Jungen, der Frau Frigh dazu bringt, sich mit einem Witwer in Verbindung zu setzen."
+   },
+   {
+    "id": "tt2960144:4:5",
+    "title": "Es ist nicht immer einfach",
+    "season": 4,
+    "episode": 5,
+    "overview": "Amanda beginnt die Arbeit mit dem Regisseur Holger Scharff. Madsen wartet auf eine Antwort von Kvist auf die Frage, was er über Mortens Vergangenheit herausgefunden hat. Der Plan von Weyse und Frau Aurland ist in Gefahr."
+   },
+   {
+    "id": "tt2960144:4:6",
+    "title": "Wolkenbruch",
+    "season": 4,
+    "episode": 6,
+    "overview": "Madsen plant trotz einer Sturmwarnung einen Ganztagesausflug. Frau Aurland wird unvorsichtig, was ihre heimliche Beziehung zu Weyse angeht."
+   },
+   {
+    "id": "tt2960144:4:7",
+    "title": "Zu verkaufen",
+    "season": 4,
+    "episode": 7,
+    "overview": "Der Sommer endet, mehrere Gäste werden mit lebensverändernden Ereignissen konfrontiert. Herr Aurland fragt sich, was er tun soll, nachdem er weiß, wer Severins Vater ist und Frau Frigh versucht, sich selbst zu finden."
+   },
+   {
+    "id": "tt2960144:5:1",
+    "title": "Das Hotel am Meer",
+    "season": 5,
+    "episode": 1,
+    "overview": "Sommer 1932: Die Stammgäste treffen im Hotel ein, aber die neuen Gäste August Molin und seine Frau bringen die Dinge schnell durcheinander. Herr Weyse ist von Molins Frau angetan, aber er treibt ein gefährliches Spiel."
+   },
+   {
+    "id": "tt2960144:5:2",
+    "title": "Anes Geheimnis",
+    "season": 5,
+    "episode": 2,
+    "overview": "Molin muss sich anstrengen, Weyse von seiner Frau fernzuhalten. Amanda hat eine brillante Idee, während Frigh ein Krocket-Turnier plant. Dann trifft Edith unerwartet den Mann ihrer Träume."
+   },
+   {
+    "id": "tt2960144:5:3",
+    "title": "All meine Sehnsüchte",
+    "season": 5,
+    "episode": 3,
+    "overview": "Molin befürchtet, dass sich der Verkauf verzögern wird. Amanda beginnt, ihren Werbespot aufzunehmen, während sich bei Weyse die Ereignisse überschlagen. Aurland hat einen überraschenden Vorschlag für Otilia."
+   },
+   {
+    "id": "tt2960144:5:4",
+    "title": "Die Schlange",
+    "season": 5,
+    "episode": 4,
+    "overview": "Morten arrangiert ein Treffen mit Madsen, nachdem er aus eigenem Antrieb Molins Holz gekauft hat. Edith ist verliebt, während Fie in einem Dilemma steckt. Nach dem Verkauf kehrt Frieden zwischen den Molins ein."
+   },
+   {
+    "id": "tt2960144:5:5",
+    "title": "Besuch aus dem Süden",
+    "season": 5,
+    "episode": 5,
+    "overview": "Als Jespers Vater das Baby von Ane entführt und in einem Waisenhaus unterbringt, wird Fie klar, dass Jesper der Einzige ist, der ihnen helfen kann. Den Molins fällt es immer schwerer, ihre Probleme zu verbergen."
+   },
+   {
+    "id": "tt2960144:5:6",
+    "title": "Eine Liebesgeschichte",
+    "season": 5,
+    "episode": 6,
+    "overview": "Madsen und Frigh überreden Fie, das Hotel zu öffnen und eine Überraschungsparty für zwei Freunde zu veranstalten, die heimlich geheiratet haben. Alle Stammgäste kommen, aber schätzen das die Braut und der Bräutigam auch?"
+   },
+   {
+    "id": "tt2960144:6:1",
+    "title": "Willkommen daheim",
+    "season": 6,
+    "episode": 1,
+    "overview": "Sechs Jahre sind vergangen und Frau Frigh hat große Pläne für ihren Sohn Leslie, aber sie hat die Rechnung nicht mit dem neuen Küchenmädchen Nana gemacht. Weyse kämpft nach einem peinlichen Vorfall mit Lampenfieber."
+   },
+   {
+    "id": "tt2960144:6:2",
+    "title": "Eine glückliche Kindheit",
+    "season": 6,
+    "episode": 2,
+    "overview": "Leslie schlägt ein geheimes Treffen mit Nana vor. Weyse bittet einen Psychologen um Hilfe. Ditmar und Philip besuchen Amanda. Frau Andersen kehrt mit einer überraschenden Nachricht für Edith aus England zurück."
+   },
+   {
+    "id": "tt2960144:6:3",
+    "title": "Der Fremde",
+    "season": 6,
+    "episode": 3,
+    "overview": "Nachrichten über Frau Fjeldsøs Verwandte erreichen das kleine Hotel, in dem Madsen ein Treffen mit einem deutschen Armeeoffizier arrangiert hat, um grünes Licht bei den Behörden zu erhalten. Amanda erhält Trost."
+   },
+   {
+    "id": "tt2960144:6:4",
+    "title": "Neue Vorhaben",
+    "season": 6,
+    "episode": 4,
+    "overview": "Madsen steht kurz davor, seine Baugenehmigung zu erhalten, aber seine jüngste Tochter droht das Geschäft zu gefährden. Amanda fragt sich, ob sie die Zukunft ihres Unternehmens aufs Spiel setzen soll."
+   },
+   {
+    "id": "tt2960144:6:5",
+    "title": "Soldaten",
+    "season": 6,
+    "episode": 5,
+    "overview": "Weyse kehrt ins Hotel zurück, aber es stellt sich heraus, dass seine Probleme noch lange nicht gelöst sind. Madsen steht vor einer schwierigen Frage, und Nana erhält Besuch von zu Hause, der alles auf den Kopf stellt."
+   },
+   {
+    "id": "tt2960144:6:6",
+    "title": "Ein neuer Anfang",
+    "season": 6,
+    "episode": 6,
+    "overview": "Weyse ist zurück aus dem Krankenhaus und muss sich eine Ausrede einfallen lassen, als seine Frau mit Fragen auftaucht. Veras Kreativität wird auf die Probe gestellt, während Amanda endlich kurz vor einem Neuanfang steht."
+   },
+   {
+    "id": "tt2960144:7:1",
+    "title": "Keine Deutschen weit und breit",
+    "season": 7,
+    "episode": 1,
+    "overview": "Frau Frigh kommt mit ihrer Tochter Bertha im Strandhotel an und verbirgt eine heimliche Liebesbeziehung. Alles scheint friedlich, bis die beiden Söhne von Weyse in Konflikt mit badenden deutschen Soldaten geraten."
+   },
+   {
+    "id": "tt2960144:7:2",
+    "title": "Zusammenarbeit",
+    "season": 7,
+    "episode": 2,
+    "overview": "Die Weyses erkennen, dass ihr jüngster Sohn in Schwierigkeiten steckt und wollen ihm helfen. Molin kehrt mit einem verlockenden Angebot für Madsen aus Berlin zurück, während Johan Frau Frigh weiterhin den Hof macht."
+   },
+   {
+    "id": "tt2960144:7:3",
+    "title": "Sommer, See und Sonnenschein",
+    "season": 7,
+    "episode": 3,
+    "overview": "Weyse schmiedet einen Plan, um den Auftritt vor den Deutschen zu vermeiden, aber Kiessling hat andere Pläne. Frau Frigh erhält Ratschläge zu Unternehmensfragen bis hin zum Umgang mit rebellischen Töchtern."
+   },
+   {
+    "id": "tt2960144:7:4",
+    "title": "Gesang und Vandalismus",
+    "season": 7,
+    "episode": 4,
+    "overview": "Lydia ruft zu einem gemeinsame Singen auf, um die Mentalität der Dänen weiter zu stärken. Zur gleichen Zeit versucht Morten herauszufinden, wer den Deutschen beim Ausbau des Flughafens hilft."
+   },
+   {
+    "id": "tt2960144:7:5",
+    "title": "Der Herr aus Kopenhagen",
+    "season": 7,
+    "episode": 5,
+    "overview": "Weyse ist nach seinem letzten Blackout erleichtert. Morten sucht bei den Briten nach Informationen und bittet Ane, in Madsens Zimmer zu schnüffeln. Johan kehrt mit einer überraschenden Geschichte aus Kopenhagen zurück."
+   },
+   {
+    "id": "tt2960144:7:6",
+    "title": "Eingenommen",
+    "season": 7,
+    "episode": 6,
+    "overview": "Die Gäste bereiten sich auf die Heimreise vor. Weyse erwägt, sich mit dem Feind zu verbünden, Amanda lehnt die Einladung des Leutnants ab und Leslie erkennt, dass er ohne Nana nicht leben kann."
+   },
+   {
+    "id": "tt2960144:8:1",
+    "title": "Wir reden nicht darüber",
+    "season": 8,
+    "episode": 1,
+    "overview": "Sommer 1941: Die deutsche Besatzungsmacht hat das benachbarte Hotel beschlagnahmt, aber das hält die Stammgäste nicht ab. Wie Edward Weyse sagt: Wenn wir so tun, als wären sie nicht da, dann sind sie auch nicht da."
+   },
+   {
+    "id": "tt2960144:8:2",
+    "title": "Schokolade und Schlagsahne",
+    "season": 8,
+    "episode": 2,
+    "overview": "Leutnant Kiessling hilft Amanda einmal mehr, als er die deutsche Barrikade am Strand verlegen lässt. Allerdings verlangt er dafür eine kleine Gegenleistung."
+   },
+   {
+    "id": "tt2960144:8:3",
+    "title": "Der Brief",
+    "season": 8,
+    "episode": 3,
+    "overview": "Weyse hat endlich die richtige Person gefunden, um ihm bei seinen Memoiren zu helfen: seine Ex-Frau Fanny Fjord, die auch eine bekannte Journalistin ist. Doch manchmal bekommt man mehr Hilfe, als man sich gewünscht hat."
+   },
+   {
+    "id": "tt2960144:8:4",
+    "title": "Eine Hand wäscht die andere",
+    "season": 8,
+    "episode": 4,
+    "overview": "Kaufmann Madsen fühlt sich mitschuldig an der Desertion der jungen deutschen Soldaten. Weyse stürzt sich in die Arbeit an seinen Memoiren, doch als die Polizei an seine Tür klopft, ändert sich alles."
+   },
+   {
+    "id": "tt2960144:8:5",
+    "title": "Die See-Mine",
+    "season": 8,
+    "episode": 5,
+    "overview": "Als eine deutsche Seemine in der Nähe des Hotels angeschwemmt wird, hat der Urlaub der Gäste ein jähes Ende. Weyse sieht sich dem unbegründeten Vorwurf ausgesetzt, politisch Stellung bezogen zu haben."
+   },
+   {
+    "id": "tt2960144:9:1",
+    "title": "Episode 1",
+    "season": 9,
+    "episode": 1,
+    "overview": "May 1945. Amanda is back at the hotel with her daughter, and soon both staff and regulars will arrive. Among others, Mrs. Fjeldsø and her Swedish granddaughter."
+   },
+   {
+    "id": "tt2960144:9:2",
+    "title": "Episode 2",
+    "season": 9,
+    "episode": 2,
+    "overview": "Mrs. Fjeldsø tries to keep to keep Sarah away from Mr. Weyse, and Mrs. Frigh gets an admirer. Ditmar is back, and then a sign of life from Mrs. Knudsen gives Amanda hope."
+   },
+   {
+    "id": "tt2960144:9:3",
+    "title": "Episode 3",
+    "season": 9,
+    "episode": 3,
+    "overview": "Helene Weyse is tired of her husband's preoccupation with Sarah and invites Mrs. Frigh on an outing with surprises. The Molin couple make their entrance into the hotel."
+   },
+   {
+    "id": "tt2960144:9:4",
+    "title": "Episode 4",
+    "season": 9,
+    "episode": 4,
+    "overview": "Weyse is despairing that his unknown daughter has put him on ice, while Helene gets another invitation to Skagen. At last Amanda gets news from Germany."
+   },
+   {
+    "id": "tt2960144:9:5",
+    "title": "Episode 5",
+    "season": 9,
+    "episode": 5,
+    "overview": "Much must be achieved before guests can travel home. Weyse makes a startling statement, and Amanda is impatiently waiting for news. Ditmar is ready to address editor Bruun's case."
+   },
+   {
+    "id": "tt2960144:10:1",
+    "title": "Episode 1",
+    "season": 10,
+    "episode": 1,
+    "overview": "Summer 1946. Guests and employees are back at the hotel. Madsen meets a wealthy Danish-American and immediately sees the chance for profit. Weyse is lured into a trap by the theater, but his wife has no time to help him. And Amanda misses her beloved Uwe, whom she has not been allowed to see for a year."
+   },
+   {
+    "id": "tt2960144:10:2",
+    "title": "Episode 2",
+    "season": 10,
+    "episode": 2,
+    "overview": "Madsen returns with Seerup determined to hold on to the rich Danish-American long enough to land a deal. Helene gets to work with her mailbox."
+   },
+   {
+    "id": "tt2960144:10:3",
+    "title": "Episode 3",
+    "season": 10,
+    "episode": 3,
+    "overview": "Otilia tries to get Aurland away from the gloomy reading, and Kitty gets Weyse up in the red field. And then the hotel's best-kept secret is revealed."
+   },
+   {
+    "id": "tt2960144:10:4",
+    "title": "Episode 4",
+    "season": 10,
+    "episode": 4,
+    "overview": "Madsen is expecting a visit from Seerup and his distinguished wife. Mrs. Frigh and Mrs. Madsen help Mrs. Weyse with the mailbox, and then a guest from the past moves in."
+   },
+   {
+    "id": "tt2960144:10:5",
+    "title": "Episode 5",
+    "season": 10,
+    "episode": 5,
+    "overview": "Amanda is pressured by the hotel's suppliers, and Weyse is pulled over for a plan he has forgotten all about. And then Mrs. Ellinor Seerup gets off wrongly."
+   },
+   {
+    "id": "tt2960144:10:6",
+    "title": "Episode 6",
+    "season": 10,
+    "episode": 6,
+    "overview": "Amanda has to give up the hotel if she and Frida are to have a future with Uwe. Weyse has given the theater a shock, and Madsen gets his deal with Seerup."
+   },
+   {
+    "id": "tt2960144:10:7",
+    "title": "Episode 7",
+    "season": 10,
+    "episode": 7,
+    "overview": "Seerup wants to preserve the hotel as it is, but he has forgotten something. Madsen and Weyse get an offer from Ødegaard Andersen, and Otilia receives a letter from her priest."
+   },
+   {
+    "id": "tt2960144:10:8",
+    "title": "Episode 8",
+    "season": 10,
+    "episode": 8,
+    "overview": "Ellinor Seerup's hotel plans take hold, and everyone directs their anger at Madsen. Weyse fears failure and tries to get out of the agreement with the theater."
+   },
+   {
+    "id": "tt2960144:10:9",
+    "title": "Episode 9",
+    "season": 10,
+    "episode": 9,
+    "overview": "The hotel has been taken over by strangers who want to completely change it. Is it a sign that an era has come to an end, or should one make one last attempt to save the place?"
+   }
+  ]
+ }
+}

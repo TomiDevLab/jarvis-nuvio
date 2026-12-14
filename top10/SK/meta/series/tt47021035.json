@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "id": "tt47021035",
+  "type": "series",
+  "name": "Cunk on Cinema",
+  "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+  "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.4,
+  "genres": [
+   "Komédia"
+  ],
+  "runtime": "22 min",
+  "videos": [
+   {
+    "id": "tt47021035:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Philomena Cunk rewinds to the dawn of cinema, where naked photos, shaky cameras and silent films were somehow enough to launch a revolutionary art form."
+   },
+   {
+    "id": "tt47021035:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Movies finally learn to talk — and immediately start spreading Soviet propaganda, German nightmares and racy Hollywood musicals."
+   },
+   {
+    "id": "tt47021035:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Cinema defeats the Nazis, takes on TV and perfects the Hollywood sex symbol with Marilyn Monroe — \"the Marilyn Monroe of her day.\""
+   },
+   {
+    "id": "tt47021035:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Philomena Cunk discovers Hitchcock, Kubrick, Scorsese and Spielberg - men so famous no one remembers their first names."
+   },
+   {
+    "id": "tt47021035:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Blockbusters conquer the box office and VHS tapes invade the living room as Cunk questions actor Benedict Cumberbatch about the \"art\" of walking."
+   },
+   {
+    "id": "tt47021035:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Streaming wars. Superhero sagas. CGI talking toys. Modern moviemaking has arrived, just in time for Al to challenge whether we still need humans at all."
+   }
+  ]
+ }
+}

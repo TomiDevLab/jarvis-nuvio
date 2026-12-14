@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt36475261",
+  "type": "series",
+  "name": "Stolz und Vorurteil",
+  "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+  "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.6,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Romantický"
+  ],
+  "runtime": "53 min",
+  "videos": [
+   {
+    "id": "tt36475261:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Netherfield Park ist endlich vermietet. Während der neue Mieter Mr Bingley die charmante Jane Bennet bezaubert, beleidigt sein arroganter Begleiter Mr Darcy eine ihrer Schwestern."
+   },
+   {
+    "id": "tt36475261:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein ungebetener Gast und ein hübscher Offizier sorgen bei den Schwestern für Aufsehen. Elizabeth erfährt ein schockierendes Geheimnis und erhält ein noch überraschenderes Angebot."
+   },
+   {
+    "id": "tt36475261:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Elizabeth ist von der Gattenwahl ihrer Freundin schockiert, besucht sie aber in ihrem neuen Zuhause. Dort trifft sie auf Mr Darcy, der eine Frage an sie hat."
+   },
+   {
+    "id": "tt36475261:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Während sich eine ihrer Schwestern nach einem Sommer am Meer sehnt, macht Elizabeth mit den Gardiners einen Ausflug und lässt sich von der Schönheit Derbyshires verzaubern."
+   },
+   {
+    "id": "tt36475261:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Lydias riskantes Spiel könnte ihre Familie alles kosten. Während die Bennets retten, was noch zu retten ist, bereut es Elizabeth zutiefst, geschwiegen zu haben."
+   },
+   {
+    "id": "tt36475261:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Die Bennets sind sich uneinig über den Empfang der Braut. Gibt es für eine oder beide Schwestern ein Happy End, als Darcy und Bingley nach Longbourn zurückkehren?"
+   }
+  ]
+ }
+}

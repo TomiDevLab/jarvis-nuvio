@@ -1,0 +1,1036 @@
+{
+ "meta": {
+  "id": "tt1844624",
+  "type": "series",
+  "name": "American Horror Story",
+  "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
+  "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
+  "releaseInfo": "2011",
+  "imdbRating": 7.9,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Sci-Fi"
+  ],
+  "runtime": "43 min",
+  "videos": [
+   {
+    "id": "tt1844624:1:1",
+    "title": "Pilotná epizóda",
+    "season": 1,
+    "episode": 1,
+    "overview": "Psychológ presťahuje svoju rodinu, aby unikol svojej minulosti."
+   },
+   {
+    "id": "tt1844624:1:2",
+    "title": "Votrelci v dome",
+    "season": 1,
+    "episode": 2,
+    "overview": "Vivien a Violet sa ocitnú v nebezpečnej situácii strašidelne pripomínajúcej udalosť z minulosti. Ben sa vracia do Bostonu napraviť svoju chybu."
+   },
+   {
+    "id": "tt1844624:1:3",
+    "title": "Dom, kde sa vraždilo",
+    "season": 1,
+    "episode": 3,
+    "overview": "Po tom, čo vrátila dom späť na trh, sa Vivien dozvie o jeho prvých obyvateľoch. Benov návštevník ho prinúti ešte viac sa zložiť. História Constance a Moiry je odhalená."
+   },
+   {
+    "id": "tt1844624:1:4",
+    "title": "Halloween, 1. časť",
+    "season": 1,
+    "episode": 4,
+    "overview": "Hranica medzi živými a mŕtvymi sa na Halloween stiera. Dvaja z predchádzajúcich obyvateľov domu radia Harmonovcom pri zariaďovaní."
+   },
+   {
+    "id": "tt1844624:1:5",
+    "title": "Halloween, 2. časť",
+    "season": 1,
+    "episode": 5,
+    "overview": "Halloweenska noc sa končí, keď sa Tate stretne tvárou v tvár so svojou minulosťou. Ben a Vivien sú prenasledovaní jedným z najnovších hostí domu."
+   },
+   {
+    "id": "tt1844624:1:6",
+    "title": "Prasiatko",
+    "season": 1,
+    "episode": 6,
+    "overview": "Constance požiada Violet o pomoc. Ben pomáha pacientovi s jeho obavami."
+   },
+   {
+    "id": "tt1844624:1:7",
+    "title": "Deň otvorených dverí",
+    "season": 1,
+    "episode": 7,
+    "overview": "Moira presvedčí potenciálneho kupca, aby predložil ponuku. Constance a Larry pracujú proti nej. Vivien a Luke sa zblížia."
+   },
+   {
+    "id": "tt1844624:1:8",
+    "title": "Gumový muž",
+    "season": 1,
+    "episode": 8,
+    "overview": "Muž v gumenom obleku je odhalený."
+   },
+   {
+    "id": "tt1844624:1:9",
+    "title": "Strašidelné dievčatko",
+    "season": 1,
+    "episode": 9,
+    "overview": "Dom navštívi jedna z najznámejších obetí vrážd v histórii. Constance odhalí viac Tatovho zlého správania"
+   },
+   {
+    "id": "tt1844624:1:10",
+    "title": "Tlejúce deti",
+    "season": 1,
+    "episode": 10,
+    "overview": "Violet sa dozvie o pravidlách domu. Pravda o Larryho stave uzrie svetlo sveta. Constance je vypočúvaná políciou."
+   },
+   {
+    "id": "tt1844624:1:11",
+    "title": "Zrodenie",
+    "season": 1,
+    "episode": 11,
+    "overview": "Vivien porodí. Tate a Violet sa pokúsia zbaviť dom niektorých duchov."
+   },
+   {
+    "id": "tt1844624:1:12",
+    "title": "Po zrodení",
+    "season": 1,
+    "episode": 12,
+    "overview": "Constance plánuje vychovať Tatovo dieťa ako svoje vlastné."
+   },
+   {
+    "id": "tt1844624:2:1",
+    "title": "Vitajte v Briarcliffe",
+    "season": 2,
+    "episode": 1,
+    "overview": "Vitajte v Briarcliff Manor, notoricky známom blázinci a domove vyšinutého sériového vraha Krvavá Tvár. V tieni tejto „svätyne liečenia\" číha desivé zlo, ktoré stiera hranice medzi realitou a šialenstvom."
+   },
+   {
+    "id": "tt1844624:2:2",
+    "title": "Cukor a bič",
+    "season": 2,
+    "episode": 2,
+    "overview": "Do Briarcliffu je privolaný exorcista, aby pomohol zachrániť problémového chlapca z farmy. Najtemnejšie tajomstvo sestry Jude je odhalené."
+   },
+   {
+    "id": "tt1844624:2:3",
+    "title": "Severovýchodná búrka",
+    "season": 2,
+    "episode": 3,
+    "overview": "Skupina pacientov sa pokúša utiecť z Briarcliffu počas prudkej búrky."
+   },
+   {
+    "id": "tt1844624:2:4",
+    "title": "Ja som Anna Franková, 1. časť",
+    "season": 2,
+    "episode": 4,
+    "overview": "Nová pacientka, ktorá tvrdí, že je Anna Franková, odhaľuje Ardenovu minulosť. Kit sa dozvie, prečo bola Grace prijatá do Briarcliff."
+   },
+   {
+    "id": "tt1844624:2:5",
+    "title": "Ja som Anna Franková, 2. časť",
+    "season": 2,
+    "episode": 5,
+    "overview": "Záver. Sestra Jude vyhrabáva na Ardena špinu. Kit neskôr príde s prekvapivým priznaním a Kravavá Tvár je odhalená."
+   },
+   {
+    "id": "tt1844624:2:6",
+    "title": "Korene ohavnosti",
+    "season": 2,
+    "episode": 6,
+    "overview": "Malé dievčatko niekto nechá v Briarcliffe. Monsignor uzavrie faustovský pakt s Dr. Ardenom. Pôvod Krvavej Tváre je odhalený."
+   },
+   {
+    "id": "tt1844624:2:7",
+    "title": "Temná sesternica",
+    "season": 2,
+    "episode": 7,
+    "overview": "Sestra Mary Eunice je vydesená, keď zistí, že na Briarcliff zostúpil temný anjel. Kit urobí odvážny krok, aby sa opäť stretol s Grace."
+   },
+   {
+    "id": "tt1844624:2:8",
+    "title": "Nesvätá noc",
+    "season": 2,
+    "episode": 8,
+    "overview": "Vražedný Santa spôsobí zmätok na Briarciiff. Sestra Jude čelí diablovi. Arden má šokujúce stretnutie v Death Chute."
+   },
+   {
+    "id": "tt1844624:2:9",
+    "title": "Vešiak",
+    "season": 2,
+    "episode": 9,
+    "overview": "Monsignor berie pod svoje krídla nepravdepodobného konvertitu. Lana zaisťuje nový dôkaz, ktorý môže Kita zbaviť viny. Doktor Arden je svedkom zázračného návratu."
+   },
+   {
+    "id": "tt1844624:2:10",
+    "title": "Hra na mená",
+    "season": 2,
+    "episode": 10,
+    "overview": "Monsignor čelí diablovi. Experimenty doktora Ardena dospejú k šokujúcemu záveru. Dr. Thredson sprostredkuje Kitovi prekvapivé stretnutie."
+   },
+   {
+    "id": "tt1844624:2:11",
+    "title": "Rozliate mlieko",
+    "season": 2,
+    "episode": 11,
+    "overview": "Grace prináša Kitovi zdrvujúce správy o experimentoch mimozemšťanov na Alme. Dr. Thredson prijme nečakaného návštevníka. Monsignor ide do krajnosti, aby umlčal Jude."
+   },
+   {
+    "id": "tt1844624:2:12",
+    "title": "Pokračovanie",
+    "season": 2,
+    "episode": 12,
+    "overview": "Smrtiaci nový väzeň ohrozuje šancu sestry Jude na prepustenie z Briarcliffu. Graceina posadnutosť mimozemšťanmi sa zmení na násilnú."
+   },
+   {
+    "id": "tt1844624:2:13",
+    "title": "Koniec šialenstva",
+    "season": 2,
+    "episode": 13,
+    "overview": "Johnny sa rozhodne dokončiť prácu svojho otca. Lana vedie útok, aby konečne zatvorila Briarcliff."
+   },
+   {
+    "id": "tt1844624:3:1",
+    "title": "Sabat čarodejníc",
+    "season": 3,
+    "episode": 1,
+    "overview": "Stredoškoláčke Zoe Bensonovej sa po tragickej noci zmení život, keď pri prvom intímnom zážitku nevedomky zabije svojho priateľa. Zistí, že má genetickú odchýlku viazanú na čarodejnice zo Salemu, a preto odchádza na špeciálnu akadémiu v New Orleans. Riaditeľka Cordelia Foxxová ju privíta a oboznámi s tromi spolužiačkami – Madison, Nan a Queenie. Vysvetlí im históriu školy i existenciu takzvanej Najvyššej čarodejnice s výnimočnou mocou, pričom spomenie aj tragický osud upálenej Misty Day. Medzitým mocná čarodejnica Fiona Goodeová hľadá spôsob, ako omladnúť. Keď jej vedec Dr. David Zhong odmietne zvýšiť dávku experimentalneho lieku, Fiona z neho bozkom vysaje celú životnú silu a mladosť. Na akadémii zatiaľ medzi študentkami s rôznymi schopnosťami rastie napätie, ktoré vyvrcholí, keď Queenie použije svoje vúdú proti Madison."
+   },
+   {
+    "id": "tt1844624:3:2",
+    "title": "Údy",
+    "season": 3,
+    "episode": 2,
+    "overview": "Najvyššia čarodejnica Fiona Goodeová (Jessica Langeová) chce zistiť, ako je možné, že Delphine LaLaurieová (Kathy Batesová), neslávne známa otrokárka a masová vrahyňa černochov, ešte stále žije, aj keď ubehlo 180 rokov od jej oficiálnej smrti. Delphine jej nechce nič povedať, a tak Fiona navštívi salón majsterky vúdú Marie Laveauovej (Angela Bassettová), aby od nej získala tajomstvo nesmrteľnosti. Študentky Madison a Zoe chcú v márnici pomocou rituálu oživiť Kyla (Evan Peters), mladého muža, za tragickú smrť ktorého sa cítia spoluzodpovedné. Musia ho však zložiť z franforcov tela, ktoré z neho po nehode zostali. Cordelia s manželom sa už dlhší čas pokúšajú o dieťa, ale nedarí sa im to, a preto sa rozhodnú využiť mágiu."
+   },
+   {
+    "id": "tt1844624:3:3",
+    "title": "Náhradníci",
+    "season": 3,
+    "episode": 3,
+    "overview": "Misty Dayovej sa podarilo mŕtveho Kylea oživiť a Zoe ho odváža späť k matke, ktorá je po synovej smrti na dne. Oživený mladík však už nie tým, kým pred smrťou býval. Do susedstva čarodejníckej akadémie sa prisťahuje nová rodina. Keď sa Fiona dozvie, že Madison objavila svoju ďalšiu nadprirodzenú schopnosť, začne ju súkromne doučovať v čarodejníckom remesle aj nad rámec osnov akadémie. Zároveň jej vyzradí, ako sa stala Najvyššiou bosorkou. Cordelia Foxxová sa dozvie, že nemôže mať deti a požiada majsterku vúdú Mariu Laveauovú o pomoc. Zločinecká minulosť nemilosrdnej otrokárky Marie Delphine LaLaurieovej ju doháňa aj 180 rokov po smrti. Fiona zariadi, aby sa bývalá masová vrahyňa čiernych otrokov Delphine sama stala otrokyňou a slúžila tínedžerskej černoške Queenie, študentke, ktorá má výnimočný bosorácky talent."
+   },
+   {
+    "id": "tt1844624:3:4",
+    "title": "Žartíky s nemŕtvymi",
+    "season": 3,
+    "episode": 4,
+    "overview": "Fiona poslala Marie Leveauovej hlavu Minotaura, čím definitívne ukončila prímerie medzi čarodejnicami a vyznávačmi vúdú v New Orleans. Marie Leveauová chce pomstu a povoláva do služby zombie. Do Akadémie prichádza trojčlenná čarodejnícka Rada prešetriť smrť študentky Madison a hlavnou podozrivou je Fiona. Zistíme, ako Fionin sluha Spalding v minulosti prišiel o jazyk a čo cíti k svojej šéfke v súčasnosti."
+   },
+   {
+    "id": "tt1844624:3:5",
+    "title": "Nech bosorka zhorí",
+    "season": 3,
+    "episode": 5,
+    "overview": "Prímerie medzi čarodejnicami a vyznávačmi vúdú v New Orleans sa skončilo. Zombie privolaní Mariou Laveauovou napadnú čarodejnícku akadémiu. Situáciu zachraňuje Zoe, ktorá v sebe objaví netušené schopnosti. Cordeliu oslepili kyselinou. Fiona s ňou zostáva v nemocnici a uvedomuje si, že ako jej matka úplne zlyhala. Keď sa Cordelia prebudí, získa nový čarodejnícky dar. Medzitým na akadémiu útočia zombie a Zoe s nimi bojuje. Pri obrane školy Zoe objaví v sebe nové výnimočné schopnosti. Čarodejnícka Rada vynesie rozsudok za útok na Cordeliu. Sluha Spalding vo svojej izbe rieši vážny problém."
+   },
+   {
+    "id": "tt1844624:3:6",
+    "title": "Príchod Sekerníka",
+    "season": 3,
+    "episode": 6,
+    "overview": "Sériový vrah prezývaný Sekerník vyčíňal v New Orleans v roku 1919. Vtedajšie žiačky čarodejníckej školy ho nalákali do budovy, kde ho zabili. Zoe dnes nechtiac vyvolá jeho ducha. Pomocou špiritistickej tabuľky Zoe vyvolá ducha Sekerníka, a ten jej prezradí, kde je Madison. Spolu s Misty sa ju pokúsia oživiť. Fiona podstupuje liečbu rakoviny a získava nový čarodejnícky dar. Počas cesty domov Cordelia vo vidinách spoznáva svojho manžela a ryšavé dievča. Hank sa vydáva za Marie Laveauovou. Zistíme, čo je zač a prečo zabil Kaylee."
+   },
+   {
+    "id": "tt1844624:3:7",
+    "title": "Mŕtvi",
+    "season": 3,
+    "episode": 7,
+    "overview": "Madison po oživení vôbec nič necíti a postupne sa zbližuje s podobne vzkrieseným Kyleom. Zoe sa ho snaží naučiť komunikovať, ale nedarí sa jej to. Cordelia pomocou svojej novej schopnosti zistí, kto zabil Madison. Vďaka Zoe môže Spalding na chvíľu hovoriť. Fiona sa zblíži so Sekerníkom. Queenie navštívi salón Marie Laveauovej, ktorá jej ponúkne, že sa k nim môže pridať, má však jednu podmienku..."
+   },
+   {
+    "id": "tt1844624:3:8",
+    "title": "Svätá obeta",
+    "season": 3,
+    "episode": 8,
+    "overview": "Queenie odchádza z čarodejníckej akadémie a pridáva sa ku skupine Marie Laveauovej. Riaditeľka školy Cordelia Foxxová vymyslí plán, ako odstrániť Najvyššiu čarodejnicu, Fionu. Keď sa lovec čarodejníc pokúsi zabiť Misty Day, spoločne s Myrtle Snow obe hľadajú útočisko v akadémii. Čarodejnice vykonajú obrad, ktorý má urýchliť nástup novej Najvyššej čarodejnice. Čierna kráľovná vúdú Marie Laveauová pripravila pomstu pre bývalú otrokárku Delphine - bude ju pomaly a rafinovane mučiť, tak ako aj ona kedysi mučila svojich otrokov."
+   },
+   {
+    "id": "tt1844624:3:9",
+    "title": "Hlava",
+    "season": 3,
+    "episode": 9,
+    "overview": "Dozvieme sa, ako sa Hank stal lovcom čarodejníc a kto v skutočnosti oslepil Cordeliu Foxxovú. Fiona prichádza za Mariou Leveauovou s ponukou na mier a varuje ju, že v meste je lovec čarodejníc. Myrtle má plán, ako vrátiť Cordelii zrak. Zoe a Madison idú do nemocnice za Nan a Lukom a povedia Joan, že sú čarodejnice. Fiona objaví nešťastníka Kylea, ktorého študentky ukrývajú v budove akadémie. Lovec bosoriek Hank zaútočí na salón kráľovnej vúdú Marie Leveauovej."
+   },
+   {
+    "id": "tt1844624:3:10",
+    "title": "Kúzelní priatelia Stevie Nicksovej",
+    "season": 3,
+    "episode": 10,
+    "overview": "Kráľovná vúdú Marie Leveauová prezradí čarodejniciam pravdu o lovcovi Hankovi a dozvieme sa, ako ona sama získala nesmrteľnosť. Fiona pre radosť Misty pozve do domu Stevie Nicksovú, ale Madison na ňu žiarli. Nan prehlbuje svoje schopnosti. Keď odhalí, že Joan zabila Luka, chce sa jej pomstiť. Marie Leveauová sa spoločne s Fionou púšťajú do boja s lovcami čarodejníc. Fiona v túžbe po nesmrteľnosti obetuje nevinnú dušu."
+   },
+   {
+    "id": "tt1844624:3:11",
+    "title": "Ochrániť kruh",
+    "season": 3,
+    "episode": 11,
+    "overview": "Po pohrebe Nan sa do Akadémie vracajú Queenie s Delphine. Zistíme, ako Delphine začala s mučením otrokov a prečo so svojím koníčkom doteraz neprestala. Na scéne sa znovu objaví Fionin sluha Spalding a spojí sa s Delphine proti kráľovnej vúdú Marii Laveuovej. Spoločnosť sa pokúsi vyjednať prímerie s Akadémiou. Keď sa Cordelii prinavráti zrak, zároveň príde o schopnosť svojho čarodejníckeho videnia, ktoré chce získať späť za každú cenu. Myrtle chce ochrániť Zoe pred Fionou a presviedča ju, aby s Kyleom opustili Akadémiu, pretože jej hrozí nebezpečenstvo."
+   },
+   {
+    "id": "tt1844624:3:12",
+    "title": "Do horúcich pekiel",
+    "season": 3,
+    "episode": 12,
+    "overview": "Dozvieme sa, z čoho pozostáva skúška Siedmich divov. Cordelia sa znovu oslepila, aby získala späť svoje stratené čarodejnícke videnie, a snaží sa nájsť Misty Day. Dievčatá sú stále silnejšie a získavajú nové schopnosti. Po tom, čo Delphine rozrezala kráľovnú vúdú Marie Laveauovú, sa pokúša začať žiť nový život, ale zabráni jej v tom černoška Queenie, ktorá otrokárky a masové vrahyne jednoducho neznáša. Cordelie pomocou svojích schopností odhaľuje Fionine plány a prezrádza ich Sekerníkovi. Cordelie sa rozhodne, že všetky študentky čarodejníckej Akadémie podstúpia skúšku Siedmich divov, aby sa ukázalo, či medzi nimi nie je nová Najvyššia bosorka, ktorá nahradí Fionu."
+   },
+   {
+    "id": "tt1844624:3:13",
+    "title": "Sedem divov",
+    "season": 3,
+    "episode": 13,
+    "overview": "Všetky dievčatá v čarodejníckej Akadémii podstúpia skúšku Siedmich divov, ale nie všetky ju dokážu zložiť a prežiť, pre niektoré bude mať fatálne následky. Ale aj napriek tomu zo skúšky vzíde nová Najvyššia čarodejnica, ktorá nahradí Fionu a vyvedie Akadémiu z tieňa do novej éry. Kto sa ňou stane?"
+   },
+   {
+    "id": "tt1844624:4:1",
+    "title": "Monštrá medzi nami",
+    "season": 4,
+    "episode": 1,
+    "overview": "Jeden z mála prežívajúcich cirkusov v krajine sa snaží udržať v biznise v začiatkoch televíznej éry."
+   },
+   {
+    "id": "tt1844624:4:2",
+    "title": "Masaker za denného svetla",
+    "season": 4,
+    "episode": 2,
+    "overview": "Kvôli zákazu vychádzania hrozí, že Freak Show bude zakázaná. Do tábora prichádza silák z Ethelinej minulosti. Gloria dohodne pre Dandyho strašidelnú hru. Dvojčatá Tattlerovci odhaľujú talent, ktorý by mohol Elsu zraziť zo svetiel reflektorov."
+   },
+   {
+    "id": "tt1844624:4:3",
+    "title": "Edward Mordrake, 1. časť",
+    "season": 4,
+    "episode": 3,
+    "overview": "Cirkusanti na Halloween odmietajú vystupovať kvôli starej povere. Jimmyho uchváti žena, ktorá tvrdí, že je veštica. Ethel dostane správy, ktoré jej zmenia život."
+   },
+   {
+    "id": "tt1844624:4:4",
+    "title": "Edward Mordrake, 2. časť",
+    "season": 4,
+    "episode": 4,
+    "overview": "Edward Mordrake pokračuje v pátraní po cirkusantovi, ktorého by pridal do svojej skupiny. Elsa rozpráva otrasný príbeh toho, čo zažila v Nemecku. Jimmy a Maggie sa stretli s klaunom."
+   },
+   {
+    "id": "tt1844624:4:5",
+    "title": "Ružové košíčky",
+    "season": 4,
+    "episode": 5,
+    "overview": "Stanley a Maggie vymyslia plán zavraždenia cirkusantov. Gloria skrýva dôkazy o Dandyho hroznom novom koníčku. Obavy o zdravie odhaľujú, že Desiree možno nie je taká zvláštna, ako si kedysi myslela."
+   },
+   {
+    "id": "tt1844624:4:6",
+    "title": "Do čierneho",
+    "season": 4,
+    "episode": 6,
+    "overview": "Elsa odhalí nové nebezpečné predstavenie. Stanley tlačí na Maggie, aby zavraždila Jimmyho. Paul sa oddáva tajnému romániku."
+   },
+   {
+    "id": "tt1844624:4:7",
+    "title": "Skúška sily",
+    "season": 4,
+    "episode": 7,
+    "overview": "Ženy z cirkusu protestovali proti Dellovi po jeho poslednom násilnom čine. Podivné stretnutie s Dandym vzbudí Jimmyho podozrenie z klaunských vrážd."
+   },
+   {
+    "id": "tt1844624:4:8",
+    "title": "Krvavý kúpeľ",
+    "season": 4,
+    "episode": 8,
+    "overview": "Nedávne zmiznutia v okolí tábora vzbudzujú Ethelino podozieranie Elsy. Gloria vynaloží posledné úsilie na potlačenie Dandyho krvilačnosti."
+   },
+   {
+    "id": "tt1844624:4:9",
+    "title": "Večierok smrti",
+    "season": 4,
+    "episode": 9,
+    "overview": "Po tragickej strate sa Jimmy ponorí do opileckého zúfalstva. Veštba od Maggie povzbudí Dandyho k akcii. Stanley a Elsa vystopujú Dvojičky."
+   },
+   {
+    "id": "tt1844624:4:10",
+    "title": "Siroty",
+    "season": 4,
+    "episode": 10,
+    "overview": "Smrť šialenca v Pepper podnieti znepokojujúce správanie. Elsa odhalí minulosť Freak Show. Desiree začne podozrievať Maggie."
+   },
+   {
+    "id": "tt1844624:4:11",
+    "title": "Kúzlo ľudskej mysle",
+    "season": 4,
+    "episode": 11,
+    "overview": "Elsa sa pripravuje presťahovať do Hollywoodu. Dvojičky si zamilujú podomového predavača. Dell plánuje Jimmyho útek z policajnej väzby."
+   },
+   {
+    "id": "tt1844624:4:12",
+    "title": "Parádny kúsok",
+    "season": 4,
+    "episode": 12,
+    "overview": "Dandy dáva Dvojičkám znepokojivé informácie o Chesterovi. Maggie prisahá, že Jimmymu dokáže svoju lojalitu. Cirkusanti si vynucujú svoj tvrdý kódex spravodlivosti."
+   },
+   {
+    "id": "tt1844624:4:13",
+    "title": "Opona padá",
+    "season": 4,
+    "episode": 13,
+    "overview": "Cirkusanti sa búria proti novému manažmentu. Dandy sa pripravuje na svoje debutové vystúpenie. Elsa prichádza do Tinseltownu."
+   },
+   {
+    "id": "tt1844624:5:1",
+    "title": "Vitajte v hoteli",
+    "season": 5,
+    "episode": 1,
+    "overview": "Detektív John Lowe vyšetruje reťaz hrozných vrážd v L.A."
+   },
+   {
+    "id": "tt1844624:5:2",
+    "title": "Padáky a rebríky",
+    "season": 5,
+    "episode": 2,
+    "overview": "Módny magnát Will Drake prináša módu do hotela Cortez."
+   },
+   {
+    "id": "tt1844624:5:3",
+    "title": "Maminka",
+    "season": 5,
+    "episode": 3,
+    "overview": "Alex je v bode zlomu, keď Scarlett rozprúdi spomienky na Holdena."
+   },
+   {
+    "id": "tt1844624:5:4",
+    "title": "Diablova noc",
+    "season": 5,
+    "episode": 4,
+    "overview": "John dostane pozvanie na exkluzívne večerné predstavenie Diablova noc."
+   },
+   {
+    "id": "tt1844624:5:5",
+    "title": "Izbová služba",
+    "season": 5,
+    "episode": 5,
+    "overview": "Alex využíva netradičné spôsoby liečby na záchranu pacienta."
+   },
+   {
+    "id": "tt1844624:5:6",
+    "title": "Izba 33",
+    "season": 5,
+    "episode": 6,
+    "overview": "Ramona a Donovan realizujú plán na pomstu. Liz Taylor nájde lásku."
+   },
+   {
+    "id": "tt1844624:5:7",
+    "title": "Záblesk",
+    "season": 5,
+    "episode": 7,
+    "overview": "Renovácie Willa Draka odhalia jedno z najväčších tajomstiev hotela."
+   },
+   {
+    "id": "tt1844624:5:8",
+    "title": "Vrah z desatora",
+    "season": 5,
+    "episode": 8,
+    "overview": "John sa blíži k Vrahovi z desatora. Dohoda Sally a Marcha je odhalená."
+   },
+   {
+    "id": "tt1844624:5:9",
+    "title": "Túži po pomste",
+    "season": 5,
+    "episode": 9,
+    "overview": "Grófka sa opäť stretáva so svojou láskou. Donovan a Ramona sa pomstia."
+   },
+   {
+    "id": "tt1844624:5:10",
+    "title": "Dočká sa pomsty",
+    "season": 5,
+    "episode": 10,
+    "overview": "Alex požiada Johna o pomoc pri potlačení ohniska vírusu."
+   },
+   {
+    "id": "tt1844624:5:11",
+    "title": "Súboj kráľovien",
+    "season": 5,
+    "episode": 11,
+    "overview": "Ramona čerpá vitalitu z nového zdroja. Sally rokuje o budúcnosti."
+   },
+   {
+    "id": "tt1844624:5:12",
+    "title": "Buď naším hosťom",
+    "season": 5,
+    "episode": 12,
+    "overview": "Iris a Liz dohliadajú na novú éru v Cortez."
+   },
+   {
+    "id": "tt1844624:6:1",
+    "title": "Kapitola první",
+    "season": 6,
+    "episode": 1,
+    "overview": "Matt a Shelby se po prodělaném traumatu přestěhovali do Severní Karolíny. Koupili zde dům z konce 18. století. Brzy se v něm však začnou dít podivné věci. A to je teprve počátek..."
+   },
+   {
+    "id": "tt1844624:6:2",
+    "title": "Kapitola druhá",
+    "season": 6,
+    "episode": 2,
+    "overview": "Shelby se v lese stane svědkem děsivého rituálu a přivolá na pomoc policii.  Matt krátce na to objeví v domě tajný sklep. Najde v něm videozáznam, který ho vystraší…"
+   },
+   {
+    "id": "tt1844624:6:3",
+    "title": "Kapitola třetí",
+    "season": 6,
+    "episode": 3,
+    "overview": "Během pátrání po Floře najde policie ohořelé tělo. Ukáže se, že patří Masonovi. A Matt zjistí, že Lee v noci na čtyři hodiny tajně opustila dům…"
+   },
+   {
+    "id": "tt1844624:6:4",
+    "title": "Kapitola čtvrtá",
+    "season": 6,
+    "episode": 4,
+    "overview": "Matt a Shelby se setkávají s Eliasem, který je seznámí s násilnou minulostí domu, a doporučí jim odejít. Začal krvavý Měsíc a duchové nyní mohou zabíjet..."
+   },
+   {
+    "id": "tt1844624:6:5",
+    "title": "Kapitola pátá",
+    "season": 6,
+    "episode": 5,
+    "overview": "Epizóda začína v roku 1792, keď excentrický zberateľ umenia Edward Phillipe Mott postavil odľahlý dom. Stavbu sprevádzali nehodami opredané udalosti, no Mott sa v súkromí oddával vzťahu so sluhom Guinessom. Keď sa raz vrátil z ciest a našiel svoje umenie zničené, zo pomsty zavrel všetku služobníctvo do pivnice. Následujúcu noc však dorazili duchovia a Řeznica Motta kruto popravila – narazila ho na kôl a hodila do ohňa. Guinessovi sa podarilo uniknúť, no neskôr ho obvinili z pánovej vraždy. Kostry služobníctva našli až po vymretí rodu Mottovcov...\n\nV súčasnosti sa zúfalý Matt, Shelby a Flora pokúšajú utiecť z obkľúčeného domu. Duchovia im však zapália autá a dievčatko v dome napadne zruda. V poslednej chvíli sa objaví duch samotného Motta, ktorý ich dlhým únikovým tunelom vyvedie z domu bezpečne do hlbokého lesa."
+   },
+   {
+    "id": "tt1844624:6:6",
+    "title": "Kapitola šestá",
+    "season": 6,
+    "episode": 6,
+    "overview": "Producent Sidney James chystá reality show, ktorá vracia skutočných aktérov (Shelby, Matt, Lee) aj ich seriálových predstaviteľov do domu v Roanoke počas obdobia Krvavého mesiaca. Skrytým cieľom je prinútiť Lee priznať sa k vražde jej manžela Masona. Shelby zas štúdio využíva na návrat k Mattovi, s ktorým sa odcudzila po romániku s hercom Dominicom. Súčasťou projektu je aj hercom Rorym čerstvo vydatá Audrey či labilná Agnes, predstaviteľka Řeznice, ktorú Sidney pre psychické problémy vyhodí.\n\nPrípravy sprevádzajú mrazivé úkazy: nález prasačích embryí, záhadná smrť robotníka a zmiznutie asistentky Diany. Po príchode všetkých účastníkov sa napätie stupňuje. Shelby prosí Matta o šancu, no situáciu vyhrotí príchod Dominica, čo vedie k potýčke. Pokoj naruší aj neznámy prízrak v kúpeľni. Ked Rory vyrazí objekt preskúmať, prepadnú ho duchovia vražedných ošetrovateliek a ubodajú ho. Na stene zanechajú krvavý nápis MURDER, pričom chýbajúce písmeno R dopĺňa práve Roryho meno."
+   },
+   {
+    "id": "tt1844624:6:7",
+    "title": "Kapitola sedmá",
+    "season": 6,
+    "episode": 7,
+    "overview": "Predstaviteľka Řeznice Agnes sa vydáva na krvavú púť, aby sa pomstila za svoje vyhodenie z natáčania. V karavane uprostred lesa postupne pobije členov štábu – Sidneyho, Franka aj Alissu. V dome zatiaľ Audrey zúfalo hľadá Roryho, no nachádza len krvavý nápis MURDER. Hoci Matt tvrdí, že Rory je mŕtvy, Audrey sa stále nádeja, že odišiel do L.A. Dominic sa pokúša zviesť Shelby, no tá ho odmietne s tým, že miluje iba Matta. Ten jej však chladne oznámi, že ju už nechce vidieť. Dominic nakoniec na kameru priznáva, že ho Sidney najal na vyvolávanie konfliktov.\n\nNespokojná Agnes vzápätí napadne Shelby a sekáčikom jej zraní rameno. Dominic útočníčku síce omráči, no tá vzápätí záhadne zmizne. Keďže štáb nereaguje na volanie, Lee, Audrey a Monet sa vydávajú cez tajnú chodbu do lesa pre pomoc. Cestou zahliadnu ducha Roryho, na ktorého Lee vystrelí, a ženy prchajú von. V dome zostáva zranená Shelby s Mattom, ktorý jej priznáva, že pobyt na tomto mieste ho od základov zmenil."
+   },
+   {
+    "id": "tt1844624:6:8",
+    "title": "Kapitola osmá",
+    "season": 6,
+    "episode": 8,
+    "overview": "Zatiaľ čo kanibali z rodiny Polkových väznia a mučia Lee, Audrey a Monet, v dome sa odohráva ďalšia tragédia. Dominic sa snaží presvedčiť Shelby k úteku, no v tajnej chodbe narazia na mŕtveho Matta. Otrasená Shelby z drvivých výčitiek svedomia stratí vôľu žiť a podreže si hrdlo.\n\nNa farme matka Polková vyrezáva z Lee kusy mäsa a núti ich jesť ostatné ženy. Lee však využije náklonnosť syna Jethera, predstiera zvádzanie a po vyslobodení ho zabije. Audrey príde o zuby pri krutom rituáli, no Monet sa podarí utiecť do lesa. Lee neskôr zachráni Audrey a rozzúrená Audrey matku Polkovú dobije kladivom.\n\nObe ženy uniknú späť do domu, kde nájdu mŕtveho Matta aj Shelby. Dominicovi nevěřia, že sa Shelby zabila sama, a tak ho uzamknú v miestnosti, kde ho vzápätí zabije prasačí muž. Rozhodnú sa vrátiť na farmu pre kamerové záznamy a nájsť stratenú Monet."
+   },
+   {
+    "id": "tt1844624:6:9",
+    "title": "Kapitola devátá",
+    "season": 6,
+    "episode": 9,
+    "overview": "Trojica mladých fanúšikov – Milo, Todd a Sophie – sa vydáva s webovými kamerami do lesov okolo Roanoke, aby pre svojich divákov zachytila události Krvavého mesiaca. V lese natrafia na potácajúcu sa ženu, ktorú o niečo neskôr nájdu mŕtvu v prevrátenom aute. Vystrašení mladíci všetko nahlásia na polícii, no tá ich považuje za ďalších vtipkárov zneužívajúcich ošiaľ okolo populárneho seriálu a prípad ignoruje.\n\nV dome sa zatiaľ objavuje Dylan, predstaviteľ prasačieho muža, ktorý plní Sidneyho pokyny a netuší, čo sa na mieste v skutočnosti udialo. Audrey s Lee mu šokovane oznámia, že väčšina štábu aj hercov je mŕtva. Keďže sa začína posledná a najstrašnejšia noc Krvavého mesiaca, Dylan nalieha, aby ženy okamžite opustili dom, kým nepripoja svoje mená k zoznamu obetí."
+   },
+   {
+    "id": "tt1844624:6:10",
+    "title": "Kapitola desátá",
+    "season": 6,
+    "episode": 10,
+    "overview": "Lee Harrisová, jediná přeživší z domu v Roanoke, je obžalována pro podezření ze čtyř vražd. Dozvídá se také, že její dcera opět zmizela, a vydává se do domu ji hledat. Tam už jsou hledači duchů, kteří se ale brzy přesvědčí, že dům přináší jen smrt..."
+   },
+   {
+    "id": "tt1844624:7:1",
+    "title": "Den voleb",
+    "season": 7,
+    "episode": 1,
+    "overview": "Když je roku 2016 zvolen novým prezidentem USA Donald Trump, začnou se Ally vracet staré fóbie s klauny a se svojí partnerkou Ivy se bojí, že přijdou o svého adoptovaného syna Oze..."
+   },
+   {
+    "id": "tt1844624:7:2",
+    "title": "Neboj se tmy",
+    "season": 7,
+    "episode": 2,
+    "overview": "Ally žije dál svou noční můru, klauny vidí na každém kroku. Vidí je i její adoptovaný syn. Ivy se ji snaží chápat, ale pomalu jí dochází trpělivost, zdá se, že Ally přichází o rozum. Když však jede zkontrolovat alarm v práci, najde svého zaměstnance napíchnutého na hák na maso..."
+   },
+   {
+    "id": "tt1844624:7:3",
+    "title": "Sousedi za všechny peníze",
+    "season": 7,
+    "episode": 3,
+    "overview": "Ally zastřelila svého zaměstnance a ve městě se strhnou demonstrace proti celé firmě. Policie tvrdí, že jednala v sebeobraně a že je z obliga, veřejnost má ale jiný názor. Do domu se vrací chůva a v nedalekém sousedství jsou opět zavražděni dva mladí lidé..."
+   },
+   {
+    "id": "tt1844624:7:4",
+    "title": "9. listopad",
+    "season": 7,
+    "episode": 4,
+    "overview": "Muž s modrým přelivem rozšiřuje mezi lidmi vztek a strach, který v nich přetaví v agresi. Sousedovi Ally namluví, že se může pomstít svému šéfovi, který ho v práci ponižuje za to, že je gay. Společně proto muže zabijou a uříznou mu hlavu. Tělo pohodí na skládce za městem..."
+   },
+   {
+    "id": "tt1844624:7:5",
+    "title": "Díry",
+    "season": 7,
+    "episode": 5,
+    "overview": "Vraždící kult klaunů se chystá zaútočit na další oběti. Tentokrát si chtějí podat šéfa místní televize..."
+   },
+   {
+    "id": "tt1844624:7:6",
+    "title": "Vražedkyně ze Středozápadu",
+    "season": 7,
+    "episode": 6,
+    "overview": "Ally ví, jak se věci mají, odhalila je díky Meadow, která jí zaklepe na okno na útěku ze svého domu. Prozradí jí, že ve městě řádí gang, a že do něj patří jak Modrý přeliv Kai, tak také Ivy, Allyina žena..."
+   },
+   {
+    "id": "tt1844624:7:7",
+    "title": "Síla ženského hněvu",
+    "season": 7,
+    "episode": 7,
+    "overview": "Záhadná žena, která si říká Bebe, vyhledá Beverley a prozradí jí, že ví o smyšleném atentátu na Kaie a že jsou jako ženy jen zneužívány. Pokud Beverley zajímá skutečná pravda, má Bebe navštívit v hotelovém pokoji..."
+   },
+   {
+    "id": "tt1844624:7:8",
+    "title": "Konec špatných časů",
+    "season": 7,
+    "episode": 8,
+    "overview": "Winter se musí rozhodnout. Buď bude věrná Kaiovi, nebo se přidá k Beverley, která osnuje plán, jak ho zabít. Podle ní chtěl všechny členky kultu jen využít a za to by měl zaplatit. Winter tomu ale nevěří, a tak se snaží s bratrem promluvit..."
+   },
+   {
+    "id": "tt1844624:7:9",
+    "title": "Věrnost až za hrob",
+    "season": 7,
+    "episode": 9,
+    "overview": "Kai testuje oddanost svých stoupenců a zjišťuje, kdo by pro něj zemřel. Ally osnuje pomstu a překvapí Kaie. Oz se dozví pravdu o svém otci...."
+   },
+   {
+    "id": "tt1844624:7:10",
+    "title": "Charles (Manson) to zařídí",
+    "season": 7,
+    "episode": 10,
+    "overview": "Kai se snaží společnost vystrašit a probudit v ní chuť po převzetí moci. Cíl je vyvraždění mužů a stržení patriarchátu ve společnosti. V Kaiovi se ale probouzí jeho druhé mužské já v podobě Charlese Mansona. Nechává se inspirovat jeho vraždami a touhou po anarchii..."
+   },
+   {
+    "id": "tt1844624:7:11",
+    "title": "Vrátili jsme Americe její slávu",
+    "season": 7,
+    "episode": 11,
+    "overview": "Kai je ve vězení. Zradila ho Ally, když vyšlo najevo, že je ve spojení s FBI, která má na celý kult spadeno. Kai přísahá pomstu a buduje ve vězení opět své mužstvo stoupenců. Netuší ale, že pracovnice věznice, která mu pomáhá, je na Ally napojená..."
+   },
+   {
+    "id": "tt1844624:8:1",
+    "title": "Koniec",
+    "season": 8,
+    "episode": 1,
+    "overview": "Po jadrovej apokalypse prežije vybraná skupina v zapečatenom bunkri. Keď napätie stúpa, pýtajú sa, či je skutočné peklo vonku... alebo zavreté s nimi."
+   },
+   {
+    "id": "tt1844624:8:2",
+    "title": "Ráno potom",
+    "season": 8,
+    "episode": 2,
+    "overview": "Na základňu prichádza nový obyvateľ s alarmujúcimi správami, čo spôsobí dominový efekt žiadostivosti, zrady a sebazničenia."
+   },
+   {
+    "id": "tt1844624:8:3",
+    "title": "Zakázané ovocie",
+    "season": 8,
+    "episode": 3,
+    "overview": "Pani Meadová zápasí so svojou identitou, zatiaľčo Michael odhaľuje viac zo svojej. Cocoin bývalý zdvihol svoju škaredú hlavu. Venable vymyslí plán, ako pripraviť obyvateľom Základne 3 jednu magickú noc."
+   },
+   {
+    "id": "tt1844624:8:4",
+    "title": "Nie je to... Satan?",
+    "season": 8,
+    "episode": 4,
+    "overview": "Tri roky pred zhodením bômb sa na Základni 3 nachádzala škola Hawthorne pre výnimočných mladých mužov. Jej obyvatelia, čarodejníci žijúci v tieni covenu Cordelie Goodovej, vkladajú svoje nádeje do nového učňa – Michaela Langdona."
+   },
+   {
+    "id": "tt1844624:8:5",
+    "title": "Šikulka",
+    "season": 8,
+    "episode": 5,
+    "overview": "Cordelia sužovaná víziami desivej budúcnosti nechá Michaela pokúsiť sa o sedem divov. Do covenu sa pripojí nová bohatá študentka. Podozrenia Johna Henryho nemajú pokračovanie. Michaelov test prináša späť známu tvár spolu s množstvom varovaní."
+   },
+   {
+    "id": "tt1844624:8:6",
+    "title": "Návrat do domu, kde sa vraždilo",
+    "season": 8,
+    "episode": 6,
+    "overview": "Behold a Madison sú vyslaní na misiu do Domu, v ktorom sa vraždilo, aby odhalili pravdu o minulosti Michaela Langdona. Hoci odhalenia o ich ďalšom Najvyššiom vykresľujú pochmúrny obraz, môže tu vzniknúť priestor na nápravu niektorých vecí."
+   },
+   {
+    "id": "tt1844624:8:7",
+    "title": "Zdradca",
+    "season": 8,
+    "episode": 7,
+    "overview": "Čarodejnice naverbujú priateľa jasnovidca, aby odhalil podvodníkov v ich radoch. Cordelia sa snaží uzavrieť dohodu s iným druhom diabla. Test Malloryho schopností odhalí viac o Najvyššom vyvolenom. Covenovia sa spájajú, aby poslali Michaelovi ostrú správu."
+   },
+   {
+    "id": "tt1844624:8:8",
+    "title": "Pobyt",
+    "season": 8,
+    "episode": 8,
+    "overview": "Po smrti svojich najdôveryhodnejších poradcov sa Michael vydáva za víziou, aby našiel svoje miesto vo svete. Skupina stúpencov oddaných jeho bezbožnému otcovi ho vysiela smerom k jeho osudu."
+   },
+   {
+    "id": "tt1844624:8:9",
+    "title": "Apocalypse: Oheň a vláda",
+    "season": 8,
+    "episode": 9,
+    "overview": "Mutt a Jeff lamentujú nad stavom spoločnosti a sústredia sa na „svetlejšiu“ budúcnosť. Posmelený Michael vrhne Coven do ich najtemnejšej éry a núti ich vsádzať svoje nádeje na schopnosti jednej čarodejnice."
+   },
+   {
+    "id": "tt1844624:8:10",
+    "title": "Apocalypsa vtedy",
+    "season": 8,
+    "episode": 10,
+    "overview": "Cordelia a Myrtle sa pripravujú na Koniec čias. Čarodejnice sa v poslednom súboji postavia proti Antikristovi."
+   },
+   {
+    "id": "tt1844624:9:1",
+    "title": "Kemp Redwood",
+    "season": 9,
+    "episode": 1,
+    "overview": "V lete 1984 utečie päť priateľov z Los Angeles za prácou v Camp Redwood. Keď si privyknú svojej novej práci, rýchlo zistia, že jediná vec, ktorá je strašidelnejšia ako príbehy pri táboráku, je minulosť, ktorá vás prenasleduje."
+   },
+   {
+    "id": "tt1844624:9:2",
+    "title": "Pán Jingles",
+    "season": 9,
+    "episode": 2,
+    "overview": "Na tábor padá tma. Aj keď je svetlo zhasnuté, zlo nemá zákaz vychádzania."
+   },
+   {
+    "id": "tt1844624:9:3",
+    "title": "Vražedný tanec",
+    "season": 9,
+    "episode": 3,
+    "overview": "Jingles sa blíži k tomu, ktorý ušiel, a vedúci chcú uniknúť z tábora."
+   },
+   {
+    "id": "tt1844624:9:4",
+    "title": "Praví zabijaci",
+    "season": 9,
+    "episode": 4,
+    "overview": "Za súmraku sa preživší pripravujú na poslednú bitku."
+   },
+   {
+    "id": "tt1844624:9:5",
+    "title": "Červený úsvit",
+    "season": 9,
+    "episode": 5,
+    "overview": "Tí, ktorí prežili, sa vyrovnávajú s následkami svojich rozhodnutí."
+   },
+   {
+    "id": "tt1844624:9:6",
+    "title": "Epizóda 100",
+    "season": 9,
+    "episode": 6,
+    "overview": "Skrytá kapitola kempu je odhalená. Preživší pomáhajú uviaznutému stopárovi."
+   },
+   {
+    "id": "tt1844624:9:7",
+    "title": "Slečna v bielom",
+    "season": 9,
+    "episode": 7,
+    "overview": "Camp Redwood vťahuje stratenú dušu, ktorá hľadá zakončenie."
+   },
+   {
+    "id": "tt1844624:9:8",
+    "title": "Odpočívaj rozštvrtený",
+    "season": 9,
+    "episode": 8,
+    "overview": "Objaví sa smrtiaca trojica odhodlaná rozpútať novú éru v Camp Redwood. Naši bývalí táboroví vedúci sa zúfalo snažia, aby sa história neopakovala."
+   },
+   {
+    "id": "tt1844624:9:9",
+    "title": "Posledné dievča",
+    "season": 9,
+    "episode": 9,
+    "overview": "Napodobňovanie je najlepšia forma tragédie."
+   },
+   {
+    "id": "tt1844624:10:1",
+    "title": "Strach z pláštenky",
+    "season": 10,
+    "episode": 1,
+    "overview": "Chudobný spisovateľ, jeho tehotná manželka a ich dcéra sa na zimu presťahujú do odľahlého plážového mestečka. Akonáhle sa usadia, skutoční obyvatelia mesta o sebe začnú dávať vedieť."
+   },
+   {
+    "id": "tt1844624:10:2",
+    "title": "Bledý",
+    "season": 10,
+    "episode": 2,
+    "overview": "Rýchly koniec Harryho spisovateľského bloku má neočakávané vedľajšie účinky. Dvaja výstrední miestni obyvatelia ponúknu Harrymu pomocnú ruku."
+   },
+   {
+    "id": "tt1844624:10:3",
+    "title": "Smäd",
+    "season": 10,
+    "episode": 3,
+    "overview": "Harryho novoobjavený talent privedie do mesta nečakaného návštevníka. Alma sa rozhodne vziať veci do vlastných rúk."
+   },
+   {
+    "id": "tt1844624:10:4",
+    "title": "Krvavý buffet",
+    "season": 10,
+    "episode": 4,
+    "overview": "Temná história Provincetownu a jeho obyvateľov sa dostáva na svetlo."
+   },
+   {
+    "id": "tt1844624:10:5",
+    "title": "Manipulácia",
+    "season": 10,
+    "episode": 5,
+    "overview": "Harry sa snaží udržať Almu pod kontrolou. Doris sa posunie za hranice."
+   },
+   {
+    "id": "tt1844624:10:6",
+    "title": "Zima zabíja",
+    "season": 10,
+    "episode": 6,
+    "overview": "Ursula vymyslí zlovestný plán. Gardnerovci si píšu posledné dejstvo."
+   },
+   {
+    "id": "tt1844624:10:7",
+    "title": "Zavolaj mi šéfa",
+    "season": 10,
+    "episode": 7,
+    "overview": "Skupina vysokoškolákov na výlete sa ocitne v desivom a smrteľnom sprisahaní, ktoré sa pripravovalo desiatky rokov."
+   },
+   {
+    "id": "tt1844624:10:8",
+    "title": "Vnútri",
+    "season": 10,
+    "episode": 8,
+    "overview": "Prezident zápasí s morálkou dohody, ktorú musí uzavrieť."
+   },
+   {
+    "id": "tt1844624:10:9",
+    "title": "Modrý mesiac",
+    "season": 10,
+    "episode": 9,
+    "overview": "Do Bieleho domu prichádza návštevník a prezrádza detaily otrasného plánu."
+   },
+   {
+    "id": "tt1844624:10:10",
+    "title": "Budúca dokonalosť",
+    "season": 10,
+    "episode": 10,
+    "overview": "Mamie berie veci do vlastných rúk. Osud budúcnosti je odhalený."
+   },
+   {
+    "id": "tt1844624:11:1",
+    "title": "Čosi prichádza",
+    "season": 11,
+    "episode": 1,
+    "overview": "V meste pribúdajú záhadné úmrtia a zmiznutia. Lekár urobí hrozivý objav a o deň neskôr plní miestny reportér titulky novín."
+   },
+   {
+    "id": "tt1844624:11:2",
+    "title": "Ďakujeme za vašu službu",
+    "season": 11,
+    "episode": 2,
+    "overview": "Gino zápasí so svojou traumou. Patricka zavedie pátranie na temné miesta. Neznámy človek kontaktuje Hannah s vážnym varovaním."
+   },
+   {
+    "id": "tt1844624:11:3",
+    "title": "Dymové signály",
+    "season": 11,
+    "episode": 3,
+    "overview": "Bez pomoci newyorskej polície je Gino donútený byť vynaliezavý. Traumatizujúca udalosť spôsobí, že nebezpeční podozriví sú bližšie ako doteraz."
+   },
+   {
+    "id": "tt1844624:11:4",
+    "title": "Temnota",
+    "season": 11,
+    "episode": 4,
+    "overview": "Temnota pohltí mesto a zlo sa zakorení na tých najnepravdepodobnejších miestach..."
+   },
+   {
+    "id": "tt1844624:11:5",
+    "title": "Nešťastie",
+    "season": 11,
+    "episode": 5,
+    "overview": "Hannah dostane znepokojivé správy a Patrick utrpí stratu. Najnebezpečnejší obyvateľ mesta odhalí svoje skutočné motívy."
+   },
+   {
+    "id": "tt1844624:11:6",
+    "title": "Telo",
+    "season": 11,
+    "episode": 6,
+    "overview": "Patricka prichádza z minulosti strašiť mrazivá udalosť. Gino a Henry sú odhodlaní ju za každú cenu odhaliť."
+   },
+   {
+    "id": "tt1844624:11:7",
+    "title": "Hliadka",
+    "season": 11,
+    "episode": 7,
+    "overview": "Patrickove pátranie sa veľkolepo zavŕši. Skupina sa zameria na niečo iné, ale na Hannah čaká iný plán..."
+   },
+   {
+    "id": "tt1844624:11:8",
+    "title": "Fire Island",
+    "season": 11,
+    "episode": 8,
+    "overview": "Desivé udalosti na Fire Islande rozdelia skupinu a prinútia ich všetko znovu prehodnotiť."
+   },
+   {
+    "id": "tt1844624:11:9",
+    "title": "Requiem 1981/1987 Prvá časť",
+    "season": 11,
+    "episode": 9,
+    "overview": "Ako sa im stráca chuť do života, dvaja priatelia idú výnimočnou retrospektívnou cestou."
+   },
+   {
+    "id": "tt1844624:11:10",
+    "title": "Requiem 1981/1987 Druhá časť",
+    "season": 11,
+    "episode": 10,
+    "overview": "Smútok a nebezpečenstvo ovládajú Gina. Objav tragédie sa stane pre Adama prekvapením."
+   },
+   {
+    "id": "tt1844624:12:1",
+    "title": "Epizóda 1",
+    "season": 12,
+    "episode": 1,
+    "overview": "After multiple failed attempts of IVF, actress Anna Victoria Alcott wants nothing more than to start a family. As the buzz around her recent film grows, she fears that something may be targeting her - and her pursuit of motherhood."
+   },
+   {
+    "id": "tt1844624:12:2",
+    "title": "Epizóda 2",
+    "season": 12,
+    "episode": 2,
+    "overview": "It’s awards season and Anna is primed to be a major player in contention. After a frightening encounter convinces her that she’s being followed, she begins to question who she can trust."
+   },
+   {
+    "id": "tt1844624:12:3",
+    "title": "Epizóda 3",
+    "season": 12,
+    "episode": 3,
+    "overview": "As Anna and Dex settle into their Hamptons sanctuary, the comfort begins to fade. Her circle of trust is slowly shrinking, and doubt creeps into Anna’s head — could the evil be right under her nose?"
+   },
+   {
+    "id": "tt1844624:12:4",
+    "title": "Epizóda 4",
+    "season": 12,
+    "episode": 4,
+    "overview": "With help from Siobhan, a major announcement helps restore Anna’s public image. Behind closed doors however, something powerful seems to be taking over."
+   },
+   {
+    "id": "tt1844624:12:5",
+    "title": "Preecherová",
+    "season": 12,
+    "episode": 5,
+    "overview": "Anna cíti, že temný duch je k nej čoraz bližšie. Slečna Preecherová prezradí niečo o svojej minulosti. Možno pozná pravdu o tom, čo sa deje Anne a Dexovi."
+   },
+   {
+    "id": "tt1844624:12:6",
+    "title": "Otvárací večer",
+    "season": 12,
+    "episode": 6,
+    "overview": "Letmý pohľad do Anninej minulosti odhalí, prečo tak túži po materstve, zatiaľ čo Dex a jeho problémový rodinný život sa stane stredobodom pozornosti."
+   },
+   {
+    "id": "tt1844624:12:7",
+    "title": "Ave Hestia",
+    "season": 12,
+    "episode": 7,
+    "overview": "Annu úplne pohltí túžba po sláve a materstve a je možné, že je súčasťou cyklu, ktorý je väčší a starší, ako si uvedomuje."
+   },
+   {
+    "id": "tt1844624:12:8",
+    "title": "Zlatý mužíček",
+    "season": 12,
+    "episode": 8,
+    "overview": "Annin okolitý svet sa začína postupne zintenzívňovať v každom smere. Jej kariéra aj naďalej prudko stúpa, zatiaľ čo jej osobný život je stresujúcejší ako doteraz, a to práve včas na dôležitú noc v Hollywoode."
+   },
+   {
+    "id": "tt1844624:12:9",
+    "title": "Svojský režisér",
+    "season": 12,
+    "episode": 9,
+    "overview": "Jej rozhodnutia nevedomky viedli k smrteľným následkom, ale Anna stále môže mať všetko. Za určitú cenu."
+   },
+   {
+    "id": "tt1844624:13:1",
+    "title": "13",
+    "season": 13,
+    "episode": 1,
+    "overview": "Po zážitku blízkom smrti Ben poskytuje hospicovú starostlivosť tajomnému klientovi v jeho penthause."
+   },
+   {
+    "id": "tt1844624:13:2",
+    "title": "Epizóda 2",
+    "season": 13,
+    "episode": 2,
+    "overview": "Ben struggles with some unusual hospice duties and learns how the job vacancy actually happened."
+   },
+   {
+    "id": "tt1844624:13:3",
+    "title": "Epizóda 3",
+    "season": 13,
+    "episode": 3,
+    "overview": "While hosting a holiday party, Constance deals carefully with two surprise guests, all to keep the special night on course."
+   },
+   {
+    "id": "tt1844624:13:4",
+    "title": "Is That All There Is?",
+    "season": 13,
+    "episode": 4,
+    "overview": "Večer u Constance sa končí a sviatoční hostia mieria na temné miesta a tajomné stretnutia."
+   },
+   {
+    "id": "tt1844624:13:5",
+    "title": "Date Night",
+    "season": 13,
+    "episode": 5,
+    "overview": "Kamarátka Benovej priateľky sa mu chce ozvať bez ohľadu na to, či je pripravený čeliť minulosti."
+   },
+   {
+    "id": "tt1844624:13:6",
+    "title": "Návrat Diablovej noci",
+    "season": 13,
+    "episode": 6,
+    "overview": "Čarodejnice z Akadémie slečny Robichauxovej sa pred neviditeľnou hrozbou bránia zabudnutou mágiou."
+   },
+   {
+    "id": "tt1844624:13:7",
+    "title": "Najhoršia bosorka zo všetkých",
+    "season": 13,
+    "episode": 7,
+    "overview": "Po prepadnutí, aké nemá obdobu, sa Cordeliinmu klanu potvrdia najhoršie obavy."
+   },
+   {
+    "id": "tt1844624:13:8",
+    "title": "Peklo",
+    "season": 13,
+    "episode": 8,
+    "overview": "Tvárou v tvár desivej hrozbe uzavrú bosorky dohodu, za ktorú niekto poriadne zaplatí."
+   },
+   {
+    "id": "tt1844624:13:9",
+    "title": "Diabol sa skrýva v detailoch",
+    "season": 13,
+    "episode": 9,
+    "overview": "Opustená a bezradná Constance riskuje všetko, aby zmenila osud svojej rodiny."
+   },
+   {
+    "id": "tt1844624:13:10",
+    "title": "The Prodigal Son",
+    "season": 13,
+    "episode": 10,
+    "overview": "Bosorky v ohrození odhalia prastaré zlo, ktoré písalo najtemnejšie kapitoly dejín."
+   },
+   {
+    "id": "tt1844624:13:11",
+    "title": "Šťastný koniec pre Madison",
+    "season": 13,
+    "episode": 11,
+    "overview": "Keď sa k bosorkám dostane šarmantný cudzinec, Madison odhalí jeho prekvapivú stránku."
+   },
+   {
+    "id": "tt1844624:13:12",
+    "title": "Sestry držia spolu",
+    "season": 13,
+    "episode": 12,
+    "overview": "Fiona čelí rodinnému tajomstvu, kým sa klan pripravuje na svojho najhoršieho nepriateľa."
+   },
+   {
+    "id": "tt1844624:13:13",
+    "title": "Devil of a Good Time",
+    "season": 13,
+    "episode": 13,
+    "overview": "Šance na záchranu sveta slabnú, a tak sa Cordeliine čarodejnice musia spojiť."
+   }
+  ]
+ }
+}

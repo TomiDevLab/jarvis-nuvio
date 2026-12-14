@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "id": "tt10802170",
+  "type": "series",
+  "name": "Experiment",
+  "poster": "https://images.justwatch.com/poster/331181889/s332/experiment.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/331181897/s1920/experiment.jpg",
+  "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
+  "releaseInfo": "2022",
+  "imdbRating": 8.5,
+  "genres": [
+   "Komédia",
+   "Dokumentárny"
+  ],
+  "runtime": "35 min",
+  "videos": [
+   {
+    "id": "tt10802170:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nathan Fielder helps a Brooklyn-based trivia aficionado come clean to his teammate about a long-held lie."
+   },
+   {
+    "id": "tt10802170:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Nathan allows an Oregon woman to prepare for motherhood by simulating the experience of raising a child from zero to eighteen."
+   },
+   {
+    "id": "tt10802170:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "While Angela continues to raise her “son,” Nathan goes to new lengths to help a man prepare for a difficult conversation."
+   },
+   {
+    "id": "tt10802170:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Nathan travels to LA to train actors for his show."
+   },
+   {
+    "id": "tt10802170:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "After a visit from his parents, Nathan struggles to stick up for his values."
+   },
+   {
+    "id": "tt10802170:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "The aftermath of a birthday party causes Nathan to re-evaluate his entire project."
+   },
+   {
+    "id": "tt10802170:2:1",
+    "title": "Epizóda 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Nathan decides to put his resources into something big."
+   },
+   {
+    "id": "tt10802170:2:2",
+    "title": "Epizóda 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "In his search for a solution, Nathan draws from his past."
+   },
+   {
+    "id": "tt10802170:2:3",
+    "title": "Epizóda 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "Nathan experiments on animals – and himself."
+   },
+   {
+    "id": "tt10802170:2:4",
+    "title": "Epizóda 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "A young man's romantic life poses a challenge for Nathan."
+   },
+   {
+    "id": "tt10802170:2:5",
+    "title": "Epizóda 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "Nathan heads to Washington."
+   },
+   {
+    "id": "tt10802170:2:6",
+    "title": "Epizóda 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "Nathan makes a big bet."
+   }
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "metas": [
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "poster": "https://images.justwatch.com/poster/359040395/s332/wildwood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
+   "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy"
+   ],
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "125 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph mit der roten Nase",
+   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
+   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "Glennkill: Ein Schafskrimi",
+   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
+   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "Der Super Mario Galaxy Film",
+   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
+   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-Man: A New Universe",
+   "poster": "https://images.justwatch.com/poster/345754047/s332/Spider-Man-A-New-Universe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/98185184/s1920/Spider-Man-A-New-Universe.jpg",
+   "description": "Miles Morales wurde von einer genetisch veränderten Spinne gebissen. Das macht ihn schnell zum neuen Spider-Man mit den bekannten Fähigkeiten. Aber Miles ist ein Teenager ohne Ahnung von der verantwortungsvollen Nutzung seiner eigenen Kräfte. Doch Hilfe naht, denn durch eine scheinbar zufällig auftretende Verkettung mehrerer Paralleluniversen trifft Miles auf Spider-Man aka Peter Parker und dieser unterweist ihn in den neuen Superkräften und überträgt ihm Verantwortung. Während beide einen Reifeprozess durchmachen, der eine als Schüler, der andere als Lehrer, treffen immer mehr Superhelden mit ähnlichen Kräften ein - ihre bösen Gegenspieler aber auch ...",
+   "releaseInfo": "2018",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt32890033",
+   "type": "movie",
+   "name": "Minions & Monster",
+   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
+   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt4772188",
+   "type": "movie",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0060345",
+   "type": "movie",
+   "name": "Die gestohlenen Weihnachtsgeschenke",
+   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "26 min"
+  },
+  {
+   "id": "tt10499942",
+   "type": "movie",
+   "name": "Memorable (2019)",
+   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
+   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "12 min"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "id": "tt37433759",
+  "type": "series",
+  "name": "Trinity",
+  "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+  "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+  "releaseInfo": "2026",
+  "imdbRating": 5,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Vojnový"
+  ],
+  "runtime": "37 min",
+  "videos": [
+   {
+    "id": "tt37433759:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "After a crisis aboard her nuclear submarine, Cmdr. Katherine Decker faces pressure to close ranks as Defense Secretary Webb Preston digs for answers."
+   },
+   {
+    "id": "tt37433759:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Decker turns to her evasive friend, York, for answers as Preston draws her closer. On the USS Kansas, a stress test raises doubts about a return to sea."
+   },
+   {
+    "id": "tt37433759:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "A trip to Annapolis gives Decker new insight into Preston's plans. A key figure with critical intel emerges ahead of a globe-rattling presidential order."
+   },
+   {
+    "id": "tt37433759:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Following a deadly strike at sea, Decker urges Preston to unleash his brainchild to halt further attacks. But the White House sees its potential for war."
+   },
+   {
+    "id": "tt37433759:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "A near-miss nuclear attack sparks worldwide panic. On edge, the White House sends Decker after Preston — and the linchpin of his powerful superweapon."
+   },
+   {
+    "id": "tt37433759:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "In the wake of the explosion, Decker and Preston face different reckonings: He loses his life's work, while she discovers a troubling family secret."
+   },
+   {
+    "id": "tt37433759:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "With the USS Kansas under attack from all sides, Decker, Preston and the crew face a fight for survival as Trinity fails to distinguish peace from war."
+   }
+  ]
+ }
+}

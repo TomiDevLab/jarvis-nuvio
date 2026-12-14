@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "id": "tt33004920",
+  "type": "series",
+  "name": "Der Fall Karen Read",
+  "poster": "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358276240/s1920/the-trials-of-karen-read.jpg",
+  "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.3,
+  "genres": [
+   "Krimi",
+   "Dokumentárny",
+   "Dráma"
+  ],
+  "runtime": "48 min",
+  "videos": [
+   {
+    "id": "tt33004920:1:1",
+    "title": "Ein kapputtes Rücklicht",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach John O'Keefes Tod im Schneesturm gilt seine Freundin Karen Read als Hauptverdächtige. Doch im Internet taucht eine brisante Theorie auf, laut der ihr die Tat angehängt wurde."
+   },
+   {
+    "id": "tt33004920:1:2",
+    "title": "Wie lange dauert es, bis man erfriert?",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein Blogger sät Zweifel an den polizeilichen Ermittlungen. Als Karen Unterstützung gewinnt, führt der Zeitpunkt einer fragwürdigen Internetsuche zu schockierenden Theorien."
+   },
+   {
+    "id": "tt33004920:1:3",
+    "title": "Die Beweise",
+    "season": 1,
+    "episode": 3,
+    "overview": "Der Prozess läuft und ein polarisierender Kampf vor Gericht treibt den Medienrummel auf die Spitze. Die Geschworenen wägen alle Beweise ab, bevor sie ein Urteil fällen."
+   }
+  ]
+ }
+}

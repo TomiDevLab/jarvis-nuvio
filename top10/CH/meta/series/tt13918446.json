@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "id": "tt13918446",
+  "type": "series",
+  "name": "Harry Potter and the Philosopher's Stone",
+  "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+  "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+  "releaseInfo": "2026",
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Fantasy",
+   "Rodinný",
+   "Sci-Fi"
+  ],
+  "runtime": "66 min",
+  "videos": [
+   {
+    "id": "tt13918446:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:7",
+    "title": "Episode 7",
+    "season": 1,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt13918446:1:8",
+    "title": "Episode 8",
+    "season": 1,
+    "episode": 8,
+    "overview": ""
+   }
+  ]
+ }
+}

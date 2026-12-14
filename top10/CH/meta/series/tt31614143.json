@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt31614143",
+  "type": "series",
+  "name": "The Murder of JonBenét Ramsey",
+  "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
+  "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
+  "releaseInfo": "2026",
+  "imdbRating": 7,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "55 min",
+  "videos": [
+   {
+    "id": "tt31614143:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Am Morgen des 26. Dezember 1996 erwachen Patsy und John Ramsey in einem Albtraum: Ihre Tochter ist verschwunden und im Haus liegt eine Lösegeldforderung."
+   },
+   {
+    "id": "tt31614143:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Während die Polizei Zeug*innen befragt, bekommen die Medien Wind von JonBenéts Ermordung und die Ermittlungen werden zu einer schmerzhaft öffentlichen Geschichte."
+   },
+   {
+    "id": "tt31614143:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "In der zweiten Woche der Ermittlungen geraten Patsy und John ins Visier der Polizei. Shane verschafft sich unzulässigerweise Zugang zu einem entscheidenden Hinweis."
+   },
+   {
+    "id": "tt31614143:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Nachdem monatelang kein Verdächtiger angeklagt wird, schließt sich Detective Lou Smit den Ermittlungen an und verfolgt eine neue Spur, die die Theorie eines Einbruchs untermauert."
+   },
+   {
+    "id": "tt31614143:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Im April 1997 stimmen John und Patsy endlich einem Verhör zu. Doch ihre Antworten vertiefen den Graben zwischen der Polizei von Boulder und der Staatsanwaltschaft nur noch weiter."
+   },
+   {
+    "id": "tt31614143:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Unter öffentlichem Druck beruft Staatsanwalt Alex Hunter eine Grand Jury ein, während Rücktritte die Polizei in Boulder verändern – und die Ramseys jahrelang mit den Folgen ringen."
+   }
+  ]
+ }
+}

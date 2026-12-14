@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "id": "tt39980704",
+  "type": "series",
+  "name": "YAGA",
+  "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
+  "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.4,
+  "genres": [
+   "Dráma",
+   "Fantasy",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "30 min",
+  "videos": [
+   {
+    "id": "tt39980704:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "A PI arrives in Whittock to investigate the disappearance of a missing billionaire heir and is paired with an apprehensive local cop."
+   },
+   {
+    "id": "tt39980704:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Rapp and Carson’s investigation leads them to a local diner, university lecture and sexy drug-fuelled party where something deadly lurks."
+   },
+   {
+    "id": "tt39980704:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "The missing persons investigation is now a murder; Carson and Rapp must work together to figure out who might have wanted the victim dead."
+   },
+   {
+    "id": "tt39980704:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Drugs, sex tapes and ancient symbols lead Carson and Rapp to a mysterious local naturopath who may be a key piece of the puzzle."
+   },
+   {
+    "id": "tt39980704:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Rapp draws close to Katherine while circling the question: who is Baba Yaga?"
+   },
+   {
+    "id": "tt39980704:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Rapp and Carson investigate Geena and Lily Sandeson, as they attempt to connect them to Henry’s disappearance."
+   },
+   {
+    "id": "tt39980704:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "A dead body, a mysterious daughter and the Parks’ legacy under fire lead to a burning question: Who is Anna and did she kill Henry?"
+   },
+   {
+    "id": "tt39980704:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "Rapp fights for his life. Carson makes a difficult decision. Baba Yaga punishes the bad dog."
+   }
+  ]
+ }
+}

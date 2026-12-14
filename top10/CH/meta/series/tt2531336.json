@@ -1,0 +1,197 @@
+{
+ "meta": {
+  "id": "tt2531336",
+  "type": "series",
+  "name": "Lupin",
+  "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
+  "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
+  "releaseInfo": "2021",
+  "imdbRating": 7.5,
+  "genres": [
+   "Akčný",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "46 min",
+  "videos": [
+   {
+    "id": "tt2531336:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Mit dem Diebstahl eines wertvollen Colliers will Assane eine schmerzliche alte Rechnung – und eine Schuld – begleichen. Doch der Coup nimmt eine unerwartete Wendung."
+   },
+   {
+    "id": "tt2531336:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Assane verschafft sich Zugang zu Comet, einem Gefängnisinsassen, der ihm einen Hinweis zu Babakars Tod gibt. Anne Pellegrini klärt auf, was damals wirklich geschah."
+   },
+   {
+    "id": "tt2531336:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Assane stellt Commissaire Dumont zur Rede und lenkt die Polizei mit einer falschen Fährte ab. Hubert Pellegrinis Mitwirken an Babakars Schicksal kommt ans Licht."
+   },
+   {
+    "id": "tt2531336:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Um belastende Beweise gegen Hubert zu sammeln, bittet Assane eine Journalistin um Hilfe, Guédira zählt bei seinen Ermittlungen zum Louvre-Fall eins und eins zusammen."
+   },
+   {
+    "id": "tt2531336:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Assane ist mit Claire und Raoul auf dem Weg nach Étretat und hat unterwegs eine unangenehme Begegnung. Er steckt in der Zwickmühle und schickt Laugier eine Nachricht."
+   },
+   {
+    "id": "tt2531336:2:1",
+    "title": "Episode 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Um die Situation mit Claire und Raoul zu bereinigen, will Assane sie aus Frankreich herausholen. Doch der Plan geht mit Risiken einher. Fehler sind keine Option."
+   },
+   {
+    "id": "tt2531336:2:2",
+    "title": "Episode 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "Frankreich wird von einem schweren Verlust erfasst, doch Guédira und Raoul wollen es nicht wahrhaben. Eine rätselhafte Anzeige erweckt alte Geister und Hoffnungen wieder zum Leben."
+   },
+   {
+    "id": "tt2531336:2:3",
+    "title": "Episode 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "Fleur und Guédira handeln einen Deal aus. Belkacem besucht Benjamin. Assane muss einen rätselhaften neuen Feind überlisten und gleichzeitig seine Familie im Auge behalten."
+   },
+   {
+    "id": "tt2531336:2:4",
+    "title": "Episode 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "Assane trifft den Entführer seiner Mutter, doch von ihr gibt es keine Spur. Als er mit einem weiteren Diebstahl beauftragt wird, trifft er eine verheerende Entscheidung."
+   },
+   {
+    "id": "tt2531336:2:5",
+    "title": "Episode 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "Aufgrund ihres wachsenden Verdachts stellt Claire eigene Nachforschungen an. Guédira erhält die größte Überraschung und Chance, die sich ein Literaturfan nur wünschen kann."
+   },
+   {
+    "id": "tt2531336:3:1",
+    "title": "Episode 1",
+    "season": 3,
+    "episode": 1,
+    "overview": "Nach vier Jahren Gefängnis steht Assane kurz vor der Freilassung und einem Neuanfang mit Raoul – bis ein mysteriöser Cyberangriff seine Pläne durcheinander bringt."
+   },
+   {
+    "id": "tt2531336:3:2",
+    "title": "Episode 2",
+    "season": 3,
+    "episode": 2,
+    "overview": "Der wütende Guédira will Lupin zur Strecke bringen, während Assane in einen riskanten Diebstahl am Eiffelturm hineingezogen wird."
+   },
+   {
+    "id": "tt2531336:3:3",
+    "title": "Episode 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Assane beteuert seine Unschuld, während Raoul ganz eigene Probleme hat, die seinen Vater zu einem unerwarteten Bündnis führen, um den falschen Lupin zu fassen."
+   },
+   {
+    "id": "tt2531336:3:4",
+    "title": "Episode 4",
+    "season": 3,
+    "episode": 4,
+    "overview": "Während die Polizei Adèles Rückkehr nach London vorbereitet, verzögert sich Raouls Reise mit seinem Vater. Ben und Assane schmieden einen gewagten Plan."
+   },
+   {
+    "id": "tt2531336:3:5",
+    "title": "Episode 5",
+    "season": 3,
+    "episode": 5,
+    "overview": "Um die Hüter des Schatzes zu verfolgen, nehmen Adèle und Assane das Hôtel des Invalides ins Visier. Derweil setzt Raoul seine eigenen Fähigkeiten ein."
+   },
+   {
+    "id": "tt2531336:3:6",
+    "title": "Episode 6",
+    "season": 3,
+    "episode": 6,
+    "overview": "Assane trifft auf eine unheilvolle Gestalt aus der Vergangenheit. Gezwungen die Wahrheit zu bekennen, schmiedet er einen gefährlichen Plan. Esteban entdeckt Raouls neue Arbeit."
+   },
+   {
+    "id": "tt2531336:3:7",
+    "title": "Episode 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "Während Raoul seinem eigenen Weg folgt, nutzen Assane und Adèle moderne Technologie, um den Schatz zu finden, wobei ihnen Korvin auf den Fersen ist."
+   },
+   {
+    "id": "tt2531336:4:1",
+    "title": "Kapitel 1",
+    "season": 4,
+    "episode": 1,
+    "overview": "Nach vier Jahren Gefängnis steht Assane kurz vor der Freilassung und einem Neuanfang mit Raoul – bis ein mysteriöser Cyberangriff seine Pläne durcheinander bringt."
+   },
+   {
+    "id": "tt2531336:4:2",
+    "title": "Kapitel 2",
+    "season": 4,
+    "episode": 2,
+    "overview": "Der wütende Guédira will Lupin zur Strecke bringen, während Assane in einen riskanten Diebstahl am Eiffelturm hineingezogen wird."
+   },
+   {
+    "id": "tt2531336:4:3",
+    "title": "Kapitel 3",
+    "season": 4,
+    "episode": 3,
+    "overview": "Assane beteuert seine Unschuld, während Raoul ganz eigene Probleme hat, die seinen Vater zu einem unerwarteten Bündnis führen, um den falschen Lupin zu fassen."
+   },
+   {
+    "id": "tt2531336:4:4",
+    "title": "Kapitel 4",
+    "season": 4,
+    "episode": 4,
+    "overview": "Während die Polizei Adèles Rückkehr nach London vorbereitet, verzögert sich Raouls Reise mit seinem Vater. Ben und Assane schmieden einen gewagten Plan."
+   },
+   {
+    "id": "tt2531336:4:5",
+    "title": "Kapitel 5",
+    "season": 4,
+    "episode": 5,
+    "overview": "Um die Hüter des Schatzes zu verfolgen, nehmen Adèle und Assane das Hôtel des Invalides ins Visier. Derweil setzt Raoul seine eigenen Fähigkeiten ein."
+   },
+   {
+    "id": "tt2531336:4:6",
+    "title": "Kapitel 6",
+    "season": 4,
+    "episode": 6,
+    "overview": "Assane trifft auf eine unheilvolle Gestalt aus der Vergangenheit. Gezwungen die Wahrheit zu bekennen, schmiedet er einen gefährlichen Plan. Esteban entdeckt Raouls neue Arbeit."
+   },
+   {
+    "id": "tt2531336:4:7",
+    "title": "Kapitel 7",
+    "season": 4,
+    "episode": 7,
+    "overview": "Während Raoul seinem eigenen Weg folgt, nutzen Assane und Adèle moderne Technologie, um den Schatz zu finden, wobei ihnen Korvin auf den Fersen ist."
+   },
+   {
+    "id": "tt2531336:4:8",
+    "title": "Kapitel 8",
+    "season": 4,
+    "episode": 8,
+    "overview": "Assane und die Gang versuchen, durch eine List den Schatz aus der Festung zu bekommen. Doch können sie der Polizei, den Hütern und dem Chaos, das sie angerichtet haben, entkommen?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "tt12637874",
+  "type": "series",
+  "name": "Fallout",
+  "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+  "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+  "releaseInfo": "2024",
+  "imdbRating": 8.3,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Dráma",
+   "Sci-Fi"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt12637874:1:1",
+    "title": "Koniec",
+    "season": 1,
+    "episode": 1,
+    "overview": "Dobre teda..."
+   },
+   {
+    "id": "tt12637874:1:2",
+    "title": "Cieľ",
+    "season": 1,
+    "episode": 2,
+    "overview": "Viem, že život tu hore, nemohol byť jednoduchý…"
+   },
+   {
+    "id": "tt12637874:1:3",
+    "title": "Hlava",
+    "season": 1,
+    "episode": 3,
+    "overview": "Pustina má svoje vlastné zlaté pravidlo..."
+   },
+   {
+    "id": "tt12637874:1:4",
+    "title": "Ghúlovia",
+    "season": 1,
+    "episode": 4,
+    "overview": "Smrť manažmentu!"
+   },
+   {
+    "id": "tt12637874:1:5",
+    "title": "Minulosť",
+    "season": 1,
+    "episode": 5,
+    "overview": "Všetci chcú zachrániť svet..."
+   },
+   {
+    "id": "tt12637874:1:6",
+    "title": "Pasca",
+    "season": 1,
+    "episode": 6,
+    "overview": "Čo sa stane, keď majú farmári viac moci ako šerif?"
+   },
+   {
+    "id": "tt12637874:1:7",
+    "title": "Rádio",
+    "season": 1,
+    "episode": 7,
+    "overview": "Každá generácia má svoje vlastné hlúpe nápady…"
+   },
+   {
+    "id": "tt12637874:1:8",
+    "title": "Začiatok",
+    "season": 1,
+    "episode": 8,
+    "overview": "Boj..."
+   },
+   {
+    "id": "tt12637874:2:1",
+    "title": "Inovátor",
+    "season": 2,
+    "episode": 1,
+    "overview": "Každý utratený dolár je odovzdaný hlas."
+   },
+   {
+    "id": "tt12637874:2:2",
+    "title": "Zlaté pravidlo",
+    "season": 2,
+    "episode": 2,
+    "overview": "Rodina sa nedá vyčísliť…"
+   },
+   {
+    "id": "tt12637874:2:3",
+    "title": "Zhýralkyňa",
+    "season": 2,
+    "episode": 3,
+    "overview": "Bežné dieťa sa tohto veku nedožije."
+   },
+   {
+    "id": "tt12637874:2:4",
+    "title": "Démon z Aljašky",
+    "season": 2,
+    "episode": 4,
+    "overview": "Pokrok nezastavíš."
+   },
+   {
+    "id": "tt12637874:2:5",
+    "title": "Kasíno Wrangler",
+    "season": 2,
+    "episode": 5,
+    "overview": "A veď je to putna."
+   },
+   {
+    "id": "tt12637874:2:6",
+    "title": "Neznámy hráč",
+    "season": 2,
+    "episode": 6,
+    "overview": "Pamätám si dobrých ľudí."
+   },
+   {
+    "id": "tt12637874:2:7",
+    "title": "Odovzdanie",
+    "season": 2,
+    "episode": 7,
+    "overview": "Vždy skončíš, kde si začal, čo?"
+   },
+   {
+    "id": "tt12637874:2:8",
+    "title": "Pás",
+    "season": 2,
+    "episode": 8,
+    "overview": "Vyhrávanie sa asi preceňuje…"
+   },
+   {
+    "id": "tt12637874:3:1",
+    "title": "Epizóda 1",
+    "season": 3,
+    "episode": 1,
+    "overview": ""
+   }
+  ]
+ }
+}

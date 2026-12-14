@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "id": "tt1856101",
+  "type": "movie",
+  "name": "Blade Runner 2049",
+  "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
+  "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
+  "releaseInfo": "2017",
+  "imdbRating": 8,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "164 min"
+ }
+}

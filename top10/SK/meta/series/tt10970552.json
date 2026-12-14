@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "id": "tt10970552",
+  "type": "series",
+  "name": "Strašidelné sídlo Bly",
+  "poster": "https://images.justwatch.com/poster/207993159/s332/the-haunting-of-bly-manor.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/207235046/s1920/the-haunting-of-bly-manor.jpg",
+  "description": "Keď je niekto mŕtvy, ešte to neznamená, že už tu nie je. Gotický romantický príbeh, v ktorom opatrovateľka padá do priepasti desivých tajomstiev.",
+  "releaseInfo": "2020",
+  "imdbRating": 7.4,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Thriller"
+  ],
+  "runtime": "55 min",
+  "videos": [
+   {
+    "id": "tt10970552:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "No description yet"
+   },
+   {
+    "id": "tt10970552:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "After experiencing a harrowing scare, Dani tries to teach the children a lesson. Still, the kids have an unsettling way of getting under one's skin."
+   },
+   {
+    "id": "tt10970552:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dani and Miles get an uncanny glimpse of the past. Peter Quint, Rebecca Jessel and their twisted history cast a long shadow."
+   },
+   {
+    "id": "tt10970552:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Racked with guilt, Dani is haunted by her own heartbreaking loss. Flora and Miles find ways to cope, and Bly's staff remember the dead over a bonfire."
+   },
+   {
+    "id": "tt10970552:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "She's seen it all. The memories come flooding back for housekeeper Hannah Grose as she reflects on the living and dead trapped at Bly Manor."
+   },
+   {
+    "id": "tt10970552:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "In denial and embroiled in his work, Henry Wingrave must reckon with himself. Dani reaches out to Jamie while Flora gets lost in the past."
+   },
+   {
+    "id": "tt10970552:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Miles and Flora are pulled into a ghostly game. Faced with the facts, Rebecca comes to an unhappy conclusion, and Hannah makes a shattering discovery."
+   },
+   {
+    "id": "tt10970552:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "Bly's dark origins come to light. Once the iron-willed lady of the manor, Viola becomes consumed by a monstrous rage, ensnaring all souls around her."
+   },
+   {
+    "id": "tt10970552:1:9",
+    "title": "Epizóda 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "The dream is done, yet danger prevails. Hannah summons the courage to act. A fate worse than death threatens everyone at Bly. Who will pay the price?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "id": "tt39957390",
+  "type": "series",
+  "name": "Bass X Machina",
+  "poster": "https://images.justwatch.com/poster/356919415/s332/bass-x-machina.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/343197760/s1920/bass-x-machina.jpg",
+  "description": "In einem Wilden Steampunk-Westen, in dem sich Gesetzlose, Maschinen und übernatürliche Mächte tummeln, wird ein Vater zum Richter und Henker, um seine Familie zu schützen.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.3,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Fantasy",
+   "Sci-Fi",
+   "Western"
+  ],
+  "runtime": "35 min",
+  "videos": [
+   {
+    "id": "tt39957390:1:1",
+    "title": "Bis dahin ... bin ich Bass Reeves",
+    "season": 1,
+    "episode": 1,
+    "overview": "Die US-Armee ruft Kopfgeldjäger Bass Reeves für einen letzten Job nach Fort Hope: Er soll einen vermissten Wissenschaftler finden und einen zweiten Bürgerkrieg verhindern."
+   },
+   {
+    "id": "tt39957390:1:2",
+    "title": "Wer zu viel fragt, riskiert 'ne Kugel",
+    "season": 1,
+    "episode": 2,
+    "overview": "Mit einem unerwarteten Gefährten im Schlepptau reitet Bass in die Badlands, um Bully Shaw zu finden, und trifft einen alten Freund wieder."
+   },
+   {
+    "id": "tt39957390:1:3",
+    "title": "Das war nicht Gott",
+    "season": 1,
+    "episode": 3,
+    "overview": "Nach einem elektrisierenden Kampf mit dem Heiligen Volk steht Bass unter Schock und muss repariert werden. Dana erfährt die Wahrheit über Bass’ traumatische Vergangenheit."
+   },
+   {
+    "id": "tt39957390:1:4",
+    "title": "Dieser Zug wird eingegliedert",
+    "season": 1,
+    "episode": 4,
+    "overview": "Im Zug nach Tuskaheegee eskalieren die Spannungen. Bei Dana werden prägende Kindheitserinnerungen wach, während Bass in eine verhängnisvolle Konfrontation gerät."
+   },
+   {
+    "id": "tt39957390:1:5",
+    "title": "Ich tue, was ich tun muss, um zu überleben",
+    "season": 1,
+    "episode": 5,
+    "overview": "Bass fleht Ahni an, sich von ihrer Wut zu lösen. Zur gleichen Zeit versammeln sich die Massen in der Stadt von Morgen, wo General Rivenbark die ultimative Waffe enthüllt."
+   },
+   {
+    "id": "tt39957390:1:6",
+    "title": "Wenn du ein Land willst, musst du dafür töten",
+    "season": 1,
+    "episode": 6,
+    "overview": "Menschenleben stehen auf dem Spiel, als der Koloss auf Central City zusteuert. Doch Bass und sein mechanischer Arm sind ihm dicht auf den Fersen."
+   }
+  ]
+ }
+}

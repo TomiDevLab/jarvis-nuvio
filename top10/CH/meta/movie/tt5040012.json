@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "id": "tt5040012",
+  "type": "movie",
+  "name": "Nosferatu - Der Untote",
+  "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
+  "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
+  "releaseInfo": "2024",
+  "imdbRating": 7.1,
+  "genres": [
+   "Fantasy",
+   "Horor"
+  ],
+  "runtime": "133 min"
+ }
+}

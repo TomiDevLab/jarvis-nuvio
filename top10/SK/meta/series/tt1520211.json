@@ -1,0 +1,1262 @@
+{
+ "meta": {
+  "id": "tt1520211",
+  "type": "series",
+  "name": "Walking Dead",
+  "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+  "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+  "releaseInfo": "2010",
+  "imdbRating": 8.1,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "46 min",
+  "videos": [
+   {
+    "id": "tt1520211:1:1",
+    "title": "Živí mŕtvi (1)",
+    "season": 1,
+    "episode": 1,
+    "overview": "Rick Grimes, šerif malého mestečka v Kentucky, sa v nemocnici prebúdza z kómy do zdanlivo prázdneho sveta. Jeho rodina však nečaká na stoličkách vedľa postele a na stole nie sú žiadne pozdravy od kolegov. Obvyklý ruch nemocnice vystriedalo zlovestné a ponuré ticho, za oknami je počuť len mlčanie. Sestrička si neodskočila na záchod, ale zmizla nevedno kam. Odpovede na otázky si preto musí zranený muž hľadať..."
+   },
+   {
+    "id": "tt1520211:1:2",
+    "title": "Živí mŕtvi (2)",
+    "season": 1,
+    "episode": 2,
+    "overview": "Šerif Rick sa znova stretne s Lori a Carlom. Spolu s ďalšími preživšími sa rozhodnú, že sa spoločne vrátia na strechu, aby zachránili Merlea Dixona. Po návrate do základného tábora sa však zostrujú vzťahy a hustne atmosféra aj medzi ostatnými zachránenými ľuďmi."
+   },
+   {
+    "id": "tt1520211:1:3",
+    "title": "Živí mŕtvi (3)",
+    "season": 1,
+    "episode": 3,
+    "overview": "Rick sa konečne stretáva so svojou rodinou v tábore preživších, ktorý je zhodou okolností vedený jeho priateľom Shanom, avšak opäť sa rozhodne tábor opustiť, aby zachránil nešťastnou náhodou uväzneného násilníka Merla. Medzitým je však tábor napadnutý a skupinka utrpí veľké straty."
+   },
+   {
+    "id": "tt1520211:1:4",
+    "title": "Živí mŕtvi (4)",
+    "season": 1,
+    "episode": 4,
+    "overview": "Rick s Darylom, T-Dogom a Glennom sa vrátia na strechu obchodného domu pre Merlea, ale nájdu iba jeho ruku. Stopy krvi vedú dolu po schodisku. O niekoľko poschodí nižšie nájdu nejaké zombie, ktorých Merle očividne zlikvidoval. V tábore Jim kope jamy, ale nikomu nechce prezradiť, prečo. Ostatných to znervózňuje. Keď za ním príde aj Shane a chce, aby prestal, Jim sa s ním poháda a pobije. Obviní Shanea, že sa zvolil za šéfa a sudcu..."
+   },
+   {
+    "id": "tt1520211:1:5",
+    "title": "Živí mŕtvi (5)",
+    "season": 1,
+    "episode": 5,
+    "overview": "Rick sa opäť snaží naviazať kontakt s Morganom. Tábor sa medzitým spamätáva z krvavého stretnutia s chodcami, pri ktorom bol Jim pohryzený. Andrea sa ťažko spamätáva zo straty Amy a Shane zvaľuje vinu na Ricka, že oslabil tábor, keď sa rozhodol vrátiť do mesta. Rick sa teda rozhodne, že je na čase ísť do CDC (Centrum pre kontrolu nákazy)."
+   },
+   {
+    "id": "tt1520211:1:6",
+    "title": "Živí mŕtvi (6)",
+    "season": 1,
+    "episode": 6,
+    "overview": "Rick s ostatnými sa v CDC zoznámia s Dr. Erwinom Jennerom, vedcom, ktorý odolal pokušeniu samovraždy a ako posledný udržoval centrum v prevádzke. Skupina si myslí, že sú v bezpečí, ale Jenner vie, že s CDC bude čoskoro koniec. Bežím im totiž čas..."
+   },
+   {
+    "id": "tt1520211:2:1",
+    "title": "Čo nás čaká",
+    "season": 2,
+    "episode": 1,
+    "overview": "Rick vyvedie skupinu z Atlanty. Na diaľnici ich zastaví hrozba, akú dosiaľ nevideli. Skupina pátra po niekom, kto sa stratil."
+   },
+   {
+    "id": "tt1520211:2:2",
+    "title": "Živí mŕtvi II. (2)",
+    "season": 2,
+    "episode": 2,
+    "overview": "Po udalostiach z minulej epizódy, kedy bol Carl nešťastne postrelený, sú nútení Rick a Shane vyhľadať Dr. Hershela Greena, ktorému patrí neďaleká farma. V tej okrem jeho rodiny býva aj muž, ktorý Carla postrelil. Carl stratil veľa krvi a doktor nemá všetko potrebné pre jeho záchranu. Podarí sa chlapcovi prežiť?"
+   },
+   {
+    "id": "tt1520211:2:3",
+    "title": "Živí mŕtvi II. (3)",
+    "season": 2,
+    "episode": 3,
+    "overview": "Shane a Otis sa vydávajú do strednej školy pre zásoby, ktoré sú nutné pre operáciu a záchranu Carla. Dokážu sa vrátiť? A zvládnu to včas, keďže Carl na tom rozhodne nie je veľmi dobre?"
+   },
+   {
+    "id": "tt1520211:2:4",
+    "title": "Živí mŕtvi II. (4)",
+    "season": 2,
+    "episode": 4,
+    "overview": "Carl sa zotavuje po operácii a stále sa pýta na Sophiu. Dale, Daryl, Andrea a Carol sa premiestnia na farmu, kde držia spomienku na Otisa. Bude Shane pokračovať vo svojom klamstve, že Otis sa obetoval za záchranu Carlovho života? Skupina znovu zorganizuje pátranie po Sophii. Shane je však zranený a Rick príliš slabý, lebo musel darovať synovi veľa krvi, Daryl teda vyrazí von sám na vlastnú päsť. Objaví opustený dom, kde sa evidentne niekto skrýval. Bola to Sophia?"
+   },
+   {
+    "id": "tt1520211:2:5",
+    "title": "Živí mŕtvi II. (5)",
+    "season": 2,
+    "episode": 5,
+    "overview": "Pri hľadaní Sophie je Daryl zranený a zostáva sám bez pomoci uprostred lesov. Zo šoku a bolesti sa dostáva do delíria, v ktorom vidí svojho strateného brata Merla. Lori je v šoku zo zistenia, že je tehotná a premýšľa, ako to povie Rickovi..."
+   },
+   {
+    "id": "tt1520211:2:6",
+    "title": "Živí mŕtvi II. (6)",
+    "season": 2,
+    "episode": 6,
+    "overview": "Lori stále nevie, či si má dieťa nechať, alebo nie a požiada Glenna, aby sa kvôli nej ešte raz vybral do lekárne. Čo sú to za chodci v stodole a prečo tam vlastne sú? Bude chcieť Hershel, aby skupina opustila jeho pozemok?"
+   },
+   {
+    "id": "tt1520211:2:7",
+    "title": "Živí mŕtvi II. (7)",
+    "season": 2,
+    "episode": 7,
+    "overview": "Skupina sa dozvedá, že v stodole sú zatvorení chodci a reakcia je presne taká, aká sa dala očakávať. Hershel navyše chce, aby do konca týždňa opustili jeho pozemky a odišli. Podarí sa Rickovi zmeniť jeho názor?"
+   },
+   {
+    "id": "tt1520211:2:8",
+    "title": "Živí mŕtvi II. (8)",
+    "season": 2,
+    "episode": 8,
+    "overview": "Po masakre nemŕtvych, ktorých ukrýval Hershel vo svojej stodole, sa Rickova skupina rozhodne pochovať Sophiu a členov Hershelovej rodiny, ostatné telá spália. Beth je stále v šoku z vykonaného násilia a Hershel kamsi zmizne."
+   },
+   {
+    "id": "tt1520211:2:9",
+    "title": "Živí mŕtvi II. (9)",
+    "season": 2,
+    "episode": 9,
+    "overview": "Lori sa musí brániť proti chodcom, ktorých priláka jej nehoda a Rick s glennom a Hershelom prežívajú horúce chvíľky pri opúšťaní baru a mesta..."
+   },
+   {
+    "id": "tt1520211:2:10",
+    "title": "Živí mŕtvi II. (10)",
+    "season": 2,
+    "episode": 10,
+    "overview": "Rick a Shane majú vážny rozhovor a nakoniec sa poriadne pobijú, čo môže pokojne skončiť smrťou jedného z nich. Rozhodne sa Rick svojmu parťákovi pomôcť? A čo ich zajatec, prežije malý výlet, ktorý ho čaká?"
+   },
+   {
+    "id": "tt1520211:2:11",
+    "title": "Živí mŕtvi II. (11)",
+    "season": 2,
+    "episode": 11,
+    "overview": "Rick sa v dôležitom rozhodnutí postaví na stranu Shanea, čo u Dalea vyvolá obavy, že skupina stráca svoju ľudskosť. Carlove činy majú pre skupinu nezamýšľané dôsledky."
+   },
+   {
+    "id": "tt1520211:2:12",
+    "title": "Živí mŕtvi II. (12)",
+    "season": 2,
+    "episode": 12,
+    "overview": "Skupina sa dozvedá, že blízko farmy môže byť na úteku niekto nebezpečný. Keď príde noc, Rick, Shane, Daryl a Glenn prečesávajú les, aby situáciu zvládli a zaistili skupine bezpečie."
+   },
+   {
+    "id": "tt1520211:2:13",
+    "title": "Živí mŕtvi II. (13)",
+    "season": 2,
+    "episode": 13,
+    "overview": "Rick s Carlom sa vracajú na farmu, keď si všimnú, že ich sleduje veľké množstvo nemŕtvych. Keďže nechcú ohroziť ostatných na farme, pokúsia sa nemŕtvych odlákať. Nakoniec si uvedomia, že je to stratené. Po útoku nemŕtvych niektorí zo skupiny neprežijú a rozdelia sa do malých skupiniek. Stále sa hašteria, až musí Rick zakročiť a rozhodnúť, že sa musia podriadiť jeho veleniu."
+   },
+   {
+    "id": "tt1520211:3:1",
+    "title": "Živí mŕtvi III. (1)",
+    "season": 3,
+    "episode": 1,
+    "overview": "Skupina bez vážnych škôd prežila zimu. Po pár mesiacoch cesty narazia na opustenú väznicu a tak sa rozhodnú, že sa v nej ubytujú. Lori je už v ôsmom mesiaci a začne si myslieť, že ju Rick neznáša. Niekde inde sú spolu Andrea s Michonnom, ktorí taktiež úspešne prežili zimu..."
+   },
+   {
+    "id": "tt1520211:3:2",
+    "title": "Živí mŕtvi III. (2)",
+    "season": 3,
+    "episode": 2,
+    "overview": "Keď Rick zistí, že v uzamknutej väzenskej kaviarni je päť väzňov, ktorých tam zavreli dozorcovia po vzbure pred 292 dňami, navrhne, aby ich premiestnili do iného bloku. Chce to urobiť, len preto, aby chránil svoju skupinu. Väzni vôbec nevedia, čo sa vonku deje. Dohodnú sa s väzňami, že im pomôžu, ak si rozdelia zásoby na polovicu. Skupina sľúbi väzňom, že vyčistia pre nich vlastný väzenský blok."
+   },
+   {
+    "id": "tt1520211:3:3",
+    "title": "Živí mŕtvi III. (3)",
+    "season": 3,
+    "episode": 3,
+    "overview": "Andrea a Michonne sa dostanú do komunity v opevnenom mestečku Woodbury. Velí jej Guvernér, ktorý skrýva temné tajomstvá..."
+   },
+   {
+    "id": "tt1520211:3:4",
+    "title": "Živí mŕtvi III. (4)",
+    "season": 3,
+    "episode": 4,
+    "overview": "Michonnne chce čo najskôr opustiť Woodbury, je presvedčená, že tam nie je niečo v poriadku. Adnrea si nie je až tak istá, že chce odísť. Na mape ukazuje Merleovi umiestnenie farmy, kde naposledy videla jeho brata Daryla. Niekto otvorí väzenskú bránu, čo priláka nemŕtvych. Rick a ostatní zo skupiny musia s nimi bojovať a musia sa rozdeliť na menšie tímy."
+   },
+   {
+    "id": "tt1520211:3:5",
+    "title": "Živí mŕtvi III. (5)",
+    "season": 3,
+    "episode": 5,
+    "overview": "Guvernér usporiada piknik pre obyvateľov Woodbury a Andrea si ho náležite užije. michonne stále odoláva pôvabu, ktorým Woodbury ovplýva a vláme sa ku Guvernérovi, aby získala späť svoj meč. Medzitým vo väzení je Rick zasiahnutý stratou Lori a pretože nie je schopný veliť ostatným, jeho miesto zastupuje Daryl, ktorý vyráža s Maggie zohnať dieťaťu oblečenie a mlieko."
+   },
+   {
+    "id": "tt1520211:3:6",
+    "title": "Živí mŕtvi III. (6)",
+    "season": 3,
+    "episode": 6,
+    "overview": "Rick obdrží záhadný telefonát od ľudí, ktorí tvrdia, že sú v bezpečí od chodcov, ale čoskoro sa ukáže, že je všetko úplne inak. Andrea sa medzitým vo Woodbury rozhodne pridať k protichodeckej hliadke..."
+   },
+   {
+    "id": "tt1520211:3:7",
+    "title": "Živí mŕtvi III. (7)",
+    "season": 3,
+    "episode": 7,
+    "overview": "Guvernér vypočúva Glenna a Maggie, aby z nich dostal, kde táborí Rickova skupina. Rick už sa spamätal zo smrti svojej ženy a okamžite zorganizuje záchrannú výpravu. Vo väzení všetkých prekvapí príchod Michonne, ale nemajú v úmysle, aby jej dovolili pripojiť sa k skupine. Michonne im povie o unesených Glenovi a Maggie, ktorých vzali do Woodbury a ponúkne sa, že ich tam zavedie. Ani slovkom však nespomenie Andreu alebo Darylovho brata Merlea."
+   },
+   {
+    "id": "tt1520211:3:8",
+    "title": "Živí mŕtvi III. (8)",
+    "season": 3,
+    "episode": 8,
+    "overview": "Rick, Daryl, Oscar a Michonne sa dostanú do Woodbury, aby oslobodili Glenna a Maggie. Vypukne streľba. Oscar je smrteľne zranený, ale ostatní okrem Daryla si prebojujú cestu von. Michonne sleduje svoj vlastný cieľ - chce zabiť Guvernéra. Hľadá ho v jeho dome, ale prekvapí ju, čo tam nájde... Guvernér potrebuje nájsť obetného baránka a obviní Merlea zo zrady. Zajatého Daryla obviní z terorizmu. Andrea to všetko vidí."
+   },
+   {
+    "id": "tt1520211:3:9",
+    "title": "Živí mŕtvi III. (9)",
+    "season": 3,
+    "episode": 9,
+    "overview": "Guvernér núti Merla a Daryla, aby sa bili na život a na smrť a aby to bolo zaujímavejšie okolo nich sú chodci. Rick a Maggie sa vracajú do Woodbury a majú v pláne ich zachrániť..."
+   },
+   {
+    "id": "tt1520211:3:10",
+    "title": "Živí mŕtvi III. (10)",
+    "season": 3,
+    "episode": 10,
+    "overview": "Glenn s Michonne majú v pláne potajomky zaútočiť na Guvernéra, lenže Hersehl je striktne proti. Woodbury sa medzitým spamätáva z nedávneho napadnutia. guvernér sa nedokáže zmieriť so stratou svojej dcéry a tak predáva velenie mestečka Andree..."
+   },
+   {
+    "id": "tt1520211:3:11",
+    "title": "Živí mŕtvi III. (11)",
+    "season": 3,
+    "episode": 11,
+    "overview": "Po útoku na väzenie sa Rickova skupina snaží premyslieť svoj ďalší krok. Vo Woodbury sa medzitým Guvernér chystá na povolanie všetkých svojich ľudí a pripravuje ich na vojnu..."
+   },
+   {
+    "id": "tt1520211:3:12",
+    "title": "Živí mŕtvi III. (12)",
+    "season": 3,
+    "episode": 12,
+    "overview": "Rick a Carl sa spoločne s Michonne vydávajú do svojho rodného mesta, aby tu hľadali zbrane do blížiacej sa vojny s Guvernérom. Narazia tam na starú známu tvár, ktorá sa od posledného stretnutia s Rickom veľmi zmenila..."
+   },
+   {
+    "id": "tt1520211:3:13",
+    "title": "Živí mŕtvi III. (13)",
+    "season": 3,
+    "episode": 13,
+    "overview": "Keď Rick urobí ťažké vnútorné rozhodnutie, vráti sa späť do väznice a zistí, že zo skupiny niekto chýba..."
+   },
+   {
+    "id": "tt1520211:3:14",
+    "title": "Živí mŕtvi III. (14)",
+    "season": 3,
+    "episode": 14,
+    "overview": "Andrea opúšťa Woodbury, aby mohla varovať Ricka a jeho skupiny pred tým, čo chystá Guvernér. Lenže Guvernér si jej relatívne nenápadného odchodu všimne a vydáva sa na celu s cieľom nájsť ju skôr, ako sa dostane ku väznici..."
+   },
+   {
+    "id": "tt1520211:3:15",
+    "title": "Živí mŕtvi III. (15)",
+    "season": 3,
+    "episode": 15,
+    "overview": "Rick požiada Merla, aby mu pomáhal pri predávaní Michonne Guvernérovi, ale trvá na tom, že mu ju predá sám. Bez jeho vedomia ju potom sám unesie a mieni ju predniesť Guvernérovi. Lenže na ceste k nemu dôjde k niekoľkým udalostiam, ktoré zmenia hru..."
+   },
+   {
+    "id": "tt1520211:3:16",
+    "title": "Živí mŕtvi III. (16)",
+    "season": 3,
+    "episode": 16,
+    "overview": "Rick a ostatní v jeho skupine tušia, že sa schyľuje ku konečnému zúčtovaniu s Guvernérom a jeho nasledovníkmi. Väznicu považujú za dobrú obrannú pevnosť, ale Rick netuší, že niekto z ich skupiny je zradcom. Vzápätí dochádza k tragickej udalosti..."
+   },
+   {
+    "id": "tt1520211:4:1",
+    "title": "Živí mŕtvi IV. (1)",
+    "season": 4,
+    "episode": 1,
+    "overview": "Život sa po udalostiach vo Woodbury zmenil. Osadenstvo opusteného väzenského komplexu, ktoré prežilo vojnu s armádou psychopatického Guvernéra, sa rozrástlo o početnú skupinu ľudí. Všetci spoločne začínajú odznova, pestujú zeleninu, chovajú dobytok, vyrábajú elektrinu. Idylka sa skončí, keď Rick objaví dieru v plote. Tajný a nestrážený a vstup do väznice môže pre všetkých znamenať smrteľné nebezpečenstvo!"
+   },
+   {
+    "id": "tt1520211:4:2",
+    "title": "Živí mŕtvi IV. (2)",
+    "season": 4,
+    "episode": 2,
+    "overview": "Rick je nútený opustiť svoj nový pokojný život, keď väzenie napadne nová hrozba - tajomná nákaza, ktorá vystaví celú skupinu do nebezpečenstva..."
+   },
+   {
+    "id": "tt1520211:4:3",
+    "title": "Živí mŕtvi IV. (3)",
+    "season": 4,
+    "episode": 3,
+    "overview": "Neznáma nákaza vo väzenskom komplexe zabíja stále ďalších ľudí, a tí, čo prežili, musia do karantény. Je tam Carl, Glen aj Sacha. Od čias, čo Sasha vkročila do väzenia, skolabovalo ďalších päť ľudí. Nákaza paralyzuje život obyvateľov, už nie je veľa zdravých ľudí, ktorí dokážu pracovať a pomáhať, každý sa bojí, aby sa nenakazil."
+   },
+   {
+    "id": "tt1520211:4:4",
+    "title": "Živí mŕtvi IV. (4)",
+    "season": 4,
+    "episode": 4,
+    "overview": "Ricky a Carol vyrazia autom z väzenského komplexu, aby v blízkom okolí pátrali po liekoch a jedle. V osem kilometrov vzdialenej usadlosti nájdu dvoch mladých nenakazených ľudí Sama a Anu ukrytých v opustenom dome. Rick ako skúsený vodca sa musí neomylne rozhodnúť, či dievča s chlapcom prijme do svojej skupiny, keďže čerstvé a spoľahlivé posily potrebujú ako soľ."
+   },
+   {
+    "id": "tt1520211:4:5",
+    "title": "Živí mŕtvi IV. (5)",
+    "season": 4,
+    "episode": 5,
+    "overview": "Starý lekár Hershel zo všetkých síl bojuje so šíriacou sa nákazou a snaží sa pomáhať chorým, aj keď situácia v bloku, kde sú internovaní pacienti v karanténe, sa čoraz väčšmi zhoršuje a vyostruje.Zákerná nákaza sa šíri vzduchom, chorí ľudia zomierajú a vzápätí sa menia na zombie aj bez uhryznutia."
+   },
+   {
+    "id": "tt1520211:4:6",
+    "title": "Živí mŕtvi IV. (6)",
+    "season": 4,
+    "episode": 6,
+    "overview": "Guvernér vyviazol z poslednej masakry živý a utiekol s dvoma vernými mužmi. Ale pozor, dnes sa vracia! Číha za plotom väzenia, pozoruje Rickovu skupinu a pripravuje pomstu. Je sám, spustnutý, ošumelý a s vypätím posledných síl sa šuchce svetom mŕtvych."
+   },
+   {
+    "id": "tt1520211:4:7",
+    "title": "Živí mŕtvi IV. (7)",
+    "season": 4,
+    "episode": 7,
+    "overview": "Guvernér sprevádza po smrti chorého otca zvyšok rodiny Chamblerovcov - Lilly, Taru a dievčatko Meghan. Keď na ceste nečakane stretnú Martinezovu skupinu s bratmi Dolgenovcami, na úteku pred nimi Guvernér aj s malou Meghan spadnú do hlbokej jamy."
+   },
+   {
+    "id": "tt1520211:4:8",
+    "title": "Živí mŕtvi IV. (8)",
+    "season": 4,
+    "episode": 8,
+    "overview": "Guvernér násilím prevzal velenie v Martinezovom tábore s prívesmi pri jazere a motivuje jeho obyvateľov, aby prepadli Rickovu skupinu, ktorá žije neďaleko v objekte bývalej väznice. Svojich nových ľudí klame o tom, že Rickovi ľudia sú násilníci, ktorí mu vypichli oko, podpálili a zbúrali jeho bývalý tábor a zabili mu dcéru."
+   },
+   {
+    "id": "tt1520211:4:9",
+    "title": "Živí mŕtvi IV. (9)",
+    "season": 4,
+    "episode": 9,
+    "overview": "Po tom, čo psychopatický Guvernér a jeho sfanatizovaný dav dobyl budovu väznice tankom a zničil jej opevnenie, bývalý šerif Rick Grimes a jeho syn Carl sa musia znova vybrať na dlhú a nebezpečnú cestu, aby si našli nový úkryt na prežitie a ďalší dočasný domov. Najdôležitejšie pravidlo v ich súčasnom živote je - nepozerať sa späť."
+   },
+   {
+    "id": "tt1520211:4:10",
+    "title": "Živí mŕtvi IV. (10)",
+    "season": 4,
+    "episode": 10,
+    "overview": "Tí, čo prežili guvernérov útok na budovu väznice a následný bojový masaker, sa rozdelili do malých skupín a vydali sa po rôznych cestách hľadať nový domov, alebo aspoň vhodný dočasný úkryt pre celú skupinu. Sú však celkom dezorientovaní, stratení a len zmätene blúdia. Nové bezpečné útočisko je v nedohľadne a všetci dospeli až na samotný okraj totálnej beznádeje."
+   },
+   {
+    "id": "tt1520211:4:11",
+    "title": "Živí mŕtvi IV. (11)",
+    "season": 4,
+    "episode": 11,
+    "overview": "Zatiaľ čo Carl a Michonne hľadajú jedlo, Rick sa ocitá v pasci, keď do domu, kde zostane, príde neohlásená návšteva. Glenn a Tara medzitým narazia na skupinu troch neznámych ľudí, ktorí majú dôležitú misiu."
+   },
+   {
+    "id": "tt1520211:4:12",
+    "title": "Živí mŕtvi IV. (12)",
+    "season": 4,
+    "episode": 12,
+    "overview": "Beth a Daryl sa snažia nájsť útočisko v lesoch, kde sa medzi nimi pomaly vytvára konflikt..."
+   },
+   {
+    "id": "tt1520211:4:13",
+    "title": "Živí mŕtvi IV. (13)",
+    "season": 4,
+    "episode": 13,
+    "overview": "Jedna skupina nájde zdanlivo ideálne útočisko, zatiaľ čo druhá si uvedomí, že najlepšiu ochranu poskytuje ich okoliu."
+   },
+   {
+    "id": "tt1520211:4:14",
+    "title": "Živí mŕtvi IV. (14)",
+    "season": 4,
+    "episode": 14,
+    "overview": "Carol sa musí vyrovnať so starým tajomstvom a psychopatickým správaním Lizzie, keď spolu s Mikou a Tyreesom nájdu útočisko v opustenom dome..."
+   },
+   {
+    "id": "tt1520211:4:15",
+    "title": "Živí mŕtvi IV. (15)",
+    "season": 4,
+    "episode": 15,
+    "overview": "Glen a Tara sú rozhodnutí ísť smerom k Terminusu, ale Abraham s tým nesúhlasí. Medzitým má Daryl problémy, keď sa snaží prispôsobiť pravidlám jeho novej skupiny..."
+   },
+   {
+    "id": "tt1520211:4:16",
+    "title": "Živí mŕtvi IV. (16)",
+    "season": 4,
+    "episode": 16,
+    "overview": "Rickovi ľudia sa rozdelili na malé skupinky a každá z nich si hľadala svoj nový domov alebo dočasný úkryt. Všetci museli prekonať ďalšie životu nebezpečné situácie a niektorí z nich stretnutia s krvilačnými zombie chodcami neprežili. Tí, čo vydržali, napokon doputujú do mesta označeného v mapách a na tabuliach ako Terminus - miesto záchrany a spásy pre všetkých, čo prežili apokalypsu."
+   },
+   {
+    "id": "tt1520211:5:1",
+    "title": "Živí mŕtvi V. (1)",
+    "season": 5,
+    "episode": 1,
+    "overview": "Rickovi ľudia doputovali do mesta Terminus, ktoré je na mapách a tabuliach označované ako posledné miesto záchrany a spásy pre všetkých, čo prežili zombie apokalypsu. Privítali ich spočiatku prívetiví obyvatelia. Návštevníci však pocítia vo vzduchu niečo zvláštne a znepokojivé. Je všetko naozaj také, ako sa na prvý pohľad javí?"
+   },
+   {
+    "id": "tt1520211:5:2",
+    "title": "Živí mŕtvi V. (2)",
+    "season": 5,
+    "episode": 2,
+    "overview": "Rickova skupina našla miesto, kde by mohli chvíľu zostať. Kostol vyzerá bezpečne, ale kňazovi sa zrejme veriť nedá. Skupinu navyše niekto sleduje."
+   },
+   {
+    "id": "tt1520211:5:3",
+    "title": "Živí mŕtvi V. (3)",
+    "season": 5,
+    "episode": 3,
+    "overview": "Rickova skupina našla pred kostolom Boba, ktorý im povedal o Garethovi a ostatných. A Rick naplánoval pomstu."
+   },
+   {
+    "id": "tt1520211:5:4",
+    "title": "Živí mŕtvi V. (4)",
+    "season": 5,
+    "episode": 4,
+    "overview": "Beth sa prebrala v nemocnici, ktorú vedie skupina policajtov so ženou menom Dawn na čele. Beth teraz musí splatiť svoj dlh."
+   },
+   {
+    "id": "tt1520211:5:5",
+    "title": "Živí mŕtvi V. (5)",
+    "season": 5,
+    "episode": 5,
+    "overview": "Abrahamova skupina sa vydá na cestu do Washingtonu autobusom, ale hneď po odjazde havarujú. Všetci prežijú, ale musia pokračovať pešky. Skupina narazí na mestečko a utáboria sa s miestnom kníhkupectve. Abraham sa nechce zdržiavať a plánuje pokračovať hasičským autom, ale to sa cestou pokazí a navyše im v ceste stoja tisícky chodiacich zombie."
+   },
+   {
+    "id": "tt1520211:5:6",
+    "title": "Živí mŕtvi V. (6)",
+    "season": 5,
+    "episode": 6,
+    "overview": "Daryl s Carol sledujú auto, v ktorom podľa všetkého odišla Beth až do Atlanty. Dúfajú, že ju tam nájdu spolu s jej únoscami. Čoskoro sa dostávajú do nemocnice, v ktorej je Beth, čo ovšem zatiaľ nevedia..."
+   },
+   {
+    "id": "tt1520211:5:7",
+    "title": "Živí mŕtvi V. (7)",
+    "season": 5,
+    "episode": 7,
+    "overview": "Carl s Michonne a otec Gabriel strážia kostol, zatiaľ čo Rick podniká záchrannú akciu do Atlanty. Abrahamova skupina sa musí vyrovnávať s krutou pravdou, ktorú im Eugene nedávno prezradil a musia ju prijať..."
+   },
+   {
+    "id": "tt1520211:5:8",
+    "title": "Živí mŕtvi V. (8)",
+    "season": 5,
+    "episode": 8,
+    "overview": "Rickova skupina sa pokúša zachrániť Beth aj Carol. Obidve sú momentálne držané v nemocnici Grady Memorial, ktorú vedie Dawnová. Rick chce, aby všetko prebehlo bez ďalšieho krviprelievania. Lenže otázkou je, či se jeho zbožné prianie splní..."
+   },
+   {
+    "id": "tt1520211:5:9",
+    "title": "Živí mŕtvi V. (9)",
+    "season": 5,
+    "episode": 9,
+    "overview": "Skupina sa snaží márne vyrovnať s udalosťami, ktoré sa odohrali v nemocnici Grady Memorial. Rick, Tyreese, Glenn a Michonne berú Noaha na cestu do jeho rodiska blízko Richmondu vo Virginii, aby zistil, či sú jeho priatelia a rodina nažive a v bezpečí. To čo objavia bude niečo, čo z nich nikto nečakal a dôjde k niečomu mnohonásobne horšiemu."
+   },
+   {
+    "id": "tt1520211:5:10",
+    "title": "Živí mŕtvi V. (10)",
+    "season": 5,
+    "episode": 10,
+    "overview": "Skupina pokračuje v ceste do Washingtonu, ale vôbec to nemá jednoduché. Sú bez jedla,pitia a naviac sa im rozbije dodávka a musia tak ísť peši. Ďalej budu musieť čeliť väčšej skupine chodcov a mnohí členovia skupiny sa stále nedokážu vyrovnať s nedávnymi stratami. Čoskoro ich čaká skutočná búrka..."
+   },
+   {
+    "id": "tt1520211:5:11",
+    "title": "Živí mŕtvi V. (11)",
+    "season": 5,
+    "episode": 11,
+    "overview": "Skupina je zaskočená s príchodom Aarona, ktorý tvrdí, že ich môže zaviesť do Alexandrie, kde je bezpečná zóna. Rick neverí, že je niečo také vôbec možné a vidí v tom len ďalšiu pascu po skúsenostiach s Woodbury a Terminusom..."
+   },
+   {
+    "id": "tt1520211:5:12",
+    "title": "Živí mŕtvi V. (12)",
+    "season": 5,
+    "episode": 12,
+    "overview": "Rick so skupinou prichádzajú do Alexandrie. Začínajú sa ubytovávať a zvykajú si na nové, neznáme prostredie. Niektorí si zvykajú rýchlo, ale iní sa nedokážu usadiť a vrátiť sa do života podobného tomu, ktorý viedli pred apokalypsou..."
+   },
+   {
+    "id": "tt1520211:5:13",
+    "title": "Časť 13",
+    "season": 5,
+    "episode": 13,
+    "overview": "Deanna uspořádala večírek pro nově příchozí, ale Rickova skupina z toho není moc nadšená. Největší problém mají ti, kteří se stále nemohou začlenit.Rickova skupina oddychuje v bezpečí mesta Alexandria, za múrmi ktorého vládne mier a pokojne tu nažívajú rodiny s deťmi. Vystrašení z prežitých hrôz a zážitkov, v ktorých šlo zakaždým o život, sa Sasha, Rick, Daryl a Carol len ťažko adaptujú do normálneho, obyčajného života, v ktorom im nehrozí smrteľné nebezpečenstvo na každom kroku."
+   },
+   {
+    "id": "tt1520211:5:14",
+    "title": "Živí mŕtvi V. (14)",
+    "season": 5,
+    "episode": 14,
+    "overview": "Glenn, Tara, Noah, Aiden, Nicholas a Eugene vyrážajú na výpravu do skladu s elektronikou. Aiden sa od poslednej výpravy upokojil a dáva na Glennove rady. Všetko ide dobre, skupina si obzrie sklad a zistí, že predným východom von nesmú."
+   },
+   {
+    "id": "tt1520211:5:15",
+    "title": "Živí mŕtvi V. (15)",
+    "season": 5,
+    "episode": 15,
+    "overview": "Deanna s rodinou trúchlia nad tragickou stratou Aidena, z ktorej sú vinní Glenn a Noah. Daryl spoločne s Aaronom sa vyberajú hľadať ďalších preživší, ale narazí na nečakané ťažkosti. Napätie medzi Rickom a Petom naďalej stúpa a čoskoro sa dočká nečakaného a rýchleho spádu."
+   },
+   {
+    "id": "tt1520211:5:16",
+    "title": "Živí mŕtvi V. (16)",
+    "season": 5,
+    "episode": 16,
+    "overview": "Obyvatelia Alexandrie musia rozhodnúť, čo urobia s Rickom, ktorý napadnutím Peta prekročil hranice. Daryl s Aronom pri hľadaní ďalších preživšich narazia na známu tvár."
+   },
+   {
+    "id": "tt1520211:6:1",
+    "title": "Živí mŕtvi VI. (1)",
+    "season": 6,
+    "episode": 1,
+    "overview": "Morgan si začína zvykať na nový domov v bezpečnej zóne v Alexandrii, lenže pokoj nepotrvá dlho. Krátko potom totiž skupina zistí, že sa blízko ich úkrytu skrýva neuveriteľné množstvo chodcov, ktoré bude treba zastaviť skôr, než bude neskoro."
+   },
+   {
+    "id": "tt1520211:6:2",
+    "title": "Živí mŕtvi VI. (2)",
+    "season": 6,
+    "episode": 2,
+    "overview": "Pokojný deň v Alexandrii narúša veľká skupina vlkov, ktorí útočia na mesto a snažia sa zabiť všetko, čo dýcha. Nečakanou zbraňou je kamión, ktorý naruší múr a štruktúru veže a zároveň spôsobí mohutné trúbenie v celom okolí, ktoré pravdepodobne priláka pozornosť chodcov, ktorí boli na ceste preč. Carol v sebe prebúdza pud sebazáchovy a bojovnosti, ktoré nakoniec pomôžu miesto ochrániť. Jej jediným protivníkom sa zdá byť Morgan, ktorý nechce za žiadnu cenu nikoho zabiť."
+   },
+   {
+    "id": "tt1520211:6:3",
+    "title": "Živí mŕtvi VI. (3)",
+    "season": 6,
+    "episode": 3,
+    "overview": "Glenn a ostatní sa musia rýchlo dostať domov. Horda sa k nim pomaly blíži. Za všetko môže trúbenie kamiónu, ktorý ich láka späť. Behom cesty sú však Annie a Scott zranení natoľko, že celú skupinu extrémne spomaľujú. Spoločne s Nicholasom chcú založiť požiar na streche."
+   },
+   {
+    "id": "tt1520211:6:4",
+    "title": "Živí mŕtvi VI. (4)",
+    "season": 6,
+    "episode": 4,
+    "overview": "Potom, čo Morgan stratí milovaných členov rodiny, stáva sa z neho vraždiace monštrum. Zabíja chodcov a dokonca i nevinných ľudí. Behom cesty sa dostáva k chalupe s ovocím a snaží sa zabiť jeho majiteľa. Eastman nakoniec presvedčí Morgana o jeho kódexe, že nemusí zabíjať. Postupom času sa Morgan učí nové bojové umenie. Ovšem jedného dňa je vďaka nepozornosti Eastman smrteľne zranený a umiera. Morgan sa teraz vydáva na cestu, aby dokázal, že svoj život naozaj zmenil."
+   },
+   {
+    "id": "tt1520211:6:5",
+    "title": "Živí mŕtvi VI. (5)",
+    "season": 6,
+    "episode": 5,
+    "overview": "Rick sa s vypätím síl vracia do Alexandrie. Horda chodcov teraz oblieha jej múry. Na komunitu prišiel strach a Rick musí všetkých motivovať, aby mali silu bojovať. Aaron a Maggie idú hľadať Glenna. Musia ale použiť kanál, ktorý vedie pod mestom, aby sa vyhli obrovskej horde pred bránami. Keď už vedia, že cesta von neexistuje, Maggie prezrádza, že je tehotná. Rick dodáva Deanne silu, aby mohla viesť svojich ľudí do bezpečia. Súčasne sa Jassie a Rick zbližujú."
+   },
+   {
+    "id": "tt1520211:6:6",
+    "title": "Živí mŕtvi VI. (6)",
+    "season": 6,
+    "episode": 6,
+    "overview": "Po opustení hordy sú Daryl, Sasha a Abraham napadnutí neznámymi útočníkmi. To má za následok ich rozdelenie. Daryl je uprostred lesa zajatý mužom a dvoma ženami, zatiaľ čo Sasha a Abraham sú uväznení v jednom z domov v meste. Medzitým sa Darylovi podarí utiecť, ale keď sa trojica, ktorá ho väznila , dostáva do problémov, pomôže im. Následne sa vydajú do mesta. Behom cesty je Daryl zradený a okradnutý o motorku a kušu."
+   },
+   {
+    "id": "tt1520211:6:7",
+    "title": "Živí mŕtvi VI. (7)",
+    "season": 6,
+    "episode": 7,
+    "overview": "Keď je Nicholas zožraný skupinou chodcov, dostáva sa Gleen pod kontajner do bezpečia. Kryt opustí až vo chvíli, keď sú chodci preč a on môže volne odísť. V tom okamžiku stretáva Enid na streche, ktorá mu chce ale utiecť. Keď ju dobehne, presvedčí ju, aby sa s ním vrátila do Alexandrie. Medzitým v komunite sa do sporu dostáva Carol a Morgan, pretože tuší, že Morgan niekoho ukrýva v pivnici. Súčasne sa rúca veža, ktorá dopadá na stenu, čo umožní prechod chodcom dovnútra."
+   },
+   {
+    "id": "tt1520211:6:8",
+    "title": "Živí mŕtvi VI. (8)",
+    "season": 6,
+    "episode": 8,
+    "overview": "Obrana Alexandrie je vážne prelomená a horda chodcov zabije všetko, čo stojí v ich ceste. Rick nariaďuje všetkým, aby sa dostali dovnútra domu, čo ich aspoň na chvíľu od chodcov zachráni. Deanna je pri výpade ťažko zranená a je úplne isté, že je odsúdená k smrti. Medzitým Denise vedie zaujímavú diskusiu so zajatým vlkom. Keď sa dole dostáva aj Carol, tak vlk v zmätku uniká. Súčasne Rick vymýšľa plán, ako sa dostať cez tlupu..."
+   },
+   {
+    "id": "tt1520211:6:9",
+    "title": "Živí mŕtvi VI. (9)",
+    "season": 6,
+    "episode": 9,
+    "overview": "Daryl, Abraham a Sasha čelia skupine „Spasiteľov“. V Alexandrii sa Rick a jeho skupina snaží predrať skrz hordu chodcov. Súčasne Denisa je unesená Vlkom, ktorý chce z Alexandrie utiecť. V ich ceste ale takisto stojí množstvo chodcov..."
+   },
+   {
+    "id": "tt1520211:6:10",
+    "title": "Živí mŕtvi VI. (10)",
+    "season": 6,
+    "episode": 10,
+    "overview": "Rick a Daryl opúšťajú Alexandriu v snahe nájsť nejaké zásoby, ktoré by sa mohli hodiť. Po ceste narazia na sklad, v ktorom stojí nákladiak plný všemožných vecí vrátane pitia a jedla. Keď sa s nákladiakom zastavia na benzínovej pumpe, stretávajú chlapíka pod prezývkou Ježíš. Pomocou ľsti im nákladiak ukradne."
+   },
+   {
+    "id": "tt1520211:6:11",
+    "title": "Živí mŕtvi VI. (11)",
+    "season": 6,
+    "episode": 11,
+    "overview": "Záhadný muž Paul Rovia, ktorý si hovorí Ježíš, ešte neodhalil všetky svoje tajomstvá. Ricka a jeho skupinu zavedie do mierumilovnej komunity Hilltop, aby s jej obyvateľmi uzavrel dohodu o výmennom obchode a dodal im lieky a muníciu za potraviny. Pri odchode im člen komunity Ethan prezradí, že celú ich kolóniu ovládajú Negan a jeho Spasitelia, ktorým musia odovzdať polovicu svojej produkcie potravín ako výpalné, aby im neublížili a nechali ich pokojne žiť..."
+   },
+   {
+    "id": "tt1520211:6:12",
+    "title": "Časť 12",
+    "season": 6,
+    "episode": 12,
+    "overview": "Rickova skupina uzavrela s obyvateľmi kolónie Hilltop dohodu – zbavia ich teroru brutálnych výpalníkov, ktorí si hovoria Spasitelia a okrádajú ich o úrodu. Odmenou za to, že ich zlikvidujú, získa Alexandria pravidelný prísun potravín. Rick pripraví útok na základňu Spasiteľov, ale v divokej prestrelke nevychádza všetko podľa plánu. Morgan sa odmieta zapojiť do zabíjania a Carol chce zabrániť Maggie, aby sa zapojila do boja. Farár Gabirel Stokes sa chce obetovať, keď dvoch členov ich skupiny zaujmú nepriatelia."
+   },
+   {
+    "id": "tt1520211:6:13",
+    "title": "Živí mŕtvi VI. (13)",
+    "season": 6,
+    "episode": 13,
+    "overview": "Skupina Spasiteľov vedie obidve ženy do bezpečného domu, kde sa môžu všetci schovať. Zároveň si na ich pozíciu volajú posily z hlavnej skupiny. Paula a Rick sa musia dohovoriť, za akých podmienok vykonajú výmenu zajatcov. Ale ešte než dôjde k výmene, všetko do rúk berie Carol a Maggie, ktoré svojich nepriateľov premôžu. Dokonca si poradia aj s prichádzajúcimi posilami. Keď chcú z objektu utiecť, narazia na Ricka a ostatných..."
+   },
+   {
+    "id": "tt1520211:6:14",
+    "title": "Živí mŕtvi VI. (14)",
+    "season": 6,
+    "episode": 14,
+    "overview": "Denisa prehovára Daryla, aby sa pripojil k nej a Rosite na cestu do lekárne. Keď prichádzajú na miesto, tak tam skutočne nachádzajú lekáreň s plno liekmi. Pri ceste domov sú ale prepadnutý skupinou Spasiteľov. Jeden z nich použije Darylovu kušu, aby usmrtil Denisu. Našťastie pre Daryla a Rositu ich zachraňuje Abraham a Eugene. Medzitým sa Carol rozhoduje, že opustí Alexandriu a pôjde svojou vlastnou cestou."
+   },
+   {
+    "id": "tt1520211:6:15",
+    "title": "Živí mŕtvi VI. (15)",
+    "season": 6,
+    "episode": 15,
+    "overview": "Carol opustí komunitu a mieri preč. Po ceste ale narazí na päť Spasiteľov, ktorí ju zastavia a vyhrážajú sa jej. Carol sa nezľakne a skoro všetkých sama pozabíja. Daryl vyráža na motorke v snahe nájsť Dwighta, ktorý zabil Denise. Za ním sa vydávajú Glenn, Michonne a Rosita..."
+   },
+   {
+    "id": "tt1520211:6:16",
+    "title": "Živí mŕtvi VI. (16)",
+    "season": 6,
+    "episode": 16,
+    "overview": "Rick a spol vyrážajú kvôli Maggie za doktorom. Aby neohrozili dieťa, musia ihneď odísť. K ich nešťastiu na každej ceste do Hilltopu čakajú Spasitelia, ktorí im bránia prejsť ďalej. Za týchto okolností musia vymyslieť nový plán."
+   },
+   {
+    "id": "tt1520211:7:1",
+    "title": "Živí mŕtvi VII. (1)",
+    "season": 7,
+    "episode": 1,
+    "overview": "Negan a jeho muži zajali Rickovú skupinu, ktorá sa snažila dopraviť tehotnú Maggie k lekárovi. Negan pritom dáva všetkým spoznať, kto je tu pánom..."
+   },
+   {
+    "id": "tt1520211:7:2",
+    "title": "Živí mŕtvi VII. (2)",
+    "season": 7,
+    "episode": 2,
+    "overview": "Carol a Morgan sú privedení do komunity, ktorá sa oficiálne nazýva Kráľovstvo. Skupinu miestnych vedie kráľ Ezekiel, ktorého pravou rukou je živý tiger..."
+   },
+   {
+    "id": "tt1520211:7:3",
+    "title": "Živí mŕtvi VII. (3)",
+    "season": 7,
+    "episode": 3,
+    "overview": "Dwight sa pokúša násilím zlomiť Daryla, ktorý sa nechce podriadiť Neganovi. Koľko toho ale Daryl dokáže zniesť a zostať pritom nažive?"
+   },
+   {
+    "id": "tt1520211:7:4",
+    "title": "Živí mŕtvi VII. (4)",
+    "season": 7,
+    "episode": 4,
+    "overview": "Spasitelia prišli do Alexandrie o niekoľko dní skôr a začali si brať všetko, čo chceli. Negan si chcel vziať aj všetky zbrane, ale dve chýbajú. Ak sa zbrane nenájdu, niekto zomrie..."
+   },
+   {
+    "id": "tt1520211:7:5",
+    "title": "Živí mŕtvi VII. (5)",
+    "season": 7,
+    "episode": 5,
+    "overview": "Maggie a Sasha prebývajú dočasne v Hilltope. Vzhľadom k tomu, ako je na tom Maggie zdravotne, by sa tu mali zdržať oveľa dlhšie. S tým však nesúhlasí Gregory..."
+   },
+   {
+    "id": "tt1520211:7:6",
+    "title": "Živí mŕtvi VII. (6)",
+    "season": 7,
+    "episode": 6,
+    "overview": "Tara a Heath sa dostali pri hľadaní zásob až na pobrežie, kde ich rozdelili mŕtvy. Tara sa takmer utopila v rieke, no zachránilo ju dievča z jednej osady, ktorá sidlí pri mori a Tarina prítomnosť sa tamojším ľuďom nepáči..."
+   },
+   {
+    "id": "tt1520211:7:7",
+    "title": "Živí mŕtvi VII. (7)",
+    "season": 7,
+    "episode": 7,
+    "overview": "Carl sa pomocou dodávky, kde nakladali Spasitelia zásoby dostal až do Neganova tábora s cieľom Negana zabiť. Musí ale počítať s tým, že každý dobrý skutok je po zásluhe potrestaný..."
+   },
+   {
+    "id": "tt1520211:7:8",
+    "title": "Živí mŕtvi VII. (8)",
+    "season": 7,
+    "episode": 8,
+    "overview": "Negan si užíva pohodlie Alexandrie, zatiaľ čo Rick a Aaron zúfalo zháňajú niečo, čo by mohli Spasiteľom dať. Spencer sa rozhodol využiť neprítomnosti Ricka a snaží sa Negana presvedčiť, aby mu odovzdal vedenie v Alexandrii..."
+   },
+   {
+    "id": "tt1520211:7:9",
+    "title": "Živí mŕtvi VII. (9)",
+    "season": 7,
+    "episode": 9,
+    "overview": "Gabriel zmizol z Alexandrie i s väčšinou zásob potravín a zbraní. Rick sa snaží dohodnúť s ostatnými o spoločnom postupe v boji proti Spasiteľom..."
+   },
+   {
+    "id": "tt1520211:7:10",
+    "title": "Živí mŕtvi VII. (10)",
+    "season": 7,
+    "episode": 10,
+    "overview": "Rick a niekoľko jeho ľudí padlo do pasce akejsi neznámej skupiny, ktorá nevyzerá moc priateľsky. Rick ale nezaháľa a okamžite ich vyzýva k boju proti Spasiteľom..."
+   },
+   {
+    "id": "tt1520211:7:11",
+    "title": "Živí mŕtvi VII. (11)",
+    "season": 7,
+    "episode": 11,
+    "overview": "Negan zistil, že Daryl utiekol a okrem neho ušla aj jeho manželka. Dwight má za úlohu ju nájsť a doviezť späť..."
+   },
+   {
+    "id": "tt1520211:7:12",
+    "title": "Živí mŕtvi VII. (12)",
+    "season": 7,
+    "episode": 12,
+    "overview": "Rick a Michonne sú na niekoľkodňovom love za zbraňami a jedlom, no nič sa im nedarí nájsť. Až nakoniec objavia poklad, lenže cesta k nemu vedie cez obrovské množstvo mŕtvych..."
+   },
+   {
+    "id": "tt1520211:7:13",
+    "title": "Živí mŕtvi VII. (13)",
+    "season": 7,
+    "episode": 13,
+    "overview": "Rick vymyslel plán, ktorým donúti Ezekiela k boju proti Spasiteľom. Ten však nevyjde na sto percent a zlé výpočty stoja život niekoho veľmi dôležitého..."
+   },
+   {
+    "id": "tt1520211:7:14",
+    "title": "Živí mŕtvi VII. (14)",
+    "season": 7,
+    "episode": 14,
+    "overview": "V Hilltope sa ľudia pripravujú k boju, no Sasha sa pripravuje na vlastnú bitku. Má v pláne zabiť Negana a čoskoro si nájde nečakaného spojenca..."
+   },
+   {
+    "id": "tt1520211:7:15",
+    "title": "Živí mŕtvi VII. (15)",
+    "season": 7,
+    "episode": 15,
+    "overview": "Rickovi ľudia sa vydali na pobrežie, aby v novo objavenej osade pri mori zohnali zbrane, ktoré im pomôžu získať spojencov pre boj proti Spasiteľom. Lenže Tara sľúbila, že o Prímorských nikomu nepovie..."
+   },
+   {
+    "id": "tt1520211:7:16",
+    "title": "Živí mŕtvi VII. (16)",
+    "season": 7,
+    "episode": 16,
+    "overview": "Rick sa pripravuje na bitku proti Neganovi. Ten ale o ich vzbure vie a chystá sa ju čoskoro ukončiť. Neganovi pomáhajú Eugene a Sasha. Kto nakoniec túto bitku vyhrá je otázne..."
+   },
+   {
+    "id": "tt1520211:8:1",
+    "title": "Živí mŕtvi VIII. (1)",
+    "season": 8,
+    "episode": 1,
+    "overview": "Ľudia z Alexandrie, Hilltopu a Kráľovstva sa rozhodli ísť do boja proti Záchrancom. Nikto z vodcov týchto osád nepochybuje o tom, že uspejú, no skutočne im ich plán vyjde?"
+   },
+   {
+    "id": "tt1520211:8:2",
+    "title": "Živí mŕtvi VIII. (2)",
+    "season": 8,
+    "episode": 2,
+    "overview": "Útoky na Spasiteľov pokračujú. Ľudia z Alexandrie, Hilltopu a Kráľovstva sa rozdelili do skupín a vybrali sa k základniam Spasiteľov. Ich cieľom je všetkých zlikvidovať a neutrpieť pri tom príliš veľa strát..."
+   },
+   {
+    "id": "tt1520211:8:3",
+    "title": "Živí mŕtvi VIII. (3)",
+    "season": 8,
+    "episode": 3,
+    "overview": "Ježiš sa rozhodol vziať väčšiu skupinu záchrancov ako zajatcov, ale Tara a Morgan s tým nesúhlasia. Ježiš si je istý tým, že ho Maggie podporí a že robí dobre. Dôjde ale naozaj na jeho slová?"
+   },
+   {
+    "id": "tt1520211:8:4",
+    "title": "Živí mŕtvi VIII. (4)",
+    "season": 8,
+    "episode": 4,
+    "overview": "Záchrancovia zabili všetkých bojovníkov z Kráľovstva okrem Ezekiela, ktorý jediný prežil tento masaker, no je zranený a začínajú ho ohrozovať oživené mŕtvoly jeho vlastných ľudí..."
+   },
+   {
+    "id": "tt1520211:8:5",
+    "title": "Živí mŕtvi VIII. (5)",
+    "season": 8,
+    "episode": 5,
+    "overview": "Na útočisko zaútočil Rick a jeho ľudia. Základňa je obklopená mŕtvymi a Negan je uväznený v prívese s Gabrielom. Nikto nevie, či je Negan stále nažive a ľudia spasitelia sa začínajú búriť..."
+   },
+   {
+    "id": "tt1520211:8:6",
+    "title": "Živí mŕtvi VIII. (6)",
+    "season": 8,
+    "episode": 6,
+    "overview": "Prvá fáza útoku na Spasiteľov je na konci. Maggie, Carol a Rick sa vzájomne informovali o priebehu svojich akcií. Teraz musia dva dni počkať a potom sa stretnú..."
+   },
+   {
+    "id": "tt1520211:8:7",
+    "title": "Živí mŕtvi VIII. (7)",
+    "season": 8,
+    "episode": 7,
+    "overview": "Útočisko je obklopené mŕtvymi, ale Darylovi s Tarou to nestačí. Chcú si byť istí, že Negan padne, preto mŕtvym pomôžu dostať sa dovnútra Útočiska..."
+   },
+   {
+    "id": "tt1520211:8:8",
+    "title": "Živí mŕtvi VIII. (8)",
+    "season": 8,
+    "episode": 8,
+    "overview": "Spasitelia oslobodili Útočisko a vydali sa do Alexandrie, Hilltopu a Kráľovstva, aby sa pomstili. Negan mieri samozrejme za Rickom, ale v Alexandrii nájde len Carla, ktorý ponúka svoj život výmenou za mier..."
+   },
+   {
+    "id": "tt1520211:8:9",
+    "title": "Živí mŕtvi VIII. (9)",
+    "season": 8,
+    "episode": 9,
+    "overview": "Carl bol uhryznutý mŕtvymi a Rickovi nezostáva nič iné, než sa so synom rozlúčiť. Zároveň je ale potrebné ochrániť zvyšok obyvateľov Alexandrie a dostať ich do Hilltopu..."
+   },
+   {
+    "id": "tt1520211:8:10",
+    "title": "Živí mŕtvi VIII. (10)",
+    "season": 8,
+    "episode": 10,
+    "overview": "Rick a Michonne pochovali Carla a ich ďalšie kroky vedú do Hilltopu. Cestou sa dvojica zastaví ešte na smetisku, kde sú ale všetci mŕtvi, čo Rick neočakával..."
+   },
+   {
+    "id": "tt1520211:8:11",
+    "title": "Živí mŕtvi VIII. (11)",
+    "season": 8,
+    "episode": 11,
+    "overview": "Daryl vedie ľudí z Alexandrie do Hilltopu, ale všetky prístupové cesty sú strážené. Dwight mu radí, aby sa vybrali náhradnou cestou cez močiare. Stojí však skutočne na ich strane, alebo sa ich snaží vlákať do pasce?"
+   },
+   {
+    "id": "tt1520211:8:12",
+    "title": "Živí mŕtvi VIII. (12)",
+    "season": 8,
+    "episode": 12,
+    "overview": "Negan sa rozhodol napadnúť Hilltop a ľudí tam nakaziť krvou mŕtvych, do ktorej si namočili zbrane. Plán mu ale prekazí Rick, keď ho oddelí od zvyšku kolóny, ktorá má namierené na Hilltop..."
+   },
+   {
+    "id": "tt1520211:8:13",
+    "title": "Živí mŕtvi VIII. (13)",
+    "season": 8,
+    "episode": 13,
+    "overview": "Záchrancovia v noci zaútočili na Hilltop, ale Maggie dokázala mesto ubrániť. Niekoľko ľudí zomrelo a niekoľko ich bolo zranených zbraňami nakazenými krvou mŕtvych. Nikto v Hilltopu netuší, že zranení ľudia sú časované bomby..."
+   },
+   {
+    "id": "tt1520211:8:14",
+    "title": "Živí mŕtvi VIII. (14)",
+    "season": 8,
+    "episode": 14,
+    "overview": "Rick, Morgan a Carol pátrajú po utečených Spasiteľoch, s ktorými ušiel aj Henry. Kým Carol sleduje stopy Henryho, Morgan a Rick doháňajú Spasiteľov..."
+   },
+   {
+    "id": "tt1520211:8:15",
+    "title": "Živí mŕtvi VIII. (15)",
+    "season": 8,
+    "episode": 15,
+    "overview": "Negan sa vrátil do Útočiska, ale Simon a Dwight o tom nemajú ani tušenia. Dokáže sa Negan vrátiť k moci, alebo je medzi Spasiteľmi viac ľudí, ktorí nesúhlasia s jeho politikou?"
+   },
+   {
+    "id": "tt1520211:8:16",
+    "title": "Živí mŕtvi VIII. (16)",
+    "season": 8,
+    "episode": 16,
+    "overview": "Negan vlákal Ricka a jeho ľudí do pasce. Eugene pripravil dostatočné množstvo guliek, ktoré bohato stačia na zabitie všetkých z Hilltopu. Dokáže Rick odhaliť pascu včas, alebo vedie svojich ľudí na smrť?"
+   },
+   {
+    "id": "tt1520211:9:1",
+    "title": "Živí mŕtvi IX. (1)",
+    "season": 9,
+    "episode": 1,
+    "overview": "Pred niekoľkými rokmi sa skončila dlhá vojna dvoch nezmieriteľných táborov - zločinných Spasiteľov pod vedením krutého Negana a mierumilovných obyvateľov Alexandrie, Hilltopu a Kráľovstva, ktorých zjednotila Rickova skupina."
+   },
+   {
+    "id": "tt1520211:9:2",
+    "title": "Živí mŕtvi IX. (2)",
+    "season": 9,
+    "episode": 2,
+    "overview": "Všetky komunity spoja svoje sily, aby obnovili most, ktorý uľahčí komunikáciu a obchod. Na stavenisku je niekto ťažko zranený."
+   },
+   {
+    "id": "tt1520211:9:3",
+    "title": "Živí mŕtvi IX. (3)",
+    "season": 9,
+    "episode": 3,
+    "overview": "Záhadné zmiznutie obyvateľa kempu začína ohrozovať nastolenú rovnováhu. Rick sa snaží zistiť, čo sa stalo, aby zasiahol, skôr než bude neskoro."
+   },
+   {
+    "id": "tt1520211:9:4",
+    "title": "Živí mŕtvi IX. (4)",
+    "season": 9,
+    "episode": 4,
+    "overview": "Rick sa snaží udržať mier a bezpečnosť v komunitách a chrániť budúcnosť, ktorú si kedysi vysníval so svojím nebohým synom Carlom. Dostihnú ho však tiene minulosti."
+   },
+   {
+    "id": "tt1520211:9:5",
+    "title": "Živí mŕtvi IX. (5)",
+    "season": 9,
+    "episode": 5,
+    "overview": "Ťažko zranený Rick sa snaží odlákať stádo zombie preč od Hilltopu, aj keď sa ledva drží na nohách. Aby zachránil priateľov, musí s vypätím posledných síl vyhodiť do vzduchu most. Maggie dorazí do Alexandrie, aby zabila Negana."
+   },
+   {
+    "id": "tt1520211:9:6",
+    "title": "Živí mŕtvi IX. (6)",
+    "season": 9,
+    "episode": 6,
+    "overview": "Komunity sa musia zaobísť bez pomoci Ricka Grimesa, ktorého s ťažkým zranením odviezla helikoptéra na odborné lekárske ošetrenie.Za bezpečnými múrmi svojej komunity stretnú jej obyvatelia nové neznáme tváre a musia sa rozhodnúť, či im budú môcť dôverovať. Uplynulo 6 rokov, čo helikoptéra odviezla Ricka Grimesa s ťažkým zranením, aby mu lekári zachránili život. Medzitým v živote komunít nastali zmeny."
+   },
+   {
+    "id": "tt1520211:9:7",
+    "title": "Živí mŕtvi IX. (7)",
+    "season": 9,
+    "episode": 7,
+    "overview": "Carol vyhľadá pomoc u starého priateľa Daryla, ktorý žije v lese sám so svojím psom. Maggie vedie do Hilltopu novú skupinou preživších, ktorú vedie Magna.Carol a Henry navštívia Daryla v lesnom tábore, kde sa usadil so svojím psom. Carol ho presviedča, aby prišiel do Hilltopu a dozeral na Henryho, ktorý sa chce vyučiť za kováča."
+   },
+   {
+    "id": "tt1520211:9:8",
+    "title": "Živí mŕtvi IX. (8)",
+    "season": 9,
+    "episode": 8,
+    "overview": "Je možné, že zombie sa evolučne vyvíjajú? Alebo je všetko inak a na scénu prichádzajú Našepkávači - divosi s maskami, ukrytí v stádach chodiacich mŕtvol.Michonne nie je v Hilltope vítaná. Za posledných šesť rokov sa totiž odohrali udalosti, ktoré rozdelili a rozhádali komunity. Negan zistí, je dvere jeho cely nie sú dobre zabezpečené a mohol by ujsť. Má neočakávanú šancu získať slobodu."
+   },
+   {
+    "id": "tt1520211:9:9",
+    "title": "Živí mŕtvi IX. (9)",
+    "season": 9,
+    "episode": 9,
+    "overview": "Michonne s osadníkmi sa vracajú do Hilltopu, keď narazia na skupinu chodcov. Obkľúčia ich a snažia sa zistiť, či niektorí z nich nie sú Našepkávači. Negan utečie zo svojej cely a pokúsi sa dostať preč z Alexandrie, ale zastaví ho Judith. Pocit nečakane získanej slobody dovedie Negana k prekvapujúcemu rozhodnutiu."
+   },
+   {
+    "id": "tt1520211:9:10",
+    "title": "Živí mŕtvi IX. (10)",
+    "season": 9,
+    "episode": 10,
+    "overview": "Zajatci alebo utečenci? K bránam Hilltopu prichádza vodkyňa skupiny maskovaných divochov, ktorí sa skrývajú v stádach zombie a neustále niečo šepkajú. Pátracia skupina vyrazí na odvážnu misiu s cieľom nájsť dvoch nezvestných priateľov."
+   },
+   {
+    "id": "tt1520211:9:11",
+    "title": "Živí mŕtvi IX. (11)",
+    "season": 9,
+    "episode": 11,
+    "overview": "Maskovaní divosi Našepkávači vedení Alfou vyjednávajú s obyvateľmi Hilltopu a navrhujú im výmenu - vrátia im unesených osadníkov Luka a Aldena, ak im oni vydajú Lydiu. Obyvatelia Kráľovstva vyrážajú na lov.Daryl a Alpha rokujú o prepustení Lydie. Keďže Alpha uniesla Luka s Aldenom, Daryl nemá inú možnosť, než súhlasiť s výmenným obchodom."
+   },
+   {
+    "id": "tt1520211:9:12",
+    "title": "Živí mŕtvi IX. (12)",
+    "season": 9,
+    "episode": 12,
+    "overview": "V Alexandrii sa snažia zmierniť vnútorné napätie, pre ktoré hrozí vnútorný rozpad. Nazrieme do komunity Našepkávačovov a spoznáme ich tajomstvá. Misia pre záchranu Henryho môže mať smrteľné následky.Kým Henry z Hilltopu prenasleduje Našepkávačov, Daryl a Connie sa ho snažia včas dohnať a zabrániť nešťastiu."
+   },
+   {
+    "id": "tt1520211:9:13",
+    "title": "Živí mŕtvi IX. (13)",
+    "season": 9,
+    "episode": 13,
+    "overview": "Daryl, Connie, Lydia a Henry utekajú pred Našepkávačmi, ktorí sa ešte len spamätávajú z útoku zombie. Alpha vyšle svojho zástupcu a najlepšieho bojovníka Betu, aby utečencov prenasledoval. Chce získať späť, čo jej patrí, aj keby musela dcéru Lydiu vykúpiť krvou. Utečenci hľadajú útočisko v dome na kopci, aby ho nedosiahli stáda zombie."
+   },
+   {
+    "id": "tt1520211:9:14",
+    "title": "Živí mŕtvi IX. (14)",
+    "season": 9,
+    "episode": 14,
+    "overview": "Daryl a jeho skupina dorazia k bránam Alexandrie a žiadajú pomoc. Michonne si spomenie na dávny zážitok, ktorý by najradšej vymazala z pamäti.V spomienkach vidíme, ako Michonne s Darylom premýšľajú o Rickovom zmiznutí a jeho pravdepodobnej smrti."
+   },
+   {
+    "id": "tt1520211:9:15",
+    "title": "Živí mŕtvi IX. (15)",
+    "season": 9,
+    "episode": 15,
+    "overview": "Všetky komunity chcú spoločne budovať civilizovaný svet. Alexandria, Kráľovstvo, Hilltop a Oceanside sa zídu, aby otvorili svoj prvý spoločný Jarmok a oslávili nové zajtrajšky. Netušia, že tento krehký mier je len tichom pred búrkou a práve sa na nich ženie ďalšia hrozba."
+   },
+   {
+    "id": "tt1520211:9:16",
+    "title": "Živí mŕtvi IX. (16)",
+    "season": 9,
+    "episode": 16,
+    "overview": "Po obrovských stratách, ktoré utŕžili po útoku Našepkávačov, sa všetky komunity musia pripraviť na ďalšie blížiace sa nebezpečenstvo - dlhú a úmornú snehovú búrku. Kým jedna skupina sa pokúša vyrovnať s nepriateľom vo vlastných radoch, druhá musí urobiť rozhodnutie o živote a smrti."
+   },
+   {
+    "id": "tt1520211:10:1",
+    "title": "Živí mŕtvi X. (1)",
+    "season": 10,
+    "episode": 1,
+    "overview": "Na začiatku desiateho radu pokračuje skupina Oceanside v preventívnom tréningu. Hrdinovia sa snažia udržať svoju víziu civilizácie a napätie medzi nimi rastie."
+   },
+   {
+    "id": "tt1520211:10:2",
+    "title": "Živí mŕtvi X. (2)",
+    "season": 10,
+    "episode": 2,
+    "overview": "Vo flashbacku je odhalený pôvod Alfy a Bety; Alfa sa snaží pomôcť Lýdii pripraviť sa na cestu s mŕtvymi; našeptávači vytvárajú stáda."
+   },
+   {
+    "id": "tt1520211:10:3",
+    "title": "Živí mŕtvi X. (3)",
+    "season": 10,
+    "episode": 3,
+    "overview": "Hrozba vedie k paranoji, ktorá zachváti Alexandriu. Carol medzitým bojuje s potrebou sa pomstiť."
+   },
+   {
+    "id": "tt1520211:10:4",
+    "title": "Živí mŕtvi X. (4)",
+    "season": 10,
+    "episode": 4,
+    "overview": "Stále paranoidní obyvatelia Alexandrie sa rozčúlia a svoj strach si vybijú na Neganovi. Medzitým v Hilltope skupina rieši nečakaný problém ohľadom bezpečnosti."
+   },
+   {
+    "id": "tt1520211:10:5",
+    "title": "Živí mŕtvi X. (5)",
+    "season": 10,
+    "episode": 5,
+    "overview": "Z Hilltopu sa strácajú zásoby, Negan je zbožňovaný obyvateľom Alexandrie a Ezekiel má tajomstvo."
+   },
+   {
+    "id": "tt1520211:10:6",
+    "title": "Živí mŕtvi X. (6)",
+    "season": 10,
+    "episode": 6,
+    "overview": "Carol a Daryl sa spoločne vydávajú na misiu, zatiaľ čo Siddiq sa snaží vyriešiť záhadu."
+   },
+   {
+    "id": "tt1520211:10:7",
+    "title": "Živí mŕtvi X. (7)",
+    "season": 10,
+    "episode": 7,
+    "overview": "Daryl sa po Caroline neustálom nátlaku cíti stále nesvoj, zatiaľ čo Alfa a Beta si začínajú všímať podivné postoje v skupine, čo ich vedie k výhradám voči istej osobe."
+   },
+   {
+    "id": "tt1520211:10:8",
+    "title": "Živí mŕtvi X. (8)",
+    "season": 10,
+    "episode": 8,
+    "overview": "Dôjde k hádke, ktorá vyvolá napätie, zatiaľ čo obyvatelia Alexandrie sa vydajú na riskantnú misiu."
+   },
+   {
+    "id": "tt1520211:10:9",
+    "title": "Živí mŕtvi X. (9)",
+    "season": 10,
+    "episode": 9,
+    "overview": "Zhromaždené komunity neochotne rešpektujú nové hranice, ktoré im boli stanovené. Samotná myšlienka, či môže civilizácia prežiť vo svete plnom mŕtvych, visí na vlásku."
+   },
+   {
+    "id": "tt1520211:10:10",
+    "title": "Živí mŕtvi X. (10)",
+    "season": 10,
+    "episode": 10,
+    "overview": "Spojenci musia ochrániť Alexandriu pred hrozbou, ktorá na nich číha zvonku."
+   },
+   {
+    "id": "tt1520211:10:11",
+    "title": "Živí mŕtvi X. (11)",
+    "season": 10,
+    "episode": 11,
+    "overview": "Hrozba smeruje na Hilltop. Po strete Daryla a Lýdie s Alfou sa komunity musia rozhodnúť, či utiecť, alebo bojovať. Medzitým sa Eugenova komunikácia so Stephaniou komplikuje."
+   },
+   {
+    "id": "tt1520211:10:12",
+    "title": "Živí mŕtvi X. (12)",
+    "season": 10,
+    "episode": 12,
+    "overview": "Po útoku na kolóniu Hilltop, na čele ktorej stojí Alfa spolu s Neganom, ide do osady obrovská horda chodcov, zatiaľ čo preživší sú nútení ustúpiť."
+   },
+   {
+    "id": "tt1520211:10:13",
+    "title": "Živí mŕtvi X. (13)",
+    "season": 10,
+    "episode": 13,
+    "overview": "Michonne vezme Virgila späť na jeho tajomný ostrov, aby sa znova stretol so svojou rodinou. Výmenou za to Virgil prisľúbia zbrane, ktoré by mohli ovplyvniť priebeh vojny."
+   },
+   {
+    "id": "tt1520211:10:14",
+    "title": "Živí mŕtvi X. (14)",
+    "season": 10,
+    "episode": 14,
+    "overview": "Hrdinovia a zloduchovia sa vyrovnávajú s následkami požiaru, ku ktorému došlo na Hilltope. Medzitým sa Eugene vydáva so skupinou na cestu za Stephaniou v nádeji, že sa spriatelí s inou civilizáciou."
+   },
+   {
+    "id": "tt1520211:10:15",
+    "title": "Živí mŕtvi X. (15)",
+    "season": 10,
+    "episode": 15,
+    "overview": "Komunity sa pripravujú na záverečnú bitku. Medzitým sa Eugenova skupina stretáva s Princeznou."
+   },
+   {
+    "id": "tt1520211:10:16",
+    "title": "Živí mŕtvi X. (16)",
+    "season": 10,
+    "episode": 16,
+    "overview": "Preživší sa stále vyrovnávajú s hrozným prejavom moci a neochotne rešpektujú novo stanovené hranice. Organizujú sa aj ako domobrana a pripravujú sa na bitku, ktorá je pravdepodobne nevyhnutná."
+   },
+   {
+    "id": "tt1520211:10:17",
+    "title": "Živí mŕtvi X. (17)",
+    "season": 10,
+    "episode": 17,
+    "overview": "Maggie sa k Neganovmu sklamaniu vráti. Skúšky, ktorými si prešla od jeho odchodu, sťažili život jej aj jej synovi. Keď ju dostihne minulosť, musí Daryl a Maggie nečakane bojovať s neviditeľnou a neznámou hrozbou."
+   },
+   {
+    "id": "tt1520211:10:18",
+    "title": "Živí mŕtvi X. (18)",
+    "season": 10,
+    "episode": 18,
+    "overview": "Daryl a Carol objavia starú chatu, ktorá Darylovi pripomína dobu, kedy bol po Rickovom zmiznutí mimo skupiny. Prežíva bolestné spomienky na stretnutie so zdržanlivým preživším a na toxické udalosti."
+   },
+   {
+    "id": "tt1520211:10:19",
+    "title": "Živí mŕtvi X. (19)",
+    "season": 10,
+    "episode": 19,
+    "overview": "Gabriel a Aaron hľadajú s pomocou Maggiinej mapy jedlo a ďalšie zdroje, ktoré by mohli priviezť do Alexandrie. Akonáhle skontrolujú ešte jedno miesto, nájdu skrýšu. Ich sebadôvera je narušená a optimizmus zmizne, keď sú vystavení ťažkej skúške."
+   },
+   {
+    "id": "tt1520211:10:20",
+    "title": "Živí mŕtvi X. (20)",
+    "season": 10,
+    "episode": 20,
+    "overview": "Eugene, Ezekiel, Yumiko a Princezná sú zajatí a rozdelení tajomnými vojakmi, ktorí ich obkľúčili na stanici. Princezná trpí klaustrofóbiou a narastajúcou úzkosťou, bojuje so spomienkami na svoju traumatickú minulosť a plánuje útek."
+   },
+   {
+    "id": "tt1520211:10:21",
+    "title": "Živí mŕtvi X. (21)",
+    "season": 10,
+    "episode": 21,
+    "overview": "V najkrehkejšom bode svojho priateľstva sa Daryl a Carol dostanú na rázcestie a rozhodnú sa rozdeliť. Carol sa vracia do Alexandrie, zatiaľ čo Daryl zostáva na ceste a každý z nich prechádza do vlastného režimu prežitia."
+   },
+   {
+    "id": "tt1520211:10:22",
+    "title": "Živí mŕtvi X. (22)",
+    "season": 10,
+    "episode": 22,
+    "overview": "Keď sa Maggie vráti do Alexandrie, Carol vezme Negana na výlet, aby trochu uvoľnila napätie. Negan tam premýšľa o svojej zosnulej žene Lucille a o udalostiach, ktoré ho doviedli až sem."
+   },
+   {
+    "id": "tt1520211:11:1",
+    "title": "Acheron: 1. časť",
+    "season": 11,
+    "episode": 1,
+    "overview": "Daryl vedie tím, ktorý má prehľadať objavenú vojenskú základňu. Maggie rozpovie svoj príbeh, čo vedie k novej misii o prežitie, ktorú môže viesť len Negan. Eugene a jeho skupina sa podrobia posúdeniu polovojenskou políciou Spoločenstva."
+   },
+   {
+    "id": "tt1520211:11:2",
+    "title": "Acheron: 2. časť",
+    "season": 11,
+    "episode": 2,
+    "overview": "Maggiina misia vedie tím cez tunel metra, kde na nich číhajú nemŕtvi a nepoddajný Negan. Yumiko hľadá spolu s Eugenovou skupinou odpovede na otázky o svojom bratovi a žiada urýchlené prijatie do Spoločenstva."
+   },
+   {
+    "id": "tt1520211:11:3",
+    "title": "Lovení",
+    "season": 11,
+    "episode": 3,
+    "overview": "Maggiin tím sa rozdelí a začnú ich prenasledovať Reaperi. Carol, Rosita, Magna a Kelly sa pokúšajú chytiť kone pre Alexandriu. Judith, RJ, Hershel a Gracie sa vyrovnávajú s odchodom svojich rodičov."
+   },
+   {
+    "id": "tt1520211:11:4",
+    "title": "Únos",
+    "season": 11,
+    "episode": 4,
+    "overview": "Daryla a Psa zajmú Reaperi. Odvedú ich do Meridianu, kde sa znovu stretnú so známou postavou z minulosti."
+   },
+   {
+    "id": "tt1520211:11:5",
+    "title": "Z popola",
+    "season": 11,
+    "episode": 5,
+    "overview": "Aaron, Carol, Lydia a Jerry idú do zrúcanín tábora Hilltop po kováčske nástroje a divokú zver. Eugenova skupina sa zoznamuje s chodom Spoločenstva. Maggie a Negan sa plahočia lesom. Judith a deti sa stretnú s tínedžermi."
+   },
+   {
+    "id": "tt1520211:11:6",
+    "title": "Vnútri",
+    "season": 11,
+    "episode": 6,
+    "overview": "Na úteku pred nemŕtvymi sa Connie a Virgil ukryjú v dome, ktorý obývajú záhadné bytosti. Pope testuje Darylovu lojalitu voči Reaperom kontroverznou úlohou. Kelly opúšťa Alexandriu a hľadá Connie."
+   },
+   {
+    "id": "tt1520211:11:7",
+    "title": "Porušené sľuby",
+    "season": 11,
+    "episode": 7,
+    "overview": "Maggie a Elijah sa od Negana naučia novú taktiku prežitia. Eugenova skupina odstraňuje nemŕtvych, aby mohla zaplatiť pokuty, zatiaľ čo Yumiko vedie pohovory pre prácu vo vyššej triede. Daryl sa dozvedá ďalšie informácie o Leah a Reaperoch. Gabriel sa stretne s Božím mužom."
+   },
+   {
+    "id": "tt1520211:11:8",
+    "title": "Potečie krv",
+    "season": 11,
+    "episode": 8,
+    "overview": "Reaperi bránia Meridian pred prichádzajúcou skupinou. Pope má podozrenie, že za útokom stojí Maggie, zatiaľ čo sa Daryl snaží opatrne postupovať. Medzitým sa Alexandrijčania snažia chrániť, keď ich prudká búrka zanechá zraniteľných voči prichádzajúcim nemŕtvym."
+   },
+   {
+    "id": "tt1520211:11:9",
+    "title": "Inej cesty niet",
+    "season": 11,
+    "episode": 9,
+    "overview": "Daryl, Maggie, Gabriel, Negan a Elijah bojujú s Reapermi o jedlo. Medzitým musí Aaron a Alexandrijčania prežiť búrku."
+   },
+   {
+    "id": "tt1520211:11:10",
+    "title": "Noví duchovia",
+    "season": 11,
+    "episode": 10,
+    "overview": "Naši hrdinovia zažijú v Spoločenstve Halloween. Daryl a Rosita absolvujú vojenský výcvik pod vedením Mercera. Carol vyšetruje Ezekielov zdravotný stav."
+   },
+   {
+    "id": "tt1520211:11:11",
+    "title": "Ničivý prvok",
+    "season": 11,
+    "episode": 11,
+    "overview": "Stephanie záhadne zmizne a Eugene sa ju vydáva hľadať. Connie vyšetruje príbeh o vojakovi Davisovi. Carol pomáha Hornsbymu, ktorý sa dostal do sporu na drogovej farme."
+   },
+   {
+    "id": "tt1520211:11:12",
+    "title": "Šťastlivci",
+    "season": 11,
+    "episode": 12,
+    "overview": "Aaron a Maggie sa stretnú s guvernérkou Pamelou Miltonovou, ktorá cestuje po Alexandrii, Oceanside a Hilltope. Ezekiel si na preventívnej prehliadke uvedomí, že mal veľké šťastie. Eugene sa vyrovnáva s Maxiným príbehom."
+   },
+   {
+    "id": "tt1520211:11:13",
+    "title": "Vojnoví vodcovia",
+    "season": 11,
+    "episode": 13,
+    "overview": "Maggie, Lydia a Elijah pomôžu cudzincovi z komunity zvanej Riverbend. Narazia na Aarona, ktorý im povie o misii, na ktorú sa vydali s Gabrielom ako vyslanci Spoločenstva."
+   },
+   {
+    "id": "tt1520211:11:14",
+    "title": "Zhnité jadro",
+    "season": 11,
+    "episode": 14,
+    "overview": "Maggie, Lydia a Elijah pomôžu Aaronovi a Gabrielovi so záchrannou misiou. Negan sa stará o Hershela. Medzitým Sebastian prinúti Daryla a Rositu spáchať lúpež."
+   },
+   {
+    "id": "tt1520211:11:15",
+    "title": "Dôvera",
+    "season": 11,
+    "episode": 15,
+    "overview": "Hornsby pošle Daryla a vojsko, aby v tábore Hilltop bojovali proti Maggie. Po trýznivej lúpeži poverí Rosita Connie, Kelly, Euguena a Max, aby prešetrili Miltonovcov. Ezekiel dostal po operácii novú šancu na život a pomáha pacientom v núdzi."
+   },
+   {
+    "id": "tt1520211:11:16",
+    "title": "Božie skutky",
+    "season": 11,
+    "episode": 16,
+    "overview": "Maggie sa pripravuje na obranu tábora Hilltop a ľudí z Riverbendu pred útokom Hornsbyho."
+   },
+   {
+    "id": "tt1520211:11:17",
+    "title": "Obmedzenie pohybu",
+    "season": 11,
+    "episode": 17,
+    "overview": "Daryl a Negan sa ponáhľajú do Commonwealthu, aby Hornsbymu zabránili ohrozovať ich rodinu. Pamela sa zaoberá protestujúcimi demonštrantmi žiadajúcimi spravodlivosť za Sebastianove zločiny. Mercer potrebuje Rositinu pomoc v boji s rojom."
+   },
+   {
+    "id": "tt1520211:11:18",
+    "title": "Nová dohoda",
+    "season": 11,
+    "episode": 18,
+    "overview": "Carol sa dohodne s Pamelou, že je priatelia môžu začať nanovo s čistým štítom. Aaron, Jerry, Lydia a Elijah sa vydajú na cestu do Oceanside, aby sa tam odovzdali ďalšie podrobnosti plánu. Commonwealth oslavuje Deň zakladateľov."
+   },
+   {
+    "id": "tt1520211:11:19",
+    "title": "Obmena",
+    "season": 11,
+    "episode": 19,
+    "overview": "Eugene utečie po incidente počas Dňa zakladateľov. Na veľké zdesenie Maxa a princeznej dá Pamela Mercerovi za úlohu zistiť, kde sa nachádza. Na opustenom renesančnom jarmoku narazia Aaron, Jerry, Lydia a Elijah na nezvyčajnú komplikáciu."
+   },
+   {
+    "id": "tt1520211:11:20",
+    "title": "Čo sa stratilo",
+    "season": 11,
+    "episode": 20,
+    "overview": "Daryl a Carol vyšetrujú, kde sú ich priatelia po tom, čo Pamela zariadila, aby zmizli z Commonwealthu. Ich jedinou stopou je, nanešťastie, Hornsby. Medzitým Pamela požiada Yumiko, aby v mene Commonwealthu stíhala Eugena."
+   },
+   {
+    "id": "tt1520211:11:21",
+    "title": "Základňa 22",
+    "season": 11,
+    "episode": 21,
+    "overview": "Maggie, Gabriel a Rosita sú oddelení od svojich detí a stopujú vojenský konvoj na záhadné miesto. Ezekiel, Kelly, Negan a Annie sa ocitnú na stavenisku. Daryl a Caroll nasledujú vlak, v ktorom je Connie."
+   },
+   {
+    "id": "tt1520211:11:22",
+    "title": "Viera",
+    "season": 11,
+    "episode": 22,
+    "overview": "Ezekiel a Negan spoja sily, aby viedli tajnú robotnícku vzburu proti dozorcovi. Aaron, Jerry, Lydia a Elijah dobehnú Luka a Jules, keď utekajú z Oceanside. Eugene čelí súdu a Yumiko je jeho obhajkyňa."
+   },
+   {
+    "id": "tt1520211:11:23",
+    "title": "Rodina",
+    "season": 11,
+    "episode": 23,
+    "overview": "Obyvatelia Alexandrie a väzni idú do Commonwealthu, aby konfrontovali Pamelu Miltonovú. Medzičasom veľký dav obkľúči mesto."
+   },
+   {
+    "id": "tt1520211:11:24",
+    "title": "Odpočívaj v pokoji",
+    "season": 11,
+    "episode": 24,
+    "overview": "Daryl a Carol odvezú Judith do nemocnice. Rosita, Eugene a Gabriel hľadajú Coco. Maggie a Negan povstanú proti Pamele. Obyvatelia Commonwealthu si musia poradiť so stádom mŕtvych a naši hrdinovia sa opäť zídu, aby naposledy čelili hrozbe a zachránili svoju budúcnosť."
+   }
+  ]
+ }
+}

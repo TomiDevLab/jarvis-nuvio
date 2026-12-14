@@ -1,0 +1,659 @@
+{
+ "meta": {
+  "id": "tt2861424",
+  "type": "series",
+  "name": "Rick and Morty",
+  "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+  "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+  "releaseInfo": "2013",
+  "imdbRating": 9,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Komédia",
+   "Sci-Fi"
+  ],
+  "runtime": "22 min",
+  "videos": [
+   {
+    "id": "tt2861424:1:1",
+    "title": "School of Rick",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach dem Einzug bei seiner Tochter entpuppt sich Rick als schlechter Einfluss für seinen Enkel Morty. Statt in die Schule zu gehen, erlebt Morty mit seinem Opa Abenteuer in einer anderen Dimension. Auf der Suche nach den „Mega-Bäumen“ müssen die Beiden es mit außerirdischen Insekten aufnehmen. Doch die Bäume verleihen Morty eine enorme Intelligenz, wodurch sein Schulschwänzen nicht auffällt."
+   },
+   {
+    "id": "tt2861424:1:2",
+    "title": "Der Rasenmäher-Hund",
+    "season": 1,
+    "episode": 2,
+    "overview": "In der zweiten Folge versucht sich Rick zunächst in Hundeerziehung. Danach beginnt für Opa und Enkel eine abenteuerliche Reise durch die Träume verschiedener Charaktere. Auch in den Traumwelten bekommen die beiden Abenteurer es mit einigen Bösewichten zu tun. Nach einem Erfolg über Scary Terry gelingt es Rick und Morty letztendlich auch, eine machtgierige Hundearmee aus der Welt zu schaffen."
+   },
+   {
+    "id": "tt2861424:1:3",
+    "title": "Anatomie-Park",
+    "season": 1,
+    "episode": 3,
+    "overview": "An Weihnachten versucht das Duo das Leben eines obdachlosen Mannes zu retten, gleichzeitig sind Jerrys Eltern zu Besuch und die Familie begeht das Weiihnachtsfest in familiärer Atmosphäre und übt sich im Verzicht auf elektronische Geräte."
+   },
+   {
+    "id": "tt2861424:1:4",
+    "title": "M. Night Shaym-Aliens!",
+    "season": 1,
+    "episode": 4,
+    "overview": "Diesmal geraten Rick, Morty und Jerry innerhalb einer virtuellen Realiät in die Gefangenschaft von Aliens. Ricks Fluchtversuche scheitern allesamt, gerät er doch nur von einer Parallelwelt zur Nächsten. Jerry, der versucht seinen Werbeslogan zu verkaufen, kriegt von all dem nichts mit."
+   },
+   {
+    "id": "tt2861424:1:5",
+    "title": "Der fantastische Mr. Meeseeks",
+    "season": 1,
+    "episode": 5,
+    "overview": "Zur Lösung der familiären Probleme schlägt Opa Rick ein gemeinsames Abenteuer mit Morty als Anführer vor. Dabei geraten sie in eine Situation, die an das Märchen „Hans mit der Bohnenranke“ erinnert und sie begegnen kleinen blauen Kreaturen, die Jerry beim Golf unterstützen."
+   },
+   {
+    "id": "tt2861424:1:6",
+    "title": "Rick Potion No. 9",
+    "season": 1,
+    "episode": 6,
+    "overview": "Ein Ball an der High School steht an und Morty will mit der Hilfe seines Opas seinen Schwarm Jesscia für sich gewinnen. Doch bei der Zubereitung eines Liebestranks unterläuft Rick ein fataler Fehler und plötzlich breitet sich eine Liebeskrankheit unter der Erdbevölkerung aus."
+   },
+   {
+    "id": "tt2861424:1:7",
+    "title": "Morty Junior",
+    "season": 1,
+    "episode": 7,
+    "overview": "Als Rick seinem Enkel einen Sex-Roboter kauft, erblickt Morty Junior das Licht der Welt. Opa Rick und Schwester Summer machen sich daraufhin auf dem Roboter-Planeten Gazorpazorp auf die Suche nach Adoptiveltern für den kleinen Halbmensch-Halbroboter Morty."
+   },
+   {
+    "id": "tt2861424:1:8",
+    "title": "Was wäre wenn?",
+    "season": 1,
+    "episode": 8,
+    "overview": "In dieser Folge erleben die Familienmitglieder ein verücktes Fernseherlebnis. Nachdem Rick den Kabelanschluss gehackt hat, erhalten Beth, Jerry und Summer einen aufschlussreichen Rückblick auf ihr bisheriges Leben."
+   },
+   {
+    "id": "tt2861424:1:9",
+    "title": "Krise im Fluchhandel",
+    "season": 1,
+    "episode": 9,
+    "overview": "Zum Leidwesen von Summer begibt sich Rick in einen direkten Konkurrenzkampf mit dem Teufel. Währenddessen machen Jerry und Sohn Morty einen Ausflug zum Planeten Pluto."
+   },
+   {
+    "id": "tt2861424:1:10",
+    "title": "Ein Rick kommt selten allein",
+    "season": 1,
+    "episode": 10,
+    "overview": "Rick gerät in eine Auseinandersetzung mit alten Weggefährten und zieht auch Morty mit hinein. Wie wird dieses Abenteuer für Opa und Enkel ausgehen?"
+   },
+   {
+    "id": "tt2861424:1:11",
+    "title": "Die Monster-Party",
+    "season": 1,
+    "episode": 11,
+    "overview": "Sturmfrei bei Rick und Morty: Während Mortys Eltern einen romantischen Titanic-Mottoabend verleben wollen, schmeißen die Kinder zuhause mit Rick eine Party mit Aliens und Monstern, die wie immer aus dem Ruder gerät."
+   },
+   {
+    "id": "tt2861424:2:1",
+    "title": "Geteilte Zeit ist doppelte Zeit",
+    "season": 2,
+    "episode": 1,
+    "overview": "Rick vermasselt in dieser Folge etwas und wirft damit das gesamte Raum-Zeit-Kontinuum über den Haufen! Beth und Jerry kommen sich näher!"
+   },
+   {
+    "id": "tt2861424:2:2",
+    "title": "Fünf Tage bis Mortynacht",
+    "season": 2,
+    "episode": 2,
+    "overview": "Morty versucht, in dieser Folge ein Leben zu retten! Bitte gut festhalten!"
+   },
+   {
+    "id": "tt2861424:2:3",
+    "title": "Ein alter Schwarm",
+    "season": 2,
+    "episode": 3,
+    "overview": "Rick wird in dieser Folge richtig emotional. Beth und Jerry drehen beide ein wenig durch."
+   },
+   {
+    "id": "tt2861424:2:4",
+    "title": "Freunde und andere Parasiten",
+    "season": 2,
+    "episode": 4,
+    "overview": "Wir treffen in dieser Folge auf allerhand neue Freunde. Morty dreht ein wenig durch."
+   },
+   {
+    "id": "tt2861424:2:5",
+    "title": "Recall im Weltall",
+    "season": 2,
+    "episode": 5,
+    "overview": "Rick und Morty müssen dieses Mal für etwas eintreten und eine Rettungsaktion planen. Auch eine neue Religion startet durch."
+   },
+   {
+    "id": "tt2861424:2:6",
+    "title": "Die Götter müssen verRickt sein",
+    "season": 2,
+    "episode": 6,
+    "overview": "Rick hat vergessen, das Öl zu überprüfen, und nun muss das Auto repariert werden."
+   },
+   {
+    "id": "tt2861424:2:7",
+    "title": "Jugendwahn",
+    "season": 2,
+    "episode": 7,
+    "overview": "Rick macht bei einigen ausgelassenen Späßen mit. Beth und Jerry klären einige Dinge in ihrer Beziehung."
+   },
+   {
+    "id": "tt2861424:2:8",
+    "title": "Wer A sagt, muss auch Penis sagen",
+    "season": 2,
+    "episode": 8,
+    "overview": "In dieser Folge ist alles noch verrückter als sonst. Jerry wird krank und Rick entzündet den Fernseher."
+   },
+   {
+    "id": "tt2861424:2:9",
+    "title": "Anarchie für Anfänger",
+    "season": 2,
+    "episode": 9,
+    "overview": "Morty hat es wieder einmal vermasselt und so müssen nun alle abwarten und Tee trinken. Jerry und Summer versuchen, ihre Vater-Tochter-Beziehung zu verbessern."
+   },
+   {
+    "id": "tt2861424:2:10",
+    "title": "Die Vogelmenschhochzeit",
+    "season": 2,
+    "episode": 10,
+    "overview": "Wieder einmal ist alles total verrückt bei Morty und Rick. Sie haben dieses Mal alles vermasselt!"
+   },
+   {
+    "id": "tt2861424:3:1",
+    "title": "Raus aus meinem Kopf!",
+    "season": 3,
+    "episode": 1,
+    "overview": "In dieser Folge muss sich die Familie mit jeder Menge Zeug herumschlagen. Die große Frage ist, was Rick wohl machen wird. Eins ist auf jeden Fall klar: Die Zuschauer können sich auf eine echt spannende Episode einstellen."
+   },
+   {
+    "id": "tt2861424:3:2",
+    "title": "Jenseits der Blutkuppel",
+    "season": 3,
+    "episode": 2,
+    "overview": "Summer führt sich in dieser Folge ganz schön auf. Und auch Morty dreht am Rad."
+   },
+   {
+    "id": "tt2861424:3:3",
+    "title": "Gurken-Rick",
+    "season": 3,
+    "episode": 3,
+    "overview": "Dieses Mal steht eine Familientherapie auf dem Programm. Und somit ist eigentlich alles wie immer. Natürlich darf Rick dabei nicht fehlen!"
+   },
+   {
+    "id": "tt2861424:3:4",
+    "title": "Vindicators 3: Worldenders Rückkehr",
+    "season": 3,
+    "episode": 4,
+    "overview": "Diese Folge ist ganz besonders gut. Es gibt nicht nur jede Menge Action, sondern auch Helden."
+   },
+   {
+    "id": "tt2861424:3:5",
+    "title": "Schmeiß den Opa aus dem Zug",
+    "season": 3,
+    "episode": 5,
+    "overview": "In dieser Folge vermasselt es Beth als Mutter so ziemlich. Summer hat Probleme mit ihrem Körper."
+   },
+   {
+    "id": "tt2861424:3:6",
+    "title": "Nicht ohne meine Toxine",
+    "season": 3,
+    "episode": 6,
+    "overview": "Rick und Morty brauchen dringend eine Pause, denn die beiden erleben gerade echt schlechte Zeiten."
+   },
+   {
+    "id": "tt2861424:3:7",
+    "title": "Atlantis ist nur einmal im Jahr",
+    "season": 3,
+    "episode": 7,
+    "overview": "Atlantis, wir kommen! Eine nette kleine in sich geschlossene Folge über Atlantis wartet auf die Zuschauer."
+   },
+   {
+    "id": "tt2861424:3:8",
+    "title": "Kopfkino",
+    "season": 3,
+    "episode": 8,
+    "overview": "Mortys Gedächtnis wird wiederhergestellt. Aus diesem Grund erfahren wir in dieser Folge endlich die Wahrheit."
+   },
+   {
+    "id": "tt2861424:3:9",
+    "title": "Der König und die Kriegerin",
+    "season": 3,
+    "episode": 9,
+    "overview": "Jerry hat Glück bei einer Dame und Beth erinnert sich an ihre Kindheit."
+   },
+   {
+    "id": "tt2861424:3:10",
+    "title": "Friede, Freude, Eierkuchen",
+    "season": 3,
+    "episode": 10,
+    "overview": "Rick geht auf Konfrontationskurs mit dem Präsidenten."
+   },
+   {
+    "id": "tt2861424:4:1",
+    "title": "Der Tod steht ihm gut",
+    "season": 4,
+    "episode": 1,
+    "overview": "Rick nimmt Morty nach Forbodulon Prime mit, um Todeskristalle zu besorgen. Morty glaubt zunächst, dass die Kristalle tödlich sind, aber Rick erklärt ihm, dass man darin seinen eigenen Tod voraussehen kann. Morty steckt sich einen der Kristalle ein, was für Rick ziemlich schlimme Folgen hat."
+   },
+   {
+    "id": "tt2861424:4:2",
+    "title": "Das stillste Örtchen",
+    "season": 4,
+    "episode": 2,
+    "overview": "Rick ist in Besitz einer geheimen Toilette irgendwo im Universum, weil er gerne in Ruhe seinen Stuhlgang verrichtet. Doch er stellt fest, dass ein Fremder seine Toilette benutzt hat. Er beginnt nun mit Ermittlungen quer durch die Galaxis, um den Toilettenschnorrer ausfindig zu machen und zu töten."
+   },
+   {
+    "id": "tt2861424:4:3",
+    "title": "Der Heist-Meister",
+    "season": 4,
+    "episode": 3,
+    "overview": "Bei einem Grabraub in einem Tempel findet Rick nicht das, was er sucht. Stattdessen liegt dort eine Visitenkarte von Miles Knightly, einem Meisterdieb mit eigener Diebes-Convention. Schließlich kommt es auf der Convention zu Streit mit Miles und daraus resultiert ein Heist-Duell mit ihm und seiner Crew."
+   },
+   {
+    "id": "tt2861424:4:4",
+    "title": "Drachenschämen leicht gemacht",
+    "season": 4,
+    "episode": 4,
+    "overview": "Rick hat Morty einen Drachen versprochen. Kurzerhand beschafft Rick ihm von einem Zauberer den Drachen Balthromaw, der eine Seelenverbindung mit Morty aufbaut. Doch bald merkt Morty, dass der Drache genervt von Menschen ist. Rick hingegen entdeckt in der Höhle des Drachen tolle Dinge."
+   },
+   {
+    "id": "tt2861424:4:5",
+    "title": "Terminatter: Genizisch",
+    "season": 4,
+    "episode": 5,
+    "overview": "Rick und Morty haben im All eine Reifenpanne. Entgegen Ricks Anweisung, im Schiff zu bleiben, verlässt Morty es und wird prompt von einer Schlange gebissen. Um das Gegenmittel herstellen zu können, scannt Rick den Heimatplaneten der Schlange und findet heraus, dass dort Krieg und Chaos herrscht."
+   },
+   {
+    "id": "tt2861424:4:6",
+    "title": "Lug und Trug im Zug",
+    "season": 4,
+    "episode": 6,
+    "overview": "Rick und Morty befinden sich in einem mysteriösen Zug"
+   },
+   {
+    "id": "tt2861424:4:7",
+    "title": "Eier für alle und alles für Eier",
+    "season": 4,
+    "episode": 7,
+    "overview": "Als Rick und Morty in einer Höhle Eier finden, machen die daraus schlüpfenden Aliens sie kurzerhand zu willenlosen Sklaven der außerirdischen Schwarmintelligenz Glorzo. Durch Zufall können die beiden entkommen, doch dann bemerken sie, dass auf diesem Trip ein blinder Passagier an Bord war. Und den können sie nicht bei Glorzo zurücklassen."
+   },
+   {
+    "id": "tt2861424:4:8",
+    "title": "Die Säurefass-Episode",
+    "season": 4,
+    "episode": 8,
+    "overview": "Als einer von Ricks Deals schief geht, müssen er und Morty auf Ricks Notfallplan zurückgreifen: Die beiden verstecken sich in einem präparierten Säurefass. Zurück zuhause reicht es Morty endgültig. Statt immer nur Ricks Ideen in die Tat umzusetzen, ist es an der Zeit, dass auch seine Vorschläge ernst genommen werden."
+   },
+   {
+    "id": "tt2861424:4:9",
+    "title": "Urgeknallt",
+    "season": 4,
+    "episode": 9,
+    "overview": "Rick bekommt eine Nachricht aus dem Weltall: Er hat einen Planeten geschwängert! Beth ruiniert Jerrys Familienausflug und zwingt alle mit auf den Planeten zu kommen. Wie bei einem Vulkanausbruch, werden massenweise menschenähnliche Wesen vom Planeten ausgespuckt. Rick und Beth kümmern sich um die Wesen und bauen mit ihnen eine Gesellschaft auf."
+   },
+   {
+    "id": "tt2861424:4:10",
+    "title": "Vater-Klon-Konflikt",
+    "season": 4,
+    "episode": 10,
+    "overview": "Rick und Familie Smith sehen doppelt, als eine zweite Beth auftaucht, die im Weltraum wilde Abenteuer erlebt hat und behauptet, eigentlich die echte Beth zu sein. Hat sie damit vielleicht sogar recht? Die Familie hat allerdings bald größere Probleme, denn Weltraum-Beth hat sich mit der Galaktischen Föderation angelegt, die ihr dicht auf den Fersen ist."
+   },
+   {
+    "id": "tt2861424:5:1",
+    "title": "Versauter Feind",
+    "season": 5,
+    "episode": 1,
+    "overview": "Rick und Morty notlanden im Meer und brechen somit einen Vertrag mit Ricks Nemesis dem Meeresgott Mr. Nimbus der auch die Polizei kontrolliert. Bei einem Friedensgespräch kommt es zu einer Auseinandersetzung mit einer anderen Zivilisation."
+   },
+   {
+    "id": "tt2861424:5:2",
+    "title": "Es kann nur viele geben",
+    "season": 5,
+    "episode": 2,
+    "overview": "Die Smiths vermuten, dass sie verfolgt werden. Doch die Frage ist, wer hier überhaupt real ist?"
+   },
+   {
+    "id": "tt2861424:5:3",
+    "title": "Lebe lieber umweltfreundlich",
+    "season": 5,
+    "episode": 3,
+    "overview": "Morty verliebt sich in eine Umwelt-Superheldin, während Rick und Summer zu einer apokalyptischen Kneipentour aufbrechen."
+   },
+   {
+    "id": "tt2861424:5:4",
+    "title": "Spermageddon",
+    "season": 5,
+    "episode": 4,
+    "overview": "Rick führt ein Experiment durch, das kolossal scheitert. Bei dem misslungenen Versuch erschafft er Monster, die das gesamte Land in Gefahr bringen."
+   },
+   {
+    "id": "tt2861424:5:5",
+    "title": "Die in die Hölle gehen",
+    "season": 5,
+    "episode": 5,
+    "overview": "Summer und Morty klauen Ricks Auto, um einen neuen Mitschüler zu beeindrucken. Rick und Jerry gönnen sich indes einen Männerabend."
+   },
+   {
+    "id": "tt2861424:5:6",
+    "title": "Im Truthahn des Feindes",
+    "season": 5,
+    "episode": 6,
+    "overview": "Thanksgiving bei Familie Smith: Rick und Morty müssen eine Begnadigung des Präsidenten erwirken."
+   },
+   {
+    "id": "tt2861424:5:7",
+    "title": "GoTronFellas – Robo-Frettchen in der Mafia",
+    "season": 5,
+    "episode": 7,
+    "overview": "Summer ermöglicht es Rick, seiner Sucht zu frönen und riesige Roboter zu sammeln, während die Familie eine Verwandlung durchläuft."
+   },
+   {
+    "id": "tt2861424:5:8",
+    "title": "Verrick mein nicht!",
+    "season": 5,
+    "episode": 8,
+    "overview": "Rick versucht, einen geliebten Freund zu retten."
+   },
+   {
+    "id": "tt2861424:5:9",
+    "title": "Americkanische Krähvolution",
+    "season": 5,
+    "episode": 9,
+    "overview": "Rick lernt neue Kumpel kennen und auch Morty findet einen neuen Freund."
+   },
+   {
+    "id": "tt2861424:5:10",
+    "title": "Rickmurai Jack",
+    "season": 5,
+    "episode": 10,
+    "overview": "Rick führt ein großartiges Leben: Er findet neue Freunde und nimmt es mit seinen Feinden auf."
+   },
+   {
+    "id": "tt2861424:6:1",
+    "title": "Nach Hause teleportieren",
+    "season": 6,
+    "episode": 1,
+    "overview": "Familie Smith kämpft mit den Folgen der Ereignisse der letzten Staffel. Rick und Morty sind im Weltraum gestrandet und treiben zwischen den Überresten der Zitadelle. Wie wird dieses Abenteuer für sie enden?"
+   },
+   {
+    "id": "tt2861424:6:2",
+    "title": "Stirb ganz langsam",
+    "season": 6,
+    "episode": 2,
+    "overview": "Morty sitzt fest und Rick gibt alles, um ihn zu retten, aber dafür muss Summer einen auf \"Stirb Langsam\" machen. Eine echte Herausforderung, immerhin hat sie den Streifen noch nie gesehen!"
+   },
+   {
+    "id": "tt2861424:6:3",
+    "title": "Verbotene LieBeth",
+    "season": 6,
+    "episode": 3,
+    "overview": "Einer der Lieblingsfeiertage der Smiths steht an und Summer und Morty sitzen gebannt vor ihrer neuen ultrarealistischen Videospielkonsole."
+   },
+   {
+    "id": "tt2861424:6:4",
+    "title": "Fleißig über Nacht",
+    "season": 6,
+    "episode": 4,
+    "overview": "Rick nutzt eine neuartige Technologie und der Rest der Familie will sie natürlich auch sofort ausprobieren. Rick gibt nach und es folgt: klassisches Rick-and-Morty-Chaos!"
+   },
+   {
+    "id": "tt2861424:6:5",
+    "title": "Das Glückskeksprinzip",
+    "season": 6,
+    "episode": 5,
+    "overview": "Die Smiths sind bei ihrem Lieblingschinesen und lesen sich ihre Glückskeks-Sprüche vor. Ziemlich normaler Kram, bis Jerry an der Reihe ist…"
+   },
+   {
+    "id": "tt2861424:6:6",
+    "title": "JuRicksic Mort",
+    "season": 6,
+    "episode": 6,
+    "overview": "Die alten Herrscher über die Erde kehren aus scheinbar heiterem Himmel zurück und plädieren dafür, die geltenden Geschäftspraktiken zu ändern. Damit ist Rick aber so gar nicht einverstanden."
+   },
+   {
+    "id": "tt2861424:6:7",
+    "title": "Full Meta JackRick",
+    "season": 6,
+    "episode": 7,
+    "overview": "Rick und Morty landen in einer verwirrenden Situation. Gemeinsam erinnern sie sich an frühere Abenteuer, was zu einer Auseinandersetzung mit einem alten Feind führt."
+   },
+   {
+    "id": "tt2861424:6:8",
+    "title": "Reine Pissesache",
+    "season": 6,
+    "episode": 8,
+    "overview": "Immer mehr lustige aber merkwürdige Charaktere erscheinen auf der Bildfläche und machen Rick langsam aber sicher fertig. Welche Folgen wird das für ihn haben?"
+   },
+   {
+    "id": "tt2861424:6:9",
+    "title": "Die Ritter der Sonnenrunde",
+    "season": 6,
+    "episode": 9,
+    "overview": "Wenn Rick einem nahelegt, etwas nicht zu tun, sollte man wirklich auf ihn hören. Morty weiß nicht, worauf er sich einlässt, als er ein Geschenk von einem Fremden erhält."
+   },
+   {
+    "id": "tt2861424:6:10",
+    "title": "Weihnachten schlägt zurück",
+    "season": 6,
+    "episode": 10,
+    "overview": "Morty hatte schon immer einen ganz bestimmen Wunsch zu Weihnachten, der aber nie erfüllt wurde. Dies könnte das Jahr sein, in dem Rick endlich nachgibt."
+   },
+   {
+    "id": "tt2861424:7:1",
+    "title": "Das erstaunliche Leben des Mr. Kakapopoloch",
+    "season": 7,
+    "episode": 1,
+    "overview": "Als Mr. Kakapopoloch länger als erwartet im Haus der Smiths bleibt, beschließt Rick, eine Intervention zu veranlassen, um seinem Freund zu helfen, seinen Alkoholkonsum zu reduzieren."
+   },
+   {
+    "id": "tt2861424:7:2",
+    "title": "Ein Jerrick kommt immer zu zweit",
+    "season": 7,
+    "episode": 2,
+    "overview": "Die Gedanken von Rick und Jerry geraten versehentlich durcheinander. Sie müssen lernen, ihre Differenzen beiseite zu legen, um ihre Familie zu retten."
+   },
+   {
+    "id": "tt2861424:7:3",
+    "title": "Air Force Wong",
+    "season": 7,
+    "episode": 3,
+    "overview": "Rick kämpft zusammen mit dem Präsidenten und Dr. Wong mit einer Situation, in der eine ehemalige Liebhaberin von Rick Virginia übernimmt."
+   },
+   {
+    "id": "tt2861424:7:4",
+    "title": "That’s Amorte",
+    "season": 7,
+    "episode": 4,
+    "overview": "Rick und Morty wagen sich auf den erdähnlichen Planeten 41-Kepler-B, um Spaghetti-Probleme zu lösen."
+   },
+   {
+    "id": "tt2861424:7:5",
+    "title": "Zurück in die Unendlichkeit",
+    "season": 7,
+    "episode": 5,
+    "overview": "Rick ist dazu bestimmt, Rick Prime zu finden, als eine unerwartete Person auftaucht, um ihm zu helfen."
+   },
+   {
+    "id": "tt2861424:7:6",
+    "title": "Die Rickmort Show",
+    "season": 7,
+    "episode": 6,
+    "overview": "Rick engagiert einen Beobachter, um Mortys selbstgemachte Stempelkarten zu überprüfen, aber das kosmische, allsehende Wesen hört aus Groll nicht auf, Ausschnitte aus ihrem Leben abzuspielen."
+   },
+   {
+    "id": "tt2861424:7:7",
+    "title": "Wet Kuat Amortican Summer",
+    "season": 7,
+    "episode": 7,
+    "overview": "Auf einer Frolf-Party passiert ein Unfall, bei dem Summer und Morty miteinander verschmelzen und ein Kuato machen?"
+   },
+   {
+    "id": "tt2861424:7:8",
+    "title": "Der Aufstand der Nummericons: Der Film",
+    "season": 7,
+    "episode": 8,
+    "overview": "Mathe ist schwer. Das Universum zu retten ist schwieriger."
+   },
+   {
+    "id": "tt2861424:7:9",
+    "title": "Mort: Ragnarick",
+    "season": 7,
+    "episode": 9,
+    "overview": "Nachdem er Jerry in einem Experiment getötet hat, entdeckt Rick, dass das Leben nach dem Tod existiert und über unendlich viel Energie verfügt. Rick und Morty reisen nach Norwegen, damit Rick Walhalla betreten und dem Papst und den Universalmonstern begegnen kann."
+   },
+   {
+    "id": "tt2861424:7:10",
+    "title": "Karneval der Angst",
+    "season": 7,
+    "episode": 10,
+    "overview": "Nachdem sie in ein Loch gesprungen sind, das die größte Angst eines Menschen zum Ausdruck bringt, überleben Rick und Morty, nur um nach Hause eine Überraschung zu erleben – und neue Albträume zu überwinden."
+   },
+   {
+    "id": "tt2861424:8:1",
+    "title": "Das Schweigen der Ladekabel",
+    "season": 8,
+    "episode": 1,
+    "overview": "Rick greift zu ungewöhnlichen Erziehungsmethoden."
+   },
+   {
+    "id": "tt2861424:8:2",
+    "title": "Walkürick",
+    "season": 8,
+    "episode": 2,
+    "overview": "Space Beth braucht Hilfe bei einem Job."
+   },
+   {
+    "id": "tt2861424:8:3",
+    "title": "Zwei glorRicke Halunken",
+    "season": 8,
+    "episode": 3,
+    "overview": "Morty verliert seinen Fidget Spinner."
+   },
+   {
+    "id": "tt2861424:8:4",
+    "title": "Die letzte Versuchung Jerrys",
+    "season": 8,
+    "episode": 4,
+    "overview": "Familie Smith findet heraus, was wirklich hinter Ostern steckt."
+   },
+   {
+    "id": "tt2861424:8:5",
+    "title": "Richie Rick",
+    "season": 8,
+    "episode": 5,
+    "overview": "Ein Kryoschiff ist leichte Beute für Rick."
+   },
+   {
+    "id": "tt2861424:8:6",
+    "title": "Der seltsame Fall des Bethjamin Button",
+    "season": 8,
+    "episode": 6,
+    "overview": "Beth und Space Beth werden nostalgisch."
+   },
+   {
+    "id": "tt2861424:8:7",
+    "title": "Ricker als Fiktion",
+    "season": 8,
+    "episode": 7,
+    "overview": "Rick und Morty erobern Hollywood."
+   },
+   {
+    "id": "tt2861424:8:8",
+    "title": "Die fantastische Reise des Jerry Smith",
+    "season": 8,
+    "episode": 8,
+    "overview": "Jerry macht sich auf den Weg."
+   },
+   {
+    "id": "tt2861424:8:9",
+    "title": "Papa-Morty",
+    "season": 8,
+    "episode": 9,
+    "overview": "Morty verbringt Zeit mit seinem Vater."
+   },
+   {
+    "id": "tt2861424:8:10",
+    "title": "Der heiße Rick",
+    "season": 8,
+    "episode": 10,
+    "overview": "Beth hält die Familie zusammen."
+   },
+   {
+    "id": "tt2861424:9:1",
+    "title": "Verrückt nach Morty",
+    "season": 9,
+    "episode": 1,
+    "overview": "Rick schreibt mit jemandem."
+   },
+   {
+    "id": "tt2861424:9:2",
+    "title": "Intelligenz braucht keine Ferien",
+    "season": 9,
+    "episode": 2,
+    "overview": "Rick braucht Urlaub."
+   },
+   {
+    "id": "tt2861424:9:3",
+    "title": "Rick-Fu Hustle",
+    "season": 9,
+    "episode": 3,
+    "overview": "Rick gerät in einen kleinen Verkehrsunfall."
+   },
+   {
+    "id": "tt2861424:9:4",
+    "title": "Aus der Mitte entspringt ein Rick",
+    "season": 9,
+    "episode": 4,
+    "overview": "Rick hat sein Passwort vergessen."
+   },
+   {
+    "id": "tt2861424:9:5",
+    "title": "Würmer auf vier Pfoten",
+    "season": 9,
+    "episode": 5,
+    "overview": "Morty trifft einen alten Kumpel."
+   },
+   {
+    "id": "tt2861424:9:6",
+    "title": "Der ganz kopflose Rick",
+    "season": 9,
+    "episode": 6,
+    "overview": "Rick verliert seinen Kopf."
+   },
+   {
+    "id": "tt2861424:9:7",
+    "title": "Der Scheißlauf des Lebens",
+    "season": 9,
+    "episode": 7,
+    "overview": "Rick und Morty müssen sich weiterentwickeln, um zu überleben."
+   },
+   {
+    "id": "tt2861424:9:8",
+    "title": "Rickuiem für ein Mortgefühl",
+    "season": 9,
+    "episode": 8,
+    "overview": "Morty wird emphatischer."
+   },
+   {
+    "id": "tt2861424:9:9",
+    "title": "Das Camp des Gemetzels",
+    "season": 9,
+    "episode": 9,
+    "overview": "Morty und Summer werden ins Feriencamp geschickt."
+   },
+   {
+    "id": "tt2861424:9:10",
+    "title": "Ein perfekter Mort",
+    "season": 9,
+    "episode": 10,
+    "overview": "Es ist Mortys Beerdigung."
+   }
+  ]
+ }
+}

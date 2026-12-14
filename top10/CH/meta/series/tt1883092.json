@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "id": "tt1883092",
+  "type": "series",
+  "name": "Unsere Mütter, unsere Väter",
+  "poster": "https://images.justwatch.com/poster/309694061/s332/Unsere-Muetter-unsere-Vaeter.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/320456913/s1920/Unsere-Muetter-unsere-Vaeter.jpg",
+  "description": "Juni 1941, Tage vor dem Überfall auf die Sowjetunion: In Berlin treffen sich fünf Jugendfreunde, um Abschied zu nehmen: Wilhelm überzeugter Soldat der Wehrmacht, Friedhelm sein weniger überzeugter Bruder, die lebenslustige Greta die Nazis für Spießer hält und davon träumt, ein UFA-Star zu werden, die ernste Charlotte, die fest an den Nationalsozialismus glaubt und sich zur Krankenschwester ausbilden lässt, um Volk und Führer zu dienen, und schließlich der Jude Viktor der verzweifelt seine Eltern zu überzeugen versucht, Deutschland endlich zu verlassen.",
+  "releaseInfo": "2013",
+  "imdbRating": 8.4,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Historický",
+   "Vojnový",
+   "Európsky"
+  ],
+  "runtime": "92 min",
+  "videos": [
+   {
+    "id": "tt1883092:1:1",
+    "title": "Eine andere Zeit",
+    "season": 1,
+    "episode": 1,
+    "overview": "Berlin 1941: Die fünf Freunde Wilhelm, sein schöngeistiger Bruder Friedhelm, Charlotte, Viktor und Greta treffen sich, um Abschied zu nehmen. Wilhelm und Friedhelm sind an die Ostfront beordert, Charlotte wird als Krankenschwester dorthin gehen. Sie versprechen, sich nach dem Krieg wieder zu treffen und sind fest davon überzeugt, dass das schon Weihnachten sein wird.  Je länger der Krieg im Osten andauert, desto öfter erleben der kriegserfahrene Leutnant Wilhelm und sein Bruder Friedhelm die Schrecken des Russlandfeldzuges. Als die beiden Zeugen eines Pogroms in einem ukrainischen Bauerndorf werden geraten ihre bisherigen Einstellungen zum Krieg ins Wanken.  Auch Charlotte trifft im Lazarett auf die desillusionierende Kriegswirklichkeit."
+   },
+   {
+    "id": "tt1883092:1:2",
+    "title": "Ein anderer Krieg",
+    "season": 1,
+    "episode": 2,
+    "overview": "Von ihrem Liebhaber zur Truppenunterhaltung an die Ostfront geschickt, begegnet Greta zwei Jahre nach ihrem letzten Treffen Wilhelm, Friedhelm und Charlotte im fernen Russland wieder. Der Krieg hat die Freunde verändert"
+   },
+   {
+    "id": "tt1883092:1:3",
+    "title": "Ein anderes Land",
+    "season": 1,
+    "episode": 3,
+    "overview": "Die sowjetische Armee drängt auf Berlin zu. Nicht nur der Krieg ist dem Untergang geweiht, sondern auch die Existenz des Nationalsozialismus. Wilhelms Todesurteil wird auf Bewährung herabgesetzt."
+   }
+  ]
+ }
+}

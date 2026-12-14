@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "tt23552982",
+  "type": "series",
+  "name": "U.S. Navy SEALs",
+  "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
+  "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
+  "releaseInfo": "1996",
+  "imdbRating": 8.1,
+  "genres": [
+   "Dokumentárny"
+  ],
+  "runtime": "50 min",
+  "videos": [
+   {
+    "id": "tt23552982:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "The first film in the 4-part Navy SEALs collection! Watch SEALs in action as they use high-speed boats, secret aircraft, desert assault vehicles, and even mini submarines to defend and protect. Winner of an Emmy Award for \"Best Cinematography.\""
+   },
+   {
+    "id": "tt23552982:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "The second film in the 4-part Navy SEALs collection! Explore the changing definition of the nature of war and international security, and see the latest techniques and equipment SEALs use to respond."
+   },
+   {
+    "id": "tt23552982:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "The fourth film in the 4-part Navy SEALs collection! SEALs are capable of responding to situations not worthy of full-scale military action. Go with them to rescue a downed pilot and then sit with SEAL snipers as they attempt to rescue a captured soldier."
+   },
+   {
+    "id": "tt23552982:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "The third film in the 4-part Navy SEALs collection! Join U.S. Navy SEALs during the intense military training known as Hell Week, a structured world of sacrifice that forces SEAL candidates to the limits of their physical and emotional endurance."
+   }
+  ]
+ }
+}

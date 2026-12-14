@@ -1,8 +1,8 @@
 {
- "id": "com.tomidevlab.jarvis.top10.sk",
- "version": "1.0.0",
- "name": "Top 10 Slovensko",
- "description": "Top 10 filmov a seriálov podľa popularity v krajine Slovensko (zdroj JustWatch). Nie je to rebríček Netflixu.",
+ "id": "com.tomidevlab.jarvis.catalogs.sk",
+ "version": "2.1.0",
+ "name": "Katalógy Slovensko",
+ "description": "Netflix-štýl katalógy podľa popularity v krajine Slovensko (zdroj JustWatch): Čo pozerať dnes večer (nálada, spoločnosť, krátke/dlhý film), trendy, nové vydania, Top 10, žánre, detské, anime, vianočné a ďalšie. Nie je to Netflix ani jeho rebríček. Zdroj neposkytuje CZ/SK dabing/titulky ani 4K/HDR; v Nuvio Jarvis sa stream pri prehrávaní vyberie sám CZ/SK v najlepšej kvalite.",
  "resources": [
   "catalog",
   "meta"
@@ -17,13 +17,223 @@
  "catalogs": [
   {
    "type": "movie",
-   "id": "top10_movies",
+   "id": "dnes_vecer",
+   "name": "Čo pozerať dnes večer"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_oddych",
+   "name": "Dnes večer: oddych a smiech"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_napatie",
+   "name": "Dnes večer: napätie"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_romantika",
+   "name": "Dnes večer: romantika vo dvojici"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_rodina",
+   "name": "Dnes večer: s rodinou a deťmi"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_kratke",
+   "name": "Dnes večer: krátke do 100 minút"
+  },
+  {
+   "type": "movie",
+   "id": "vecer_dlhy",
+   "name": "Dnes večer: dlhý film"
+  },
+  {
+   "type": "movie",
+   "id": "trendy",
+   "name": "Trendy teraz"
+  },
+  {
+   "type": "movie",
+   "id": "nove_vydania",
+   "name": "Nové vydania"
+  },
+  {
+   "type": "movie",
+   "id": "top10_filmov",
    "name": "Top 10 filmov: Slovensko"
   },
   {
+   "type": "movie",
+   "id": "najnovsie_filmov",
+   "name": "Najnovšie filmov"
+  },
+  {
+   "type": "movie",
+   "id": "akcne",
+   "name": "Akčné"
+  },
+  {
+   "type": "movie",
+   "id": "komedie",
+   "name": "Komédie"
+  },
+  {
+   "type": "movie",
+   "id": "dramy",
+   "name": "Drámy"
+  },
+  {
+   "type": "movie",
+   "id": "horory",
+   "name": "Horory"
+  },
+  {
+   "type": "movie",
+   "id": "romanticke",
+   "name": "Romantické"
+  },
+  {
+   "type": "movie",
+   "id": "dokumenty",
+   "name": "Dokumenty"
+  },
+  {
+   "type": "movie",
+   "id": "ocenene",
+   "name": "Ocenené"
+  },
+  {
+   "type": "movie",
+   "id": "detske_rodinne",
+   "name": "Detské a rodinné"
+  },
+  {
+   "type": "movie",
+   "id": "anime",
+   "name": "Anime"
+  },
+  {
+   "type": "movie",
+   "id": "medzinarodne",
+   "name": "Medzinárodné"
+  },
+  {
+   "type": "movie",
+   "id": "vianocne",
+   "name": "Vianočné"
+  },
+  {
+   "type": "movie",
+   "id": "rozpravky",
+   "name": "Rozprávky"
+  },
+  {
+   "type": "movie",
+   "id": "kratke",
+   "name": "Krátke filmy na jeden večer"
+  },
+  {
    "type": "series",
-   "id": "top10_series",
+   "id": "dnes_vecer",
+   "name": "Čo pozerať dnes večer"
+  },
+  {
+   "type": "series",
+   "id": "vecer_oddych",
+   "name": "Dnes večer: oddych a smiech"
+  },
+  {
+   "type": "series",
+   "id": "vecer_napatie",
+   "name": "Dnes večer: napätie"
+  },
+  {
+   "type": "series",
+   "id": "vecer_romantika",
+   "name": "Dnes večer: romantika vo dvojici"
+  },
+  {
+   "type": "series",
+   "id": "vecer_rodina",
+   "name": "Dnes večer: s rodinou a deťmi"
+  },
+  {
+   "type": "series",
+   "id": "trendy",
+   "name": "Trendy teraz"
+  },
+  {
+   "type": "series",
+   "id": "nove_vydania",
+   "name": "Nové vydania"
+  },
+  {
+   "type": "series",
+   "id": "top10_seriálov",
    "name": "Top 10 seriálov: Slovensko"
+  },
+  {
+   "type": "series",
+   "id": "najnovsie_seriálov",
+   "name": "Najnovšie seriálov"
+  },
+  {
+   "type": "series",
+   "id": "akcne",
+   "name": "Akčné"
+  },
+  {
+   "type": "series",
+   "id": "komedie",
+   "name": "Komédie"
+  },
+  {
+   "type": "series",
+   "id": "dramy",
+   "name": "Drámy"
+  },
+  {
+   "type": "series",
+   "id": "horory",
+   "name": "Horory"
+  },
+  {
+   "type": "series",
+   "id": "romanticke",
+   "name": "Romantické"
+  },
+  {
+   "type": "series",
+   "id": "dokumenty",
+   "name": "Dokumenty"
+  },
+  {
+   "type": "series",
+   "id": "ocenene",
+   "name": "Ocenené"
+  },
+  {
+   "type": "series",
+   "id": "detske_rodinne",
+   "name": "Detské a rodinné"
+  },
+  {
+   "type": "series",
+   "id": "anime",
+   "name": "Anime"
+  },
+  {
+   "type": "series",
+   "id": "medzinarodne",
+   "name": "Medzinárodné"
+  },
+  {
+   "type": "series",
+   "id": "rozpravky",
+   "name": "Rozprávky"
   }
  ],
  "behaviorHints": {

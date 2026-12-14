@@ -1,0 +1,261 @@
+{
+ "metas": [
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park ",
+   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
+   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
+   "releaseInfo": "1997",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": " Community",
+   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
+   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "The Gentlemen",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
+   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt7587890",
+   "type": "series",
+   "name": "The Rookie",
+   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
+   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "releaseInfo": "2018",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt8690918",
+   "type": "series",
+   "name": "Resident Alien",
+   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "44 min"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.justwatch.com/poster/358081280/s332/Only-Murders-in-the-Building.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335510971/s1920/Only-Murders-in-the-Building.jpg",
+   "description": "Drei Fremde, die eine Obsession für wahre Verbrechen teilen, finden sich plötzlich in einem solchen wieder, als sie dem mysteriösen Tod eines Nachbarn in ihrem New Yorker Wohnhaus nachgehen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "35 min"
+  },
+  {
+   "id": "tt13406094",
+   "type": "series",
+   "name": "The White Lotus",
+   "poster": "https://images.justwatch.com/poster/301627692/s332/The-White-Lotus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326052622/s1920/The-White-Lotus.jpg",
+   "description": "Ein Urlaub im Paradies: die Hölle auf Erden. Bissige, sechsteilige Satire rund um ein hawaiianisches Luxusresort und seine exklusiven Gäste.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "62 min"
+  },
+  {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Carl Hiaasen's Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/358454557/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
+   "description": "Nachdem die Karriere und die Ehe eines ehemaligen Golfprofispielers gescheitert sind, heckt dieser den Plan aus, ein 17-jähriges Golftalent zu fördern.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
+  }
+ ]
+}

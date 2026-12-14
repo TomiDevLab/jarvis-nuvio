@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt35934755",
+  "type": "series",
+  "name": "Below",
+  "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
+  "description": "Als ein geheimnisvolles Wesen aus dem Meer eine Kleinstadt auf Neufundland terrorisiert, setzen ein abgebrühter Fischer und seine Familie alles daran, die Gemeinschaft zu schützen.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.2,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Thriller"
+  ],
+  "runtime": "40 min",
+  "videos": [
+   {
+    "id": "tt35934755:1:1",
+    "title": "Heimatjahr",
+    "season": 1,
+    "episode": 1,
+    "overview": "Calvin Penney heißt seine Familie zu einem lang ersehnten Wiedersehen willkommen, als auch eine weitere Ankunft in der Küstenstadt Snooks Arm hohe Wellen schlägt."
+   },
+   {
+    "id": "tt35934755:1:2",
+    "title": "Glücksrad",
+    "season": 1,
+    "episode": 2,
+    "overview": "Calvin untersucht mit der Meeresforscherin Dr. Fonda Howander merkwürdige Ereignisse, während sein Sohn Wade versucht, sich seine beunruhigenden Träume zu erklären."
+   },
+   {
+    "id": "tt35934755:1:3",
+    "title": "Sir John Franklin",
+    "season": 1,
+    "episode": 3,
+    "overview": "Wade und Calvin begegnen seltsamen Neuankömmlingen. Fonda warnt die Stadt vor der Gefahr aus dem Meer, während sich in der Gemeinde Unbehagen verbreitet."
+   },
+   {
+    "id": "tt35934755:1:4",
+    "title": "Verhängnisvolle Tiefen",
+    "season": 1,
+    "episode": 4,
+    "overview": "Während die Fremden Calvin in eine gefährliche Jagd nach der Kreatur verwickeln, nähert sich eine unsichtbare Gefahr seiner Familie und den Stadtbewohnern."
+   },
+   {
+    "id": "tt35934755:1:5",
+    "title": "Little Pot Rock",
+    "season": 1,
+    "episode": 5,
+    "overview": "Calvin erfährt etwas Schockierendes über seine Vergangenheit. Fonda macht eine beunruhigende Entdeckung, während unerwarteter Besuch ankommt."
+   },
+   {
+    "id": "tt35934755:1:6",
+    "title": "Brechende Anker",
+    "season": 1,
+    "episode": 6,
+    "overview": "Als die wahren Motive hinter der Krise klar werden und eine Evakuierung beginnt, schmieden Calvin, seine Familie und Fonda einen riskanten Plan, um ihre Stadt zu retten."
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "id": "tt34890576",
+  "type": "movie",
+  "name": "Clayface",
+  "poster": "https://images.justwatch.com/poster/344553378/s332/clayface.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/344565168/s1920/clayface.jpg",
+  "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.3,
+  "genres": [
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "108 min"
+ }
+}

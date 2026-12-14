@@ -1,0 +1,1548 @@
+{
+ "meta": {
+  "id": "tt0106179",
+  "type": "series",
+  "name": "Akty X",
+  "poster": "https://images.justwatch.com/poster/342097814/s332/akty-x.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/342097854/s1920/akty-x.jpg",
+  "description": "Agent Mulder a agentka Scullyová, ústredné postavy seriálu Akty X, sú agenti FBI, ktorí vyšetrujú prípady, s ktorými si nikto nevedel rady a nakoniec ich úradníci zavreli do zložky Aktov X - nevyriešitelných prípadov. Ale potom sa dostali do rúk tejto nerozlučnej dvojice. Nadšenca pre paranormálne javy, ktorý je presvedčený, že mu sestru uniesli mimozemšťania a agentky veriacej v boha, ktorá k nadprirodzenu pristupuje ťažko skepticky.",
+  "releaseInfo": "1993",
+  "imdbRating": 8.6,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "45 min",
+  "videos": [
+   {
+    "id": "tt0106179:1:1",
+    "title": "Pilot",
+    "season": 1,
+    "episode": 1,
+    "overview": "Agentka Dana Scullyová dostane pokyn, aby odhalila podstatu projektu FBI s názvom „Akty X“, prípadov spojených s paranormálnymi javmi, ktoré znovu otvoril agent Fox Mulder."
+   },
+   {
+    "id": "tt0106179:1:2",
+    "title": "Muž z Pentagonu",
+    "season": 1,
+    "episode": 2,
+    "overview": "Skúšobný pilot, ktorý možno lietal na lietadle vyrobenom mimozemskou technológiou, zmizne a Mulder a Scullyová musia vzdorovať vlastnej vláde, aby odhalili pravdu."
+   },
+   {
+    "id": "tt0106179:1:3",
+    "title": "Hniezdo",
+    "season": 1,
+    "episode": 3,
+    "overview": "Scullyová pomáha agentovi prenasledovať vraha Eugena Toomsa, o ktorom Mulder predpokladá, že vraždí obete už 100 rokov."
+   },
+   {
+    "id": "tt0106179:1:4",
+    "title": "Informačný kanál",
+    "season": 1,
+    "episode": 4,
+    "overview": "Keď zmizne tínedžerka a jej brat začne čmárať záhadné postavy, Mulder si je istý, že dievča uniesli mimozemšťania."
+   },
+   {
+    "id": "tt0106179:1:5",
+    "title": "Čert z Jersey",
+    "season": 1,
+    "episode": 5,
+    "overview": "Incident kanibalizmu má zdanlivo na svedomí legendárna beštia nazývaná „Čert z Jersey“. Scullyová medzitým ide na rande."
+   },
+   {
+    "id": "tt0106179:1:6",
+    "title": "Tiene",
+    "season": 1,
+    "episode": 6,
+    "overview": "Duch predpokladaného samovraha sa snaží usvedčiť osobu zodpovednú za jeho smrť a zároveň ochrániť ženu pred nebezpečenstvom."
+   },
+   {
+    "id": "tt0106179:1:7",
+    "title": "Duch stroja",
+    "season": 1,
+    "episode": 7,
+    "overview": "Na Halloween vyšetrujú Mulder a Scullyová smrť korporátneho manažéra, ktorého možno zavraždil mysliaci počítač."
+   },
+   {
+    "id": "tt0106179:1:8",
+    "title": "Ľad",
+    "season": 1,
+    "episode": 8,
+    "overview": "Scullyová a Mulder cestujú do Arktídy, aby vyšetrili smrť vedcov, ktorých úlohou bolo prevŕtať sa k vzorkám jadra z prehistorických čias."
+   },
+   {
+    "id": "tt0106179:1:9",
+    "title": "Vesmír",
+    "season": 1,
+    "episode": 9,
+    "overview": "Keď niekto sabotuje misiu raketoplánu, Mulder má podozrenie, že to môže byť dielo zlého mimozemského ducha, ktorý obýva telo bývalého astronauta z Gemini."
+   },
+   {
+    "id": "tt0106179:1:10",
+    "title": "Padlý anjel",
+    "season": 1,
+    "episode": 10,
+    "overview": "Mulderovo vyšetrovanie miesta havárie UFO by mohlo viesť k jeho vyhodeniu z FBI a zatvoreniu divízie Aktov X."
+   },
+   {
+    "id": "tt0106179:1:11",
+    "title": "Eva",
+    "season": 1,
+    "episode": 11,
+    "overview": "Mulder a Scullyová pátrajú po dvoch dievčatách, ktoré zmizli po tom, čo boli ich otcovia zavraždení rovnakým spôsobom."
+   },
+   {
+    "id": "tt0106179:1:12",
+    "title": "Oheň",
+    "season": 1,
+    "episode": 12,
+    "overview": "Mulder a Scullyová spoja sily s inšpektorom zo Scotland Yardu, keď muž s pyrokinetickými schopnosťami prenasleduje členov britskej aristokracie."
+   },
+   {
+    "id": "tt0106179:1:13",
+    "title": "Tam za morom",
+    "season": 1,
+    "episode": 13,
+    "overview": "Scullyová verí, že veštecké predpovede odsúdenca na smrť sú jedinou nádejou na dolapenie krutého vraha."
+   },
+   {
+    "id": "tt0106179:1:14",
+    "title": "Opačné pohlavie",
+    "season": 1,
+    "episode": 14,
+    "overview": "Osoba, ktorá môže meniť pohlavie, pácha vraždy, ktoré majú väzby na náboženskú komunitu známu ako The Kindred."
+   },
+   {
+    "id": "tt0106179:1:15",
+    "title": "Lazar",
+    "season": 1,
+    "episode": 15,
+    "overview": "Agent FBI začína na seba preberať vlastnosti muža, ktorého zabil pri pokuse zastaviť bankovú lúpež."
+   },
+   {
+    "id": "tt0106179:1:16",
+    "title": "Mladý srdcom",
+    "season": 1,
+    "episode": 16,
+    "overview": "Zločinec, ktorého Mulder pomohol dostať do väzenia, ho stále prenasleduje, aj keď by mal byť mŕtvy. Ale väzenský lekár, ktorý vykonáva nelegálne experimenty, prezradí, že Mulderov nepriateľ je nažive a vyzerá celkom dobre."
+   },
+   {
+    "id": "tt0106179:1:17",
+    "title": "E.B.E.",
+    "season": 1,
+    "episode": 17,
+    "overview": "Mulder a Scullyová sa stanú stredobodom dezinformačnej kampane, keď sa pokúsia vystopovať tajný vládny transport mimozemskej formy života."
+   },
+   {
+    "id": "tt0106179:1:18",
+    "title": "Divotvorca",
+    "season": 1,
+    "episode": 18,
+    "overview": "Agenti vyšetrujú cirkev vedenú mužom, ktorého syn má schopnosť liečiť – a zabíjať – dotykom ruky."
+   },
+   {
+    "id": "tt0106179:1:19",
+    "title": "Tvary",
+    "season": 1,
+    "episode": 19,
+    "overview": "Neďaleko indiánskej rezervácie agenti vyšetrujú zastrelenie muža, ktorý sa vraj vedel zmeniť na zviera."
+   },
+   {
+    "id": "tt0106179:1:20",
+    "title": "Padá súmrak",
+    "season": 1,
+    "episode": 20,
+    "overview": "Skupina drevorubačov pracujúcich v odľahlom lese odhalí tisíce smrtiacich tvorov podobných hmyzu, ktoré svoje obete paralyzujú a potom motajú do kokónov."
+   },
+   {
+    "id": "tt0106179:1:21",
+    "title": "Tooms",
+    "season": 1,
+    "episode": 21,
+    "overview": "Mutantný kanibal Eugene Tooms, nadpozemský vrah, ktorého Mulder pomohol uväzniť, je prepustený z ústavu pre duševne chorých. Jeho zvláštna genetická výbava si vyžaduje, aby si pred 30-ročnou hibernáciou pochutnával na ľudských pečeniach."
+   },
+   {
+    "id": "tt0106179:1:22",
+    "title": "Znovuzrodený",
+    "season": 1,
+    "episode": 22,
+    "overview": "Osemročné dievča sa stane hlavnou podozrivou zo série bizarných, zdanlivo nesúvisiacich úmrtí po tom, čo jej telo osídli duša zavraždeného policajta."
+   },
+   {
+    "id": "tt0106179:1:23",
+    "title": "Roland",
+    "season": 1,
+    "episode": 23,
+    "overview": "Zdá sa, že za smrť skupiny výskumníkov prúdových motorov je zodpovedný mentálne postihnutý domovník. Agenti začínajú mať podozrenie, že ho v skutočnosti ovláda jeho zosnulý brat-dvojča."
+   },
+   {
+    "id": "tt0106179:1:24",
+    "title": "Erlenmeyerova nádobka",
+    "season": 1,
+    "episode": 24,
+    "overview": "Muž z Pentagonu dá Mulderovi tip na kriticky dôležitý prípad týkajúci sa nezvestného utečenca a klonovania mimozemských vírusov."
+   },
+   {
+    "id": "tt0106179:2:1",
+    "title": "Zelení mužíčkovia",
+    "season": 2,
+    "episode": 1,
+    "overview": "Mulder opúšťa svoju novú prácu, aby vyšetril kontakt s mimozemšťanmi v Portoriku, a Scullyová sa snaží zachytiť jeho stopu po tom, čo ju FBI vypočúvala o jeho zmiznutí."
+   },
+   {
+    "id": "tt0106179:2:2",
+    "title": "Hostiteľ",
+    "season": 2,
+    "episode": 2,
+    "overview": "Dve úmrtia sa pripisujú parazitovi veľkosti človeka a prípad vedie úradníkov k prehodnoteniu zastavenia Aktov X."
+   },
+   {
+    "id": "tt0106179:2:3",
+    "title": "Krv",
+    "season": 2,
+    "episode": 3,
+    "overview": "Malým mestom otriasa séria vražedných útokov obyvateľov bez násilníckej minulosti. Agenti skúmajú záhadnú chemikáliu, ktorá sa šíri vzduchom."
+   },
+   {
+    "id": "tt0106179:2:4",
+    "title": "Nespavý",
+    "season": 2,
+    "episode": 4,
+    "overview": "Mulder a jeho nový partner Alex Krycek čelia mariňákovi s nedostatkom spánku, ktorý má možno schopnosť zabíjať svojimi snami."
+   },
+   {
+    "id": "tt0106179:2:5",
+    "title": "Duane Barry",
+    "season": 2,
+    "episode": 5,
+    "overview": "Počas vyjednávania v napätej rukojemníckej situácii Mulder zistí, že sympatizuje s ozbrojencom, ktorý tvrdí, že je obeťou mimozemského experimentovania."
+   },
+   {
+    "id": "tt0106179:2:6",
+    "title": "Výstup",
+    "season": 2,
+    "episode": 6,
+    "overview": "Keď Scullyovú unesenú neviditeľné sily, Mulder sa pustí do zúfalého pátrania, ktoré však zmarí ohromujúca zrada."
+   },
+   {
+    "id": "tt0106179:2:7",
+    "title": "Trojica",
+    "season": 2,
+    "episode": 7,
+    "overview": "Počas skúmania série rituálnych vrážd sa Mulder zapletie s krásnou podozrivou, ktorá je možno upírka."
+   },
+   {
+    "id": "tt0106179:2:8",
+    "title": "Jedným dychom",
+    "season": 2,
+    "episode": 8,
+    "overview": "Keď Scullyová v kóme bojuje o život, Mulder odhaľuje stopy o jej únose, čo vedie ku konfrontácii s Mužom s cigaretou."
+   },
+   {
+    "id": "tt0106179:2:9",
+    "title": "Ohnivák",
+    "season": 2,
+    "episode": 9,
+    "overview": "Na dne aktívnej sopky objavia mŕtveho vedca a formu života. Mulder a Scullyová skúmajú ničivé účinky tejto podivnej parazitickej spóry."
+   },
+   {
+    "id": "tt0106179:2:10",
+    "title": "Červené múzeum",
+    "season": 2,
+    "episode": 10,
+    "overview": "Vodca kultu je podozrivý z únosov dvoch tínedžerov, ktoré zodpovedajú dvom ďalším prípadom obetí nájdených s rovnakým odkazom napísaným na ich telách."
+   },
+   {
+    "id": "tt0106179:2:11",
+    "title": "Excelsis Dei",
+    "season": 2,
+    "episode": 11,
+    "overview": "Keď experimentálny liek vypustí problémových duchov v domove dôchodcov, Mulder a Scullyová čelia zabijáckym poltergeistom."
+   },
+   {
+    "id": "tt0106179:2:12",
+    "title": "Aubrey",
+    "season": 2,
+    "episode": 12,
+    "overview": "Keď policajný detektív nájde pozostatky agenta FBI, ktorý zmizol v roku 1942, minulé a súčasné sériové vraždy sa prepoja."
+   },
+   {
+    "id": "tt0106179:2:13",
+    "title": "Neodolateľné",
+    "season": 2,
+    "episode": 13,
+    "overview": "Keďže Scullyovej život visí na vlásku, Mulder prenasleduje fetišistu zameraného na smrť, ktorého desivé posadnutosti by mohli viesť k vražde."
+   },
+   {
+    "id": "tt0106179:2:14",
+    "title": "Ruka, ktorá trestá",
+    "season": 2,
+    "episode": 14,
+    "overview": "Mulder a Scullyová čelia vyhliadke, že sa stanú ľudskými obeťami, keď odhalia kult uctievajúci Satana, ktorý vedie démonický zastupujúci učiteľ."
+   },
+   {
+    "id": "tt0106179:2:15",
+    "title": "Čerstvé kosti",
+    "season": 2,
+    "episode": 15,
+    "overview": "Pri vyšetrovaní úmrtí v haitskom utečeneckom tábore sa agenti stretávajú s pomstychtivým voodoo kňazom, ktorý má možno schopnosť vzkriesiť mŕtvych."
+   },
+   {
+    "id": "tt0106179:2:16",
+    "title": "Kolónia",
+    "season": 2,
+    "episode": 16,
+    "overview": "Počas vyšetrovania vraždy troch identických lekárov Mulder príde na ohromujúce zistenie týkajúce sa jeho nezvestnej sestry a Scullyovej život je ohrozený lovcom odmien, ktorý mení svoj tvar."
+   },
+   {
+    "id": "tt0106179:2:17",
+    "title": "Koniec hry",
+    "season": 2,
+    "episode": 17,
+    "overview": "Počas sledovania nemilosrdného lovca odmien, ktorý uniesol Scullyovú, Mulder odhalí mimozemský plán na kolonizáciu Zeme."
+   },
+   {
+    "id": "tt0106179:2:18",
+    "title": "Desivá symetria",
+    "season": 2,
+    "episode": 18,
+    "overview": "Zvieratá zo zoologickej záhrady v Idahu sú podozrivé zo zabitia niekoľkých ľudí, no svedkovia tvrdia, že skutočným vinníkom je mocná neviditeľná sila."
+   },
+   {
+    "id": "tt0106179:2:19",
+    "title": "Mŕtvolné ticho",
+    "season": 2,
+    "episode": 19,
+    "overview": "Mulder a Scullyová, uviaznutí na „lodi duchov“, musia odhaliť záhadu nadpozemskej sily, ktorá spôsobuje, že starnú zrýchleným tempom."
+   },
+   {
+    "id": "tt0106179:2:20",
+    "title": "Podfuk",
+    "season": 2,
+    "episode": 20,
+    "overview": "Keď zavraždia majstra úniku na dôchodku, všetci cestujúci účinkujúci v potulnom predstavení sú podozriví z jeho smrti a z podobných útokov po celej krajine."
+   },
+   {
+    "id": "tt0106179:2:21",
+    "title": "Kalusári",
+    "season": 2,
+    "episode": 21,
+    "overview": "Mulder má podozrenie na aktivitu poltergeista pri smrti dieťaťa, ktorého stará mama praktizuje starosvetskú mystiku, aby ochránila svojho druhého vnuka."
+   },
+   {
+    "id": "tt0106179:2:22",
+    "title": "F. Emasculata",
+    "season": 2,
+    "episode": 22,
+    "overview": "Kým Scullyová vyšetruje šírenie smrteľnej nákazy vo väznici, Mulder vystopuje dvoch väzňov na úteku nakazených touto chorobou."
+   },
+   {
+    "id": "tt0106179:2:23",
+    "title": "Prítmie",
+    "season": 2,
+    "episode": 23,
+    "overview": "Mulder a Scullyová prenasledujú nevyrovnaného vedca, ktorého výskum spôsobil, že sa jeho tieň stal vražedným."
+   },
+   {
+    "id": "tt0106179:2:24",
+    "title": "Naše mesto",
+    "season": 2,
+    "episode": 24,
+    "overview": "Zmiznutie inšpektora hydiny súvisí s bizarným správaním dvoch pracovníkov, ktorí vykazujú príznaky zriedkavej neurologickej poruchy."
+   },
+   {
+    "id": "tt0106179:2:25",
+    "title": "Anasazi",
+    "season": 2,
+    "episode": 25,
+    "overview": "Mulder dostane zašifrované súbory opisujúce vládne vedomosti o mimozemšťanoch a dozvie sa, že jeho otec mohol byť zapojený do súvisiaceho projektu."
+   },
+   {
+    "id": "tt0106179:3:1",
+    "title": "Požehnaná cesta",
+    "season": 3,
+    "episode": 1,
+    "overview": "Mulder podstúpi indiánsky rituál a vznáša sa medzi životom a smrťou. Scullyová je suspendovaná za nevhodné správanie a varujú ju, že ju zabijú."
+   },
+   {
+    "id": "tt0106179:3:2",
+    "title": "Kancelárska spinka",
+    "season": 3,
+    "episode": 2,
+    "overview": "Agenti čelia nacistickému vojnovému zločincovi spojenému s Mulderovým otcom a na mieste projektu, kde títo dvaja muži pracovali, sú Scullyová a Mulder prepadnutí."
+   },
+   {
+    "id": "tt0106179:3:3",
+    "title": "D.P.O.",
+    "season": 3,
+    "episode": 3,
+    "overview": "Zdá sa, že blesk spôsobil päť úmrtí v malom meste, ale agenti začnú mať podozrenie na šiestu obeť, ktorá prežila."
+   },
+   {
+    "id": "tt0106179:3:4",
+    "title": "Posledný odpočinok Clyda Bruckmana",
+    "season": 3,
+    "episode": 4,
+    "overview": "Na stope sériového vraha vyhľadajú agenti pomoc jasnovidca, ktorý predpovedá Mulderovu smrť."
+   },
+   {
+    "id": "tt0106179:3:5",
+    "title": "Zoznam",
+    "season": 3,
+    "episode": 5,
+    "overview": "Dvaja dozorcovia v cele smrti záhadne zomrú po poprave muža, ktorý prisahal, že sa vráti a zabije piatich mužov. Iný väzeň tvrdí, že vie, kto ďalší je na rade zomrieť."
+   },
+   {
+    "id": "tt0106179:3:6",
+    "title": "Príliš hanbliví",
+    "season": 3,
+    "episode": 6,
+    "overview": "Vraždy žien s nadváhou privedú Muldera a Scullyovú na stopu mutantného vraha, ktorý sa možno živí tukom svojich obetí."
+   },
+   {
+    "id": "tt0106179:3:7",
+    "title": "Prechádzka",
+    "season": 3,
+    "episode": 7,
+    "overview": "Astrálna projekcia sa stáva prostriedkom na vraždu, keď sa agenti stretnú so zatrpknutým kvadruplegikom so schopnosťou premietnuť svojho ducha mimo svoje telo."
+   },
+   {
+    "id": "tt0106179:3:8",
+    "title": "Hladomorňa",
+    "season": 3,
+    "episode": 8,
+    "overview": "Únos mladého dievčaťa podnieti Muldera a Scullyovú, aby vyhľadali pomoc ženy s nezvyčajným vešteckým spojením s obeťou."
+   },
+   {
+    "id": "tt0106179:3:9",
+    "title": "Nisei",
+    "season": 3,
+    "episode": 9,
+    "overview": "Videokazeta z „pitvy mimozemšťana“ a vražda japonského diplomata podnietia Mulderovo hľadanie zvláštneho tvora na palube vlaku. Scullyová sa stretne so skupinou ľudí, ktorí odhalia informácie o jej zmiznutí."
+   },
+   {
+    "id": "tt0106179:3:10",
+    "title": "731",
+    "season": 3,
+    "episode": 10,
+    "overview": "Keď Mulder uviazne na palube vlaku vybaveného výbušným zariadením, Scullyová hľadá pravdu o zapletení vlády do tajných experimentov."
+   },
+   {
+    "id": "tt0106179:3:11",
+    "title": "Zjavenia",
+    "season": 3,
+    "episode": 11,
+    "overview": "Chlapec vykazuje stigmy, znaky pripomínajúce rany ukrižovaného Krista, a jeho otec tvrdí, že dieťa potrebuje ochranu pred „Silami temnoty“."
+   },
+   {
+    "id": "tt0106179:3:12",
+    "title": "Vojna koprofágov",
+    "season": 3,
+    "episode": 12,
+    "overview": "Pri vyšetrovaní masovej hystérie v malom meste Mulder a Scullyová zistia, že vražedné šváby môžu byť v skutočnosti mimozemské roboty."
+   },
+   {
+    "id": "tt0106179:3:13",
+    "title": "Syzygia",
+    "season": 3,
+    "episode": 13,
+    "overview": "Miestni obyvatelia obviňujú zo smrti stredoškolákov satanistický kult, no prorok naznačuje inú možnosť: zriedkavé planetárne usporiadanie."
+   },
+   {
+    "id": "tt0106179:3:14",
+    "title": "Groteska",
+    "season": 3,
+    "episode": 14,
+    "overview": "Napodobenina vraždy po zatknutí sériového vraha privedie vyšetrujúceho agenta k myšlienke na spolupáchateľa, rovnako ako Muldera – ale až po vypočutí tvrdenia podozrivého o démonickom posadnutí."
+   },
+   {
+    "id": "tt0106179:3:15",
+    "title": "Piper Maru",
+    "season": 3,
+    "episode": 15,
+    "overview": "Po nájdení lietadla z druhej svetovej vojny v Tichomorí utrpia členovia záchrannej posádky záhadné radiačné popáleniny. Ale nie potápač, ktorý na palubu záchrannej lode neprišiel sám."
+   },
+   {
+    "id": "tt0106179:3:16",
+    "title": "Apokryfy",
+    "season": 3,
+    "episode": 16,
+    "overview": "Prepadnutie oddelí Muldera a Kryceka, ktorý sa dohodne s Mužom s cigaretou. Scullyová sa dozvie, že strelec jej sestry a Skinnera je jeden a ten istý."
+   },
+   {
+    "id": "tt0106179:3:17",
+    "title": "Nútič",
+    "season": 3,
+    "episode": 17,
+    "overview": "Sadistický zabijak, ktorý má schopnosť ovládať ľudí silou svojho hlasu, zapojí Muldera do smrtiacej skúšky vôle."
+   },
+   {
+    "id": "tt0106179:3:18",
+    "title": "Teso Dos Bichos",
+    "season": 3,
+    "episode": 18,
+    "overview": "Po vykopaní posvätnej urny v Južnej Amerike a jej prevoze do bostonského múzea padne na členov archeologického tímu kliatba."
+   },
+   {
+    "id": "tt0106179:3:19",
+    "title": "Pekelné peniaze",
+    "season": 3,
+    "episode": 19,
+    "overview": "Čínske presvedčenie o duchoch sa objaví, keď agenti vyšetrujú vraždy troch nedávnych čínskych prisťahovalcov – všetci boli spopolnení zaživa."
+   },
+   {
+    "id": "tt0106179:3:20",
+    "title": "Z kozmického priestoru od Joseho Chunga",
+    "season": 3,
+    "episode": 20,
+    "overview": "Dievča si pamätá, ako ho uniesli mimozemšťania, len keď je zhypnotizované, zatiaľ čo jej priateľ si jasne pamätá mimozemšťana, ktorý hovoril po anglicky – a fajčil cigaretu."
+   },
+   {
+    "id": "tt0106179:3:21",
+    "title": "Avatar",
+    "season": 3,
+    "episode": 21,
+    "overview": "Po pomere so ženou sa Skinner prebudí, nájde ju zabitú a netuší, čo sa stalo. Ale jeho agenti majú podozrenie na súvislosť s jeho spánkovou poruchou, ktorá zahŕňa opakujúci sa sen o starej žene."
+   },
+   {
+    "id": "tt0106179:3:22",
+    "title": "Močiar",
+    "season": 3,
+    "episode": 22,
+    "overview": "Mulder má podozrenie, že za smrť niekoľkých ľudí, ktorí bývali v blízkosti veľkého jazera, je zodpovedná beštia podobná lochnesskej príšere."
+   },
+   {
+    "id": "tt0106179:3:23",
+    "title": "Mokrý spoj",
+    "season": 3,
+    "episode": 23,
+    "overview": "Osamelí strelci pomáhajú nájsť spojenie medzi bizarnými vraždami a násilníckym postrachom – televíziou, a technologické sprisahanie má dopad na Scullyovú."
+   },
+   {
+    "id": "tt0106179:3:24",
+    "title": "Talitha Cumi",
+    "season": 3,
+    "episode": 24,
+    "overview": "Nadprirodzená bytosť so zázračnými liečivými schopnosťami poskytne agentom stopy k záhadnému mimozemskému sprisahaniu známemu len ako „Projekt“."
+   },
+   {
+    "id": "tt0106179:4:1",
+    "title": "Herrenvolk",
+    "season": 4,
+    "episode": 1,
+    "overview": "Mulder sa snaží dostať Jeremiaha Smitha k matkinej posteli, aby jej zachránil život, pretože lovec odmien, ktorý ich prenasleduje, sa len tak ľahko nevzdáva."
+   },
+   {
+    "id": "tt0106179:4:2",
+    "title": "Domov",
+    "season": 4,
+    "episode": 2,
+    "overview": "V malom a inak pokojnom mestečku agenti vyšetrujú smrť dieťaťa so znepokojivými vrodenými chybami a séria stôp vedie ku klanu navzájom krížených genetických mutantov."
+   },
+   {
+    "id": "tt0106179:4:3",
+    "title": "Teliko",
+    "season": 4,
+    "episode": 3,
+    "overview": "Keď sa niekoľko černochov nájde mŕtvych a ich telá sú úplne zbavené pigmentácie kože, Mulder a Scullyová pátrajú po africkom vrahovi, ktorý musí konzumovať ľudské hormóny, aby prežil."
+   },
+   {
+    "id": "tt0106179:4:4",
+    "title": "Nepokoj",
+    "season": 4,
+    "episode": 4,
+    "overview": "Aby Mulder a Scullyová dolapili zvráteného vraha, pokúsia sa rozlúštiť stopy, ktoré po sebe nevedomky zanecháva – veštecké fotografie odhaľujúce jeho najtemnejšie predstavy a obavy."
+   },
+   {
+    "id": "tt0106179:4:5",
+    "title": "Pole, na ktorom som umrel",
+    "season": 4,
+    "episode": 5,
+    "overview": "Žena s viacerými osobnosťami, o ktorej Mulder verí, že je reinkarnáciou lásky z minulého života, hrá kľúčovú úlohu v snahe FBI odzbrojiť vodcu náboženského kultu."
+   },
+   {
+    "id": "tt0106179:4:6",
+    "title": "Sangvinárium",
+    "season": 4,
+    "episode": 6,
+    "overview": "Séria vrážd v prestížnej nemocnici privedie Muldera a Scullyovú na stopu plastického chirurga, ktorý sa možno pokúša predĺžiť si život pomocou čiernej mágie."
+   },
+   {
+    "id": "tt0106179:4:7",
+    "title": "Zamyslenie sa Muža s cigaretou",
+    "season": 4,
+    "episode": 7,
+    "overview": "Tajná história temného nepriateľa Muldera a Scullyovej odhalí pravdu o vražde JFK a o neslávne známom utajovaní UFO v Oblasti 51."
+   },
+   {
+    "id": "tt0106179:4:8",
+    "title": "Tunguska",
+    "season": 4,
+    "episode": 8,
+    "overview": "Tip od Kryceka privedie Muldera a Scullyovú k fragmentu marťanského meteoritu, ktorý obsahuje mimozemskú formu života."
+   },
+   {
+    "id": "tt0106179:4:9",
+    "title": "Terma",
+    "season": 4,
+    "episode": 9,
+    "overview": "Mulder unikne z ruského gulagu a odhalí ďalšie stopy týkajúce sa záhadného fragmentu meteoritu. Scullyovú uväznia po tom, čo odmietla spolupracovať pri vypočutí subkomisie Senátu."
+   },
+   {
+    "id": "tt0106179:4:10",
+    "title": "Papierové srdcia",
+    "season": 4,
+    "episode": 10,
+    "overview": "Zdanlivo prorocké sny posielajú Muldera pátrať po neobjavených obetiach sériového vraha, len aby zistil, že jednou z nich môže byť jeho nezvestná sestra Samantha."
+   },
+   {
+    "id": "tt0106179:4:11",
+    "title": "Svet sa točí",
+    "season": 4,
+    "episode": 11,
+    "overview": "Po sérii paranormálnych úmrtí v mexickom imigrantskom tábore sa Mulder a Scullyová vydajú po stope mýtického krv sajúceho tvora známeho ako čupakabra."
+   },
+   {
+    "id": "tt0106179:4:12",
+    "title": "Leonard Betts",
+    "season": 4,
+    "episode": 12,
+    "overview": "Bezhlavá mŕtvola odíde z nemocničnej márnice a spúšťa pátranie po vysoko vyvinutej humanoidnej forme života, ktorá má nepredstaviteľné regeneračné schopnosti."
+   },
+   {
+    "id": "tt0106179:4:13",
+    "title": "Nikdy viac",
+    "season": 4,
+    "episode": 13,
+    "overview": "Kým je Mulder na dovolenke, Scullyovú začne priťahovať pohľadný rozvedený muž, ktorého tetovanie podobné Bettie Pagovej má zdanlivo vlastný rozum."
+   },
+   {
+    "id": "tt0106179:4:14",
+    "title": "Memento Mori",
+    "season": 4,
+    "episode": 14,
+    "overview": "Scullyová sa pokúša vyrovnať so svojou neoperovateľnou rakovinou, zatiaľ čo sa Mulder a Osamelí strelci vlámu do prísne stráženého výskumného laboratória, aby našli liek, ktorý by jej mohol zachrániť život."
+   },
+   {
+    "id": "tt0106179:4:15",
+    "title": "Kadiš",
+    "season": 4,
+    "episode": 15,
+    "overview": "Mulder má podozrenie, že za smrť niekoľkých šíriteľov nenávisti, ktorí zavraždili židovského muža, môže byť zodpovedný Golem, človekom vytvorené monštrum opisované v židovskom folklóre."
+   },
+   {
+    "id": "tt0106179:4:16",
+    "title": "Neodplatený",
+    "season": 4,
+    "episode": 16,
+    "overview": "Aby zastavili vraždy armádnych predstaviteľov neviditeľným vrahom, Mulder a Scullyová musia zadržať zatrpknutého ex-vojaka z vojny vo Vietname, ktorý sa dokáže pred svojimi obeťami zneviditeľniť."
+   },
+   {
+    "id": "tt0106179:4:17",
+    "title": "Tempus Fugit",
+    "season": 4,
+    "episode": 17,
+    "overview": "Pri vyšetrovaní nevysvetliteľnej havárie komerčného lietadla vedie agentov pátranie po odpovediach na dno pustého jazera a k prekvapivému zisteniu."
+   },
+   {
+    "id": "tt0106179:4:18",
+    "title": "Max",
+    "season": 4,
+    "episode": 18,
+    "overview": "Keď vyšetrovanie havárie komerčného lietadla pokračuje... Muldera zatkne armáda po tom, čo objavil existenciu miesta havárie UFO. Scullyová smúti nad stratou svojho kolegu agenta."
+   },
+   {
+    "id": "tt0106179:4:19",
+    "title": "Synchrónia",
+    "season": 4,
+    "episode": 19,
+    "overview": "Keď sa nájde niekoľko vedcov zamrznutých na smrť, Mulder a Scullyová majú podozrenie, že vraždy mohol spáchať cestovateľ v čase z budúcnosti."
+   },
+   {
+    "id": "tt0106179:4:20",
+    "title": "Malé ryby",
+    "season": 4,
+    "episode": 20,
+    "overview": "Skutočný otec detí z malého mesta narodených s chvostíkmi je chameleónsky muž, ktorý je schopný vydávať sa za kohokoľvek – vrátane Muldera."
+   },
+   {
+    "id": "tt0106179:4:21",
+    "title": "Nulový súčet",
+    "season": 4,
+    "episode": 21,
+    "overview": "Skinner, uväznený v dohode o záchrane Scullyovej života, pomáha Mužovi s cigaretou zničiť dôkazy o smrteľnom útoku včiel, len aby zistil, že bol neprávom obvinený z vraždy."
+   },
+   {
+    "id": "tt0106179:4:22",
+    "title": "Elégia",
+    "season": 4,
+    "episode": 22,
+    "overview": "Záhadná správa a volanie na tiesňovú linku vystopované do psychiatrického zariadenia sú stopami v sérii vrážd blondínok, z ktorých dve boli videné živé v čase, keď mali byť údajne zavraždené."
+   },
+   {
+    "id": "tt0106179:4:23",
+    "title": "Démoni",
+    "season": 4,
+    "episode": 23,
+    "overview": "Mulder, pokrytý krvou a trpiaci amnéziou, dáva dohromady udalosti posledných dní, no stopa vedie k dvojnásobnej vražde, ktorá bola zrejme spáchaná Mulderovou zbraňou."
+   },
+   {
+    "id": "tt0106179:4:24",
+    "title": "Getsemani",
+    "season": 4,
+    "episode": 24,
+    "overview": "Mulder bojuje, aby dokázal, že objav zamrznutý v kanadských horách je nevyvrátiteľným dôkazom mimozemského života, no jeho hľadanie pravdy vedie len k ďalším klamstvám... a nemysliteľnému záveru."
+   },
+   {
+    "id": "tt0106179:5:1",
+    "title": "Redux",
+    "season": 5,
+    "episode": 1,
+    "overview": "Scullyovej klamstvo o Mulderovej samovražde získa čas pre jej partnera, ktorý nájde viac tiel podobných tomu v jaskyni. Nájde aj poteciálny liek pre Scullyovú, ktorá spojí svoju DNA s formou života objavenou vo vzorkách ľadového jadra."
+   },
+   {
+    "id": "tt0106179:5:2",
+    "title": "Redux II",
+    "season": 5,
+    "episode": 2,
+    "overview": "Zatiaľ čo Mulder pokračuje v hľadaní lieku na Scullyovej chorobu – a identity špióna operujúceho zvnútra FBI – dostane pomoc z veľmi nepravdepodobného zdroja."
+   },
+   {
+    "id": "tt0106179:5:3",
+    "title": "Nezvyčajní podozriví",
+    "season": 5,
+    "episode": 3,
+    "overview": "V roku 1989 sa Osamelí strelci po prvý raz stretnú, keď pomáhajú žene, ktorá tvrdí, že vláda plánuje použiť civilistov ako pokusných králikov v tajnom experimente."
+   },
+   {
+    "id": "tt0106179:5:4",
+    "title": "Obchádzka",
+    "season": 5,
+    "episode": 4,
+    "overview": "Zmiznutia troch mužov v lese sú pripisované predátorovi neurčeného druhu, ale s odhodlanou stratégiou – a žiariacimi červenými očami."
+   },
+   {
+    "id": "tt0106179:5:5",
+    "title": "Postmoderný Prométeus",
+    "season": 5,
+    "episode": 5,
+    "overview": "Pri vyšetrovaní objavenia sa čudáckeho stvorenia vo vidieckom meste agenti odhalia nebezpečný genetický experiment, ktorý sa prudko vymkol spod kontroly."
+   },
+   {
+    "id": "tt0106179:5:6",
+    "title": "Vianočná koleda",
+    "season": 5,
+    "episode": 6,
+    "overview": "Záhadný telefonát vedie Scullyovú k vyšetrovaniu samovraždy ženy a k mladému dievčaťu, ktoré môže byť dcérou jej zosnulej sestry Melissy."
+   },
+   {
+    "id": "tt0106179:5:7",
+    "title": "Emily",
+    "season": 5,
+    "episode": 7,
+    "overview": "Scullyová sa pokúša adoptovať trojročnú Emily Simovú, len aby zistila, že u mladého dievčaťa sa vyvinula znepokojivá choroba, ktorá môže byť vedľajším produktom zlovestného sprisahania."
+   },
+   {
+    "id": "tt0106179:5:8",
+    "title": "Kitsunegari",
+    "season": 5,
+    "episode": 8,
+    "overview": "Mulder a Scullyová naháňajú zločinca so silnou schopnosťou ovládať mysle – šialenca, ktorý si možno vybral nič netušiaceho Muldera ako svoju ďalšiu obeť."
+   },
+   {
+    "id": "tt0106179:5:9",
+    "title": "Schizogénia",
+    "season": 5,
+    "episode": 9,
+    "overview": "Tajomné stromy sa stávajú hlavnými podozrivými v sérii nevysvetliteľných úmrtí, ktoré sa agenti pokúšajú vyriešiť."
+   },
+   {
+    "id": "tt0106179:5:10",
+    "title": "Chinga",
+    "season": 5,
+    "episode": 10,
+    "overview": "Fámy o bosoráctve a čarodejníctve okolo bizarnej vraždy privedú Scullyovú k malému dievčatku a prekliatej bábike, ktorá možno skrýva vražednú bytosť."
+   },
+   {
+    "id": "tt0106179:5:11",
+    "title": "Vypínač",
+    "season": 5,
+    "episode": 11,
+    "overview": "Keď je spoluvynálezca internetu brutálne zavraždený, Mulder a Scullyová začnú mať podozrenie, že vrahom môže byť vedomý počítačový program s vlastným rozumom."
+   },
+   {
+    "id": "tt0106179:5:12",
+    "title": "Zlá krv",
+    "season": 5,
+    "episode": 12,
+    "overview": "Pri skúmaní smrti dobytka zabitého extrakciou krvi Mulder a Scullyová odhalia kult upírov žijúcich v malom texaskom meste."
+   },
+   {
+    "id": "tt0106179:5:13",
+    "title": "Pacientka X",
+    "season": 5,
+    "episode": 13,
+    "overview": "Po tom, čo skupinu ľudí unesených mimozemšťanmi zaživa pochovali útočníci bez tváre, agenti odhalia dôkaz, že táto udalosť súvisí s mimozemskou kolonizáciou."
+   },
+   {
+    "id": "tt0106179:5:14",
+    "title": "Červení a čierni",
+    "season": 5,
+    "episode": 14,
+    "overview": "Mulder a Scullyová objavia ďalšie dôkazy o plánovanej mimozemskej kolonizácii Zeme a vydajú sa zachovať to, čo je možno posledným zostávajúcim spojením ľudstva so slobodou."
+   },
+   {
+    "id": "tt0106179:5:15",
+    "title": "Sympatizanti",
+    "season": 5,
+    "episode": 15,
+    "overview": "V roku 1990 povedal bývalý agent Mulderovi o prípade z roku 1952, ktorý sa týkal Mulderovho otca – a mŕtvych tiel bez vnútorných orgánov."
+   },
+   {
+    "id": "tt0106179:5:16",
+    "title": "Duševný zrak",
+    "season": 5,
+    "episode": 16,
+    "overview": "Hlavným podozrivým v prípade vraždy je žena, ktorá je od narodenia slepá, čo vedie Muldera a Scullyovú k záveru, že môže mať schopnosť vidieť očami vraha."
+   },
+   {
+    "id": "tt0106179:5:17",
+    "title": "Všetky duše",
+    "season": 5,
+    "episode": 17,
+    "overview": "Smrť dievčaťa, ktorému akoby sa vypálili oči z jamiek, odhaľuje prorocký boj medzi dobrom a zlom o znovuzískanie duší."
+   },
+   {
+    "id": "tt0106179:5:18",
+    "title": "Variant Pine Bluff",
+    "season": 5,
+    "episode": 18,
+    "overview": "Mulder ide hlboko do utajenia, aby infiltroval skupinu milície hľadanej pre domáci terorizmus, ale Scullyová zistí, že Mulderova úloha môže byť samovražednou misiou."
+   },
+   {
+    "id": "tt0106179:5:19",
+    "title": "Folie à Deux",
+    "season": 5,
+    "episode": 19,
+    "overview": "Mulder spochybňuje príčetnosť zamestnanca, ktorý verí, že jeho šéf je doslova monštrum – až kým sám Mulder nezačne vnímať prítomnosť ohavnej entity."
+   },
+   {
+    "id": "tt0106179:5:20",
+    "title": "Koniec",
+    "season": 5,
+    "episode": 20,
+    "overview": "Mulder a Scullyová objavia 12-ročného jasnovidca, ktorého život môže byť ohrozený kvôli jeho nadaniu a schopnosti vyriešiť všetky nevysvetliteľné javy v Aktoch X."
+   },
+   {
+    "id": "tt0106179:6:1",
+    "title": "Začiatok",
+    "season": 6,
+    "episode": 1,
+    "overview": "Kým komisia skúma Mulderove tvrdenia týkajúce sa existencie mimozemšťanov a vládneho sprisahania, agenti lovia smrtiacu mimozemskú bytosť."
+   },
+   {
+    "id": "tt0106179:6:2",
+    "title": "Jazda",
+    "season": 6,
+    "episode": 2,
+    "overview": "Ozbrojený muž infikovaný smrtiacim patogénom vlezie do Mulderovho auta a prikáže agentovi, aby držal vozidlo v neustálom pohybe."
+   },
+   {
+    "id": "tt0106179:6:3",
+    "title": "Trojuholník",
+    "season": 6,
+    "episode": 3,
+    "overview": "Časová deformácia v Bermudskom trojuholníku uväzní agenta Muldera na palube luxusnej lode z roku 1939 plnej vraždiacich nacistov... a niekoľkých známych tvárí."
+   },
+   {
+    "id": "tt0106179:6:4",
+    "title": "Krajina snov",
+    "season": 6,
+    "episode": 4,
+    "overview": "Bizarná udalosť v neslávne známej Oblasti 51 vymení Mulderovo vedomie za cudzie."
+   },
+   {
+    "id": "tt0106179:6:5",
+    "title": "Krajina snov II",
+    "season": 6,
+    "episode": 5,
+    "overview": "Scullyová hľadá spôsob, ako zvrátiť proces, ktorý spôsobil, že si Mulder a Morris Fletcher vymenili identity."
+   },
+   {
+    "id": "tt0106179:6:6",
+    "title": "Ako duchovia ukradli Vianoce",
+    "season": 6,
+    "episode": 6,
+    "overview": "Na Štedrý deň sa Mulder a Scullyová ocitnú uväznení v strašidelnom dome s dvomi duchmi, ktorí sú odhodlaní dokázať, aké osamelé môžu tieto sviatky byť."
+   },
+   {
+    "id": "tt0106179:6:7",
+    "title": "Prejavy lásky",
+    "season": 6,
+    "episode": 7,
+    "overview": "Mulder prenasleduje muža, o ktorom je presvedčený, že je v skutočnosti démon odhodlaný splodiť dieťa."
+   },
+   {
+    "id": "tt0106179:6:8",
+    "title": "Dažďový kráľ",
+    "season": 6,
+    "episode": 8,
+    "overview": "Agenti vyšetrujú muža, ktorý tvrdí, že dokáže ovládať počasie."
+   },
+   {
+    "id": "tt0106179:6:9",
+    "title": "S.R. 819",
+    "season": 6,
+    "episode": 9,
+    "overview": "Mulder a Scullyová hľadajú odpovede, keď sa Skinner nakazí záhadnou chorobou, ktorá o 24 hodín ukončí jeho život."
+   },
+   {
+    "id": "tt0106179:6:10",
+    "title": "Tithónos",
+    "season": 6,
+    "episode": 10,
+    "overview": "Scullyová prenasleduje fotografa, ktorý zdanlivo dokáže predpovedať smrť iných ľudí."
+   },
+   {
+    "id": "tt0106179:6:11",
+    "title": "Dvaja otcovia",
+    "season": 6,
+    "episode": 11,
+    "overview": "Agenti hľadajú odpovede, keď sa Cassandra Spenderová záhadne opäť objaví."
+   },
+   {
+    "id": "tt0106179:6:12",
+    "title": "Jeden syn",
+    "season": 6,
+    "episode": 12,
+    "overview": "Agenti sa snažia zabrániť mimozemskej invázii Zeme."
+   },
+   {
+    "id": "tt0106179:6:13",
+    "title": "Zlá voda",
+    "season": 6,
+    "episode": 13,
+    "overview": "Keď sa na pobrežie Floridy rúti hurikán, agenti pátrajú po morskej príšere, o ktorej sa Arthur Dales domnieva, že je zodpovedná za zmiznutie páru a ich syna."
+   },
+   {
+    "id": "tt0106179:6:14",
+    "title": "Pondelok",
+    "season": 6,
+    "episode": 14,
+    "overview": "Mulder a Scullyová opakovane zasahujú do bankovej lúpeže à la „Na Hromnice o deň viac“, až kým sa u Muldera neprejaví pocit déjà vu."
+   },
+   {
+    "id": "tt0106179:6:15",
+    "title": "Arkádia",
+    "season": 6,
+    "episode": 15,
+    "overview": "Mulder a Scullyová sú v utajení v plánovanej komunite, kde miestnemu vyšetrovaniu série záhadných úmrtí bráni sprisahanie mlčania."
+   },
+   {
+    "id": "tt0106179:6:16",
+    "title": "Alfa",
+    "season": 6,
+    "episode": 16,
+    "overview": "Agenti pátrajú po legendárnom divokom psovi, ktorého podozrievajú zo zabitia niekoľkých ľudí."
+   },
+   {
+    "id": "tt0106179:6:17",
+    "title": "Trevor",
+    "season": 6,
+    "episode": 17,
+    "overview": "Agenti prenasledujú odsúdenca na úteku, ktorý je schopný prejsť cez pevnú hmotu."
+   },
+   {
+    "id": "tt0106179:6:18",
+    "title": "Milagro",
+    "season": 6,
+    "episode": 18,
+    "overview": "Spisovateľ, ktorý býva vedľa Muldera, sa stáva hlavným podozrivým zo série vrážd."
+   },
+   {
+    "id": "tt0106179:6:19",
+    "title": "Neprirodzený",
+    "season": 6,
+    "episode": 19,
+    "overview": "Brat Arthura Dalesa vyrozpráva príbeh o talentovanom mimozemskom hráčovi bejzbalu, ktorý sa v 40. rokoch ukrýval medzi afroamerickým tímom v Roswelli v Novom Mexiku."
+   },
+   {
+    "id": "tt0106179:6:20",
+    "title": "Traja svojho druhu",
+    "season": 6,
+    "episode": 20,
+    "overview": "Osamelí strelci sa stretávajú so Susanne Modeskiovou, keď sa pokúšajú infiltrovať na konferenciu dodávateľov ministerstva obrany v Las Vegas."
+   },
+   {
+    "id": "tt0106179:6:21",
+    "title": "Exkurzia",
+    "season": 6,
+    "episode": 21,
+    "overview": "Vyšetrovanie mŕtveho páru privedie Muldera a Scullyovú do reality meniacej zmýšľanie, ktorú spôsobila miestna huba."
+   },
+   {
+    "id": "tt0106179:6:22",
+    "title": "Biogenéza",
+    "season": 6,
+    "episode": 22,
+    "overview": "Mulder verí, že kovové predmety objavené v Afrike sú dôkazom toho, že život vznikol inde vo vesmíre."
+   },
+   {
+    "id": "tt0106179:7:1",
+    "title": "Šieste vymretie",
+    "season": 7,
+    "episode": 1,
+    "overview": "Zatiaľ čo sa Scullyová snaží prísť na význam symbolov na vesmírnej lodi, ktorá pristála v Afrike, Muldera väzní vlastná frenetická mozgová aktivita."
+   },
+   {
+    "id": "tt0106179:7:2",
+    "title": "Šieste vymretie II: Amor fati",
+    "season": 7,
+    "episode": 2,
+    "overview": "Mulderove bezvedomé sny ho zvádzajú z cesty Aktov X, ale Scullyová sa drží kurzu, aby ho našla."
+   },
+   {
+    "id": "tt0106179:7:3",
+    "title": "Hladný",
+    "season": 7,
+    "episode": 3,
+    "overview": "Agenti sa pokúšajú spojiť hroznú vraždu so zamestnancom reštaurácie rýchleho občerstvenia s veľmi nezvyčajnou poruchou príjmu potravy."
+   },
+   {
+    "id": "tt0106179:7:4",
+    "title": "Milénium",
+    "season": 7,
+    "episode": 4,
+    "overview": "Keď sa blíži rok 2000, agenti vyhľadajú bývalého člena skupiny Millennium Group Franka Blacka, keď sa niektorí z jeho bývalých spoločníkov premenia na chodiacich mŕtvych."
+   },
+   {
+    "id": "tt0106179:7:5",
+    "title": "Nával",
+    "season": 7,
+    "episode": 5,
+    "overview": "Vo Front Royal vo Virgínii sa agenti stretávajú so skupinou tínedžerov, ktorí sa nejakým spôsobom pohybujú rýchlejšie, ako ľudské oko dokáže zachytiť."
+   },
+   {
+    "id": "tt0106179:7:6",
+    "title": "Goldbergova variácia",
+    "season": 7,
+    "episode": 6,
+    "overview": "Mulder a Scullyová sú chytení v ozajstnom stroji Rubea Goldberga, keď vyšetrujú muža prekliateho mimoriadne veľkým šťastím."
+   },
+   {
+    "id": "tt0106179:7:7",
+    "title": "Orison",
+    "season": 7,
+    "episode": 7,
+    "overview": "Reverend Orison dúfa, že zachráni dušu Donnieho Pfastera tým, že mu pomôže dostať sa z väzenia, ale jediné, čo Pfaster chce, je žena, ktorá mu kedysi utiekla – Scullyová."
+   },
+   {
+    "id": "tt0106179:7:8",
+    "title": "Úžasný Maleeni",
+    "season": 7,
+    "episode": 8,
+    "overview": "Mulder má podozrenie, že sa nepodaril kúzelnícky trik, zatiaľ čo Scullyová verí, že ide o jednoduchý prípad vraždy, keď malého kúzelníka nájdu mŕtveho len chvíľu po tom, čo si otočil hlavu o 360 stupňov."
+   },
+   {
+    "id": "tt0106179:7:9",
+    "title": "Znamenia a zázraky",
+    "season": 7,
+    "episode": 9,
+    "overview": "Agenti vyšetrujú, keď muž spojený s cirkvou, ktorá používa smrtiace hady na otestovanie spravodlivosti svojich členov, zomrie po opakovanom uhryznutí hadmi."
+   },
+   {
+    "id": "tt0106179:7:10",
+    "title": "Sein und zeit",
+    "season": 7,
+    "episode": 10,
+    "overview": "Podivné zmiznutie malého dievčatka vedie Muldera k spojitostiam s predchádzajúcimi nevysvetlenými únosmi, no Scullyová si myslí, že si prípad spája s únosom svojej sestry."
+   },
+   {
+    "id": "tt0106179:7:11",
+    "title": "Zavŕšenie",
+    "season": 7,
+    "episode": 11,
+    "overview": "Mulder pokračuje v pátraní po stopách o únose Samanthy a nakoniec nájde dlho hľadané odpovede týkajúce sa jej osudu."
+   },
+   {
+    "id": "tt0106179:7:12",
+    "title": "Policajti X",
+    "season": 7,
+    "episode": 12,
+    "overview": "Muldera a Scullyovú, ktorí vyšetrujú monštrum v uliciach Los Angeles, sleduje štáb kameramanov kvôli dokumentárnemu seriálu COPS."
+   },
+   {
+    "id": "tt0106179:7:13",
+    "title": "Z pohľadu strelca",
+    "season": 7,
+    "episode": 13,
+    "overview": "Vražda v high-tech svete hry vo virtuálnej realite vedie Scullyovú do boja so smrtiacou digitálnou postavou, aby zachránila Mulderov život."
+   },
+   {
+    "id": "tt0106179:7:14",
+    "title": "Theef",
+    "season": 7,
+    "episode": 14,
+    "overview": "Keď sa rodina lekára stane obeťou zriedkavých chorôb, Mulder má podozrenie, že to môže byť dielo niekoho, kto ovláda čary."
+   },
+   {
+    "id": "tt0106179:7:15",
+    "title": "En Ami",
+    "season": 7,
+    "episode": 15,
+    "overview": "Muž s cigaretou ponúkne Scullyovej, že jej ukáže liek na rakovinu, ak s ním pôjde a svoj výlet pred Mulderom zatají."
+   },
+   {
+    "id": "tt0106179:7:16",
+    "title": "Chiméra",
+    "season": 7,
+    "episode": 16,
+    "overview": "Keď Mulder hľadá hrozivého havrana, učí sa užívať si pohodlie dobre udržiavaného domova, zatiaľ čo Scullyová musí znášať nepohodlnú sledovačku."
+   },
+   {
+    "id": "tt0106179:7:17",
+    "title": "Všetky veci",
+    "season": 7,
+    "episode": 17,
+    "overview": "Séria náhod privedie Scullyovú do kontaktu s niekým z jej minulosti, čo ju prinúti spochybniť jej vzťahové a profesionálne rozhodnutia."
+   },
+   {
+    "id": "tt0106179:7:18",
+    "title": "Značka X",
+    "season": 7,
+    "episode": 18,
+    "overview": "Mulder a Scullyová vyšetrujú smrť výskumníka pracujúceho pre cigaretovú spoločnosť, ktorý mal nasledujúci deň proti korporácii svedčiť na súde."
+   },
+   {
+    "id": "tt0106179:7:19",
+    "title": "Hollywood n. l.",
+    "season": 7,
+    "episode": 19,
+    "overview": "Akty X sa stanú témou hollywoodskeho filmu, ale Mulder a Scullyová zistia, že ich prípad a oni sami sú na filmovom plátne skreslení."
+   },
+   {
+    "id": "tt0106179:7:20",
+    "title": "Klub bitkárov",
+    "season": 7,
+    "episode": 20,
+    "overview": "Agenti pátrajú po dvoch takmer identických ženách, ktoré spustia skazu vždy, keď sa stretnú."
+   },
+   {
+    "id": "tt0106179:7:21",
+    "title": "Je Souhaite",
+    "season": 7,
+    "episode": 21,
+    "overview": "Muž bez úst a neviditeľná mŕtvola privedú agentov k džinovi, ktorý Mulderovi splní tri želania."
+   },
+   {
+    "id": "tt0106179:7:22",
+    "title": "Requiem",
+    "season": 7,
+    "episode": 22,
+    "overview": "Keď sa audítor vyhráža ukončením Aktov X, zavolajú Muldera a chorú Scullyovú, aby sa znovu pozreli na prípad, ktorý ich spojil... ale spleť dvojníkov a únosov môže viesť k tomu, že sa dvojica od seba oddelí viac než kedykoľvek predtým."
+   },
+   {
+    "id": "tt0106179:8:1",
+    "title": "Zvnútra",
+    "season": 8,
+    "episode": 1,
+    "overview": "Agent John Doggett vedie pátranie FBI s cieľom nájsť nezvestného Muldera. Medzitým Scullyová a Skinner využívajú informácie poskytnuté Osamelými strelcami na ich misii nájsť svojho kolegu."
+   },
+   {
+    "id": "tt0106179:8:2",
+    "title": "Zvonku",
+    "season": 8,
+    "episode": 2,
+    "overview": "Počas pátrania po nezvestnom Gibsonovi Praisovi sa Scullyová, Skinner a Doggett stretnú s mimozemským lovcom odmien, ktorý využíva svoje schopnosti meniť tvar na oklamanie FBI, kým sa pokúša zničiť chlapca."
+   },
+   {
+    "id": "tt0106179:8:3",
+    "title": "Trpezlivosť",
+    "season": 8,
+    "episode": 3,
+    "overview": "Scullyová a Doggett vyšetrujú sériu vrážd, údajne od bytosti, ktorá je napoly netopier/napoly človek."
+   },
+   {
+    "id": "tt0106179:8:4",
+    "title": "Pustovníci",
+    "season": 8,
+    "episode": 4,
+    "overview": "Scullyová sa ocitne uväznená v dezolátnej oblasti, kde obyvatelia mesta zdanlivo uctievajú stopára."
+   },
+   {
+    "id": "tt0106179:8:5",
+    "title": "Invokácia",
+    "season": 8,
+    "episode": 5,
+    "overview": "Osemročný chlapec sa vracia po tom, čo bol pred 10 rokmi unesený - ale chlapec má stále osem rokov."
+   },
+   {
+    "id": "tt0106179:8:6",
+    "title": "Redrum",
+    "season": 8,
+    "episode": 6,
+    "overview": "Advokát sa prebudí vo väzení a uvedomí si, že jeho život sa posúva späť v čase, odkedy zavraždil svoju manželku."
+   },
+   {
+    "id": "tt0106179:8:7",
+    "title": "Via Negativa",
+    "season": 8,
+    "episode": 7,
+    "overview": "Doggett vyšetruje zdanlivú schopnosť vodcu kultu premietať sa do snov svojej obete a Scullyová ide do nemocnice."
+   },
+   {
+    "id": "tt0106179:8:8",
+    "title": "Ničiteľ",
+    "season": 8,
+    "episode": 8,
+    "overview": "Agenti pátrajú po vrahovi, ktorý má zdanlivo schopnosť vidieť cez steny."
+   },
+   {
+    "id": "tt0106179:8:9",
+    "title": "Záchrana",
+    "season": 8,
+    "episode": 9,
+    "overview": "Scullyová a Doggett vyšetrujú prípad mladého záchranára, ktorý sa po vystavení nebezpečnému odpadu pomaly mení na kov a vraždí tých, ktorí sú za to zodpovední."
+   },
+   {
+    "id": "tt0106179:8:10",
+    "title": "Pomsta",
+    "season": 8,
+    "episode": 10,
+    "overview": "Doggett a Scullyová vyšetrujú sériu bizarných vrážd a podozrievajú siddhského mystika z toho, že sa chce pomstiť po tom, čo mu zomrel syn."
+   },
+   {
+    "id": "tt0106179:8:11",
+    "title": "Dar",
+    "season": 8,
+    "episode": 11,
+    "overview": "Doggett vyšetruje posledný Akt X, na ktorom Mulder pracoval predtým, ako zmizol: monštrum, ktoré lieči chorých ľudí tým, že ich zje a následne ich vyvracia bez ich choroby."
+   },
+   {
+    "id": "tt0106179:8:12",
+    "title": "Medúza",
+    "season": 8,
+    "episode": 12,
+    "overview": "Čas sa kráti a Doggett a tím expertov sa pokúšajú vyriešiť záhadu podivných úmrtí v tuneli bostonského metra."
+   },
+   {
+    "id": "tt0106179:8:13",
+    "title": "Per Manum",
+    "season": 8,
+    "episode": 13,
+    "overview": "Prostredníctvom zábleskov z minulosti sa dozvedáme, že Mulder daroval spermie na tehotenstvo Scullyovej, ale nemuselo sa to nevyhnutne podariť. Scullyová musí zachrániť ženu a jej nenarodené dieťa, keď majú lekári podozrenie, že čaká mimozemšťana, a Scullyová má podozrenie, že aj ona môže čakať mimozemšťana."
+   },
+   {
+    "id": "tt0106179:8:14",
+    "title": "Toto nemôže byť pravda",
+    "season": 8,
+    "episode": 14,
+    "overview": "Scullyová a Doggett riešia prípad, v ktorom mimozemský liečiteľ zachraňuje, vracia a lieči bývalé obete únosu. Ich pátranie ich privedie k Mulderovi, ktorý sa zdá byť mŕtvy."
+   },
+   {
+    "id": "tt0106179:8:15",
+    "title": "Živý mŕtvy",
+    "season": 8,
+    "episode": 15,
+    "overview": "Scullyová pochová Muldera, len aby zistila, že bol pochovaný zaživa a že možnosť úplného uzdravenia si môže vybrať svoju daň na jej dieťati a Skinnerovom živote."
+   },
+   {
+    "id": "tt0106179:8:16",
+    "title": "Tri slová",
+    "season": 8,
+    "episode": 16,
+    "overview": "Pokus pracovníka amerického sčítania ľudu varovať Biely dom pred mimozemskou inváziou podnieti Mulderovu snahu získať prístup k údajom uloženým v komplexe na spracovanie informácií."
+   },
+   {
+    "id": "tt0106179:8:17",
+    "title": "Empedokles",
+    "season": 8,
+    "episode": 17,
+    "overview": "Zatiaľ čo je Scullyová v nemocnici kvôli obavám o svoje tehotenstvo, agentka Reyesová požiada Muldera o pomoc pri vražde, ktorá môže mať súvislosť s vraždou Doggettovho syna."
+   },
+   {
+    "id": "tt0106179:8:18",
+    "title": "Vienen",
+    "season": 8,
+    "episode": 18,
+    "overview": "Mulder a Doggett uviaznu na ropnej plošine obsluhovanej členmi posádky infikovanými záhadným čiernym ropným vírusom."
+   },
+   {
+    "id": "tt0106179:8:19",
+    "title": "Sám",
+    "season": 8,
+    "episode": 19,
+    "overview": "Mulder a Scullyová musia zachrániť Doggetta a jeho „zeleného“ partnera pred vedcom, ktorý sa premenil na príšeru, ktorá je napoly plaz a napoly človek."
+   },
+   {
+    "id": "tt0106179:8:20",
+    "title": "Podstata",
+    "season": 8,
+    "episode": 20,
+    "overview": "Mimozemský klon Billy Miles ide po Scullyovej, aby zničil jej dieťa, o ktorom sa od Kryceka dozvedáme, že musí byť pod ochranou, pretože môže byť kľúčom k prežitiu posledných dní mimozemskej invázie."
+   },
+   {
+    "id": "tt0106179:8:21",
+    "title": "Existencia",
+    "season": 8,
+    "episode": 21,
+    "overview": "Mulder hľadá odpovede, keď sa nájde spojenie medzi Billym Milesom a členmi FBI. Scullyová a Reyesová nájdu útočisko na odľahlom mieste, kým sa Scullyová pripravuje na pôrod."
+   },
+   {
+    "id": "tt0106179:9:1",
+    "title": "Dnes sa nič významné nestalo",
+    "season": 9,
+    "episode": 1,
+    "overview": "Kvôli páske zo sledovania hrozí, že Doggettovo vyšetrovanie zástupcu riaditeľa Kersha bude zmarené, zatiaľ čo krásna žena so schopnosťou zostať ponorená pod vodou prenikne do FBI a Mulder zmizne."
+   },
+   {
+    "id": "tt0106179:9:2",
+    "title": "Dnes sa nič významné nestalo II",
+    "season": 9,
+    "episode": 2,
+    "overview": "Keď sa vyšetrovanie „supervojakov“ a pokazenej pitnej vody vyostruje, tak sa vyostrujú aj vzťahy vytvárajúce jedinečný milostný „trojuholník“. Keď Scullyovej dieťa vykazuje známky toho, že nie je úplne ľudské, vytvoria sa súvislosti vedúce k otázke, či je jej dieťa prvým „supervojakom“ vytvoreným v maternici."
+   },
+   {
+    "id": "tt0106179:9:3",
+    "title": "Daemonicus",
+    "season": 9,
+    "episode": 3,
+    "overview": "Dôkazy o vražde manželského páru naznačujú satanský rituál a dvaja duševne chorí pacienti na úteku sa stávajú podozrivými. Scullyová začína učiť forenznú patológiu na akadémii FBI."
+   },
+   {
+    "id": "tt0106179:9:4",
+    "title": "4-D",
+    "season": 9,
+    "episode": 4,
+    "overview": "Správa, že Doggetta zastrelili, je pre Reyesovú o to znepokojivejšia, že je s ňou, keď jej zavolajú – ale zmizne, keď jej to povedia."
+   },
+   {
+    "id": "tt0106179:9:5",
+    "title": "Pán múch",
+    "season": 9,
+    "episode": 5,
+    "overview": "Tínedžerovi sa rozpadne lebka po tom, čo predvedol hlúpy kaskadérsky kúsok. Príčinou sú však... muchy, ktoré ho zrejme zožrali – zvnútra."
+   },
+   {
+    "id": "tt0106179:9:6",
+    "title": "Nikomu never",
+    "season": 9,
+    "episode": 6,
+    "overview": "Scullyová sa spriatelí s párom, ktorý verí, že ich dieťa má rovnaké nadpozemské vlastnosti ako malý William, a tajomný agent presvedčí Scullyovú, aby kontaktovala Muldera a vytiahla ho z ústrania."
+   },
+   {
+    "id": "tt0106179:9:7",
+    "title": "John Doe",
+    "season": 9,
+    "episode": 7,
+    "overview": "Úlomky jeho minulosti prenasledujú Doggetta, keď hľadá stopy po svojej identite v Mexiku, kde sa spriatelil s miestnym pašerákom mimozemšťanov."
+   },
+   {
+    "id": "tt0106179:9:8",
+    "title": "Na ceste do pekla",
+    "season": 9,
+    "episode": 8,
+    "overview": "Reyesová musí čeliť svojim najhorším osobným obavám, keď vyšetruje začarovaný kruh hnevu a vrážd, ktorý sa zdá byť nielen udržiavaný prostredníctvom reinkarnácie, ale tiež sa nejakým spôsobom spája s jej duchovnými pocitmi a predtuchami."
+   },
+   {
+    "id": "tt0106179:9:9",
+    "title": "Pôvod",
+    "season": 9,
+    "episode": 9,
+    "overview": "Keď náboženský kult pôsobiaci v Kanade odkryje vesmírnu loď podobnú tej, ktorú Scullyová objavila v Afrike, spustí sa sprisahanie s cieľom zabiť malého Williama."
+   },
+   {
+    "id": "tt0106179:9:10",
+    "title": "Prozreteľnosť",
+    "season": 9,
+    "episode": 10,
+    "overview": "Zatiaľ čo Scullyová zúfalo hľadá svojho syna, členovia náboženského kultu sa pripravujú na vstup do vesmírnej lode, o ktorej sú presvedčení, že v nej sídli fyzická manifestácia Boha."
+   },
+   {
+    "id": "tt0106179:9:11",
+    "title": "Audrey Pauleyová",
+    "season": 9,
+    "episode": 11,
+    "overview": "Keď sa agentka Reyesová zraní pri autonehode, ocitne sa uväznená v podsvetí medzi životom a smrťou – a jej jedinou nádejou na prežitie je zamestnanec nemocnice, ktorý dokáže premostiť oba svety."
+   },
+   {
+    "id": "tt0106179:9:12",
+    "title": "Pod",
+    "season": 9,
+    "episode": 12,
+    "overview": "Keď dôkazy DNA oslobodia vraha, ktorého Doggett pomohol uväzniť pred 13 rokmi, Doggett sa zúfalo pokúša dostať muža späť do väzenia skôr, ako znova zaútočí."
+   },
+   {
+    "id": "tt0106179:9:13",
+    "title": "Nepravdepodobné",
+    "season": 9,
+    "episode": 13,
+    "overview": "Keď Reyesová použije numerológiu na spojenie vrážd niekoľkých žien, ona a Scullyová uviaznu v pasci záhadného muža hrajúceho dámu, ktorý môže byť vrahom."
+   },
+   {
+    "id": "tt0106179:9:14",
+    "title": "Strašidlá",
+    "season": 9,
+    "episode": 14,
+    "overview": "Účtovník FBI prehovorí Doggetta a Reyesovú, aby prešetrili chlapcovo tvrdenie, že obludy zabili jeho matku, hoci bolo oficiálne stanovené, že ju opakovane bodol chlapec."
+   },
+   {
+    "id": "tt0106179:9:15",
+    "title": "Došli nápady",
+    "season": 9,
+    "episode": 15,
+    "overview": "Keď Osamelí strelci prídu na pomoc Reyesovej a Doggettovi v prípade s Morrisom Fletcherom a supervojakom, sú vedení k pátraniu po Yves Adele Harlowovej."
+   },
+   {
+    "id": "tt0106179:9:16",
+    "title": "William",
+    "season": 9,
+    "episode": 16,
+    "overview": "Doggett prichytí niekoho v kancelárii Aktov X, ako sa snaží ukradnúť dokumenty týkajúce sa Mulderovej sestry. Votrelec je hrozivo zjazvený muž, ktorý zo svojho znetvorenia viní vládnych sprisahancov. Hovorí, že ten, kto mu tam pomohol získať prístup, je Mulder, a hoci odmieta prezradiť miesto pobytu nezvestného agenta, záhadný muž má dostatok vedomostí o Aktoch X a ich histórii na to, aby priviedol Doggetta k podozreniu, že by to mohol byť samotný Mulder."
+   },
+   {
+    "id": "tt0106179:9:17",
+    "title": "Oslobodenie",
+    "season": 9,
+    "episode": 17,
+    "overview": "Nezvyčajný náhľad kadeta FBI na dve nedávne vraždy podnieti Doggetta požiadať muža, aby sa pozrel na smrť jeho vlastného syna, o ktorej kadet tvrdí, že súvisí so súčasnými prípadmi."
+   },
+   {
+    "id": "tt0106179:9:18",
+    "title": "Oslnivé časy",
+    "season": 9,
+    "episode": 18,
+    "overview": "Agenti sa pokúšajú zložiť skladačku, keď sa séria podivných úmrtí spája s mužom bývajúcim v dome, ktorý je presnou kópiou domu z televízneho seriálu „The Brady Bunch“ – dokonca aj so samotnými Bradyovcami."
+   },
+   {
+    "id": "tt0106179:9:19",
+    "title": "Pravda",
+    "season": 9,
+    "episode": 19,
+    "overview": "Keď je Mulder obvinený z vraždy Knowla Rohrera, americká armáda ho postaví pred súd – a vypočuje si svedectvo svedkov obhajoby, ktorí podporujú Mulderovo tvrdenie o vládnom sprisahaní a existencii mimozemského života. S pomocou svojich priateľov Mulder utečie zo svojej vojenskej cely a vydáva sa na cestu za mužom, ktorý môže objasniť pravdu o vládnom sprisahaní."
+   },
+   {
+    "id": "tt0106179:9:20",
+    "title": "Pravda II",
+    "season": 9,
+    "episode": 20,
+    "overview": "David Duchovny sa vracia do roly Foxa Muldera, ktorý sa objaví po ročnej neprítomnosti a opäť sa stretáva so Scullyovou. Mulder je obvinený z vraždy a Spotnitz hovorí, že výsledný vojenský tribunál „vytvára rámec, ktorý nám umožňuje vysvetliť, čo Mulder robil posledných deväť rokov“. Očakávajte veľa zábleskov z minulosti, ako aj opätovné objavenie sa niektorých neslávne známych postáv."
+   },
+   {
+    "id": "tt0106179:10:1",
+    "title": "Môj boj",
+    "season": 10,
+    "episode": 1,
+    "overview": "Muldera a Scullyovú oslovil Tad O'Malley, populárny moderátor internetovej televíznej relácie, ktorý sa zaoberá konšpiračnými teóriami a je presvedčený, že odhalil závažné vládne sprisahanie. S pomocou zástupcu riaditeľa FBI Skinnera sa O'Malley snaží získať pomoc bývalých agentov Aktov X, ktorí odvtedy prerušili vzťahy s FBI. Prostredníctvom O'Malleyho sa zoznámia so SVETA, možnou obeťou únosu mimozemšťanmi, ktorá sa s nimi podelí o šokujúce informácie, ktoré spochybňujú všetko, čomu kedy Mulder veril o existencii mimozemšťanov a o úlohe vlády pri ich zatajovaní."
+   },
+   {
+    "id": "tt0106179:10:2",
+    "title": "Zakladateľ mutácie",
+    "season": 10,
+    "episode": 2,
+    "overview": "Keď vedec náhle spácha samovraždu, Mulder a Scullyová skúmajú, aká neviditeľná sila ho k tomu mohla priviesť. Odhalia laboratórium, kde už desaťročia prebiehajú extrémne genetické experimenty, kde sa množia subjekty, ktoré majú neočakávané a nebezpečné schopnosti – a ktoré prechovávajú hlbokú nevôľu."
+   },
+   {
+    "id": "tt0106179:10:3",
+    "title": "Stretnutie s príšerou",
+    "season": 10,
+    "episode": 3,
+    "overview": "Keď sa v lese nájde mŕtve telo, zavolajú Muldera a Scullyovú, aby zistili, či išlo o  útok zvieraťa, sériového vraha alebo možno len o zvláštne stvorenie, ako ho opísali očití svedkovia. Medzitým je Mulder schopný čeliť niektorým vlastným démonom, keď sa cíti rozčarovaný zo svojej celoživotnej práce."
+   },
+   {
+    "id": "tt0106179:10:4",
+    "title": "Návrat domov",
+    "season": 10,
+    "episode": 4,
+    "overview": "Mulder a Scullyová sú vyslaní vyšetrovať vraždu mestského úradníka, ktorú, ako sa zdá, nemohol spáchať žiadny človek. Scullyová sa medzitým vyrovnáva s hlbokými citmi k dieťatu, ktoré dala na adopciu."
+   },
+   {
+    "id": "tt0106179:10:5",
+    "title": "Babylon",
+    "season": 10,
+    "episode": 5,
+    "overview": "Keď vybuchne bomba v umeleckej galérii, kde sú zobrazené potenciálne urážlivé umelecké diela, Mulder a Scullyová hľadajú spôsob, ako komunikovať s bombovým útočníkom v kóme, aby zabránili budúcemu útoku. Medzitým pár mladších agentov FBI zainteresovaných v prípade tlačí na Muldera a Scullyovú, aby preskúmali svoje vlastné presvedčenia, zatiaľ čo Scullyová hľadá odpovede v neurovede a Mulder v mysticizme."
+   },
+   {
+    "id": "tt0106179:10:6",
+    "title": "Môj boj II",
+    "season": 10,
+    "episode": 6,
+    "overview": "Zdá sa, že vyšetrovanie, ktoré Mulder a Scullyová predtým začali s konšpiračným teoretikom a moderátorom internetovej televíznej relácie Tadom O'Malleym, prebudilo mocných nepriateľov. Rozšíri sa panika, keď ľudia po celej krajine náhle začnú trpieť vážnou chorobou, a Scullyová sa musí pozrieť dovnútra, aby sa pokúsila nájsť liek. Mulder sa medzitým postaví mužovi, o ktorom je presvedčený, že za tým všetkým stojí, no kľúčom k ich záchrane môže byť iná postava z minulosti Muldera a Scullyovej."
+   },
+   {
+    "id": "tt0106179:11:1",
+    "title": "Môj boj III",
+    "season": 11,
+    "episode": 1,
+    "overview": "Mulder a Scullyová sa po udalostiach napätého konca poslednej série dozvedia, že nie sú jediní, kto zúfalo pátra po ich dávno stratenom synovi Williamovi. Môže od toho závisieť samotný osud sveta."
+   },
+   {
+    "id": "tt0106179:11:2",
+    "title": "Toto",
+    "season": 11,
+    "episode": 2,
+    "overview": "Starý priateľ osloví Muldera a Scullyovú zdanlivo nemožným spôsobom a odhalí mrazivé tajomstvo."
+   },
+   {
+    "id": "tt0106179:11:3",
+    "title": "Plus jedna",
+    "season": 11,
+    "episode": 3,
+    "overview": "Záplava úmrtí, v ktorej boli obete sužované ich vlastnými dvojníkmi, privedie Muldera a Scullyovú k dvojčatám, ktoré hrajú nebezpečnú hru."
+   },
+   {
+    "id": "tt0106179:11:4",
+    "title": "Počkať, čože?",
+    "season": 11,
+    "episode": 4,
+    "overview": "Pri skúmaní myšlienky Mandelovho efektu, v rámci ktorého si veľké skupiny ľudí pamätajú alternatívnu históriu, sa Mulder a Scullyová dozvedia, ako mohli vzniknúť samotné Akty X."
+   },
+   {
+    "id": "tt0106179:11:5",
+    "title": "Ghouli",
+    "season": 11,
+    "episode": 5,
+    "overview": "Keď na seba zaútočí dvojica tínedžeriek a každá si myslí, že tá druhá je monštrum, Mulder a Scullyová zistia, že ich vyšetrovanie by mohlo viesť k ich dlho stratenému synovi Williamovi."
+   },
+   {
+    "id": "tt0106179:11:6",
+    "title": "Mačiatko",
+    "season": 11,
+    "episode": 6,
+    "overview": "Skinner zmizne, keď sa jeho minulosť vráti a začne ho prenasledovať. Keď sa ho Mulder a Scullyová snažia nájsť, ich rastúca nedôvera voči nemu dosiahne vrchol."
+   },
+   {
+    "id": "tt0106179:11:7",
+    "title": "Tí, čo nás sledujú",
+    "season": 11,
+    "episode": 7,
+    "overview": "Vo svete neustále rastúcej automatizácie a umelej inteligencie sa Mulder a Scullyová ocitnú v smrtiacej hre na mačku a myš."
+   },
+   {
+    "id": "tt0106179:11:8",
+    "title": "Dôverne známy démon",
+    "season": 11,
+    "episode": 8,
+    "overview": "Mulder a Scullyová vyšetrujú brutálny útok zvieraťa na malého chlapca v Connecticute, pričom majú podozrenie, že v hre sú temnejšie sily."
+   },
+   {
+    "id": "tt0106179:11:9",
+    "title": "Nič netrvá večne",
+    "season": 11,
+    "episode": 9,
+    "overview": "Pri vyšetrovaní krádeže ľudských orgánov Mulder a Scullyová odhalia tajomný kult pohltený desivými rituálmi."
+   },
+   {
+    "id": "tt0106179:11:10",
+    "title": "Môj boj IV",
+    "season": 11,
+    "episode": 10,
+    "overview": "Mulder a Scullyová sa ponáhľajú nájsť Williama na úteku, zatiaľ čo Muž s cigaretou pokračuje vo svojom konečnom pláne."
+   }
+  ]
+ }
+}

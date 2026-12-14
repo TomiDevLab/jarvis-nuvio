@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt11540908",
+  "type": "series",
+  "name": "Carrie",
+  "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+  "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.8,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Sci-Fi"
+  ],
+  "runtime": "52 min",
+  "videos": [
+   {
+    "id": "tt11540908:1:1",
+    "title": "Erste Stunde",
+    "season": 1,
+    "episode": 1,
+    "overview": "Der Beginn eines ganz neuen Tages."
+   },
+   {
+    "id": "tt11540908:1:2",
+    "title": "Fremdsprachen",
+    "season": 1,
+    "episode": 2,
+    "overview": "Neue Kommunikationsfähigkeiten aus einer fremden Kultur."
+   },
+   {
+    "id": "tt11540908:1:3",
+    "title": "Gesellschaftskunde",
+    "season": 1,
+    "episode": 3,
+    "overview": "Wie Menschen, Gemeinschaften und Gesellschaften miteinander interagieren."
+   },
+   {
+    "id": "tt11540908:1:4",
+    "title": "Theater AG",
+    "season": 1,
+    "episode": 4,
+    "overview": "Stimme, Bewegung und Improvisation."
+   },
+   {
+    "id": "tt11540908:1:5",
+    "title": "Sportliche Ertüchtigung",
+    "season": 1,
+    "episode": 5,
+    "overview": "Gesundheit, Fitness und Sport."
+   },
+   {
+    "id": "tt11540908:1:6",
+    "title": "Hauswirtschaft",
+    "season": 1,
+    "episode": 6,
+    "overview": "Praktische Fähigkeiten für ein selbstbestimmtes Leben."
+   },
+   {
+    "id": "tt11540908:1:7",
+    "title": "Romantische Literatur",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die Kraft der Emotionen und der persönlichen Erfahrungen."
+   },
+   {
+    "id": "tt11540908:1:8",
+    "title": "Fortgeschrittene Physik",
+    "season": 1,
+    "episode": 8,
+    "overview": "Auf jede Aktion folgt eine gleich große und entgegengesetzte Reaktion."
+   }
+  ]
+ }
+}

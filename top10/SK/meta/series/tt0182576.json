@@ -1,0 +1,3233 @@
+{
+ "meta": {
+  "id": "tt0182576",
+  "type": "series",
+  "name": "Griffinovci",
+  "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
+  "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
+  "releaseInfo": "1999",
+  "imdbRating": 8.1,
+  "genres": [
+   "Animovaný",
+   "Komédia"
+  ],
+  "runtime": "23 min",
+  "videos": [
+   {
+    "id": "tt0182576:1:1",
+    "title": "Smrť má svoj tieň",
+    "season": 1,
+    "episode": 1,
+    "overview": "Keď veľký otec rodiny Peter Griffin stratí prácu, požiada o sociálnu dávku."
+   },
+   {
+    "id": "tt0182576:1:2",
+    "title": "Nikdy som mŕtveho muža nestretol",
+    "season": 1,
+    "episode": 2,
+    "overview": "Peter učí Meg šoférovať a zničí všetkým pripojenie na káblovú televíziu."
+   },
+   {
+    "id": "tt0182576:1:3",
+    "title": "Chitty Chitty Smrť Bang",
+    "season": 1,
+    "episode": 3,
+    "overview": "Nová kamarátka vtiahne Meg do sekty."
+   },
+   {
+    "id": "tt0182576:1:4",
+    "title": "Myšlienky na vraždu",
+    "season": 1,
+    "episode": 4,
+    "overview": "Peter premení pivnicu na bar."
+   },
+   {
+    "id": "tt0182576:1:5",
+    "title": "Hrdina sedí vedľa",
+    "season": 1,
+    "episode": 5,
+    "overview": "Peter žiarli na nového suseda."
+   },
+   {
+    "id": "tt0182576:1:6",
+    "title": "Vybavovačky so synom",
+    "season": 1,
+    "episode": 6,
+    "overview": "Peter je odhodlaný dostať Chrisa späť do skautského oddielu."
+   },
+   {
+    "id": "tt0182576:1:7",
+    "title": "Brian: Portrét psa",
+    "season": 1,
+    "episode": 7,
+    "overview": "Brian na úteku."
+   },
+   {
+    "id": "tt0182576:2:1",
+    "title": "Peter je striebornou lyžicou",
+    "season": 2,
+    "episode": 1,
+    "overview": "Loisina teta odkázala Griffinovcom letné sídlo, a tak sa dostanú medzi elitu."
+   },
+   {
+    "id": "tt0182576:2:2",
+    "title": "No teda!",
+    "season": 2,
+    "episode": 2,
+    "overview": "Peter nájde otcovi prácu vo fabrike na hračky."
+   },
+   {
+    "id": "tt0182576:2:3",
+    "title": "Veľký výbuch",
+    "season": 2,
+    "episode": 3,
+    "overview": "Petrova nočná mora sa splní, keď jadrový výbuch 1. januára 2000 zničí svet."
+   },
+   {
+    "id": "tt0182576:2:4",
+    "title": "Zaľúbený Brian",
+    "season": 2,
+    "episode": 4,
+    "overview": "Brian verí, že jeho inkontinencia súvisí s jeho citmi k Lois."
+   },
+   {
+    "id": "tt0182576:2:5",
+    "title": "Milovaná trofej",
+    "season": 2,
+    "episode": 5,
+    "overview": "Medzi Griffinovcami a ich susedmi vypukne spor."
+   },
+   {
+    "id": "tt0182576:2:6",
+    "title": "Smrť je mrcha",
+    "season": 2,
+    "episode": 6,
+    "overview": "Peter zastupuje Smrť."
+   },
+   {
+    "id": "tt0182576:2:7",
+    "title": "\"Kráľ\" je mŕtvy",
+    "season": 2,
+    "episode": 7,
+    "overview": "Lois sa stane riaditeľkou tímu Quahogu."
+   },
+   {
+    "id": "tt0182576:2:8",
+    "title": "Som Peter, sledujte ten rozruch",
+    "season": 2,
+    "episode": 8,
+    "overview": "Petra v práci pokarhajú za rozprávanie politicky nekorektných vtipov."
+   },
+   {
+    "id": "tt0182576:2:9",
+    "title": "Ak zomieram, poležiačky",
+    "season": 2,
+    "episode": 9,
+    "overview": "Peter je uctievaný ako Boh."
+   },
+   {
+    "id": "tt0182576:2:10",
+    "title": "Kandidáti",
+    "season": 2,
+    "episode": 10,
+    "overview": "Peter a Lois súperia o miesto prezidenta novej školskej rady."
+   },
+   {
+    "id": "tt0182576:2:11",
+    "title": "Obraz za tisíce",
+    "season": 2,
+    "episode": 11,
+    "overview": "Griffinovci cestujú do New Yorku."
+   },
+   {
+    "id": "tt0182576:2:12",
+    "title": "Pätnásť minút hanby",
+    "season": 2,
+    "episode": 12,
+    "overview": "Griffinovci sa stanú hviezdami talk šou."
+   },
+   {
+    "id": "tt0182576:2:13",
+    "title": "Cesta na Rhode Island",
+    "season": 2,
+    "episode": 13,
+    "overview": "Brian a Stewie sa vydávajú na nezabudnuteľnú cestu naprieč krajinou."
+   },
+   {
+    "id": "tt0182576:2:14",
+    "title": "Drogové mámenie",
+    "season": 2,
+    "episode": 14,
+    "overview": "Peter v prevleku študenta chce odstrániť „drogový“ problém Maginej školy."
+   },
+   {
+    "id": "tt0182576:2:15",
+    "title": "Dopekla, Janet!",
+    "season": 2,
+    "episode": 15,
+    "overview": "Stewie sa zabuchne do dievčaťa v škôlke."
+   },
+   {
+    "id": "tt0182576:2:16",
+    "title": "Charizmatický Paulie",
+    "season": 2,
+    "episode": 16,
+    "overview": "Petrov nový mafiánsky kamarát zadá objednávku na Loisin život."
+   },
+   {
+    "id": "tt0182576:2:17",
+    "title": "Tučný, ale sexy",
+    "season": 2,
+    "episode": 17,
+    "overview": "Peter povzbudzuje Chrisa, aby podstúpil liposukciu."
+   },
+   {
+    "id": "tt0182576:2:18",
+    "title": "Peter a radnica",
+    "season": 2,
+    "episode": 18,
+    "overview": "Peter bojuje proti radnici."
+   },
+   {
+    "id": "tt0182576:2:19",
+    "title": "Článok na prvej strane",
+    "season": 2,
+    "episode": 19,
+    "overview": "Meg sa rozhodne písať pre školské noviny."
+   },
+   {
+    "id": "tt0182576:2:20",
+    "title": "Premárnený talent",
+    "season": 2,
+    "episode": 20,
+    "overview": "Peter má úžasné schopnosti hrať na klavíri... ale len v opitosti."
+   },
+   {
+    "id": "tt0182576:2:21",
+    "title": "Dôležitý otec",
+    "season": 2,
+    "episode": 21,
+    "overview": "Peter vybaví Chrisovi prácu."
+   },
+   {
+    "id": "tt0182576:3:1",
+    "title": "Tenká čiara",
+    "season": 3,
+    "episode": 1,
+    "overview": "Brian má právo zostať alfa samcom."
+   },
+   {
+    "id": "tt0182576:3:2",
+    "title": "Brian dobíja Hollywood",
+    "season": 3,
+    "episode": 2,
+    "overview": "Rodina navštívi Briana v Hollywoode."
+   },
+   {
+    "id": "tt0182576:3:3",
+    "title": "Pán Griffin ide do Washingtonu",
+    "season": 3,
+    "episode": 3,
+    "overview": "Peter sa stáva washingtonským lobistom."
+   },
+   {
+    "id": "tt0182576:3:4",
+    "title": "Koniec Opitej mušle",
+    "season": 3,
+    "episode": 4,
+    "overview": "Petrov obľúbený podnik zmení majiteľa."
+   },
+   {
+    "id": "tt0182576:3:5",
+    "title": "Smutným víťazom sa stáva...",
+    "season": 3,
+    "episode": 5,
+    "overview": "Peter sa cíti ukrátený."
+   },
+   {
+    "id": "tt0182576:3:6",
+    "title": "Smrť žije",
+    "season": 3,
+    "episode": 6,
+    "overview": "Petra zasiahne blesk a prežije zážitok blízkej smrti."
+   },
+   {
+    "id": "tt0182576:3:7",
+    "title": "Smrtonosné zbrane",
+    "season": 3,
+    "episode": 7,
+    "overview": "Griffinovci sú kung-fu bojovníci."
+   },
+   {
+    "id": "tt0182576:3:8",
+    "title": "Ten bozk videl celý svet",
+    "season": 3,
+    "episode": 8,
+    "overview": "Všetky správy sú nevhodné na tlač."
+   },
+   {
+    "id": "tt0182576:3:9",
+    "title": "Rytier Griffin",
+    "season": 3,
+    "episode": 9,
+    "overview": "Peter sa zúčastní renesančného rytierskeho turnaja."
+   },
+   {
+    "id": "tt0182576:3:10",
+    "title": "Ryba na suchu",
+    "season": 3,
+    "episode": 10,
+    "overview": "Peter na pravoboku."
+   },
+   {
+    "id": "tt0182576:3:11",
+    "title": "Reprodukčný nezdar",
+    "season": 3,
+    "episode": 11,
+    "overview": "Peter a Lois sa rozhodnú mať ďalšie dieťa."
+   },
+   {
+    "id": "tt0182576:3:12",
+    "title": "Žiť a zomrieť na juhu",
+    "season": 3,
+    "episode": 12,
+    "overview": "Griffinovci sa v programe na ochranu svedkov sťahujú do zapadákova."
+   },
+   {
+    "id": "tt0182576:3:13",
+    "title": "Psie problémy",
+    "season": 3,
+    "episode": 13,
+    "overview": "Brian potrebuje test otcovstva."
+   },
+   {
+    "id": "tt0182576:3:14",
+    "title": "Peter Griffin: manžel, otec...brat?",
+    "season": 3,
+    "episode": 14,
+    "overview": "Peter objaví černošského predka. Stewie sa učí ovládať myšlienky."
+   },
+   {
+    "id": "tt0182576:3:15",
+    "title": "Najdôležitejšie preteky",
+    "season": 3,
+    "episode": 15,
+    "overview": "Peter dodá Joeovi sebavedomie a steroidy."
+   },
+   {
+    "id": "tt0182576:3:16",
+    "title": "Mimoriadne netradičné Vianoce u Griffinovcov",
+    "season": 3,
+    "episode": 16,
+    "overview": "Čas na neplechu."
+   },
+   {
+    "id": "tt0182576:3:17",
+    "title": "Gauner Brian a chovateľ Peter",
+    "season": 3,
+    "episode": 17,
+    "overview": "Brianovi sa musí starať sa o starú pani. V Petrovej brade hniezdia vtáci."
+   },
+   {
+    "id": "tt0182576:3:18",
+    "title": "Od metodiky k šialenstvu",
+    "season": 3,
+    "episode": 18,
+    "overview": "Stewie je posadnutý herectvom."
+   },
+   {
+    "id": "tt0182576:3:19",
+    "title": "Spätí spolu, odtrhnutí od seba",
+    "season": 3,
+    "episode": 19,
+    "overview": "Petrova žiarlivosť si vyžiada súdne rozdelenie; Stewie a Brian sa zlepia."
+   },
+   {
+    "id": "tt0182576:3:20",
+    "title": "Cesta do Európy",
+    "season": 3,
+    "episode": 20,
+    "overview": "Brian a Stewie idú dovolenkovať do Európy."
+   },
+   {
+    "id": "tt0182576:3:21",
+    "title": "Griffinovci, Divácka pošta 1",
+    "season": 3,
+    "episode": 21,
+    "overview": "Brian pozná všetky odpovede."
+   },
+   {
+    "id": "tt0182576:3:22",
+    "title": "Weinstein plní priania",
+    "season": 3,
+    "episode": 22,
+    "overview": "Tieto Vianoce Griffinovci konvertujú."
+   },
+   {
+    "id": "tt0182576:4:1",
+    "title": "Severne od severu Quahongu",
+    "season": 4,
+    "episode": 1,
+    "overview": "Na druhých medových týždňoch objavia Peter a Lois vášeň."
+   },
+   {
+    "id": "tt0182576:4:2",
+    "title": "Rýchlosť času na strednej škole",
+    "season": 4,
+    "episode": 2,
+    "overview": "Chrisovi sa páči učiteľka."
+   },
+   {
+    "id": "tt0182576:4:3",
+    "title": "Zaslepené ambície",
+    "season": 4,
+    "episode": 3,
+    "overview": "Peter je neúmyselne hrdinom dňa."
+   },
+   {
+    "id": "tt0182576:4:4",
+    "title": "Nemeňte ma",
+    "season": 4,
+    "episode": 4,
+    "overview": "Meg spieva blues."
+   },
+   {
+    "id": "tt0182576:4:5",
+    "title": "Loretta a Quagmire",
+    "season": 4,
+    "episode": 5,
+    "overview": "Sused Quagmire je prichytený pri čine."
+   },
+   {
+    "id": "tt0182576:4:6",
+    "title": "Retardovaný",
+    "season": 4,
+    "episode": 6,
+    "overview": "Peter hrá hlavolamy."
+   },
+   {
+    "id": "tt0182576:4:7",
+    "title": "Starý mládenec Brian",
+    "season": 4,
+    "episode": 7,
+    "overview": "Brian objaví psiu lásku."
+   },
+   {
+    "id": "tt0182576:4:8",
+    "title": "8 podmienok pre kúpu mojej dcéry",
+    "season": 4,
+    "episode": 8,
+    "overview": "Peter má dlh v lekárni."
+   },
+   {
+    "id": "tt0182576:4:9",
+    "title": "Je ťažké dostať sa von",
+    "season": 4,
+    "episode": 9,
+    "overview": "Loisine dlhé prsty ju dostanú do väzenia."
+   },
+   {
+    "id": "tt0182576:4:10",
+    "title": "Rozmary modelky",
+    "season": 4,
+    "episode": 10,
+    "overview": "Lois strúha pózy."
+   },
+   {
+    "id": "tt0182576:4:11",
+    "title": "Peter a Woods",
+    "season": 4,
+    "episode": 11,
+    "overview": "Peter zistí, že Brian sa správa k ženám ako pes."
+   },
+   {
+    "id": "tt0182576:4:12",
+    "title": "Dokonalé stroskotanie",
+    "season": 4,
+    "episode": 12,
+    "overview": "Medzi Petrom a jeho kamošmi vládne podozrivá atmosféra."
+   },
+   {
+    "id": "tt0182576:4:13",
+    "title": "Džungľová láska",
+    "season": 4,
+    "episode": 13,
+    "overview": "Chris a Peter dostanú džungľovú horúčku."
+   },
+   {
+    "id": "tt0182576:4:14",
+    "title": "PTV",
+    "season": 4,
+    "episode": 14,
+    "overview": "Neslušný návrh Petra Griffina Federálnej komunikačnej rade."
+   },
+   {
+    "id": "tt0182576:4:15",
+    "title": "Brian sa vracia do školy",
+    "season": 4,
+    "episode": 15,
+    "overview": "Brian je na škole veľké zviera."
+   },
+   {
+    "id": "tt0182576:4:16",
+    "title": "Dvorenie Stewieho otca",
+    "season": 4,
+    "episode": 16,
+    "overview": "Peter se snaží o sblížení se Stewiem a vezme ho do parku Disney World a současně podkuřuje svému šéfovi. Herbert přinutí Chrise, aby splatil svůj dluh tím, že bude masturbovat na různých místech v domě."
+   },
+   {
+    "id": "tt0182576:4:17",
+    "title": "Zaškrtenie tučného muža",
+    "season": 4,
+    "episode": 17,
+    "overview": "Peter sa zapletie do konfliktu."
+   },
+   {
+    "id": "tt0182576:4:18",
+    "title": "Otec, Syn a Svätý Fonz",
+    "season": 4,
+    "episode": 18,
+    "overview": "Šťastné dni Griffinovcov sú späť."
+   },
+   {
+    "id": "tt0182576:4:19",
+    "title": "Brian spieva a swinguje",
+    "season": 4,
+    "episode": 19,
+    "overview": "Brian je opitý piesňou."
+   },
+   {
+    "id": "tt0182576:4:20",
+    "title": "Hry patriotov",
+    "season": 4,
+    "episode": 20,
+    "overview": "Peter boduje, stretne Toma Bradyho, quarterbacka tímu New England Patriot."
+   },
+   {
+    "id": "tt0182576:4:21",
+    "title": "Beriem si Ťa, Quagmire",
+    "season": 4,
+    "episode": 21,
+    "overview": "Quagmire stretne ženu stvorenú slúžiť mu."
+   },
+   {
+    "id": "tt0182576:4:22",
+    "title": "Súrodenecká rivalita",
+    "season": 4,
+    "episode": 22,
+    "overview": "Lois v presile."
+   },
+   {
+    "id": "tt0182576:4:23",
+    "title": "Hlboký hlas",
+    "season": 4,
+    "episode": 23,
+    "overview": "Keď Meg získa stáž u starostu Westa, Brian argumentuje tvrdením, že je skorumpovaný. Brian a Stewie, odhodlaní odhaliť jeho tienisté cesty, v utajení zisťujú, že Meg je v tom viac, ako si mysleli. Medzitým miestna šou talentov vracia Petra a Lois do čias ľudového spevu. Žiaľ, aj oni sa vrátia späť k svojim hipisáckym spôsobom a Chris musí zasiahnuť."
+   },
+   {
+    "id": "tt0182576:4:24",
+    "title": "Peterotika",
+    "season": 4,
+    "episode": 24,
+    "overview": "Peter nemá o čom písať."
+   },
+   {
+    "id": "tt0182576:4:25",
+    "title": "Teraz môžete pobozkať...hm...tohto muža",
+    "season": 4,
+    "episode": 25,
+    "overview": "Prichádzajú ženísi."
+   },
+   {
+    "id": "tt0182576:4:26",
+    "title": "Petergeist",
+    "season": 4,
+    "episode": 26,
+    "overview": "Griffinovci majú husiu kožu."
+   },
+   {
+    "id": "tt0182576:4:27",
+    "title": "História Griffinovcov",
+    "season": 4,
+    "episode": 27,
+    "overview": "Peter všetko prezradí."
+   },
+   {
+    "id": "tt0182576:4:28",
+    "title": "Dobrý Stewie",
+    "season": 4,
+    "episode": 28,
+    "overview": "Stewie sľúbi, že zmení svoje diabolské správanie po tom, čo takmer zomrie."
+   },
+   {
+    "id": "tt0182576:4:29",
+    "title": "Jeho meno bolo Bengo",
+    "season": 4,
+    "episode": 29,
+    "overview": "Stewie presvedčí Briana, aby sa vybrali na výlet."
+   },
+   {
+    "id": "tt0182576:4:30",
+    "title": "Super dobrodružstvá Stu a Stewieho",
+    "season": 4,
+    "episode": 30,
+    "overview": "Stewie zistí, že jeho život v budúcnosti bude biedny."
+   },
+   {
+    "id": "tt0182576:5:1",
+    "title": "Stewie ľúbi Lois",
+    "season": 5,
+    "episode": 1,
+    "overview": "Lois zachráni Stewieho plyšového medvedíka."
+   },
+   {
+    "id": "tt0182576:5:2",
+    "title": "Mama Tuckerová",
+    "season": 5,
+    "episode": 2,
+    "overview": "Petrova mama sa rozvádza."
+   },
+   {
+    "id": "tt0182576:5:3",
+    "title": "Peklo vchádza do Quahongu",
+    "season": 5,
+    "episode": 3,
+    "overview": "Po tom, čo si Peter kúpi za Megine peniaze vojenský tank, sa všetky Megine úspory na nové auto rýchlo pominú. Meg je preto nútená nájsť si prácu v novootvorenom supermarkete v meste. Avšak finančná situácia občanov mesta sa začne uberať zlým smerom v momente, keď Superstore zvalcuje všetky maloobchodné prevádzky a inkasuje všetky príjmy občanov mesta. Brian a Stewie sa rozhodnú vziať veci do vlastných rúk a zachrániť mesto pred korporátnym gigantom."
+   },
+   {
+    "id": "tt0182576:5:4",
+    "title": "Brian v armáde",
+    "season": 5,
+    "episode": 4,
+    "overview": "Stewie a Brian vstupujú do armády."
+   },
+   {
+    "id": "tt0182576:5:5",
+    "title": "Pískaj, kým tvoja žena pracuje",
+    "season": 5,
+    "episode": 5,
+    "overview": "Peter má nehodu."
+   },
+   {
+    "id": "tt0182576:5:6",
+    "title": "Nastražte uši",
+    "season": 5,
+    "episode": 6,
+    "overview": "Lois ako dobrovoľníčka učí sexuálnu výchovu."
+   },
+   {
+    "id": "tt0182576:5:7",
+    "title": "Chorá romantika",
+    "season": 5,
+    "episode": 7,
+    "overview": "Stewie si vezme svoju starú lásku Oliviu."
+   },
+   {
+    "id": "tt0182576:5:8",
+    "title": "Takmer legálne",
+    "season": 5,
+    "episode": 8,
+    "overview": "Joe zverbuje Petra a jeho kamošov do policajnej akadémie."
+   },
+   {
+    "id": "tt0182576:5:9",
+    "title": "Cesta za Rupertom",
+    "season": 5,
+    "episode": 9,
+    "overview": "Brian predá Ruperta."
+   },
+   {
+    "id": "tt0182576:5:10",
+    "title": "Petrovi dvaja otcovia",
+    "season": 5,
+    "episode": 10,
+    "overview": "Peter náhodou zabije svojho otca."
+   },
+   {
+    "id": "tt0182576:5:11",
+    "title": "Opálenie ako vo filme",
+    "season": 5,
+    "episode": 11,
+    "overview": "Stewie je závislý na opaľovaní."
+   },
+   {
+    "id": "tt0182576:5:12",
+    "title": "Letisko '07",
+    "season": 5,
+    "episode": 12,
+    "overview": "Quagmire sa nasťahuje ku Griffinovcom."
+   },
+   {
+    "id": "tt0182576:5:13",
+    "title": "Bollova a Petrova vymyslená cesta",
+    "season": 5,
+    "episode": 13,
+    "overview": "Prezident Clinton ukáže Petrovi, ako si užívať život."
+   },
+   {
+    "id": "tt0182576:5:14",
+    "title": "Bez jedla na cestách",
+    "season": 5,
+    "episode": 14,
+    "overview": "Peter si otvára reštauráciu."
+   },
+   {
+    "id": "tt0182576:5:15",
+    "title": "Chlapci neplačú",
+    "season": 5,
+    "episode": 15,
+    "overview": "Griffinovci utečú do Texasu."
+   },
+   {
+    "id": "tt0182576:5:16",
+    "title": "Vzdelávanie pre všetkých",
+    "season": 5,
+    "episode": 16,
+    "overview": "Chris je zapísaný do internátnej školy."
+   },
+   {
+    "id": "tt0182576:5:17",
+    "title": "Potrebujeme dedinského blázna (ja som za jednoho vydatá)",
+    "season": 5,
+    "episode": 17,
+    "overview": "Lois kandiduje na starostku."
+   },
+   {
+    "id": "tt0182576:5:18",
+    "title": "Spoznajte Quagmireovcov",
+    "season": 5,
+    "episode": 18,
+    "overview": "Smrť prenesie Petra späť v čase."
+   },
+   {
+    "id": "tt0182576:6:1",
+    "title": "Griffinovi ve Star Wars",
+    "season": 6,
+    "episode": 1,
+    "overview": "Klan Griffinových se pustí do největší sci-fi ságy v dějinách!"
+   },
+   {
+    "id": "tt0182576:6:2",
+    "title": "Stěhování (Brianova píseň)",
+    "season": 6,
+    "episode": 2,
+    "overview": "Peter přesvědčí Briana, aby se svou přítelkyní začal vážný vztah."
+   },
+   {
+    "id": "tt0182576:6:3",
+    "title": "Věřte nevěřte, Joe kráčí vzduchem",
+    "season": 6,
+    "episode": 3,
+    "overview": "Peter postaví klubovnu pro pány."
+   },
+   {
+    "id": "tt0182576:6:4",
+    "title": "Stewie vraždí Lois",
+    "season": 6,
+    "episode": 4,
+    "overview": "Lois a Peter na plavbě."
+   },
+   {
+    "id": "tt0182576:6:5",
+    "title": "Lois vraždí Stewieho",
+    "season": 6,
+    "episode": 5,
+    "overview": "Lois zázračně vstane z mrtvých"
+   },
+   {
+    "id": "tt0182576:6:6",
+    "title": "Padre de familia",
+    "season": 6,
+    "episode": 6,
+    "overview": "Peter je nelegální vetřelec."
+   },
+   {
+    "id": "tt0182576:6:7",
+    "title": "Peterova dcera",
+    "season": 6,
+    "episode": 7,
+    "overview": "Povodeň v Quahogu."
+   },
+   {
+    "id": "tt0182576:6:8",
+    "title": "McInfarkt",
+    "season": 6,
+    "episode": 8,
+    "overview": "Peter má infarkt."
+   },
+   {
+    "id": "tt0182576:6:9",
+    "title": "Zpátky do lesů",
+    "season": 6,
+    "episode": 9,
+    "overview": "James Woods se mstí."
+   },
+   {
+    "id": "tt0182576:6:10",
+    "title": "Zahraj to znovu, Briane",
+    "season": 6,
+    "episode": 10,
+    "overview": "Brian vyhraje výlet na Marthinu vinici."
+   },
+   {
+    "id": "tt0182576:6:11",
+    "title": "Minulý život Brian",
+    "season": 6,
+    "episode": 11,
+    "overview": "Brian se dozví, že má syna."
+   },
+   {
+    "id": "tt0182576:6:12",
+    "title": "Dlouhý John Peter",
+    "season": 6,
+    "episode": 12,
+    "overview": "Peter zažívá pirátský život, když dostane papouška."
+   },
+   {
+    "id": "tt0182576:7:1",
+    "title": "Láska pekelná",
+    "season": 7,
+    "episode": 1,
+    "overview": "Brian a Cleveland súťažia o lásku."
+   },
+   {
+    "id": "tt0182576:7:2",
+    "title": "Táto krajina nie je pre Ježiša",
+    "season": 7,
+    "episode": 2,
+    "overview": "Peter nájde slovo."
+   },
+   {
+    "id": "tt0182576:7:3",
+    "title": "Cesta do Nemecka",
+    "season": 7,
+    "episode": 3,
+    "overview": "Peter a Brian sa postavia Tretej ríši."
+   },
+   {
+    "id": "tt0182576:7:4",
+    "title": "Prázdniny bez Stewieho",
+    "season": 7,
+    "episode": 4,
+    "overview": "Na Stewieho zabudnú."
+   },
+   {
+    "id": "tt0182576:7:5",
+    "title": "Nový Brian",
+    "season": 7,
+    "episode": 5,
+    "overview": "Brianovi je pod psa."
+   },
+   {
+    "id": "tt0182576:7:6",
+    "title": "Príbehy z tretej",
+    "season": 7,
+    "episode": 6,
+    "overview": "Peter sa vracia na základnú školu."
+   },
+   {
+    "id": "tt0182576:7:7",
+    "title": "Každá sranda niečo stojí",
+    "season": 7,
+    "episode": 7,
+    "overview": "Bonnie sa konečne narodí dieťa."
+   },
+   {
+    "id": "tt0182576:7:8",
+    "title": "Gay do každej rodiny",
+    "season": 7,
+    "episode": 8,
+    "overview": "Peter sa postaví na opačnú stranu."
+   },
+   {
+    "id": "tt0182576:7:9",
+    "title": "Kto je bez viny",
+    "season": 7,
+    "episode": 9,
+    "overview": "Peter zinkasuje výherný žreb z roku 1989 a získa lístky na golfový turnaj s O.J. Simpson. Keď sa Peter spriatelí s neslávne známym bývalým futbalovým útočníkom, privedie ho domov, aby sa stretol s jeho rodinou. Obyvatelia Quahogu nie sú z návštevy pozvaného hosťa nadšení a pošlú ho kade ľahšie."
+   },
+   {
+    "id": "tt0182576:7:10",
+    "title": "Lois na Foxe",
+    "season": 7,
+    "episode": 10,
+    "overview": "Lois pripravuje investigatívnu reportáž."
+   },
+   {
+    "id": "tt0182576:7:11",
+    "title": "Nie všetci psi prídu do neba",
+    "season": 7,
+    "episode": 11,
+    "overview": "Stewieho skvelá „trojkolka“."
+   },
+   {
+    "id": "tt0182576:7:12",
+    "title": "Tráva",
+    "season": 7,
+    "episode": 12,
+    "overview": "Brianov plán sa rozplýva v dyme."
+   },
+   {
+    "id": "tt0182576:7:13",
+    "title": "Stew-roidy",
+    "season": 7,
+    "episode": 13,
+    "overview": "Stewie tomu dodáva šťavu."
+   },
+   {
+    "id": "tt0182576:7:14",
+    "title": "Dievča z plagátu",
+    "season": 7,
+    "episode": 14,
+    "overview": "Brian možno stretol dievča svojich snov."
+   },
+   {
+    "id": "tt0182576:7:15",
+    "title": "Trikrát Stephen King",
+    "season": 7,
+    "episode": 15,
+    "overview": "Stephena Kinga spracovali v novom šate."
+   },
+   {
+    "id": "tt0182576:7:16",
+    "title": "Peter osadníkom",
+    "season": 7,
+    "episode": 16,
+    "overview": "Príbeh o vznešenom džentlmenovi a jeho krásnej dáme."
+   },
+   {
+    "id": "tt0182576:8:1",
+    "title": "Cesta do Multi-vesmíru",
+    "season": 8,
+    "episode": 1,
+    "overview": "S pomocou diaľkového ovládača z iného sveta sa Stewiemu a Brianovi podarí cestovať naprieč širokou galaxiou. Neodmysliteľnou zastávkou sa stáva pravdaže postapokalyptický svet, paralelný svet psov, kde sú ľudia domácimi miláčikmi."
+   },
+   {
+    "id": "tt0182576:8:2",
+    "title": "Gójska rodina",
+    "season": 8,
+    "episode": 2,
+    "overview": "Keď si Lois nájde v prsníku hrčku, ide k lekárovi, aby ju vyšetril, či nejde o rakovinu. Výsledky testov sú v poriadku, ale doktor sa pozrie na jej rodinnú anamnézu a prekvapí ho správa, že je Židovka. Peter sa k novonadobudnutej viere rodiny prikláňa až príliš horlivo, no keď ho navštívi duch jeho otca, ktorý mu pripomenie, aby bol verný svojej náboženskej identite, obráti sa proti Lois. Po Ježišovej návšteve sa Peter a Lois dohodnú, že sa predsa len vrátia k pôvodnej viere."
+   },
+   {
+    "id": "tt0182576:8:3",
+    "title": "Špióni nám podobní",
+    "season": 8,
+    "episode": 3,
+    "overview": "Keď sa dvaja chlapíci nasťahujú do Clevelandovho starého domu, začínajú mať Stewie a Brian rôzne podozrenia. Po zistení, že Dan (hosťujúci hlas Aykroyd) a Chevy (hosťujúci hlas Chase) sú v skutočnosti špióni a držia v rukách spisy všetkých ľudí v Quahogu, sledujú ich na ich misii do Ruska a zapletú sa do nepríjemnej a zložitej situácie."
+   },
+   {
+    "id": "tt0182576:8:4",
+    "title": "Brian má úplne novú kabelku",
+    "season": 8,
+    "episode": 4,
+    "overview": "Keď sa Brian zamiluje do oveľa staršej ženy, stane sa terčom posmechu pre celú rodinu. Celá situácia sa zhorší, keď si jeho priateľka zlomí bedrovú kosť a on sa stáva jej poslíčkom."
+   },
+   {
+    "id": "tt0182576:8:5",
+    "title": "Hannah Banana",
+    "season": 8,
+    "episode": 5,
+    "overview": "Keď Stewie získa lístky na koncert slávnej tínedžerskej popovej speváčky, chytí sa možnosti na stretnutie a veľmi rýchlo sa stane jej skvelým priateľom. No veci sa začnú poberať iným smerom, keď odhalí jedno z jej najtemnejších tajomstiev. Medzitým sa Chris snaží rodine dokázať, že Zlá opica naozaj existuje."
+   },
+   {
+    "id": "tt0182576:8:6",
+    "title": "Diaťa Quagmira",
+    "season": 8,
+    "episode": 6,
+    "overview": "Keď Quagmire nájde na prahu dieťatko a zistí, že je jeho, musí čeliť problému a novej úlohe otcovstva. Stewie zo seba vytvorí sladký, jednoducho zmýšľajúci klon a Brian sa rozhodne, že ho chce tiež."
+   },
+   {
+    "id": "tt0182576:8:7",
+    "title": "Jerome je nová čierna",
+    "season": 8,
+    "episode": 7,
+    "overview": "Skormútení Peter a chlapci si zavolajú na pohovor známeho priateľa, aby sa im podarilo nahradiť miesto po Clevelandovi. Počas procesu sa dostanú k Jeromovi, avšak veci sa menia v momente, keď je odhalené, že Quagmire ho nenávidí."
+   },
+   {
+    "id": "tt0182576:8:8",
+    "title": "Pes odišiel",
+    "season": 8,
+    "episode": 8,
+    "overview": "Keď Brian náhodou zabije psa, je prekvapený, že to vlastne nikoho nezaujíma, a tak sa snaží všetkých presvedčiť, že život psa by mal mať rovnakú hodnotu ako ten ľudský. Medzitým si Lois najme slúžku, ktorá nepočúva Petra."
+   },
+   {
+    "id": "tt0182576:8:9",
+    "title": "Biznismen",
+    "season": 8,
+    "episode": 9,
+    "overview": "Keď Peter pripraví pre Loisinho otca rozlúčku so slobodou, akú ešte nikdy nezažil, pán Pewterschmidt upadne do kómy a ani doktor House ho z nej nedokáže dostať. Keďže je jej otec v stave, kedy nemôže viesť firmu, získa Lois kontrolu nad celou spoločnosťou Pewterschmidt Industries. Peter presviedča Lois, aby ho vymenovala za správcu spoločnosti a veľmi rýchlo zatúži po moci, a popritom vyhodí celé vedenie. Pán Pewterschmidt sa čoskoro vracia do normálneho stavu a pokúsi sa opäť získať kontrolu nad všetkým, čo kedysi vybudoval. A to aj za cenu toho, že to môže byť oveľa náročnejšie ako vianočné nákupy pre Petra."
+   },
+   {
+    "id": "tt0182576:8:10",
+    "title": "Petrov udretý hipokampus",
+    "season": 8,
+    "episode": 10,
+    "overview": "Po tom, čo si Peter udrie hlavu a dostane amnéziu, zabudne úplne na všetko, vrátane rodiny a priateľov. Lois sa o Petra všemožne stará a robí všetko preto, aby mu vrátila pamäť skôr, kým začne baliť iné ženy. Lois, otrávená jeho huncútstvami, vezme deti a odíde, čím dáva Quagmireovi príležitosť zaútočiť a skórovať."
+   },
+   {
+    "id": "tt0182576:8:11",
+    "title": "Zavolaj Meg kvôli vražde",
+    "season": 8,
+    "episode": 11,
+    "overview": "Brian dostal za úlohu napísať článok pre tínedžerský časopis o priemernom americkom dievčati. Keď kvôli výskumu začne prenasledovať Meg, zistí, že sa dlho trápila hľadaním lásky a napokon sa dala dokopy s chlapíkom z basy. Keď sa Brian pokúsi odhaliť rodine Megine tajomstvo, zistí, že jej priateľ Luke (hosťujúci hlas Chace Crawford) utiekol z väzenia a ukrýva sa v dome Griffinovcov."
+   },
+   {
+    "id": "tt0182576:8:12",
+    "title": "Extra Large Medium",
+    "season": 8,
+    "episode": 12,
+    "overview": "Keď Chris a Stewie zmiznú na niekoľko dní, Lois je v koncoch. Upokojí sa až keď sa ju jasnovidkyne uistí, že sú v bezpečí. Aj potom, čo sa chlapci vrátia domov, posadnutosť Lois a Petra jasnovidcami pokračuje. Všetko sa skomplikuje, keď Peter zájde až príliš ďaleko a začne účtovať susedom poplatky za svoje mimozmyslové vnímanie. Medzitým sa Chris zamiluje do dievčaťa v škole."
+   },
+   {
+    "id": "tt0182576:8:13",
+    "title": "Ideš, Stewie, ideš",
+    "season": 8,
+    "episode": 13,
+    "overview": "Stewie sa plánuje zúčastniť konkurzu svojej obľúbenej šou „Jolly Farm“, ale keď zistí, že prihlásiť sa môžu len malé dievčatá, vytvorí si alter ego tým, že sa oblečie za ženu. Medzitým si Meg nájde normálneho muža na randenie a všetci z mesta začínajú byť z celej situácie v šoku."
+   },
+   {
+    "id": "tt0182576:8:14",
+    "title": "Peterobťažovanie",
+    "season": 8,
+    "episode": 14,
+    "overview": "Po tom, čo sa Petrovi podarí predať fotografie nič netušiacej celebrity, rozhodne sa stať paparazzom na plný úväzok. Aby toho nebolo málo, jeho nová šéfka Angela (hosťujúci hlas Carrie Fisherová) v ňom vidí neodolateľného muža a otravuje ho neželanými návrhmi. Keď ju Peter odbije, dostane výpoveď. Stewie medzitým debutuje v divadle v školskej hre, no zmocní sa ho tréma."
+   },
+   {
+    "id": "tt0182576:8:15",
+    "title": "Dom bolesti Briana Griffina",
+    "season": 8,
+    "episode": 15,
+    "overview": "Keď si Lois prečíta Brianov pilotný scenár, zamiluje sa doň a trvá na tom, aby sa stretol s manažérmi televízie, aby predstavil svoje dielo. Ich reakcie sú veľmi pozitívne a úvodné kastingové kolo ide dobre, keď sa Elijah Wood (hosťujúci hlas sám osobne) uchádza o hlavnú úlohu. Ale keď je Brianovi nariadené, aby najal Jamesa Woodsa (hosťujúci hlas sám osobne) a zmenil celý koncept, Brian sa ocitne medzi dvoma mlynskými kameňmi. Medzitým Chris a Meg vážne zrania Stewieho a snažia sa to všemožne zakryť."
+   },
+   {
+    "id": "tt0182576:8:16",
+    "title": "Apríl v Quahogu",
+    "season": 8,
+    "episode": 16,
+    "overview": "Keď v miestnych správach vyhlásia, že Zem bude za 24 hodín zničená čiernou dierou, každý v Quahogu sa zblázni a snaží sa prežiť svoj posledný deň. Hosťujú Stan a Francine Smithovci z AMERICAN DAD a Hank Hill z KING OF THE HILL."
+   },
+   {
+    "id": "tt0182576:8:17",
+    "title": "Brian a Stewie",
+    "season": 8,
+    "episode": 17,
+    "overview": "V tejto špeciálnej 150. epizóde sa udalosti dejú v reálnom čase. Brian a Stewie ostanú zamknutí v bankovom trezore, kde musia čeliť jeden druhému na úplne novej úrovni, kým sa časový zámok neodomkne."
+   },
+   {
+    "id": "tt0182576:8:18",
+    "title": "Quagmirov otec",
+    "season": 8,
+    "episode": 18,
+    "overview": "Quagmire zažije najväčšie prekvapenie svojho života, v momente keď jeho otec začne prechádzať zmenou svojho života a Brian netuší, že Quagmireov otec ho v konečnom dôsledku ovplyvní, a to tým najhorším možným spôsobom."
+   },
+   {
+    "id": "tt0182576:8:19",
+    "title": "Skvelý zdroj",
+    "season": 8,
+    "episode": 19,
+    "overview": "Peter, Quagmire a Joe pátrajú po zdroji najlepších svetových neslušných vtipoch. Ich cesta ich zavedie do Virgínie, kde sa stretnú so svojím starým kamarátom Clevelandom a jeho novou rodinou."
+   },
+   {
+    "id": "tt0182576:8:20",
+    "title": "Niečo, niečo, niečo temná strana - časť 1",
+    "season": 8,
+    "episode": 20,
+    "overview": "Nastáva ďalší výpadok prúdu a Peter opäť zabáva rodinu svojou verziou ságy Hviezdnych vojen, tentokrát prerozpráva piatu epizódu: Impérium vracia úder. Každý má vo finále tejto série svoju úlohu v deji."
+   },
+   {
+    "id": "tt0182576:8:21",
+    "title": "Niečo, niečo, niečo temná strana - časť 2",
+    "season": 8,
+    "episode": 21,
+    "overview": "Nastáva ďalší výpadok prúdu a Peter opäť zabáva rodinu svojou verziou ságy Hviezdnych vojen, tentokrát prerozpráva piatu epizódu: Impérium vracia úder. Každý má vo finále tejto série svoju úlohu v deji."
+   },
+   {
+    "id": "tt0182576:9:1",
+    "title": "A potom ich bolo menej - časť 1",
+    "season": 9,
+    "episode": 1,
+    "overview": "Keď sú Griffinovci a ďalší obyvatelia Quahogu pozvaní na návštevu do sídla Jamesa Woodsa, celý večer sa zmení na nevysvetliteľnú záhadnú vraždu. Keď hostia skončia mŕtvi a nastane veľký chaos, všetci sa snažia zistiť, kto to urobil."
+   },
+   {
+    "id": "tt0182576:9:2",
+    "title": "A potom ich bolo menej - časť 2",
+    "season": 9,
+    "episode": 2,
+    "overview": "Rôzni ľudia majú motívy a môžu byť vinní. Umiera čoraz viac ľudí."
+   },
+   {
+    "id": "tt0182576:9:3",
+    "title": "Dokonalosť vo vysielaní",
+    "season": 9,
+    "episode": 3,
+    "overview": "Keď sa Brian dozvie, že Rush Limbaugh navštívi Quahog Mall z dôvodu autogramiády, rozhodne sa ísť za ním a podeliť sa s ním o svoje ľavicové presvedčenie. Avšak jeho politické názory sa rýchlo menia, keď mu Rush neočakávanie pomôže."
+   },
+   {
+    "id": "tt0182576:9:4",
+    "title": "Vitaj späť, Carter",
+    "season": 9,
+    "episode": 4,
+    "overview": "Po tom, čo Peter prichytí Loisinho otca Cartera pri aférke, je rozhodne pripravený udržať tajomstvo. Ale keď Peter omylom všetko vyzradí, Loisina mama požiada o rozvod. Petrovi nezostáva nič iné, iba pripraviť Cartera na staromládenecký život."
+   },
+   {
+    "id": "tt0182576:9:5",
+    "title": "Helloween na Spoonerovej ulici",
+    "season": 9,
+    "episode": 5,
+    "overview": "Peter a Joe spoja svoje sily a pripravia si pre svoju nič netušiacu rodinu a susedov sériu bolestivých a ponižujúcich halloweenskych žartíkov. Zatiaľ čo Brian ukazuje Stewiemu ako funguje tradícia „sladkosť alebo neplechu“, Meg sa s veľkými nádejami vydá na svoju prvú stredoškolskú halloweensku párty."
+   },
+   {
+    "id": "tt0182576:9:6",
+    "title": "Zlato, dostala si ma",
+    "season": 9,
+    "episode": 6,
+    "overview": "Keď Peter dostane k narodeninám lístky na boxerský zápas, prihlási Lois ako dobrovoľnú súťažiacu. Na prekvapenie všetkých Lois ovláda ring a Peter sa rozhodne stať sa jej osobným dohadzovačom zápasov. Jej frustrácia z Petra sa v ringu zmení na motiváciu, keď sa žienka v domácnosti stane šampiónkou."
+   },
+   {
+    "id": "tt0182576:9:7",
+    "title": "Brian píše bestseller",
+    "season": 9,
+    "episode": 7,
+    "overview": "Brian sklamaný zo svojho biedneho napredovania kariéry spisovateľa, sa rozhodne so všetkým skoncovať, až kým Stewie nepreberie úlohu jeho manažéra a jedna z jeho kníh sa okamžite stane bestsellerom. Ale keď mu sláva stúpne do hlavy, dostáva Brian od Billa Mahera (hosťujúci hlas osobne) riadny budíček. Medzitým sa Lois rozhodne, že ona a Peter potrebujú oddelené postele, a preto Peter hľadá nového spoločníka na maznanie."
+   },
+   {
+    "id": "tt0182576:9:8",
+    "title": "Cesta na Severný pól - časť 1",
+    "season": 9,
+    "episode": 8,
+    "overview": "Stewieho najobľúbenejšia vec hneď po hračke plyšového medvedíka Ruperta sú Vianoce. Keď sa dozvie, že Santa navštívi nákupné centrum, poprosí Briana, aby ho vzal na stretnutie s ním, aby mohol Santovi osobne povedať, čo by si prial na Vianoce. Neochotne, ale predsa vezme Brian Stewieho do nákupného centra, avšak Santov nezáujem o stretnutie, prinúti Stewieho a Briana odcestovať na Severný pól s cieľom dať Santovi riadnu príručku."
+   },
+   {
+    "id": "tt0182576:9:9",
+    "title": "Cesta na Severný pól - časť 2",
+    "season": 9,
+    "episode": 9,
+    "overview": "Keď Brian a Stewie úspešne dosiahnu Severný pól, dozvedajú sa strašnú správu o tom, akú hroznú daň si Vianoce vyžiadali na Santovi, ktorý na tom nie je vôbec dobre. Rozhodli sa, že tento rok to budú práve oni, ktorí sa postarajú o všetky darčeky, avšak má to katastrofálne následky."
+   },
+   {
+    "id": "tt0182576:9:10",
+    "title": "Nová oblička v meste",
+    "season": 9,
+    "episode": 10,
+    "overview": "Po rokoch pitia s chalanmi, dostihla Petra minulosť a potrebuje transplantáciu obličky. Brian mu ponúkne jednu zo svojich, ale bude darovaná oblička od psa vhodná a rovná tej ľudskej? Meg a Chris medzitým spolupracujú na básni na oslavu veľmi dôležitej návštevy."
+   },
+   {
+    "id": "tt0182576:9:11",
+    "title": "Ja som Joyce Kinney",
+    "season": 9,
+    "episode": 11,
+    "overview": "Lois sa skamaráti s novou moderátorkou miestnych novín Joyce Kinneyovou, ktorá ju presvedčí, aby jej dovolila predstaviť príbeh o nej, ako o vzornej americkej žienke v domácnosti. Televízny príbeh spôsobí, že Lois vyzerá pred tvárami divákov hrozne. Joyce sa správa veľmi nekompromisne, a tak Lois nemá inú možnosť, iba zobrať situáciu do vlastných rúk a všetko napraviť."
+   },
+   {
+    "id": "tt0182576:9:12",
+    "title": "Priatelia Petra G.",
+    "season": 9,
+    "episode": 12,
+    "overview": "Po verejnom vyčíňaní sú Peter a Brian nútení zúčastniť sa 12-bodového programového sedenia, ktoré by im malo pomôcť vyriešiť problémy s pitím. Keď si Peter nedokáže uznať svoje chyby, navštívi ho Smrť a poskytne mu pohľad, aký by bol jeho život bez promile v krvi."
+   },
+   {
+    "id": "tt0182576:9:13",
+    "title": "Nemec",
+    "season": 9,
+    "episode": 13,
+    "overview": "Pri hľadaní nového koníčka sa Chris stretne s Herbertovým starým priateľom bábkarom Franzom. Aj napriek Herbertovým varovaniam zostávajú Chris a Franz naďalej priateľmi, kým sa náhle neodhalí Franzova pestrá minulosť."
+   },
+   {
+    "id": "tt0182576:9:14",
+    "title": "Ruka, ktorá ovláda invalidný vozík",
+    "season": 9,
+    "episode": 14,
+    "overview": "Keď Bonnie odíde z mesta, Meg sa ponúkne, že dohliadne na Joa. Keď sa do všetkého až príliš zaangažuje, začína všetkých, a predovšetkým Joa, znepokojovať. Stewie začína mať medzitým pocit, že už nie je najdrsnejšie dieťa zo štvrte ako kedysi a stráca náskok. Rozhodne sa vojsť do stroja, ktorý z neho urobí ešte väčšieho diabla, akým bol kedykoľvek predtým."
+   },
+   {
+    "id": "tt0182576:9:15",
+    "title": "Výmena",
+    "season": 9,
+    "episode": 15,
+    "overview": "Chris a Meg si myslia, že úloha ich rodičov je ľahká. Peter a Lois s týmto tvrdením pravdaže nesúhlasia, a tak navrhnú, aby si vymenili úlohy a prišli na to, aké to v skutočnosti je. Chris ide pracovať do pivovaru, zatiaľ čo Meg sa stará o domácnosť. Hoci veci idú na začiatku ako po masle, netrvá dlho, kým Chrisa a Meg zlomí stres z vedenia domácnosti a živenia rodiny."
+   },
+   {
+    "id": "tt0182576:9:16",
+    "title": "Tiegs za dve",
+    "season": 9,
+    "episode": 16,
+    "overview": "Keď sa v miestnej čistiarni stratí Petrova biela košeľa, ide sa zblázniť. Medzitým sa Brian pokúša zabodovať na rande s novou priateľkou Denise (hosťujúci hlas Jessica Stroupová), ale nakoniec všetko pohnojí. Namiesto toho, aby to s láskou skoncoval, sa rozhodne požiadať o pomoc Quagmirea. Všetko začína naberať zlý spád, keď začnú súťažiť o náklonnosť svojich starých lások Cheryl Tiegsovej (hosťujúci hlas ako ona) a Jillian (hosťujúci hlas Drew Barrymoreová)."
+   },
+   {
+    "id": "tt0182576:9:17",
+    "title": "Bratia a sestry",
+    "season": 9,
+    "episode": 17,
+    "overview": "Keď sa starosta West ožení s Loisinou sestrou Carol, presťahujú sa do domu Griffinovcov, aby žili všetci šťastne po kope ako veľká rodina. Aby Stewie uvoľnil miesto pre druhých, vysťahuje sa zo svojej izby a prevezme tú Chrisovu. Niektorí túto zmenu považujú za super nápad, keď sa Peter a starosta West spoja a stanú sa najlepšími priateľmi."
+   },
+   {
+    "id": "tt0182576:9:18",
+    "title": "Teória veľkého tresku",
+    "season": 9,
+    "episode": 18,
+    "overview": "Stewie a Brian sa vracajú v čase, aby Bertram nezavraždil Leonarda da Vinciho."
+   },
+   {
+    "id": "tt0182576:10:1",
+    "title": "Lotériová horúčka",
+    "season": 10,
+    "episode": 1,
+    "overview": "Griffinovci náhle zbohatnú."
+   },
+   {
+    "id": "tt0182576:10:2",
+    "title": "Hurikán a mušličková párty",
+    "season": 10,
+    "episode": 2,
+    "overview": "Quahog zasiahne búrka."
+   },
+   {
+    "id": "tt0182576:10:3",
+    "title": "Príbeh Brendy Q",
+    "season": 10,
+    "episode": 3,
+    "overview": "Quagmire zájde priďaleko."
+   },
+   {
+    "id": "tt0182576:10:4",
+    "title": "Stewie sa vydáva na jazdu",
+    "season": 10,
+    "episode": 4,
+    "overview": "Ryan Reynolds a Peter sú len priatelia."
+   },
+   {
+    "id": "tt0182576:10:5",
+    "title": "Časový paradox",
+    "season": 10,
+    "episode": 5,
+    "overview": "Čas sa vráti späť."
+   },
+   {
+    "id": "tt0182576:10:6",
+    "title": "Návrat strateného syna",
+    "season": 10,
+    "episode": 6,
+    "overview": "Joeov nezvestný syn príde na Deň vďakyvzdania."
+   },
+   {
+    "id": "tt0182576:10:7",
+    "title": "Amišská lekcia",
+    "season": 10,
+    "episode": 7,
+    "overview": "Griffinovci si tvrdo bránia svoje hodnoty."
+   },
+   {
+    "id": "tt0182576:10:8",
+    "title": "Frajer Peter",
+    "season": 10,
+    "episode": 8,
+    "overview": "Chlapi sa na ďalekom juhu dostanú do veľkých problémov."
+   },
+   {
+    "id": "tt0182576:10:9",
+    "title": "Protivný starý dedo",
+    "season": 10,
+    "episode": 9,
+    "overview": "Domov dôchodcov pre Cartera Pewterschmidta."
+   },
+   {
+    "id": "tt0182576:10:10",
+    "title": "Meg a Quagmire",
+    "season": 10,
+    "episode": 10,
+    "overview": "Láska nepozná hranice."
+   },
+   {
+    "id": "tt0182576:10:11",
+    "title": "Láska je slepá",
+    "season": 10,
+    "episode": 11,
+    "overview": "Brianova priateľka neznáša psov."
+   },
+   {
+    "id": "tt0182576:10:12",
+    "title": "Žiť z modlitby",
+    "season": 10,
+    "episode": 12,
+    "overview": "Lois sa vyhne veriacim."
+   },
+   {
+    "id": "tt0182576:10:13",
+    "title": "Tom Tucker: Muž a jeho sen",
+    "season": 10,
+    "episode": 13,
+    "overview": "Keď sa Peter rozhodne stať slávnym hercom, jeho prvým krokom ku sláve bude práca agenta Toma Tuckera. Chris medzitým randí s dievčaťom, ktoré až znepokojivo vyzerá ako členka rodiny Griffinovcov."
+   },
+   {
+    "id": "tt0182576:10:14",
+    "title": "Pozor na to, čo si praješ",
+    "season": 10,
+    "episode": 14,
+    "overview": "Keď sa Peter a chalani pokúsia zachrániť potopený Mercedes-Benz, Peter bezhlavo sľúbi láskavosť ochotnému delfínovi (hosťujúci hlas Ricky Gervais). Čoskoro sa delfín presťahuje do Quahogu, kde zotrvá viac než treba a presťahuje sa do Clevelandovho domu na druhej strane ulice. Peter sa pokúša spojiť delfína so svojou bývalou manželkou v nádeji, že sa vráti do oceánu, no jeho plán zlyhá a celá delfínia rodina sa presťahuje ku Clevelandovi."
+   },
+   {
+    "id": "tt0182576:10:15",
+    "title": "Do tla spálený",
+    "season": 10,
+    "episode": 15,
+    "overview": "Mort, nachádzajúci sa v finančných ťažkostiach, požiada Petra a Quagmire, aby mu pomohli zachrániť jeho lekáreň. Avšak veci začnú naberať rýchly spád, keď sa trio pokúša lekáreň podpáliť, a tak získať peniaze z poistenia."
+   },
+   {
+    "id": "tt0182576:10:16",
+    "title": "Zabili Queen",
+    "season": 10,
+    "episode": 16,
+    "overview": "Keď Peter a Chris odídu do odtučňovacieho tábora, stretnú sa so sériovým vrahom, ktorého cieľovou skupinou sú deti s nadváhou. Stewie je medzitým traumatizovaný z desivého obalu albumu Queen."
+   },
+   {
+    "id": "tt0182576:10:17",
+    "title": "Nezabudni",
+    "season": 10,
+    "episode": 17,
+    "overview": "Zdanlivo nevinný nočný výjazd kamarátov sa náhle zvrtne a Peter, Joe, Brian a Quagmire sa zobudia v nemocnici. Tam zistia, že ich spomienky sú vymazané a Quahog je prázdny."
+   },
+   {
+    "id": "tt0182576:10:18",
+    "title": "Peter, to nemôžeš urobiť v televízii",
+    "season": 10,
+    "episode": 18,
+    "overview": "Po tom, čo bola Petrova obľúbená detská televízna relácia zrušená, vezme veci do vlastných rúk a vytvorí svoju vlastnú reláciu pre deti, v ktorej bude dokonca aj hrať. Medzitým Meg začína stáž v nemocnici u doktora Hartmana."
+   },
+   {
+    "id": "tt0182576:10:19",
+    "title": "Pán a pani Stewie",
+    "season": 10,
+    "episode": 19,
+    "overview": "Stewie stretne dievča, ktoré je rovnako predčasne dospelé ako on, a ukáže sa, že majú veľa spoločného (vrátane lásky k pokročilým zbraniam). Medzitým je Lois unavená z toho, že ju Peter počas spánku drví v posteli, a tak si oddelia postele. To rozruší Petra, ktorý sa nevyhnute potrebuje túliť, aby mohol zaspať."
+   },
+   {
+    "id": "tt0182576:10:20",
+    "title": "Nezvestná Meg",
+    "season": 10,
+    "episode": 20,
+    "overview": "Meg ide do Paríža so svojou priateľkou Ruth, avšak okamžite sa stanú obeťou únosu obchodníkov s ľuďmi. Zdá sa, že Stewie má zmysel pre pátranie a elektronické prostriedky na to, aby sa mu ich podarilo vypátrať. Brian sa k záchrannej misii pravdaže taktiež pripojí."
+   },
+   {
+    "id": "tt0182576:10:21",
+    "title": "Čajíčkar Peter",
+    "season": 10,
+    "episode": 21,
+    "overview": "Po tom, čo sa radnica v Quahogu vyhráža, že zatvorí Petrov nelegálne prevádzkovaný podnik, Peter sa pripojí k Strane čaju a úspešne vedie kampaň na zvrhnutie vlády. Výsledkom všetkého chaosu v Quahogu je to, že Petrov svokor Carter (hosťujúca hviezda Seth MacFarlane) vyťaží z celej situácie najviac."
+   },
+   {
+    "id": "tt0182576:10:22",
+    "title": "Griffinovci, Divácka pošta 2",
+    "season": 10,
+    "episode": 22,
+    "overview": "Pokračujúc v populárnej tradícií odpovedajú Brian a Stewie na poštu od divákov. Pozrieme si teda britskú verziu Griffinovcov, Quahog prevezme známy komik a taktiež sa pozrieme na svet Stewieho očami."
+   },
+   {
+    "id": "tt0182576:10:23",
+    "title": "Vnútorné vzťahy",
+    "season": 10,
+    "episode": 23,
+    "overview": "Peter povzbudí Joea, aby zažil, aké je to mať vzťah na jednu noc so svojou novou partnerkou, a tak vyrovnal skóre s Bonnie za jej vlastnú nerozvážnosť. Keď sa to však dozvie Bonnie a vyhráža sa rozvodom, Lois trvá na tom, aby ich Peter dal opäť dokopy. Medzitým sa Peter opäť stretne s nahnevaným kurčaťom, čo vedie k ďalšiemu epickému súboju."
+   },
+   {
+    "id": "tt0182576:11:1",
+    "title": "Do hustého vzduchu",
+    "season": 11,
+    "episode": 1,
+    "overview": "Griffinovci sa rozhodli vyliezť na Mount Everest po tom, čo im ich súťaživí rodinní známi oznámili plán zdolať legendárnu horu. Veci sa však zvrtnú, keď Griffinovci uviaznu na úbočí hory uprostred silnej búrky."
+   },
+   {
+    "id": "tt0182576:11:2",
+    "title": "Hodnotiteľ",
+    "season": 11,
+    "episode": 2,
+    "overview": "Griffinovci sú pozvaní do rodiny Nielsenovcov, pričom sú monitorované ich zvyky pri sledovaní televízie. Peter vezme celú situáciu až príliš vážne, keď ukradne niekoľko Nielsenových telkáčov a pokúsi sa ovládať vysielanie."
+   },
+   {
+    "id": "tt0182576:11:3",
+    "title": "Starý muž a Veľký C.",
+    "season": 11,
+    "episode": 3,
+    "overview": "Keď Brian zistí, že farmaceutická spoločnosť Cartera Pewterschmidta zatajuje verejnosti liek na rakovinu, v snahe niečo z toho zinkasovať, plánujú spolu so Stewiem odhaliť veľké tajomstvo, ktoré by mohlo zmeniť svet. Medzitým Quagmire odhalí hrôzostrašné tajomstvo."
+   },
+   {
+    "id": "tt0182576:11:4",
+    "title": "Získať dievča",
+    "season": 11,
+    "episode": 4,
+    "overview": "Keď Brian použije Stewieho stroj času, aby zapôsobil na ženy, ktoré stretol v bare, omylom spôsobí, že čas beží opačne. Preto musí spolu so Stewiem vymyslieť, ako dať čas do normálnu ešte skôr, ako je Stewie nenarodené dieťa."
+   },
+   {
+    "id": "tt0182576:11:5",
+    "title": "200 epizód potom",
+    "season": 11,
+    "episode": 5,
+    "overview": "V retrospektíve 200. epizódy Family Guy dostanú fanúšikovia šancu nahliadnuť do zákulisia najúchvatnejších momentov tejto rebelskej komédie prostredníctvom fascinujúcich rozhovorov s tvorcom Sethom MacFarlaneom a hlasovými hercami Milou Kunis, Alexom Borsteinom a Sethom Greenom. Okrem toho môžu fanúšikovia v tejto špeciálnej epizóde nahliadnuť na jedinečnú párty obsadenia a štábu seriálu v Los Angeles pri príležitosti 200. epizódy."
+   },
+   {
+    "id": "tt0182576:11:6",
+    "title": "Joeova pomsta",
+    "season": 11,
+    "episode": 6,
+    "overview": "Notoricky známy zločinec Bobby Briggs – ten istý muž, ktorý postrelil Joea a posadil ho na invalidný vozík – je po pätnástich rokoch na úteku konečne zadržaný a Joe plný emócií má konečne pocit, že je všetko uzatvorené. Ale keď Briggs utečie, Joe je odhodlaný ho chytiť. Policajný náčelník nepridelí prípad Joeovi , a tak Peter presvedčí Joea, aby sa spolu s Quagmireom vydali na pátranie. Ich pátracia cesta zahŕňa návštevu striptízového klubu, stretnutie s policajtmi a útek na hranicu."
+   },
+   {
+    "id": "tt0182576:11:7",
+    "title": "Lois vychádza zo svojej ulity",
+    "season": 11,
+    "episode": 7,
+    "overview": "Lois zažíva krízu stredného veku, a tak sa Peter snaží držať krok s jej novým, nespútaným životným štýlom. Stewie medzitým nájde v parku korytnačku a privedie si ju domov ako svojho nového miláčika, pričom netuší, že korytnačka je zlá a je odhodlaná zničiť Stewiemu život."
+   },
+   {
+    "id": "tt0182576:11:8",
+    "title": "Priatelia bez benefitov",
+    "season": 11,
+    "episode": 8,
+    "overview": "Meg je sklamaná, keď konečne naberie odvahu, aby pozvala von chlapca, ktorý sa jej páči a ukáže sa, že je gay. Keď potom zistí, že Kentovi sa páči Chris, svojho brata použije najhorším možným spôsobom, aby sa dostala bližšie ku Kentovi."
+   },
+   {
+    "id": "tt0182576:11:9",
+    "title": "Ježiš, Mária a Jozef!",
+    "season": 11,
+    "episode": 9,
+    "overview": "Peter prerozpráva svoju verziu príbehu narodenia Ježiša."
+   },
+   {
+    "id": "tt0182576:11:10",
+    "title": "Vesmírny kadet.",
+    "season": 11,
+    "episode": 10,
+    "overview": "Aby Peter a Lois zvýšili Chrisovo sebavedomie, rozhodli sa poslať ho do vesmírneho tábora. Keď tábor skončí a Griffinovci prídu Chrisa vyzdvihnúť, náhodne sú vystrelení do vesmíru a je na Chrisovi, aby doviedol svoj rod bezpečne na Zem."
+   },
+   {
+    "id": "tt0182576:11:11",
+    "title": "Brianova hra",
+    "season": 11,
+    "episode": 11,
+    "overview": "Brian napíše hru, ktorá sa stane hitom v Quahogu, ale jeho sebadôvera je podlomená, keď si prečíta hru, ktorú napísal Stewie, ktorá je o level lepšia ako tá jeho. Čoskoro má Stewieho dielo Broadway na dosah, čo medzi nimi spôsobuje rôzne spory."
+   },
+   {
+    "id": "tt0182576:11:12",
+    "title": "Zábavná manželka",
+    "season": 11,
+    "episode": 12,
+    "overview": "Keď Peter, Quagmire a Joe idú navštíviť kampus Harvardskej Univerzity, Quagmire si omylom vezme prostitútku. Aby sa z tohto manželstva dostal von, Quagmire predstiera, že sú s Petrom milenci."
+   },
+   {
+    "id": "tt0182576:11:13",
+    "title": "Deň Svätého Valentína.",
+    "season": 11,
+    "episode": 13,
+    "overview": "Na Valentína cítiť vo vzduchu lásku. Meg chodí s chlapom, ktoré spoznala na internete, Stewie použije svoj stroj času a zamiluje sa do dievčaťa zo 60. rokov a Peter a Lois sa rozhodnú zostať celý deň v posteli. Medzitým Briana navštívia jeho bývalé priateľky a Quagmire sa dostane do kontaktu s jeho ženskou stránkou."
+   },
+   {
+    "id": "tt0182576:11:14",
+    "title": "Chris Cross-y.",
+    "season": 11,
+    "episode": 14,
+    "overview": "Aby si Chris mohol kúpiť nové topánky, ukradne peniaze z Loisinej kabelky. Keď ho Meg prichytí pri čine, núti ho robiť všetky jej domáce práce výmenou za to, že bude mlčať a nič neprezradí. Ale Chrisa nakoniec omrzí dohoda s Meg a utečie žiť s Herbertom. Medzitým sa Stewie a Brian stanú posadnutými speváčkou Anne Murrayovou (hosťujúci hlas ona osobne) a navštívia ju, aby odhalili skutočný význam slova „Snowbird“."
+   },
+   {
+    "id": "tt0182576:11:15",
+    "title": "Call girl",
+    "season": 11,
+    "episode": 15,
+    "overview": "Keď sa Griffinovci ocitnú vo finančnej tiesni, Lois je nútená nájsť si vlastnú prácu. Objaví ju „vyhľadávač talentov“ menom Randy (hosťujúci hlas Ribisi), ktorý v skutočnosti prevádzkuje telefónnu linku pre dospelých a k svojim zamestnancom je naozaj štedrý. Keď sa Lois usadí vo svojej novej pozícii, na druhom konci linky začuje Petrov hlas."
+   },
+   {
+    "id": "tt0182576:11:16",
+    "title": "Kovbojský turban",
+    "season": 11,
+    "episode": 16,
+    "overview": "Keď Peter, Quagmire a Joe vo svojom všednom živote rozhodnú pre zmenu, vyberú si zoskok padákom. Po nešťastnej nehode však Peter skončí v nemocnici, kde sa spriatelí s Mahmoudom (hosťujúci hlas Omid Abtahi), ktorý Petra presvedčí, aby konvertoval na islam. Quagmire a Joe upodozrievajú Mahmoudové zámery a snažia sa zastaviť ich rozvoj priateľstva."
+   },
+   {
+    "id": "tt0182576:11:17",
+    "title": "12 a pol rozhnevaných mužov",
+    "season": 11,
+    "episode": 17,
+    "overview": "V sídle starostu Westa dôjde ku krvavej vražde a hlavným podozrivým je práve starosta. Teraz je na občanoch Quahogu, aby rozhodli či je obvinený starosta vinný alebo nie."
+   },
+   {
+    "id": "tt0182576:11:18",
+    "title": "Zálesák",
+    "season": 11,
+    "episode": 18,
+    "overview": "Keď Peter, Quagmire a Joe letia súkromným lietadlom do Kanady, zrúti sa ich lietadlo uprostred divočiny, ďaleko od civilizácie. Peter bol vybraný a vyslaný vyhľadať pomoc, ale nakoniec sa na dva mesiace stratí, a je nájdený ako divoké stvorenie bez schopnosti akejkoľvek komunikácie. Griffinovci musia nájsť spôsob, ako priviesť Petra späť k jeho starému ja."
+   },
+   {
+    "id": "tt0182576:11:19",
+    "title": "Total Recall",
+    "season": 11,
+    "episode": 19,
+    "overview": "Keď si Stewie spomenie na svojho plyšového medvedíka Ruperta nezastaví pred ničím, aby sa mu podarilo získať ho späť. Peter medzitým ochorie a nemôže súťažiť na svojom bowlingovom turnaji. Lois teda nahrádza jeho miesto. Ale keď sa dostane príliš blízko k Petrovým spoluhráčom, začne Peter žiarliť."
+   },
+   {
+    "id": "tt0182576:11:20",
+    "title": "Zachráňte Mušľu",
+    "season": 11,
+    "episode": 20,
+    "overview": "Keď je majiteľ Clam zavraždený, bar sa zatvorí a Peter, Quagmire a Joe musia nájsť nejaký spôsob ako zachrániť ich milované miesto. Medzitým dostane Meg brigádu v pohrebnom ústave."
+   },
+   {
+    "id": "tt0182576:11:21",
+    "title": "Farmár",
+    "season": 11,
+    "episode": 21,
+    "overview": "Keď sa Griffinovci presťahujú na farmu, Peter sa zapletie do nelegálneho obchodu s drogami na štýl „Perníkového tatka“."
+   },
+   {
+    "id": "tt0182576:11:22",
+    "title": "Cesta do Vegas",
+    "season": 11,
+    "episode": 22,
+    "overview": "Stewie a Brian použijú Stewieho stroj času, aby dostali na koncert Better Midler v Las Vegas. Všetko sa však zvrtne, keď stroj zlyhá a vytvorí alternatívnu verziu dvojice ako „šťastnú“ a „nešťastnú“. Potom sú Griffinovci pozvaní, aby sa pripojili k prestížnemu klubu Barrington Country Club a, pravdaže ich odtiaľ vyhodia."
+   },
+   {
+    "id": "tt0182576:12:1",
+    "title": "Nájdi poklad",
+    "season": 12,
+    "episode": 1,
+    "overview": "Peter je presvedčený, že prestieranie v reštaurácii predstavuje mapu k pokladu. Správa o údajnej skrýši sa rýchlo rozšíri, čo vyvolá celomestské pátranie a obráti občanov Quahogu proti sebe."
+   },
+   {
+    "id": "tt0182576:12:2",
+    "title": "Parazitujúci Peter",
+    "season": 12,
+    "episode": 2,
+    "overview": "Peter zistí, že mu z krku začína vyrastať zakrpatené dvojča, ktorému dal meno Chip, netrvalo dlho a Peter sa začal pohoršoval nad tým, ako sa mu zdá, že všetci milujú Chipa viac ako jeho, a tak sa rozhodne svoje dvojča amputovať. Keď sa však Peter dostane do problémov, uvedomí si, že Chipa potrebuje viac ako kedykoľvek predtým."
+   },
+   {
+    "id": "tt0182576:12:3",
+    "title": "Quagmireova Quagmireová",
+    "season": 12,
+    "episode": 3,
+    "overview": "Keď Quagmire stretne ženu menom Sonja, ktorá je rovnako sexuálne nenásytná ako on, je nadšený, že je konečne s niekým, kto ho nebude súdiť. Veci však naberú rýchly spád, keď Sonja unesie Quagmire s úmyslom urobiť z neho svojho sexuálneho otroka. Je na Petrovi, Joeovi a Quagmirovom otcovi, aby preskúmali špinavé podsvetie Quahogu, a našli a zachránili Quagmirea. Medzitým sa medzi Stewiem, Brianom a Stewieho medvedíkom Rupertom objaví milostný trojuholník."
+   },
+   {
+    "id": "tt0182576:12:4",
+    "title": "Meg je priveľa",
+    "season": 12,
+    "episode": 4,
+    "overview": "Meg omylom vyleje svoj obed na nové decko Michaela, ktorý dostal prezývku „Šialený Mike“. Keď určí termín jej konca na piatok, Meg sa z toho pokúsi dostať. Peter medzitým neustále obťažuje vyzlečeného Briana, až kým nedovŕši bod zlomu."
+   },
+   {
+    "id": "tt0182576:12:5",
+    "title": "Boopa-Dee Bappa-Dee",
+    "season": 12,
+    "episode": 5,
+    "overview": "Griffinovci idú na výlet do Talianska a neskôr musia riešiť nepríjemné imigračné zákony potom, čo Peter zničí ich pasy."
+   },
+   {
+    "id": "tt0182576:12:6",
+    "title": "Brianov život",
+    "season": 12,
+    "episode": 6,
+    "overview": "Keď sa Stewie a Brian vracajú zo 17. storočia pomocou Stewieho stroja času späť do Jamestownu narazia na veľké množstvo situácií, ktoré menia smerovanie ľudstva. Stewie sa rozhodne zničiť svoj stroj času, no svoje rozhodnutie okamžite oľutuje, keď sa stane niečo pre neho nepredstaviteľné, a nedokáže sa už viac vrátiť v čase."
+   },
+   {
+    "id": "tt0182576:12:7",
+    "title": "Zladení",
+    "season": 12,
+    "episode": 7,
+    "overview": "Keď Peter a Quagmire zistia, že ich spevácke hlasy spolu vytvárajú jedinečnú harmóniu, vytvoria spevácku/skladateľskú dvojicu nesenú v duchu Simona a Garfunkela. Napätie však stúpne, keď Petrovi prerastie sláva cez hlavu."
+   },
+   {
+    "id": "tt0182576:12:8",
+    "title": "Vianočný muž",
+    "season": 12,
+    "episode": 8,
+    "overview": "Keď Carter Pewterschmidt zruší každoročný vianočný karneval Quahog, pretože tento sviatok nenávidí, Peter musí premeniť svojho svokra zo Scroogea na hrdinu z rodného mesta, aby zachránil túto udalosť. Stewie medzitým vymyslí majstrovský plán, ako dostať tú jedinú vec, ktorú chce na Vianoce."
+   },
+   {
+    "id": "tt0182576:12:9",
+    "title": "Problémový Peter",
+    "season": 12,
+    "episode": 9,
+    "overview": "Keď Peter nedokáže splniť svoje manželské povinnosti, povoláva Quagmirea a Joea, aby mu pomohli získať späť svoju mužnosť."
+   },
+   {
+    "id": "tt0182576:12:10",
+    "title": "Práca Grimmovcov",
+    "season": 12,
+    "episode": 10,
+    "overview": "Od Grimmovcov ku Griffinovcom... Tri klasické rozprávky dostanú nový šat v Quahogskom štýle: „Jack a fazuľka,“ „Červená čiapočka“ a „Popoluška.“"
+   },
+   {
+    "id": "tt0182576:12:11",
+    "title": "Brian je zlým otcom",
+    "season": 12,
+    "episode": 11,
+    "overview": "Keď sa v meste objaví Brianov zanedbávaný syn Dylan ako tínedžerská televízna hviezda, Brian, namiesto toho, aby sa Brian stal konečne dobrý otcom, využije príležitosť, a zatúži byť súčasťou tímu televízneho seriálu. Medzitým, čo Peter na poľovačke omylom postrelil Quagmirea, sa dvaja priatelia sa dostanú do sporu a Joe si musí vybrať na koho strane je."
+   },
+   {
+    "id": "tt0182576:12:12",
+    "title": "Mama je slovo",
+    "season": 12,
+    "episode": 12,
+    "overview": "Po smrti Petrovej matky nadviaže Peter zvláštne priateľstvo s jej dlhoročnou kamarátkou Evelyn, ktorá sa ho pokúša zviesť. Stewie je medzitým celý bez seba, keď prvýkrát pochopí realitu smrti a s Brianovou pomocou skúma rôzne náboženstvá v snahe zistiť, čo nasleduje po smrti. Keďže sa mu nepodarí nájsť žiadnu uspokojujúcu odpoveď, rozhodne sa podniknúť radikálne kroky."
+   },
+   {
+    "id": "tt0182576:12:13",
+    "title": "3 božie zákony",
+    "season": 12,
+    "episode": 13,
+    "overview": "Peter zažíva pocit frustrácie po tom, čo víťazný tím vzdáva vďaku Bohu za víťazstvo nad jeho milovaným futbalovým tímom New England Patriots, a tak sa spolu s chlapcami vydá na celosvetové pátranie za Bohom, aby ho požiadal už nezasahovať do výsledkov profesionálnych futbalových zápasov."
+   },
+   {
+    "id": "tt0182576:12:14",
+    "title": "Nečakaný dedič",
+    "season": 12,
+    "episode": 14,
+    "overview": "Chris sa zúfalo snaží tráviť viac času so svojím otcom, ale Peter neprejavuje žiaden záujem. Keď si však Carter zlomí nohu a Chris je jediný z rodiny, ktorý ho navštívi v nemocnici, Chris sa stane jediným dedičom Carterovho majetku. Chris však peniaze nechce a snaží sa ich všelijako odmietnuť. Peter však začne podnikať rázne kroky na to, aby sa mu bohatstvo v rodine podarilo udržať."
+   },
+   {
+    "id": "tt0182576:12:15",
+    "title": "Pasívne rečnenie",
+    "season": 12,
+    "episode": 15,
+    "overview": "Keď Peter začne fajčiť cigarety osloví ho pán Stone, riaditeľ reklamnej agentúry, ktorý chce, aby sa Peter stal tvárou jeho kampane proti fajčeniu aj s podmienkou, že Peter bude aj naďalej fajčiť. Stewie medzitým pomáha Chrisovi bojovať proti šikanovaniu v škole."
+   },
+   {
+    "id": "tt0182576:12:16",
+    "title": "Láska šíri herpes",
+    "season": 12,
+    "episode": 16,
+    "overview": "Stewie chytí od Briana sexuálne prenosnú chorobu. Medzitým musia Peter a chlapi bojovať proti ďalšej skupinke, ktorá im vezme miesto v Opitej mušli."
+   },
+   {
+    "id": "tt0182576:12:17",
+    "title": "Najzaujímavejší muž na svete",
+    "season": 12,
+    "episode": 17,
+    "overview": "Keď Peter vezme Stewieho do parku, aby si užili kvalitne strávený čas ako otec a syn, omylom vezme domov nesprávne dieťa, čo Lois prinúti označiť Petra za idiota. Peter, odhodlaný dokázať jej, že je dospelý a zodpovedný človek, odchádza na služobnú cestu do Chicaga a vracia sa ako nový inteligentný človek na úrovni."
+   },
+   {
+    "id": "tt0182576:12:18",
+    "title": "Láska je čierna",
+    "season": 12,
+    "episode": 18,
+    "overview": "Keď Chris začne chodiť s Jeromovou dcérou Pam, Jerome je proti. Ale keď Chris a Pam spolu utečú musia Jerome a Peter spolupracovať, aby našli svoje deti."
+   },
+   {
+    "id": "tt0182576:12:19",
+    "title": "Meg, fúúj!",
+    "season": 12,
+    "episode": 19,
+    "overview": "Meg si užíva párty s Petrom, po tom čo ju vezme na pohovor na vysokú školu. Brian sa musí po nepríjemnom stretnutí so skunkom naučiť prežiť vo voľnej prírode, pretože vstup do domu má zakázaný."
+   },
+   {
+    "id": "tt0182576:12:20",
+    "title": "Je späť!",
+    "season": 12,
+    "episode": 20,
+    "overview": "Cleveland sa vracia do mesta, no má zakázané tráviť čas s Petrom, keď sa Lois a Donna pohádajú ohľadom rodičovstva."
+   },
+   {
+    "id": "tt0182576:12:21",
+    "title": "Mladík Stewie",
+    "season": 12,
+    "episode": 21,
+    "overview": "Keď Peter a Chris prerušia Stewieho čas na televíziu, sa nahnevané dieťa vráti v čase, aby rozdelilo Petra a Lois, a zabránilo vlastnému počatiu. Namiesto toho sa však znovu narodí do domu britskej domácnosti v štýle „Downton Abbey“."
+   },
+   {
+    "id": "tt0182576:13:1",
+    "title": "Simpson - časť 1",
+    "season": 13,
+    "episode": 1,
+    "overview": "Peter a Griffinovci odídu z Dodge a skončia v Springfielde, kde ich privíta veľmi priateľský cudzinec Homer Simpson, ktorý svojich nových „bielych“ priateľov víta s otvorenou náručou. Rodiny si budujú veľmi dobrý vzťah. Stewie a Bart sa tvária ako banditi, Stewie vymení svoje zariadenie na ovládanie mysle za starý dobrý prak, Lisa si vezme Meg pod svoje krídla a naučí ju hrať na saxofón a medzi Petrom a Homerom vzniká hádka ohľadom najlepšieho piva v meste – Pawtucket vs Duff."
+   },
+   {
+    "id": "tt0182576:13:2",
+    "title": "Simpson - časť 2",
+    "season": 13,
+    "episode": 2,
+    "overview": "Peter a Griffinovci odídu z Dodge a skončia v Springfielde, kde ich privíta veľmi priateľský cudzinec Homer Simpson, ktorý svojich nových „bielych“ priateľov víta s otvorenou náručou. Rodiny si budujú veľmi dobrý vzťah. Stewie a Bart sa tvária ako banditi, Stewie vymení svoje zariadenie na ovládanie mysle za starý dobrý prak, Lisa si vezme Meg pod svoje krídla a naučí ju hrať na saxofón a medzi Petrom a Homerom vzniká hádka ohľadom najlepšieho piva v meste – Pawtucket vs Duff."
+   },
+   {
+    "id": "tt0182576:13:3",
+    "title": "Joeova kniha",
+    "season": 13,
+    "episode": 3,
+    "overview": "Peter pomáha Joeovi pri realizácii jeho sna vydať knihu, no veci sa vymknú spod kontroly, keď Peter prevezme úlohu autora. Po tom čo Brian zažil svoj asi najväčší výkon pri behu, podmaní si ho cvičenie až do úplného extrému."
+   },
+   {
+    "id": "tt0182576:13:4",
+    "title": "Piecť zlo",
+    "season": 13,
+    "episode": 4,
+    "overview": "Keď sa Lois odhodlá na darovanie krvi, prinúti aj Petra, aby tak raz aj on pomohol iným. Avšak hneď potom si jeho pozornosť získajú sušienky, ktoré dostane a hneď presvedčí Lois, aby si spolu otvorili obchod so sušienkami."
+   },
+   {
+    "id": "tt0182576:13:5",
+    "title": "Predajca Brian",
+    "season": 13,
+    "episode": 5,
+    "overview": "Brianova plastická operácia mu otvára novú kariérnu cestu a stáva sa realitným maklérom, čo ho privedie do konfliktu s Quagmireom."
+   },
+   {
+    "id": "tt0182576:13:6",
+    "title": "Moriaci",
+    "season": 13,
+    "episode": 6,
+    "overview": "V noci pred Dňom vďakyvzdania opití Brian a Peter zožerú slávnostného moriaka, a vydajú sa na cestu nájsť náhradu za ich spáchaný čin. Medzitým chce Chris využiť neprítomnosť Petra, a tak sa odhodlá vystúpiť zo svojej komfortnej zóny a stať sa pánom domu."
+   },
+   {
+    "id": "tt0182576:13:7",
+    "title": "Dvetisícročná stará panna.",
+    "season": 13,
+    "episode": 7,
+    "overview": "Po stretnutí s Ježišom v nákupnom centre Quahog je Peter ohromený, keď zistí, že Boží Syn je stále panic. Preto požiada Quagmire a Cleveland, aby mu pomohli osláviť Ježišove vôbec najlepšie narodeniny, a to tak, že nájdu spôsob, ako mu pomôcť stať sa mužom."
+   },
+   {
+    "id": "tt0182576:13:8",
+    "title": "Stewie, Chris a Brian zažijú dobrodružstvo",
+    "season": 13,
+    "episode": 8,
+    "overview": "Aby Stewie a Brian pomohli Chrisovi zažiariť na hodine dejepisu, použijú stroj na cestovanie v čase, aby nadobudli podstatné informácie o minulosti. Niet však divu, že všetci traja uviaznu v minulosti."
+   },
+   {
+    "id": "tt0182576:13:9",
+    "title": "Náš hlupáčik Brian",
+    "season": 13,
+    "episode": 9,
+    "overview": "Meg presvedčí Briana, aby sa za ňu zúčastnil na testoch SAT, ale keď výsledky nie sú práve najlepšie, všetci začnú mať podozrenie, že Brian nakoniec nemusí byť taký múdry. Peter sa rozhodne stráviť deň tým, že ukáže Brianovi preciťovať radosť byť hlúpym a poukazuje na výhody nízkeho IQ."
+   },
+   {
+    "id": "tt0182576:13:10",
+    "title": "Malé prasiatko",
+    "season": 13,
+    "episode": 10,
+    "overview": "Meg je nadšená zo získania práce modelky, no ukázalo sa, že ide o veľmi špecifický typ modelingu, zistí, že ide o fetišizmus. Medzitým Brian sprevádza Stewieho na jeho dobrodružnej ceste, keď sa Stewie rozhodne, že chce zažiť život aj mimo škôlky."
+   },
+   {
+    "id": "tt0182576:13:11",
+    "title": "Quagmireova mama",
+    "season": 13,
+    "episode": 11,
+    "overview": "Lois vezme Petera do banky, aby mu otvorili účet. Zistia pri tom, že jeho prvé meno je v skutočnosti Justin. Peter toto meno použije pre svoje mladšie a štýlové alter-ego. Potom Peter/Justin usporiada večierok, počas ktorého sa Quagmire nevedomky dostane do problémov so svojou matkou."
+   },
+   {
+    "id": "tt0182576:13:12",
+    "title": "Encyklopédia Griffinovcov",
+    "season": 13,
+    "episode": 12,
+    "overview": "Peter, Quagmire, Joe a Cleveland si spolu otvoria detektívnu kanceláriu a zostanú v šoku, keď zistia, že Chris je zlodej. Medzitým Lois začína mať obavy ohľadom Chrisovho bludného vzťahu s jeho novou priateľkou, no zároveň v tom vidí príležitosť, ako by mohol Peter kopírovať Chrisove romantické gestá."
+   },
+   {
+    "id": "tt0182576:13:13",
+    "title": "Stewie je tehotný",
+    "season": 13,
+    "episode": 13,
+    "overview": "Brian sa rozhodne, že so Stewiem sa už nechce viac stretávať, a tak sa Stewie v snahe o záchranu priateľstva rozhodne oplodniť sám seba pomocou Brianovej DNA, a bude mať dieťa, či možno sedem. Medzitým sa Peter, Joe, Quagmire a Cleveland pokúšajú natočiť virálne video."
+   },
+   {
+    "id": "tt0182576:13:14",
+    "title": "Dr. C a ženy",
+    "season": 13,
+    "episode": 14,
+    "overview": "Meg dostane prácu na letisku, kde sa okamžite stane veľmi populárnou, vďaka tomu, že je sexy. Cleveland sa medzitým stane terapeutom a začne Petrovi a Lois dávať rôzne rady o vzťahoch. Avšak Petra to dlho nedrží a začína byť frustrovaný. Vyhráža sa, že prezradí Donne veľké tajomstvo, o tom, čo sa stalo na Clevelandovej rozlúčke so slobodou."
+   },
+   {
+    "id": "tt0182576:13:15",
+    "title": "#jolo",
+    "season": 13,
+    "episode": 15,
+    "overview": "Peter sa stane mestským hrdinom, potom čo náhodne nájde nezvestného chlapca. Medzitým sa Joe rozhodne žiť naplno tým, že dá výpoveď v práci a vydá sa s Petrom, Quagmireom a Clevelandom na výlet k Niagarským vodopádom."
+   },
+   {
+    "id": "tt0182576:13:16",
+    "title": "Uhryznutý",
+    "season": 13,
+    "episode": 16,
+    "overview": "Po absolvovaní školy poslušnosti sa Brian správa oveľa pokojnejšie a poslušnejšie, ale Peter si uvedomuje, že mu chýba jeho starý divoký kamarát, tak ako ho pozná. Medzitým Chris nadviaže nové priateľstvo, avšak po tom čo zistí, že to bol len trik, ako sa dostať bližšie k Meg, sa cíti zradený."
+   },
+   {
+    "id": "tt0182576:13:17",
+    "title": "Grilovaný",
+    "season": 13,
+    "episode": 17,
+    "overview": "Po tom, čo si z Petra jeho takzvaní kamaráti robia krutú srandu, spriatelí sa so skupinou zlomyseľných dievčat. Lois, ktorá až veľmi dobre vie, aké klebetnice ženy v skutočnosti sú, povie Petrovi, že si za jeho chrbtom určite kadečo povrávajú. Peter čoskoro zistí, že Lois má asi pravdu."
+   },
+   {
+    "id": "tt0182576:13:18",
+    "title": "Írsky boj",
+    "season": 13,
+    "episode": 18,
+    "overview": "Keď Peter tvrdí, že by nemal problém v boji poraziť Liama Neesona, podrobí sa skúške, kde zistí, že vyhrať je ťažšie, ako sa zdá. Stewie medzitým začne žiarliť, keď sa Lois rozhodne byť triednou mamou a začne venovať viac pozornosti ostatným deťom."
+   },
+   {
+    "id": "tt0182576:14:1",
+    "title": "Pomaly sa kopia",
+    "season": 14,
+    "episode": 1,
+    "overview": "Stewiemu diagnostikovali poruchu pozornosti ADD a predpísali mu Adderall, čo nabudený Brian využije a napíše 2000-stranový návrh, ktorý predloží autorovi Georgovi R. R. Martinovi na knižnom kongrese. Medzitým Quagmire a Peter súťažia v štýle Iron Chef, aby zistili, kto z nich sa nakoniec stane majster šéfkuchár."
+   },
+   {
+    "id": "tt0182576:14:2",
+    "title": "Ockov syn na kolesách",
+    "season": 14,
+    "episode": 2,
+    "overview": "Na Deň otcov vystopujú chlapci Joeovho odcudzeného otca. Ale keď Joe vyjde s pravdou o tom, že jeho otec neznáša ľudí s hendikepom, Peter zakročí a predstiera, že je Joe. Medzitým Stewieho lekár príde s tvrdením, že vyrastie do výšky iba približne 154 cm, a tak sa vyberie na stretnutie s maličkým Tomom Cruiseom, aby pochopil, aké to je byť malý."
+   },
+   {
+    "id": "tt0182576:14:3",
+    "title": "Kamoš Robot",
+    "season": 14,
+    "episode": 3,
+    "overview": "Stewie nemá rád Brianove stand-upové vtipy, a tak na scénu prichádza hádka. Aby Stewie Briana prinútil žiarliť, Stewie si postaví robotického priateľa. Ale keď robot preľstí Stewieho, Brian a Stewie sa dajú opäť dokopy. Medzitým Lois núti Petra, aby si zaobstaral nový matrac."
+   },
+   {
+    "id": "tt0182576:14:4",
+    "title": "Petronormálne aktivity",
+    "season": 14,
+    "episode": 4,
+    "overview": "Chlapci sa rozhodnú navštíviť opustené sanatórium, aby načerpali inšpiráciu na nový hororový film. No nakoniec náhodne zabijú muža, o ktorom si myslia, že ich drží ako rukojemníkov. Každý z nich zdrvený pocitom viny sa snaží vraždu pripísať niekomu inému. Stewie je medzitým na misii, ktorej cieľ je zničiť Brianove okuliare, pretože mu ide na nervy, ako namyslenie sa Brian správa, keď ich nosí."
+   },
+   {
+    "id": "tt0182576:14:5",
+    "title": "Peter, Chrisa Brian",
+    "season": 14,
+    "episode": 5,
+    "overview": "Peter dostane poštou šek z predaja domu jeho matky, keď si spomenie, že v dome sa ešte nachádza jeho staré porno. Keď sa vráti vyzdvihnúť si skrytý poklad, nájde kazetu s označením „Petrovi od Petra“ a uvedomí si, že v živote nič nedosiahol. Peter, ktorý sa spamätáva zo svojich vlastných zlyhaní, sa pokúsi napraviť Chrisa skôr, než bude príliš neskoro, a prinúti svojho syna, aby trávil čas s Brianom."
+   },
+   {
+    "id": "tt0182576:14:6",
+    "title": "Petrova sestra",
+    "season": 14,
+    "episode": 6,
+    "overview": "Petrova sestra Karen sa rozhodne prísť na návštevu v Deň vďakyvzdania a správa sa k Petrovi takým istým spôsobom, ako to robí Meg. Zatiaľ čo sa Meg na tom dobré baví, neskôr sa cíti previnilo a rozhodne sa pomôcť Petrovi trénovať, aby porazil svoju sestru vo wrestlingovom zápase. Aby sa Stewie a Brian, vyhli prejedaniu na Deň vďakyvzdania, rozhodli prejsť na očistu, ktorú však Stewie preháňa."
+   },
+   {
+    "id": "tt0182576:14:7",
+    "title": "Neúmyselný telefonát",
+    "season": 14,
+    "episode": 7,
+    "overview": "Keď Quagmire vyzná svoju lásku Lois, vôbec si neuvedomí, že vo vrecku omylom vytočil Petrovo číslo. Peter je zúrivý a Brian sa snaží situáciu napraviť."
+   },
+   {
+    "id": "tt0182576:14:8",
+    "title": "Ťažký úraz",
+    "season": 14,
+    "episode": 8,
+    "overview": "Keď Joea ušliapu v miestnych býčích závodoch, ochrnie. Chlapi považujú za príliš ťažké mať ho teraz v partii. Medzitým sa Brian vyspí s vydatou ženou, a keď sa manžel vráti domov, predstiera, že je novým rodinným psom."
+   },
+   {
+    "id": "tt0182576:14:9",
+    "title": "Výstrel do tmy",
+    "season": 14,
+    "episode": 9,
+    "overview": "Keď Petrovi ukradnú z trávnika pred domom pohovku, chlapci vytvoria susedskú hliadku. Počas služby spozoruje Peter, ako sa niekto snaží dostať do Clevelandovho domu a zastrelí ho. Peter je zatknutý a obvinený zo spáchania trestného činu z nenávisti. Clevelanda sa dotkne skutočnosť, že sa Peter konečne prizná k spáchanej nehode. Vezme vinu na seba a Peter je zbavený trestu."
+   },
+   {
+    "id": "tt0182576:14:10",
+    "title": "Cukrík Quahog Marshmallow!",
+    "season": 14,
+    "episode": 10,
+    "overview": "Peter, Cleveland a Joe objavili starú VHS kazetu s názvom „Zima/Leto“, v ktorej Quagmire hral v časoch, keď býval v Kórei. Keďže sa im nepodarilo nájsť poslednú kazetu zo série, cestujú chlapci do Kórey, aby ju našli. Quagmire sa opäť stretáva so svojou starou milenkou. Medzitým sa Stewie obáva, že sa môže stať ryšavým."
+   },
+   {
+    "id": "tt0182576:14:11",
+    "title": "Tvár arašidového masla",
+    "season": 14,
+    "episode": 11,
+    "overview": "Griffinovcom začnú dochádzať peniaze a hľadajú spôsob, ako si zarobiť. Stewie dostane rolu v reklame na arašidové maslo a stáva sa živiteľom rodiny. Medzitým sa Lois a Peter nechajú strhnúť do víru šoubiznisu a Brian pomáha Stewiemu uvedomiť si, že byť detskou hereckou hviezdou nie je nič pre neho."
+   },
+   {
+    "id": "tt0182576:14:12",
+    "title": "Podvedený Yankeeovia",
+    "season": 14,
+    "episode": 12,
+    "overview": "Lois a jej mama Babs si užívajú relaxačný deň v kúpeľoch a Peter dostane úlohu postarať sa o Loisinho otca Cartera. Chlapci sa však nechajú nachytať na podvodný e-mail a musia sa vybrať do Afriky získať svoje peniaze späť. Medzitým Brian dolieza na Meginou kamarátkou Patty."
+   },
+   {
+    "id": "tt0182576:14:13",
+    "title": "Appka denne",
+    "season": 14,
+    "episode": 13,
+    "overview": "Peter spoznáva čaro aplikácií a preplní si nimi celý telefón. Preto sa rozhodne zakúpiť si nový telefón s väčšou pamäťou a svoj starý daruje Chrisovi, čo spôsobí sériu hrozných udalostí. Stewie sa medzitým stane členom tenisového klubu a pozve Briana, aby sa stal jeho tenisovým partnerom."
+   },
+   {
+    "id": "tt0182576:14:14",
+    "title": "Neplnoletý Peter",
+    "season": 14,
+    "episode": 14,
+    "overview": "Starosta West zvyšuje hranicu používania alkoholu na 50 rokov. Iba vďaka psím rokom je Brian jediný oprávnený kúpiť alkohol. Peter sa chytí šance a prinúti ho kúpiť mu všetok chľast."
+   },
+   {
+    "id": "tt0182576:14:15",
+    "title": "Na poschodí sa deje priveľa.",
+    "season": 14,
+    "episode": 15,
+    "overview": "Keď Stewie pre svoje nočné mory odmieta spať vo svojej vlastnej posteli, Peter to už nemôže vydržať a ide spať do podkrovia. Peter premení podkrovie na brloh a všetci chlapi sa tam začnú schádzať, čo Lois neskutočne nehnevá. Medzitým Brian pomáha Stewiemu prekonať jeho obavy tým, že zostrojí zariadenie, ktoré sa dostane do jeho nočných môr a porazí jeho démonov."
+   },
+   {
+    "id": "tt0182576:14:16",
+    "title": "Psie zlomené srdce",
+    "season": 14,
+    "episode": 16,
+    "overview": "Meg si nájde prácu v domove dôchodcov a pri práci začína okrádať jeho obyvateľov. Keď sa o tom dozvie Chris, chce sa zapojiť do krádeže. Keď ich obyvatelia domova prichytia pri čine, nútia zlodejov počúvať ich nudné príbehy zo života."
+   },
+   {
+    "id": "tt0182576:14:17",
+    "title": "Daj si list",
+    "season": 14,
+    "episode": 17,
+    "overview": "Lois sa stáva poštárkou, aby mohli Stewiemu zaplatiť súkromnú školu. Na pošte nájde Petrov list, ktorý sa jej nikdy neodoslal a ktorý bol určený jeho starej láske Gretchen, s ktorou randil ešte týždeň pred ich svadbou. Keď sa Gretchen snaží postaviť medzi Lois a Petra, Lois ma vlastný plán."
+   },
+   {
+    "id": "tt0182576:14:18",
+    "title": "Nové dobrodružstvá starého Toma",
+    "season": 14,
+    "episode": 18,
+    "overview": "Po tom čo ho rodina opustila, sa Peter cez noc stratí v nákupnom centre. Medzitým Brian predstiera, že je milionár, aby sa mu podarilo získať si dievča."
+   },
+   {
+    "id": "tt0182576:14:19",
+    "title": "Bež Chris, bež",
+    "season": 14,
+    "episode": 19,
+    "overview": "Na prekvapenie všetkých je práve Chris ten, ktorý sa stal kráľom plesu. Meg však zistí, že prefíkané detská si chcú z neho vystreliť počas slávnostného ceremoniálu vyhlásenia kráľa plesu, tak idú do školy, aby to prešetrili. Medzitým sa Cleveland začne stretávať s barmanom Jeromeom, a tak sa Peter s chalanmi snažia nájsť zaňho náhradu."
+   },
+   {
+    "id": "tt0182576:14:20",
+    "title": "Cesta do Indie",
+    "season": 14,
+    "episode": 20,
+    "overview": "Brian sa zamiluje do pracovníčky technickej podpory, tá však býva v Indii, a tak sa spolu so Stewiem vyberú na cestu do Indie, aby ju našli. Medzitým Joe pozve Petra na partičku binga, ale keď sa Peter stane stredobodom pozornosti, Lois pomôže Joeovi získať si skupinu späť."
+   },
+   {
+    "id": "tt0182576:15:1",
+    "title": "Chlapčenská kapela",
+    "season": 15,
+    "episode": 1,
+    "overview": "Stewie a Brian si založia detskú kapelu, ktorá rýchlo zožne slávu. Sláva sa však rýchlo pominie, keď do kapely vstúpi dievča, a kapela sa rozpadá. Medzitým Peter a Lois trvajú na tom, aby si Chris našiel prácu. Chris sa preto ujme práce osobného asistenta a manažuje Quagmirov sexuálny život."
+   },
+   {
+    "id": "tt0182576:15:2",
+    "title": "Knižka roka",
+    "season": 15,
+    "episode": 2,
+    "overview": "Brian a Lois sa rozhodnú, že je čas, aby Chris vyriešil svoje problémy s ovládaním vlastného hnevu tým, že sa začne venovať športu. Chris všetkých prekvapí a stane sa hviezdnym bejzbalovým nadhadzovačom. Peter prepadne stávkovaniu a vsádza na bejzbalové zápasy svojho syna. Stewie, Brian a Frank Sinatra mladší sa medzitým pokúšajú otvoriť si taliansku reštauráciu."
+   },
+   {
+    "id": "tt0182576:15:3",
+    "title": "Americký gigolo-hoho",
+    "season": 15,
+    "episode": 3,
+    "overview": "Po štrajku miestnych pilotov si Quagmire hľadá novú prácu a stáva sa gigolom. Keď sa jeho klienti začnú vyhýbať plateniu, požiada Petra, aby mu pomohol získať peniaze od klientov. Medzitým je Brian vykopnutý z Petrovho zdravotného poistenia, a tak dostane prácu v železiarstve, pokiaľ ho Stewie nevyhodí a veci sa neporiešia."
+   },
+   {
+    "id": "tt0182576:15:4",
+    "title": "Griffinovci zvnútra",
+    "season": 15,
+    "episode": 4,
+    "overview": "Pozrieme sa do zákulisia bežného týždňa počas natáčania „Griffinovcov“ s Jamesom Woodsom ako sprievodcom. Uvidíme detaily toho, čo sa deje pri nakrúcaní jednej epizódy a to, ako sa odvíja dráma, keď je Peter nahradený a skončí v kancelárii predsedov a generálnych riaditeľov Fox Television Group, aby im predstavil svoj úplne vlastný nový seriál."
+   },
+   {
+    "id": "tt0182576:15:5",
+    "title": "Chris má rande",
+    "season": 15,
+    "episode": 5,
+    "overview": "Taylor Swiftová súhlasí s tým, že pôjde s Chrisom na maturitný večierok, keď ju o to požiada prostredníctvom online videa. Avšak po tom, čo sa do neho zamiluje, si to odnesie jej hudobná kariéra. Peter sa medzitým rozhodne vyskúšať nové zamestnanie a na vlastnej koži pocíti, aké to je byť vodičom Uberu."
+   },
+   {
+    "id": "tt0182576:15:6",
+    "title": "Horúce strely",
+    "season": 15,
+    "episode": 6,
+    "overview": "S cieľom zabrániť, aby sa zo Stewieho stal autista, sa Peter a Lois rozhodnú neposlať ho na očkovanie, a presvedčia aj zvyšok Quahogu, aby ich v tejto myšlienke nasledoval. Stewie uteká pred hrozbami rôznych ochorení, až kým Sean Penn nezachráni situáciu a neprinesie vakcíny do celého mesta."
+   },
+   {
+    "id": "tt0182576:15:7",
+    "title": "Stredoškolská angličtina",
+    "season": 15,
+    "episode": 7,
+    "overview": "V tejto antológii rekonštruujú účinkujúci seriálu tri klasické literárne diela, o ktorých sa učíme v škole: „Veľký Gatsby,“ „Dobrodružstvá Huckleberryho Finna“ a „O myšiach a ľuďoch.“"
+   },
+   {
+    "id": "tt0182576:15:8",
+    "title": "Carter a Tricia",
+    "season": 15,
+    "episode": 8,
+    "overview": "Carter kúpi pivovar Pawtucket Patriot a rozhodne nájsť spôsob, ako ušetriť pár peňazí. Peter si vypočuje plán, následne sa rýchlo vydá k investigatívnej novinárke Tricii Takanawovej a povie jej o Carterovom pláne použiť v plechovkách od piva toxické chemikálie. Brianovi medzitým vypršala platnosť vodičského preukazu, a tak prijme Stewieho za svojho inštruktora."
+   },
+   {
+    "id": "tt0182576:15:9",
+    "title": "Ako Griffinovci ukradli Vianoce",
+    "season": 15,
+    "episode": 9,
+    "overview": "Peter má byť Santom v obchodnom dome, no keď si uvedomí, že Santovi všetko prejde, do hlavy mu stúpne sláva. Medzitým sa Stewiemu a Brianovi podarí dostať bez pozvania na vianočné pracovné večierky preplnené jedlom zadarmo, ženami a poriadnou dávkou dramatických udalostí."
+   },
+   {
+    "id": "tt0182576:15:10",
+    "title": "Pasažier tučko-sedem",
+    "season": 15,
+    "episode": 10,
+    "overview": "Quagmire sa podarí získať bezplatné letenky pre priateľov a rodinu  a zorganizovať výlet do San Francisca. Keď však chlapci videli funkciu autopilota, pochybujú o Quagmireových leteckých schopnostiach. Potom čo sa vo vzduchu začnú diať nepredvídateľné udalosti, Quagmire musí ukázať svoje skutočné schopnosti."
+   },
+   {
+    "id": "tt0182576:15:11",
+    "title": "Gronkowčely",
+    "season": 15,
+    "episode": 11,
+    "overview": "Rob Gronkowski z New York England Patriots sa nasťahuje do domu hneď vedľa Griffinovcov. Chlapci spolu organizujú a užívajú si párty, až kým všetko tieto srandičky nie sú až príliš. Stewie medzitým začína včeláriť a dáva svojim včelám steroidy, aby vyprodukovali viac medu, no namiesto toho sa včely začnú správať agresívne."
+   },
+   {
+    "id": "tt0182576:15:12",
+    "title": "Petrova nahrávka",
+    "season": 15,
+    "episode": 12,
+    "overview": "Chalani sa snažia vytvoriť podcast, ale Peter si ide po svojom a začne pracovať ako DJ. Medzitým doma u Griffinovcov je kvôli Loisinej alergii Brian prinútený presťahovať sa do Stewieho spálne a obaja musia spolu čeliť prekážkam spolubývania."
+   },
+   {
+    "id": "tt0182576:15:13",
+    "title": "Jemné ladenie",
+    "season": 15,
+    "episode": 13,
+    "overview": "Chlapci sa rozhodnú založiť sláčikové kvarteto, no Peter to nedáva. Medzitým je Brian nútený byť Carterovým psom a užíva si život v luxuse možno až prehnane."
+   },
+   {
+    "id": "tt0182576:15:14",
+    "title": "Hra na zoznamku",
+    "season": 15,
+    "episode": 14,
+    "overview": "Quagmire objaví aplikáciu na zoznamovanie Tinder, čím prinúti Petra, Joea a Clevelanda zasiahnuť a zachrániť ho jeho dušu pred prílišným pôžitkárstvom. Stewie medzitým zistí, že má skoliózu a dozvie sa o výhodách svojej najnovšej diagnózy."
+   },
+   {
+    "id": "tt0182576:15:15",
+    "title": "Jeden a pol policajta",
+    "season": 15,
+    "episode": 15,
+    "overview": "Peter pomáha Joeovi v niekoľkých kriminálnych prípadoch, ale keď sa Joe pokúsi pripísať všetku zásluhu sebe, Peter sa vytočí do nepríčetna. Medzitým Brian presvedčí Stewieho, aby sa pripojil k futbalovému tímu, avšak spanikári, keď zistí, že dostal otras mozgu."
+   },
+   {
+    "id": "tt0182576:15:16",
+    "title": "Sýty tučný muž",
+    "season": 15,
+    "episode": 16,
+    "overview": "V snahe vyhnúť sa konzumácii zdravého jedla, ktoré ho núti jesť Lois, sa Peter rozhodne otvoriť si vlastný pojazdný bufet. Medzitým sa Meg pripojí k tímu roller derby, aj keď si Chris myslí, že je to príliš nebezpečné."
+   },
+   {
+    "id": "tt0182576:15:17",
+    "title": "Peterova stratená mladosť",
+    "season": 15,
+    "episode": 17,
+    "overview": "Peter žiarli na Lois, keď na seba púta pozornosť na fantasy bejzbalovom tábore Red Sox. Medzitým je Meg poverená strážiť Stewieho, ale vymkne sa jej to spod kontroly a Stewie utečie z domu."
+   },
+   {
+    "id": "tt0182576:15:18",
+    "title": "Riaditeľ Peter",
+    "season": 15,
+    "episode": 18,
+    "overview": "Peter sa stane dočasným riaditeľom na strednej škole a Meg využije jeho nové postavenie, aby vrátila úder jej tyranom. Medzitým si Brian a Stewie otvoria ubytovanie s raňajkami, ktorá sa rýchlo zmení na bordel."
+   },
+   {
+    "id": "tt0182576:15:19",
+    "title": "Drahá deportovaná",
+    "season": 15,
+    "episode": 19,
+    "overview": "Keď je Chrisova priateľka Isabella deportovaná do Mexika, Chris sa bez problémov ujme starostlivosti o jej dvojčatá. Keď sa Griffinovci dozvedia, že Isabella sa do USA vrátiť už nemôže, odchádzajú do Mexika, aby jej deti vrátili. Keď sa v dome u Griffinovcov objavia cudzie deti, Peter si uvedomuje, že ho dobehla minulosť z jeho darovaných spermií."
+   },
+   {
+    "id": "tt0182576:15:20",
+    "title": "Plný dom Petrov",
+    "season": 15,
+    "episode": 20,
+    "overview": "Petrova minulosť darcu spermií ho doženie, keď sa mnohé jeho deti zrazu zjavia pred jeho domom."
+   },
+   {
+    "id": "tt0182576:16:1",
+    "title": "Epizóda ocenená Emmy",
+    "season": 16,
+    "episode": 1,
+    "overview": "Peter má už dosť toho, že seriál Griffinovci stále nevyhral ocenenie Emmy. Snaží sa teda pretvoriť seriál tak, aby sa podobal na tie, ktoré Emmy vyhrali. Všetky kategórie sú povolené. Sofia Vergaraová, Ty Burrell, Julie Bowenová, Louis C.K., Bill Maher, Christina Picklesová a hlas Adama Westa."
+   },
+   {
+    "id": "tt0182576:16:2",
+    "title": "Foxx v Dome mužov",
+    "season": 16,
+    "episode": 2,
+    "overview": "Peter sa spriatelí so skvelým a zároveň šarmantným záchranárom Stryker Foxxom. Pobláznený do jeho nové priateľstva opúšťa Quagmirea, Joeiho a Clevelanda."
+   },
+   {
+    "id": "tt0182576:16:3",
+    "title": "Kozia opatrovateľka",
+    "season": 16,
+    "episode": 3,
+    "overview": "Griffinovci si s láskavým dovolením Loisiných rodičov zaobstarajú opatrovateľku, vďaka čomu majú Peter a Lois príležitosť upevniť si svoj vzťah."
+   },
+   {
+    "id": "tt0182576:16:4",
+    "title": "Nasleduj peniaze",
+    "season": 16,
+    "episode": 4,
+    "overview": "Potom, ako Chris dostane na narodeniny špeciálnu dolárovú bankovku a rýchlo ju stratí, bankovka prechádza celým mestom od jedného obyvateľa Quahoga k druhému."
+   },
+   {
+    "id": "tt0182576:16:5",
+    "title": "Traja riaditelia",
+    "season": 16,
+    "episode": 5,
+    "overview": "V ďalšej antológii dostáva Peter padáka zo svojej práce v pivovare a to vo svojských štýloch troch režisérov – Quentina Tarantina, Michaela Baya a Wesa Andersona."
+   },
+   {
+    "id": "tt0182576:16:6",
+    "title": "Rasizmus v byte č.23",
+    "season": 16,
+    "episode": 6,
+    "overview": "Potom, ako Brian zverejní urážlivý tweet, ktorý sa stane virálnym, a so zvyškom rodiny ľudia zaobchádzajú ako s vyvrheľmi, je Brian donútený odsťahovať sa z domu."
+   },
+   {
+    "id": "tt0182576:16:7",
+    "title": "Peter IV.",
+    "season": 16,
+    "episode": 7,
+    "overview": "Na Vďakyvzdanie objaví Peter alternatívny koniec svojho obľúbeného filmu, keď si pozrie jeho ruskú verziu. Napíše Vladimírovi Putinovi a ten príde na návštevu do Quahogu. Medzičasom, Brian, ktorý má finančné ťažkosti, dostane prácu na tiesňovej linke pre samovraždy a pokúsi sa nadviazať románik s kolegyňou."
+   },
+   {
+    "id": "tt0182576:16:8",
+    "title": "Zločin a správanie Meg",
+    "season": 16,
+    "episode": 8,
+    "overview": "Peter povzbudzuje Meg, aby išla na stredoškolskú párty, kde začne piť, čo sčasti  teší a sčasti trápi jej otca. Medzitým začne Brian špehovať svojich susedov a podozrieva riaditeľa Shepherda zo zločinu."
+   },
+   {
+    "id": "tt0182576:16:9",
+    "title": "Na Vianoce nebuď Dickensom",
+    "season": 16,
+    "episode": 9,
+    "overview": "V tejto špeciálnej sviatočnej epizóde stratí Peter vianočného ducha. Navštívia ho duchovia minulých, prítomných a budúcich Vianoc a vezmú ho na cestu Quahogom v štýle Dickensovej Vianočnej koledy."
+   },
+   {
+    "id": "tt0182576:16:10",
+    "title": "Chlapec (psí) stretne dievča (psie)",
+    "season": 16,
+    "episode": 10,
+    "overview": "Brian stretáva u veterinára výstavnú sučku Ellie. Hneď sa do nej zaľúbi a prihlasuje sa do psej súťaže, ktorej víťaz sa s ňou môže páriť. Medzitým sa Peter a Lois pokúšajú všelijakými extrémnymi spôsobmi presvedčiť Chrisa, že „Arthur Valentine“ neexistuje."
+   },
+   {
+    "id": "tt0182576:16:11",
+    "title": "Pes uhryzne macka",
+    "season": 16,
+    "episode": 11,
+    "overview": "Stewie a Brian sa dostanú do sporu, ktorý môže ohroziť ich celé priateľstvo, po tom čo Brian spácha hrozný čin na jednej zo Stewieho milovaných hračiek. Peter si medzitým po stretnutí so svojím obľúbeným maskotom z raňajkových cereálií Boo Berrym odmieta umyť ruky."
+   },
+   {
+    "id": "tt0182576:16:12",
+    "title": "Prosím, pošli dnu Stewieho",
+    "season": 16,
+    "episode": 12,
+    "overview": "Stewieho pošlú za školským psychológom, doktorom Cecilom Pritchfieldom (hosťujúci hlas Sir Ian McKellen). Stewie zažíva veľmi prekvapivú schôdzku so psychológom, kedy o sebe prezradí dôležité tajomstvá, ktoré boli doteraz neodhalené."
+   },
+   {
+    "id": "tt0182576:16:13",
+    "title": "Záhada na V",
+    "season": 16,
+    "episode": 13,
+    "overview": "V špeciálnej epizóde na štýl Dickensa sú Stewie a Brian detektívmi, ktorý musia rozlúsknuť prípad záhadných vrážd vo viktoriánskom Londýne."
+   },
+   {
+    "id": "tt0182576:16:14",
+    "title": "Veterán",
+    "season": 16,
+    "episode": 14,
+    "overview": "Petera a ostatných chlapov chytia, ako predstierajú, že sú vojnoví veteráni a vyhlásia ich za vinných za krádež čestného vyznamenania. Za trest sa musia pridať k americkej pobrežnej stráži."
+   },
+   {
+    "id": "tt0182576:16:15",
+    "title": "Vlk z Wall Street",
+    "season": 16,
+    "episode": 15,
+    "overview": "Keď Brian odhalí Stewieho prirodzený talent na investovanie a príde na to, že vie z toho vyťažiť pekné peniaze, presvedčí Stewieho, aby ho naučil ako investovať na trhu s akciami. Medzitým kým je Jerome preč sa Peter, Quagmire, Cleveland a Joe starajú o bar Opitá mušľa."
+   },
+   {
+    "id": "tt0182576:16:16",
+    "title": "\"Griffinovci\" v priebehu rokov",
+    "season": 16,
+    "episode": 16,
+    "overview": "GRIFFINOVCI, seriál, ktorý sa vysiela 60 rokov a v špeciálnej retrospektíve sa obzerá za kultúrnymi udalosťami a problémami, ktoré sa v šou riešili v 50., 60. a 70. rokoch."
+   },
+   {
+    "id": "tt0182576:16:17",
+    "title": "Náhla výmena",
+    "season": 16,
+    "episode": 17,
+    "overview": "Aby pomohli dať Brianov život do poriadku, vymenia si Stewie a Brian telá pomocou stroja, ktorý Stewie vynašiel, no v Quahogu rýchlo nastane chaos, keď sa stroj pokazí."
+   },
+   {
+    "id": "tt0182576:16:18",
+    "title": "HTTPete",
+    "season": 16,
+    "episode": 18,
+    "overview": "Aby pomohol propagovať pivovar mileniálom, Peter sa začne správať ako oni. Jeho metódy čoskoro upútajú pozornosť výkonného manažéra zo Silicon Valley."
+   },
+   {
+    "id": "tt0182576:16:19",
+    "title": "Najnepríjemnejší rez",
+    "season": 16,
+    "episode": 19,
+    "overview": "Najcennejšia časť Quagmireovho tela je odrezaná počas hroznej nehody a on sa tak musí naučiť žiť bez nej. Stewie a Brian medzitým pátrajú po Mortovi, keď sa dozvedia o lákavej odmene 10 000 dolárov pre toho, kto ho privedie späť na políciu, za jeho účasť na podvode s drogami."
+   },
+   {
+    "id": "tt0182576:16:20",
+    "title": "Bože, si tam? To som ja, Peter.",
+    "season": 16,
+    "episode": 20,
+    "overview": "V prvej časti špeciálneho dvojdielneho príbehu sa Brian zoznámi a rýchlo zamiluje do ženy menom Jess, ktorá však odhalí, že má rakovinu. Po oznámení zdrvujúcej správy týkajúcej sa jej diagnózy, jej Brian navrhne sobáš."
+   },
+   {
+    "id": "tt0182576:17:1",
+    "title": "Ženatý s rakovinou",
+    "season": 17,
+    "episode": 1,
+    "overview": "V prvej časti špeciálnej dvojdielnej epizódy stretáva Brian ženu menom Jess, do ktorej sa zaľúbi a dozvedá sa, že má rakovinu. Keď dostane zdrvujúce správy ohľadom svojej diagnózy, Brian ju požiada o ruku."
+   },
+   {
+    "id": "tt0182576:17:2",
+    "title": "Kráčajúci mŕtvy pes.",
+    "season": 17,
+    "episode": 2,
+    "overview": "V druhej časti špeciálnej dvojdielnej epizódy Brianove manželstvo s Jess nie je tým, čo si predstavoval, a to hlavne po jej zázračnom zotavení. Peter navrhuje, aby sa Brian začal zanedbávať a Jess spraví prekvapivé rozhodnutie."
+   },
+   {
+    "id": "tt0182576:17:3",
+    "title": "Kamoš Stewie",
+    "season": 17,
+    "episode": 3,
+    "overview": "Stewieho prekvapí, že sa rýchlo skamaráti s chlapcom vo svojom veku. Je však sklamaný, keď zistí, že ho nepozval na svoju narodeninovú oslavu. Peter a Lois sa zúčastnia sebaposilňujúceho seminára."
+   },
+   {
+    "id": "tt0182576:17:4",
+    "title": "Veľké problémy v malom Quahogu",
+    "season": 17,
+    "episode": 4,
+    "overview": "Keď si Brian robí zo Stewieho srandu, že je malinký, Stewie vynájde zmenšovací stroj a obidvoch zmenší na mikroskopickú veľkosť."
+   },
+   {
+    "id": "tt0182576:17:5",
+    "title": "O Carterovi",
+    "season": 17,
+    "episode": 5,
+    "overview": "Lois dostane zaujímavé narodeninové prekvapenie od jej otca Cartera Pewterschmidta. Vedie to k nešťastnej nehode, ktorá Cartera zanecháva závislého na opatere Lois a Griffinovcov."
+   },
+   {
+    "id": "tt0182576:17:6",
+    "title": "Stojím pri Meg",
+    "season": 17,
+    "episode": 6,
+    "overview": "Potom, ako Meg zachráni Stewieho pred zadusením, Stewieho osobnou misiou sa stáva urobiť Megin život čo najlepším. Chrisa pošlú do odbornej školy."
+   },
+   {
+    "id": "tt0182576:17:7",
+    "title": "Griffinovské zimné hry",
+    "season": 17,
+    "episode": 7,
+    "overview": "Na prekvapenie všetkých Griffinovcov sa Meg dostane do amerického olympijského tímu biatlonistov a súťaží na zimnej olympiáde."
+   },
+   {
+    "id": "tt0182576:17:8",
+    "title": "Obrať dedičku.",
+    "season": 17,
+    "episode": 8,
+    "overview": "Stewie a Brian súťažia o dedičstvo bohatej starej dedičky. Chris a Peter zas súťažia o priazeň pána Herberta."
+   },
+   {
+    "id": "tt0182576:17:9",
+    "title": "Pivovarský Pete",
+    "season": 17,
+    "episode": 9,
+    "overview": "Pivovar Pawtacket má nových šéfov, ktorí sa rozhodnú zmeniť firemného maskota. Peter aj Brian súťažia, lebo sa obaja chcú stať novou tvárou piva Pawtacket."
+   },
+   {
+    "id": "tt0182576:17:10",
+    "title": "Dôležité odtiene šedej",
+    "season": 17,
+    "episode": 10,
+    "overview": "Peterovi osivejú vlasy po tom, ako vo svojom dome zbadá ducha. Jeho nový vzhľad zaujme miestneho moderátora správ Toma Tuckera. Tom Tucker Petra učí, ako hlásiť falošné správy a čoskoro sa z neho stáva hlavný kriminálny analytik na Kanále 5. Brian a Stewie sa snažia pomôcť Chrisovi s randením."
+   },
+   {
+    "id": "tt0182576:17:11",
+    "title": "Trumpov muž",
+    "season": 17,
+    "episode": 11,
+    "overview": "Griffinovci sa presťahujú do Washingtonu, kde sa Peter stáva novým tlačovým tajomníkom Bieleho domu."
+   },
+   {
+    "id": "tt0182576:17:12",
+    "title": "Robot Bri",
+    "season": 17,
+    "episode": 12,
+    "overview": "Brian sa obáva toho, aké zanechá dedičstvo, a tak Stewie vytvára jeho robotický duplikát ako žijúcu biografiu."
+   },
+   {
+    "id": "tt0182576:17:13",
+    "title": "Trans-tučný",
+    "season": 17,
+    "episode": 13,
+    "overview": "Petra náhodou identifikujú ako transgendera, čo vedie k niečomu nečakanému a takisto k dôležitej životnej lekcii."
+   },
+   {
+    "id": "tt0182576:17:14",
+    "title": "Diétni Griffinovci",
+    "season": 17,
+    "episode": 14,
+    "overview": "Po nešťastí v práci sa Peter rozhodne viac sa venovať svojmu zdraviu a za pomoci Quagmirea, Joea a Clevelanda začne držať diétu. Lois sa pokúša napísať romantický fantasy román, čo zaujme Briana a Stewieho, ktorí chcú zistiť, či sa jej niekto páči."
+   },
+   {
+    "id": "tt0182576:17:15",
+    "title": "Žiadna zábava, žiadna pochybnosť",
+    "season": 17,
+    "episode": 15,
+    "overview": "Keď sa chlapi rozhodnú, že budú robiť dozor na stredoškolskom plese, Quagmire začne baliť Courtney, no zistí, že je to jeho dcéra. Na prekvapenie všetkých sa Quagmire vážne snaží byť dobrým rodičom a pridáva s k Meg a Peterovi na nepodarený kempingový výlet dcér a otcov."
+   },
+   {
+    "id": "tt0182576:17:16",
+    "title": "Neunesieš premietanie!",
+    "season": 17,
+    "episode": 16,
+    "overview": "V špeciálnej epizóde Griffinovci komentujú nedávnu epizódu a odhalia nevypovedanú drámu medzi Petrom a Lois."
+   },
+   {
+    "id": "tt0182576:17:17",
+    "title": "Ostrovné dobrodružstvo",
+    "season": 17,
+    "episode": 17,
+    "overview": "Stewie a Brian sa vydávajú na dobrodružstvo na „Ostrov smetí“, aby našli Stewieho obľúbenú trojkolku, ktorú Peter vyhodil. Lois sa snaží pomôcť Quagmireovi, ktorý dvorí žene v strednom veku."
+   },
+   {
+    "id": "tt0182576:17:18",
+    "title": "Zbav sa toho",
+    "season": 17,
+    "episode": 18,
+    "overview": "Potom, ako si Lois prečíta novú knihu o upratovaní, vyzve celú rodinu, aby vyhodili z domu všetko, z čoho už nemajú radosť. Všetko začína dobre, Lois to však začne preháňať."
+   },
+   {
+    "id": "tt0182576:17:19",
+    "title": "Zinternetované dievča",
+    "season": 17,
+    "episode": 19,
+    "overview": "Meg sa stáva slávnou na internete a spolu s Petrom pracujú na tom, aby mala viac followerov. Vytvárajú obsah pre jej nový imidž, ktorý sa točí okolo nezdravého stravovania. Brian a Stewie si užívajú nové auto, kým je to Brianove v oprave."
+   },
+   {
+    "id": "tt0182576:17:20",
+    "title": "Škola Adama Westa",
+    "season": 17,
+    "episode": 20,
+    "overview": "Keď sa Brianov návrh na premenovanie školy, na počesť zosnulého starostu, na „Strednú školu Adama Westa“ stretne s úspechom, Brian sa cíti motivovaný a kandiduje na post nového starostu Quahogu."
+   },
+   {
+    "id": "tt0182576:18:1",
+    "title": "Drsný jachting.",
+    "season": 18,
+    "episode": 1,
+    "overview": "Keď pivovar ohlási, že vyhodí jedného zamestnanca, Peter je nervózny, že to bude práve on. Aby sa upokojil, celá rodina sa vydá na výletnú plavbu, ktorá nejde podľa plánu."
+   },
+   {
+    "id": "tt0182576:18:2",
+    "title": "Bri-Da",
+    "season": 18,
+    "episode": 2,
+    "overview": "Peter a jeho priatelia už majú dosť toho, že zabúdajú na svoje miliónové opité nápady. Pripínajú teda na seba Joeove policajné kamery, aby si to všetko mohli nahrať. Quagmire sa snaží zmieriť sa s nečakaným rodinným vývojom."
+   },
+   {
+    "id": "tt0182576:18:3",
+    "title": "Absolútne babáječné",
+    "season": 18,
+    "episode": 3,
+    "overview": "Keď Stewie dostane medailu za účasť na súťaži v škôlke, začne spochybňovať všetko, čo kedy vyhral. Peter zapríčiní hádku medzi Loisinými rodičmi a musí dať veci do poriadku."
+   },
+   {
+    "id": "tt0182576:18:4",
+    "title": "Disneyovský reštart",
+    "season": 18,
+    "episode": 4,
+    "overview": "V špeciálnej meta epizóde Griffinovcov sa skúšajú unikátne verzie seriálu. Tieto tri nové verzie sú predstavené cieľovej skupine a spätná väzba má nečakané dôsledky."
+   },
+   {
+    "id": "tt0182576:18:5",
+    "title": "Mačacia bitka",
+    "season": 18,
+    "episode": 5,
+    "overview": "Keď Quagmire otvára v meste mačaciu kaviareň, Brian sa postaví proti nemu a žiada o jej zatvorenie. Keď sa Meg a Chris dostanú do problému v škole, Lois znervóznie a rozhodne sa, že musia ísť do cirkevného tábora, aby sa polepšili."
+   },
+   {
+    "id": "tt0182576:18:6",
+    "title": "Svadba Petra a Lois",
+    "season": 18,
+    "episode": 6,
+    "overview": "Keď u Griffinovcov vypadne Wi-Fi, rodina zrazu nemá večer čo robiť. Aby Peter a Lois zabavili rodinu, rozhodnú sa, že deťom porozprávajú príbeh o tom, ako sa spoznali a zaľúbili v 90. rokoch."
+   },
+   {
+    "id": "tt0182576:18:7",
+    "title": "Spálené srdce",
+    "season": 18,
+    "episode": 7,
+    "overview": "Peter a Lois majú výročie a aby ho oslávili, prerozprávajú vlastné verzie troch známych ľúbostných príbehov."
+   },
+   {
+    "id": "tt0182576:18:8",
+    "title": "Vďakyvzdanie",
+    "season": 18,
+    "episode": 8,
+    "overview": "Keď Lois plánuje špeciálnu večeru pre celú rodinu na Vďakyvzdanie, Peter sa jej chce vyhnúť a nechá sa zatknúť. Medzičasom sa odhaľuje tajomstvo, ktoré Stewie pred všetkými tajil."
+   },
+   {
+    "id": "tt0182576:18:9",
+    "title": "Vianoce prichádzajú",
+    "season": 18,
+    "episode": 9,
+    "overview": "Keď Meg vezme Stewieho do nákupného centra za Santom, stane sa niečo nečakané. Z tej istej skúsenosti je Stewie celý vystrašený a Brian sa mu snaží pomôcť."
+   },
+   {
+    "id": "tt0182576:18:10",
+    "title": "Connieina Celica",
+    "season": 18,
+    "episode": 10,
+    "overview": "Keď sa Lois zamestná ako učiteľka hudobnej výchovy na škole, kam chodia Chris a Meg, zlomyseľná Connie sa rozhodne, že Lois sa stane terčom jej šikany."
+   },
+   {
+    "id": "tt0182576:18:11",
+    "title": "Krátky účes",
+    "season": 18,
+    "episode": 11,
+    "overview": "Keď sa Brian stáva miestnym hrdinom, jeho starý kamoš z ulice, ktorý je teraz milionárom, ho vyhľadá a presviedča ho, aby sa dal vykastrovať. Lois si ostrihá vlasy na krátko proti Peterovej vôli a Peter sa snaží spraviť niečo, čo bude ešte trápnejšie."
+   },
+   {
+    "id": "tt0182576:18:12",
+    "title": "Uväznený",
+    "season": 18,
+    "episode": 12,
+    "overview": "Peter si tajne zaobstará kreditku a minie viac, ako si môže dovoliť a Lois mu preto dáva domáce väzenie. Peter plánuje dokonalý útek a vykope tunel, ktorý vedie priamo do Opitej mušle."
+   },
+   {
+    "id": "tt0182576:18:13",
+    "title": "Starý bohatý Stewie",
+    "season": 18,
+    "episode": 13,
+    "overview": "Stewieho budúcnosť nemôže byť lepšia, keď žije ako bohatý, starý muž na štýl pána Burnsa. Jeho pokoj je však narušený Brianom, ktorý mu prináša správy, že Peter umiera."
+   },
+   {
+    "id": "tt0182576:18:14",
+    "title": "Pohnutie",
+    "season": 18,
+    "episode": 14,
+    "overview": "Keď sa Peter stáva trénerom druholigového bejzbalového tímu Quahogu, má počas hymny zápchu a musí si kľaknúť. Stáva sa tak neúmyselne tvárou rasovej spravodlivosti."
+   },
+   {
+    "id": "tt0182576:18:15",
+    "title": "Bábätko Stewie",
+    "season": 18,
+    "episode": 15,
+    "overview": "Stewie vybuduje stroj, ktorý dokáže meniť DNA, aby mohol ostať navždy múdrym. No jeho vynález má presne opačný účinok a zmení ho na to, čím by mal byť – skutočným bábätkom."
+   },
+   {
+    "id": "tt0182576:18:16",
+    "title": "Naštartuj ma",
+    "season": 18,
+    "episode": 16,
+    "overview": "Peter sa nadmerne potí a v jeho práci to začína vadiť, jeho šéf mu teda nariadi pracovať z domu. Stewie a Chris spôsobia škodu v hodnote tisícov dolárov v obchode s elektronikou a vytvoria falošnú fundraisingovú kampaň spolu s Brianom, aby získali potrebné peniaze."
+   },
+   {
+    "id": "tt0182576:18:17",
+    "title": "V kóme",
+    "season": 18,
+    "episode": 17,
+    "overview": "Peter si užíva počúvanie Van Halena, no kvôli tomu sa dostane do dopravnej nehody a skončí v kóme."
+   },
+   {
+    "id": "tt0182576:18:18",
+    "title": "Lepšie bez Meg",
+    "season": 18,
+    "episode": 18,
+    "overview": "Keď chybne vyhlásia, že Meg zahynula pri automobilovej nehode, stotožní sa s tým, aby začala nový život niekde inde. Griffinovci si môžu okúsiť, aký je život bez Meg."
+   },
+   {
+    "id": "tt0182576:18:19",
+    "title": "Svätá Biblia",
+    "season": 18,
+    "episode": 19,
+    "overview": "Griffinovci uviaznu v hotelovej izbe kvôli obrovskej búrke a aby si skrátili čas, prerozprávajú tri príbehy z Biblie."
+   },
+   {
+    "id": "tt0182576:18:20",
+    "title": "Prisťahovanie (pieseň riaditeľa Shepherda)",
+    "season": 18,
+    "episode": 20,
+    "overview": "Riaditeľ Shepherd sa nasťahuje ku Griffinovcom potom, ako ho vyhodia zo školy, lebo si robil srandu z Chrisovej váhy. Brian zažaluje Stewieho, ktorý napísal detské knižky, v ktorých zobrazuje Briana ako idiota."
+   },
+   {
+    "id": "tt0182576:19:1",
+    "title": "Stewieho prvé slovo",
+    "season": 19,
+    "episode": 1,
+    "overview": "Stewie povie konečne svoje prvé slovo a je to nadávka. Ostatné mamy sa začínajú vyhýbať Lois a tá sa snaží zistiť, kde to slovo mohol Stewie počuť."
+   },
+   {
+    "id": "tt0182576:19:2",
+    "title": "Talentovaný pán Stewie",
+    "season": 19,
+    "episode": 2,
+    "overview": "Stewie sa „rozchádza“ s Rupertom, keď zistí, že kedysi patril Chrisovi. Nedokáže sa zbaviť pocitu zrady a rozhodne sa konať."
+   },
+   {
+    "id": "tt0182576:19:3",
+    "title": "Chlapci a veveričky",
+    "season": 19,
+    "episode": 3,
+    "overview": "Keď Peter poraní seba a rodinu veveričiek pri nehode s motorovou pílou, Chris a Stewie sa rozhodnú o jednu veveričku postarať. Medzitým chiropraktik napraví Peterovu chrbticu a navráti mu jeho skutočnú výšku."
+   },
+   {
+    "id": "tt0182576:19:4",
+    "title": "Obrazokrajina",
+    "season": 19,
+    "episode": 4,
+    "overview": "Peter a Lois náhodou spoločne spomenú vtipnú scénku, v ktorej ostanú zaseknutí."
+   },
+   {
+    "id": "tt0182576:19:5",
+    "title": "Krstný otec",
+    "season": 19,
+    "episode": 5,
+    "overview": "Keď Joe požiada Petra, aby sa stal krstným otcom jeho dcéry, ten má pomýlenú predstavu o svojej úlohe a stáva sa skutočným gangstrom."
+   },
+   {
+    "id": "tt0182576:19:6",
+    "title": "Megina svadba",
+    "season": 19,
+    "episode": 6,
+    "overview": "Meg plánuje svadbu s nečakaným obyvateľom Quahogu. Peter nájde novú vestu a vydáva sa na ďalšie dobrodružstvo spojené s novým vzhľadom, počas ktorého príde o ruky a má teraz len malé ručičky, ktoré musia dorásť."
+   },
+   {
+    "id": "tt0182576:19:7",
+    "title": "Divoký západ",
+    "season": 19,
+    "episode": 7,
+    "overview": "Lois sa Peter majú odlišné názory o tom, kto by mal byť novým starostom Quahogu. Peter, nahnevaný Loisinou voľbou, vyhľadá bratranca zosnulého Adama Westa – Divokého Wild Westa."
+   },
+   {
+    "id": "tt0182576:19:8",
+    "title": "Pivovarník Pat",
+    "season": 19,
+    "episode": 8,
+    "overview": "Brian má novú prácu ako novinár a odhaľuje, že hrdina Quahogu Pawtacket Pat sa zúčastnil rasistických činov proti domorodým obyvateľom. Mesto je rozdelené na dva tábory ohľadom sochy postavenej na jeho počesť."
+   },
+   {
+    "id": "tt0182576:19:9",
+    "title": "Vianoce bez Lois",
+    "season": 19,
+    "episode": 9,
+    "overview": "Keď rodina odmietne Lois pomôcť s vianočnými nákupmi, odchádza od nich a Griffinovci musia zachrániť Vianoce sami."
+   },
+   {
+    "id": "tt0182576:19:10",
+    "title": "Fekálna záležitosť",
+    "season": 19,
+    "episode": 10,
+    "overview": "Keď Peter prekoná chrípkové obdobie bez ochorenia, nemocnica ho požiada, aby robil dobrovoľnícku sestričku. No keď sa na pohotovosť dostáva jeho úhlavný nepriateľ – Obrovské kura, ocitá sa pred náročnou dilemou. Medzitým dostane Brian výsledky z genetických testov a zisťuje, že je sčasti mačkou, čo zapríčiní jeho krízu identity."
+   },
+   {
+    "id": "tt0182576:19:11",
+    "title": "Chlapcov najlepší kamarát",
+    "season": 19,
+    "episode": 11,
+    "overview": "Brian sa skamaráti so synom svojej novej priateľky. Peter, Quagmire a Cleveland si idú zajazdiť na Joeovej novej klasickej korvete."
+   },
+   {
+    "id": "tt0182576:19:12",
+    "title": "A potom prišiel podvod",
+    "season": 19,
+    "episode": 12,
+    "overview": "Po bejzbalovom zápase sú Peter a Chris inšpirovaní začať podnikať s memorabíliami. Stewie sa snaží bojovať so starnutím tým, že podstúpi plastickú operáciu, no zájde priďaleko."
+   },
+   {
+    "id": "tt0182576:19:13",
+    "title": "PeTerminátor",
+    "season": 19,
+    "episode": 13,
+    "overview": "Stewie navrhne robotického Petra podobného Terminátorovi, aby zničil Lois, ktorá sa ho snaží nakŕmiť brokolicou. Veci však nejdú podľa plánu a Stewie s Brianom idú na misiu ako z filmu Terminátor, aby zachránili Stewieho život."
+   },
+   {
+    "id": "tt0182576:19:14",
+    "title": "Typ na ženenie",
+    "season": 19,
+    "episode": 14,
+    "overview": "Stewie si objedná manželku z Ukrajiny a vyskúša si, aký je domáci život. Peter a Chris sa stávajú závislými na otvorených raňajkových bufetoch v hoteloch."
+   },
+   {
+    "id": "tt0182576:19:15",
+    "title": "Zákazník týždňa",
+    "season": 19,
+    "episode": 15,
+    "overview": "Lois cíti, že si ju rodina neváži a ukáže svoju temnú stránku, keď sa snaží vyhrať titul najlepšieho zákazníka vo svojej obľúbenej kaviarni."
+   },
+   {
+    "id": "tt0182576:19:16",
+    "title": "Kto je Brian teraz?",
+    "season": 19,
+    "episode": 16,
+    "overview": "Brian má čip, ktorý odhaľuje, že mal rodinu ešte pred Griffinovcami a rozhodne sa ich vyhľadať. Potom, ako stretne bohatších a múdrejších Hendersonovcov, je pre neho čoraz ťažšie užívať si život s Griffinovcami."
+   },
+   {
+    "id": "tt0182576:19:17",
+    "title": "Pasca na mladých rodičov",
+    "season": 19,
+    "episode": 17,
+    "overview": "V Stewieho škôlke si iný pár myslí, že Lois a Peter sú „mladí rodičia“ a pozývajú ich bývať v bytovom komplexe pre mileniálov. Meg a Chris ostávajú sami doma."
+   },
+   {
+    "id": "tt0182576:19:18",
+    "title": "Meg ide na výšku.",
+    "season": 19,
+    "episode": 18,
+    "overview": "Meg musí riešiť škandál s prijatím na vysokú školu a Brian začína svoju cestu k fitness."
+   },
+   {
+    "id": "tt0182576:19:19",
+    "title": "Rodinná mačka",
+    "season": 19,
+    "episode": 19,
+    "overview": "Brian sa snaží presvedčiť Griffinovcov, že ich nová mačka Pouncy je zlomyseľná."
+   },
+   {
+    "id": "tt0182576:19:20",
+    "title": "Príbehy bývalých športov",
+    "season": 19,
+    "episode": 20,
+    "overview": "Chlapi si navzájom hovoria príbehy o svojich atletických úspechoch z mladosti. Cleveland bol mladým bejzbalistom z Kuby, Quagmire bol newyorskou tenisovou hviezdou a Peter bol boxerom z Philadelphie bez veľkých šancí na víťazstvo."
+   },
+   {
+    "id": "tt0182576:20:1",
+    "title": "Laserový inštinkt",
+    "season": 20,
+    "episode": 1,
+    "overview": "Loisin zrak sa zhoršuje, a tak podstúpi operáciu, ktorá nedopadne dobre. Svoj nový hendikep začne používať, aby získala peniaze. Peter, Chris a Stewie musia s Dougom robiť všetky aktivity, ktoré zanedbáva jeho otec."
+   },
+   {
+    "id": "tt0182576:20:2",
+    "title": "Tvrdý rock",
+    "season": 20,
+    "episode": 2,
+    "overview": "V starom obchode s platňami prerozprávajú Peter a jeho kamoši príbehy troch rockových legiend: Jima Morrisona, Muddyho Watersa a Eltona Johna."
+   },
+   {
+    "id": "tt0182576:20:3",
+    "title": "Psa musíš milovať",
+    "season": 20,
+    "episode": 3,
+    "overview": "Quagmire stretáva ženu, ktorá veľmi miluje psov a predstiera, že Brian je jeho pes. Chris pomáha Stewiemu vypátrať páchateľa, ktorý ukradol jeho halloweenske cukríky."
+   },
+   {
+    "id": "tt0182576:20:4",
+    "title": "80-te roky",
+    "season": 20,
+    "episode": 4,
+    "overview": "Petra chytí nostalgia a snaží sa prežiť scény z filmov z jeho obľúbenej dekády. Stewie a Doug súťažia, kto dokáže získať frisbee, ktoré ostalo hore na preliezke."
+   },
+   {
+    "id": "tt0182576:20:5",
+    "title": "Spodkové stretnutie",
+    "season": 20,
+    "episode": 5,
+    "overview": "Keď si Peter a Quagmire náhodou vymenia spodné prádlo, prevezmú správanie jeden druhého. Stewie a Doug súhlasia, že spáchajú jeden pre druhého vraždy."
+   },
+   {
+    "id": "tt0182576:20:6",
+    "title": "Úder bacilov",
+    "season": 20,
+    "episode": 6,
+    "overview": "Stewie podnikne drastické kroky, keď si myslí, že má smrteľnú chorobu. Peter sa medzičasom zaľúbi do varenia Bonnie."
+   },
+   {
+    "id": "tt0182576:20:7",
+    "title": "Sídlo Peterschmidtovcov.",
+    "season": 20,
+    "episode": 7,
+    "overview": "Lois a jej otec idú na pohreb jej bývalej pestúnky. Medzičasom premenia Peter so zvyškom rodiny vilu Pewterschmidtovcov na hotel."
+   },
+   {
+    "id": "tt0182576:20:8",
+    "title": "Narodeninový pašerák",
+    "season": 20,
+    "episode": 8,
+    "overview": "Nový šéf zakáže Petrovu obľúbenú časť práce: oslavovať narodeniny. Stewie musí ostať po škole, čo z neho spraví drsňáka."
+   },
+   {
+    "id": "tt0182576:20:9",
+    "title": "Tučko vždy zvoní dvakrát",
+    "season": 20,
+    "episode": 9,
+    "overview": "V štýle noir vyšetruje Peter/Mac zmiznutie Meg/sestry Megan."
+   },
+   {
+    "id": "tt0182576:20:10",
+    "title": "Vianočný zločin",
+    "season": 20,
+    "episode": 10,
+    "overview": "Keď sa zničí Betlehem starostu Westa, Brian je hlavným podozrivým."
+   },
+   {
+    "id": "tt0182576:20:11",
+    "title": "Pánska akcia",
+    "season": 20,
+    "episode": 11,
+    "overview": "Po nehode má Peter vysoký hlas a Ježiš ho trénuje, ako sa brániť pred ostatnými chlapcami zo zboru. Stewieho priťahuje Loisina nová maskulínna postava."
+   },
+   {
+    "id": "tt0182576:20:12",
+    "title": "Lois Quagmireová",
+    "season": 20,
+    "episode": 12,
+    "overview": "Lois je pohádaná s Petrom a vezme Quagmirea na stretávku zo strednej školy. Zvyšok rodiny musí zahladiť stopy po smrti rozvozcu pizze."
+   },
+   {
+    "id": "tt0182576:20:13",
+    "title": "Právnik",
+    "season": 20,
+    "episode": 13,
+    "overview": "Peter si najme nového právnika v meste, Bricka Bakera, aby ho zastupoval v súdnom spore s jeho novým susedom… ktorým, ako sa ukáže, je samotný Brick. Brian a Stewie sa stanú lovcami homárov a zachránia Ruperta pred nástrahami hlbočiny."
+   },
+   {
+    "id": "tt0182576:20:14",
+    "title": "HBO-nie",
+    "season": 20,
+    "episode": 14,
+    "overview": "Griffinovci rozpovedia vlastné verzie troch seriálov HBO: Hra o tróny, Boj o moc a Veľké malé klamstvá."
+   },
+   {
+    "id": "tt0182576:20:15",
+    "title": "Drsňáčka Meg",
+    "season": 20,
+    "episode": 15,
+    "overview": "Meg sa cíti byť vzpružená svojou novou úlohou vodiča pri úteku. Quagmire sa nevie zbaviť čkania a prosí Petra, aby ho zabil."
+   },
+   {
+    "id": "tt0182576:20:16",
+    "title": "Hrdinka na predpis",
+    "season": 20,
+    "episode": 16,
+    "overview": "Keď sa Brian zraní, Lois sa stane závislou od jeho liekov proti bolesti. Cleveland zrenovuje Petrov pingpongový stôl, ktorý sa stane centrom pozornosti v susedstve."
+   },
+   {
+    "id": "tt0182576:20:17",
+    "title": "Všetko o Alane",
+    "season": 20,
+    "episode": 17,
+    "overview": "Keď Loisina študentka klavíra, Alana, začne pracovať pre Griffinovcov, Lois je spočiatku vďačná za pomoc. Potom si však uvedomí, že Alanine úmysly sú zlovestnejšie, než si myslela."
+   },
+   {
+    "id": "tt0182576:20:18",
+    "title": "Takže priateľka?",
+    "season": 20,
+    "episode": 18,
+    "overview": "Peter a Chris sa vyberú na výlet do Kanady, aby dokázali existenciu Chrisovej priateľky. Lois a Meg súperia o pozornosť pekného domáceho majstra."
+   },
+   {
+    "id": "tt0182576:20:19",
+    "title": "Prvá krv",
+    "season": 20,
+    "episode": 19,
+    "overview": "Fyzické schopnosti chalanov prejdú skúškou na mužskom ranči starostu Westa. Medzičasom si Stevie myslí, že dostal svoju prvú menštruáciu."
+   },
+   {
+    "id": "tt0182576:20:20",
+    "title": "Nuda v Jersey",
+    "season": 20,
+    "episode": 20,
+    "overview": "Peter sa zúčastní na obchodnej konferencii v Atlantic City s Prestonom. Stewie pomáha Chrisovi pripraviť sa na jeho rolu v stredoškolskom prevedení Romea a Júlie."
+   },
+   {
+    "id": "tt0182576:21:1",
+    "title": "Príbeh hodný Oscara",
+    "season": 21,
+    "episode": 1,
+    "overview": "Epizóda seriálu „Griffinovci“ prerozpráva tri oscarové príbehy: „Mlčanie jahniat“, „Americká krása“ a „Forrest Gump“."
+   },
+   {
+    "id": "tt0182576:21:2",
+    "title": "Videopožičovňa v Bende",
+    "season": 21,
+    "episode": 2,
+    "overview": "Griffinovci, rozhodnutí užiť si rodinnú filmovú noc, sa vydajú na výlet autom do Bendu v Oregone, aby si požičali videokazetu z poslednej existujúcej požičovne VHS."
+   },
+   {
+    "id": "tt0182576:21:3",
+    "title": "Zážitok so zmenou manželky",
+    "season": 21,
+    "episode": 3,
+    "overview": "Joe náhodou uvidí Lois nahú, čo prinesie oživenie do jeho sexuálneho života s Bonnie. Stewie dostane elektrické SUV a rýchlo začne viesť životný štýl typu „Range Rover“."
+   },
+   {
+    "id": "tt0182576:21:4",
+    "title": "Mandžuský kandidát",
+    "season": 21,
+    "episode": 4,
+    "overview": "Lois hypnotizuje Petra, aby uspokojil jej sexuálne sklony. Stewie renovuje svoj dom na strome v snahe získať Briana a Chrisa na svoju stranu."
+   },
+   {
+    "id": "tt0182576:21:5",
+    "title": "Rozbalený kód",
+    "season": 21,
+    "episode": 5,
+    "overview": "Clevelanda po hroznej nešťastnej náhode prepustia z práce poštára, v novej práci v pivovare sa mu však darí skvele."
+   },
+   {
+    "id": "tt0182576:21:6",
+    "title": "Šťastný Holo-ween!",
+    "season": 21,
+    "episode": 6,
+    "overview": "Peter urobí svoj hologram, aby sa vyhol podradným domácim prácam."
+   },
+   {
+    "id": "tt0182576:21:7",
+    "title": "Pasažier Stewie",
+    "season": 21,
+    "episode": 7,
+    "overview": "Počas schovávačky sa Stewie ukryje v Quagmireovom kufri a skončí v Paríži. Peter a Lois sa medzitým vyberú na výlet do Vermontu, kde je Lois odhodlaná zlomiť rekord Bonnie v počte lajkov na Instagrame."
+   },
+   {
+    "id": "tt0182576:21:8",
+    "title": "Dostaňte Stewieho",
+    "season": 21,
+    "episode": 8,
+    "overview": "Stewie je verejne ponížený, keď na neho popová hviezda poštve fanúšikov za neškodnú poznámku. Peter ide medzitým na operáciu na zúženie žalúdka a užíva si svoju prebytočnú kožu."
+   },
+   {
+    "id": "tt0182576:21:9",
+    "title": "Vedomosti kolotočiarky",
+    "season": 21,
+    "episode": 9,
+    "overview": "Peter a Chris skončia poslední v lunaparkovej hre „Generačný odsup“, a to ich prinúti pokúsiť sa obnoviť ich puto. Medzičasom začne Brian randiť s kolotočiarkou, s ktorou sa nemôže rozísť ani po tom, čo uvidí niektoré z jej hulvátskych zlozvykov."
+   },
+   {
+    "id": "tt0182576:21:10",
+    "title": "Kandidát",
+    "season": 21,
+    "episode": 10,
+    "overview": "Stewie a Doug súperia o česť byť triednym „kapitánom pochúťok“."
+   },
+   {
+    "id": "tt0182576:21:11",
+    "title": "Ľúbostné príbehy",
+    "season": 21,
+    "episode": 11,
+    "overview": "Naša partia spomína na svoje prvé zážitky skutočnej lásky, z čoho vzniknú paródie na filmy Stroskotanec, Hriešny tanec a na rôzne romantické komédie s Meg Ryanovou."
+   },
+   {
+    "id": "tt0182576:21:12",
+    "title": "Starý Západ",
+    "season": 21,
+    "episode": 12,
+    "overview": "Griffinovci sa snažia pomôcť starostovi Wild Westovi, aby sa zblížil s odcudzeným otcom Old Westom."
+   },
+   {
+    "id": "tt0182576:21:13",
+    "title": "Slobodný biely otec",
+    "season": 21,
+    "episode": 13,
+    "overview": "Petera si pomýlia so slobodným otcom a on si užíva výhody, ktoré to prináša."
+   },
+   {
+    "id": "tt0182576:21:14",
+    "title": "Biela Meg nevie skákať",
+    "season": 21,
+    "episode": 14,
+    "overview": "Meg sa pridá k basketbalovému tímu West High School a Petrove urážlivé výkriky ju poháňajú pri hre. Medzitým sa Stewie dostane do peknej kaše plnej sprisahaní, čo sa nakoniec skončí tým, že sa u neho vyvinie viacero osobností."
+   },
+   {
+    "id": "tt0182576:21:15",
+    "title": "Adopcia",
+    "season": 21,
+    "episode": 15,
+    "overview": "Carter si adoptuje dievča zo sirotinca, aby si napravil svoj verejný imidž, ale Lois začne žiarliť."
+   },
+   {
+    "id": "tt0182576:21:16",
+    "title": "Vtáčia ríša",
+    "season": 21,
+    "episode": 16,
+    "overview": "Peter si adoptuje najstaršieho vtáka, akého sa mu podarí nájsť, aby zneužil firemnú politiku, ktorá udeľuje voľno každému v prípade smrti jeho domáceho miláčika. Následne si uvedomí, že vták patril Hitlerovi. Medzičasom dá Brian Stewiemu podpísaný výtlačok svojej knihy a potom ho nájde vo verejnej knižnici, čo spôsobí, že sa vykašle na písanie."
+   },
+   {
+    "id": "tt0182576:21:17",
+    "title": "Epizóda s fľašou",
+    "season": 21,
+    "episode": 17,
+    "overview": "Po rodinnom výlete do Nantucket Lois zablokujú v aplikácii na prenájom dovolenkových domov a obvinia ju z krádeže. Medzičasom Stewie a Brian nakúpia mäkké karamelky vo veľkom množstve a pokúšajú sa o podomový predaj medzi susedmi."
+   },
+   {
+    "id": "tt0182576:21:18",
+    "title": "Malé zlodejstvá",
+    "season": 21,
+    "episode": 18,
+    "overview": "Keď Peter dostane prácu ako nový nočný strážca, s chlapcami premenia pivovar Pawtucket na tajný bar. Stewieho a Brianov plán získavať peniaze za vrátanie „stratených psov“ sa im vypomstí, keď Briana použijú na nebezpečný kaskadérsky kúsok pre TikTok."
+   },
+   {
+    "id": "tt0182576:21:19",
+    "title": "Srdečné pozdravy z Ruska",
+    "season": 21,
+    "episode": 19,
+    "overview": "Keď sa niekto nabúra do Brianovho Instagramu, Meg zoberie Stewieho a Briana do Ruska a uvedomí si, že by tam najradšej zostala. Medzičasom sa Lois znovu cíti ako týraná tínedžerka, keď Quagmire začne randiť s dievčaťom, ktoré ju na strednej škole šikanovalo."
+   },
+   {
+    "id": "tt0182576:21:20",
+    "title": "Dospelácke vzdelávanie",
+    "season": 21,
+    "episode": 20,
+    "overview": "Meg sa v Rusku vydá, ale vráti sa domov, keď zistí, že ju využili kvôli zelenej karte. Medzičasom  Chris potrebuje nejakú mimoškolskú aktivitu a tak sa pridá k riaditeľovi Shepardovi, aby spolu točili porno na strednej škole."
+   },
+   {
+    "id": "tt0182576:22:1",
+    "title": "Oplodnená Meg",
+    "season": 22,
+    "episode": 1,
+    "overview": "Meg súhlasí, že bude náhradnou matkou pre Brucea a Jefferyho, a počas tehotenstva irituje celú rodinu. Keď si však párik nepríde vyzdvihnúť svoje dieťa, Griffinovci sa musia postarať o nového člena rodiny."
+   },
+   {
+    "id": "tt0182576:22:2",
+    "title": "Supermarketový Pete",
+    "season": 22,
+    "episode": 2,
+    "overview": "Pivovar prechádza rekonštrukciou, a tak Lois nalieha na Petera, aby si našiel novú prácu. Nazlostí ju však, keď Peter začne pracovať v potravinách. Medzičasom Joe a Brian, vyzbrojení kopu príbehov a zážitkov s políciou, spoja sily, aby napísali vlastný kriminálny román podľa skutočných udalostí."
+   },
+   {
+    "id": "tt0182576:22:3",
+    "title": "Závan fúzov minulosti",
+    "season": 22,
+    "episode": 3,
+    "overview": "Keď Peter príde o dom Griffinovcov v dôsledku reverznej hypotéky, spolu so starostom Westom sa vyberú konfrontovať muža, ktorý propaguje tento podvod, a tým je Tom Selleck. Stewie a Brian si medzitým otvoria stánok na blšom trhu, čo vedie k súpereniu s Bruceom."
+   },
+   {
+    "id": "tt0182576:22:4",
+    "title": "Starosvetská ujma",
+    "season": 22,
+    "episode": 4,
+    "overview": "Peter a Lois sú na dovolenke na Floride a zistia, že si prenajali byt v komunite dôchodcov. Brian doma pomôže Stewiemu prvýkrát sa osprchovať."
+   },
+   {
+    "id": "tt0182576:22:5",
+    "title": "Zlatko, vo vnútri je chladno",
+    "season": 22,
+    "episode": 5,
+    "overview": "Peter príde o svoju mužnosť, lebo sa na výročie svadby počas útoku žralokov vykašle na Lois. Medzičasom Stewie nájde mini chladničku a začne žiť internátnym životom."
+   },
+   {
+    "id": "tt0182576:22:6",
+    "title": "Boston Stewie",
+    "season": 22,
+    "episode": 6,
+    "overview": "Stewie sa snaží skultúrniť nevlastného brata Boston Stewieho, aby ho mohli adoptovať. Medzičasom Meg a Chris začnú podnikať tým, že ľudia pošlú online platbu Chrisovi, aby si sadol na zákusky s polevou a rozmliaždil ich."
+   },
+   {
+    "id": "tt0182576:22:7",
+    "title": "Náhle rozhodnutie",
+    "season": 22,
+    "episode": 7,
+    "overview": "Lois vyhrá súťaž Snapple a za výhru zoberie Meg na tropickú dovolenku. Chvália sa svojím bohatstvom, a preto ich unesú. Medzičasom Stewie a Brian podstúpia „terapiu pre priateľov“."
+   },
+   {
+    "id": "tt0182576:22:8",
+    "title": "Napečené z plaču",
+    "season": 22,
+    "episode": 8,
+    "overview": "Meg zistí, že jej slzy produkujú chutné sušienky, a tak si spolu so súrodencami užívajú zárobky, až kým nie je zo svojho úspechu taká šťastná, že už nedokáže plakať. Peter s chalanmi medzičasom spustia „chlapskú talk šou“."
+   },
+   {
+    "id": "tt0182576:22:9",
+    "title": "Návrat kráľa (z Queensu)",
+    "season": 22,
+    "episode": 9,
+    "overview": "Lois sa rozhodne predať rodinný televízor, aby mohla zaplatiť za vianočné darčeky, ale Kevina Jamesa nahnevá, že stratil Petera ako diváka, a tak sa zjaví v dome Griffinovcov."
+   },
+   {
+    "id": "tt0182576:22:10",
+    "title": "Napätie v chatke",
+    "season": 22,
+    "episode": 10,
+    "overview": "Keď Griffinovci vyhrajú výlet do Maine na pikniku Peterovej firmy, rozhodnú sa pozvať na dovolenku svojich priateľov. Napätie stúpa a situácia sa čoskoro vymkne spod kontroly, keď vyhorí ich chatka."
+   },
+   {
+    "id": "tt0182576:22:11",
+    "title": "Učiteľkina vtierka",
+    "season": 22,
+    "episode": 11,
+    "overview": "Lois nastúpi do Chrisovej školy ako zastupujúca učiteľka, vďaka čomu Chrisa prijmú medzi seba populárne decká, ale iba čas ukáže, na ako dlho."
+   },
+   {
+    "id": "tt0182576:22:12",
+    "title": "Zamiluj sa do tejto práce",
+    "season": 22,
+    "episode": 12,
+    "overview": "Peter s priateľmi nahlas premýšľajú, aké by boli ich vysnené povolania. Peter si predstavuje scénu à la James Bond, v ktorej sa volá Band a musí bojovať proti svojmu úhlavnému nepriateľovi Blofellaovi (aka Stewie). Quagmire spomína na svoju prácu cvičiteľa aerobiku v 80. rokoch, ktorá bola jeho snom predtým, než kvôli Jane Fondovej skrachoval. Cleveland a Joe sú súčasťou scény zo Smrtonosnej zbrane, kde sa im spoločne podarí urobiť raziu proti drogovým dílerom."
+   },
+   {
+    "id": "tt0182576:22:13",
+    "title": "Plavčíčka Meg",
+    "season": 22,
+    "episode": 13,
+    "overview": "Stewie a Brian sa nevedia spamätať z toho, že vyhrali kaviareň. Peter s kamarátmi rozčuľujú Meg, ktorá má novú prácu ako plavčíčka, keď nedodržiavajú pravidlá pri bazéne."
+   },
+   {
+    "id": "tt0182576:22:14",
+    "title": "Tučný herec",
+    "season": 22,
+    "episode": 14,
+    "overview": "Peter sa snaží protestovať proti Hollywoodu, keď zistí, že Brada Pitta obsadili do životopisného filmu o politikovi. Keď sa Pitt pri natáčaní zraní, Peter musí zahrať jeho rolu."
+   },
+   {
+    "id": "tt0182576:22:15",
+    "title": "Už žiadna viera",
+    "season": 22,
+    "episode": 15,
+    "overview": "Brian má na niekoho romantický zálusk, a preto použije Stewieho stroj času. Ich cesta má však zvláštne následky."
+   },
+   {
+    "id": "tt0182576:22:16",
+    "title": "Epizóda 16",
+    "season": 22,
+    "episode": 16,
+    "overview": "To take advantage of a work policy granting leave in the event of a pet's death, Peter adopts the oldest bird he can find… and realizes it used to belong to Hitler. Meanwhile, after giving Stewie a signed copy of his book, Brian finds it in a free library, causing Brian to give up writing."
+   },
+   {
+    "id": "tt0182576:22:17",
+    "title": "Epizóda 17",
+    "season": 22,
+    "episode": 17,
+    "overview": "Lois is blocked from a vacation rental app and accused of stealing after the family's trip to Nantucket. Meanwhile, Stewie and Brian buy saltwater taffy in bulk, and try their hands at door-to-door sales in the community."
+   },
+   {
+    "id": "tt0182576:23:1",
+    "title": "Tučný Maverick",
+    "season": 23,
+    "episode": 1,
+    "overview": "Táto paródia na Top Gun ukazuje, ako sa sa Peter/Maverick dal dokopy s Lois/Charlie, tragickú smrť Joea/Goosea a Peterov/Maverickov rozkvitajúci vzťah s Chrisom/Roosterom."
+   },
+   {
+    "id": "tt0182576:23:2",
+    "title": "Ži, smej sa, miluj",
+    "season": 23,
+    "episode": 2,
+    "overview": "Keď si Peter uvedomí, že Joeovi sa nikdy nezdal vtipný, je odhodlaný rozosmiať ho. Medzičasom Lois sprevádza Chrisa a Meg na ich školskom výlete, počas ktorého sa snaží znovu spojiť riaditeľa Sheparda s jeho dávno stratenou láskou."
+   },
+   {
+    "id": "tt0182576:23:3",
+    "title": "Opitý mocou",
+    "season": 23,
+    "episode": 3,
+    "overview": "Peter narazí na prehliadke pivovaru na sudcu Najvyššieho súdu Bretta Kavanaugha a stanú sa z nich najlepší kamoši, ktorí prepijú celú noc do nemoty. Keď sa Peter prebudí, uvedomí si, že si vymenili životy. Peter ide na Najvyšší súd ako Brett Kavanaugh a Brett sa vráti do Quahogu ako Peter. Keď sa Peter asimiluje na Najvyššom súde, musí urobiť uznesenie, či je manželstvo gayov v súlade s ústavou. Medzičasom sa Brett snaží skamarátiť s Quagmireom, Clevelandom a Joeom."
+   },
+   {
+    "id": "tt0182576:23:4",
+    "title": "Lois C.K.",
+    "season": 23,
+    "episode": 4,
+    "overview": "Kvôli Peterovým výstrelkom príde Lois neskoro na babský večer a zmešká koncert, preto skončí v komediálnom bare. Potrebuje vyventilovať svoj hnev, a tak začne rozprávať vtipy o Peterovi. Veľmi rýchlo sa z nej stane stand-up komička a využije skutočné príhody o Peterovi ako svoj materiál. Keď sa to Peter dozvie, snaží sa zo všetkých síl, aby sa zmenil a vyhol sa tak zosmiešneniu Loisiným vystúpením."
+   },
+   {
+    "id": "tt0182576:23:5",
+    "title": "Sliepka alebo Meg",
+    "season": 23,
+    "episode": 5,
+    "overview": "Keď Meg začne randiť so sliepkou, s ktorou sa zoznámila v reality šou, Peter s tým nesúhlasí a prikáže jej odsťahovať sa. Neskôr je však smutný z toho, že už nie je doma, a rozhodne sa ísť po ňu k sliepke."
+   },
+   {
+    "id": "tt0182576:23:6",
+    "title": "Pes je môj druhý pilot",
+    "season": 23,
+    "episode": 6,
+    "overview": "Keď Brian a Quagmire úspešne pristanú s lietadlom, začnú robiť rozhovory s novinármi po celej krajine. Medzičasom si Chris a Stewie otvoria pizzový butik."
+   },
+   {
+    "id": "tt0182576:23:7",
+    "title": "Zbabraný nadhod",
+    "season": 23,
+    "episode": 7,
+    "overview": "Peter si musí získať späť rešpekt svojej rodiny po tom, čo predvedie ponižujúci nadhod. Brian s Stewie sa stanú chiropraktikmi."
+   },
+   {
+    "id": "tt0182576:23:8",
+    "title": "Ťažké časy na strednej škole",
+    "season": 23,
+    "episode": 8,
+    "overview": "Chris použije Stewieho stroj času, aby zabránil tomu, že počas referátu o knihe dostane erekciu. Petera pochytí žiarlivosť, lebo neprispeje do spoločného banku na lotériu a jeho kamaráti vyhrajú 123 dolárov."
+   },
+   {
+    "id": "tt0182576:23:9",
+    "title": "Slovo na K",
+    "season": 23,
+    "episode": 9,
+    "overview": "Keď Quagmire začne randiť so záhadnou ženou, Peter, Joe a Cleveland ich idú sledovať a zistia, že je to Knihovníčka."
+   },
+   {
+    "id": "tt0182576:23:10",
+    "title": "Epizóda 10",
+    "season": 23,
+    "episode": 10,
+    "overview": "The Griffins spoof \"Only Murders in the Building,\" \"The Dropout,\" and \"The Bear.\""
+   },
+   {
+    "id": "tt0182576:23:11",
+    "title": "Epizóda 11",
+    "season": 23,
+    "episode": 11,
+    "overview": "When Stewie sees a tag on Rupert reading \"Made in China,\" he heads off to China to meet Rupert's family."
+   },
+   {
+    "id": "tt0182576:23:12",
+    "title": "Krok pred matkou",
+    "season": 23,
+    "episode": 12,
+    "overview": "Na základe policajnej sťažnosti na nadmerné štekanie musí Brian nosiť šokový obojok. Chris sa chce pridať k školskému krúžku a objaví talent na rýchlu chôdzu."
+   },
+   {
+    "id": "tt0182576:23:13",
+    "title": "Tučný lotos",
+    "season": 23,
+    "episode": 13,
+    "overview": "V tomto spracovaní populárneho seriálu HBO v podaní Griffinovcov Peter podozrieva Lois, že zradila jeho dôveru s Quagmirom v luxusnom dovolenkovom rezorte."
+   },
+   {
+    "id": "tt0182576:23:14",
+    "title": "Griffinovci",
+    "season": 23,
+    "episode": 14,
+    "overview": "Lois sa prvýkrát uspokojí a vydáva sa na cestu sebapoznávania, na ktorej okrem iného randí s Bonnie."
+   },
+   {
+    "id": "tt0182576:23:15",
+    "title": "Meg mieri na Mars",
+    "season": 23,
+    "episode": 15,
+    "overview": "Meg už má plné zuby pocitu, že nikam nepatrí, preto sa prihlási do výcvikového programu pre misiu na Mars."
+   },
+   {
+    "id": "tt0182576:23:16",
+    "title": "Roe vs. Wade",
+    "season": 23,
+    "episode": 16,
+    "overview": "Brian vyhrá v relácii „The Price is Right“ loď a rozhodne sa plaviť do Texasu, aby pomáhal ženám, ktoré sa usilujú o legálne potraty."
+   },
+   {
+    "id": "tt0182576:23:17",
+    "title": "Karenheit 451",
+    "season": 23,
+    "episode": 17,
+    "overview": "Lois sa stáva vodkyňou skupiny matiek, ktoré chcú zakázať knihy v školách."
+   },
+   {
+    "id": "tt0182576:23:18",
+    "title": "Twainov svet",
+    "season": 23,
+    "episode": 18,
+    "overview": "V snahe zlepšiť si štýl písania Brian presvedčí Stewieho, aby sa vrátil v čase a priviedol Marka Twaina do súčasnosti. Plán sa však pokazí, keď sa Twain začne nadmerne venovať sledovaniu pornografie."
+   },
+   {
+    "id": "tt0182576:24:1",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 1,
+    "overview": "Prvýkrát v histórii seriálu si Lois a Stewie konečne rozumejú. Vďaka Brianovým špeciálnym pochúťkam sa snažia vysvetliť si svoj komplikovaný vzťah."
+   },
+   {
+    "id": "tt0182576:24:2",
+    "title": "Baby a tekvicové korenené latte",
+    "season": 24,
+    "episode": 2,
+    "overview": "Meg objaví sezónnu pochúťku: tekvicové korenené latte. Keď sa však táto sezónna dobrota prestane predávať, spolu s Lois zosnujú rafinovanú lúpež, aby ukradli tajnú receptúru."
+   },
+   {
+    "id": "tt0182576:24:3",
+    "title": "Osud Muž-Festu",
+    "season": 24,
+    "episode": 3,
+    "overview": "Peter a chalani stroskotajú na ostrove Fire Island. Chris a Brian spravia lobotómiu Stewiemu, ktorý šalie zo sociálnych sietí."
+   },
+   {
+    "id": "tt0182576:24:4",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 4,
+    "overview": "Meg sa nečakane spriatelí s hviezdou NFL. Stewie a Brian usporiadajú večierok v obchode s nábytkom."
+   },
+   {
+    "id": "tt0182576:24:5",
+    "title": "Drahý Francis",
+    "season": 24,
+    "episode": 5,
+    "overview": "Peter pri milovaní s Lois zakričí meno „Francis“. Lois si myslí, že hovorí o svojom zosnulom otcovi, a tak skončia na terapii. Všetko sa ale ešte zhorší, keď zistí, že „Frances“ je meno novej atraktívnej čašníčky v bare."
+   },
+   {
+    "id": "tt0182576:24:6",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 6,
+    "overview": "Griffinovci sú späť s ďalšou „Diváckou poštou“. Tentoraz vám prerozprávajú Pána prsteňov, odhalia, ako sa ich predkovia dostali do Quahogu, a oprášia spomienky na Quagmireovu varietnú šou zo 60. rokov."
+   },
+   {
+    "id": "tt0182576:24:7",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 7,
+    "overview": "Brian zistí, že jeho nos vie odhaliť choroby, a zacíti, že niekto v dome Griffinovcov má rakovinu."
+   },
+   {
+    "id": "tt0182576:24:8",
+    "title": "Epizóda 8",
+    "season": 24,
+    "episode": 8,
+    "overview": "In this three-act parody, the Griffins spoof the stage by putting up To Kill a Mockingbird, The Odd Couple and Hamlet."
+   },
+   {
+    "id": "tt0182576:24:9",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 9,
+    "overview": "Po rande s kubánskou Američankou Carmen začne Brian z ničoho nič hovoriť s kubánskym prízvukom a bojí sa, že si to u nej pokazí."
+   },
+   {
+    "id": "tt0182576:24:10",
+    "title": "Zopár ďalších spôsobov, ako zomrieť na západe",
+    "season": 24,
+    "episode": 10,
+    "overview": "V paródii Griffinovcov na divoký západ sa Peter, prezývaný Tichý grg, a jeho banda zločincov podujmú sprevádzať bohatého obchodníka na ceste vlakom."
+   },
+   {
+    "id": "tt0182576:24:11",
+    "title": "Griffinovci",
+    "season": 24,
+    "episode": 11,
+    "overview": "Keď si Stewie obuje čižmy, vďaka ktorým je o niečo vyšší, jeho nové sebavedomie hneď zmení, kto v rodine Griffinovcov velí."
+   },
+   {
+    "id": "tt0182576:24:12",
+    "title": "Dolný G.I. Joe",
+    "season": 24,
+    "episode": 12,
+    "overview": "Kolonoskopia odhalí, že Peter má v čreve vzácnu zberateľskú figúrku. Odmena za jej predaj však medzi neho a jeho kamarátov vrazí klin."
+   },
+   {
+    "id": "tt0182576:24:13",
+    "title": "Priateľov svedok",
+    "season": 24,
+    "episode": 13,
+    "overview": "Stewie sa zasnúbi s Rupertom, no Brian sa hnevá, že si ho nevybral za svedka."
+   },
+   {
+    "id": "tt0182576:24:14",
+    "title": "Nech Goodtimes chodí",
+    "season": 24,
+    "episode": 14,
+    "overview": "Silný liek na spanie spôsobí, že Joe začne v spánku chodiť. Čoskoro však zistí, že jeho kamaráti majú radšej jeho spiace ja, čo ho začne poriadne trápiť."
+   },
+   {
+    "id": "tt0182576:24:15",
+    "title": "Stredoškolský dejepis",
+    "season": 24,
+    "episode": 15,
+    "overview": "V tejto trojdejstvovej paródii významných historických období sa Griffinovci s humorom pozrú na Francúzsku revolúciu, americkú občiansku vojnu a druhú svetovú vojnu."
+   }
+  ]
+ }
+}

@@ -1,0 +1,659 @@
+{
+ "meta": {
+  "id": "tt2861424",
+  "type": "series",
+  "name": "Rick a Morty",
+  "poster": "https://images.justwatch.com/poster/300655827/s332/rick-a-morty.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348352508/s1920/rick-a-morty.jpg",
+  "description": "Bláznivý a geniálny vedec Rick je známy pre svoje šialené pokusy. Do nich teraz zatiahne aj svojho vnuka Mortyho, s ktorým sa vydáva na šialené dobrodružstvá v čase aj priestore. Neraz s katastrofickými následkami.",
+  "releaseInfo": "2013",
+  "imdbRating": 9,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Komédia",
+   "Sci-Fi"
+  ],
+  "runtime": "22 min",
+  "videos": [
+   {
+    "id": "tt2861424:1:1",
+    "title": "Pilot",
+    "season": 1,
+    "episode": 1,
+    "overview": "Rick vezme Mortyho do inej dimenzie aby našli semená megastromov, zatiaľ čo sa Jerry a Beth hádajú o tom, aký má Rick vplyv na svojho vnuka."
+   },
+   {
+    "id": "tt2861424:1:2",
+    "title": "Lawnmower Dog",
+    "season": 1,
+    "episode": 2,
+    "overview": "Rick vytvorí zariadenie, ktoré zvýši inteligenciu rodinného psa Snufflesa. Nedopadne to ale veľmi dobre. Medzitým sa Rick s Mortym vkradnú do snov učiteľa matematiky."
+   },
+   {
+    "id": "tt2861424:1:3",
+    "title": "Anatomy Park",
+    "season": 1,
+    "episode": 3,
+    "overview": "Morty skončí v bizarnom zábavnom parku infekčných chorôb vo vnútri bezdomovca. Medzitým Jerryho rodičia predstavia rodine svojho nového spoločného milenca."
+   },
+   {
+    "id": "tt2861424:1:4",
+    "title": "M. Night Shaym-Aliens!",
+    "season": 1,
+    "episode": 4,
+    "overview": "Mimozemšťania pošlú Ricka, Mortyho a Jerryho do alternatívnej reality, z ktorej sa Rick samozrejme pokúša dostať. Jerry zatiaľ vymýšľa vo svojej práci nový slogan na predaj jabĺk."
+   },
+   {
+    "id": "tt2861424:1:5",
+    "title": "Meeseeks and Destroy",
+    "season": 1,
+    "episode": 5,
+    "overview": "Mortyho už unavujú Rickova eskapády a o ďalšom, bezpečnejšom, dobrodružstvo bude rozhodovať on. Jerry vyvolá divné modrej bytosti, ktoré mu majú pomôcť v golfe."
+   },
+   {
+    "id": "tt2861424:1:6",
+    "title": "Rick Potion #9",
+    "season": 1,
+    "episode": 6,
+    "overview": "Elixír určený k tomu, aby sa Morty stal atraktívnejším pre jedno konkrétne dievča, infikuje celú planétu Zem. Rick tak musí vyriešiť problém vytvorením ďalších problémov."
+   },
+   {
+    "id": "tt2861424:1:7",
+    "title": "Raising Gazorpazorp",
+    "season": 1,
+    "episode": 7,
+    "overview": "Po tom, čo Morty splodí dieťa so sexuálnym robotom, Summer a Rick navštívia planétu robota, kde deti vyrastú v dospelého jedinca v priebehu niekoľkých dní."
+   },
+   {
+    "id": "tt2861424:1:8",
+    "title": "Rixty Minutes",
+    "season": 1,
+    "episode": 8,
+    "overview": "Rick je nespokojný s tým, čo dávajú v televízii na planéte Zem a tak nainštaluje káblovku, ktorá vysiela programy z iných dimenzií. Každý v rodine si tiež vyskúša špeciálne okuliare, aby videli svoje alternatívne ja."
+   },
+   {
+    "id": "tt2861424:1:9",
+    "title": "Something Ricked This Way Comes",
+    "season": 1,
+    "episode": 9,
+    "overview": "Rick je skeptický voči novej práci Summer v obchode, v ktorom šéfuje diabol. Jerry sa so svojím synom Mortym hádajú o statuse Pluta ako planéty a preto sa rozhodnú tam vycestovať."
+   },
+   {
+    "id": "tt2861424:1:10",
+    "title": "Close Rick-counters of the Rick Kind",
+    "season": 1,
+    "episode": 10,
+    "overview": "Rick sa len snaží vychutnať si svoje raňajky, zrazu ho však unesie skupina alternatívnych Rickov a postaví pred súd za zločiny spáchané proti Rickom."
+   },
+   {
+    "id": "tt2861424:1:11",
+    "title": "Ricksy Business",
+    "season": 1,
+    "episode": 11,
+    "overview": "Keď sa Beth s Jerrym rozhodnú odísť na výletnú loď s tematikou potápajúceho sa Titanicu, Rick a Summer usporiadajú v dome párty, ktorá sa vymkne kontrole."
+   },
+   {
+    "id": "tt2861424:2:1",
+    "title": "A Rickle in Time",
+    "season": 2,
+    "episode": 1,
+    "overview": "Rick opäť navráti čas do pôvodného stavu. Za tú dobu, čo si s Mortym a Summer užíval zastavený čas, sa ale vytvorili paralelné dimenzie."
+   },
+   {
+    "id": "tt2861424:2:2",
+    "title": "Mortynight Run",
+    "season": 2,
+    "episode": 2,
+    "overview": "Po tom, čo Rick predá zbrane mimozemskému vrahovi aby si mohol užiť popoludnie hraním arkád, sa Morty rozhodne tohto vraha zastaviť."
+   },
+   {
+    "id": "tt2861424:2:3",
+    "title": "Auto Erotic Assimilation",
+    "season": 2,
+    "episode": 3,
+    "overview": "Rick, Morty a Summer narazí na všemocnú Unity, s ktorou Rick kedysi chodil. Summer však má voči Unitinmu spôsobu vládnutia nad svojou populáciou svoje výhrady."
+   },
+   {
+    "id": "tt2861424:2:4",
+    "title": "Total Rickall",
+    "season": 2,
+    "episode": 4,
+    "overview": "Rodina Smithových bojuje s parazitom, ktorý im do hlavy vloží falošné spomienky, čo ich prinúti pochybovať o tom, či je ich priateľ Mr. Poopybutthole skutočný."
+   },
+   {
+    "id": "tt2861424:2:5",
+    "title": "Get Schwifty",
+    "season": 2,
+    "episode": 5,
+    "overview": "Keď sa objaví mimozemská entita s hudobnými nárokmi, Rick a Morty si na pomoc zavolajú Ice-T, aby im pomohol napísať pieseň do medzi galaktickej hudobnej súťaže."
+   },
+   {
+    "id": "tt2861424:2:6",
+    "title": "The Ricks Must Be Crazy",
+    "season": 2,
+    "episode": 6,
+    "overview": "Keď sa Rickova lietajúce loď pokazí, musí sa spolu s Mortym teleportovať do batérie. Morty zistí, že v nej Rick vytvoril miniatúrny vesmír."
+   },
+   {
+    "id": "tt2861424:2:7",
+    "title": "Big Trouble In Little Sanchez",
+    "season": 2,
+    "episode": 7,
+    "overview": "Summer požiada Ricka, aby premiestnil svoju myseľ do mladšieho tela tínedžera, aby ju v škole ochránil pred upírmi. Beth cestuje s Jerrym do inej dimenzie, aby vyriešili svoje problémy pomocou manželského poradenstva."
+   },
+   {
+    "id": "tt2861424:2:8",
+    "title": "Interdimensional Cable 2: Tempting Fate",
+    "season": 2,
+    "episode": 8,
+    "overview": "Jerryho odvezú do mimozemskej nemocnice po tom, čo zje zmrzlinu, ktorú Rick používal na vývoj nebezpečné baktérie. Počas čakania na Jerryho v nemocnici sa zvyšok rodiny pozerá na televíziu."
+   },
+   {
+    "id": "tt2861424:2:9",
+    "title": "Look Who's Purging Now",
+    "season": 2,
+    "episode": 9,
+    "overview": "Rick s Mortym pristanú na planéte, kde počas jedného dňa v roku majú všetci občania dovolené beztrestne páchať zločin - vrátane vraždy."
+   },
+   {
+    "id": "tt2861424:2:10",
+    "title": "The Wedding Squanchers",
+    "season": 2,
+    "episode": 10,
+    "overview": "Keď sa Jerry náhodne prenesie na planétu hosťujúcu Birdpersonovu a Tammynu svadbu, celá rodina sa musí venovať nešťastnému obradu."
+   },
+   {
+    "id": "tt2861424:3:1",
+    "title": "The Rickshank Rickdemption",
+    "season": 3,
+    "episode": 1,
+    "overview": "Rick sa musí dostať z väzenia Galaktickej federácie, zatiaľ čo sa Summer snaží presvedčiť Mortyho, aby jej pomohol zachrániť dedka."
+   },
+   {
+    "id": "tt2861424:3:2",
+    "title": "Rickmancing the Stone",
+    "season": 3,
+    "episode": 2,
+    "overview": "Rick, Morty a Summer cestujú do postapokalyptickej dimenzie, v ktorej sa stretávajú s niektorými nebezpečnými nepriateľmi."
+   },
+   {
+    "id": "tt2861424:3:3",
+    "title": "Pickle Rick",
+    "season": 3,
+    "episode": 3,
+    "overview": "Rick sa premení na uhorku. Beth, Summer a Morty idú na rodinnú terapiu ku doktorke Wongovej."
+   },
+   {
+    "id": "tt2861424:3:4",
+    "title": "Vindicators 3: The Return of Worldender",
+    "season": 3,
+    "episode": 4,
+    "overview": "Rick a Morty sa pripoja ku superhrdinskej skupine Ochrancov na čele s Maximom Renegade Starsoldierom, aby zastavili Ničiteľa svetov."
+   },
+   {
+    "id": "tt2861424:3:5",
+    "title": "The Whirly Dirly Conspiracy",
+    "season": 3,
+    "episode": 5,
+    "overview": "Na Mortyho naliehanie si Rick zavolá na svoje nové dobrodružstvo rozvodom zničeného Jerryho. Beth zlyhala ako matka a Summer má problémy so svojím telom."
+   },
+   {
+    "id": "tt2861424:3:6",
+    "title": "Rest and Ricklaxation",
+    "season": 3,
+    "episode": 6,
+    "overview": "Po dlhom a veľmi stresujúcom dobrodružstve sa Rick a Morty rozhodnú si dať na chvíľu pauzu."
+   },
+   {
+    "id": "tt2861424:3:7",
+    "title": "The Ricklantis Mixup",
+    "season": 3,
+    "episode": 7,
+    "overview": "Rick a Morty tentoraz pôjdu do bájnej Atlantídy."
+   },
+   {
+    "id": "tt2861424:3:8",
+    "title": "Morty's Mind Blowers",
+    "season": 3,
+    "episode": 8,
+    "overview": "Mortyho pamäť je úplne obnovená. Dozvieme sa o ňom skutočnú pravdu prostredníctvom jeho spomienok."
+   },
+   {
+    "id": "tt2861424:3:9",
+    "title": "The ABC's of Beth",
+    "season": 3,
+    "episode": 9,
+    "overview": "Jerrymu sa pošťastí s novou ženou a Beth spomína na svoje detstvo. Rick ju totiž zavedie do sveta, ktorý pre ňu vytvoril, keď bola ešte malá."
+   },
+   {
+    "id": "tt2861424:3:10",
+    "title": "The Rickchurian Mortydate",
+    "season": 3,
+    "episode": 10,
+    "overview": "Rick a Morty sú konfrontovaní prezidentom."
+   },
+   {
+    "id": "tt2861424:4:1",
+    "title": "Edge of Tomorty: Rick Die Rickpeat",
+    "season": 4,
+    "episode": 1,
+    "overview": "Morty sa rozhodne naslepo riadiť kryštálom smrti, aby svoje posledné chvíle mohol stráviť s Jessicou. Rick medzitým robí, čo môže, aby po vlastnom úmrtí opäť nadobudol ľudskú podobu, lenže Morty mu stojí v ceste."
+   },
+   {
+    "id": "tt2861424:4:2",
+    "title": "The Old Man and the Seat",
+    "season": 4,
+    "episode": 2,
+    "overview": "Rick sa dozvedá, že niekto použil jeho súkromný záchod. Jerry vytvára aplikáciu a Morty kvôli tomu musí trpieť."
+   },
+   {
+    "id": "tt2861424:4:3",
+    "title": "One Crew Over the Crewcoo's Morty",
+    "season": 4,
+    "episode": 3,
+    "overview": "Rick a Morty podnikajú výpravu do mimozemského chrámu s cieľom nájsť poklad, čoskoro sa ale dozvedajú, že ich niekto už predbehol."
+   },
+   {
+    "id": "tt2861424:4:4",
+    "title": "Claw and Hoarder: Special Ricktim's Morty",
+    "season": 4,
+    "episode": 4,
+    "overview": "Rick pomáha Mortymu získať draka, má to ale jeden háčik. Jerry spoznáva hovoriacu mačku."
+   },
+   {
+    "id": "tt2861424:4:5",
+    "title": "Rattlestar Ricklactica",
+    "season": 4,
+    "episode": 5,
+    "overview": "Morty objavuje inteligentných vesmírnych hadov. Jerry sa pokúša dokázať, že nie je úplný idiot."
+   },
+   {
+    "id": "tt2861424:4:6",
+    "title": "Never Ricking Morty",
+    "season": 4,
+    "episode": 6,
+    "overview": "Rick a Morty idú vlakom plným ľudí, ktorým Rick nie je po chuti."
+   },
+   {
+    "id": "tt2861424:4:7",
+    "title": "Promortyus",
+    "season": 4,
+    "episode": 7,
+    "overview": "Rick, Morty a Summer navštevujú mimozemskú civilizáciu."
+   },
+   {
+    "id": "tt2861424:4:8",
+    "title": "The Vat of Acid Episode",
+    "season": 4,
+    "episode": 8,
+    "overview": "Rick a Morty sa ocitajú v nádrži s kyselinou."
+   },
+   {
+    "id": "tt2861424:4:9",
+    "title": "Childrick of Mort",
+    "season": 4,
+    "episode": 9,
+    "overview": "Rick, Morty, Beth, Summer a Jerry vyrážajú na výlet, lenže táborenie sa nečakane mení v galaktické dobrodružstvo."
+   },
+   {
+    "id": "tt2861424:4:10",
+    "title": "Star Mort Rickturn of the Jerri",
+    "season": 4,
+    "episode": 10,
+    "overview": "Na scénu prichádza klon Beth. Alebo ide vlastne o pôvodnú Beth?"
+   },
+   {
+    "id": "tt2861424:5:1",
+    "title": "Mort Dinner Rick Andre",
+    "season": 5,
+    "episode": 1,
+    "overview": "Rick hostí večeru pre svoju nemesis žijúcu v oceáne, zatiaľ čo Morty ide pre víno."
+   },
+   {
+    "id": "tt2861424:5:2",
+    "title": "Mortyplicity",
+    "season": 5,
+    "episode": 2,
+    "overview": "Smithovci majú podozrenie, že sú lovení. Ale kto je vôbec skutočný?"
+   },
+   {
+    "id": "tt2861424:5:3",
+    "title": "A Rickconvenient Mort",
+    "season": 5,
+    "episode": 3,
+    "overview": "Morty sa zamiluje do enviromentálneho superhrdinu, zatiaľ čo Rick a Summer idú po baroch v apokalyptickom svete."
+   },
+   {
+    "id": "tt2861424:5:4",
+    "title": "Rickdependence Spray",
+    "season": 5,
+    "episode": 4,
+    "overview": "Neúspešný Rickov experiment vytvára príšery, ktoré ohrozujú krajinu."
+   },
+   {
+    "id": "tt2861424:5:5",
+    "title": "Amortycan Grickfitti",
+    "season": 5,
+    "episode": 5,
+    "overview": "Summer a Morty ukradnú Rickovo auto, aby zapôsobili na nové dieťa v škole. Rick a Jerry majú chlapskú noc z pekla."
+   },
+   {
+    "id": "tt2861424:5:6",
+    "title": "Rick & Morty's Thanksploitation Spectacular",
+    "season": 5,
+    "episode": 6,
+    "overview": "Na deň vďakyvzdania potrebujú Rick a Morty získať prezidentskú milosť."
+   },
+   {
+    "id": "tt2861424:5:7",
+    "title": "Gotron Jerrysis Rickvangelion",
+    "season": 5,
+    "episode": 7,
+    "overview": "Summer umožní Rickovi závislosť na zbieraní obrovských kombinačných robotov a z rodiny sa stáva rodina."
+   },
+   {
+    "id": "tt2861424:5:8",
+    "title": "Rickternal Friendshine of the Spotless Mort",
+    "season": 5,
+    "episode": 8,
+    "overview": "Rick sa pokúša zachrániť milovaného priateľa."
+   },
+   {
+    "id": "tt2861424:5:9",
+    "title": "Forgetting Sarick Mortshall",
+    "season": 5,
+    "episode": 9,
+    "overview": "Rick dostane nových pomocníkov, zatiaľ čo Morty si nájde nového priateľa."
+   },
+   {
+    "id": "tt2861424:5:10",
+    "title": "Rickmurai Jack",
+    "season": 5,
+    "episode": 10,
+    "overview": "Rick žije svoj najlepší anime život, získava nových priateľov a ničí nových nepriateľov."
+   },
+   {
+    "id": "tt2861424:6:1",
+    "title": "Solarickovia",
+    "season": 6,
+    "episode": 1,
+    "overview": "Rick a Morty uviazli vo vesmíre a vznášajú sa medzi troskami pevnosti. Podarí sa im dať sa znova dohromady?"
+   },
+   {
+    "id": "tt2861424:6:2",
+    "title": "Dobre prežitý Mort",
+    "season": 6,
+    "episode": 2,
+    "overview": "Morty je uväznený a Rick ho chce zachrániť. Aby to to dokázal, musí Summer postupovať ako vo filme Smrtonosná pasca, ktorý však nikdy nevidela!"
+   },
+   {
+    "id": "tt2861424:6:3",
+    "title": "Dvojinštinkt Beth",
+    "season": 6,
+    "episode": 3,
+    "overview": "Smithovci oslavujú jeden zo svojich najobľúbenejších sviatkov, zatiaľ čo Summer a Morty sa venujú svojej novej ultrarealistickej hernej konzole."
+   },
+   {
+    "id": "tt2861424:6:4",
+    "title": "Nočná rodina",
+    "season": 6,
+    "episode": 4,
+    "overview": "Rodina zistí, že Rick používa novú technológiu, ktorú chcú aj vyskúšať. Čoskoro nastane chaos v štýle Ricka a Mortyho."
+   },
+   {
+    "id": "tt2861424:6:5",
+    "title": "NezvRickný Smithsud",
+    "season": 6,
+    "episode": 5,
+    "overview": "Členovia rodiny Smithovcov jedia v čínskej reštaurácii a navzájom si čítajú predpovede zo svojich sušienok šťastia. Jerry prečíta svoj odkaz..."
+   },
+   {
+    "id": "tt2861424:6:6",
+    "title": "JuRICKý Mort",
+    "season": 6,
+    "episode": 6,
+    "overview": "Zrazu sa vracajú dávni vládcovia Zeme. Ponúkajú skvelé argumenty pre zmenu spôsobu podnikania v spoločnosti, ale Rick sa s tým nemieni zmieriť."
+   },
+   {
+    "id": "tt2861424:6:7",
+    "title": "Omortená VesMeta",
+    "season": 6,
+    "episode": 7,
+    "overview": "Rick a Morty sú zmätení. Spomínajú na svoje minulé dobrodružstvá, ktoré ich priviedli k stretu s dávnym nepriateľom."
+   },
+   {
+    "id": "tt2861424:6:8",
+    "title": "Prečúraj si to",
+    "season": 6,
+    "episode": 8,
+    "overview": "Na scéne sa objavuje stále viac smiešnych postáv a Rick je vyčerpaný z toho, že sa s nimi musí vysporiadať. Čo to znamená?"
+   },
+   {
+    "id": "tt2861424:6:9",
+    "title": "Rick na dvore kráľa Mortuša",
+    "season": 6,
+    "episode": 9,
+    "overview": "Pokiaľ vám Rick povie, aby ste niečo nerobili, nerobte to. Morty netuší, do čoho ide, keď dostane darček od náhodného cudzinca na ulici."
+   },
+   {
+    "id": "tt2861424:6:10",
+    "title": "Ricknočné Mortiny",
+    "season": 6,
+    "episode": 10,
+    "overview": "Morty si vždy prial nájsť pod stromčekom jeden konkrétny darček, ale nikdy ho nedostal."
+   },
+   {
+    "id": "tt2861424:7:1",
+    "title": "Ako si Prťko zas poriadne naprdel",
+    "season": 7,
+    "episode": 1,
+    "overview": "Rick sa snaží pomôcť starému priateľovi postaviť sa späť na vlastné nohy."
+   },
+   {
+    "id": "tt2861424:7:2",
+    "title": "Pasca na Jerricka",
+    "season": 7,
+    "episode": 2,
+    "overview": "Rick učí Jerryho, že musí pracovať rozumnejšie, nie tvrdšie."
+   },
+   {
+    "id": "tt2861424:7:3",
+    "title": "Air Force Wong",
+    "season": 7,
+    "episode": 3,
+    "overview": "Rick a prezident sa do toho opäť oprú."
+   },
+   {
+    "id": "tt2861424:7:4",
+    "title": "Žeby Amort?",
+    "season": 7,
+    "episode": 4,
+    "overview": "Rick sa s rodinou podelí o svoj tajný recept."
+   },
+   {
+    "id": "tt2861424:7:5",
+    "title": "Nezmortyknutý",
+    "season": 7,
+    "episode": 5,
+    "overview": "Rick a Morty sa zaseknú na projekte."
+   },
+   {
+    "id": "tt2861424:7:6",
+    "title": "Chráň si svoj žimort",
+    "season": 7,
+    "episode": 6,
+    "overview": "Morty je podrobený kontrole."
+   },
+   {
+    "id": "tt2861424:7:7",
+    "title": "Summer na neprericknutie",
+    "season": 7,
+    "episode": 7,
+    "overview": "Summer a Morty trávia čas s priateľmi."
+   },
+   {
+    "id": "tt2861424:7:8",
+    "title": "Vzbura numerikónov: vo filme",
+    "season": 7,
+    "episode": 8,
+    "overview": "Matematika je ťažká. Záchrana vesmíru je ešte náročnejšia."
+   },
+   {
+    "id": "tt2861424:7:9",
+    "title": "Mort: Ragnarick",
+    "season": 7,
+    "episode": 9,
+    "overview": "Rick hľadá nekonečno. Morty sa mu snaží pomôcť."
+   },
+   {
+    "id": "tt2861424:7:10",
+    "title": "Fear No Mort",
+    "season": 7,
+    "episode": 10,
+    "overview": "Znudení Rick a Morty hľadajú desivé vzrušenie."
+   },
+   {
+    "id": "tt2861424:8:1",
+    "title": "Nejhorší obavy Summer",
+    "season": 8,
+    "episode": 1,
+    "overview": "Rick sa snaží viesť deti k disciplíne."
+   },
+   {
+    "id": "tt2861424:8:2",
+    "title": "ValkRickýra",
+    "season": 8,
+    "episode": 2,
+    "overview": "Space Beth potrebuje pomoc v práci."
+   },
+   {
+    "id": "tt2861424:8:3",
+    "title": "Rick, Mort a ošklivý",
+    "season": 8,
+    "episode": 3,
+    "overview": "Morty stratí svoj fidget spinner."
+   },
+   {
+    "id": "tt2861424:8:4",
+    "title": "Poslední pokušení Jerryho",
+    "season": 8,
+    "episode": 4,
+    "overview": "Smithovci sa naučia význam Veľkej noci."
+   },
+   {
+    "id": "tt2861424:8:5",
+    "title": "Cryo Mort a Rickver",
+    "season": 8,
+    "episode": 5,
+    "overview": "Kryolod loď je pripravená."
+   },
+   {
+    "id": "tt2861424:8:6",
+    "title": "PoRickuhodný případ Bethjamin Buttonové",
+    "season": 8,
+    "episode": 6,
+    "overview": "Beth a Space Beth sú nostalgické."
+   },
+   {
+    "id": "tt2861424:8:7",
+    "title": "HoRickší už to nebude",
+    "season": 8,
+    "episode": 7,
+    "overview": "Rick a Morty dobývajú Hollywood."
+   },
+   {
+    "id": "tt2861424:8:8",
+    "title": "Země nomortů",
+    "season": 8,
+    "episode": 8,
+    "overview": "Jerry sa vydáva na cestu."
+   },
+   {
+    "id": "tt2861424:8:9",
+    "title": "Tři kluci a nemortně",
+    "season": 8,
+    "episode": 9,
+    "overview": "Jerry sa vydáva na cestu."
+   },
+   {
+    "id": "tt2861424:8:10",
+    "title": "PiRick silnic",
+    "season": 8,
+    "episode": 10,
+    "overview": "Beth drží svoju rodinu pohromade."
+   },
+   {
+    "id": "tt2861424:9:1",
+    "title": "Na Mortym je niečo zvláštne",
+    "season": 9,
+    "episode": 1,
+    "overview": "Rick sa cíti osamelo, broh. Morty sa bojí bokoviek."
+   },
+   {
+    "id": "tt2861424:9:2",
+    "title": "⁨Rickove dni, sedem nocí",
+    "season": 9,
+    "episode": 2,
+    "overview": "Skús byť Rickom stále, broh."
+   },
+   {
+    "id": "tt2861424:9:3",
+    "title": "Rick-fu mela",
+    "season": 9,
+    "episode": 3,
+    "overview": "Kým si nerobil machra v Trader Joe’s, nežil si, broh."
+   },
+   {
+    "id": "tt2861424:9:4",
+    "title": "⁨Kadiaľ tečie Rick",
+    "season": 9,
+    "episode": 4,
+    "overview": "Pamätať si heslá je ťažké, broh. Špeciálne znaky, broh."
+   },
+   {
+    "id": "tt2861424:9:5",
+    "title": "⁨Jerryho kamoš",
+    "season": 9,
+    "episode": 5,
+    "overview": "Najlepší priateľ človeka, broh."
+   },
+   {
+    "id": "tt2861424:9:6",
+    "title": "Rickacia hlava",
+    "season": 9,
+    "episode": 6,
+    "overview": "Rickov žalúdok zúri, broh. Ale jedlo aj pitie sú tu bez obmedzenia, broh!"
+   },
+   {
+    "id": "tt2861424:9:7",
+    "title": "MortGully: Posledný Rickoprales",
+    "season": 9,
+    "episode": 7,
+    "overview": "Rick a Morty sa musia vyvíjať, broh."
+   },
+   {
+    "id": "tt2861424:9:8",
+    "title": "Rickviem za Mortyho sen",
+    "season": 9,
+    "episode": 8,
+    "overview": "Nehýb sa, broh. Budeš z toho pekný, broh."
+   },
+   {
+    "id": "tt2861424:9:9",
+    "title": "Pozdravte svojich Mortov",
+    "season": 9,
+    "episode": 9,
+    "overview": "Morty a Summer idú do tábora. Beth a Jerry sú sami doma."
+   },
+   {
+    "id": "tt2861424:9:10",
+    "title": "Pole snov",
+    "season": 9,
+    "episode": 10,
+    "overview": "Rick a Morty sa ocitnú v absurdnom dobrodružstve, v ktorom sa hranica medzi realitou a fantáziou poriadne rozmaže. Zdanlivo obyčajná situácia sa čoskoro zmení na poriadny chaos."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "id": "tt32093575",
+  "type": "movie",
+  "name": "Scary Movie",
+  "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+  "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+  "releaseInfo": "2026",
+  "imdbRating": 4.8,
+  "genres": [
+   "Komédia",
+   "Horor"
+  ],
+  "runtime": "95 min"
+ }
+}

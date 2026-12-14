@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "id": "tt8420184",
+  "type": "series",
+  "name": "The Last Dance",
+  "poster": "https://images.justwatch.com/poster/337323144/s332/The-Last-Dance.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/177080914/s1920/The-Last-Dance.jpg",
+  "description": "Michael Jordan zählt unbestritten zu den größten Ikonen, die der Basketball je zu bieten hatte. Diese zehnteilige Dokumentation blickt zurück auf die legendäre Saison 1997/​98, als Michael Jordan gemeinsam mit seinen Chicago Bulls den sechsten NBA-Titel innerhalb von acht Jahren anstrebte. Dabei greift die Doku auch auf bislang unveröffentlichtes Videomaterial zurück, das einen neuen Blick hinter die Kulissen des erfolgreichsten Basketballteams der 90er ermöglicht.",
+  "releaseInfo": "2020",
+  "imdbRating": 9,
+  "genres": [
+   "Dokumentárny",
+   "Historický",
+   "Športový"
+  ],
+  "runtime": "50 min",
+  "videos": [
+   {
+    "id": "tt8420184:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Rückblenden bieten Einblicke in Michael Jordans College-Tage und Anfänge bei der NBA. Die Bulls fahren trotz der Spannungen mit Jerry Krause vor Saisonbeginn nach Paris."
+   },
+   {
+    "id": "tt8420184:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Scottie Pippen avanciert von einer unbekannten Größe zu einem der besten Spieler in der NBA. Jordans frühe Verletzung schürt Misstrauen beim Management der Chicago Bulls."
+   },
+   {
+    "id": "tt8420184:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dennis Rodman verhilft dem Team zum Sieg, sorgt aber abseits des Spielfeldes für Konflikte. Die Pistons sind für die Bulls Ende der 80er ein ernst zu nehmender Gegner."
+   },
+   {
+    "id": "tt8420184:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Phil Jacksons einzigartige Philosophie katapultiert die Chicago Bulls auf die nächste Ebene. Nach einem Sieg über Detroit rückt der NBA-Titel endlich in greifbare Nähe."
+   },
+   {
+    "id": "tt8420184:1:5",
+    "title": "Episode 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Von der Schuhmarke Air Jordan über den „Be Like Mike“-Werbespot bis hin zum NBA-Finale 1992 und Olympia – Michael Jordan ist eine einzigartige kulturelle Ikone."
+   },
+   {
+    "id": "tt8420184:1:6",
+    "title": "Episode 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Obwohl Enthüllungen aus einem Buch und Glücksspieleskapaden Jordans Ruf schwer zusetzen, kämpft er im Jahr 1993 für den dritten Titelsieg in Folge."
+   },
+   {
+    "id": "tt8420184:1:7",
+    "title": "Episode 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Michael Jordan zieht sich nach dem Tod seines Vaters 1993 aus der NBA zurück und wechselt zum Baseball. Fortan ist Scottie Pippen bei den Chicago Bulls die Nummer 1."
+   },
+   {
+    "id": "tt8420184:1:8",
+    "title": "Episode 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "Michael Jordans Rückkehr verleiht den Bulls, der Stadt und der NBA neue Energie. Doch nach einer Playoff-Niederlage 1995 muss Jordan härter trainieren als je zuvor."
+   },
+   {
+    "id": "tt8420184:1:9",
+    "title": "Episode 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "1997 werden die Chicago Bulls von Utah und 1998 von Indiana herausgefordert. Rollenspieler Steve Kerr hinterlässt seine Spuren in der Dynastie."
+   },
+   {
+    "id": "tt8420184:1:10",
+    "title": "Episode 10",
+    "season": 1,
+    "episode": 10,
+    "overview": "Ausgelaugt bringen die Bulls ihren „letzten Tanz“ mit einer sechsten Meisterschaft zu Ende. Michael Jordan, Phil Jackson und Co. erinnern sich an das Ende einer Ära."
+   }
+  ]
+ }
+}

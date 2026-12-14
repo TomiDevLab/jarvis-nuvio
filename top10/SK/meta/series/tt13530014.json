@@ -1,0 +1,937 @@
+{
+ "meta": {
+  "id": "tt13530014",
+  "type": "series",
+  "name": "Signs of a Psychopath",
+  "poster": "https://images.justwatch.com/poster/204095638/s332/signs-of-a-psychopath.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/306917241/s1920/signs-of-a-psychopath.jpg",
+  "description": "Psychopati sa snažia vydávať za normálnych ľudí, ale odhaľujú sa prostredníctvom vlastných slov, poznávacích znamení a často aj zločinných činov.",
+  "releaseInfo": "2020",
+  "imdbRating": 7.5,
+  "genres": [
+   "Krimi",
+   "Dokumentárny"
+  ],
+  "runtime": "28 min",
+  "videos": [
+   {
+    "id": "tt13530014:1:1",
+    "title": "Naháňajte ma",
+    "season": 1,
+    "episode": 1,
+    "overview": "Polícia nájde na mieste činu zavraždenej 50-ročnej matky posmešný odkaz."
+   },
+   {
+    "id": "tt13530014:1:2",
+    "title": "Do lesa o polnoci",
+    "season": 1,
+    "episode": 2,
+    "overview": "Zvrátený vrah ukončí životy niekoľkých miestnych obyvateľov v malebnej dedinke v štáte Maine."
+   },
+   {
+    "id": "tt13530014:1:3",
+    "title": "Nie som monštrum, ktorým som bol",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dvadsaťšesťročný muž, ktorý pred dvanástimi rokmi zabil svojho najlepšieho priateľa, žiada o zníženie trestu."
+   },
+   {
+    "id": "tt13530014:1:4",
+    "title": "Kde rastie zlo",
+    "season": 1,
+    "episode": 4,
+    "overview": "Mladý muž požiada o pomoc pri vyšetrovaní brutálnej vraždy, ale možno vie viac, ako si myslia."
+   },
+   {
+    "id": "tt13530014:1:5",
+    "title": "Vykopal som dieru a pomodlil sa",
+    "season": 1,
+    "episode": 5,
+    "overview": "Zmizne tehotná žena so synom a polícia vypočúva jej bývalého milenca, u ktorého sa zistí, že je násilník."
+   },
+   {
+    "id": "tt13530014:1:6",
+    "title": "Volala moje meno",
+    "season": 1,
+    "episode": 6,
+    "overview": "Polícia pátra po posledných krokoch dievčaťa, ktoré sa nevrátilo zo školy domov."
+   },
+   {
+    "id": "tt13530014:1:7",
+    "title": "Ja som zlo",
+    "season": 1,
+    "episode": 7,
+    "overview": "Vyšetrovatelia sa obávajú, že spolubývajúca nezvestnej ženy by mohla byť vzácna psychopatka."
+   },
+   {
+    "id": "tt13530014:1:8",
+    "title": "Teraz ma ukladajú spať - časť 1",
+    "season": 1,
+    "episode": 8,
+    "overview": "Odsúdený na smrť John Hummel súhlasí s posledným rozhovorom niekoľko týždňov pred popravou."
+   },
+   {
+    "id": "tt13530014:1:9",
+    "title": "Ukladajú ma spať - časť 2",
+    "season": 1,
+    "episode": 9,
+    "overview": "Odsúdenec na smrť John Hummel súhlasí s posledným rozhovorom niekoľko týždňov pred popravou."
+   },
+   {
+    "id": "tt13530014:2:1",
+    "title": "Ja za to nemôžem",
+    "season": 2,
+    "episode": 1,
+    "overview": "Vydatá žena sa domnieva, že spáchala dokonalý zločin. Netuší, ako veľmi sa mýli."
+   },
+   {
+    "id": "tt13530014:2:2",
+    "title": "Fantázie nad rodinou",
+    "season": 2,
+    "episode": 2,
+    "overview": "Posadnutosť muža modelkou z internetovej kamery vedie k brutálnym vraždám nevinnej rodiny."
+   },
+   {
+    "id": "tt13530014:2:3",
+    "title": "Asi nemám žiadne svedomie",
+    "season": 2,
+    "episode": 3,
+    "overview": "Sériový vrah sa na nahrávke chváli, že znásilnil a uškrtil osem mladých žien."
+   },
+   {
+    "id": "tt13530014:2:4",
+    "title": "Psychopatický denník",
+    "season": 2,
+    "episode": 4,
+    "overview": "Zmizne študent a polícia narazí na nebezpečný milostný trojuholník, do ktorého sú zapletení najlepší priatelia."
+   },
+   {
+    "id": "tt13530014:2:5",
+    "title": "Mám pre vás prekvapenie",
+    "season": 2,
+    "episode": 5,
+    "overview": "Bezcitný tínedžerský vrah zo Stredozápadu dokazuje, že zlo nemá vekové hranice."
+   },
+   {
+    "id": "tt13530014:2:6",
+    "title": "Len ak je v tom niečo pre mňa",
+    "season": 2,
+    "episode": 6,
+    "overview": "Polícia uzavrie bizarnú dohodu so sériovým vrahom, aby vyriešila niekoľko prípadov nezvestných osôb."
+   },
+   {
+    "id": "tt13530014:2:19",
+    "title": "Epizóda 19",
+    "season": 2,
+    "episode": 19,
+    "overview": "An alcohol-related car accident in Michigan leads police to a monstrous psychopath."
+   },
+   {
+    "id": "tt13530014:3:1",
+    "title": "Stalker",
+    "season": 3,
+    "episode": 1,
+    "overview": "V Texase bezcitný strelec zastrelí mladý nevinný pár, čo má zničujúce následky."
+   },
+   {
+    "id": "tt13530014:3:2",
+    "title": "Dobré dievča",
+    "season": 3,
+    "episode": 2,
+    "overview": "Vniknutie do domu vo veľkom kanadskom meste vedie k odhaleniu šokujúceho dvojitého života istej ženy."
+   },
+   {
+    "id": "tt13530014:3:3",
+    "title": "Urobiť jej smrteľnú škodu",
+    "season": 3,
+    "episode": 3,
+    "overview": "V Baton Rouge v Louisiane sadistický sériový vrah v priebehu desiatich rokov zmasakruje osem žien."
+   },
+   {
+    "id": "tt13530014:3:4",
+    "title": "Zabil som ho. Bum. Bum.",
+    "season": 3,
+    "episode": 4,
+    "overview": "Polícia nájde mŕtveho otca dvoch detí a vypočuje jeho rodinu, ale jeden člen chýba."
+   },
+   {
+    "id": "tt13530014:3:5",
+    "title": "Stretol si anjela smrti",
+    "season": 3,
+    "episode": 5,
+    "overview": "Zmiznutie absolventa vysokej školy privedie políciu na stopu šialeného monštra."
+   },
+   {
+    "id": "tt13530014:3:6",
+    "title": "Som len chorý vrah",
+    "season": 3,
+    "episode": 6,
+    "overview": "Vo Vermonte sa muž udá za lúpež, ale ďalšie zločiny, ku ktorým sa prizná, sú oveľa horšie."
+   },
+   {
+    "id": "tt13530014:3:7",
+    "title": "Epizóda 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "A man crashes into the back of a woman's vehicle early one morning. Officers respond to the scene only to find her car abandoned. Witnesses point to the other driver, and detectives are horrified to discover a sadistic psychopath who admits to murder."
+   },
+   {
+    "id": "tt13530014:3:8",
+    "title": "Epizóda 8",
+    "season": 3,
+    "episode": 8,
+    "overview": "Police find a father of two dead and interview his family, but one member is missing."
+   },
+   {
+    "id": "tt13530014:4:1",
+    "title": "Každý má rozsudok smrti",
+    "season": 4,
+    "episode": 1,
+    "overview": "Sadistický \" Tourniquet Killer\" v cele smrti poskytne posledný rozhovor pred popravou."
+   },
+   {
+    "id": "tt13530014:4:2",
+    "title": "Diabolská matka",
+    "season": 4,
+    "episode": 2,
+    "overview": "Diabolská matka tvrdí, že nevie, ako zomreli jej deti, ale pozná pravdu."
+   },
+   {
+    "id": "tt13530014:4:3",
+    "title": "Boh ma chcel použiť",
+    "season": 4,
+    "episode": 3,
+    "overview": "Zdravotná sestra sa prizná k hrôzam, ktoré bežne páchala na mnohých starších pacientoch v Kanade."
+   },
+   {
+    "id": "tt13530014:4:4",
+    "title": "Väčšinu ľudí by strašilo",
+    "season": 4,
+    "episode": 4,
+    "overview": "Vražedné vyčíňanie neúspešného herca sa stane živnou pôdou pre jeho vystúpenie pri policajnom výsluchu."
+   },
+   {
+    "id": "tt13530014:4:5",
+    "title": "Vedela som, že žije sama",
+    "season": 4,
+    "episode": 5,
+    "overview": "Muž z Burlington Township v New Jersey zabije svoju priateľku, ale prezradí, že nie je jeho prvou obeťou."
+   },
+   {
+    "id": "tt13530014:4:6",
+    "title": "Predstieranie",
+    "season": 4,
+    "episode": 6,
+    "overview": "Muž z Orlanda na Floride predstiera psychózu, aby sa vyhol zodpovednosti za vraždu svojej bývalej priateľky."
+   },
+   {
+    "id": "tt13530014:4:7",
+    "title": "Niekedy sa ľudia zastrelia",
+    "season": 4,
+    "episode": 7,
+    "overview": "Sedemnásťročný mladík sa vydá na smrtiaci výlet, ktorý odhalí psychopata číhajúceho v jeho vnútri."
+   },
+   {
+    "id": "tt13530014:4:8",
+    "title": "Volám ho monštrum",
+    "season": 4,
+    "episode": 8,
+    "overview": "Z autonehody na michiganskej diaľnici sa vykľuje zákerný vražedný plán."
+   },
+   {
+    "id": "tt13530014:4:9",
+    "title": "Epizóda 9",
+    "season": 4,
+    "episode": 9,
+    "overview": "In rural Wilno, Ontario a vigilante leaves his home on a mission to confront three women who have rejected him over the years. His confession gives investigators picture of a cold-hearted psychopath with a long history of abusing women."
+   },
+   {
+    "id": "tt13530014:4:10",
+    "title": "Nie je medzi živými",
+    "season": 4,
+    "episode": 10,
+    "overview": "Narušený vzťah sa zmení na temný a smrteľný, keď sa jeden muž chce pomstiť novej láske svojej bývalej priateľky."
+   },
+   {
+    "id": "tt13530014:4:18",
+    "title": "Epizóda 18",
+    "season": 4,
+    "episode": 18,
+    "overview": "A misogynistic psychopath believes God supports him in his murderous quest for vengeance against three women who stood up to his abusive treatment; a meek nurse claims God uses her to commit hideous crimes that leave eight elderly patients dead."
+   },
+   {
+    "id": "tt13530014:4:20",
+    "title": "Epizóda 20",
+    "season": 4,
+    "episode": 20,
+    "overview": "A wannabe celebrity hunts humans like a self-proclaimed wolf on the prowl, and when he finally satiates his hunger for murder, four innocent people lose their lives; a twisted teen takes a midnight road trip, laughing as he kills two store workers."
+   },
+   {
+    "id": "tt13530014:5:1",
+    "title": "Hádam sa môj život skončil",
+    "season": 5,
+    "episode": 1,
+    "overview": "Muž podozrivý zo zabitia svojej matky sprostredkuje polícii svoj mrazivý príbeh vraždy."
+   },
+   {
+    "id": "tt13530014:5:2",
+    "title": "Bol som v zóne",
+    "season": 5,
+    "episode": 2,
+    "overview": "Podozrivá nehoda dodávky v Severnej Dakote odhalí zákerného psychopata, ktorý vie zabíjať."
+   },
+   {
+    "id": "tt13530014:5:3",
+    "title": "Chcelo to niekoho zabiť",
+    "season": 5,
+    "episode": 3,
+    "overview": "Texaský odložený prípad vraždy sa rozhorí, keď narušený tínedžer predloží desivé vyhlásenie."
+   },
+   {
+    "id": "tt13530014:5:4",
+    "title": "Teplo zničí",
+    "season": 5,
+    "episode": 4,
+    "overview": "Nemilosrdný floridský vrah manželky odhalí, že má v skrini viac ako jedného kostlivca."
+   },
+   {
+    "id": "tt13530014:5:5",
+    "title": "Peklo, na ktoré sa teší",
+    "season": 5,
+    "episode": 5,
+    "overview": "Muž, ktorý \"náhodne\" zabil svojho najlepšieho kamaráta, sa prizná, že je sériový vrah."
+   },
+   {
+    "id": "tt13530014:5:6",
+    "title": "Chcel som, aby to počula",
+    "season": 5,
+    "episode": 6,
+    "overview": "Polícia odhalí diabolskú túžbu muža pomstiť sa svojej priateľke a jej matke."
+   },
+   {
+    "id": "tt13530014:5:7",
+    "title": "Teplo zničí",
+    "season": 5,
+    "episode": 7,
+    "overview": "Nemilosrdný floridský vrah manželky odhalí, že má v skrini viac ako jedného kostlivca."
+   },
+   {
+    "id": "tt13530014:5:8",
+    "title": "Dámy na prvom mieste",
+    "season": 5,
+    "episode": 8,
+    "overview": "Psychopatický syn využíva svojich starých rodičov - a potom ich pripraví o život."
+   },
+   {
+    "id": "tt13530014:5:9",
+    "title": "V mojej dodávke som agresor",
+    "season": 5,
+    "episode": 9,
+    "overview": "Zatknutie pri krádeži auta sa zmení na mrazivé priznanie psychopata k vražde."
+   },
+   {
+    "id": "tt13530014:5:10",
+    "title": "Som choré šteňa",
+    "season": 5,
+    "episode": 10,
+    "overview": "Floridský kňaz zaplatí najvyššiu cenu za to, že sa odvážil pomôcť skazenému bývalému väzňovi."
+   },
+   {
+    "id": "tt13530014:5:11",
+    "title": "Ako rozpoznať psychopata",
+    "season": 5,
+    "episode": 11,
+    "overview": "Rysy psychopatie sa skrývajú v každom z nás, ale u koho sa zvrtnú na násilie?"
+   },
+   {
+    "id": "tt13530014:5:12",
+    "title": "Epizóda 12",
+    "season": 5,
+    "episode": 12,
+    "overview": "Both of these cases were previously aired on this series in January and February 2023, both as hour-long stories. For this installment, the cases are edited and combined into two 30-minute segments. STORY 1. July 6, 2012, Bismarck, North Dakota: A crash on a North Dakota highway leaves the passenger Lee Clay, age 40, dead. The driver, John Clark Bridges, age 38, claim... Read all"
+   },
+   {
+    "id": "tt13530014:5:13",
+    "title": "Epizóda 13",
+    "season": 5,
+    "episode": 13,
+    "overview": "Both of these cases were previously aired on this series in February 2023 as 'Heat Will Destroy' and March 2022 as 'I Call Him Monster'. The stories were both single-story, hour-long presentations. For this installment, the two hour-long cases have been edited to two 30-minute segments. STORY 1. This installment details the murders of James Barnes of Florida. In Decem... Read all"
+   },
+   {
+    "id": "tt13530014:5:14",
+    "title": "Epizóda 14",
+    "season": 5,
+    "episode": 14,
+    "overview": "Both of these cases were previously aired on this series in February 2023 as 'I Wanted Her to Hear It' and 'Hell to Look Forward to'. The stories were both single-story, hour-long presentations. For this installment, the two hour-long cases have been edited to two 30-minute segments. STORY 1. September 30, 2009, Scarborough Drive, Egg Harbor Township, New Jersey: Nich... Read all"
+   },
+   {
+    "id": "tt13530014:5:15",
+    "title": "Epizóda 15",
+    "season": 5,
+    "episode": 15,
+    "overview": "Police find a 17-year-old Makia Coney's body in a ditch with two gunshot wounds. The investigation centers on two friends claiming her death was an accident. However, detectives uncover it was a thrill kill carried out by evil psychopaths."
+   },
+   {
+    "id": "tt13530014:5:16",
+    "title": "Epizóda 16",
+    "season": 5,
+    "episode": 16,
+    "overview": "Both of these cases were previously aired on this series in January and February 2023 as 'I'm a Sick Puppy' and 'It Wanted to Kill Somebody'. The stories were both single-story, hour-long presentations. For this installment, the two hour-long cases have been edited to two 30-minute segments. STORY 1. When a Catholic priest, Reverend Father Rene Wayne Robert, age 71, o... Read all"
+   },
+   {
+    "id": "tt13530014:5:17",
+    "title": "Epizóda 17",
+    "season": 5,
+    "episode": 17,
+    "overview": "Milford, New Hampshire reels after police arrest teenagers for robbing and murdering 42-year-old Kimberly Cates and maiming her 11-year-old daughter. Detectives uncover two suspects who are not ordinary criminals but sadistic psychopaths."
+   },
+   {
+    "id": "tt13530014:5:18",
+    "title": "Epizóda 18",
+    "season": 5,
+    "episode": 18,
+    "overview": "During a police interrogation for a man's murder, the suspect makes a jarring confession; a car thief makes a startling admission of murder, the details of which prove that he had no mercy for the victim."
+   },
+   {
+    "id": "tt13530014:5:19",
+    "title": "Epizóda 19",
+    "season": 5,
+    "episode": 19,
+    "overview": "A woman finds her elderly brother dead in his bedroom with his throat slashed; uncovering the truth poses a challenge for detectives, as the individual responsible for killing him is a manipulative psychopath who craftily deflects blame."
+   },
+   {
+    "id": "tt13530014:5:20",
+    "title": "Epizóda 20",
+    "season": 5,
+    "episode": 20,
+    "overview": "A racially motivated serial killer on death row who targeted civil rights leader Vernon Jordan and pornography publisher Larry Flynt confesses to additional unsolved murders with the help of a shrewd female prosecutor."
+   },
+   {
+    "id": "tt13530014:5:21",
+    "title": "Epizóda 21",
+    "season": 5,
+    "episode": 21,
+    "overview": "Investigators search a farm for a missing man and find a human leg bone on the property; the owner, Susan Monica, admits that her pigs ate her tenant alive, and he's not the only victim; Monica despises humans but loves her pigs."
+   },
+   {
+    "id": "tt13530014:6:1",
+    "title": "Niečo, čo by urobil muž",
+    "season": 6,
+    "episode": 1,
+    "overview": "Hrozná vražda staršieho muža v Illinois privedie detektívov na stopu zákernej psychopatky."
+   },
+   {
+    "id": "tt13530014:6:2",
+    "title": "Hej, pozri, som sériový vrah",
+    "season": 6,
+    "episode": 2,
+    "overview": "Rasovo motivovaný sériový vrah sa prizná k viacerým nevyriešeným vraždám zo 70. a 80. rokov."
+   },
+   {
+    "id": "tt13530014:6:3",
+    "title": "Raňajkovať na ňom",
+    "season": 6,
+    "episode": 3,
+    "overview": "Nemilosrdná psychopatka má záľubu v kŕmení prasiat svojimi obeťami."
+   },
+   {
+    "id": "tt13530014:6:4",
+    "title": "Nevedel, že som tam bola",
+    "season": 6,
+    "episode": 4,
+    "overview": "Svedok smrteľnej streľby na bežca rozpráva detektívom veľmi zvláštny príbeh."
+   },
+   {
+    "id": "tt13530014:6:5",
+    "title": "Myslel si, že sme kamaráti",
+    "season": 6,
+    "episode": 5,
+    "overview": "Muž z posledných síl volá na tiesňovú linku 911 a po príchode na miesto ho nájdu brutálne zavraždeného, 59-krát bodnutého."
+   },
+   {
+    "id": "tt13530014:6:6",
+    "title": "Stále mi na nej záleží",
+    "season": 6,
+    "episode": 6,
+    "overview": "Mladá žena leží mŕtva a jej milenec trpí strelným zranením 500 míľ od nej."
+   },
+   {
+    "id": "tt13530014:6:7",
+    "title": "Deti budú deťmi",
+    "season": 6,
+    "episode": 7,
+    "overview": "Polícia nájde v priekope mŕtve telo 17-ročnej ženy s dvoma strelnými ranami. Vyšetrovanie sa sústredí na okolie obete."
+   },
+   {
+    "id": "tt13530014:6:8",
+    "title": "Zámienka niekoho zabiť",
+    "season": 6,
+    "episode": 8,
+    "overview": "Zvrhlí tínedžeri napadnú nič netušiacu matku a dcéru, ktoré spia vo svojom dome v New Hampshire."
+   },
+   {
+    "id": "tt13530014:6:9",
+    "title": "Taký som sa rozhodol byť",
+    "season": 6,
+    "episode": 9,
+    "overview": "Zákerný bábkoherec láka ženy do smrtiaceho sveta sexuálneho vykorisťovania."
+   },
+   {
+    "id": "tt13530014:6:10",
+    "title": "Smrtiace ženy",
+    "season": 6,
+    "episode": 10,
+    "overview": "Odborníci skúmajú jedinečné vlastnosti psychopatických vrahov a skúmajú ich desivé zločiny."
+   },
+   {
+    "id": "tt13530014:7:1",
+    "title": "Nie som váš typický vrah",
+    "season": 7,
+    "episode": 1,
+    "overview": "Šialená študentka tvrdí, že zabila svojho násilného priateľa v sebaobrane."
+   },
+   {
+    "id": "tt13530014:7:2",
+    "title": "Rodina je na prvom mieste",
+    "season": 7,
+    "episode": 2,
+    "overview": "Na halloweenske ráno tínedžer náhodne zabije svoju matku a otca."
+   },
+   {
+    "id": "tt13530014:7:3",
+    "title": "Bolo to šialenstvo",
+    "season": 7,
+    "episode": 3,
+    "overview": "Tínedžer rozohráva svoje sadistické predstavy o vražde na nevedom tulákovi."
+   },
+   {
+    "id": "tt13530014:7:4",
+    "title": "Monštrum tam vždy bolo",
+    "season": 7,
+    "episode": 4,
+    "overview": "Operátor na linke 911 prijme znepokojivý hovor od problémového študenta kulinárstva po tom, čo v spánku zavraždil rodinu svojho spolužiaka."
+   },
+   {
+    "id": "tt13530014:7:5",
+    "title": "Hovorím vám, že som nebezpečný",
+    "season": 7,
+    "episode": 5,
+    "overview": "V Strafforde v štáte Missouri ovládajúci manžel zavraždí svoju chorú manželku a jej rodičov."
+   },
+   {
+    "id": "tt13530014:7:6",
+    "title": "Koledoval si o to",
+    "season": 7,
+    "episode": 6,
+    "overview": "Ovdovená žena láka zraniteľných mladých mužov do svojho domu hrôzy v New Hampshire."
+   },
+   {
+    "id": "tt13530014:7:7",
+    "title": "Uistite sa, že máte moju dobrú stranu",
+    "season": 7,
+    "episode": 7,
+    "overview": "Incident na ceste sa stane smrteľným pre staršieho muža v rukách psychopatického tínedžera."
+   },
+   {
+    "id": "tt13530014:7:8",
+    "title": "Som ten najpodivnejší chlap",
+    "season": 7,
+    "episode": 8,
+    "overview": "Matka pomáha chytiť vlastného syna po tom, čo sa priznal, že zabil dvoch mladých chlapcov."
+   },
+   {
+    "id": "tt13530014:7:9",
+    "title": "Väzby, ktoré spájajú",
+    "season": 7,
+    "episode": 9,
+    "overview": "Odborníci skúmajú znepokojujúce prípady psychopatických vrahov známych ako „ničitelia rodiny“."
+   },
+   {
+    "id": "tt13530014:8:1",
+    "title": "Niečo milujem, tak to zabijem",
+    "season": 8,
+    "episode": 1,
+    "overview": "Sadistická mladá žena z Wisconsinu zmasakruje svojho bývalého priateľa a potom brutálne pošpiní jeho telo."
+   },
+   {
+    "id": "tt13530014:8:2",
+    "title": "Spal som s nožom",
+    "season": 8,
+    "episode": 2,
+    "overview": "Transplantácia 18-ročného Bismarcka v Severnej Dakote sa po náhodnom stretnutí s dvoma psychopatmi stratí."
+   },
+   {
+    "id": "tt13530014:8:3",
+    "title": "Epizóda 3",
+    "season": 8,
+    "episode": 3,
+    "overview": "A 19-year-old woman vanishes, and the suspect is a former high school classmate with whom she had been communicating days earlier. The family is weary, for the suspect has a notorious past filled with sexual deviancy and homicidal urges toward women."
+   },
+   {
+    "id": "tt13530014:8:4",
+    "title": "Jeho rodičia ma nemali radi",
+    "season": 8,
+    "episode": 4,
+    "overview": "16-ročný chlapec zo Západnej Virgínie vyvraždí svoju rodinu, aby mohol vidieť svoju priateľku."
+   },
+   {
+    "id": "tt13530014:8:5",
+    "title": "Nikdy to zo mňa nedostaneš",
+    "season": 8,
+    "episode": 5,
+    "overview": "Keď jeho žena zmizne z Jacksonu v Missouri, psychopat sa hrá na mačku a myš s detektívom"
+   },
+   {
+    "id": "tt13530014:8:6",
+    "title": "Moje pekné biele šnúrky",
+    "season": 8,
+    "episode": 6,
+    "overview": "Tulák, ktorý skrýva temnú minulosť, znásilní a zavraždí dve mladé ženy v Portlande v štáte Oregon."
+   },
+   {
+    "id": "tt13530014:8:7",
+    "title": "Neodídeš",
+    "season": 8,
+    "episode": 7,
+    "overview": "Neúspešný polygraf odhaľuje, že zdanlivo starostlivý priateľ nezvestného dievčaťa je totálny psychopat."
+   },
+   {
+    "id": "tt13530014:8:8",
+    "title": "Povedala, že jej to bolo jedno",
+    "season": 8,
+    "episode": 8,
+    "overview": "Nezvestný otec a dcéra privedú políciu k psychopatickému členovi rodiny so zvráteným plánom."
+   },
+   {
+    "id": "tt13530014:8:9",
+    "title": "Nie som čudák",
+    "season": 8,
+    "episode": 9,
+    "overview": "64-ročná babička zmizne počas rannej prechádzky a jediný podozrivý je deviantný psychopat, ktorý realizuje zvrátenú fantáziu."
+   },
+   {
+    "id": "tt13530014:8:10",
+    "title": "Zrodenie psychopata",
+    "season": 8,
+    "episode": 10,
+    "overview": "Odborníci skúmajú včasné varovné príznaky prekvitajúce u psychopatických zabijakov už od útleho veku."
+   },
+   {
+    "id": "tt13530014:8:11",
+    "title": "Epizóda 11",
+    "season": 8,
+    "episode": 11,
+    "overview": ""
+   },
+   {
+    "id": "tt13530014:9:1",
+    "title": "Epizóda 1",
+    "season": 9,
+    "episode": 1,
+    "overview": "A psychopathic son wanting control murders his middle-aged parents."
+   },
+   {
+    "id": "tt13530014:9:2",
+    "title": "Epizóda 2",
+    "season": 9,
+    "episode": 2,
+    "overview": "A vindictive psychopathic wife murders her husband."
+   },
+   {
+    "id": "tt13530014:9:3",
+    "title": "Epizóda 3",
+    "season": 9,
+    "episode": 3,
+    "overview": "After a couple's murder, police find a fantasy killing by two psychopaths."
+   },
+   {
+    "id": "tt13530014:9:4",
+    "title": "Epizóda 4",
+    "season": 9,
+    "episode": 4,
+    "overview": "Terror rocks an Ohio town when a mother, her two kids, and a close friend vanish. Fearing foul play, investigators track down the prime suspect and uncover a house of horrors. Detectives find themselves dealing with a psychopath with a bizarre obsession."
+   },
+   {
+    "id": "tt13530014:9:5",
+    "title": "Epizóda 5",
+    "season": 9,
+    "episode": 5,
+    "overview": "Police catch a break on three St. Louis cold case murders when emerging DNA technology makes a match: a 73-year-old frail man whose harmless facade is hiding a vicious individual."
+   },
+   {
+    "id": "tt13530014:9:6",
+    "title": "Epizóda 6",
+    "season": 9,
+    "episode": 6,
+    "overview": "A young man's confession to participating in a plot to murder another teenager stuns police of Ocala, Florida. As detectives dig in, they uncover a sadistic plot involving a manipulative ex-girlfriend with the desire to kill."
+   },
+   {
+    "id": "tt13530014:9:7",
+    "title": "Epizóda 7",
+    "season": 9,
+    "episode": 7,
+    "overview": "A husband becomes the prime suspect when his wife goes missing as police discovers his checkered past; lacking a body or evidence of foul play, detectives hope to gain a confession from a man they realize might be a cold-blooded psychopath."
+   },
+   {
+    "id": "tt13530014:9:8",
+    "title": "Epizóda 8",
+    "season": 9,
+    "episode": 8,
+    "overview": "A young girl disappears, and detectives find a psychopath who duped her."
+   },
+   {
+    "id": "tt13530014:9:9",
+    "title": "Epizóda 9",
+    "season": 9,
+    "episode": 9,
+    "overview": "An impulsive psychopath randomly kills a successful female executive."
+   },
+   {
+    "id": "tt13530014:9:10",
+    "title": "Epizóda 10",
+    "season": 9,
+    "episode": 10,
+    "overview": "Experts explore the anatomy of the key manipulative tactics of psychopaths."
+   },
+   {
+    "id": "tt13530014:10:1",
+    "title": "Epizóda 1",
+    "season": 10,
+    "episode": 1,
+    "overview": "Police engage in a massive manhunt to find a killer on a murder spree of revenge, taking the lives of his girlfriend, cousin, and a man he considers a father figure. Once captured, he proclaims that he simply wants to be \"heard.\""
+   },
+   {
+    "id": "tt13530014:10:2",
+    "title": "Epizóda 2",
+    "season": 10,
+    "episode": 2,
+    "overview": "Authorities grow concerned when a 25-year-old woman reports her 50-year-old father and 6-year-old daughter missing. Police discover their dead bodies and uncover the shocking truth she is a psychotic killer."
+   },
+   {
+    "id": "tt13530014:10:3",
+    "title": "Epizóda 3",
+    "season": 10,
+    "episode": 3,
+    "overview": "For over three decades, Albuquerque police struggle to solve three violent cold cases. After years of searching, the cases break wide open when officers pick up a man on a probation violation. and he soon reveals himself to be a homicidal psychopath."
+   },
+   {
+    "id": "tt13530014:10:4",
+    "title": "Epizóda 4",
+    "season": 10,
+    "episode": 4,
+    "overview": "Pensacola Police are called to the Corner Store when a killer guns down a young man in a brazen public execution in the parking lot. Police track down their suspect and find a cold-blooded psychopath without remorse."
+   },
+   {
+    "id": "tt13530014:10:5",
+    "title": "Epizóda 5",
+    "season": 10,
+    "episode": 5,
+    "overview": "When a young mother goes missing, her husband joins the search while police discover her dismembered body in a stack of bins."
+   },
+   {
+    "id": "tt13530014:10:6",
+    "title": "Epizóda 6",
+    "season": 10,
+    "episode": 6,
+    "overview": "A vehicle plows down a 75-year-old military veteran on a country road in an apparent hit-and-run. When a young man confesses to the crime, detectives quickly learn they've encountered a psychopath with an intense desire to thrill kill."
+   },
+   {
+    "id": "tt13530014:10:7",
+    "title": "Epizóda 7",
+    "season": 10,
+    "episode": 7,
+    "overview": "Detectives reveal an unrepentant psychopath capable of executing the love of his life."
+   },
+   {
+    "id": "tt13530014:10:8",
+    "title": "Epizóda 8",
+    "season": 10,
+    "episode": 8,
+    "overview": "Investigators unveil the execution of a loving family, done by a callous psychopathic killer."
+   },
+   {
+    "id": "tt13530014:10:9",
+    "title": "Epizóda 9",
+    "season": 10,
+    "episode": 9,
+    "overview": "An early morning fire inside an apartment complex reveals the dead bodies of a young woman and an infant boy."
+   },
+   {
+    "id": "tt13530014:10:10",
+    "title": "Epizóda 10",
+    "season": 10,
+    "episode": 10,
+    "overview": "Police first arrest a man for discharging a firearm and soon discover dead bodies inside his apartment."
+   },
+   {
+    "id": "tt13530014:10:11",
+    "title": "Epizóda 11",
+    "season": 10,
+    "episode": 11,
+    "overview": "Psychopaths live among us. They can be friends, family members, coworkers, or even lovers. Trying as they may to impersonate normal humans, there are always signs that reveal their true nature: calculating, narcissistic -- and sometimes, murderous."
+   },
+   {
+    "id": "tt13530014:10:12",
+    "title": "Epizóda 12",
+    "season": 10,
+    "episode": 12,
+    "overview": "Experts look at a subset of psychopaths who are motivated by their heightened sexual urges and fantasies; this subset of offenders doesn't just enact physical violence but sexual violence toward their victims and is known as the sexual psychopath"
+   },
+   {
+    "id": "tt13530014:10:13",
+    "title": "Epizóda 13",
+    "season": 10,
+    "episode": 13,
+    "overview": "A mother, her kids, and friends vanish in a bloody mystery., A slaughtered couple's son disappears. In both cases, young men toy with police, twisting facts and stalling for time. As lives hang in the balance, the truth hides behind lies."
+   },
+   {
+    "id": "tt13530014:10:14",
+    "title": "Epizóda 14",
+    "season": 10,
+    "episode": 14,
+    "overview": "Psychopaths live among us. They can be friends, family members, coworkers, or even lovers. Trying as they may to impersonate normal humans, there are always signs that reveal their true nature: calculating, narcissistic -- and sometimes, murderous."
+   },
+   {
+    "id": "tt13530014:10:15",
+    "title": "Epizóda 15",
+    "season": 10,
+    "episode": 15,
+    "overview": "A female executive's jog ends in murder. Also, DNA links a frail inmate to The Package Killer, a predator who hid women's bodies in alarming ways. As interrogations unfold, two seemingly ordinary men reveal decades of cold, predatory violence."
+   },
+   {
+    "id": "tt13530014:11:1",
+    "title": "Epizóda 1",
+    "season": 11,
+    "episode": 1,
+    "overview": "Covers a cold case in Florida involving a strangled woman and a surprise confession nearly a decade later exposing a sexual psychopath."
+   },
+   {
+    "id": "tt13530014:11:2",
+    "title": "Epizóda 2",
+    "season": 11,
+    "episode": 2,
+    "overview": "Follows a disturbed brother confessing to a multi-generational family slaughter and an older cold case, revealing a narcissistic psychopath seeking to return to prison."
+   },
+   {
+    "id": "tt13530014:11:3",
+    "title": "Epizóda 3",
+    "season": 11,
+    "episode": 3,
+    "overview": "When a 15-year-old Florida girl runs away with her troubled boyfriend, someone brutally murders a 66-year-old disabled man miles away in his home. Upon their apprehension, police discover the young couple are, in fact, thrill-seeking murderers."
+   },
+   {
+    "id": "tt13530014:11:4",
+    "title": "Epizóda 4",
+    "season": 11,
+    "episode": 4,
+    "overview": "After a mother of three mysteriously vanishes following a night out on the town, investigators uncover a sexual psychopath's nightmarish desires. Several days later, they discover her body in her own septic tank, revealing how callous the murderer is."
+   },
+   {
+    "id": "tt13530014:11:5",
+    "title": "Epizóda 5",
+    "season": 11,
+    "episode": 5,
+    "overview": "In the morning hours of Christmas Eve, motorists are horrified when they discover two bodies along the shoulder of I-85. When detectives catch the killer, they uncover a militant psychopath with a penchant for guns and violent rescue-mission fantasies."
+   },
+   {
+    "id": "tt13530014:11:6",
+    "title": "Epizóda 6",
+    "season": 11,
+    "episode": 6,
+    "overview": "When a young woman vanishes, it doesn't take long for detectives to zero in on her estranged husband. When questioned, he appears eerily calm and casual, but what they soon reveal is an impulsive and rage-driven psychopath who cannot tolerate rejection."
+   },
+   {
+    "id": "tt13530014:11:7",
+    "title": "Epizóda 7",
+    "season": 11,
+    "episode": 7,
+    "overview": "A killer brutally murders an elderly couple, and detectives quickly focus on their 17-year-old grandson who lives with them. When they finally capture him, they uncover a charismatic young psychopath with a hunger for fast food and revenge."
+   },
+   {
+    "id": "tt13530014:11:8",
+    "title": "Epizóda 8",
+    "season": 11,
+    "episode": 8,
+    "overview": "When a grandmother vanishes, her grandson spins a twisted narrative about her demise and the disturbing location of her body inside a freezer. It doesn't take long for detectives to uncover the killer responsible ... a parasitic psychopath."
+   },
+   {
+    "id": "tt13530014:11:9",
+    "title": "Epizóda 9",
+    "season": 11,
+    "episode": 9,
+    "overview": "Some of the most dangerous killers in modern history exhibit common psychopathic traits."
+   },
+   {
+    "id": "tt13530014:11:10",
+    "title": "Epizóda 10",
+    "season": 11,
+    "episode": 10,
+    "overview": "A mass suicide later proves to be a murder orchestrated by a psychopathic family annihilator."
+   },
+   {
+    "id": "tt13530014:11:11",
+    "title": "Epizóda 11",
+    "season": 11,
+    "episode": 11,
+    "overview": "A psychopathic husband kills his young wife and leaves her decapitated head in a bathtub."
+   },
+   {
+    "id": "tt13530014:11:12",
+    "title": "Epizóda 12",
+    "season": 11,
+    "episode": 12,
+    "overview": "When detectives find an elderly woman dead after someone stuffs her in her own closet, they know they are not dealing with a normal killer. Instead, they discover the culprit is a troubled teenager with a fantasy to rape and kill."
+   },
+   {
+    "id": "tt13530014:11:13",
+    "title": "Epizóda 13",
+    "season": 11,
+    "episode": 13,
+    "overview": "When officers arrive at a suburban home regarding a felonious assault, they find a bloodied and lifeless woman in her minivan. Detectives later interview her estranged husband, revealing a rage-filled psychopath with a revenge fantasy inspired by a movie."
+   },
+   {
+    "id": "tt13530014:11:14",
+    "title": "Epizóda 14",
+    "season": 11,
+    "episode": 14,
+    "overview": "After gunshots ring out in an apartment complex, a car crashes on a nearby freeway. The driver flees on foot, and police quickly discover a dead woman in the passenger seat."
+   },
+   {
+    "id": "tt13530014:11:15",
+    "title": "Epizóda 15",
+    "season": 11,
+    "episode": 15,
+    "overview": "The Stuart Police Department receives a frantic 911 call from a woman reporting that her husband has vanished."
+   },
+   {
+    "id": "tt13530014:11:16",
+    "title": "Epizóda 16",
+    "season": 11,
+    "episode": 16,
+    "overview": "Advancements in DNA technology lead detectives straight to a psychopathic sexual predator."
+   },
+   {
+    "id": "tt13530014:11:17",
+    "title": "Epizóda 17",
+    "season": 11,
+    "episode": 17,
+    "overview": "Police charge a son and his wife with the murder of his father until a tip comes from a woman claiming her ex-husband and his friend admitted to the brutal killing. Detectives interview the new suspects and uncover a pair of cold-blooded psychopaths."
+   },
+   {
+    "id": "tt13530014:11:18",
+    "title": "Epizóda 18",
+    "season": 11,
+    "episode": 18,
+    "overview": "A young man calls 911 saying he just found his mom and dog murdered in their Dodgeville, Wisconsin home . Once they interview him, police uncover a parasitic person."
+   },
+   {
+    "id": "tt13530014:11:19",
+    "title": "Epizóda 19",
+    "season": 11,
+    "episode": 19,
+    "overview": "A small SD card contains horrifying images of a woman's murder; when someone gives it to Anchorage police, detectives come face-to-face with a sexual psychopath who has a shocking tale to tell."
+   }
+  ]
+ }
+}

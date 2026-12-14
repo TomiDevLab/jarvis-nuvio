@@ -1,0 +1,268 @@
+{
+ "metas": [
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson a bohovia Olympu",
+   "poster": "https://images.justwatch.com/poster/334342199/s332/percy-jackson-a-bohovia-olympu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-a-bohovia-olympu.jpg",
+   "description": "Percy Jackson sa vydáva na nebezpečnú výpravu. Na svojej ceste naprieč Amerikou musí premôcť obludy a prekabátiť bohov, aby priniesol späť Diov majstrovský blesk a zabránil vypuknutiu vojny. Po smrti jeho matky sa Percy ocitne v Tábore polokrvných, v útočisku pre detských polobohov. Keď zistí, že aj on je poloboh, musí sa počas riskantnej cesty do podsvetia plného nepriateľov vyrovnať so svojím pôvodom a dokázať svoje schopnosti. S pomocou svojich kamarátov Annabeth a Grovera sa Percy na ceste priblíži k odpovediam, ktoré hľadá: ako zapadnúť do sveta, kde sa cíti nesvoj, či ešte niekedy uvidí svoju matku a či vôbec zistí, kým je mu súdené sa stať.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "Legenda Korra",
+   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
+   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
+   "releaseInfo": "2012",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt26743760",
+   "type": "series",
+   "name": "Kusuriya no hitorigoto",
+   "poster": "https://images.justwatch.com/poster/353462385/s332/the-apothecary-diaries.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330893103/s1920/the-apothecary-diaries.jpg",
+   "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Historický",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick a Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/rick-a-morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/rick-a-morty.jpg",
+   "description": "Bláznivý a geniálny vedec Rick je známy pre svoje šialené pokusy. Do nich teraz zatiahne aj svojho vnuka Mortyho, s ktorým sa vydáva na šialené dobrodružstvá v čase aj priestore. Neraz s katastrofickými následkami.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt6741278",
+   "type": "series",
+   "name": "Nepremožiteľný",
+   "poster": "https://images.justwatch.com/poster/343681627/s332/invincible.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358272563/s1920/invincible.jpg",
+   "description": "Mark Grayson je v celkom úplne normálny americký teenager, teda až na to, že jeho otec je najmocnejším superhrdinom na planéte. Krátko po jeho sedemnástich narodeninách začne zisťovať, že sa super schopnosti rozvíjajú aj u neho a vstupuje k svojmu otcovi do učenia.",
+   "releaseInfo": "2021",
+   "imdbRating": 8.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "49 min"
+  },
+  {
+   "id": "tt12590266",
+   "type": "series",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.justwatch.com/poster/354197319/s332/cyberpunk-edgerunners.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356340736/s1920/cyberpunk-edgerunners.jpg",
+   "description": "V dystopickom svete prešpikovanom korupciou a plnom kybernetických implantátov sa nadaný, no bezohľadný chlapec z ulice snaží stať žoldnierom a odpadlíkom v jednom a žiť na hrane.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "28 min"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Simpsonovci",
+   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
+   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "27 min"
+  },
+  {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://images.justwatch.com/poster/289760864/s332/black-clover.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321485094/s1920/black-clover.jpg",
+   "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt23640964",
+   "type": "series",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/245378575/s332/pokemon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/pokemon.jpg",
+   "description": "Desaťročný chlapec Ash sa snaží splniť si svoj sen a stať sa Pokémon majstrom. Jeho cesta však nie je ľahká.  Počas nej musí prekonať mnoho nebezpečenstiev. Cestu mu neuľahčujú ani Rakeťáci, ktorí využijú  každú príležitosť, aby mu ukradli jeho Pikachu. Pri súbojoch mu pomáhajú aj jeho verní priatelia Misty a Brok, ktorí ho sprevádzajú už od začiatku jeho putovania.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anna zo Zeleného domu",
+   "poster": "https://images.justwatch.com/poster/8171422/s332/anna-zo-zeleneho-domu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/148762364/s1920/anna-zo-zeleneho-domu.jpg",
+   "description": "Matthew a Marilla sú osamelí súrodenci, ktorí nikdy nemali svoje rodiny. Bývajú v Zelenom dome, vo svojom rodinnom sídle na Ostrove princa Eduarda, v mestečku Avonlea.  Vzhľadom na to, že je farma veľká a zišla by sa im občas nejaká pomoc, rozhodnú sa, že si zo sirotinca zoberú chlapčeka. Keď sa Matthew vyberie vyzdvihnúť chlapca na železničnú stanicu, namiesto neho nájde rozkošné, utárané dievčatko s nezvyčajným zmyslom nadchnúť sa pre všetko. Aj napriek tomu, že Anna Shirleyová prišla do Zeleného domu omylom, okúzli svojou nekonečnou energiou a entuziazmom Marillu a Matthewa natoľko, že sa rozhodnú prijať ju za svoju.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.6,
+   "genres": [
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "46 min"
+  }
+ ]
+}

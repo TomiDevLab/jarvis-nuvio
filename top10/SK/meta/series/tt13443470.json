@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "id": "tt13443470",
+  "type": "series",
+  "name": "Wednesday",
+  "poster": "https://images.justwatch.com/poster/301078631/s332/wednesday.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/301994024/s1920/wednesday.jpg",
+  "description": "Na Nevermore Academy nastupuje mladá Wednesday Addams, ktorá sa snaží ovládnuť svoje novoobjavené nadprirodzené schopnosti a vyriešiť 25 rokov starú záhadu týkajúcu sa jej rodičov.",
+  "releaseInfo": "2022",
+  "imdbRating": 8,
+  "genres": [
+   "Komédia",
+   "Krimi",
+   "Fantasy",
+   "Horor",
+   "Sci-Fi"
+  ],
+  "runtime": "53 min",
+  "videos": [
+   {
+    "id": "tt13443470:1:1",
+    "title": "Prekliate dievča Wednesday",
+    "season": 1,
+    "episode": 1,
+    "overview": "Wednesday vyhodia zo školy kvôli nádherne krutému vtipu, a tak ju jej rodičia zapíšu na Akadémii Nevermore, kde sa do seba kedysi zamilovali."
+   },
+   {
+    "id": "tt13443470:1:2",
+    "title": "Ako kôl v plote cintorína",
+    "season": 1,
+    "episode": 2,
+    "overview": "Šerif sa Wednesday vypytuje na podivnosti, čo sa diali v noci. Potom už sa rozbieha závod o Poeov pohár, o ktorý sa Wednesday bude musieť pobiť s nezmieriteľnou súperkou."
+   },
+   {
+    "id": "tt13443470:1:3",
+    "title": "Priateľ, alebo vrah",
+    "season": 1,
+    "episode": 3,
+    "overview": "Wednesday narazí na tajnú spoločnosť. V Jerichu počas Dňa dobročinnosti sa vo Svete pútnikov pokúsi zistiť niečo o minulosti tohto miesta a prísť na to, čo sa vtedy stalo."
+   },
+   {
+    "id": "tt13443470:1:4",
+    "title": "Vedľa Teba umieram",
+    "season": 1,
+    "episode": 4,
+    "overview": "Wednesday pozve Xaviera na Havranbál a Tyler kvôli tomu žiarli. Vec má ale schované eso v rukáve. Eugene medzitým nespúšťa oči z jaskyne."
+   },
+   {
+    "id": "tt13443470:1:5",
+    "title": "Čo človek zasieva, to smrtka žne",
+    "season": 1,
+    "episode": 5,
+    "overview": "Počas rodičovského víkendu sa Wednesday zakutá do rodinnej histórie a nechtiac dostane otca za kater. Enid cíti nutkanie zvlčať."
+   },
+   {
+    "id": "tt13443470:1:6",
+    "title": "Niečo za nič",
+    "season": 1,
+    "episode": 6,
+    "overview": "Kamaráti prekvapia Wednesday narodeninovou oslavou. Mysleli to dobre, ale ona by túto smutnú príležitosť oslávila radšej tým, že konečne príde vraždám na kĺb."
+   },
+   {
+    "id": "tt13443470:1:7",
+    "title": "Čert aby sa v Tebe vyznal",
+    "season": 1,
+    "episode": 7,
+    "overview": "Strelený strýko Fester, ktorý dorazí na návštevu, sa vytasí so zvláštnou teóriou o príšere. Wednesday neochotne kývne na rande s Tylerom pri Crackstoneovej hrobke."
+   },
+   {
+    "id": "tt13443470:1:8",
+    "title": "Requiem pre krkavcov",
+    "season": 1,
+    "episode": 8,
+    "overview": "Wednesday nevie, kam skôr skočiť, a problémom s riaditeľkou Weemsovou to celé ešte len začína. V boji proti dávnym temným silám bude potrebovať pomoc všetkých svojich kamarátov."
+   },
+   {
+    "id": "tt13443470:2:1",
+    "title": "Je to tu zas",
+    "season": 2,
+    "episode": 1,
+    "overview": "Po výživných letných prázdninách sa Wednesday vráti do Nevermore, kde si vôbec neužíva rolu celebrity. Navyše ju začne prenasledovať nebezpečný stalker."
+   },
+   {
+    "id": "tt13443470:2:2",
+    "title": "Tvoj najväčší nepriateľ",
+    "season": 2,
+    "episode": 2,
+    "overview": "V Nevermore oslavujú Deň žartov a je to blázinec ako každý rok. Wednesday skúsi vypáčiť informácie zo starého nepriateľa a získa nechceného spojenca."
+   },
+   {
+    "id": "tt13443470:2:3",
+    "title": "Kvílenie divočiny",
+    "season": 2,
+    "episode": 3,
+    "overview": "Wednesday prišla o svoju schopnosť aj Goodyinu knihu. Na školskom výlete sa preto musí pustiť do vyšetrovania ako za starých čias."
+   },
+   {
+    "id": "tt13443470:2:4",
+    "title": "Keby tieto steny mohli hovoriť...",
+    "season": 2,
+    "episode": 4,
+    "overview": "Addamsovci to nenechajú len tak a Fester s Vecou sa pustia do vyšetrovania prípadu Wednesday. Bianca sa snaží niečo ututlať, ale narazí pritom akurát na ďalšie tajomstvo."
+   },
+   {
+    "id": "tt13443470:2:5",
+    "title": "Ako mačka s myšou",
+    "season": 2,
+    "episode": 5,
+    "overview": "Tyler je na úteku a Wednesday sa pripravuje na riskantný súboj na Deň mŕtvych. Srk má čím ďalej väčší hlad, a poriadne tým Pugsleymu zamotá hlavu."
+   },
+   {
+    "id": "tt13443470:2:6",
+    "title": "Čo sme vlastne zač?",
+    "season": 2,
+    "episode": 6,
+    "overview": "Po stretnutí s duchom bývalej miestnej učiteľky začnú Wednesday a Enid vnímať jedna druhú z úplne nového pohľadu. Niekto z ich spolužiakov sa navyše ocitne v nebezpečenstve."
+   },
+   {
+    "id": "tt13443470:2:7",
+    "title": "Naval tie prachy!",
+    "season": 2,
+    "episode": 7,
+    "overview": "Blíži sa školský ples. Wednesday vyhrabe špinu na Dorta, Enid sa snaží nepremeniť na vlkolaka a Morticia sa pustí do súboja s babičkou."
+   },
+   {
+    "id": "tt13443470:2:8",
+    "title": "Do boja!",
+    "season": 2,
+    "episode": 8,
+    "overview": "Po vyzradení hlboko pochovaného rodinného tajomstva musí Wednesday zabrániť splneniu temnej veštby. Čas ale hrá proti nej."
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "id": "tt0060345",
+  "type": "movie",
+  "name": "How the Grinch Stole Christmas!",
+  "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
+  "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+  "releaseInfo": "1966",
+  "imdbRating": 8.3,
+  "genres": [
+   "Animovaný",
+   "Komédia",
+   "Fantasy",
+   "Rodinný"
+  ],
+  "runtime": "26 min"
+ }
+}

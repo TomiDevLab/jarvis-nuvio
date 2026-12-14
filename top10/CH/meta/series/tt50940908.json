@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "id": "tt50940908",
+  "type": "series",
+  "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
+  "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
+  "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.6,
+  "genres": [
+   "Krimi",
+   "Dokumentárny",
+   "Dráma"
+  ],
+  "runtime": "47 min",
+  "videos": [
+   {
+    "id": "tt50940908:1:1",
+    "title": "Der Jigsaw Killer: Das Puzzle eines Mordes",
+    "season": 1,
+    "episode": 1,
+    "overview": "Zwei Tage bevor ein menschlicher Torso entdeckt wird, erfasst eine Überwachungskamera einen Mann mit einer schweren Tasche im Wald. DNA-Spuren identifizieren das Opfer als seinen vermissten Mitbewohner. Ein weiterer Verdächtiger rückt in den Fokus."
+   },
+   {
+    "id": "tt50940908:1:2",
+    "title": "Der Jigsaw Killer: Das Puzzle eines Mordes",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein zweiter Verdächtiger gerät ins Visier der Ermittler, während weitere Überreste des Opfers entdeckt werden. Hunderte Nachrichten und Geldtransaktionen zeichnen das Bild eines Geflechts aus finanziellen Interessen, Abhängigkeit und Täuschung."
+   }
+  ]
+ }
+}

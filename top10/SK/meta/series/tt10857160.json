@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "id": "tt10857160",
+  "type": "series",
+  "name": "She-Hulk: Neuveriteľná právnička",
+  "poster": "https://images.justwatch.com/poster/298218934/s332/she-hulk-neuveritelna-pravnicka.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/300528937/s1920/she-hulk-neuveritelna-pravnicka.jpg",
+  "description": "V seriáli She-Hulk: Neuveriteľná právnička od štúdia Marvel musí Jennifer Waltersová - právnička zaoberajúca sa právnymi prípadmi spojenými so superľuďmi - žiť komplikovaným životom single ženy po tridsiatke, ktorá je zhodou náhod tiež zelená, dvojmetrová a supersilná obryňa.",
+  "releaseInfo": "2022",
+  "imdbRating": 5.2,
+  "genres": [
+   "Akčný",
+   "Komédia",
+   "Dráma",
+   "Sci-Fi"
+  ],
+  "runtime": "32 min",
+  "videos": [
+   {
+    "id": "tt10857160:1:1",
+    "title": "Normálne množstvo hnevu",
+    "season": 1,
+    "episode": 1,
+    "overview": "Svet Jen Waltersovej sa otriasa v základoch, keď pri nehode získa superschopnosti."
+   },
+   {
+    "id": "tt10857160:1:2",
+    "title": "Superľudské právo",
+    "season": 1,
+    "episode": 2,
+    "overview": "Jen začína pracovať v právnickej firme a musí zastupovať komplikovaného klienta ako She-Hulk."
+   },
+   {
+    "id": "tt10857160:1:3",
+    "title": "Ľud vs. Emil Blonsky",
+    "season": 1,
+    "episode": 3,
+    "overview": "She-Hulk zastupuje Emila Blonskeho alias Obludu, ale jeho výsluch nejde podľa plánov."
+   },
+   {
+    "id": "tt10857160:1:4",
+    "title": "Toto nie je skutočná mágia?",
+    "season": 1,
+    "episode": 4,
+    "overview": "Novým klientom She-Hulk je Wong, ktorý žaluje kúzelníka za neoprávnené použitie mystických umení."
+   },
+   {
+    "id": "tt10857160:1:5",
+    "title": "Strelená, zelená, do týchto džínsov stvorená",
+    "season": 1,
+    "episode": 5,
+    "overview": "She-Hulk zisťuje, že Titania vlastní meno \"She-Hulk\" a žaluje ju za používanie ochrannej známky."
+   },
+   {
+    "id": "tt10857160:1:6",
+    "title": "Len Jen",
+    "season": 1,
+    "episode": 6,
+    "overview": "Jen je družičkou na priateľkinej svadbe, skomplikovanej she-hulkovskými problémami."
+   },
+   {
+    "id": "tt10857160:1:7",
+    "title": "Dovolenka",
+    "season": 1,
+    "episode": 7,
+    "overview": "Jen navštívi Blonskeho, spoznáva priateľov a dostáva sa do súladu so svojou vnútornou She-Hulk."
+   },
+   {
+    "id": "tt10857160:1:8",
+    "title": "Žabiak a zranenie",
+    "season": 1,
+    "episode": 8,
+    "overview": "She-Hulk zastupuje Leap-Froga, ktorý sa zranil kvôli zlyhaniu svojho superobleku na mieru."
+   },
+   {
+    "id": "tt10857160:1:9",
+    "title": "Čia šou je toto?",
+    "season": 1,
+    "episode": 9,
+    "overview": "Jen čelí problémom so zákonom a daním svojho života do poriadku."
+   }
+  ]
+ }
+}

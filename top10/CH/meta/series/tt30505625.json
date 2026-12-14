@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "tt30505625",
+  "type": "series",
+  "name": "Mix Tape",
+  "poster": "https://images.justwatch.com/poster/332814552/s332/mix-tape.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/331936477/s1920/mix-tape.jpg",
+  "description": "Ein Song. Zwei Kontinente. Eine zweite Chance? Jahrzehnte später lässt ein Mixtape Dans und Alisons erste Liebe neu aufleben.",
+  "releaseInfo": "2025",
+  "imdbRating": 7.6,
+  "genres": [
+   "Dráma",
+   "Romantický"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt30505625:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "1989 begegnen sich die Teenager Daniel und Alison auf einer Hausparty in Sheffield und finden über ihre gemeinsame Liebe zur Musik zueinander. Die Beziehung, die sie in dieser Nacht knüpfen, begleitet sie ein Leben lang."
+   },
+   {
+    "id": "tt30505625:1:2",
+    "title": "Episode 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Sheffield, 1989: Die Beziehung zwischen Daniel und Alison nimmt langsam ernste Züge an. Während sie immer wieder Mixtapes austauschen, wachsen sowohl ihre Leidenschaft für die Musik als auch ihre Gefühle füreinander."
+   },
+   {
+    "id": "tt30505625:1:3",
+    "title": "Episode 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Im Jahr 1989 spitzt sich Alisons familiäre Situation immer weiter zu, als sie sich um Peter kümmert. 2015 ringt Daniel mit Alisons Enthüllungen über die Geschehnisse während ihrer Beziehung vor zwanzig Jahren."
+   },
+   {
+    "id": "tt30505625:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "1989 bricht für Daniel eine Welt zusammen, als Alison plötzlich spurlos verschwindet. 2015 wird er von einem unerwarteten Verrat eiskalt erwischt – doch er muss für das kämpfen, was er liebt."
+   }
+  ]
+ }
+}

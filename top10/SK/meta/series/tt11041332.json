@@ -1,0 +1,294 @@
+{
+ "meta": {
+  "id": "tt11041332",
+  "type": "series",
+  "name": "Yellowjackets",
+  "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
+  "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
+  "releaseInfo": "2021",
+  "imdbRating": 7.7,
+  "genres": [
+   "Dráma",
+   "Horor",
+   "Thriller"
+  ],
+  "runtime": "58 min",
+  "videos": [
+   {
+    "id": "tt11041332:1:1",
+    "title": "Pilot",
+    "season": 1,
+    "episode": 1,
+    "overview": "Niekoľko desaťročí po havárii lietadla v divočine sa tí, ktorí prežili, snažia prispôsobiť normálnemu život."
+   },
+   {
+    "id": "tt11041332:1:2",
+    "title": "F Sharp",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ako sa tínedžerky prispôsobujú novému prostrediu, Misty zisťuje, že sa veľmi dobre hodí do pekla na Zemi."
+   },
+   {
+    "id": "tt11041332:1:3",
+    "title": "Domček pre bábiky",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dievčatá diskutujú o tom, či je lepšie zomrieť tam, kde sú, alebo pri hľadaní nového útočiska."
+   },
+   {
+    "id": "tt11041332:1:4",
+    "title": "Úsilie",
+    "season": 1,
+    "episode": 4,
+    "overview": "Dievčatá sa hrajú so zbraňami. Natalie rieši svoj milostný život, kým Taissa víta boháčov."
+   },
+   {
+    "id": "tt11041332:1:5",
+    "title": "Krvavý úľ",
+    "season": 1,
+    "episode": 5,
+    "overview": "Dievčatá sa poddajú svojej temnej stránke a naplánujú noc s čiernou mágiou."
+   },
+   {
+    "id": "tt11041332:1:6",
+    "title": "Svätí",
+    "season": 1,
+    "episode": 6,
+    "overview": "Dievčatá z tímu Yellowjackets sa venujú láske, sexuálnej túžbe a chirurgickým zákrokom."
+   },
+   {
+    "id": "tt11041332:1:7",
+    "title": "Bez kompasu",
+    "season": 1,
+    "episode": 7,
+    "overview": "Keď hrozí, že všetci zomrú od hladu, Taissa vedie posledný zúfalý pokus, ktorý môže byť samovražednou misiou."
+   },
+   {
+    "id": "tt11041332:1:8",
+    "title": "Let čmeliaka",
+    "season": 1,
+    "episode": 8,
+    "overview": "Po zákernom útoku si dievčatá musia vybrať najlepší z najhorších nápadov."
+   },
+   {
+    "id": "tt11041332:1:9",
+    "title": "Osud prichádza",
+    "season": 1,
+    "episode": 9,
+    "overview": "Tím usporiada posledný divoký večierok skôr, ako upadne do zabudnutia."
+   },
+   {
+    "id": "tt11041332:1:10",
+    "title": "Sic Transit Gloria Mundi",
+    "season": 1,
+    "episode": 10,
+    "overview": "Pretrvávajúca nevraživosť vyvrcholí na 25. výročnom stretnutí futbalistiek tímu Yellowjackets."
+   },
+   {
+    "id": "tt11041332:2:1",
+    "title": "Priatelia, Rimania, krajania",
+    "season": 2,
+    "episode": 1,
+    "overview": "V zime sa tí, ktorí prežili, vyrovnávajú s klesajúcimi prídelmi, nízkou morálkou a neúspešnými intrigami."
+   },
+   {
+    "id": "tt11041332:2:2",
+    "title": "Jedlý komplex",
+    "season": 2,
+    "episode": 2,
+    "overview": "Je ťažké ukončiť priateľstvo. Tai zažije nečakané stretnutie. Nat sa dá dokopy s Lottie."
+   },
+   {
+    "id": "tt11041332:2:3",
+    "title": "Diétne sucháre",
+    "season": 2,
+    "episode": 3,
+    "overview": "Dievčatá zažijú nezvyčajnú opicu a usporiadajú nezabudnuteľnú oslavu príchodu dieťaťa."
+   },
+   {
+    "id": "tt11041332:2:4",
+    "title": "Staré rany",
+    "season": 2,
+    "episode": 4,
+    "overview": "Dievčatá sa vydávajú na „dovolenku“ so zoznamom skvelých skladieb a novým priateľom."
+   },
+   {
+    "id": "tt11041332:2:5",
+    "title": "Dve pravdy a lož",
+    "season": 2,
+    "episode": 5,
+    "overview": "Dievčatá čaká veľmi studené ráno. Misty riskuje. Natalie a Lottie hrajú hru."
+   },
+   {
+    "id": "tt11041332:2:6",
+    "title": "Qui",
+    "season": 2,
+    "episode": 6,
+    "overview": "Skupina sa vracia k dobrým aj zlým spomienkam na svoju minulú hodinu „zdravovedy“."
+   },
+   {
+    "id": "tt11041332:2:7",
+    "title": "Burial",
+    "season": 2,
+    "episode": 7,
+    "overview": "Hudba je niekedy najlepším liekom. Tréner Scott imituje seriálovú postavu, no neurobí dojem na Misty."
+   },
+   {
+    "id": "tt11041332:2:8",
+    "title": "It Chooses",
+    "season": 2,
+    "episode": 8,
+    "overview": "Majsterky štátu New Jersey vo futbale z roku 1996 začnú jarnú prípravu skôr."
+   },
+   {
+    "id": "tt11041332:2:9",
+    "title": "Storytelling",
+    "season": 2,
+    "episode": 9,
+    "overview": "Ťažká je hlava, ktorá nosí korunu z parožia. Všetko bude mimoriadne vzrušujúce."
+   },
+   {
+    "id": "tt11041332:3:1",
+    "title": "Populárne dievča",
+    "season": 3,
+    "episode": 1,
+    "overview": "Dievčatá sa vzdajú futbalu a venujú sa kontaktnejšiemu športu."
+   },
+   {
+    "id": "tt11041332:3:2",
+    "title": "Vykĺbenie",
+    "season": 3,
+    "episode": 2,
+    "overview": "Dievčatá z tímu sa musia rozhodnúť, či budú hľadať stratenú spoluhráčku, alebo si dajú lysohlávky."
+   },
+   {
+    "id": "tt11041332:3:3",
+    "title": "Ony sú brzdy",
+    "season": 3,
+    "episode": 3,
+    "overview": "Návrat členky tímu vyvolá v tíme pomstychtivé šialenstvo."
+   },
+   {
+    "id": "tt11041332:3:4",
+    "title": "12 nahnevaných dievčat a 1 opitý Travis",
+    "season": 3,
+    "episode": 4,
+    "overview": "Členky tímu sa pokúšajú premeniť stovky podozrení na dôkazy."
+   },
+   {
+    "id": "tt11041332:3:5",
+    "title": "To som urobila ja?",
+    "season": 3,
+    "episode": 5,
+    "overview": "Dievčatá z tímu sa musia zbaviť jednej z nich."
+   },
+   {
+    "id": "tt11041332:3:6",
+    "title": "Deň vďakyvzdania (Kanada)",
+    "season": 3,
+    "episode": 6,
+    "overview": "Členky tímu sa začnú obracať proti sebe rýchlejšie ako v televíznej reality šou."
+   },
+   {
+    "id": "tt11041332:3:7",
+    "title": "Škrekot",
+    "season": 3,
+    "episode": 7,
+    "overview": "Dievčatá z tímu si rýchlo uvedomia, že ich rozhodnutia viedli ku katastrofe."
+   },
+   {
+    "id": "tt11041332:3:8",
+    "title": "Normálny, nudný život",
+    "season": 3,
+    "episode": 8,
+    "overview": "Keď už majú únik na dosah ruky, tím sa dozvie, že možno nie všetci sa ponáhľajú preč."
+   },
+   {
+    "id": "tt11041332:3:9",
+    "title": "Ako sa príbeh končí",
+    "season": 3,
+    "episode": 9,
+    "overview": "Jarné obrady futbalového tímu sa konečne blížia ku koncu; Misty dostane vzpruhu."
+   },
+   {
+    "id": "tt11041332:3:10",
+    "title": "Plný kruh",
+    "season": 3,
+    "episode": 10,
+    "overview": "Situácia sa zmení na mrazivú, keď sa vytvoria nové krvavé spojenectvá."
+   },
+   {
+    "id": "tt11041332:4:1",
+    "title": "Myseľ roja",
+    "season": 4,
+    "episode": 1,
+    "overview": "Tím sa vráti domov a čelí výsluchu oveľa skôr, ako to jeho členovia očakávali."
+   },
+   {
+    "id": "tt11041332:4:2",
+    "title": "Ľudská stránka",
+    "season": 4,
+    "episode": 2,
+    "overview": "Návrat Natalie, najmä pre Shaunu, už neprináša vytúženú spásu."
+   },
+   {
+    "id": "tt11041332:4:3",
+    "title": "Je z ocele, pane",
+    "season": 4,
+    "episode": 3,
+    "overview": "Začína sa oficiálna spomienková ceremónia venovaná Yellowjackets z roku 1996."
+   },
+   {
+    "id": "tt11041332:4:4",
+    "title": "Vyhorenie",
+    "season": 4,
+    "episode": 4,
+    "overview": "DJ Nietzsche vystúpi v najlepšom wiskayockom karaoke bare s existenciálnou tematikou."
+   },
+   {
+    "id": "tt11041332:4:5",
+    "title": "Epizóda 5",
+    "season": 4,
+    "episode": 5,
+    "overview": "The Yellowjackets return to high school and learn to put the 'u' in 'trauma.' Gen worries that the gods will not save them. Misty tries making friends and winning hearts while Geraldine comes along for a ride to re-up on the connect."
+   },
+   {
+    "id": "tt11041332:4:6",
+    "title": "Epizóda 6",
+    "season": 4,
+    "episode": 6,
+    "overview": "Nobody minds their own business anymore, yet far across the distance and spaces between, Van comes to show she goes on."
+   },
+   {
+    "id": "tt11041332:4:7",
+    "title": "Epizóda 7",
+    "season": 4,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt11041332:4:8",
+    "title": "Epizóda 8",
+    "season": 4,
+    "episode": 8,
+    "overview": ""
+   },
+   {
+    "id": "tt11041332:4:9",
+    "title": "Epizóda 9",
+    "season": 4,
+    "episode": 9,
+    "overview": ""
+   },
+   {
+    "id": "tt11041332:4:10",
+    "title": "Epizóda 10",
+    "season": 4,
+    "episode": 10,
+    "overview": ""
+   }
+  ]
+ }
+}

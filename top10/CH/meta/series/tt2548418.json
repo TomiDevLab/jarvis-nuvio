@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "id": "tt2548418",
+  "type": "series",
+  "name": "Jonathan Strange & Mr Norrell",
+  "poster": "https://images.justwatch.com/poster/355712488/s332/Jonathan-Strange-und-Mr-Norrell.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/323958314/s1920/Jonathan-Strange-und-Mr-Norrell.jpg",
+  "description": "Die Serienadaption von Susanna Clarkes Roman vereint Geschichte mit Fantasy. Zur Zeit des Napoleonischen Krieges glaubt fast niemand in England mehr an Magie, bis sich Mr. Norrell eines Tages als magiebegabtes Individuum zu Erkennen gibt. Kurz darauf wird Jonathan Strange zu seinem Schüler und gemeinsam sind sie England im Krieg gegen Frankreich behilflich. Dem Lehrling gelüstet es jedoch bald nach gefährlicheren Formen der Magie.",
+  "releaseInfo": "2015",
+  "imdbRating": 8,
+  "genres": [
+   "Dráma",
+   "Fantasy",
+   "Sci-Fi",
+   "Vojnový",
+   "Európsky"
+  ],
+  "runtime": "60 min",
+  "videos": [
+   {
+    "id": "tt2548418:1:1",
+    "title": "Die Freunde der Englischen Zauberei",
+    "season": 1,
+    "episode": 1,
+    "overview": "Einst existierte Magie in England, doch ist diese lange verblasst - zumindest bis zu dem Zeitpunkt, an dem der zurückgezogen lebende Mr. Norrell in Yorkshire entdeckt wird und zum ersten Mal nach Jahrhunderten wahren Zauber wirkt. Er kommt daraufhin nach London, um der Regierung seine Dienste als Zauberer im Krieg gegen Frankreich anzubieten, doch der aufsteigende Politiker Sir Walter Pole möchte damit nichts zu tun haben. Nach dieser Niederlage kehrt Mr. Norrell untöstlich zurück, wo er die Neuigkeiten vom Tod der Verlobten des Politikers erfährt. Der Magier geht einen gefährlichen Pakt mit einem mysteriösen Wesen ein, um die Frau ins Leben zurückzuholen. Gleichzeitig entdeckt der in Magie unstudierte Jonathan Strange, dass er ebenfalls Zauber wirken kann."
+   },
+   {
+    "id": "tt2548418:1:2",
+    "title": "Wie geht es Lady Pole?",
+    "season": 1,
+    "episode": 2,
+    "overview": "Strange kommt nach London, um eine Ausbildung bei Norrell zu beginnen und die beiden retten ein in Not geratenes Schiff. Der ältere Magier fürchtet, dass sein neuer Freund ihn überholen könnte und bewacht seine Geheimnisse gut - besonders die antike Magie des berüchtigten Raven King. Der mysteriöse Gentleman entwickelt einen dunklen Einfluss über Walter Poles Haushalt. Er nimmt Butler Stephen Black mit in ein düsteres Königreich, wo er den Preis für Lady Poles Auferstehung erfährt."
+   },
+   {
+    "id": "tt2548418:1:3",
+    "title": "Die Ausbildung eines Zauberers",
+    "season": 1,
+    "episode": 3,
+    "overview": "Jonathan Strange reist nach Spanien, wo er herausfindet, dass ihn Lord Wellington gar nicht einsetzen will, bis er gefährliche Magie heraufbeschwört, um die napoleonische Armee zu bekämpfen. Mr. Norrell versucht indes, seine Geheimnisse in London unter Verschluss zu halten."
+   },
+   {
+    "id": "tt2548418:1:4",
+    "title": "Alle Spiegel der Welt",
+    "season": 1,
+    "episode": 4,
+    "overview": "Strange entwickelt eine wachsende Faszination mit der Magie des Raven King, eine Obsession, die einen Keil zwischen ihm und Norrell treibt. Denn der ist entschlossen, Strange davon abzuhalten, die dunklen Mächte der alten Zeiten wieder zu beleben. Strange versucht seine Magie einzusetzen, um King George III von seinem Wahnsinn zu heilen. Drawlight wird dabei erwischt, wie er magische Geheimnisse verkauft während der Gentleman Stephens Hilfe sucht, um der Einmischung durch Strange ein Ende zu setzen."
+   },
+   {
+    "id": "tt2548418:1:5",
+    "title": "Arabella",
+    "season": 1,
+    "episode": 5,
+    "overview": "Dank Jonathans Magie gelingt England der Sieg in der Schlacht von Waterloo. Er kehrt nach England zurück, um ein Buch zu schreiben, was Norrell außerordentlich missfällt. Am Ende wird sein Leben zerstört, nachdem Arabella gestorben ist und keine Magie sie wieder zurückbringen kann."
+   },
+   {
+    "id": "tt2548418:1:6",
+    "title": "Der schwarze Turm",
+    "season": 1,
+    "episode": 6,
+    "overview": "Jonathan Strange ergründet die Essenz des Wahnsinns, wodurch er in weit entfernte magische Welten reisen und den Gentleman ausrufen kann. Er folgt ihm ins Zauberland, wo er von dem, was er dort erfährt, schockiert wird. Norrell zerstört indes das Buch von Strange und unterminiert so die Anerkennung der Zauberei als Kunst."
+   },
+   {
+    "id": "tt2548418:1:7",
+    "title": "Das Ende der Zauberei",
+    "season": 1,
+    "episode": 7,
+    "overview": "England wird durch die Freilassung magischer Kräfte ins Chaos gestürzt. Norrell flüchtet in seine Bücherei, wird von Strange jedoch verfolgt, der Arabella befreien will, bevor er vom Gentleman-Fluch konsumiert wird. Childermass versucht indes, Lady Pole zu retten, während Stephen tiefer in die Welt des Märchenkönigreichs gezogen wird."
+   }
+  ]
+ }
+}

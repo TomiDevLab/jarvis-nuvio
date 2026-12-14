@@ -1,0 +1,728 @@
+{
+ "meta": {
+  "id": "tt3006802",
+  "type": "series",
+  "name": "Outlander",
+  "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+  "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+  "releaseInfo": "2014",
+  "imdbRating": 8.3,
+  "genres": [
+   "Fantasy",
+   "Romantický",
+   "Sci-Fi"
+  ],
+  "runtime": "60 min",
+  "videos": [
+   {
+    "id": "tt3006802:1:1",
+    "title": "Sassenach",
+    "season": 1,
+    "episode": 1,
+    "overview": "Die junge Krankenschwester Clair Randall verbringt mit ihrem Mann die Flitterwochen in Schottland. Diese hatte das junge Ehepaar aufgrund des zweiten Weltkrieges immer wieder verschieben müssen. Schnell merkt die junge Frau, dass die Schottischen Highlands eine mystische Anziehungskraft auf sie ausüben. Als sie einen geheimnisvollen Steinkreis entdeckt, wird sie plötzlich in das Jahr 1743 zurückversetzt..."
+   },
+   {
+    "id": "tt3006802:1:2",
+    "title": "Burg Leoch",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein Trupp Highlander nimmt die Zeitreisende Claire mit auf die Burg Leoch. Hier trifft die junge Krankenschwester auf den Clanführer Colum. Dieser stellt ihr in Aussicht, in fünf Tagen mit einem Kesselflicker zurück nach Inverness zu fahren. Schnell stellt sich heraus, dass Dougel, der Bruder des Clanführers, sie für eine englische Spionin hält und stellt sie deshalb unter Beobachtung..."
+   },
+   {
+    "id": "tt3006802:1:3",
+    "title": "Der Weg zurück",
+    "season": 1,
+    "episode": 3,
+    "overview": "Claire fügt sich ihrem Schicksal und nimmt die Arbeit als Heilerin auf Burg Leoch auf. Sie macht sich mit den Methoden der Heilkunst des 17. Jahrhunderts vertraut und verbindet diese mit ihrem modernen Wissen über die Medizin. Dafür wird sie auf der Burg hoch angesehen..."
+   },
+   {
+    "id": "tt3006802:1:4",
+    "title": "Die Jagd",
+    "season": 1,
+    "episode": 4,
+    "overview": "Zielstrebig verflogt Claire ihren Plan, von der Burg zu fliehen. Durch ein altes Märchen hat sie erfahren, dass sie nicht die erste Zeitreisende ist und dass es eine Chance gibt, in ihr altes Leben zurückzukehren. Die anstehende Vergatterung scheint die beste Möglichkeit zu sein, von der Burg zu entkommen und zurück zum Steinkreis am Craig Na Dun zu gelangen..."
+   },
+   {
+    "id": "tt3006802:1:5",
+    "title": "Tribut",
+    "season": 1,
+    "episode": 5,
+    "overview": "Auf ihrer Reise durch die Ländereien lernt Claire Ned Gowan kennen. Er ist der Buchhalter des Clans und verwaltet die Einnahmen, die Dougal den Pächtern abverlangt. Als Claire bemerkt, dass Dougal immer wieder Gelder in die eigene Tasche wandern lässt, hält sie ihn zunächst für einen Betrüger..."
+   },
+   {
+    "id": "tt3006802:1:6",
+    "title": "Black Jack",
+    "season": 1,
+    "episode": 6,
+    "overview": "Claire und Dougal werden von einem Trupp britischer Soldaten überrascht und in ihr Hauptquartier gebracht. Dort begegnen sie dem Kommandanten der englischen Armee, Lord Thomas. Bei einem Abendessen gelingt es Claire, den Lord von sich zu überzeugen. Er bietet ihr Geleitschutz nach Inverness und somit zu den Steinen am Craigh Na Dun an..."
+   },
+   {
+    "id": "tt3006802:1:7",
+    "title": "Die Hochzeit",
+    "season": 1,
+    "episode": 7,
+    "overview": "Um den Fängen von \"Black Jack\" Randall zu entgehen, bleibt für Claire nur eine Möglichkeit: Sie muss einen Schotten heiraten. Die Wahl fällt auf Jamie. Claire ist allerdings beschämt von dem Gedanken, eine Bigamistin zu sein..."
+   },
+   {
+    "id": "tt3006802:1:8",
+    "title": "Im Steinkreis",
+    "season": 1,
+    "episode": 8,
+    "overview": "Jamie will sich mit einem Mann namens Horrocks, einem britischen Deserteur, treffen, der seine Unschuld beweisen könnte. Allerdings könnte das Ganze auch eine Falle sein. Jamie möchte Claire nicht schutzlos wissen und lässt ihr durch Angus zeigen, wie man mit einem Dolch umgeht..."
+   },
+   {
+    "id": "tt3006802:1:9",
+    "title": "Die Abrechnung",
+    "season": 1,
+    "episode": 9,
+    "overview": "Claire wird gerettet. Aber weil sie nicht bei Willie geblieben ist, hat sie alle Highlander in Gefahr gebracht. Um vor den anderen nicht sein Gesicht zu verlieren, muss Jamie sie zur Strafe züchtigen..."
+   },
+   {
+    "id": "tt3006802:1:10",
+    "title": "Tödliche Intrige",
+    "season": 1,
+    "episode": 10,
+    "overview": "Claire stellt Laoghaire wegen des Siechtumsbringers zur Rede und sagt ihr, dass sie sich bei Jamie keine Hoffnungen zu machen braucht. Aber Laoghaire sinnt auf Rache..."
+   },
+   {
+    "id": "tt3006802:1:11",
+    "title": "Hexenprozess",
+    "season": 1,
+    "episode": 11,
+    "overview": "Nach ihrer Verhaftung wird Claire und Geillis der Hexenprozess gemacht. Viele Zeugen, darunter auch Laoghaire, finden sich ein, die die beiden Frauen mit oftmals fadenscheinigen Beweisen der Hexerei beschuldigen."
+   },
+   {
+    "id": "tt3006802:1:12",
+    "title": "Lallybroch",
+    "season": 1,
+    "episode": 12,
+    "overview": "Jamie und Claire treffen endlich auf Lallybroch ein. Als Jamie den Sohn seiner Schwester Jenny sieht, glaubt er, es sei das Kind von Jack Randall, der seine Schwester vor vier Jahren vergewaltigt hatte."
+   },
+   {
+    "id": "tt3006802:1:13",
+    "title": "Die Wacht",
+    "season": 1,
+    "episode": 13,
+    "overview": "Jamie und Claire beginnen gerade, sich an ihr neues Leben als Laird und Lady auf Lallybroch zu gewöhnen, als sie unerwarteten Besuch der Wacht bekommen. Jamie, der noch immer gesucht wird, muss sich als Cousin MacTavish ausgeben, um nicht von den habgierigen Wachtleuten ausgeliefert zu werden. Doch dann taucht ein alter Bekannter Jamies auf..."
+   },
+   {
+    "id": "tt3006802:1:14",
+    "title": "Die Suche",
+    "season": 1,
+    "episode": 14,
+    "overview": "Nachdem die Wacht in einen Hinterhalt der Rotröcke geraten ist, machen sich Jenny und Claire auf die Suche nach Jamie, der gefangengenommen wurde. Gerade als Claire die Hoffnung aufgeben wollte, taucht Dougal auf und bietet seine Hilfe an - allerdings nur unter einer Bedingung..."
+   },
+   {
+    "id": "tt3006802:1:15",
+    "title": "Im Kerker",
+    "season": 1,
+    "episode": 15,
+    "overview": "Jamie und MacQuarrie wurden nach Wentworth gebracht und zum Tode verurteilt. MacQuarrie wird gehängt, aber Randall rettet Jamie in letzter Sekunde vor dem Strick."
+   },
+   {
+    "id": "tt3006802:1:16",
+    "title": "Erlösung",
+    "season": 1,
+    "episode": 16,
+    "overview": "Mit Hilfe einer Herde Rinder gelingt es Murtagh, Angus und Rupert, Jamie aus dem Gefängnis zu befreien. Sie bringen den von schweren Verletzungen gezeichneten Jamie in ein nahegelegenes Kloster."
+   },
+   {
+    "id": "tt3006802:2:1",
+    "title": "Reise ins Ungewisse",
+    "season": 2,
+    "episode": 1,
+    "overview": "Als Claire aufwacht, ist sie plötzlich zurück im Jahr 1948 in Craigh Na Dun, wo ihre Zeitreise begann. In ihren alten Kleidern und mit den Gedanken bei der Schlacht von Culloden, glaubt sie verrückt geworden zu sein und landet im Krankenhaus von Inverness."
+   },
+   {
+    "id": "tt3006802:2:2",
+    "title": "Fern der Heimat Schottland",
+    "season": 2,
+    "episode": 2,
+    "overview": "Claire und Jamie richten sich in Paris ein. Claire sucht den Kräuterkundigen Raymond auf, da sie Jamie helfen möchte, von den Albträumen durch die Vergewaltigung von Jack Randall loszukommen."
+   },
+   {
+    "id": "tt3006802:2:3",
+    "title": "Täuschungen und Rätsel",
+    "season": 2,
+    "episode": 3,
+    "overview": "Jamie überredet Duverney dazu, die Rebellion nicht zu finanzieren - und trifft sich mit Prince Charles und Duverney. Prince Charles behauptet, bereits ausreichend finanziert zu werden und schlägt eine Allianz zwischen Frankreich und England vor."
+   },
+   {
+    "id": "tt3006802:2:4",
+    "title": "La Dame Blanche",
+    "season": 2,
+    "episode": 4,
+    "overview": "Jamie schlägt ein Abendessen für den Duke von Sandringham vor, bei dem Claire die Wahrheit über Black Jack enthüllt. Jamie reagiert überraschenderweise recht positiv auf diese Nachricht, weil er darüber enttäuscht war, dass er Black Jack nicht hatte sterben sehen können."
+   },
+   {
+    "id": "tt3006802:2:5",
+    "title": "Neues Bündnis, alte Feinde",
+    "season": 2,
+    "episode": 5,
+    "overview": "Da Mary sich in falsche Anschuldigungen verstrickt, gerät die Dinnerparty außer Kontrolle. Im Schlossgarten treffen Jamie und Claire auf ihren schlimmsten Alptraum: Black Jack Randall. Jamie schwört blutige Rache, doch Claire versucht ihren Mann zu stoppen."
+   },
+   {
+    "id": "tt3006802:2:6",
+    "title": "Das Versprechen",
+    "season": 2,
+    "episode": 6,
+    "overview": "Um die Abreise von Prince Charles Stuart nach Schottland zu verhindern, macht sich Claire ihr Wissen über Kräuter und deren Wirkung zu Nutze. Sie entwickelt einen Trank, der die Symptome von Pocken auslöst."
+   },
+   {
+    "id": "tt3006802:2:7",
+    "title": "Der Preis der Freiheit",
+    "season": 2,
+    "episode": 7,
+    "overview": "Clair hat ihr Baby verloren und Jamie muss in Gefangenschaft um sein Leben bangen. Nachdem Clair erfährt, warum Jamie sich auf das Duell eingelassen hat, bittet sie den König um Gnade für ihren Mann."
+   },
+   {
+    "id": "tt3006802:2:8",
+    "title": "Im Fuchsbau",
+    "season": 2,
+    "episode": 8,
+    "overview": "Jamie und Claire sind zurück in Schottland und erholen sich auf Lallybroch von den Ereignissen in Paris. Doch diese Idylle wird jäh zerstört, als Jamie einen Brief erhält, der den Krieg ankündigt und ihn als Verräter darstellt."
+   },
+   {
+    "id": "tt3006802:2:9",
+    "title": "Bereit zum Kampf",
+    "season": 2,
+    "episode": 9,
+    "overview": "Jamie und Claire sind mit den Männern von Lord Lovat im gemeinsamen Quartier des Clans angekommen. Die erfahrenen Kämpfer versuchen, den neuen Männern die Kunst des Kampfes beizubringen."
+   },
+   {
+    "id": "tt3006802:2:10",
+    "title": "Schlachtplan",
+    "season": 2,
+    "episode": 10,
+    "overview": "Jamie und Claire sind gemeinsam mit ihren Männern bei Prinz Charles eingetroffen. Als sich die beiden Kriegsparteien direkt gegenüberstehen, scheinen die Highlander das Glück auf ihrer Seite zu haben."
+   },
+   {
+    "id": "tt3006802:2:11",
+    "title": "Rache",
+    "season": 2,
+    "episode": 11,
+    "overview": "Da die Generäle des Prinzen nicht gewillt sind, London anzugreifen, müssen sich Jamie und seine Männer zurückziehen. Als sie sich auf den Weg nach Inverness machen, um ein Winterlager vorzubereiten, werden sie von britischen Soldaten angegriffen."
+   },
+   {
+    "id": "tt3006802:2:12",
+    "title": "Schmerz",
+    "season": 2,
+    "episode": 12,
+    "overview": "Als Claire und Jamie im Lager des Prinzen ankommen, trauen sie ihren Augen kaum. Die Männer sind nach dem harten Winter völlig ausgelaugt und alles andere als kampfbereit. Zudem wird immer klarer, dass die Schlacht von Culloden nicht mehr verhindert werden kann."
+   },
+   {
+    "id": "tt3006802:2:13",
+    "title": "Die geliehene Zeit",
+    "season": 2,
+    "episode": 13,
+    "overview": "Schottland im Jahre 1968: Claire ist gemeinsam mit ihrer Tochter Brianna in London zu Besuch bei Verwandten, als sie vom Tod des Reverend erfährt. Sie reist gemeinsam mit Brianna nach Schottland, um an seiner Beerdigung teilzunehmen."
+   },
+   {
+    "id": "tt3006802:3:1",
+    "title": "Nach der Schlacht",
+    "season": 3,
+    "episode": 1,
+    "overview": "Inverness im Jahre 1746: Die Highlander haben die Schlacht bei Culloden mit verheerenden Verlusten verloren. Sogar die Verwundeten werden nach und nach von den Engländern hingerichtet."
+   },
+   {
+    "id": "tt3006802:3:2",
+    "title": "Sechs Jahre",
+    "season": 3,
+    "episode": 2,
+    "overview": "Schottland im Jahre 1752: Sechs Jahre sind vergangen seit der blutigen Schlacht bei Culloden. Da die Rotröcke ihn als Verräter jagen, lebt Jamie noch immer versteckt in einer Höhle nahe Lallybroch."
+   },
+   {
+    "id": "tt3006802:3:3",
+    "title": "Ehrenschuld",
+    "season": 3,
+    "episode": 3,
+    "overview": "Boston im Jahr 1956: Claire und Frank haben sich in ihr neues Leben gefügt. Sie lassen sich gegenseitig ihre Freiheiten. Als Frank seine Freiheiten jedoch so weit steckt, dass seine Geliebte am Abend der Promotionsfeier von Claire vor der Tür steht, geht ein starker Riss durch die Beziehung."
+   },
+   {
+    "id": "tt3006802:3:4",
+    "title": "Verlust",
+    "season": 3,
+    "episode": 4,
+    "overview": "Nach seiner Begnadigung durch John Grey arbeitet Jamie als Stallbursche auf Gut Helwater. Als die Tochter des Lords an einen alten Mann verheiratet werden soll, zwingt sie Jamie dazu, die Nacht mit ihr zu verbringen. Claire glaubt inzwischen nicht mehr daran, Jamie zu finden."
+   },
+   {
+    "id": "tt3006802:3:5",
+    "title": "Der Entschluss",
+    "season": 3,
+    "episode": 5,
+    "overview": "Roger überrascht Brianna und Claire mit einem Besuch zu Weihnachten und bringt Neuigkeiten über Jamie mit. Brianna hat beschlossen, ihr Studium zu schmeißen, um sich auf die Suche nach ihrem Vater zu konzentrieren."
+   },
+   {
+    "id": "tt3006802:3:6",
+    "title": "Die Rückkehr",
+    "season": 3,
+    "episode": 6,
+    "overview": "Claire ist zu Jamie zurückgekehrt. Die Liebe und Anziehung zueinander ist auch nach Jahrzehnten der Trennung unverändert. Doch die Wiedersehensfreunde wird durch einen Angriff auf Claire jäh zerstört."
+   },
+   {
+    "id": "tt3006802:3:7",
+    "title": "Die Seherin",
+    "season": 3,
+    "episode": 7,
+    "overview": "Claire verletzt den Mann, der sie in Jamies Gemach überfallen hat schwer, woraufhin dieser kurze Zeit später verstirbt. Sir Percival ist Jamies illegalen Machenschaften auf der Spur. Als einer seiner Schergen die Druckerei durchsucht, kommt es zu einer Katastrophe"
+   },
+   {
+    "id": "tt3006802:3:8",
+    "title": "Die Forderung",
+    "season": 3,
+    "episode": 8,
+    "overview": "Claire und Jamie kehren gemeinsam mit ihrem Neffen nach Lallybroch zurück. Dort werden sie von Jenny jedoch alles andere als herzlich empfangen. Als dann auch noch Laoghaire, Jamies zweite Ehefrau auftaucht, ist das Chaos perfekt."
+   },
+   {
+    "id": "tt3006802:3:9",
+    "title": "Die Flaute",
+    "season": 3,
+    "episode": 9,
+    "overview": "Claire und Jamie begeben sich gemeinsam mit Lesley, Hayes, Fergus und Mr Willoughby auf die lange Fahrt nach Jamaika. An Bord teilt Fergus ihnen mit, dass er Marsali geheiratet und mit auf die Reise genommen hat. Diese Nachricht setzt Jamie gehörig unter Druck."
+   },
+   {
+    "id": "tt3006802:3:10",
+    "title": "Der Köder",
+    "season": 3,
+    "episode": 10,
+    "overview": "Claire tut alles in ihrer Macht stehende, um eine drohende Epidemie auf dem Schiff zu verhindern. Als dann auch noch Jamie mit dem Kapitän in Streit gerät, ist Fergus zwischen Loyalität und Liebe hin- und hergerissen."
+   },
+   {
+    "id": "tt3006802:3:11",
+    "title": "Die Zuflucht",
+    "season": 3,
+    "episode": 11,
+    "overview": "Die Navigation durch gefährliche Gewässer hat die Artemis geschwächt. Dennoch gelingt es Jamie, auch inmitten der verheerenden Rückschläge seiner Crew einen fröhlichen Moment zu bereiten."
+   },
+   {
+    "id": "tt3006802:3:12",
+    "title": "Die Bakra",
+    "season": 3,
+    "episode": 12,
+    "overview": "Als die Artemis endlich Jamaika erreicht hat, sind Jamie und Claire ihrem Ziel wieder ein Stück näher gekommen. Während eines üppigen Balls auf der Insel, begegnen die Frasers ehemaligen Verbündeten aber auch alten Feinden. Diese stellen eine Bedrohung für ihre Mission dar."
+   },
+   {
+    "id": "tt3006802:3:13",
+    "title": "Im Auge des Sturms",
+    "season": 3,
+    "episode": 13,
+    "overview": "Auf der Suche nach Young Ian muss Claire mit einem alten Gegner ein Katz-und-Maus-Spiel veranstalten. Die Frasers stürmen derweil durch den Dschungel von Jamaica, um eine Katastrophe zu verhindern."
+   },
+   {
+    "id": "tt3006802:4:1",
+    "title": "Die neue Welt",
+    "season": 4,
+    "episode": 1,
+    "overview": "Jamie und Claire planen, wieder nach Schottland zurückzukehren. Doch als sie kurz vor ihrer Abreise ein wertvolles Schmuckstück verkaufen, bietet Gouverneur Tryon Jamie ein Stück Land in North Carolina an. Die Frasers stehen plötzlich vor der wichtigen Frage wo sie leben möchten."
+   },
+   {
+    "id": "tt3006802:4:2",
+    "title": "Versklavt",
+    "season": 4,
+    "episode": 2,
+    "overview": "Claire und Jamie kommen auf der Plantage \"River Run\" seiner Tante Jocasta in North Carolina an, um eine neue Zukunft in Amerika zu beginnen. Jocasta verkündet bei einer Feier, dass sie ihren Hof an Jamie übergeben möchte, doch Claire ist verunsichert, da das Land stark von der Sklaverei abhängt."
+   },
+   {
+    "id": "tt3006802:4:3",
+    "title": "Die falsche Braut",
+    "season": 4,
+    "episode": 3,
+    "overview": "Jamie und Claire lehnen Jocastas Angebot ab, die Plantage River Run zu übernehmen. Sie möchten lieber in die Berge ziehen und dort eine Druckerei eröffnen. Ein Unwetter überrascht das Paar, das mit Pferden und einem Esel unterwegs ist."
+   },
+   {
+    "id": "tt3006802:4:4",
+    "title": "Geteiltes Land",
+    "season": 4,
+    "episode": 4,
+    "overview": "Jamie, Claire und der kleine Ian haben begonnen, sich in ihrem neuen Daheim \"Fraser's Ridge\" einzuleben. Nachdem Claire dort auf einen menschlichen Schädel gestoßen ist, vermutet sie jedoch, dass in der Gegend etwas Schlimmes passiert sein musste."
+   },
+   {
+    "id": "tt3006802:4:5",
+    "title": "Flüchtiges Glück",
+    "season": 4,
+    "episode": 5,
+    "overview": "Claires medizinische Kenntnisse zahlen sich einmal mehr aus, denn sie hilft der deutschen Siedlerfamilie Müller, Petronellas Kind zur Welt zu bringen. Kurz darauf muss Claire um ihr eigenes Leben fürchten, als es vor dem Haus der Nachbarn zu einer Auseinandersetzung mit Tscherokesen kommt."
+   },
+   {
+    "id": "tt3006802:4:6",
+    "title": "Blutsbande",
+    "season": 4,
+    "episode": 6,
+    "overview": "Jamie und Claire bekommen überraschend Besuch von Lord John Grey, der von einem sehr jungen Mann begleitet wird. Zudem überbringt John eine traurige Nachricht."
+   },
+   {
+    "id": "tt3006802:4:7",
+    "title": "Hartes Regiment",
+    "season": 4,
+    "episode": 7,
+    "overview": "Brianna ist ins Jahr 1769 gereist, um ihre Eltern vor einem Feuer zu bewahren, das sie andernfalls töten wird. Doch die Reise setzt ihr mehr zu als gedacht, sodass sie erst einmal wieder zu Kräften kommen muss."
+   },
+   {
+    "id": "tt3006802:4:8",
+    "title": "Wilmington",
+    "season": 4,
+    "episode": 8,
+    "overview": "Auf der Suche nach Brianna ist Roger bei seiner Reise in die Vergangenheit in Wilmington angekommen. Nach einigen Anläufen findet er Brianna in einer Taverne und berichtet ihr von seinen Erlebnissen."
+   },
+   {
+    "id": "tt3006802:4:9",
+    "title": "Familie",
+    "season": 4,
+    "episode": 9,
+    "overview": "Mit der Hilfe des Dienstmädchens Lizzie Wemyss versucht Brianna, sich von den schrecklichen Ereignissen zu erholen. Schließlich gelingt es den beiden, Briannas Eltern ausfindig machen."
+   },
+   {
+    "id": "tt3006802:4:10",
+    "title": "Getrennte Wege",
+    "season": 4,
+    "episode": 10,
+    "overview": "Claire kommt nicht damit zurecht, dass ihre Tochter vergewaltigt wurde. Als Brianna offenbart, dass das Kind in ihrem Bauch eine Folge der Tat sein könnte, bereitet Claire alles für eine mögliche Abtreibung vor."
+   },
+   {
+    "id": "tt3006802:4:11",
+    "title": "Spannungen",
+    "season": 4,
+    "episode": 11,
+    "overview": "Auch wenn Brianna ihrem Vater vergeben kann, was er Roger angetan hat, so kann sie ihm seine Worte nicht verzeihen. Sie bleibt bei Jamies Tante Jocasta und wird dort in die Gesellschaft eingeführt."
+   },
+   {
+    "id": "tt3006802:4:12",
+    "title": "Flucht",
+    "season": 4,
+    "episode": 12,
+    "overview": "Brianna konfrontiert sich mit einer gewalttätigen Figur aus ihrer Vergangenheit, um mit ihrem Trauma fertigzuwerden."
+   },
+   {
+    "id": "tt3006802:4:13",
+    "title": "Ein Mann der Ehre",
+    "season": 4,
+    "episode": 13,
+    "overview": "Der Versuch von Jamie, Claire und der junge Ian, Roger aus der Gefangenschaft der Mohawk zu befreien, schlägt fehl, als ein Geist aus Claries Vergangenheit ihren Plan zunichte macht."
+   },
+   {
+    "id": "tt3006802:5:1",
+    "title": "Das flammende Kreuz",
+    "season": 5,
+    "episode": 1,
+    "overview": "Brianna und Roger heiraten und ziehen mit Baby Jeremiah in das ehemalige Blockhaus von Claire und Jamie. Roger fällt es schwer, seinen Platz in der neuen Welt zu finden, vor allem da Jamie ihm sein Verhalten gegenüber Brianna immer noch nicht vollends verziehen hat. Brianna wird von ihrer Vergangenheit eingeholt, als sie erfährt, dass Stephen Bonnet die Explosion im Gefängnis überlebt hat und sich auf freiem Fuß befindet. Governor Tryon ist mit seiner Geduld am Ende und fordert Jamie auf, seinen Schwur zu erfüllen und die Regulatoren zur Strecke zu bringen."
+   },
+   {
+    "id": "tt3006802:5:2",
+    "title": "Zwischen zwei Fronten",
+    "season": 5,
+    "episode": 2,
+    "overview": "Jamies gespaltene Loyalitäten bringen ihn zunehmend in die Bredouille, als das Vorgehen der Regulatoren immer rücksichtsloser wird. All seinen Bemühungen zum Trotz scheint der nahende Krieg unaufhaltsam zu sein. Derweil muss Claire abwägen, wie weit sie gehen darf, um Menschen zu helfen, ohne die Geschichte damit gründlich durcheinander zu bringen. Briannas Wunsch in der Vergangenheit zu bleiben, steht Rogers Bestreben, in ihre eigene Zeit zurückzukehren, gegenüber. Jedoch könnte das Auftauchen von Stephen Bonnet sie eventuell noch umstimmen, denn der befindet sich wieder auf freiem Fuß und ist auf Ärger aus."
+   },
+   {
+    "id": "tt3006802:5:3",
+    "title": "Der freie Wille",
+    "season": 5,
+    "episode": 3,
+    "overview": "Die Zeit des Abwartens ist vorbei und Jamie muss beginnen, Männer für die Miliz zu rekrutieren.\n\nAuf dem Weg zu den anderen Siedlungen werden er und Claire in ein düsteres Abenteuer gezogen. Als sie sich für die Freiheit von zwei Jungen einsetzen, stoßen sie auf ein dunkles Geheimnis."
+   },
+   {
+    "id": "tt3006802:5:4",
+    "title": "Eine feine Gesellschaft",
+    "season": 5,
+    "episode": 4,
+    "overview": "Roger bekommt die Gelegenheit, sich als Captain der Miliz zu beweisen, als sie in einer Siedlung auf ungeahnte Schwierigkeiten treffen. Mit seiner Strategie bringt er jedoch einen Teil der Männer gegen sich auf. Claire und Jamie müssen eine Entscheidung treffen, die weitreichende Konsequenzen haben könnte. Auf Fraser’s Ridge wird Brianna noch immer von der Erinnerung an Stephen Bonnet verfolgt, der ihr stetig näher zu kommen scheint."
+   },
+   {
+    "id": "tt3006802:5:5",
+    "title": "Ewige Anbetung",
+    "season": 5,
+    "episode": 5,
+    "overview": "Claire gelingt der Durchbruch bei ihrer Penicillin Forschung. Nun steht der Operation der Zwillinge nichts mehr im Wege. Roger erfährt von Brianna die Wahrheit über Stephen Bonnet. Governor Tryon versucht die Regulatoren mit einem taktischen Manöver gegeneinander auszuspielen. Jamie muss zu drastischen Mitteln greifen, als seine wahre Identität aufgedeckt wird."
+   },
+   {
+    "id": "tt3006802:5:6",
+    "title": "Das Testament",
+    "season": 5,
+    "episode": 6,
+    "overview": "Jocasta hat den Antrag von Duncan Innes angenommen und auf River Run wird gefeiert. Zwischen den Feierlichkeiten kommt es jedoch zu einigen Enthüllungen und bösen Überraschungen. Jamie setzt mehr aufs Spiel, als Claire lieb ist, nachdem er eine neue Chance auf Rache an Bonnet gewittert hat. Zudem bringt Governor Tryon beunruhigende Neuigkeiten. Währenddessen muss Roger auf Fraser’s Ridge beweisen, dass er in der Lage ist eine schwierige Entscheidung an Jamies Stelle zu treffen, um die Siedlung vor einem drohenden Unglück zu bewahren."
+   },
+   {
+    "id": "tt3006802:5:7",
+    "title": "Die Schlacht von Alamance",
+    "season": 5,
+    "episode": 7,
+    "overview": "Der Krieg, den Jamie erfolglos zu verhindern versucht hat, steht nun auf einmal vor der Tür und es gibt keinen Weg mehr zurück. Während der Schlacht um Alamance überschlagen sich die Ereignisse rasch und es kommt zu einem überaus dramatischen Ausgang."
+   },
+   {
+    "id": "tt3006802:5:8",
+    "title": "Letzte Worte",
+    "season": 5,
+    "episode": 8,
+    "overview": "Auf Frasers Ridge liegen Freud und Leid nah beieinander. Roger hat zwar überlebt, seine Stimmbänder könnten aber permanent geschädigt bleiben. Zudem holen ihn die traumatischen Ereignisse immer wieder ein und drohen, seine Familie auseinanderzureißen. Und Roger ist nicht der einzige, der seinen Lebenswillen wiederfinden muss, denn es kommt zu einem überraschenden Wiedersehen mit Ian."
+   },
+   {
+    "id": "tt3006802:5:9",
+    "title": "Monster und Helden",
+    "season": 5,
+    "episode": 9,
+    "overview": "Ein Jagdausflug nimmt für Jamie eine dramatische Wendung. Claire sieht sich mit einer unmöglichen Entscheidung konfrontiert. Die Situation scheint ausweglos, bis Brianna eine rettende Idee kommt. Roger gibt Jamie ein folgenreiches Versprechen."
+   },
+   {
+    "id": "tt3006802:5:10",
+    "title": "Barmherzigkeit wird mir folgen",
+    "season": 5,
+    "episode": 10,
+    "overview": "Jamies Plan, Stephen Bonnet eine Falle zu stellen, geht gründlich schief. Brianna sieht sich auf einmal ihrem größten Albtraum gegenüber und muss um ihr Leben bangen."
+   },
+   {
+    "id": "tt3006802:5:11",
+    "title": "Reisen",
+    "season": 5,
+    "episode": 11,
+    "overview": "Eine zufällige Entdeckung stellt Brianna und Roger vor die wohl schwierigste Entscheidung ihres Lebens und nicht alles läuft wie geplant. Claire und Jamie werden erneut auseinander gerissen, als sie den Zorn der Browns auf sich ziehen."
+   },
+   {
+    "id": "tt3006802:5:12",
+    "title": "Niemals ohne dich",
+    "season": 5,
+    "episode": 12,
+    "overview": "Claire muss während ihrer Gefangenschaft Schreckliches erdulden und Jamie setzt für ihre Rettung alles aufs Spiel. Die Reise von Brianna und Roger nimmt eine unerwartete Wendung und sie erkennen, wo ihr Zuhause wirklich ist."
+   },
+   {
+    "id": "tt3006802:6:1",
+    "title": "Echos",
+    "season": 6,
+    "episode": 1,
+    "overview": "Jamies Authorität wird auf die Probe gestellt, als sich ein alter Rivale aus Ardsmuir auf Frasers Ridge niederlässt. Claire entdeckt eine neue Möglichkeit ihr Trauma durch den Übergriff von Lionel Brown zu verarbeiten."
+   },
+   {
+    "id": "tt3006802:6:2",
+    "title": "Loyalität",
+    "season": 6,
+    "episode": 2,
+    "overview": "Jamie hat Probleme mit seiner ersten Aufgabe als Indianeragent. Roger predigt bei einer aussergewöhnlichen Beisetzung. Marsali bekommt ihr Kind"
+   },
+   {
+    "id": "tt3006802:6:3",
+    "title": "Ängste und Zweifel",
+    "season": 6,
+    "episode": 3,
+    "overview": "Roger kommt Henri-Christian zu Hilfe, als ihn ein paar Jungs in Gefahr bringen, weil sie dem Kind unterstellen, es wäre ein Dämon. Fergus ist bestürzt darüber, was sie dem Kind angetan haben und sorgt sich um dessen Zukunft. Tom Christie gestattet Claire seine Hand zu operieren, obwohl er ihr äußerst skeptisch gegenüber steht. Währenddessen freunden sich Young Ian und Malva an."
+   },
+   {
+    "id": "tt3006802:6:4",
+    "title": "Die Stunde des Wolfes",
+    "season": 6,
+    "episode": 4,
+    "overview": "Als Ian die Cherokee besucht, trifft er auf einen Mann, den er von früher kennt und der schmerzhafte Erinnerungen aus seiner Zeit bei den Mohawk bei ihm weckt. Jamie trifft einen Indianeragenten namens Alexander Cameron, was seine Überzeugungen auf eine harte Probe stellt und ihn dazu bringt, sein Selbstverständnis als Indianeragent neu zu überdenken. Claire experimentiert mit Äther."
+   },
+   {
+    "id": "tt3006802:6:5",
+    "title": "Freiheit ist ein hohes Gut",
+    "season": 6,
+    "episode": 5,
+    "overview": "Claire und Jamie nehmen an einer Veranstaltung der Loyalisten in Wilmington zu Ehren von Flora MacDonald teil, und Jamie ist gezwungen, sich politisch neutral zwischen den Loyalisten und den Rebellen aufzustellen, obwohl er den Ausgang des bevorstehenden Krieges kennt. Roger hat Mitleid mit einer jungen Witwe auf dem Ridge, sieht sich aber gezwungen, ihr nicht mehr zu helfen, nachdem es den Ans.."
+   },
+   {
+    "id": "tt3006802:6:6",
+    "title": "Die Welt steht auf dem Kopf",
+    "season": 6,
+    "episode": 6,
+    "overview": "Auf dem Ridge geht die Ruhr herum, und Claire erkrankt schwer. Als sie fast wieder gesund ist, trifft Familie Christie ein und erschreckt das Ehepaar Fraser mit einer erschütternden Nachricht. Nachdem sich gemeine Gerüchte wie ein Lauffeuer auf dem Ridge verbreiten, kommt es zu einer Tragödie."
+   },
+   {
+    "id": "tt3006802:6:7",
+    "title": "Stock und Stein",
+    "season": 6,
+    "episode": 7,
+    "overview": "Claire kämpft mit ihren eigenen Dämonen, während auf dem Ridge ein böses Gerücht die Runde macht. Spannung liegt in der Luft, da die Bewohner befürchten, dass sich eine gefährliche Person unter ihnen befindet."
+   },
+   {
+    "id": "tt3006802:6:8",
+    "title": "Ich bin nicht allein",
+    "season": 6,
+    "episode": 8,
+    "overview": "Richard Brown und sein Sicherheitsausschuss treffen ein, um Claire wegen Mordes zu verhaften. Aufgrund der wachsenden politischen Spannungen in den Kolonien verläuft Browns Plan, einen Richter für einen Prozess zu finden, jedoch nicht wie erwartet."
+   },
+   {
+    "id": "tt3006802:7:1",
+    "title": "Das Geständnis",
+    "season": 7,
+    "episode": 1,
+    "overview": "Jamie trifft in Wilmington ein und muss feststellen, dass die Stadt im Chaos versinkt, nachdem Rebellen ein nahe gelegenes britisches Fort gestürmt haben. In der Zwischenzeit wird Claire zur Behandlung eines wichtigen Patienten geholt. Ihre Rettung kommt von einer unerwarteten Person. Rogers Ausbildung wird durch eine zufällige Begegnung mit einem ehemaligen Feind unterbrochen."
+   },
+   {
+    "id": "tt3006802:7:2",
+    "title": "Zurück durch die Steine",
+    "season": 7,
+    "episode": 2,
+    "overview": "Claire entdeckt, dass die neugeborene Tochter von Roger und Brianna, Mandy, herzkrank ist. Diese Enthüllung zwingt Roger und Brianna dazu, eine schwierige Entscheidung zu treffen. Ein vertrautes Gesicht kehrt nach Ridge zurück."
+   },
+   {
+    "id": "tt3006802:7:3",
+    "title": "Tod, sei nicht stolz",
+    "season": 7,
+    "episode": 3,
+    "overview": "Nach dem Feuer, das das Haus zerstört hat, verlangt Jamie von Arch Bug, dass er ihm sagt, woher sein gestohlenes Gold stammt, was zu einer tödlichen Konfrontation führt. Die Frasers beschließen, das Versprechen, das sie Jenny gegeben haben, zu erfüllen. Im Jahr 1980 finden Roger und Brianna ein Versteck mit alten Briefen von Jamie und Claire."
+   },
+   {
+    "id": "tt3006802:7:4",
+    "title": "Eine äußerst unbequeme Frau",
+    "season": 7,
+    "episode": 4,
+    "overview": "Auf dem Weg nach Schottland wird Jamie wieder in den Revolutionskrieg hineingezogen; William wird auf eine verdeckte Mission geschickt; Roger und Brianna haben Mühe, sich an das Leben in den 1980er Jahren anzupassen."
+   },
+   {
+    "id": "tt3006802:7:5",
+    "title": "Singapur",
+    "season": 7,
+    "episode": 5,
+    "overview": "In Ticonderoga bereiten sich Jamie und Claire auf einen bevorstehenden britischen Angriff vor; Roger sammelt Informationen über Zeitreisen, während Brianna sich den Respekt ihrer Kollegen verdient."
+   },
+   {
+    "id": "tt3006802:7:6",
+    "title": "Wo die Wasser sich begegnen",
+    "season": 7,
+    "episode": 6,
+    "overview": "Jamie und Claire helfen Zivilisten bei der Flucht aus Ticonderoga, nachdem das Fort in britische Hände gefallen ist. Roger entdeckt die Identität des mysteriösen \"Nuckelavee\"."
+   },
+   {
+    "id": "tt3006802:7:7",
+    "title": "Praktischer Leitfaden für Zeitreisende",
+    "season": 7,
+    "episode": 7,
+    "overview": "Jamie bereitet sich darauf vor, den britischen Streitkräften in der Schlacht gegenüberzutreten. Roger und Brianna hinterfragen Buck MacKenzies Absichten im 20. Jahrhundert; William kämpft in der ersten Schlacht von Saratoga."
+   },
+   {
+    "id": "tt3006802:7:8",
+    "title": "Wendepunkt",
+    "season": 7,
+    "episode": 8,
+    "overview": "Jamie kämpft in der entscheidenden zweiten Schlacht von Saratoga. Roger und Brianna suchen nach Jemmy."
+   },
+   {
+    "id": "tt3006802:7:9",
+    "title": "Offene Rechnungen",
+    "season": 7,
+    "episode": 9,
+    "overview": "Jamie, Claire und Ian kehren nach Lallybroch zurück. Ian nähert sich in einer Zeit der Not wieder seiner Familie an, während Claire sich mit den Auswirkungen eines lang gehüteten Geheimnisses auseinandersetzen muss. Roger und Buck suchen in der Vergangenheit nach Jemmy."
+   },
+   {
+    "id": "tt3006802:7:10",
+    "title": "Bruderliebe",
+    "season": 7,
+    "episode": 10,
+    "overview": "Claire und Ian treffen in Philadelphia ein, um dem kranken Henry Grey zu helfen.Roger und Buck erhalten bei ihrer Suche nach Jemmy einen unerwarteten Hinweis."
+   },
+   {
+    "id": "tt3006802:7:11",
+    "title": "Ein Zentner Steine",
+    "season": 7,
+    "episode": 11,
+    "overview": "Claire sucht Trost bei John Grey, um mit ihm die schwere Nachricht zu verarbeiten; Ian und Rachel sprechen über ihre Liebe und ihre Zukunft; Brianna stellt sich in Lallybroch einem Eindringling entgegen."
+   },
+   {
+    "id": "tt3006802:7:12",
+    "title": "Liebe machen",
+    "season": 7,
+    "episode": 12,
+    "overview": "Lord John Grey befindet sich in einer prekären Lage. William kämpft damit, eine überraschende Enthüllung zu verstehen."
+   },
+   {
+    "id": "tt3006802:7:13",
+    "title": "Flüchtige Begegnungen",
+    "season": 7,
+    "episode": 13,
+    "overview": "Brianna arbeitet daran, einen verräterischen Plan zu vereiteln, der ihre Familie gefährdet. Eine überraschende Begegnung bringt neues Verständnis für Rogers Reise in die Vergangenheit."
+   },
+   {
+    "id": "tt3006802:7:14",
+    "title": "Man gewöhnt sich nie daran",
+    "season": 7,
+    "episode": 14,
+    "overview": "Die Wahrheit über Lord John Greys mysteriöses Verschwinden kommt ans Licht. Brianna stellt sich den Feinden entgegen, die ihre Familie bedrohen."
+   },
+   {
+    "id": "tt3006802:7:15",
+    "title": "Mit dem Blut meines eigenen Herzens geschrieben",
+    "season": 7,
+    "episode": 15,
+    "overview": "Während sich die Amerikanische Revolution der entscheidenden Schlacht von Monmouth nähert, gerät Claire in Gefahr."
+   },
+   {
+    "id": "tt3006802:7:16",
+    "title": "Hunderttausend Engel",
+    "season": 7,
+    "episode": 16,
+    "overview": "Denzell muss eine gefährliche Operation mit den Fähigkeiten durchführen, die er von Claire gelernt hat. William bittet eine unerwartete Quelle um Hilfe bei seiner Mission, Jane zu retten."
+   },
+   {
+    "id": "tt3006802:8:1",
+    "title": "Die Seele eines Rebellen",
+    "season": 8,
+    "episode": 1,
+    "overview": "Nachdem er eine verheerende Wahrheit entdeckt hat, bringt Jamie Claire zurück zum Ridge, wo eine Überraschung auf sie wartet."
+   },
+   {
+    "id": "tt3006802:8:2",
+    "title": "Prophezeiungen",
+    "season": 8,
+    "episode": 2,
+    "overview": "Als eine gewalttätige Tragödie Ridge erschüttert, müssen sich die Frasers auf ihre neuen Mieter verlassen, um die Gemeinschaft wieder zusammenzuführen."
+   },
+   {
+    "id": "tt3006802:8:3",
+    "title": "Abies Fraseri",
+    "season": 8,
+    "episode": 3,
+    "overview": "Ein neuer Nachbar bittet die Frasers um Hilfe, und Jamie entlarvt einen falschen Verbündeten. William untersucht die mysteriösen Umstände des Todes seines Cousins."
+   },
+   {
+    "id": "tt3006802:8:4",
+    "title": "Musketen, Freiheit und Sauerkraut",
+    "season": 8,
+    "episode": 4,
+    "overview": "Die Frasers und MacKenzies bereiten sich auf die Schlacht vor. Die Murrays stehen vor einer unmöglichen Entscheidung für ihre junge Familie."
+   },
+   {
+    "id": "tt3006802:8:5",
+    "title": "Schickt nach dem Teufel",
+    "season": 8,
+    "episode": 5,
+    "overview": "Mit der Belagerung von Savannah, die außerhalb der Stadtmauern tobt, geraten Brianna und Roger auf gegensätzliche Seiten des Konflikts. Jamie stellt sich in der Lodge Night seinen inneren Dämonen."
+   },
+   {
+    "id": "tt3006802:8:6",
+    "title": "Selig sind die Barmherzigen",
+    "season": 8,
+    "episode": 6,
+    "overview": "Die Frasers und die Mackenzies erholen sich von ihren jeweiligen Kämpfen und überlegen, wie sie als Nächstes vorgehen sollen. Währenddessen treffen Ian und Rachel auf eine Person, von der sie hoffen, dass sie ihnen bei der Suche nach Emily helfen kann."
+   },
+   {
+    "id": "tt3006802:8:7",
+    "title": "Beweise für das Unsichtbare",
+    "season": 8,
+    "episode": 7,
+    "overview": "Jamie und Claire suchen nach Antworten auf eine Tragödie aus der Vergangenheit, die einst drohte, sie auseinanderzureißen."
+   },
+   {
+    "id": "tt3006802:8:8",
+    "title": "Im Wald",
+    "season": 8,
+    "episode": 8,
+    "overview": "Claire und Jamie erhalten einen unerwarteten Besucher auf dem Ridge."
+   },
+   {
+    "id": "tt3006802:8:9",
+    "title": "Pharos",
+    "season": 8,
+    "episode": 9,
+    "overview": "Die politischen Bedrohungen spitzen sich zu, als ein alter Freund von Claire und Jamie verschwindet."
+   },
+   {
+    "id": "tt3006802:8:10",
+    "title": "Und die Welt war um uns herum",
+    "season": 8,
+    "episode": 10,
+    "overview": "Im Serienfinale von „Outlander“ müssen Jamie und Claire das Zuhause, das sie sich aufgebaut haben, verteidigen und auf die Liebe vertrauen, die sie verbindet."
+   }
+  ]
+ }
+}

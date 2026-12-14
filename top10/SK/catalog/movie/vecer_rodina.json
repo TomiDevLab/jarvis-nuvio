@@ -1,0 +1,271 @@
+{
+ "metas": [
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter a Kameň mudrcov",
+   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
+   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "152 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Láska nebeská",
+   "poster": "https://images.justwatch.com/poster/310221961/s332/laska-nebeska.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/laska-nebeska.jpg",
+   "description": "Príbeh, ktorý sa skladá z veľkého množstva nádherných milostných historiek – niekedy romantických, niekedy smutných, niekedy bláznivých. Ale žiadnej nechýba osobitý humor. Všade spôsobuje láska úplný chaos. Novozvolený premiér, ktorý nevie dať najavo to, čo cíti voči svojej novej asistentke Natalie. Jeho strašia sestra Karen zase pomaly prichádza na to, že jej manžel Harry flirtuje s pracovníčkou jeho kancelárie Miou...Jamie je zase spisovateľ, ktorý opustí svoju partnerku po tom, čo ju pristihol pri nevere a odcestuje\tdo Francúzska, kde chce napísať román, ale začne si tam s portugalsky hovoriacou slúžkou Aureliou. A to je len začiatok...",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0307987",
+   "type": "movie",
+   "name": "Santa je úchyl!",
+   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
+   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Polárny expres",
+   "poster": "https://images.justwatch.com/poster/302300568/s332/polarny-expres.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/polarny-expres.jpg",
+   "description": "Je Štedrý večer, vonku plno snehu. Malý chlapec leží vo svojej posteli, ale nespí. Načúva, či nezačuje zvuk, ktorý ešte nikdy predtým nepočul, roľničky na Santových saniach. Zostáva päť minút do polnoci. Chlapec je náhle vyľakaný búrlivým hlukom. Utrie zahmlené okno a naskytne sa mu úžasný pohľad. Trblietavý čierny vlak s burácaním zastavuje pred ich domom, para z jeho motora syčí na nočnej oblohe posiatej miliónmi snehových vločiek. Chlapec vybehne von a stretne sa so sprievodcom vlaku, ktorý akoby čakal iba na neho. Tak začína zázračný vianočný príbeh o výlete do Zeme Santa Clausa na Severnom póle. Nastúpite do polárneho expresu tiež?",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "Grinch",
+   "poster": "https://images.justwatch.com/poster/105876650/s332/grinch-2018.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/51155658/s1920/grinch-2018.jpg",
+   "description": "Grinch je večne namosúrený zelený chlpáč, ktorému celkom vyhovuje samotárstvo v jaskyni, kde sa necháva obskakovať svojím psom Maxom. Do civilizácie vychádza len v tých najnutnejších prípadoch, napríklad keď jeho chladnička a komora začnú zívať prázdnotou. Háčik je v tom, že v mestečku, kam za nákupmi vyráža, žijú samí nechutne pozitívni obyvatelia, ktorí sú tím nadšenejší a dychtivejší, čím viac sa blíži Štedrý deň. Keď sa potom ešte dopočuje, že tohtoročné vianočné sviatky by mali byť trikrát opulentnejšie ako po iné roky, rozhodne sa to celé zaraziť a vianočnú atmosféru ľuďom ukradnúť doslova z pred nosa. Ale aj ten, kto počíta doslova so všetkým, sa môže raz prepočítať. V mestečku žije dievčatko Cindy, ktorá sa rozhodla nastražiť na Santu pascu, len aby ho mohla poprosiť o nejaký výnimočný darček pre upracovanú mamičku. Prvé stretnutie Grincha a Cindy bude trošku bolieť, ale obom veľmi nečakane zmení život.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.4,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus: Choď do Čerta",
+   "poster": "https://images.justwatch.com/poster/314529359/s332/krampus-chod-do-certa.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/krampus-chod-do-certa.jpg",
+   "description": "Temný protipól všetkých pekných symbolov najkrajších sviatkov v roku dokáže spoľahlivo vystrašiť nie len deti, ale aj neveriacich dospelých. K tomu, aby sa vám zjavil a strčil vás do mechu, pritom stačí tak veľmi málo. Pubertálny Max žije v obyčajnej rodine, kde sú vzťahy a emócie ako na hojdačke, teda chvíľu hore a chvíľu dole. Aktuálne sú na bode mrazu, pretože sa blíži trochu vypäté obdobie Štedrého dňa a navyše ešte dorazila rodina mamky sestra, ktorá patrí k trochu inému civilizačnému okruhu, diplomaticky povedané. Miesto kľudu, tieto sviatky prenasleduje nepokoj, na čo Max zareagujeme vyhlásením, žeby najradšej Vianoce zrušil. V tej chvíli začne  metelica, po ktorej už nič nebude také ako predtým. Nie len, že nejde elektrina a nedá sa nikde dovolať. Za oknami sa im začnú objavovať strašidelné tiene, ktoré získavajú čím ďalej strašidelnejšie obrysy. Krampus sa rozhodol potrestať všetkých, ktorí zavrhli Vianoce, a nikto netuší, ako ich zastaviť.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "Super Mario Galaktický film",
+   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
+   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "Santove vrece darčekov",
+   "poster": "https://images.justwatch.com/poster/356486805/s332/the-man-with-the-bag.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/the-man-with-the-bag.jpg",
+   "description": "Keď Santove ikonické červené vrece ukradne ohrdnutá elfka plná zášti, Vianoce sú náhle v ohrození. Do najdôležitejšej noci v roku zostáva len málo času, a tak Santa naverbuje zlodeja zo svojho „zoznamu hriešnikov“. Ten dá rýchlo dohromady partiu zločinecky talentovaných outsiderov, ktorí sa s malou pomocou elfov a sobov pokúsia vykonať tú najnečakanejšiu lúpež svojho života.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt0388419",
+   "type": "movie",
+   "name": "Vianoce naruby",
+   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
+   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
+   "releaseInfo": "2004",
+   "imdbRating": 5.6,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "99 min"
+  }
+ ]
+}

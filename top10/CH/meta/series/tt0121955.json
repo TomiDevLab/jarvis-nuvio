@@ -1,0 +1,2379 @@
+{
+ "meta": {
+  "id": "tt0121955",
+  "type": "series",
+  "name": "South Park ",
+  "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
+  "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
+  "releaseInfo": "1997",
+  "imdbRating": 8.7,
+  "genres": [
+   "Animovaný",
+   "Komédia"
+  ],
+  "runtime": "22 min",
+  "videos": [
+   {
+    "id": "tt0121955:1:1",
+    "title": "Cartman und die Analsonde",
+    "season": 1,
+    "episode": 1,
+    "overview": "Während die Jungs auf den Schulbus warten, erzählt Cartman den seltsamen Alptraum, den er in der Nacht zuvor hatte, in dem ihn Aliens aus seinem Bett entführten. Währenddessen versuchen Kyle und Stan Cartman davon zu überzeugen, dass der Traum tatsächlich Wirklichkeit geworden ist."
+   },
+   {
+    "id": "tt0121955:1:2",
+    "title": "Knall endlich den Hasen ab!",
+    "season": 1,
+    "episode": 2,
+    "overview": "Die Jungs treffen sich mit Stan's Onkel Jimbo und dessen Kriegskameraden Ned zu einem Jagdausflug in die nahe gelegenen Berge. Nachdem Cartman's Mutter dafür gesorgt hat, dass ihrem \"kleinen\" Jungen nichts passiert (sehr zu Cartmans Bestürzung), macht sich die Gruppe auf ins Abenteuer. Während sie aus der Stadt wegfahren, erklärt Jimbo die \"Feinheiten\" der Jagd."
+   },
+   {
+    "id": "tt0121955:1:3",
+    "title": "Wie werde ich zum Kampfkoloss?",
+    "season": 1,
+    "episode": 3,
+    "overview": "Mr. Garrison beginnt den Tag mit einer besonderen Ankündigung; einer Grundschüler aus South Park hat einen nationalen Aufsatzwettbewerb gewonnen. Alle sind schockiert, als sie erfahren, dass der Gewinner Cartman ist, der sich nicht einmal daran erinnern kann, worüber er geschrieben hat."
+   },
+   {
+    "id": "tt0121955:1:4",
+    "title": "Ein Heim für Tiertunten",
+    "season": 1,
+    "episode": 4,
+    "overview": "Stan hat einen neuen Hund namens Sparky. Stan verkündet, dass sein Haustier der härteste Hund aus ganz South Park ist. Doch während Stan denkt, dass sein Hund kampfbereit ist, fährt Sparky fort, Sylvester wie eine kleine Hündin zu bespringen. Die anderen Jungen verspotten Stan wegen seines schwulen Hundes, und Sparky läuft weg, um jemanden zu finden, der ihn für das liebt, was er ist."
+   },
+   {
+    "id": "tt0121955:1:5",
+    "title": "Tanz der Mutanten",
+    "season": 1,
+    "episode": 5,
+    "overview": "Stan bemerkt den Neuzugang in ihrem Bushaltestellen Crew, einen Elefanten, welchen Kyle mitgebracht hat. In der Schule wird an diesem Tag wird (praktischerweise) Gentechnik unterrichtet. Kyle stellt die Möglichkeit in Frage, dass ein gentechnisch veränderter Elefant durch Design verkleinert werden könnte."
+   },
+   {
+    "id": "tt0121955:1:6",
+    "title": "Wer killt Opa?",
+    "season": 1,
+    "episode": 6,
+    "overview": "Opa Marsh ist gerade 102 Jahre alt geworden. Wie fühlt sich der schrumpelige Mr. Marsh an seinem Geburtstag? Er fasst es in fünf Worten zusammen: \"Ich wünschte, ich wäre tot\", und versucht dann, sein Leben zu beenden, indem er Stan dazu anstiftet ihn umzubringen. Stan ist sich jedoch einer sehr wichtigen Sache bewusst: Wenn er seinen Opa tötet, wäre er in Schwierigkeiten, und wenn er in Schwierigkeiten ist, kann er nicht \"Terrance und Phillip\" anschauen."
+   },
+   {
+    "id": "tt0121955:1:7",
+    "title": "Her mit dem Hirn!",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die erste Halloween-Episode beginnt mit dem Ausfall der Raumstation Mir, die direkt auf Kenny stürzt. Ein Krankenwagen kommt und bringt Kenny's in die Leichenhalle. Die Jungs beginnen, mit ihren Halloween-Kostümen zu prahlen. In der Leichenhalle ereignet sich ein verrückter Unfall mit einer Flasche \"Worcestershire\" Sauce, und als nächstes ist Kenny ein Untoter. Kenny befreit sich und wandert in die Nacht hinaus."
+   },
+   {
+    "id": "tt0121955:1:8",
+    "title": "Ein Fettwanst in Äthiopien",
+    "season": 1,
+    "episode": 8,
+    "overview": "Die vier Jungs sind bei Cartman zu Hause und sehen sich das \"Terrance & Philip Thanksgiving Special\" im Fernsehen an. In einer Pause von der Sendung überzeugt ein Werbespot von Sally Struthers die Jungs, dass die Aussicht auf eine kostenlose \"Taiko\"-Sportuhr mit einer Fünf-Dollar-Spende unwiderstehlich ist. Typisch gierige amerikanische Jugend. Stan wählt sich also mit der Kreditkartennummer seiner Mutter ein und tätigt eine Spende."
+   },
+   {
+    "id": "tt0121955:1:9",
+    "title": "Mr. Hankey, der Weihnachtskot",
+    "season": 1,
+    "episode": 9,
+    "overview": "Die South Park Elementary steht auf der Bühne und probt für die Schulaufführung. Kyle beginnt, ein Lied über Mr. Hankey, den Weihnachtskot, zu singen. Natürlich hat niemand eine Ahnung, wovon zum Teufel er da singt. Kyle erklärt, dass Mr. Hankey jedes Jahr zu all den braven Jungen und Mädchen kommt, die viele Ballaststoffe in ihrer Ernährung hatten. Alle denken, er sei verrückt und er wird in eine psychiatrische Anstalt geschickt."
+   },
+   {
+    "id": "tt0121955:1:10",
+    "title": "Damien",
+    "season": 1,
+    "episode": 10,
+    "overview": "Eric verteilt Einladungen zu seiner Geburtstagsfeier in der Schule. Mr. Garrison informiert alle, dass ein neuer Schüler in die Klasse kommt. Er verkündet allen, dass es sich um Damien, den Sohn des Satans, handelt. Selbst als Damien seine dämonischen Kräfte demonstriert, sind die Kinder mehr angewidert als beeindruckt."
+   },
+   {
+    "id": "tt0121955:1:11",
+    "title": "Geil auf Miss Ellen!",
+    "season": 1,
+    "episode": 11,
+    "overview": "Mr. Garrison verlässt die Klasse für einen Besuch bei Tom's Rhinoplasty. Alle Jungs wetteifern um die Aufmerksamkeit ihrer schönen Vertretungslehrerin Miss Ellen."
+   },
+   {
+    "id": "tt0121955:1:12",
+    "title": "Robo-Streisand",
+    "season": 1,
+    "episode": 12,
+    "overview": "Die Jungs treffen auf Barbara Streisand, die mit Kyle's Entdeckung bei einer archäologischen Ausgrabung die Welt erobern will. Leonard Maltin, Sydney Potier und Robert Smith kommen zu Hilfe, um Babs und ihre schreckliche Zerstörung zu besiegen."
+   },
+   {
+    "id": "tt0121955:1:13",
+    "title": "Cartmans Mama ist eine Schlampe!",
+    "season": 1,
+    "episode": 13,
+    "overview": "Cartman muss herausfinden, wer sein Vater ist, aber seine Mutter ist keine Hilfe. Als er erfährt, dass sein Vater einer der vielen männlichen Bewohner  South Park's sein könnte, mit denen seine Mutter während einer jährlichen Party \"Beziehungen\" hatte, stellt er fest, dass an seiner Mutter mehr dran ist, als er dachte."
+   },
+   {
+    "id": "tt0121955:2:1",
+    "title": "Terrance & Phillip zeigen: „Pupse gegen Saddam“",
+    "season": 2,
+    "episode": 1,
+    "overview": "Die Episode beginnt mit dem Aufbau des Cliffhangers der letzten Staffel, der sich um Cartman's väterliche Herkunft dreht. Doch gerade als es so aussieht, als würden sie mit der zweiten Hälfte von \"Cartmans Mutter ist eine Schlampe\" weitermachen, drehen sie sich um 180 Grad und enthüllen, dass sie als Aprilscherz Terrance & Phillip in \"Nicht ohne meinen Anus\" zeigen werden."
+   },
+   {
+    "id": "tt0121955:2:2",
+    "title": "Und noch immer ist Cartmans Mama eine Schlampe!",
+    "season": 2,
+    "episode": 2,
+    "overview": "Dr. Mephisto ist im Begriff zu enthüllen, wer wirklich Eric Cartman's Vater ist! Das Licht geht aus, Glas zerbricht und Schüsse fallen. Ein mysteriöser Angreifer hat Mephisto anscheinend erschossen, während das Licht aus war. Sehr zu Eric's Leidwesen wird Mephisto auf dem schnellsten Weg ins Krankenhaus gebracht. Chefkoch eilt mit Mephisto in der Hand aus der Tür. Sie müssen gegen die Zeit kämpfen, um Eric's Hintergrund zu erfahren, wer sein Vater ist. Wo kommt er her?"
+   },
+   {
+    "id": "tt0121955:2:3",
+    "title": "Kampf um die Vorhaut",
+    "season": 2,
+    "episode": 3,
+    "overview": "Ike wird seine Briss haben und alle sind eingeladen! Stan, Kenny und Cartman finden heraus, was eine Briss wirklich ist, und versuchen, Kyle zu warnen, dass seine Eltern Ike's Pipi abschneiden werden. Kyle schickt Ike weg, um ihn vor seinen scherenschwingenden Eltern zu schützen."
+   },
+   {
+    "id": "tt0121955:2:4",
+    "title": "Rauf auf’s Huhn!",
+    "season": 2,
+    "episode": 4,
+    "overview": "Der Bücherwurm-Bus ist in der Stadt, und schon bald finden alle heraus, dass Officer Barbrady nicht lesen kann. Er wird mit den Jungs zur Schule gebracht, damit er seinen Job retten kann. Während er dort ist, hat jemand in South Park Sex mit den Hühnern der Stadt, und nur Officer Barbrady mit seinen neuen Stellvertretern Kenny, Kyle, Stan und Cartman kann sie aufhalten!"
+   },
+   {
+    "id": "tt0121955:2:5",
+    "title": "Schöner wär ’ne Warze",
+    "season": 2,
+    "episode": 5,
+    "overview": "Kyle ist verletzt und muss die Schulkrankenschwester aufsuchen, und er ist wegen den Geschichten, die er gehört hat, verängstigt. Sie sieht ziemlich normal aus, bis auf den toten Fötus, der aus ihrem Kopf herausragt. Kyles Mutter erzieht die Jungen über ihren \"Zustand\" und beschließt, dass jeder in South Park darauf aufmerksam gemacht werden sollte. In der Zwischenzeit geht das Völkerball-Team der South Park Cows in die staatliche, nationale und schließlich die internationale Endrunde in China."
+   },
+   {
+    "id": "tt0121955:2:6",
+    "title": "Jesus verliert Einschaltquoten",
+    "season": 2,
+    "episode": 6,
+    "overview": "Mr. Garrison weist die Jungs an, von jemandem, den sie kennen, etwas über Vietnam zu erfahren. Stan's Onkel Jimbo und sein Freund Ned erzählen den Jungs ihre unerhörte Geschichte. Mr. Garrison glaubt dem Bericht der Jungen nicht und lässt sie nachsitzen. Sie planen Rache an Stan's Onkel zu nehmen, indem sie ihnen ein gefälschtes Video des mexikanischen Glotzfrosches aus Süd Sri Lanka vorlegen."
+   },
+   {
+    "id": "tt0121955:2:7",
+    "title": "Griff in die Geschichte",
+    "season": 2,
+    "episode": 7,
+    "overview": "Während ihr Schulbus am Rande einer Klippe baumelt, erinnern sich die Jungen an einige ihrer vergangenen Abenteuer. Mrs. Crabtree wird von einem Fremden in die Stadt mitgenommen und endet mit einem kurzen Abstecher als Stand-Up-Comedian. Zurück in South Park überzeugt Mr. Mackey die Eltern davon, dass ihre vermissten Kinder weggelaufen sein müssen. Am Ende ist alles nur ein Traum in einem Traum."
+   },
+   {
+    "id": "tt0121955:2:8",
+    "title": "Tote Hose",
+    "season": 2,
+    "episode": 8,
+    "overview": "Die Schulen sind im Sommer geschlossen und da Mr. Zylinder fehlt, ist Mr. Garrison überfordert. Der Staat hat den Verkauf von Feuerwerkskörpern verboten, und dies vermasselt die Pläne der Jungs für die Feier am 4. Juli. Mr. Garrison bittet Dr. Katz um psychiatrische Hilfe, während Jimbo und Ned nach Mexiko fahren, um zu versuchen, Feuerwerkskörper zu den Kindern Amerikas zu schmuggeln."
+   },
+   {
+    "id": "tt0121955:2:9",
+    "title": "Mr. Hankey gegen den Mist aus Hollywood",
+    "season": 2,
+    "episode": 9,
+    "overview": "Ein Filmfestival zieht nach South Park, nur um eine verheerende Wirkung auf das Abwassersystem zu verursachen. Mr. Hankey bittet Kyle um Hilfe. Die Filmleute interpretieren Kyles Bitten als einen Wurf, und sie verwandeln seine Geschichte schnell in einen Film mit Tom Hanks und einem Affen, den sie \"Mr. Hankey\" nennen. Kyle ist empört darüber, dass die Filmemacher seine Bitten nicht ernst nehmen."
+   },
+   {
+    "id": "tt0121955:2:10",
+    "title": "Der Wind hat mir ’ne Pocke erzählt…",
+    "season": 2,
+    "episode": 10,
+    "overview": "Cartmans Mutter plant, den Jungs die Windpocken anzuhängen, indem sie sie zur Übernachtung zu Kenny schickt. Sowohl Stan als auch Cartman haben danach die Windpocken, nur Kyle nicht. Kyle entdeckt \"die elterliche Verschwörung\" und heuert mit den anderen Jungen eine Prostituierte an, um ihren Eltern Herpes anzuhängen. In der Zwischenzeit bringen Kenny's Mutter und Kyle's Mutter ihre Ehemänner wieder zusammen, die beide Freunde aus der Kindheit waren, die sich auseinandergelebt hatten."
+   },
+   {
+    "id": "tt0121955:2:11",
+    "title": "Voll das Geheimnis!",
+    "season": 2,
+    "episode": 11,
+    "overview": "Die Kinder machen einen Ausflug ins Planetarium. Alle Kinder außer Cartman verhalten sich seltsam. Wie üblich versuchen Stan und Kyle mit Kenny's Opfer, dem Geheimnis auf den Grund zu gehen. Währenddessen gewinnt Cartman einen Auftritt in einer Snack-Werbung. Die vier Jungen gehen dem seltsamen Planetarium auf den Grund."
+   },
+   {
+    "id": "tt0121955:2:12",
+    "title": "Streit, Scheidung und ein Happy End in 25 Minuten",
+    "season": 2,
+    "episode": 12,
+    "overview": "Stan muss ein Clubhaus bauen, damit er und Kyle mit Wendy und ihrer Freundin, die in Kyle verknallt ist, \"Wahrheit oder Pflicht\" spielen können. Cartman und Kenny rächen sich, indem sie ein eigenes Clubhaus bauen; nur ihres hat heiße Bräute. Währenddessen zerbricht die Ehe in den Marshes, und Stan lernt eine wertvolle Lektion über Liebe und Familie."
+   },
+   {
+    "id": "tt0121955:2:13",
+    "title": "Coole Kühe",
+    "season": 2,
+    "episode": 13,
+    "overview": "South Parks jährliche \"Kuh Tage\"-Party findet statt! Die Kühe werden von einer Kuhstatue gefesselt. Um das Geld zu bekommen, das sie brauchen, um Terrance- und Phillip-Puppen zu gewinnen, melden die Jungen Cartman für einen Stierreitwettbewerb an. Durch einen verrückten Unfall glaubt Cartman, dass er eine vietnamesische Prostituierte namens Ming Li ist. Die Jungen lernen etwas über Geld und den Kuhwahnsinn."
+   },
+   {
+    "id": "tt0121955:2:14",
+    "title": "Kohle für den Chefkoch",
+    "season": 2,
+    "episode": 14,
+    "overview": "Chefkoch wird von Capitalist Records verklagt, weil er versucht hat, die Rechte an einem Song zu erhalten, den er vor zwanzig Jahren geschrieben hat. Er braucht 2 Millionen Dollar, um Johnny Cochran einzustellen. Als Reaktion darauf trommeln die Jungs alle alten Musikerfreunde von Chefkoch zusammen und organisieren ein riesiges Konzert, um das Geld aufzutreiben."
+   },
+   {
+    "id": "tt0121955:2:15",
+    "title": "Böser, böser Fisch",
+    "season": 2,
+    "episode": 15,
+    "overview": "Sharon Marshs Tante Flo macht ihren monatlichen Besuch, und sie hat ein Geschenk für Stan, einen Fisch. Stans Fisch macht ihn wirklich wahnsinnig, besonders wenn sich die Leichen anfangen zu stapeln. Mrs. Marsh ist überzeugt, dass Stan die Morde begeht und beginnt, die Leichen zu verstecken. Die Jungen entdecken, dass es im \"Zoogeschäft zur Indianischen Grabstätte\" zwei Cartmans und ein Tor zu einem Paralleluniversum gibt."
+   },
+   {
+    "id": "tt0121955:2:16",
+    "title": "Frohe Weihnachten, Charlie Manson!",
+    "season": 2,
+    "episode": 16,
+    "overview": "Kyle, Stan und Kenny begleiten Eric und seine Mutter zu einer Weihnachtsfeier bei Familie Cartman. Einer von Cartmans Verwandten bricht zusammen mit seinem Zellengenossen Charles Manson aus dem Gefängnis aus, um das Wiedersehen zu feiern."
+   },
+   {
+    "id": "tt0121955:2:17",
+    "title": "Böse Buben bringen Beistand",
+    "season": 2,
+    "episode": 17,
+    "overview": "Harbucks Coffee plant, nach South Park umzuziehen und  den Tweak Coffee Shop aus dem Geschäft zu drängen. Mr. Garrison beauftragt einen Bericht über die aktuellen Ereignisse, damit er seinen Job behalten kann. Die Jungs planen, ihren Bericht über die Unterhosenwichtel zu machen. Der Vater von Tweek plant, den Bericht der Jungs als Plattform für den Kampf gegen Harbucks zu nutzen. Der Bericht, den die Jungs abliefern, verleitet die Stadt zum Handeln."
+   },
+   {
+    "id": "tt0121955:2:18",
+    "title": "Wem gehört der Typ aus dem Eis?",
+    "season": 2,
+    "episode": 18,
+    "overview": "Kyle fällt in eine Höhle. Stan geht ihn retten und findet einen Eismann, und die beiden kämpfen gegeneinander um den Entdeckerruhm. Dr. Mephisto findet heraus, dass der Eismann seit 1996 eingefroren ist. Der Eismann wird zur Schau gestellt, und von Kyle und Stan befreit. Der Eismann versucht, zu seiner Familie zurückzukehren, findet sich jedoch als Mann, dem die Zeit davonläuft. In der Zwischenzeit hat die Regierung ihre eigenen Pläne, den Eismann für ihren Komplott gegen Schweden einzusetzen."
+   },
+   {
+    "id": "tt0121955:3:1",
+    "title": "Regenwald, Regenwald … du lässt mich völlig kalt",
+    "season": 3,
+    "episode": 1,
+    "overview": "Mr. Mackey bestraft die Jungs, indem er sie zwingt, dem Chor \"Geile Sachen mit Kindern\" beizutreten. Der Chor reist nach Costa Rica, um bei der Rettung des Regenwaldes zu helfen. Während einer Tournee durch den Regenwald verirrt sich die Chorgruppe, als eine Schlange ihren Führer tötet. Bald entdecken sie die Übel des Regenwaldes, was die Botschaft der Chorgruppe verändert."
+   },
+   {
+    "id": "tt0121955:3:2",
+    "title": "Spontane Selbstentzündung",
+    "season": 3,
+    "episode": 2,
+    "overview": "Kenny entzündet sich spontan selbt. Die Bürgermeisterin bittet Randy Marsh, eine Lösung zu finden. Die Jungs versuchen, Kyles Vater zu helfen, eine Erektion zu bekommen. Eine Möglichkeit, wie sie glauben, helfen zu können, besteht darin, den Kreuzweg in der Kirche nachzuspielen, Cartman zu kreuzigen und drei Tage auf seine Auferständerung zu warten. Randy Marsh findet heraus, dass der Grund dafür, dass alle sich selbst entzünden, darin liegt, dass sie ihre Fürze zurückhalten."
+   },
+   {
+    "id": "tt0121955:3:3",
+    "title": "Chefkoch liebt 'nen Sukkubus!",
+    "season": 3,
+    "episode": 3,
+    "overview": "Kyle und Stan versuchen, Chefkoch aus den Klauen des Sukkubus zu befreien, den er heiraten wird. In der Zwischenzeit beschäftigt sich Cartman mit seinen Augenproblemen und dem Optiker, den er nicht mag. Chefkoch's Eltern erscheinen zum ersten Mal."
+   },
+   {
+    "id": "tt0121955:3:4",
+    "title": "South Park-Saurier",
+    "season": 3,
+    "episode": 4,
+    "overview": "Die Jungs entdecken beim Zelten an Stark's Teich einen lebenden prähistorischen Jakovasaurus. Die Regierung und die Bürger von South Park sind daran interessiert zu helfen, diese bedrohte Tierart am Leben zu erhalten, bis sie alle begreifen, wie lästig die Jakovasaurier wirklich sind. Der Einzige, der wirklich Freude an ihnen hat, ist Cartman. Die Jungs versuchen, ihn abzulenken, während die Stadt versucht, die Jakovasaurier nach Frankreich zu schicken."
+   },
+   {
+    "id": "tt0121955:3:5",
+    "title": "Tweek gegen Craig",
+    "season": 3,
+    "episode": 5,
+    "overview": "Die Jungs nehmen Werksunterricht und versuchen, einen Kampf zwischen Tweek und Craig anzuzetteln. Kenny freut sich, den Hauswirtschaftskurs sicher zu absolvieren. Als der große Kampf kommt, wissen die Kämpfer nicht, was sie tun sollen; also bringen Jimbo und Ned Tweek Boxen bei und Cartman lässt Craig in der Kunst des Sumo unterrichten. Der Lehrer des Werksunterricht Mr. Adler hat einen wiederkehrenden Traum von einer Frau, von der er sich nie verabschieden konnte."
+   },
+   {
+    "id": "tt0121955:3:6",
+    "title": "Ich fühl mich voll belästigt",
+    "season": 3,
+    "episode": 6,
+    "overview": "Der Sexuelle-Belästigungs-Panda besucht Mr. Garrison's Klasse. Cartman verklagt Stan wegen sexueller Belästigung und Kyle's Vater wird reich. Die Jungs gehen auf die Suche nach dem \"Sexuellen-Belästigungs-Panda\", um den Wahnsinn zu stoppen. Sie finden ihn auf der \"Insel für ausrangierte Maskottchen \" und überzeugen ihn, seine Sache zu ändern. Er wird zu Petey, dem \"Verklag niemanden\" Panda."
+   },
+   {
+    "id": "tt0121955:3:7",
+    "title": "Katzenorgie (1)",
+    "season": 3,
+    "episode": 7,
+    "overview": "Shelly Marsh ist die Babysitterin für Cartman. Shelly lädt ihren Freund ein, der wiederum seine Band einlädt. Cartman muss beweisen, dass Shelly gegen die Regeln verstoßen hat. Währenddessen ist die Katze der Cartman's läufig, sucht nach einer guten Zeit und lädt alle Katzen in der Nachbarschaft in das leere Haus der Cartman's zu einer Orgie ein."
+   },
+   {
+    "id": "tt0121955:3:8",
+    "title": "Wenn der Vater mit dem Vater... (2)",
+    "season": 3,
+    "episode": 8,
+    "overview": "Stan's Eltern nehmen ihn mit zu Mr. Mackeys Party, aber er wird in den Keller geschickt, um mit den lahmen Kindern zu spielen. Die Väter von Kyle und Stan experimentieren mit ihren homosexuellen Neigungen. Die ATF ist davon überzeugt, dass es sich bei der Meteoritenschauer-Party in Wirklichkeit um eine Zusammenkunft einer religiösen Sekte handelt, die Massenselbstmord begehen wird, wenn der Meteoritenschauer eintrifft. Stan versucht, sich und die Gruppe vor der ATF zu retten."
+   },
+   {
+    "id": "tt0121955:3:9",
+    "title": "Beschnittene Pfadfinder (3)",
+    "season": 3,
+    "episode": 9,
+    "overview": "Kyle lädt Kenny ein, mit ihm am \"Judiläum\" teilzunehmen, einem Pfadfinder-ähnlichen Treffen für jüdische Kinder. Seine Eltern nehmen an Mr. Mackeys Party teil. Im Lager wird Ike zu der kleinen Gruppe \"Stöpsel\" geschickt. Kyle und Kenny schließen sich den Pfadfindern an, wo sie sich auf Seifenskulpturen konzentrieren. Diese Kunst ist der Schlüssel zur jüdischen Ältestenfeier von Moses, doch Moses identifiziert Kenny als nicht jüdisch und Kenny wird aus dem Lager verbannt."
+   },
+   {
+    "id": "tt0121955:3:10",
+    "title": "Korns echt abgefahrene Geisterstory",
+    "season": 3,
+    "episode": 10,
+    "overview": "Korn kommt für einen Halloween-Auftritt nach South Park und erfährt von den Problemen der Jungen mit den Fünftklässlern an der Grundschule von South Park. Korn willigt ein, den Jungs zu helfen, Rache an den gemeinen Fünftklässlern zu nehmen, und das alles in einer gespenstischen Scooby-Doo-Abzocke!"
+   },
+   {
+    "id": "tt0121955:3:11",
+    "title": "Chinpokomon",
+    "season": 3,
+    "episode": 11,
+    "overview": "Die Kinder von South Park entdecken Chinpokomon, Japans cooles Spielzeug Nr. 1! Um zu vermeiden, dass sie zu Verlierern werden, überreden sie ihre Eltern, ihnen das Spielzeug zu kaufen, nur um dann festzustellen, dass die Chinpokomon sie einer Gehirnwäsche unterziehen und Pearl Harbor bombardieren sollen. Die Eltern schließen sich zusammen, um Japan aufzuhalten und Amerika zu retten!"
+   },
+   {
+    "id": "tt0121955:3:12",
+    "title": "Vorsicht vor dem wahren Leben",
+    "season": 3,
+    "episode": 12,
+    "overview": "Mrs. Cartman is about to give Eric a present. Of course Eric is hoping it will be some kind of toy, but it ends up being Hooked On Monkey Phonics to help him win the big South Park Annual Spelling Bee. Kyle finds Rebecca Cutswald to be quite intriguing and tries to woo her with his charm and teach her how to love and learn in public school."
+   },
+   {
+    "id": "tt0121955:3:13",
+    "title": "Hungriger Hugos Mission im All",
+    "season": 3,
+    "episode": 13,
+    "overview": "Hungriger Hugo findet ein UFO und beginnt, eine neue Heimat für sein Volk zu suchen. Die Regierung verhört die Jungs, um etwas über Hugo herauszufinden. Hugo hält in South Park an, um die Jungs abzuholen und sie auf den Planeten Marklar zu bringen. Die Marklar sind bereit, die Äthiopier in ihre Welt umsiedeln zu lassen."
+   },
+   {
+    "id": "tt0121955:3:14",
+    "title": "Fackeln im Sturm für Arme",
+    "season": 3,
+    "episode": 14,
+    "overview": "Die Nachstellung des Bürgerkriegs in South Park, die von \"Jagerminz S'More Flavored Schnapps\" gesponsert wird, gerät außer Kontrolle. Cartman überredet den betrunkenen Haufen, die Nordstaatler zu besiegen, damit er die Wette gegen Stan und Kyle gewinnen kann, die sie für einen Monat zu seinen Sklaven macht."
+   },
+   {
+    "id": "tt0121955:3:15",
+    "title": "Halleluja! Mr. Hankeys klassische Weihnachten",
+    "season": 3,
+    "episode": 15,
+    "overview": "Mr. Hankey stellt 10 Musikstücke vor, die die Lieder der CD \"Mr. Hankeys klassische Weihnachten\" hervorheben. Die Jungs und alle anderen South-Park-Charaktere singen ihre eigenen Lieder für die Feiertage und merken, dass es bei Weihnachten vor allem um die Geschenke geht."
+   },
+   {
+    "id": "tt0121955:3:16",
+    "title": "Hallo Gott, hier ist Jesus",
+    "season": 3,
+    "episode": 16,
+    "overview": "Cartman ist überzeugt, dass er sich in der Pubertät befindet, nachdem er aus dem Arsch zu bluten begann.Dr. Mephisto gibt Stan einige Hormone und dieser nimmt die ganze Flasche. Stan bekommt Gesichtsbehaarung, Brüste und seine Stimme beginnt sich zu verändern. Die Menschen warten vor dem Haus von Jesus, um zu sehen, was für ein Wunder er anbietet, das schließlich in einer Comeback-Aufführung eines sehr alten Rod Stewart und schließlich in einer Erscheinung Gottes endet."
+   },
+   {
+    "id": "tt0121955:3:17",
+    "title": "Jetzt gibts was auf die Ohren",
+    "season": 3,
+    "episode": 17,
+    "overview": "Die Kinder von South Park üben \"My Country 'Tis of Thee\" für den \"4 Million Child Blow\", der von Yoko Ono gesponsert wird. Mr. Garrison will nicht hingehen, weil sein Vater immer noch dort lebt. Cartman versucht, \"das braune Ton\" zu finden und hat Erfolg. Stan und Kyle planen dies gegen die Kinder aus New York zu verwenden, aber ihr Plan geht viel zu weit."
+   },
+   {
+    "id": "tt0121955:4:1",
+    "title": "Zahnfee-Mafia & Co",
+    "season": 4,
+    "episode": 1,
+    "overview": "Cartman, Stan, Kyle und Kenny sind entsetzt, als sie herausfinden, dass die Zahnfee - sie tauscht unters Kissen gelegte, ausgefallene Milchzähne heimlich gegen Geld ein - gar nicht existiert. Alles nur eine Erfindung der Eltern...!"
+   },
+   {
+    "id": "tt0121955:4:2",
+    "title": "Die lustige Geschichte über ein Verbrechen aus Hass",
+    "season": 4,
+    "episode": 2,
+    "overview": "Cartman, Stan, Kyle und Kenny werden von einigen Mädchen zu einem Schlittenrennen herausgefordert. Klar, dass sie ihre Ehre verteidigen müssen, aber unglücklicherweise kriegt Cartman gerade jetzt Ärger mit dem Gesetz, weil er einen Stein nach Token geworfen hat."
+   },
+   {
+    "id": "tt0121955:4:3",
+    "title": "Alle Macht den Drogen",
+    "season": 4,
+    "episode": 3,
+    "overview": "Die Lehrer der Grundschule South Park \"übersehen\", dass Timmy behindert ist, und diagnostizieren bei ihm das sog \"Aufmerksamkeitsdefizit\", oder ADD."
+   },
+   {
+    "id": "tt0121955:4:4",
+    "title": "Opa macht die Oma tot",
+    "season": 4,
+    "episode": 4,
+    "overview": "Die Jungs werden von ihren Eltern in den Zirkus geschleppt, wo sie rumänische Fünflinge kennenlernen, die tolle Kunststücke vorführen. Kurze Zeit später stehen die 5 Mädchen mit deren Oma vor Stans Tür und bitten um einen Platz für die Nacht."
+   },
+   {
+    "id": "tt0121955:4:5",
+    "title": "Episode 5",
+    "season": 4,
+    "episode": 5,
+    "overview": "Kennys Eltern wollen noch ein Kind - das kann er nicht zulassen! Von Horrorvisionen geplagt versucht er alles um das zu verhindern: rohe Gewalt, medizinische Hilfe, psychologische Tricks... alles umsonst. Cartman sucht währenddessen erwachsene, \"reifere\" Freunde."
+   },
+   {
+    "id": "tt0121955:4:6",
+    "title": "Nicht ohne meine Niere",
+    "season": 4,
+    "episode": 6,
+    "overview": "Die Kinder basteln in der Schule eine Genesungskarte für Kyle, denn dieser ist ziemlich krank. Wie Stan bald erfahren muss, todkrank, denn sein Freund kann nur durch eine Nierentransplantation gerettet werden."
+   },
+   {
+    "id": "tt0121955:4:7",
+    "title": "Flaggenkrieg",
+    "season": 4,
+    "episode": 7,
+    "overview": "Chef fordert, dass die Stadtfahne von South Park geändert werden soll, weil sie den Lynchmord an einem Schwarzen zeigt. Jimbo ist dagegen und so entwickelt sich eine ungeheure Diskussion."
+   },
+   {
+    "id": "tt0121955:4:8",
+    "title": "Flutschfinger on Tour",
+    "season": 4,
+    "episode": 8,
+    "overview": "Cartman hat seinen Traum vom großen Geld noch nicht aufgegeben: Er gründet mit Stan, Kyle und Kenny eine Boygroup!"
+   },
+   {
+    "id": "tt0121955:4:9",
+    "title": "Ist die Hölle behindertengerecht (1)",
+    "season": 4,
+    "episode": 9,
+    "overview": "Satan hat ein Problem: kaum, dass er mit seinem neuen Freund Chris eine neue Bleibe gefunden hat, taucht überraschend ein alter Bekannter wieder auf - Saddam Hussein!"
+   },
+   {
+    "id": "tt0121955:4:10",
+    "title": "Wird wohl... (2)",
+    "season": 4,
+    "episode": 10,
+    "overview": "Die Jungs sind immer noch im Religions-Wahn, aber nachdem Cartman den Pfarrer in einer verfänglichen Pose im Beichtstuhl erwischt hat, ist für ihn klar, dass er nur eine Lösung geben kann, um zu Gott zu finden."
+   },
+   {
+    "id": "tt0121955:4:11",
+    "title": "Vierte Klasse",
+    "season": 4,
+    "episode": 11,
+    "overview": "Die Kids kommen endlich in die 4. Klasse! Alles ist neu, vor allem die Lehrerin: Die resolute Miss Choksondik macht ihnen schnell klar, dass jetzt der Ernst des Lebens beginnt und richtig gelernt werden muss."
+   },
+   {
+    "id": "tt0121955:4:12",
+    "title": "Widerstand ist zwecklos",
+    "season": 4,
+    "episode": 12,
+    "overview": "Cartman ist mächtig stolz auf seinen neuen \"Trapper Keeper\" (=Schul-Timer), einen Minicomputer mit jede Menge Funktionen. Doch bald taucht ein merkwürdiger Mann auf, der den Trapper Keeper stehlen will."
+   },
+   {
+    "id": "tt0121955:4:13",
+    "title": "Helen Keller: das Musical",
+    "season": 4,
+    "episode": 13,
+    "overview": "Wie jedes Jahr soll die 4. Klasse der Grundschule South Park an Thanksgiving die Geschichte der tauben und blinden Helen Keller auf die Bühne bringen. Cartman will unbedingt, dass es diesmal etwas ganz besonderes wird."
+   },
+   {
+    "id": "tt0121955:4:14",
+    "title": "Große Erwartungen",
+    "season": 4,
+    "episode": 14,
+    "overview": "England, vor vielen vielen Jahren: Der Waisenjunge Pip lebt in Armut, und um Geld zu verdienen soll er mit der hochnäsigen Tochter der reichen Mrs. Havesham spielen."
+   },
+   {
+    "id": "tt0121955:4:15",
+    "title": "Die Krazy Kenny Show",
+    "season": 4,
+    "episode": 15,
+    "overview": "Kenny wird zum Medienstar, als Kyle und Stan herausfinden, dass er für Geld wirklich alles tut. Er bekommt seine eigene TV-Show \"Krazy Kenny\", isst vor laufender Kamera Hundekot und plant mehrere Stunden in Miss Crabtrees Gebärmutter zu verbringen."
+   },
+   {
+    "id": "tt0121955:4:16",
+    "title": "Abenteuer Missbrauch",
+    "season": 4,
+    "episode": 16,
+    "overview": "Kyle würde am liebsten seine Eltern loswerden, als sie ihm verbieten, auf ein wildes Rock-Konzert zu gehen. Cartman hat die tolle Idee einfach zu behaupten, sie hätten ihn sexuell missbraucht. Keines der Kinder weiß zwar, was das heißt, aber es wirkt: die Eltern werden verhaftet!"
+   },
+   {
+    "id": "tt0121955:4:17",
+    "title": "...und keiner lacht zur Weihnachtszeit",
+    "season": 4,
+    "episode": 17,
+    "overview": "Irgendwie will dieses Jahr keine Weihnachtsstimmung aufkommen, denn die Erwachsenen haben genug von der Kommerzialisierung des Festes. Die Kinder dagegen sind enttäuscht, vor allem als noch nicht mal ihr Freund, der Weihnachtskot Mr. Hankey auftaucht."
+   },
+   {
+    "id": "tt0121955:5:1",
+    "title": "Verfluchtes Fluchwort",
+    "season": 5,
+    "episode": 1,
+    "overview": "Was für ein Skandal! Der Fernsehsender HBC wird das erste mal in der U.S.-Fernseh-Geschichte das Wort \"Scheiße\" unzensiert ausstrahlen! Nach der Sendung ist alles anders, denn das böse Wort wird ständig und überall benutzt."
+   },
+   {
+    "id": "tt0121955:5:2",
+    "title": "Krüppel Keile!",
+    "season": 5,
+    "episode": 2,
+    "overview": "Die Jungs kommen zu den Pfadfindern. Der Gruppenmeister für die Jungengruppe ist schwul. Als die Väter der Jungs das hören, sorgen sie dafür, dass dieser entlassen wird."
+   },
+   {
+    "id": "tt0121955:5:3",
+    "title": "Die Liga der Super Besten Freunde",
+    "season": 5,
+    "episode": 3,
+    "overview": "Der Sektenchef David Blaine ist nach South Park gekommen und versucht mit Zauberkunststücken neue Anhänger zu gewinnen. Cartman, Kyle und Butters treten der Sekte bei, die vor allem eins anstrebt: Steuerfreiheit für den Verein."
+   },
+   {
+    "id": "tt0121955:5:4",
+    "title": "Scott Tenorman muss sterben!",
+    "season": 5,
+    "episode": 4,
+    "overview": "Scott Tenorman hat Cartman für zehn Dollar seine Schamhaare angedreht. Als Cartman dahinter kommt, dass Scott ihn gelinkt hat, will er sein Geld zurück, aber Scott trickst ihn immer wieder aus."
+   },
+   {
+    "id": "tt0121955:5:5",
+    "title": "Terrance & Phillip: Hinter dem Furz",
+    "season": 5,
+    "episode": 5,
+    "overview": "South Park ist Veranstaltungsort des großen Festes zum \"Gehirnwäsche-Tag der Erde\". Die Veranstalter beauftragen Stan, Kyle, Cartman und Kenny, die berühmten Komiker Terrance und Phillip zu engagieren."
+   },
+   {
+    "id": "tt0121955:5:6",
+    "title": "Cartmanland",
+    "season": 5,
+    "episode": 6,
+    "overview": "Cartman's Großvater ist verstorben. Während sich der Rest der Familie 14 Dollar und 12 Cent teilen muss, erbt Cartman eine Million. Damit erfüllt er sich seinen Traum und kauft einen Vergnügungspark, zu dem nur er Zutritt hat."
+   },
+   {
+    "id": "tt0121955:5:7",
+    "title": "Hundemelken",
+    "season": 5,
+    "episode": 7,
+    "overview": "Cartman spielt mit seinem Hund ein Spiel, das im weitesten Sinne etwas mit \"melken\" zu tun und dem Hund viel Spaß macht. Als seine Eltern merken, was es mit dem Spiel auf sich hat, verlangen sie, dass im Kindergarten Sexualkunde eingeführt wird."
+   },
+   {
+    "id": "tt0121955:5:8",
+    "title": "Ein bisschen kiffen?",
+    "season": 5,
+    "episode": 8,
+    "overview": "Stan bekommt eine supertolle Spielkonsole geschenkt. Vor dem Geschäft treffen er und seine Freunde das sprechende Handtuch \"Towelie\". Sie beachten das Handtuch aber erst als ihre Spielkonsole entführt wird und die Kidnapper im Austausch Towelie fordern."
+   },
+   {
+    "id": "tt0121955:5:9",
+    "title": "Osama hat nix in der Hose",
+    "season": 5,
+    "episode": 9,
+    "overview": "Amerika im Afghanistan-Krieg. Die afghanischen Kinder sollen jedoch unterstützt werden, also ordnet Bush an, dass jeder Schüler einen Dollar zu spenden hat. Auch in South Park wird gesammelt und das Geld wird weggeschickt."
+   },
+   {
+    "id": "tt0121955:5:10",
+    "title": "Arschgesichter",
+    "season": 5,
+    "episode": 10,
+    "overview": "In der Schule werden Fotos der Schüler gemacht. Aus Spaß zieht Kenny seinen Parka falsch herum an, sodass dort, wo das Gesicht ist, sein Hintern zu sehen ist."
+   },
+   {
+    "id": "tt0121955:5:11",
+    "title": "Was ist es? Wann kann ich es kaufen?",
+    "season": 5,
+    "episode": 11,
+    "overview": "Kyles Cousin aus Connecticut kommt zu Besuch. Er ist die totale Nervensäge. Kyle versucht, ihn in die Gemeinschaft einzugliedern, doch nachdem alle Bemühungen scheitern, beschließen die Freunde: das Ekel muss verschwinden."
+   },
+   {
+    "id": "tt0121955:5:12",
+    "title": "Will Smith bringt reiches Pack nach South Park",
+    "season": 5,
+    "episode": 12,
+    "overview": "Token, ein schwarzer Mitschüler der Jungs stammt aus der einzigen reichen Familie in South Park. Darum wird er von den anderen verarscht und angemacht. Der Außenseiter fasst den Entschluss, andere reiche Familien nach South Park zu locken."
+   },
+   {
+    "id": "tt0121955:5:13",
+    "title": "Kennys Tod",
+    "season": 5,
+    "episode": 13,
+    "overview": "Cartman findet einen verunglückten Lastwagen mit 33 abgetriebenen Föten. Er weiß, dass sie viel Geld wert sind und lagert sie in seinem Garten. Leider verbietet die Regierung die Stammzellenforschung. Zum selben Zeitpunkt wird Kenny unheilbar krank."
+   },
+   {
+    "id": "tt0121955:5:14",
+    "title": "Butters: Das bin ich!",
+    "season": 5,
+    "episode": 14,
+    "overview": "Butters stellt fest, dass sein Vater sich in Pornokinos und Schwulensaunas rumtreibt. Als Butters Mutter davon erfährt, will sie sich und Butters umbringen."
+   },
+   {
+    "id": "tt0121955:6:1",
+    "title": "Jared hat Aides",
+    "season": 6,
+    "episode": 1,
+    "overview": "Jared ist ein Werbestar und macht Spots für die Fast Food-Kette \"Subway\", in denen behauptet wird, die Sandwiches der Firma würden den Konsumenten helfen abzunehmen. Um schlanker zu werden, hat er sich zwei Assistenten genommen, die ihm dabei helfen."
+   },
+   {
+    "id": "tt0121955:6:2",
+    "title": "Skifahren ist für'n Arsch",
+    "season": 6,
+    "episode": 2,
+    "overview": "Cartman, Stan und Kyle nehmen Butters nach Kennys Tod, in ihre Clique auf. Zum Dank dafür lädt Butters Vater ihre Eltern zum Essen ein und macht ihnen den Vorschlag ein kostenloses Wochenende in Aspen zu verbringen."
+   },
+   {
+    "id": "tt0121955:6:3",
+    "title": "Freak Show",
+    "season": 6,
+    "episode": 3,
+    "overview": "In der Maury Povich Talkshow treten körperlich behinderte Menschen auf, um irgendeinen Preis zu gewinnen. Cartman, Stan und Kyle verlangen von Butters, auch an der Show teilzunehmen und kleben ihm einen falschen Hodensack ans Kinn."
+   },
+   {
+    "id": "tt0121955:6:4",
+    "title": "Vaginitis ohne Kalbfleisch",
+    "season": 6,
+    "episode": 4,
+    "overview": "Bei einem Schulausflug auf eine Rinderfarm wird den Kindern gezeigt, wie Rinder zu Steaks verarbeitet werden. Cartman, Stan, Kyle und Butters finden das grausam und befreien eine kleine Kälberherde, mit der sie sich in Stans Zimmer verschanzen."
+   },
+   {
+    "id": "tt0121955:6:5",
+    "title": "Die Russell Crowe Show: Mit Prügel um die Welt!",
+    "season": 6,
+    "episode": 5,
+    "overview": "Cartman, Stan, Kyle und Butters warten gespannt auf den Trailer des neuen \"Terrance & Phillip\"-Films. Um diesen zu sehen, müssen sie sich vorher durch die \"Russel Crowe Show\" quälen. Als dabei der Fernseher den Geist aufgibt, wird es ernst."
+   },
+   {
+    "id": "tt0121955:6:6",
+    "title": "Professor Chaos (1)",
+    "season": 6,
+    "episode": 6,
+    "overview": "Die Jungs kündigen Butters die Freundschaft und veranstalten einen Wettbewerb, um einen neuen Freund zu finden. Butters ist so enttäuscht, dass er beschließt, die Welt zu vernichten. Er verwandelt sich in Professor Chaos."
+   },
+   {
+    "id": "tt0121955:6:7",
+    "title": "Das gabs doch schon bei den Simpsons! (2)",
+    "season": 6,
+    "episode": 7,
+    "overview": "Nachdem sich Butters zu seiner bösen Seite bekannt hat, ist Tweek als Freund an Kenny's Stelle gewählt worden. Butters schmiedet inzwischen Pläne, wie er die Welt zerstören kann."
+   },
+   {
+    "id": "tt0121955:6:8",
+    "title": "Nur körperliche Liebe im Vatikan?",
+    "season": 6,
+    "episode": 8,
+    "overview": "Die Einwohner von South Park wenden sich wegen der Sex-Skandale von der katholischen Kirche ab. Cartman und seine Freunde verstehen nicht, warum sie nicht mehr in die Kirche dürfen."
+   },
+   {
+    "id": "tt0121955:6:9",
+    "title": "Grösser, digitaler und umgeschnitten!",
+    "season": 6,
+    "episode": 9,
+    "overview": "Stan und seine Freunde sind empört, weil ihre alten Lieblingsfilme als Neufassungen ins Kino kommen sollen. Sie gründen einen Verein, um die Filme vor ihren Regisseuren zu schützen."
+   },
+   {
+    "id": "tt0121955:6:10",
+    "title": "Bebes Brüste bringen Krieg",
+    "season": 6,
+    "episode": 10,
+    "overview": "Nach den Zwangsferien, wegen des Todes ihrer Lehrerin, stellen die Jungs fest, dass Bibi sich verändert hat. Alle sind plötzlich scharf auf sie, weil sie langsam einen Busen bekommt."
+   },
+   {
+    "id": "tt0121955:6:11",
+    "title": "Mongolen vor South Park",
+    "season": 6,
+    "episode": 11,
+    "overview": "Die Eltern von South Park fürchten sich vor Kindesentführern. Um sich vor fremden Sittenstrolchen zu schützen, engagieren sie den Besitzer von \"City Wok\" eine Mauer um South Park zu bauen. Sie meinen, er als Chinese müsste Erfahrung damit haben."
+   },
+   {
+    "id": "tt0121955:6:12",
+    "title": "Eine Leiter zum Himmel",
+    "season": 6,
+    "episode": 12,
+    "overview": "Cartman, Stan und Kyle merken, wie sehr sie Kenny vermissen, weil der eine Quittung aufgehoben hat, mit der sie einen Hauptpreis einlösen können. Darum beschließen sie, eine Leiter zum Himmel zu bauen, weil sie ihn dort vermuten."
+   },
+   {
+    "id": "tt0121955:6:13",
+    "title": "Die Rückkehr der Gefährten des Rings zu den zwei Türmen",
+    "season": 6,
+    "episode": 13,
+    "overview": "Cartman, Stan und Kyle sollen eine Videokassette zurückholen, die Stans Eltern an Butters Eltern ausgeliehen haben. Es handelt sich um \"Herr der Ringe\". Allerdings hatte Stans Vater auch noch eine Pornokassette ausgeliehen und die Hüllen vertauscht."
+   },
+   {
+    "id": "tt0121955:6:14",
+    "title": "Todescamp der Toleranz",
+    "season": 6,
+    "episode": 14,
+    "overview": "Nachdem er sich als Schwuler geoutet hat, wird Mr Garrison wieder als Lehrer eingestellt. Er kommt allerdings dahinter, dass das nur geschehen ist, weil die Schule sonst, nach den neuesten Gesetzen, eine Millionenabfindung an ihn zahlen müsste."
+   },
+   {
+    "id": "tt0121955:6:15",
+    "title": "Kenny ist in Cartman drin!",
+    "season": 6,
+    "episode": 15,
+    "overview": "Cartman hat immer noch Kenny's nervenden Geist in seinem Körper. Den will er mit Hilfe eines Fernsehmediums vertreiben, merkt aber schnell, dass das Medium ein Flop ist."
+   },
+   {
+    "id": "tt0121955:6:16",
+    "title": "Mein Zukunfts–Ich und ich",
+    "season": 6,
+    "episode": 16,
+    "overview": "Stan wird zu Hause von einem üblen Besucher überrascht. Der Mann behauptet, Stan zu sein und aus der Zukunft zu kommen. Allerdings ist er nicht das geworden, was sich Stan's Eltern gewünscht haben."
+   },
+   {
+    "id": "tt0121955:6:17",
+    "title": "Weihnachten im Irak: Blut & Wunder",
+    "season": 6,
+    "episode": 17,
+    "overview": "Mit Hilfe von Santa Claus, Mr Hankey und Jesus, versucht Cartman den Bewohnern des Irak den Geist von Weihnachten nahe zu bringen. Cartman macht das allerdings nur, um Pluspunkte beim Weihnachtsmann zu sammeln, damit er auch genug Geschenke bekommt."
+   },
+   {
+    "id": "tt0121955:7:1",
+    "title": "Wird die Erde eingestellt?",
+    "season": 7,
+    "episode": 1,
+    "overview": "Stan, Cartman, Kyle und Kenny finden heraus, dass die Erde nur eine gigantische intergalaktische Reality-Show ist, die kurz davor steht abgesetzt zu werden."
+   },
+   {
+    "id": "tt0121955:7:2",
+    "title": "Guter Krüppel, schlechter Krüppel",
+    "season": 7,
+    "episode": 2,
+    "overview": "Jimmy und Timmy machen sich auf die Suche nach Gleichgesinnten und treffen auf die Crips. Sie ahnen nicht, dass es sich hierbei nicht um Behinderte handelt, die nach Anerkennung suchen, sondern um eine brutale Gang."
+   },
+   {
+    "id": "tt0121955:7:3",
+    "title": "Das Schweigen des Klopapiers",
+    "season": 7,
+    "episode": 3,
+    "overview": "Cartman und die Jungs beschmeißen das Haus einer Lehrerin mit Toilettenpapier. Danach leidet Kyle unter einem sehr schlechten Gewissen. Cartman beschließt, Kyle zu töten, damit er sie nicht verrät."
+   },
+   {
+    "id": "tt0121955:7:4",
+    "title": "Fehlgeburt einer Nation",
+    "season": 7,
+    "episode": 4,
+    "overview": "In South Park kommt es während des Irakkriegs zu Anti-Kriegs-Demonstrationen. Stan, Kyle und Kenny nehmen an einer Demo teil, um nicht zur Schule zu müssen. Währenddessen versucht Cartman, einen \"Flashback\" zu bekommen."
+   },
+   {
+    "id": "tt0121955:7:5",
+    "title": "J-Lo: Das doppelte Flittchen",
+    "season": 7,
+    "episode": 5,
+    "overview": "Cartman's Hand wird über Nacht berühmt. Er macht mit diesem Körperteil Jennifer Lopez nach - und alle sind davon hin und weg. Die Plattenfirma bietet ihm sogar einen Vertrag an."
+   },
+   {
+    "id": "tt0121955:7:6",
+    "title": "Kleine Kriminale",
+    "season": 7,
+    "episode": 6,
+    "overview": "Die Kids starten mit ihrer eigenen South Park Detektiv Agentur. Nachdem sie einem kleinen Mädchen geholfen haben, ihr Puppe wiederzufinden, werden sie von der Polizei zu Junior Cops ernannt. Ihr nächster Auftrag: Ein Drogenlabor auffliegen lassen!"
+   },
+   {
+    "id": "tt0121955:7:7",
+    "title": "Unglaublich geldgeile Ureinwohner",
+    "season": 7,
+    "episode": 7,
+    "overview": "Die Besitzer des großen indianischen Casinos Three Feathers haben South Park aufgekauft. Sie wollen einen neuen Super Highway bauen und die Bürger dazu zwingen ihr Land zu verlassen. Das können die Kids nicht zulassen."
+   },
+   {
+    "id": "tt0121955:7:8",
+    "title": "Schwule Verschwörung",
+    "season": 7,
+    "episode": 8,
+    "overview": "South Park feiert die neue hippe Metrosexualität. Cartman, Stan und Kenny sind total heiß darauf schwul zu sein. Kyle hingegen wird von seinen Freunden ausgeschlossen, weil er sich nicht metrosexuell fühlt."
+   },
+   {
+    "id": "tt0121955:7:9",
+    "title": "Christen rocken fett!",
+    "season": 7,
+    "episode": 9,
+    "overview": "Als die anderen Jungs Cartman aus deren Band schmeißen, gründet er eine eigene christliche Rockband. Während Cartman's Band die Spitze der Charts erklimmt werden Stan, Kyle und Kenny verhaftet weil sie sich Musik aus dem Internet runter geladen haben."
+   },
+   {
+    "id": "tt0121955:7:10",
+    "title": "Revolution der alten Säcke",
+    "season": 7,
+    "episode": 10,
+    "overview": "Die Senioren müssen ihre Führerscheine abgeben, nachdem sie auf der Straße ein Chaos angerichtet haben. Stans Großvater bitte die AARP um Hilfe."
+   },
+   {
+    "id": "tt0121955:7:11",
+    "title": "Casa Bonita",
+    "season": 7,
+    "episode": 11,
+    "overview": "Kyle's Eltern gehen mit ihm und seinen Freunden Stan, Kenny und Butters zu seinem Geburtstag ins Casa Bonita. Als Cartman herausfindet, dass er nicht eingeladen ist, sorgt er dafür, dass Butters verschwindet."
+   },
+   {
+    "id": "tt0121955:7:12",
+    "title": "Mormonen machen sich was vor",
+    "season": 7,
+    "episode": 12,
+    "overview": "Eine Mormonenfamilie zieht mit ihrem Sohn Gary nach South Park. Eric freundet sich mit Gary an, ist von der ganzen Mormonen-Sache jedoch enttäuscht."
+   },
+   {
+    "id": "tt0121955:7:13",
+    "title": "Kippe weg!",
+    "season": 7,
+    "episode": 13,
+    "overview": "Die Kids werden beim Rauchen erwischt und die Schule geht in Flammen auf. Eine radikale Anti-Raucher-Gruppe taucht auf und will Cartmann umbringen, um die Gefahr des Passivrauchens aufzuzeigen."
+   },
+   {
+    "id": "tt0121955:7:14",
+    "title": "Wir sind Grufties",
+    "season": 7,
+    "episode": 14,
+    "overview": "Nachdem Wendy mit Stan Schluss gemacht hat, wird dieser zum Grufti und versinkt in seinem Schmerz."
+   },
+   {
+    "id": "tt0121955:7:15",
+    "title": "Blöder die Kanadier nie klingen!",
+    "season": 7,
+    "episode": 15,
+    "overview": "Kyles Adoptivbruder Ike wird von seinen leiblichen Eltern nach Kanada zurück geholt, denn der neue kanadische Ministerpräsident hat verfügt, dass alle kanadischen Kinder, die adoptiert wurden, ins Land zurückkommen müssen."
+   },
+   {
+    "id": "tt0121955:8:1",
+    "title": "Spiel und Spass mit Waffen",
+    "season": 8,
+    "episode": 1,
+    "overview": "Auf einem Jahrmarkt entdecken die Jungs einen japanischen Stand der auch Ninja-Waffen verkauft. Beim ersten Test ihrer Anschaffung verwandeln sie sich dann in martialische Aninme-Ninja, die sich gegenseitig ständig zum ultimativen Fight auffordern."
+   },
+   {
+    "id": "tt0121955:8:2",
+    "title": "Mit der Spritze an die Spitze",
+    "season": 8,
+    "episode": 2,
+    "overview": "Jimmy stählt sich wacker für den Behinderten-Sportcontest. Als er realisiert, dass die Konkurrenz einfach zu stark ist, kommt der Typ mit den Stereoiden gerade richtig…"
+   },
+   {
+    "id": "tt0121955:8:3",
+    "title": "Die Passion des Juden",
+    "season": 8,
+    "episode": 3,
+    "overview": "Kyle will endlich \"Die Passion Christi\" sehen und schafft es trotz maximalem Einsatz von Cartman, an das Tape zu kommen. Was er im Film von Mel Gibson sieht, bringt ihn völlig durcheinander!"
+   },
+   {
+    "id": "tt0121955:8:4",
+    "title": "Voll in den Ar*** gefickt",
+    "season": 8,
+    "episode": 4,
+    "overview": "Auf einem Parkplatz werden Stan und seine Freunde von ein paar Jungs aus Orange County ausgetanzt und gelten damit als \"bedient\". Stans Vater erklärt den Jungs, dass sie nun, da sie \"bedient\" sind, zurücktanzen müssen."
+   },
+   {
+    "id": "tt0121955:8:5",
+    "title": "G.E.I.L.O.M.A.T.",
+    "season": 8,
+    "episode": 5,
+    "overview": "Butters kriegt eines schönen Tages den japanischen Roboter AWESOM-O, der ihm zukünftig der beste Freund sein soll. Doch die trügerische Idylle, die daraufhin folgt, trügt."
+   },
+   {
+    "id": "tt0121955:8:6",
+    "title": "Die Jeffersons",
+    "season": 8,
+    "episode": 6,
+    "overview": "Quasi über Nacht kriegt South Park neue Einwohner! Plötzlich wohnt ein Michael mit seinem Sohn im Ort. Da sein komplettes Haus ein einziger Freizeitpark ist, erklärt es sich von selbst, dass Michael schon bald einen Super-Draht zu den Kindern hat."
+   },
+   {
+    "id": "tt0121955:8:7",
+    "title": "Immigranten aus der Zukunft",
+    "season": 8,
+    "episode": 7,
+    "overview": "South Park erlebt ein ordentliches Bevölkerungswachstum! Durch ein Zeit-Portal strömen immer mehr Menschen auf dem Jahr 4035. Die Jungs findens zunächst super - lässt sich mit den Neuen doch ein bisschen Taschengeld verdienen."
+   },
+   {
+    "id": "tt0121955:8:8",
+    "title": "Wähl oder stirb",
+    "season": 8,
+    "episode": 8,
+    "overview": "Das neue Maskottchen der Schule stößt auf großen Widerstand. Bei der Präsentation des neuen Tieres - einer Kuh - tauchen plötzlich Aktivisten der Tierschutzorganisation PETA auf, fordern ein Verbot des Maskottchens und übergießen die Kinder mit Blut."
+   },
+   {
+    "id": "tt0121955:8:9",
+    "title": "Das Böse kommt auf Wall–Marts Sohlen",
+    "season": 8,
+    "episode": 9,
+    "overview": "Ein Wall-Mart eröffnet in South Park und zunächst scheint alle Welt überglücklich dank der günstigen Preise und der riesigen Auswahl. Genauso geht es auch den Jungs - bis sie merken dass der Einkaufsriese den kleinen Läden in der Stadt den Ruin bereitet."
+   },
+   {
+    "id": "tt0121955:8:10",
+    "title": "Vorschule",
+    "season": 8,
+    "episode": 10,
+    "overview": "Die vier South Park-Helden sind in Aufregung! Ihr \"Freund\" Trent soll aus dem Gefängnis entlassen werden. Die Angst geht unter Kyle, Kenny, Cartman und Stan um, da Trent wegen ihnen ins Gefängnis gesperrt wurde."
+   },
+   {
+    "id": "tt0121955:8:11",
+    "title": "Kampf um Quoten",
+    "season": 8,
+    "episode": 11,
+    "overview": "Die Jungs kreieren für die Schule eine Nachrichtensendung die es jedoch nicht mit der Konkurrenz von Craigs Show aufnehmen kann."
+   },
+   {
+    "id": "tt0121955:8:12",
+    "title": "Lasst uns Schlampen spielen",
+    "season": 8,
+    "episode": 12,
+    "overview": "Staralarm bei South Park! Die \"bekannte Schlampe\" Paris Hilton kommt in die Stadt, um einen neuen Shop zu eröffnen (\"Dumme Verzogene Hure\"). Viele Kinder in South Park eifern Paris nach und versuchen, ebenfalls eine Schlampe zu sein."
+   },
+   {
+    "id": "tt0121955:8:13",
+    "title": "Cartmans unglaubliche Gabe",
+    "season": 8,
+    "episode": 13,
+    "overview": "Beim Versuch, vom Dach aus mit Mini-Flügeln wie ein Adler durch die Lüfte zu fliegen, scheitert Cartman kläglich - und wird ins Krankenhaus geliefert. Nach einem durchgestandenen Koma hat er plötzlich übersinnliche Fähigkeiten."
+   },
+   {
+    "id": "tt0121955:8:14",
+    "title": "Weihnacht im Walde",
+    "season": 8,
+    "episode": 14,
+    "overview": "Stan begegnet einigen Waldbewohnern, die mitten in den Weihnachtsvorbereitungen stecken und ihn um Hilfe bitten. Stan soll dabei helfen, den gemeinen Berglöwen zu vertreiben der ein schwangeres Waldtier das demnächst den Erlöser gebären soll bedroht."
+   },
+   {
+    "id": "tt0121955:9:1",
+    "title": "Mr. Garrisons schicke neue Vagina",
+    "season": 9,
+    "episode": 1,
+    "overview": "Es dreht sich alles um neue Erfahrungen! Mr. Garrison zum Beispiel versucht wieder alles, um endlich eine Geschlechtsumwandlung zu kriegen und Kyle meint entdeckt zu haben, dass Juden nicht Basketballspielen können..."
+   },
+   {
+    "id": "tt0121955:9:2",
+    "title": "Stirb Hippie, stirb!",
+    "season": 9,
+    "episode": 2,
+    "overview": "Cartman wusste es schon immer: Wenn man nicht aufpasst übernehmen die unrasierten Hippies die Herrschaft in South Park. Bisher wollte ihm aber niemand glauben. Das ändert sich schnell, als die Hippies planen wochenlanges Festival zu veranstalten."
+   },
+   {
+    "id": "tt0121955:9:3",
+    "title": "Die supergeile Talentagentur",
+    "season": 9,
+    "episode": 3,
+    "overview": "Als Token für satte 200 Dollar bei einer Misswahl auftreten soll, entscheiden sich die Jungs dazu, eine Bookingagentur aufzumachen. Dummerweise wird ihnen Token kurz vor dem Auftritt als Artist von der Konkurrenz weggeschnappt."
+   },
+   {
+    "id": "tt0121955:9:4",
+    "title": "ABF's – Allerbeste Freunde",
+    "season": 9,
+    "episode": 4,
+    "overview": "Die brandneue Sony Spielekonsole ist auch in South Park erhältlich und sorgt für einigen Trouble!"
+   },
+   {
+    "id": "tt0121955:9:5",
+    "title": "Siegertypen",
+    "season": 9,
+    "episode": 5,
+    "overview": "Von wegen Freizeit: Weil die South Park-Jungs einfach zu gut dabei sind, schaffen sie es mit ihrem Baseball-Team sogar in die Playoffs. Um nicht die ganzen Ferien auf dem Baseball-Feld zu verbringen, muss eine Niederlage her - und zwar schnell."
+   },
+   {
+    "id": "tt0121955:9:6",
+    "title": "Der Tod von Eric Cartman",
+    "season": 9,
+    "episode": 6,
+    "overview": "Nachdem Cartman seinen Kumpels die Hühnchen-Schenkel weggefuttert hat, entschließen die sich dazu, ihn zu ignorieren. Doch Cartman versteht die Bestrafung falsch und glaubt, er sei gestorben und wandle nun als Geist durch die Welt."
+   },
+   {
+    "id": "tt0121955:9:7",
+    "title": "Lattenfieber",
+    "season": 9,
+    "episode": 7,
+    "overview": "Der Talent-Tag steht in South Park an. Vor allem Jimmy möchte diese Gelegenheit nutzen um vor der gesamten Schule sein Comedy-Programm zu performen. Ausgerechnet jetzt kommt Jimmy in die Zeit, in der gewisse Körperteile ein Eigenleben entwickeln."
+   },
+   {
+    "id": "tt0121955:9:8",
+    "title": "Der Treibhauseffekt",
+    "season": 9,
+    "episode": 8,
+    "overview": "Auf einem Trip mit einem geklauten Motorboot kurven Stan und Cartman aus versehen gegen einen großen Damm und bewirken dadurch die komplette Überschwemmung der Nachbarstadt."
+   },
+   {
+    "id": "tt0121955:9:9",
+    "title": "Das Weissagungsgerät",
+    "season": 9,
+    "episode": 9,
+    "overview": "Clever: Die Jungs machen sich einen Spaß und polen Butters zum Mädchen um. Zuvor muss aber erst mal dessen Tod vorgetäuscht werden."
+   },
+   {
+    "id": "tt0121955:9:10",
+    "title": "Ei–fersucht",
+    "season": 9,
+    "episode": 10,
+    "overview": "Mr. Garrison will den Kindern Verantwortung beibringen. Dazu kriegen sie in Zweierteams ein Ei zugeteilt, das sie eine Woche lang hüten sollen, sodass es nicht zerbricht. Außerdem merkt er dass er noch große Gefühle für seinen Ex-Freund Mr. Sklave hat."
+   },
+   {
+    "id": "tt0121955:9:11",
+    "title": "Im Körper des Feindes",
+    "season": 9,
+    "episode": 11,
+    "overview": "Cartman startet mal wieder eine Aktion gegen Kyle und gründet die Initiative gegen \"Rotschöpfe\". Diese soll gegen rothaarige, sommersprossige und hellhäutige Kinder hetzen."
+   },
+   {
+    "id": "tt0121955:9:12",
+    "title": "Schrankgeflüster",
+    "season": 9,
+    "episode": 12,
+    "overview": "Um endlich ein neues Fahrrad kaufen zu können, will Stan auf teure Freizeitaktivitäten verzichten. Auf der Suche nach kostenlosen Möglichkeiten stößt Stan auf einen Persönlichkeitstest von Scientology der ergibt, dass er depressiv und unglücklich ist."
+   },
+   {
+    "id": "tt0121955:9:13",
+    "title": "Free Willzyx",
+    "season": 9,
+    "episode": 13,
+    "overview": "Bei einem gemeinsamen Aquarium-Besuch stoßen die Jungs auf einen Wal, der mit ihnen sprechen kann. Dass die Stimme dabei aus den Lautsprechern kommt, irritiert die Jungs nur wenig. Und so beschließen sie, dem armen Wal zu helfen."
+   },
+   {
+    "id": "tt0121955:9:14",
+    "title": "Bloody Mary",
+    "season": 9,
+    "episode": 14,
+    "overview": "Die Jungs machen derbe Erfahrungen mit den Fahr- und Alkoholkünsten von Stans Vater, als dieser sie vom Karate abholt und ihnen zeigen will, wie man während des Autofahrens trinken und in eine Flasche pinkeln kann!"
+   },
+   {
+    "id": "tt0121955:10:1",
+    "title": "The Return of the Chefkoch",
+    "season": 10,
+    "episode": 1,
+    "overview": "Chefkoch ist wieder da! Nach langen Monaten der Reise kehrt er endlich wieder nach South Park zurück. Leider hat ihn aber der Super-Adventure-Club einer deftigen Gehirnwäsche unterzogen."
+   },
+   {
+    "id": "tt0121955:10:2",
+    "title": "Snobwarnung",
+    "season": 10,
+    "episode": 2,
+    "overview": "Stan setzt sich voll für die Etablierung von Hybrid-Autos in South Park ein und hat richtig Erfolg!"
+   },
+   {
+    "id": "tt0121955:10:3",
+    "title": "Cartoon Krieg 1",
+    "season": 10,
+    "episode": 3,
+    "overview": "Der Sender Fox will eine Folge von \"Family Guy\" ausstrahlen, in der der Prophet Mohammed zu sehen sein soll. Sie befürchten nun bittere Vergeltung der Muslime. Cartman will die Ausstrahlung verhindern, während Kyle das Gegenteil erreichen will."
+   },
+   {
+    "id": "tt0121955:10:4",
+    "title": "Cartoon Krieg 2",
+    "season": 10,
+    "episode": 4,
+    "overview": "Im Kampf um die Ausstrahlung der \"Family-Guy\"-Episode erreicht Cartman zuerst die FOX Studios. Dort muss er zunächst an Bart Simpson vorbei, um dann den Präsidenten zu überzeugen, die Episode nicht auszustrahlen. Doch Kyle ist auch unterwegs."
+   },
+   {
+    "id": "tt0121955:10:5",
+    "title": "Viel Frottee um nichts",
+    "season": 10,
+    "episode": 5,
+    "overview": "Towelie, ein den Drogen sehr geneigter Kellner in South Park, verliert wegen seines anhaltend-starken Konsums seinen Job und beschließt, sein Leben niederzuschreiben."
+   },
+   {
+    "id": "tt0121955:10:6",
+    "title": "Mannbärschwein",
+    "season": 10,
+    "episode": 6,
+    "overview": "Die Jungs begehen einen großen Fehler, als sie Al Gore in eine Höhle folgen, um ein angeblich mutiertes Mischwesen aufzuspüren. Durch einen Erdrutsch wird die Höhle verschüttet - jetzt heißts, ums Überleben kämpfen!"
+   },
+   {
+    "id": "tt0121955:10:7",
+    "title": "Tsst!",
+    "season": 10,
+    "episode": 7,
+    "overview": "Cartmans Mutter kommt zu dem Schluss, dass sie ihren Sohn nicht länger unter Kontrolle hat. Cesar \"Der Hundeflüsterer\" Millan soll ihr dabei helfen, wieder einen Zugang zu Cartman zu finden. Dieser aber beschließt, sich mit allen Mitteln zu wehren!"
+   },
+   {
+    "id": "tt0121955:10:8",
+    "title": "Make Love, Not Warcraft",
+    "season": 10,
+    "episode": 8,
+    "overview": "Die Jungs zocken tagaus tagein das Online-Multiplayer-Game \"World of Warcraft\" und stoßen dabei auf einen Charakter, der scheinbar alles kann und dem man nichts anhaben kann. Auch bei den Administratoren des Spiels ist man ratlos - ist das etwa Gott?"
+   },
+   {
+    "id": "tt0121955:10:9",
+    "title": "Scheiß Paranoia",
+    "season": 10,
+    "episode": 9,
+    "overview": "Jemand hat das Schulklo verstopft und Mr. Mackey versucht durch intensive Befragung der 4. Klasse die Schuldigen zu finden. Cartman vermutet, dass hinter der Sache eine ähnliche Verschwörung wie hinter den Geschehnissen am 11. September stecken könnte."
+   },
+   {
+    "id": "tt0121955:10:10",
+    "title": "Schuljungen-Report",
+    "season": 10,
+    "episode": 10,
+    "overview": "Cartman wird vom Rektor der Schule zum neuen Korridor-Aufseher ernannt. Als Kyle ihm von einer Liebesbeziehung seines kleinen Bruders Ike zu Mrs. Stevenson berichtet, fühlt sich der neue Wächter sofort zum Eingreifen berufen!"
+   },
+   {
+    "id": "tt0121955:10:11",
+    "title": "Die Hölle auf Erden",
+    "season": 10,
+    "episode": 11,
+    "overview": "Satan plant eine gewaltige Geburtstags-Party im Stile von My Super Sweet 16 und die Jungs stecken mittendrin!"
+   },
+   {
+    "id": "tt0121955:10:12",
+    "title": "Gott ist tot",
+    "season": 10,
+    "episode": 12,
+    "overview": "Inspiriert vom Unterricht in der Schule versucht Cartman alles, um in die Zukunft zu gelangen ohne etwas von der Gegenwart mitzukriegen. Was böte sich da eher an, als sich einzufrieren?"
+   },
+   {
+    "id": "tt0121955:10:13",
+    "title": "Gott ist tot II",
+    "season": 10,
+    "episode": 13,
+    "overview": "Nachdem sich Cartman eingefroren hat um die Zeit zum Wii-Launchtermin nicht mitkriegen zu müssen, erwacht er 500 Jahre zu spät aus seinem eisigen Schlaf. Die Zukunft gefällt ihm überhaupt nicht."
+   },
+   {
+    "id": "tt0121955:10:14",
+    "title": "Stanley’s Cup",
+    "season": 10,
+    "episode": 14,
+    "overview": "Stan wird dazu verdonnert, das Icehockey-Team \"Peewee\" zu trainieren. Ob Stan es wohl schaffen wird, aus der Truppe, in der er selbst als vierjähriger eher minder erfolgreich mitspielte, ein schlagkräftiges Team zu formen?"
+   },
+   {
+    "id": "tt0121955:11:1",
+    "title": "Bitte ein \"N\"",
+    "season": 11,
+    "episode": 1,
+    "overview": "Randy sagt das \"N\"-Wort live im Fernsehen und wird dafür öffentlich lächerlich gemacht. Stan versucht, Token's Gefühle zu diesem Thema zu verstehen. Währenddessen besucht eine kleine Person die South Park Elementary und Cartman kann sich nicht davon abhalten, ihn auszulachen."
+   },
+   {
+    "id": "tt0121955:11:2",
+    "title": "Cartman Sucks",
+    "season": 11,
+    "episode": 2,
+    "overview": "Cartman hat ein neues Hobby entdeckt: In regelmäßigen Abständen verabredet er sich mit Butters zum Übernachten. Während Butters schläft, macht Cartman dann peinliche Fotos von ihm."
+   },
+   {
+    "id": "tt0121955:11:3",
+    "title": "Laustrophobie",
+    "season": 11,
+    "episode": 3,
+    "overview": "Läuse-Alarm an der Grundschule von South Park! Die Schulleitung versucht, den Namen des Kindes zu schützen, damit es nicht den dann folgenden Hänseleien ausgesetzt ist."
+   },
+   {
+    "id": "tt0121955:11:4",
+    "title": "Episode 4",
+    "season": 11,
+    "episode": 4,
+    "overview": "Cartman wird sofort stutzig als ein muslimischer Junge nach South Park zieht. Und so beginnt er eine aufwändige Recherche, die zum Ergebnis hat, das offenbar tatsächlich ein Anschlag auf Hillary Clinton während ihres Besuchs in South Park geplant ist."
+   },
+   {
+    "id": "tt0121955:11:5",
+    "title": "Der Osterhasen-Code",
+    "season": 11,
+    "episode": 5,
+    "overview": "Osterzeit in South Park und Stan beschäftigt vor allem eine Frage: Hat das Färben der Eier etwas mit der Kreuzigung von Jesus zu tun? Mit dieser Frage nervt er seinen Vater so lange, bis dieser ihn als Mitglied in einen Geheimbund einführt."
+   },
+   {
+    "id": "tt0121955:11:6",
+    "title": "LesBos",
+    "season": 11,
+    "episode": 6,
+    "overview": "Immer wenn Ms Garrison einen Partner verloren hat, ist sie so frustriert, dass sie ihre Wut an den Kindern ihrer Klasse auslässt. Dieser Zustand ändert sich grundlegend, als Ms Garrison in einer Lesbenbar ihre Gefühle fürs eigene Geschlecht entdeckt."
+   },
+   {
+    "id": "tt0121955:11:7",
+    "title": "Die Nacht der lebenden Obdachlosen",
+    "season": 11,
+    "episode": 7,
+    "overview": "South Park ertrinkt in einer Flut von Obdachlosen, die durch die Stadt ziehen. Als die Eltern der Jungs deswegen auf einem Dach festsitzen, wird es Zeit zu handeln: Cartman, Kyle, Kenny und Stan versuchen herauszufinden, woher die Obdachlosen kommen."
+   },
+   {
+    "id": "tt0121955:11:8",
+    "title": "Ein bisschen Tourette",
+    "season": 11,
+    "episode": 8,
+    "overview": "Cartman entdeckt die Vorzüge des Tourette Syndroms, bei dem die Betroffenen unkontrolliert Fluchen. So nimmt er das Syndrom als Freibrief, in der Schule als Simulant alle möglichen Schimpfworte vor sich herzubrüllen."
+   },
+   {
+    "id": "tt0121955:11:9",
+    "title": "Das große Geschäft",
+    "season": 11,
+    "episode": 9,
+    "overview": "Randy Marsh ist unter seinen Kumpels der Größte: Er hat den fettesten Haufen produziert, den man sich vorstellen kann. Das will Randy in alle Welt tragen und bewirbt sich für den Weltrekord."
+   },
+   {
+    "id": "tt0121955:11:10",
+    "title": "Fantasieland - Episode I",
+    "season": 11,
+    "episode": 10,
+    "overview": "Cartmans behauptet, er habe einen Leprechaun gesehen - jenes Wesen, das der Legende nach einen Schatz am Ende des Regenbogens versteckt hat. Er überzeugt viele seiner Freunde und Mitschüler, sich an der Suche nach dem kleinen Kobold zu beteiligen."
+   },
+   {
+    "id": "tt0121955:11:11",
+    "title": "Fantasieland - Episode II",
+    "season": 11,
+    "episode": 11,
+    "overview": "Nachdem die Jungs einen Zugang zum Land der Fantasie-Gestalten gefunden haben, geraten sie ins Visier der US-Regierung. Diese lässt Stan und Kyle bearbeiten, damit sie erzählen, wie man in das sagenhafte Land gelangen kann."
+   },
+   {
+    "id": "tt0121955:11:12",
+    "title": "Fantasieland - Episode III",
+    "season": 11,
+    "episode": 12,
+    "overview": "Das große Finale in der Schlacht um Fantasie-Land steht an. Gute und böse Kreaturen bekriegen sich und Butters und Stan sind mittendrin. In der realen Welt muss Kyle sich unterdessen um zwei gewichtige Probleme kümmern."
+   },
+   {
+    "id": "tt0121955:11:13",
+    "title": "Guitar Queer-O",
+    "season": 11,
+    "episode": 13,
+    "overview": "In dieser Folge wird die Freundschaft von Stan und Kyle auf die Probe gestellt. Nachdem beide sich im Videospiel \"Guitar Hero\" versucht haben, spricht Stan ein Musikproduzent an und prophezeit ihm eine steile Karriere."
+   },
+   {
+    "id": "tt0121955:11:14",
+    "title": "Die Liste",
+    "season": 11,
+    "episode": 14,
+    "overview": "Die Mädchen stellen in einer geheimen Liste ein Ranking auf, in der die Jungs nach Aussehen verschiedene Plätze erhalten."
+   },
+   {
+    "id": "tt0121955:12:1",
+    "title": "Ärger mit den Mandeln",
+    "season": 12,
+    "episode": 1,
+    "overview": "Nach einer routinemäßigen Mandeloperation erkrankt Cartman nach einer verpfuschten Bluttransfusion an einer unheilbaren Krankheit. Wenn er keinen Trost in seinen Freunden und seiner Familie findet, wie weit wird er gehen, um eine Heilung zu finden?"
+   },
+   {
+    "id": "tt0121955:12:2",
+    "title": "Britney's neuer Look",
+    "season": 12,
+    "episode": 2,
+    "overview": "Beim Versuch, ihren Schwierigkeiten in den abgelegenen Bergen in der Nähe von South Park zu entkommen, hat Britney Spears eine Auseinandersetzung mit den Jungs. Stan und Kyle werden von ihrer Berühmtheit ebenso mitgerissen wie von der ununterbrochenen Fütterungswut, die sie auf Schritt und Tritt plagt."
+   },
+   {
+    "id": "tt0121955:12:3",
+    "title": "Katerstimmung",
+    "season": 12,
+    "episode": 3,
+    "overview": "In einer South-Park Hommage an den Film \"Heavy Metal\" von 1981 versuchen die Jungs, Kenny vom neuesten Drogenwahnsinn zu befreien."
+   },
+   {
+    "id": "tt0121955:12:4",
+    "title": "Kanada im Streik",
+    "season": 12,
+    "episode": 4,
+    "overview": "Der Leiter des kanadischen Weltbüros führt das Land in einen langen und schmerzhaften Streik und die Verantwortung für die Vermittlung einer Einigung liegt bei den Jungs."
+   },
+   {
+    "id": "tt0121955:12:5",
+    "title": "Huch, ein Penis",
+    "season": 12,
+    "episode": 5,
+    "overview": "Während Ms. Garrison versucht, einen Weg zu finden, der Mann zu werden, der er immer sein sollte, wird Cartman die Verantwortung für das Klassenzimmer übertragen."
+   },
+   {
+    "id": "tt0121955:12:6",
+    "title": "Keine Verbindung",
+    "season": 12,
+    "episode": 6,
+    "overview": "Die Bürger von South Park wachen eines Morgens auf und stellen schockiert fest, dass das Internet verschwunden ist. Nachdem er erfahren hat, dass das Internet möglicherweise in Kalifornien bleibt, beschließt Randy, mit der Familie in den Westen zu fahren."
+   },
+   {
+    "id": "tt0121955:12:7",
+    "title": "Super Phun Thyme",
+    "season": 12,
+    "episode": 7,
+    "overview": "Während die Kinder auf einer lehrreichen Exkursion in ein lebendiges Museum sind, bringt Cartman Butters dazu, sich von der Klasse wegzuschleichen und in das Vergnügungszentrum nebenan zu gehen."
+   },
+   {
+    "id": "tt0121955:12:8",
+    "title": "Das China-Problem",
+    "season": 12,
+    "episode": 8,
+    "overview": "Nachdem er die einschüchternden Eröffnungszeremonien der jüngsten Olympischen Spiele beobachtet hat, versteht Cartman, dass die Chinesen nur noch wenige Tage davon entfernt sind, in sein Heimatland einzufallen. Während der Rest des amerikanischen Volkes von der Erinnerung an ein tragisches Ereignis aus jüngster Zeit verfolgt wird, wird nur Butters mit Cartman den Chinesen gegenüberstehen."
+   },
+   {
+    "id": "tt0121955:12:9",
+    "title": "Busenfeinde",
+    "season": 12,
+    "episode": 9,
+    "overview": "Wendy gerät in Schwierigkeiten, als sie droht, Cartman nach der Schule zu verprügeln. Egal, wie aufgebracht Wendy ist, alle Wetten sind auf Cartman gerichtet. Jeder weiß, dass ein Mädchen nicht gegen einen Jungen kämpfen und gewinnen kann."
+   },
+   {
+    "id": "tt0121955:12:10",
+    "title": "Pandemic",
+    "season": 12,
+    "episode": 10,
+    "overview": "Die Jungen finden einen Weg, dank einer internationalen Krise Geld zu verdienen, der kein Talent und nur sehr wenig Anstrengung erfordert. Cartman überredet die anderen Jungs, Craig einzuladen, bei ihrem neuesten Plan mitzumachen. Er weiß, dass Craig genau das Zeug dazu hat, ihren Traum Wirklichkeit werden zu lassen."
+   },
+   {
+    "id": "tt0121955:12:11",
+    "title": "Pandemic 2: The Startling",
+    "season": 12,
+    "episode": 11,
+    "overview": "Riesige Meerschweinchen greifen Städte auf der ganzen Welt an. Die Jungs haben den Schlüssel, der alle vor dem Ansturm retten wird, aber sie sind in den Anden gestrandet."
+   },
+   {
+    "id": "tt0121955:12:12",
+    "title": "Obama's Eleven",
+    "season": 12,
+    "episode": 12,
+    "overview": "Während das Land den Wahlausgang feiert, überrascht der neu gewählte Präsident alle, weil er vorzeitig im Weißen Haus eintrifft."
+   },
+   {
+    "id": "tt0121955:12:13",
+    "title": "Elementary School Musical",
+    "season": 12,
+    "episode": 13,
+    "overview": "Stan ist sich bewusst, dass er Wendy verlieren könnte, wenn er sich nicht auf die neueste Modeerscheinung einlässt, welche in der South Park Elementary Einzug hält. Cartman würde sich lieber umbringen, als zu erliegen. Doch als Stan, Kyle, Kenny und Cartman erkennen, dass Butters jetzt beliebter ist als sie, bleibt ihnen nichts anderes übrig, als dem Gruppendruck nachzugeben."
+   },
+   {
+    "id": "tt0121955:12:14",
+    "title": "Butters im Bann der Dämonen",
+    "season": 12,
+    "episode": 14,
+    "overview": "Butters ist sich sicher, dass er in der Schule einen Vampir gesehen hat, aber er kann niemanden dazu bringen, ihm zuzuhören. Währenddessen sind die Goth Kids wütend und frustriert, weil die anderen Kinder nicht zwischen einem Goth und einem Vampir unterscheiden können."
+   },
+   {
+    "id": "tt0121955:13:1",
+    "title": "Der Ring",
+    "season": 13,
+    "episode": 1,
+    "overview": "Kenny lädt seine neue Freundin zu einem Konzert der Disney-Stars Jonas Brothers ein, um ihre Geilheitstriebe auszunutzen und von ihr einen Blow Job zu bekommen. Leider wird sein Vorhaben vereitelt, als nach dem Konzert Keuschheitsringe verteilt werden. Cartman und die Jungs kommen bald hinter das Geheimnis dieser Ringe und lassen ein wichtiges Jonas Brothers Konzert platzen. Das gefällt Mickey Maus gar nicht, und sie fängt an Feuer zu spucken, um Rache zu nehmen."
+   },
+   {
+    "id": "tt0121955:13:2",
+    "title": "Der Coon",
+    "season": 13,
+    "episode": 2,
+    "overview": "Cartman ist als Superheld The Coon unterwegs, um die Stadt vor dem Bösen zu schützen, doch niemand nimmt ihn ernst. Dann taucht der Held Mysterion auf, den alle bewundern. Das kann Cartman natürlich nicht auf sich sitzen lassen und er versucht mit allen Mitteln, Mysterion auszuschalten. Dabei schreckt er auch nicht davor zurück, sich mit dem fiesen Professor Chaos zu verbünden. Gemeinsam können sie ihr Ziel erreichen."
+   },
+   {
+    "id": "tt0121955:13:3",
+    "title": "Margaritaville",
+    "season": 13,
+    "episode": 3,
+    "overview": "Die Wirtschaftskrise ist auch an South Park nicht vorüber gegangen. Zuerst machen sich die Bürger gegenseitig für die Situation verantwortlich, doch dann predigt Randy wie ein biblischer Prophet eine Lösung: Die Menschen sollen ganz auf Konsum verzichten, um die erzürnte Wirtschaft zu besänftigen. Bald tragen alle nur noch Bettlaken und reiten auf Lamas. Kyle hält dagegen und sagt, nur wenn alle Geld ausgeben, könnte sich die Ökonomie wieder erholen. Mit einer Kreditkarte ohne Limit begleicht er schließlich die Schulden aller Bewohner. Wie ein Messias hat er die Stadt gerettet."
+   },
+   {
+    "id": "tt0121955:13:4",
+    "title": "Queeft los",
+    "season": 13,
+    "episode": 4,
+    "overview": "Die Jungs freuen sich auf die neueste Episode der Terrance & Phillip-Show. Doch stattdessen wird eine andere Sendung gezeigt: Die Queef Schwestern, die nichts anderes tun, als mit ihrer Vagina zu furzen. Dies löst in der Männerwelt von South Park Ekel und Entsetzen aus. Die Männer versuchen alles, um diesen ‚Spaß‘ zu unterbinden, doch am Ende sehen sie ein, dass auch Frauen Rechte haben."
+   },
+   {
+    "id": "tt0121955:13:5",
+    "title": "Leck mich am Stäbchen",
+    "season": 13,
+    "episode": 5,
+    "overview": "Jimmy erfindet einen genialen Witz, der die ganze Nation begeistert. Cartman hatte zwar mit der Entstehung des Witzes nichts zu tun, versucht aber trotzdem, sich am Erfolg zu bereichern. Selbst als der Rapper Kanye West, der den Witz einfach nicht versteht und sich beleidigt fühlt, Cartman damit droht, ihn zu töten, gibt dieser die Wahrheit einfach nicht zu."
+   },
+   {
+    "id": "tt0121955:13:6",
+    "title": "Pinewood Derby",
+    "season": 13,
+    "episode": 6,
+    "overview": "Stan und sein Vater bescheißen beim Pinewood Derby Holz-Auto Rennen. Randy hat heimlich verbotene Teile eingebaut und dabei zufällig den Warp-Antrieb erfunden. Damit zieht er die Aufmerksamkeit eines kriminellen Aliens auf sich, der einen neuen Warp für sein Raumschiff fordert, um der Raumpolizei entkommen zu können. Da Stans Vater das nicht noch mal hinkriegt, zwingt er Stan, den Alien zu töten. Die Bürger von South Park finden an Bord des Schiffs große Mengen Space-Cash, das sie vor der ermittelnden Raumpolizei verbergen. Zu blöd, dass das alles nur ein Test dafür war, ob die Menschheit reif für den Beitritt in die Planeten-Föderation ist."
+   },
+   {
+    "id": "tt0121955:13:7",
+    "title": "Käpt'n Fettbart",
+    "season": 13,
+    "episode": 7,
+    "overview": "Als Cartman hört, dass es in Somalia Piraten gibt, überzeugt er seine Freunde, dorthin zu gehen, um ein wildes Leben als Freibeuter zu führen. Schnell befehligen die Jungs eine Meute somalischer Outlaws, überfallen Schiffe und streichen ordentlich Beute ein. Doch langsam wird ihnen klar, dass die Somalier nicht aus Spaß, sondern aus Not Piraten werden. Als Kyle auf der Matte steht, um seinen kleinen Bruder nach Hause zu holen, tritt die amerikanische Marine auf den Plan und schießt Cartmans Traum von Piraten-Paradies über den Haufen."
+   },
+   {
+    "id": "tt0121955:13:8",
+    "title": "Tote Promis",
+    "season": 13,
+    "episode": 8,
+    "overview": "Der kleine Bruder von Kyle, Ike, sieht tote Menschen und keine Geringeren als die Stars, die im Laufe des letzten Jahres verstorben sind, wie Michael Jackson, Farrah Fawcett, DJ AM oder Patrick Swayze. Stan, Kyle, Cartman und Kenny versuchen Ike mit allen Mitteln zu helfen. Sie engagieren Geisterjäger oder eine Psychologin mit übersinnlicher Wahrnehmung, doch es hilft alles nichts …"
+   },
+   {
+    "id": "tt0121955:13:9",
+    "title": "Butters Ober-Bitch",
+    "season": 13,
+    "episode": 9,
+    "overview": "Butters muss für seinen ersten Kuss zahlen – und das bringt ihn auf eine geniale Geschäftsidee: Mit ein paar Mädchen aus seiner Klasse eröffnet er ein Kuss-Unternehmen, das sehr schnell zur täglichen Anlaufstelle für alle Schüler avanciert. Butters macht viel Geld und erweitert sein lukratives Geschäft mit der Spürnase eines abgebrühten Zuhälters. Leider entwickelt er sich dabei auch, sehr zum Missfallen seiner Freunde, zu einem echten Arschloch – Er versucht jedes Mädchen, das ihm über den Weg läuft, anzuwerben, und zählt bald selbst Politiker zu seinen Kunden. So bleibt es nicht aus, dass auch die Polizei auf ihn aufmerksam wird …"
+   },
+   {
+    "id": "tt0121955:13:10",
+    "title": "Ringen um Wrestling",
+    "season": 13,
+    "episode": 10,
+    "overview": "Die Jungs sehen sich eine WWE Wrestling Show an und sind davon so begeistert, dass Sie sich in der Schule für den Wrestling-Kurs anmelden. Dort müssen Sie jedoch feststellen, dass normales Wrestling langweilig ist. Also gründen Sie einen eigenen Wrestling Verein. Die WTF. Wrestling Takedown Federation. Die Show wird schnell beliebt, und sogar der Präsident der WWE entschließt sich zu einem Besuch, um sich die neuen Talente anzusehen. Jedoch taucht auch der depressive Wrestling Coach der Schule auf, der wegen der Jungs gefeuert wurde. Seine bedauerliche Lebensgeschichte begeistert das Publikum und den WWE Präsidenten so sehr, dass er sofort einen Job als Wrestling-Star angeboten bekommt. Und die Jungs gehen leider leer aus."
+   },
+   {
+    "id": "tt0121955:13:11",
+    "title": "Der Sündenwal",
+    "season": 13,
+    "episode": 11,
+    "overview": "Stan will seinen Geburtstag in einem Sea Life bei den Delfinen feiern. Doch dann kommen wütende Japaner und Stan muss mit ansehen wie, die Tiere brutal abgeschlachtet werden. Ziemlich angefressen macht er sich auf die Suche nach Leuten, die den Japanern die Stirn bieten, um dem Abschlachten von Delfinen und Walen Einhalt zu gebieten. Er landet schließlich bei der Fernsehsendung Whale Wars. In dieser Show geht der es darum geht Walfänger aufzuspüren und davon abzuhalten Delfine und Wale zu töten. Da die Crew unfähig ist, übernimmt Stan das Kommando nachdem der alte Captain von den Japanern ermordet wurde …"
+   },
+   {
+    "id": "tt0121955:13:12",
+    "title": "Schwule Schwuchteln",
+    "season": 13,
+    "episode": 12,
+    "overview": "Die Stadt wird von einer Harley-Motorradgang heimgesucht, die mit Ihren Maschinen ständig noch lauter und provozierender durch die Straßen cruisen, nur um aufzufallen. Cartman und die Jungs halten dieses pubertäre Prolotreiben für höchst schwuchtelhaft und beschließen, die Biker aus der Stadt zu ekeln: u.a. platzieren sie überall in der Stadt Graffitis mit der Aufforderung ‚Verschwindet ihr Schwuchteln!‘ Verständlicherweise fühlen sich die Harley-Fahrer davon zunächst überhaupt nicht angesprochen, sondern allein die ansässigen Schwulen – was sofort Politiker und den Schwulenverband auf den Plan ruft …"
+   },
+   {
+    "id": "tt0121955:13:13",
+    "title": "Der mit dem Schlumpf tanzt",
+    "season": 13,
+    "episode": 13,
+    "overview": "Der Sprecher der morgendlichen Schul-Durchsagen wird ermordet und Cartman tritt an seine Stelle vor … ’s Mikrophon. Logisch, dass er sich dabei aber nicht nur auf das Ablesen der täglichen Schulmeldungen beschränkt, sondern seine neue Position nutzt, um Stimmung gegen die Schulleitung und im Speziellen gegen die Schulsprecherin Wendy Testaburger zu machen. Schnell hat Cartman die morgendlichen Durchsagen zur Cartman Show per Video umfunktioniert, ein schmieriges Buch über Wendy veröffentlicht und eine dubiose Dokumentation über die Vernichtung der Schlümpfe verbreitet, in der die Schulsprecherin des Schlumpf-Holocaust bezichtigt wird. Wendy stellt sich den Lügen in Cartmans Morning-Show und dreht den Spieß um …"
+   },
+   {
+    "id": "tt0121955:13:14",
+    "title": "Pipi Park",
+    "season": 13,
+    "episode": 14,
+    "overview": "Cartman und die Jungs fahren in den Wasserpark. Doch die Freude wird schnell getrübt: Cartman sind einfach zu viele ethnischen Minderheiten anwesend und Kyle ekelt sich, weil fast jeder ins Wasser pinkelt. Und noch während Cartman ausländerfeindliche Parolen schwingt und zwischen Kyle und den anderen eine Diskussion entbrennt, ob es nun vertretbar ist ins Wasser zu pinkeln oder nicht, wird der Wasserspaß von einer ernsthaften Gefahr bedroht: Die Pisse-Konzentration im Poolwasser erreicht 100 Prozent und es gibt einen Urin-Supergau, der über den Wasserpark sintflutartig hereinbricht und ihn zerstört. Der Park wird kurzerhand vom Militär gesperrt und unter Quarantäne gestellt, da Wissenschaftler glauben, dass der Kontakt mit Pisse tollwütig macht. Fieberhaft arbeiten sie an einem Gegenmittel, um die Überlebenden zu retten, doch noch keines davon wurde schon an Menschen getestet. Währenddessen haben sich unsere Helden mit letzter Kraft retten können …"
+   },
+   {
+    "id": "tt0121955:14:1",
+    "title": "Sexual Healing",
+    "season": 14,
+    "episode": 1,
+    "overview": "Als die reichen erfolgreichen Männer auf der ganzen Welt plötzlich alle Sex mit vielen Frauen haben wollen, werden die besten Wissenschaftler zusammengerufen, um dieses Problem zu lösen. Als erste Sexsucht Tests gemacht werden, stellt sich heraus, dass einige Viertklässler in South Park Sex süchtig sind."
+   },
+   {
+    "id": "tt0121955:14:2",
+    "title": "Als die Kacke Pipi musste",
+    "season": 14,
+    "episode": 2,
+    "overview": "Als den Jungs im Unterricht erlaubt wird ein zensiertes Buch zu lesen, kommen sie auf die Idee ein eigenes Meisterwerk zu schreiben. Aber es dauert nicht lange, bis Stans Mom Wind davon bekommt. Nun müssen die Jungs schnell reagieren, um Ärger aus dem Weg zu gehen."
+   },
+   {
+    "id": "tt0121955:14:3",
+    "title": "THC versus KFC",
+    "season": 14,
+    "episode": 3,
+    "overview": "Ein neues Gesetz in Colorado besagt, dass es erlaubt ist Marihuana zu rauchen, solange man vom Arzt ein verschreibungspflichtiges Rezept hat. Randy beschliesst daraufhin sich mit Marihuana einzudecken, jedoch geht er leer aus, da er kein verschreibungspflichtiges Rezept hat. Nun muss er einen Weg finden, um ein solches zu bekommen. Währenddessen geht Cartman über Leichen, um seine geliebte Kentucky Fried Chicken Kette zurückzubekommen."
+   },
+   {
+    "id": "tt0121955:14:4",
+    "title": "Du hast 0 Freunde",
+    "season": 14,
+    "episode": 4,
+    "overview": "Obwohl Stan und Kyle seit Jahren Freunde sind, wird ihre Freundschaft auf die Probe gestellt, weil Stan sich weigert ihn bei Facebook als Freund hinzuzufügen. Und als Stan auch noch den falschen bei Facebook hinzufügt, geht der Ärger erst richtig los."
+   },
+   {
+    "id": "tt0121955:14:5",
+    "title": "Episode 5",
+    "season": 14,
+    "episode": 5,
+    "overview": "Während einer Schulexkursion beleidigt Stan versehentlich Tom Cruise und löst eine Kettenreaktion aus. 200 zuvor verspottete Prominente stehen in einer Sammelklage gegen die Stadt South Park stark da."
+   },
+   {
+    "id": "tt0121955:14:6",
+    "title": "Episode 6",
+    "season": 14,
+    "episode": 6,
+    "overview": "Verärgerte Prominente, gewalttätige Ingwerkinder und Mecha Streisand sind dabei, South Park zu zerstören, und alles, was jemand wissen möchte, ist: \"Wer ist Eric Cartmans Vater?"
+   },
+   {
+    "id": "tt0121955:14:7",
+    "title": "Krüppel Camp",
+    "season": 14,
+    "episode": 7,
+    "overview": "Jimmy und seine Freunde stehen vor einer großen Herausforderung, da sie auch dieses Jahr wieder Champion des Behinderten Camps werden wollen. Aber Nathan hat einige böse Stolperfallen ausgelegt, um den Sieg endlich für sich zu beanspruchen."
+   },
+   {
+    "id": "tt0121955:14:8",
+    "title": "Arm aber dämlich",
+    "season": 14,
+    "episode": 8,
+    "overview": "Cartman ist traurig, denn er will Nascar-Rennfahrer werden, hat aber seiner Mei-nung nach nicht die nötige Qualifikation: Er glaubt, man muss arm und dämlich sein, um als Nascarfahrer erfolgreich zu werden - und davon wäre er ja beides nicht!"
+   },
+   {
+    "id": "tt0121955:14:9",
+    "title": "So'n Jersey Ding",
+    "season": 14,
+    "episode": 9,
+    "overview": "Bei Marshes sind neue Nachbarn eingezogen; sie kommen aus New Jersey und benehmen sich sehr eigenartig. Sie sind Solarium-gebräunt, pseudo-hipp gekleidet und prügeln sich ständig. Schlimm, dass plötzlich immer mehr Jerseyianer nach South Park ziehen."
+   },
+   {
+    "id": "tt0121955:14:10",
+    "title": "Messie-Syndrom",
+    "season": 14,
+    "episode": 10,
+    "overview": "Stan wird zum Vertrauenslehrer geschickt, um über sein krankhaftes Messie-Syndrom zu sprechen - stellt jedoch schnell fest, dass er nicht der Einzige mit diesem Problem ist. Mr. Mackey und Stan beschließen, sich in die Hände von Experten fürs Messie-Syndrom zu begeben; diese nehmen sie kurzerhand mit in Mr. Mackeys Träume, um dort nach einer Lösung zu suchen. In der Traumwelt erhält Stan einen verstörenden Einblick in Mackeys Kindheit."
+   },
+   {
+    "id": "tt0121955:14:11",
+    "title": "Der Coon 2",
+    "season": 14,
+    "episode": 11,
+    "overview": "Die Superheldenliga Coon and Friends hat sich formiert - unter der Führung von Cartman alias Coon haben die Jungs viel zu tun; Krisen, Katastrophen und Unglücke passieren am laufenden Band. Doch dann erscheint ein anderer Superheld auf der Bildfläche."
+   },
+   {
+    "id": "tt0121955:14:12",
+    "title": "Mysterion schlägt zurück",
+    "season": 14,
+    "episode": 12,
+    "overview": "Die Superheldenliga Coon and Friends hat sich neu formiert - nun unter der Führung von Kenny alias Mysterion."
+   },
+   {
+    "id": "tt0121955:14:13",
+    "title": "Der Coon vs. der Coon and Friends",
+    "season": 14,
+    "episode": 13,
+    "overview": "Die Superheldenliga-Saga \"Coon and Friends\" geht weiter - diesmal aus der Sicht von Mintberry Crunch alias Bradley Biggle."
+   },
+   {
+    "id": "tt0121955:14:14",
+    "title": "Crème Fraiche",
+    "season": 14,
+    "episode": 14,
+    "overview": "Stan's Leben trottet nur so vor sich hin – sowohl in der Schule als auch zu Hause. Randy's Besessenheit vom 'Food Network' bringt allerdings unvorhersehbare Veränderungen mit sich und Sharon entdeckt eine neue Vorliebe…"
+   },
+   {
+    "id": "tt0121955:15:1",
+    "title": "HUMANCENTiPAD",
+    "season": 15,
+    "episode": 1,
+    "overview": "Kyle ist unmittelbar an der Entwicklung eines revolutionären Produkts namens HumancentiPad beteiligt, das Apple neu auf den Markt bringen will. In der Zwischenzeit macht Cartman seine Mutter dafür zur Schnecke, dass er noch nicht mal ein normales iPad besitzt."
+   },
+   {
+    "id": "tt0121955:15:2",
+    "title": "Funnybot",
+    "season": 15,
+    "episode": 2,
+    "overview": "Während Jimmy eine Comedy Preisverleihung veranstaltet, gibt es auch einen Preis für die Deutschen als unlustigste Menschen der Welt. Dieser Preis wird auch in den Nachrichten bekannt gegeben. Sofort melden sich die Deutschen zu Wort, dementieren diese Behauptung, und drohen mit Vergeltung. Kurz darauf kommen die Deutschen nach South Park. Im Gepäck haben sie den Funnybot. Ein Roboter mit perfektem Timing für Pointen und bestem Witzalgorithmus. Im Sturm wird er zum Kassenschlager auf der Bühne und in den Kinos. Jedoch muss er aufgehalten werden, da er nicht nur alle Comedy Künstler arbeitslos macht, sondern auch noch einen bösen finalen Witz plant."
+   },
+   {
+    "id": "tt0121955:15:3",
+    "title": "Pudding Royal",
+    "season": 15,
+    "episode": 3,
+    "overview": "Die königliche Hochzeit Kanadas steht bevor. Ein großer Tag für Kanada und für die Welt. Bevor es jedoch zum Ja-Wort kommt, wird die Prinzessin Kanadas entführt. Ein landesweiter Aufruf, lässt die Kanadier zusammenkommen und nach der Prinzessin suchen."
+   },
+   {
+    "id": "tt0121955:15:4",
+    "title": "T.M.I.",
+    "season": 15,
+    "episode": 4,
+    "overview": "Cartman verwechselt ein Schild im Schulgang, auf dem steht wie sehr die Kinder in einem Jahr gewachsen sind, und denkt, die Schule hätte die Penisgrößen der Jungs veröffentlicht. Sofort macht er sich auf, dieses Fehlverhalten zu rächen, und organisiert eine Neuvermessung der Penisgrößen der Jungs. Dieser Plan ruft jedoch auch die Behörden auf die Tagesordnung und nun beginnt ein Wettlauf um Penisgrößen und die nationale Sicherheit."
+   },
+   {
+    "id": "tt0121955:15:5",
+    "title": "Crack-Baby Basketball",
+    "season": 15,
+    "episode": 5,
+    "overview": "Kyle sieht im Fernsehen einen Werbespot, indem um Hilfe und Unterstützung für Crack Babies gebeten wird. Sofort geht er ins Krankenhaus, um zu helfen. Dort sieht er Cartman. Sofort beschattet er ihn, da er ahnt, dass Cartman etwas Im Schilde führt …"
+   },
+   {
+    "id": "tt0121955:15:6",
+    "title": "City Sushi",
+    "season": 15,
+    "episode": 6,
+    "overview": "Butters trägt für ein neues asiatisches Restaurant Flyer aus. Währenddessen gerät er zwischen die Fronten zweier Restaurantbesitzer. Dabei wird er festgenommen, und seine Eltern geben ihm Hausarrest. Als Butters nichtsahnend spielt beobachten ihn seine Eltern, die ihn kurz darauf besorgt zum Psychiater schicken. Dort hat er es jedoch mit einer richtig gestörten Person zu tun, und nun muss Butters nicht nur gegen die eigene angebliche multiple Persönlichkeitsstörung kämpfen, sondern auch noch gegen die seines Psychiaters.Butters trägt Flyer aus und gerät dabei zwischen die Fronten zweier Restaurantbesitzer. Dabei wird er festgenommen und seine Eltern geben ihm Hausarrest. Die Eltern finden sein Spielverhalten äußerst merkwürdig und schicken ihn zum Psychiater."
+   },
+   {
+    "id": "tt0121955:15:7",
+    "title": "Hört sich wie S* an",
+    "season": 15,
+    "episode": 7,
+    "overview": "Tween Wave ist die neue angesagte Musikrichtung der Kids. Als Stan zu seinem 10. Geburtstag auch verboten wird Tween Wave zu hören, hält er sich nicht dran."
+   },
+   {
+    "id": "tt0121955:15:8",
+    "title": "Arschburger",
+    "season": 15,
+    "episode": 8,
+    "overview": "Stan ist weiterhin deprimiert, weil alles was er sieht „scheiße“ ist. Währenddessen wird in der Schule über das Asperger-Syndrom geredet und es stellt sich heraus, dass Stan dieses hat und er wird in eine Anstalt geschickt. Cartman will dieses auch und tut sich Burger in den Arsch („Ass Burgers“) und hofft, keine Schule mehr zu haben, aber er kommt nicht durch. Als Kyle einen der Burger probiert und ihn lecker findet, gründen sie einen kleinen Laden vor Erics Haus. Das Geschäft läuft gut. Stan ist währenddessen in der Anstalt und findet heraus, dass diese genau das gleiche Problem wie er haben und ihm wird erklärt der einzige Weg ins normale Leben zu kommen ist sich zu besaufen. Die großen Burgerketten wollen derweil das Geheimnis von Cartmans Burgern“ herrausfinden weil ihnen von ihm die Kunden geklaut werden. Stan ist weiterhin deprimiert, weil alles was er sieht „scheiße“ ist. Währenddessen wird in der Schule über das Asperger-Syndrom geredet und es stellt sich heraus, dass Stan dieses hat und er wird in eine Anstalt geschickt."
+   },
+   {
+    "id": "tt0121955:15:9",
+    "title": "Der letzte Meheekaner",
+    "season": 15,
+    "episode": 9,
+    "overview": "Die Jungs spielen „Texaner gegen Mexikaner“. In Cartmans Garten ist dabei eine Festung als Symbol der amerikanischen Grenze aufgebaut, welche die Texaner unter der Führung von Cartman leiten. Die Mexikaner mit ihrem Anführer Kyle, müssen es nun schaffen, die Grenze zu passieren. Die Gruppe der Mexikaner gewinnt und feiert mit dem gedmütigten Cartman in seinem Haus. Was ihnen aber erst später einfällt, ist die Abwesenheit von Butters, der ebenfalls zu den Mexikanern gehörte und diese sogar vor Kyle anführen durfte. Butters setzt das Spiel fort und will doch lieber in „seine Heimat“ Mexiko. Ein Ehepaar fährt ihn mit dem Auto an und nimmt ihn dann bei sich zu Hause auf. Wie einen mexikanischen Stereotypen nutzen sie Butters als einen Diener aus. Anschließend kommen sie jedoch zum Entschluss, dass es doch besser wäre ihm die Freiheit zu schenken. In der Zwischenzeit hat Cartman einen Albtraum und bemerkt, dass Butters nie die Grenze überschritten hat. Er weckt die anderen Jungs auf und erst nach längeren Überlegungen bemerken sie ebenfalls sein Fehlen. Folglich setzen sie ihr Spiel fort. Butters berichtet derweil in einem Restaurant mexikanische Angestellte von seinem fiktiven Leben als Mexikaner. Er gibt sich den Namen „Mantequilla“ und sein Wunsch im Spiel, die Grenze zu überqueren, wird von den Mexikanern so interpretiert, dass sie zurück nach Mexiko wollen. Mit seinen Reden schafft er es einen Trend zu setzen, bei welchem mehrere Mexikaner zurück in ihr Heimatland ziehen möchten. Die echten Grenzwachen nehmen diese Massenmigration enttäuscht wahr und stellen mehr Personal ein, um die Auswanderer zu stoppen. Als Cartman davon hört, schließt er sich ebenfalls an und gewinnt zunehmend an Zustimmung. Butters wird zuerst mit nach Mexiko genommen und dort durch sein stolzes Verhalten als Volksheld nur so vergöttert. Dann plagt ihm jedoch das Heimweh und er will zurück in die USA. An der echten Grenze wird das Spiel „Texaner gegen Mexikaner“ dann fortgesetzt. Die Grenzkontrolleure wollen ihn mit Freude ohne Weiteres passieren lassen, doch Cartman will das verhindern. Mit einem geschickten Plan gelingt es Butters dann aber doch zurück auf amerikanischen Boden zu gelangen. Wieder sitzen die Jungs in Cartmans Haus und feieren mit einem gedemütigteten Cartman. Butters fragt, ob er beim Spielen zukünftig der Anführer sein darf, doch sein Team verneint und will weiterhin Kyle als Chef. Der wahre Anführer scheint jedoch Butters zu sein. Auch nach seiner Rückkehr in die USA wird er von den echten Mexikanern vergöttert. Die Jungs spielen „Texaner gegen Mexikaner“. In Cartmans Garten ist dabei eine Festung als amerikanische Grenze aufgebaut, welche die Texaner unter der Führung von Cartman leiten. Die Mexikaner mit Anführer Kyle, versuchen nun die Grenze zu passieren."
+   },
+   {
+    "id": "tt0121955:15:10",
+    "title": "Barsch-zu-Mund",
+    "season": 15,
+    "episode": 10,
+    "overview": "Die Schule wird von der neuen Schlagzeilen-Internetseite Eavesdropper in Atem gehalten. Keine noch so kleine Sensation oder Peinlichkeit entgeht den Machern dieser Seite und so kommt jede Peinlichkeit sofort ans Tageslicht. Zuerst finden das die Kinder lustig, als jedoch auch ihr Privatleben an die Öffentlichkeit gelangt, wollen sie die Macher der Seite finden und sie unschädlich machen. Mit etwas Hilfe von Catatafish gelingt Ihnen dies auch letztendlich.Die Schule wird von der neuen Schlagzeilen-Internetseite Eavesdropper in Atem gehalten. Keine noch so kleine Sensation oder Peinlichkeit entgeht den Machern dieser Seite und so kommt jede Peinlichkeit sofort ans Tageslicht."
+   },
+   {
+    "id": "tt0121955:15:11",
+    "title": "Broadway Bros",
+    "season": 15,
+    "episode": 11,
+    "overview": "Randy geht auf Anraten seiner Arbeitskollegen mit seiner Frau Sharon in das Wicked Musical in Denver. Angeblich sollen Frauen durch dieses Musical angespornt werden, unglaublich lange und anhaltend ihre Männer oral zu befriedigen. Randy ist zuerst skeptisch, merkt jedoch sehr schnell, dass die Geschichte wahr ist. Schnell wird er süchtig nach Musicals, und schreibt dann sogar selbst eines, um von seiner Frau so wunderbar befriedigt zu werden. Das jedoch ruft die großen Hollywood Musical Produzenten auf den Plan, die Randy anraten sein Musical zu vergessen, da es zu offensichtlich wäre. Randy, der sich umgehend seiner künstlerischen Freiheit beraubt fühlt, verärgert die Produzenten und es kommt zum großen Bro Down.Randy geht auf Anraten seiner Arbeitskollegen mit seiner Frau Sharon in das Wicked Musical in Denver. Angeblich sollen Frauen durch dieses Musical angespornt werden, unglaublich lange und anhaltend ihre Männer oral zu befriedigen."
+   },
+   {
+    "id": "tt0121955:15:12",
+    "title": "Episode 12",
+    "season": 15,
+    "episode": 12,
+    "overview": "Die US-Regierung verkündet die Ergebnisse der South Park Grundschule an einem Fitnesstest. 99 % der Schüler haben dabei ein akzeptables Ergebnis erzielt, während ein einziges Kind so schlecht abgeschnitten hat und damit ein gutes Gesamtergebnis verhindert. Die Schule gilt damit als Unsportlichste im ganzen Land. Gleich am Folgetag greift der Sportlehrer der vierten Klasse zu Konsequenzen und fordert die Schüler nun umso mehr. Das einzige Kind, das die Testergebnis ruiniert hat, wurde zwar nicht bekanntgegeben, aber alle sind sich sicher, dass es nur Cartman sein kann. Als er im Sportunterricht beleidigt wird, geht er umgehend nach Hause und heult sich bei seinen Stofftieren Polly Pupspüppchen, Clyde Frosch, Peter Panda, Rumpel Pumpel und Muskel-Mann Mark aus. Cartman vermutet nun das Top-Gesprächsthema in der Schule zu sein und tut seine Wut in der Cafertia kund. Währendessen beschließen Jimmy und Butters gegegen die Beurteilung der Regierung vorzugehen. Da die zuständige Behörde Cartman nicht von dem Ergebnis ausschließen will, gründen die beide eine Protest-Gruppe mit dem Titel „Wir sind 99 %“. Als Cartman derweil nach Hause kommt, bemerkt er, dass jemand in sein Zimmer eingebrochen ist. Anschließend muss er mitansehen, dass Clyde Frosch zerfetzt an einem Baum aufgehangen wurde. Cartman ist in Trauer und veranstaltet eine Beerdigung. Alle Vierklässler sind anwesend, aber nur weil ihnen gesagt wurden, dass sie 5 Dollar erhalten. Jimmy und Butters bewirken einen Großeinsatz der Polizei, selbst das Fernsehen auf ihre Demo, bei der ein Fast Food-Restaurant besetzt wird, aufmerksam. Abgesehen von dem Duo gibt es jedoch keine weiteren Teilnehmer. Die Attacken auf Cartman halten in der Zwischenzeit an. Eines Nachts wird er von einem Feuer in seinem Zimmer überrascht, wo auch Peter Pander verbrennt. Cartman ist verzweifelt und sucht bei Token Unterschlupf, da er der festen Überzeugung ist, dass man in den aktuellen USA eh keinem Schwarzen was antun würde. Währendessen besuchen Stan, Kyle und Kenny die Fünftklässler. Da sie sich für eine klare Vergeltung an Cartman ausgesprochen haben, gelten sie als potentielle Drahtzieher. Clyde Frosch wurde „ermordet“. Doch die Fünftklässler wollen sich weder zu den Angriffen bekennen, noch diese bestreiten. Als Cartman und Token die Drei hinter Tokens Villa sehen, werden sie verdächtigt. Doch während sie sich im Garten unterhalten, werden schon fiese Pläne an Cartmans übrigen Stofftieren umgesetzt. Muskel-Mann Mark wird gekocht und Rumpel Pumpel wird geköpft. Auf der Suche nach dem „Mörder“ macht Cartman einen Fund: Polly Pupspüppchen steckt hinter den Plänen und richtet zugleich ein Revolver auf Cartman. In einem Dialog wird Cartman klar, dass er erwachsen werden muss. Er nimmt Polly die Waffe aus der Hand und erschießt sie. Stan, Kyle und Kenny beobachten das Geschehen. Zwar sind sie verwundert, aber zugleich auch erfreut über Cartmans Wandel. Zum Schluss wird noch vom Ende der Protest-Gruppe „Wir sind 99 %“ berichtet, da sie sich eine Schlägerei mit den Fünftklässlern geboten haben. Doch das Fernsehen berichtet, dass bereits ein anderes Fast Food-Restaurant besetzt wird. Die US-Regierung verkündet die Ergebnisse der South Park Grundschule an einem Fitnesstest. 99% der Schüler haben dabei ein akzeptables Ergebnis erzielt, während ein einziges Kind schlecht abgeschnitten hat. Alle sind sich einig: Das kann nur Cartman sein!"
+   },
+   {
+    "id": "tt0121955:15:13",
+    "title": "Erntedank und Doku-Drama",
+    "season": 15,
+    "episode": 13,
+    "overview": "Nach einer Präsentation von einem 1/16-Indianer namens David Running Horse Sewitski müssen Stan, Kyle, Cartman und Kenny einen Vortrag über das Thanksgiving erstellen. Die Gruppe folgt Cartmans Vorschlag, den History Channel zu gucken, wo in einer Reportage behauptet wird, dass das Erntedankfest 1621 durch Außerirdische beeinflusst wurde. Abgesehen von Kyle finden die übrigen 3 Jungs die Thematik so interessant, dass sie diese tatsächlich für ihr Referat nutzen. Nach der Vorstellung tauchen plötzlich Agenten vom History Channel auf und fragen, wo sie diese beeindruckenden Informationen her hätten. Obwohl sie vom Sender stammen, wird das wiederholte Wissen genutzt, um eine neue Reportage mit Stan, Kyle und Kenny zu drehen. Kyle behauptet bei der Berichterstattung zwar, dass jegliche Alien-Geschichten zum ersten Thanksgiving frei erfunden wären, doch als er eine vermeintlich lächerliche Theorie als Beispiel erzählt, wird er vom History Channel als „Professor von Thanksgiving“ bezeichnet. Sewitski ist über die Reportage alles andere als erfreut und bedroht die Kids mit einer Waffe. Dann muss er jedoch feststellen, dass die Alien-Theorie einen Wahrheitsgehalt besitzt … Nach einer Präsentation von einem 1/16-Indianer namens David Running Horse Sewitski müssen Stan, Kyle, Cartman und Kenny einen Vortrag über das Thanksgiving erstellen. Die Gruppe folgt Cartmans Vorschlag, den History Channel zu gucken."
+   },
+   {
+    "id": "tt0121955:15:14",
+    "title": "Immer Ärger mit Proll-Trash",
+    "season": 15,
+    "episode": 14,
+    "overview": "Die Eltern von Kenny landen in einem Gefängnis, weil sie ein illegales Drogenlabor in ihrem Haus betreiben. Kenny selbst wird daraufhin gemeinsam mit seinen Geschwistern Kevin McCormick und Karen McCormick in die Obhut eines Pflegeheims gegeben, wo unter agnostischer Führung jedes Denken an Gewissheit verboten ist. Dieser Agnostizismus spiegelt sich u.a. darin wieder, dass den Schülern nur Dr. Pepper verabreicht wird, da sich niemand sicher sein könnte, was für ein Geschmack das Getränk hat. Auch wird behauptet, dass Gott ein großes Reptil sein könnte. Gerade Kennys Schwester Karen leidet unter dem neuen Leben. Doch Kenny beschützt sie in Form seiner Mysterion-Identität. Cartman sucht nach Kennys Abgang ein neues armes Kind, dass er hänseln kann. Butters’ Recherche ergibt, dass Cartman nun das ärmste Kind in der Schule ist. Daraufhin fängt Cartman an, sich über seine Mutter lustig zu machen. Er ist über sie, doch Liane Cartman hat bereits 2 Jobs und kann aus wirtschaftlichen Gründen nicht mehr verdienen. Cartman erwartet ein besseres Leben in einer Pflegefamilie und behauptet gegenüber der Polizei, dass seine Mutter ebenfalls ein Drogenlabor betreibt. Nach der Verhaftung von Liane muss Cartman feststellen, dass es sich bei dem Pflegeheim doch nicht um eine Idylle handelt. In der Schule der Pflegekinder ist Cartman auch nicht länger das ärmste Kind, sondern ein Junge namens Jacob Hallery über den er sich durchgehend lustig macht. Da Cartman ähnlich wie die anderen Kindern von den Erziehern grauenhaft behandelt wird, meldet er die Erwachsenen bei der Polizei und diese werden verhaftet. Die Institution der Pflegefamilie wird aufgelöst und die Kinder kehren zu ihren Eltern zurück. In der Grundschule freut sich Cartman, dass nun wieder Kenny das ärmste Kind der Schule ist, doch der wird von einem großen reptilartigen Wesen ermordet. Die Eltern von Kenny landen in einem Gefängnis, weil sie ein illegales Drogenlabor in ihrem Haus betreiben. Kenny selbst wird daraufhin gemeinsam mit seinen Geschwistern Kevin McCormick und Karen McCormick in die Obhut eines Pflegeheims gegeben …"
+   },
+   {
+    "id": "tt0121955:16:1",
+    "title": "Rückwärts Reiten",
+    "season": 16,
+    "episode": 1,
+    "overview": "Clyde lässt die Klobrille oben … mit fatalen Folgen: Seine Mutter wird hineingesogen und stirbt! Daraufhin bekommt der Klobesuch auch Zuhause viele neue Regeln aufgebrockt. Cartman kann das nicht länger mit ansehen und unternimmt etwas drastisches. Stan überzeugt Clyde davon, den Erfinder der Toilette zu verklagen, obwohl dieser schon lange tot ist …"
+   },
+   {
+    "id": "tt0121955:16:2",
+    "title": "Wer’s als erster hat gerochen",
+    "season": 16,
+    "episode": 2,
+    "overview": "Stan bekommt von seinem Großvater ein überteuertes Geschenk, dass er sich bei einem Shopping-Sender besorgt hat. Stan beschließt weitere Senioren vor dieser Shopping-Falle zu bewahren. Cartman erkennt den genialen Geschäftssinn des Shopping-Senders und stellt kurzerhand seinen eigenen Sender auf die Beine."
+   },
+   {
+    "id": "tt0121955:16:3",
+    "title": "Faith Hilling",
+    "season": 16,
+    "episode": 3,
+    "overview": "Cartman geht mit dem letzten Schrei in Sachen „Internet-Meme“ zu weit und unterbricht mit „Faith-Hilling“ eine politische Veranstaltung. Stan findet den Trend total doof."
+   },
+   {
+    "id": "tt0121955:16:4",
+    "title": "Judapacabra",
+    "season": 16,
+    "episode": 4,
+    "overview": "Cartman will alle Ostereier für sich haben, also setzt er das Gerücht in die Welt, dass ein furchtbares Ungeheuer Ostereiersuchende Kinder frisst. Das fiese Gerücht macht schnell die Runde. Die Ostereiersuche wird abgesagt … und Cartman bleibt angekettet als lebender Köder zurück. Währenddessen scheint er aber eine Erleuchtung zu haben was das Judentum betrifft …"
+   },
+   {
+    "id": "tt0121955:16:5",
+    "title": "Butters Eier",
+    "season": 16,
+    "episode": 5,
+    "overview": "Butters wird hinter verschlossener Tür von seiner Oma gequält. Gleichzeitig will Stan ein Info-Video über Mobbing machen. Als das Tanz-Video stetig an Popularität gewinnt, steigt ihm der Erfolg zu Kopfe."
+   },
+   {
+    "id": "tt0121955:16:6",
+    "title": "Ziplining",
+    "season": 16,
+    "episode": 6,
+    "overview": "Die Jungs freuen sich auf einen gefährlichen Tag in den Bergen von Colorado, wo sie zum Zip-Lining angemeldet sind. Doch es wird weniger spannend als erwartet."
+   },
+   {
+    "id": "tt0121955:16:7",
+    "title": "Armor Eric",
+    "season": 16,
+    "episode": 7,
+    "overview": "Er entdeckt eine Seite an sich, die er so noch nie kennengelernt hat. Um zu verhindern, dass der großen Liebe irgendwer in die Quere kommt, ist für Cartman die Zeit gekommen einer ganz besonderen Person seine Gefühle zu offenbaren."
+   },
+   {
+    "id": "tt0121955:16:8",
+    "title": "Sarcastaball",
+    "season": 16,
+    "episode": 8,
+    "overview": "Es steht zur Debatte ob American Football nicht zu gefährlich ist. Doch genau das findet Randy an dem Sport gut. Als er sich sarkastisch darüber äußert wird seine Idee missverstanden und eskaliert … zu einem neuen Nationalsport."
+   },
+   {
+    "id": "tt0121955:16:9",
+    "title": "Eine hohle Bar",
+    "season": 16,
+    "episode": 9,
+    "overview": "Wie tief das Niveau gesunken ist, lässt sich daran ablesen, dass Cartman lieber ein paar Pfunde zunimmt, um von der Krankenversicherung einen Elektroskooter gesponsert zu bekommen, als ein paar Pfunde abzunehmen, um dem Zeitgeist entgegenzuwirken."
+   },
+   {
+    "id": "tt0121955:16:10",
+    "title": "Gasmaske",
+    "season": 16,
+    "episode": 10,
+    "overview": "In der Stadt bricht ein Sicherheitswahn aus und in allen Häusern werden fleißig Alarmanlagen installiert. Doch damit nicht genug, denn es gibt nun auch Alarmanlagen, die man sich unter die Haut pflanzen kann …"
+   },
+   {
+    "id": "tt0121955:16:11",
+    "title": "Urlaub mit Kenny & Butters",
+    "season": 16,
+    "episode": 11,
+    "overview": "Butters rastet aus: es stellt sich heraus, dass seine Eltern Hawaiianer sind. Ihrer alten Tradition entsprechend, schicken sie den Jungen nach Hawaii, um seine Wut durch die Hapa Noa-Zeremonie zu zähmen …"
+   },
+   {
+    "id": "tt0121955:16:12",
+    "title": "Ein Alptraum an Halloween",
+    "season": 16,
+    "episode": 12,
+    "overview": "Randy Marsh glaubt, dass man mit einer Blockbuster-Videothek noch Geld verdienen kann. Er will nicht wahrhaben, dass die Menschen heutzutage die Filme ihrer Wahl online genießen. Doch als die Kundschaft gänzlich ausbleibt, wird er paranoid …"
+   },
+   {
+    "id": "tt0121955:16:13",
+    "title": "Ein toller Applaus",
+    "season": 16,
+    "episode": 13,
+    "overview": "Enttäuscht lassen sich die Southparker ihre „Was würde Jesus tun“-Armbänder entfernen, da ein Forscherteam entdeckt hat, dass Jesus nur deshalb wiederauferstehen konnte, weil er leistungssteigernde Hormone genommen hatte. Nur Stan bleibt Jesus treu …"
+   },
+   {
+    "id": "tt0121955:16:14",
+    "title": "Wählt Obama!",
+    "season": 16,
+    "episode": 14,
+    "overview": "Obama wird wieder zum Präsidenten gewählt. Doch ist dieses Wahlergebnis zweifelhaft, denn Cartman klaut die Wählerstimmen der Swing States. Die Chinesen geben ihm dafür den Auftrag, dafür verlangen sie jedoch die Rechte an den Starwars-Filmen …"
+   },
+   {
+    "id": "tt0121955:17:1",
+    "title": "Lass los, die NSA liebt dich",
+    "season": 17,
+    "episode": 1,
+    "overview": "Als Cartman die NSA infiltriert, gefällt ihm gar nicht, was er in seiner eigenen Akte zu lesen bekommt."
+   },
+   {
+    "id": "tt0121955:17:2",
+    "title": "Infotainment-Mörderpornos",
+    "season": 17,
+    "episode": 2,
+    "overview": "Die Jungs halten ihre Eltern mithilfe des Spieles „Minecraft“ davon ab, sich gegenseitig wehzutun."
+   },
+   {
+    "id": "tt0121955:17:3",
+    "title": "World War Zimmerman",
+    "season": 17,
+    "episode": 3,
+    "overview": "Cartman wird von Albträumen geplagt. In der Rolle des Brad Pitt in dem Film „World War Z“ ist er unterwegs, um eine Epidemie zu bekämpfen. Doch sind es in diesem Fall nicht die Zombies, die es zu töten gilt, sondern die Schwarzen, die im ganzen Land Unruhe stiften, weil sie empört sind über das Gerichtsurteil in dem Fall des George Zimmerman."
+   },
+   {
+    "id": "tt0121955:17:4",
+    "title": "Goth Kids 3: Dawn of the Posers",
+    "season": 17,
+    "episode": 4,
+    "overview": "Henriettas Eltern kommen nur schwer damit klar, dass ihre Tochter mit den Goth-Kids rumhängt. Nach einer Beratung wird entschieden, die Tochter in ein Camp zu schicken, in dem ihr wieder Benehmen beigebracht werden soll. Doch sie kommt als Emo wieder."
+   },
+   {
+    "id": "tt0121955:17:5",
+    "title": "Die Zähmung des widerspenstigen Spaltes",
+    "season": 17,
+    "episode": 5,
+    "overview": "Als Ike in die Pubertät kommt, gibt es zunehmend Streit zwischen ihm und Kyle. Um die angeknackste Beziehung zu kitten, nimmt Kyle ihn mit zu einer Live-Performance von ‚Yo Gabba Gabba‘."
+   },
+   {
+    "id": "tt0121955:17:6",
+    "title": "Ginger Kuh",
+    "season": 17,
+    "episode": 6,
+    "overview": "Cartman behauptet, eine rothaarige Kuh mit Sommersprossen entdeckt zu haben, und alle glauben ihm. Kyle ist der Einzige, der das durchschaut und er drängt ihn dazu, die Wahrheit zu sagen. Doch die rote Kuh findet Aufmerksamkeit in der ganzen Welt und ist offenbar Teil einer Prophezeiung in den großen Weltreligionen."
+   },
+   {
+    "id": "tt0121955:17:7",
+    "title": "Die Red Robin Hochzeit",
+    "season": 17,
+    "episode": 7,
+    "overview": "Die Jungs bereiten sich auf einen Kampf gegen die Menschenmenge vor, die bereits Schlange steht, um am ersten offiziellen Tag des Weihnachtsgeschäftes als Erstes in das Einkaufszentrum zu gelangen."
+   },
+   {
+    "id": "tt0121955:17:8",
+    "title": "Das Lied von Arsch und Feuer",
+    "season": 17,
+    "episode": 8,
+    "overview": "Cartmans Armee der Xbox-Anhänger wird ständig größer und dennoch sucht er nach weiteren Verbündeten, um den Sieg zu sichern. Beide Parteien finden große Unterstützer. Die Anhänger der Xbox bekommen Hilfe von Bill Gates, die Anhänger der Playstation vom Chef der Sony Corporation."
+   },
+   {
+    "id": "tt0121955:17:9",
+    "title": "Titten und Drachen",
+    "season": 17,
+    "episode": 9,
+    "overview": "Im großen Konsolenkrieg gewinnen die Armeen von Cartman und Prinzessin Kenny große Verbündete. Um das Risiko, die entscheidende Schlacht zu verlieren, so weit wie möglich zu verringern, treibt Cartman sein Ränkespiel auf die Spitze. So verrät einer den anderen und am Ende gibt es nur noch Verräter und Verlierer."
+   },
+   {
+    "id": "tt0121955:17:10",
+    "title": "Der Hobbit",
+    "season": 17,
+    "episode": 10,
+    "overview": "Wendy versucht zu beweisen, wie sehr junge Mädchen unter dem Druck des Schönheitsideals, welches zahlreiche berühmte Persönlichkeiten zur Schau stellen, leiden müssen. Ihre Kampagne brockt ihr dabei eine ganze Menge Ärger mit fast jedem in der Schule ein. Clyde hingegen beschert Wendys Vorgehen überraschenderweise eine neue Freundin."
+   },
+   {
+    "id": "tt0121955:18:1",
+    "title": "Leckt euch selbst",
+    "season": 18,
+    "episode": 1,
+    "overview": "Die Jungs geben ihrem neuen Start-up den Namen „The Washington Redskins“."
+   },
+   {
+    "id": "tt0121955:18:2",
+    "title": "Glutenfreies Ebola",
+    "season": 18,
+    "episode": 2,
+    "overview": "Die Einwohner von South Park verzichten auf Gluten."
+   },
+   {
+    "id": "tt0121955:18:3",
+    "title": "Die Cissy",
+    "season": 18,
+    "episode": 3,
+    "overview": "Laut Eric Cartman ist Wendy Testaburger jetzt lesbisch."
+   },
+   {
+    "id": "tt0121955:18:4",
+    "title": "Handicar",
+    "season": 18,
+    "episode": 4,
+    "overview": "Timmys erfolgreicher neuer Fahrdienst bringt ihm jede Menge Feinde ein."
+   },
+   {
+    "id": "tt0121955:18:5",
+    "title": "Der magische Busch",
+    "season": 18,
+    "episode": 5,
+    "overview": "Cartman und Butters erkunden mit einer Drohne die Nachbarschaft."
+   },
+   {
+    "id": "tt0121955:18:6",
+    "title": "Freemium gibt’s nicht umsonst",
+    "season": 18,
+    "episode": 6,
+    "overview": "Stan ist süchtig nach dem neuen Handyspiel von Terrance und Phillip."
+   },
+   {
+    "id": "tt0121955:18:7",
+    "title": "Die Hausarrest-Schleife",
+    "season": 18,
+    "episode": 7,
+    "overview": "Butters ist davon überzeugt, in einer virtuellen Welt festzusitzen."
+   },
+   {
+    "id": "tt0121955:18:8",
+    "title": "Piep-Hahn-Magic",
+    "season": 18,
+    "episode": 8,
+    "overview": "Im Keller von City Wok finden illegale Aktivitäten statt."
+   },
+   {
+    "id": "tt0121955:18:9",
+    "title": "Hashtag „Aufwärmen“",
+    "season": 18,
+    "episode": 9,
+    "overview": "Kyle will mit seinem kleinen Bruder Ike Videospiele spielen. Als der nicht mehr mit ihm spielen will, hat Kyle Angst, dass er die Kids von heute nicht mehr versteht."
+   },
+   {
+    "id": "tt0121955:18:10",
+    "title": "Fröhliche Hologramme",
+    "season": 18,
+    "episode": 10,
+    "overview": "CartmanBra ist total angesagt, und Amerika bereitet sich auf das größte TV-Weihnachtsspecial aller Zeiten vor."
+   },
+   {
+    "id": "tt0121955:19:1",
+    "title": "Umwerfend und mutig",
+    "season": 19,
+    "episode": 1,
+    "overview": "Die Jungs zollen Caitlyn Jenner Respekt, in der umwerfendsten und mutigsten ‚South Park‘-Folge, die es je gab."
+   },
+   {
+    "id": "tt0121955:19:2",
+    "title": "Wo ist mein Land hin?",
+    "season": 19,
+    "episode": 2,
+    "overview": "Garrison will eine Mauer errichten, um illegale Einwanderer fernzuhalten."
+   },
+   {
+    "id": "tt0121955:19:3",
+    "title": "Die mieseste Gegend der Stadt",
+    "season": 19,
+    "episode": 3,
+    "overview": "Die Gentrifizierung ist in South Park angekommen, und Kenny sucht sich einen Job."
+   },
+   {
+    "id": "tt0121955:19:4",
+    "title": "Sag Ja zu Yelp",
+    "season": 19,
+    "episode": 4,
+    "overview": "Cartman hält sich für den wichtigsten Restaurantkritik-Blogger in South Park."
+   },
+   {
+    "id": "tt0121955:19:5",
+    "title": "Ein sicherer Raum",
+    "season": 19,
+    "episode": 5,
+    "overview": "Cartman wird Opfer von Body Shaming."
+   },
+   {
+    "id": "tt0121955:19:6",
+    "title": "Tweek und Craig",
+    "season": 19,
+    "episode": 6,
+    "overview": "Die asiatischen Schülerinnen malen romantische Bilder von Tweek und Craig."
+   },
+   {
+    "id": "tt0121955:19:7",
+    "title": "Böse Ninjas",
+    "season": 19,
+    "episode": 7,
+    "overview": "Die Bewohner von South Park beschließen, dass sie keine Polizei mehr in der Stadt brauchen."
+   },
+   {
+    "id": "tt0121955:19:8",
+    "title": "Gesponserte Inhalte",
+    "season": 19,
+    "episode": 8,
+    "overview": "Jimmys Integrität als Nachrichtenredakteur gerät in Konflikt mit der Ideologie von PC Principal."
+   },
+   {
+    "id": "tt0121955:19:9",
+    "title": "Werbung und Wahrheit",
+    "season": 19,
+    "episode": 9,
+    "overview": "PC Principal und zwei Viertklässler verschwinden."
+   },
+   {
+    "id": "tt0121955:19:10",
+    "title": "PC Principal: Tag der Abrechnung",
+    "season": 19,
+    "episode": 10,
+    "overview": "Kyle entscheidet sich gegen seine Freundschaft zu Stan und für ein gefährliches Bündnis."
+   },
+   {
+    "id": "tt0121955:20:1",
+    "title": "Weißt-du-noch-Beeren",
+    "season": 20,
+    "episode": 1,
+    "overview": "In der Premierenfolge von Staffel 20 wird der Nationalhymne eine Erneuerung durch ein amerikanisches Idol verpasst."
+   },
+   {
+    "id": "tt0121955:20:2",
+    "title": "Skankhunt",
+    "season": 20,
+    "episode": 2,
+    "overview": "Kyles Vater schafft es, seine Identität als Troll geheim zu halten, und weitet seine Online-Schikane auf die ganze Welt aus."
+   },
+   {
+    "id": "tt0121955:20:3",
+    "title": "Die Verdammten",
+    "season": 20,
+    "episode": 3,
+    "overview": "Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter."
+   },
+   {
+    "id": "tt0121955:20:4",
+    "title": "Schniedel raus",
+    "season": 20,
+    "episode": 4,
+    "overview": "Die Jungs tun sich zusammen und treten für ihre Rechte ein."
+   },
+   {
+    "id": "tt0121955:20:5",
+    "title": "Der Einlauf und dänische Delikatessen",
+    "season": 20,
+    "episode": 5,
+    "overview": "Der Riesen-Einlauf will aus dem Präsidentschaftswahlkampf aussteigen."
+   },
+   {
+    "id": "tt0121955:20:6",
+    "title": "Fort Collins",
+    "season": 20,
+    "episode": 6,
+    "overview": "In Colorado wird eine ganze Stadt gehackt. Werden Gerald und Cartman alles verlieren, wenn ihre gesamten Internet-Aktivitäten veröffentlicht werden?"
+   },
+   {
+    "id": "tt0121955:20:7",
+    "title": "Herrgott!",
+    "season": 20,
+    "episode": 7,
+    "overview": "Gerald trifft den Troll-Jäger."
+   },
+   {
+    "id": "tt0121955:20:8",
+    "title": "Nur für Mitglieder",
+    "season": 20,
+    "episode": 8,
+    "overview": "Der designierte Präsident besucht seine Heimatstadt."
+   },
+   {
+    "id": "tt0121955:20:9",
+    "title": "Nicht witzig",
+    "season": 20,
+    "episode": 9,
+    "overview": "Cartman glaubt, dass Butters ihm seine Freundin ausspannen will."
+   },
+   {
+    "id": "tt0121955:20:10",
+    "title": "Das Ende der Serialisierung wie wir sie kennen",
+    "season": 20,
+    "episode": 10,
+    "overview": "Cartman versteht endlich, warum Heidi mit ihm zum Mars will."
+   },
+   {
+    "id": "tt0121955:21:1",
+    "title": "Weiße renovieren Häuser",
+    "season": 21,
+    "episode": 1,
+    "overview": "Randy begreift, was es heißt, in der heutigen Gesellschaft weiß zu sein."
+   },
+   {
+    "id": "tt0121955:21:2",
+    "title": "Leg es weg",
+    "season": 21,
+    "episode": 2,
+    "overview": "Nordkorea nimmt South Park ins Visier."
+   },
+   {
+    "id": "tt0121955:21:3",
+    "title": "Feiertagsspezial",
+    "season": 21,
+    "episode": 3,
+    "overview": "Eine unbestreitbare Verbindung entsteht zwischen einem weißen Mann und einem amerikanischen Ureinwohner."
+   },
+   {
+    "id": "tt0121955:21:4",
+    "title": "Franchise Prequel",
+    "season": 21,
+    "episode": 4,
+    "overview": "Facebook ist die ultimative Waffe für Professor Chaos."
+   },
+   {
+    "id": "tt0121955:21:5",
+    "title": "Hummelfiguren & Heroin",
+    "season": 21,
+    "episode": 5,
+    "overview": "Beliebte Alleinunterhalter sterben in der Blüte ihres Lebens an Überdosen. Stan soll als Quelle der illegalen Drogen entlarvt werden."
+   },
+   {
+    "id": "tt0121955:21:6",
+    "title": "Hexensöhne",
+    "season": 21,
+    "episode": 6,
+    "overview": "Beim jährlichen Halloween-Event ist eine Hexe mit ihren Zaubereien am Werk und terrorisiert ganz South Park."
+   },
+   {
+    "id": "tt0121955:21:7",
+    "title": "Jahrestag",
+    "season": 21,
+    "episode": 7,
+    "overview": "Kyle mischt sich in die Beziehung von Cartman und Heidi ein und begibt sich damit auf gefährliches Terrain."
+   },
+   {
+    "id": "tt0121955:21:8",
+    "title": "Moos-Ferkel",
+    "season": 21,
+    "episode": 8,
+    "overview": "Jimmy und Timmy haben mit ihrem Projekt gute Chancen, den ersten Preis beim jährlichen Wissenschaftsfest zu gewinnen."
+   },
+   {
+    "id": "tt0121955:21:9",
+    "title": "Total PC",
+    "season": 21,
+    "episode": 9,
+    "overview": "Nie war es schwieriger, ein echter PC Principal zu sein."
+   },
+   {
+    "id": "tt0121955:21:10",
+    "title": "Zermatschte Tomate",
+    "season": 21,
+    "episode": 10,
+    "overview": "Die Kinder haben Mr. Garrison in der Stadt gesehen. Die Eltern in South Park sind wütend, weil er den Kindern Angst einjagt."
+   },
+   {
+    "id": "tt0121955:22:1",
+    "title": "Tote Kinder",
+    "season": 22,
+    "episode": 1,
+    "overview": "Sharon reagiert in letzter Zeit auf alles über und Randy kommt damit nicht klar. Randy versucht verzweifelt Sharons Ausbrüche unter Kontrolle zu kriegen. Cartman fällt unerwartet durch seinen Mathe-Test durch. An der Grundschule soll eine Schießerei stattgefunden haben."
+   },
+   {
+    "id": "tt0121955:22:2",
+    "title": "Ein Junge und ein Priester",
+    "season": 22,
+    "episode": 2,
+    "overview": "Zwischen Butters und dem Pfarrer hat sich eine ganz besondere Beziehung entwickelt. Als die Stadt die verschlossenen Türen der Kirche findet und keine Spur von ihnen sieht, rufen sie die katholische Kirche an."
+   },
+   {
+    "id": "tt0121955:22:3",
+    "title": "Ein Kack-Problem",
+    "season": 22,
+    "episode": 3,
+    "overview": "Mr. Hankeys anstößiges Verhalten führt dazu, dass sein Posten als Regisseur der Weihnachtsshow auf dem Spiel steht. In der South-Park-Grundschule müssen sich Strong Woman und PC Principal in ihrer Beziehung mit neuen Herausforderungen auseinandersetzen."
+   },
+   {
+    "id": "tt0121955:22:4",
+    "title": "Tegridy Farms",
+    "season": 22,
+    "episode": 4,
+    "overview": "Butters verkauft E-Zigaretten und Zubehör an der Schule. Randy zieht mit seiner Familie aufs Land und versucht sich als Farmer."
+   },
+   {
+    "id": "tt0121955:22:5",
+    "title": "Die Roller",
+    "season": 22,
+    "episode": 5,
+    "overview": "Die Kinder wollen die neuste Revolution in Sachen Mobilität nutzen, um so viel Halloween-Süßigkeiten wie noch nie zu sammeln."
+   },
+   {
+    "id": "tt0121955:22:6",
+    "title": "Jetzt wird's ernte",
+    "season": 22,
+    "episode": 6,
+    "overview": "Die Bürger von South Park sind in Gefahr, und die Jungs merken, dass nur Al Gore helfen kann."
+   },
+   {
+    "id": "tt0121955:22:7",
+    "title": "Niemand meint's ernte?",
+    "season": 22,
+    "episode": 7,
+    "overview": "Die Jungs brechen aus dem Gefängnis aus und flüchten vor der Polizei und dem Mannbärschwein."
+   },
+   {
+    "id": "tt0121955:22:8",
+    "title": "Buddha-Box",
+    "season": 22,
+    "episode": 8,
+    "overview": "Bei Cartman wird eine Angststörung festgestellt."
+   },
+   {
+    "id": "tt0121955:22:9",
+    "title": "Unerfüllt",
+    "season": 22,
+    "episode": 9,
+    "overview": "In South Park hat das neue Fulfillment Center von Amazon eröffnet."
+   },
+   {
+    "id": "tt0121955:22:10",
+    "title": "Fahrradparade",
+    "season": 22,
+    "episode": 10,
+    "overview": "Der Sieg bei der Fahrradparade steht auf dem Spiel, denn Kenny steigt aus."
+   },
+   {
+    "id": "tt0121955:23:1",
+    "title": "Mexikanischer Joker",
+    "season": 23,
+    "episode": 1,
+    "overview": "Randy kämpft gegen selbst gezogenes Gras und findet sich mit der Tatsache ab, dass er ein Handtuch sein könnte. In der Zwischenzeit geht Kyle in ein Lager."
+   },
+   {
+    "id": "tt0121955:23:2",
+    "title": "Verbannt in China",
+    "season": 23,
+    "episode": 2,
+    "overview": "Randy gerät bei einem Besuch in China in große Schwierigkeiten. In der Zwischenzeit gründet Stan eine Band, um seine Frustration darüber, dass er aus South Park wegziehen muss, zu überwinden."
+   },
+   {
+    "id": "tt0121955:23:3",
+    "title": "Schuss!",
+    "season": 23,
+    "episode": 3,
+    "overview": "Randy schwelgt in einem Meilenstein von Tegrität Farm. Währenddessen steht Cartman seinen Mann und weigert sich, eine Spritze zu bekommen."
+   },
+   {
+    "id": "tt0121955:23:4",
+    "title": "Sollen sie doch Glibber essen",
+    "season": 23,
+    "episode": 4,
+    "overview": "Cartman ist sich sicher, dass er durch die neue pflanzliche Ernährung in der Schulkantine einen Herzinfarkt bekommen hat."
+   },
+   {
+    "id": "tt0121955:23:5",
+    "title": "Tegridy Farms Halloween-Special",
+    "season": 23,
+    "episode": 5,
+    "overview": "Es ist Halloween, und Randy kümmert sich um das Marihuana-Problem seiner Tochter. Butters erlebt eine unerwartete Überraschung, als er die Ausstellung ägyptischer Artefakte im Denver Museum besucht."
+   },
+   {
+    "id": "tt0121955:23:6",
+    "title": "Staffelfinale",
+    "season": 23,
+    "episode": 6,
+    "overview": "Der Bürgermeister hat Beweise dafür, dass Randy die Höfe seiner Nachbarn aus Protest gegen selbst angebautes Gras in die Luft gesprengt und dann die Schuld auf den mexikanischen Joker geschoben hat. Jetzt haben die Bürger von South Park genug von Randy und seiner Tegrität-Farm, und sie wollen ihn einfach nur einsperren."
+   },
+   {
+    "id": "tt0121955:23:7",
+    "title": "Brettspiele",
+    "season": 23,
+    "episode": 7,
+    "overview": "Starke Frau hat es mit einer transsexuellen Sportlerin zu tun, die ihre eigene Agenda hat, was dem PC Principal große Probleme bereitet. Cartman, Stan und der Rest der Jungen begegnen ihrem Schicksal, als einige der Mädchen ihrem Brettspielverein beitreten."
+   },
+   {
+    "id": "tt0121955:23:8",
+    "title": "Kot-Diebe",
+    "season": 23,
+    "episode": 8,
+    "overview": "Kyles Mutter sieht nach ihrer Fäkaltransplantation so gut aus, dass jeder ihre Erzeugnisse in die Hände bekommen möchte. Cartman und die Jungs stürzen sich auf die Suche nach dem besten Mikrobiom."
+   },
+   {
+    "id": "tt0121955:23:9",
+    "title": "Verkabelung",
+    "season": 23,
+    "episode": 9,
+    "overview": "Scott Malkinsons Zukunft mit dem neuen Mädchen in seiner Klasse hängt davon ab, dass er die neueste und beste Streaming-Plattform bekommt. Scotts Vater arbeitet für die lokale Kabelfirma und weigert sich, über das Basiskabel hinauszugehen."
+   },
+   {
+    "id": "tt0121955:23:10",
+    "title": "Weihnachtsschnee",
+    "season": 23,
+    "episode": 10,
+    "overview": "Es ist eine trostlose Weihnachtszeit in South Park und es ist alles die Schuld des Weihnachtsmanns. Er stiehlt im Alleingang die Freude an den Feiertagen. Die Stadt will einfach nur ihre Weihnachtsstimmung zurückhaben, aber dazu bedarf es eines Weihnachtswunders."
+   },
+   {
+    "id": "tt0121955:24:1",
+    "title": "Das Pandemie-Special",
+    "season": 24,
+    "episode": 1,
+    "overview": "Randy wird sich über seine Rolle beim Covid-19-Ausbruch klar, und die Pandemie stellt South Park vor Herausforderungen. Die Kinder gehen wieder zur Schule, aber nichts ist so wie vorher, weder die Lehrer noch die Klassenräume, und auch Eric Cartman nicht."
+   },
+   {
+    "id": "tt0121955:24:2",
+    "title": "South ParQ Impfspecial",
+    "season": 24,
+    "episode": 2,
+    "overview": "Die Bürger von South ParQ hoffen sehnlichst auf die COVID-19-Impfung. Eine lustige neue militante Gruppe versucht die Jungs an der Impfung ihres Lehrers zu hindern."
+   },
+   {
+    "id": "tt0121955:25:1",
+    "title": "Pyjama-Tag",
+    "season": 25,
+    "episode": 1,
+    "overview": "Die 4. Klasse darf keinen Pyjama in der Schule tragen, und das am wichtigsten Tag des Jahres."
+   },
+   {
+    "id": "tt0121955:25:2",
+    "title": "Der Große Trick",
+    "season": 25,
+    "episode": 2,
+    "overview": "Stan stellt mit Schrecken fest, dass er einige der bedeutendsten Texte falsch ausgelegt hat."
+   },
+   {
+    "id": "tt0121955:25:3",
+    "title": "Stadtmenschen",
+    "season": 25,
+    "episode": 3,
+    "overview": "Cartman ist nicht glücklich, als seine Mutter einen neuen Job annimmt."
+   },
+   {
+    "id": "tt0121955:25:4",
+    "title": "Zurück zum Kalten Krieg",
+    "season": 25,
+    "episode": 4,
+    "overview": "Es steht einiges auf dem Spiel: Wird Butters die entscheidende Dressur-Meisterschaft gewinnen?"
+   },
+   {
+    "id": "tt0121955:25:5",
+    "title": "Hilfe, mein Teenager hasst mich!",
+    "season": 25,
+    "episode": 5,
+    "overview": "Die Jungs entdecken Airsoft für sich, müssen sich dabei aber einer neuen Herausforderung stellen: Teenagern."
+   },
+   {
+    "id": "tt0121955:25:6",
+    "title": "Credigree Weed St. Patrick's Day Special",
+    "season": 25,
+    "episode": 6,
+    "overview": "Butters ist geschockt, als er erfährt, dass die Bewohner von South Park gar nicht wissen, worum es beim St. Patrick’s Day geht."
+   },
+   {
+    "id": "tt0121955:26:1",
+    "title": "Cupid Ye",
+    "season": 26,
+    "episode": 1,
+    "overview": "Cartman ist eifersüchtig auf die Freundschaft zwischen Kyle und Tolkien und beschließt, etwas dagegen zu unternehmen."
+   },
+   {
+    "id": "tt0121955:26:2",
+    "title": "Die Internationale Privatsphären-Tour",
+    "season": 26,
+    "episode": 2,
+    "overview": "Auf der Suche nach Privatsphäre ziehen sich der Prinz von Kanada und seine Frau in eine Kleinstadt in den Bergen zurück."
+   },
+   {
+    "id": "tt0121955:26:3",
+    "title": "Japanische Toilette",
+    "season": 26,
+    "episode": 3,
+    "overview": "South Park lernt die Vorzüge japanischer Toiletten kennen."
+   },
+   {
+    "id": "tt0121955:26:4",
+    "title": "Künstliche Intelligenz",
+    "season": 26,
+    "episode": 4,
+    "overview": "Stan gerät ins Taumeln, als an der Schule ein Betrugsskandal bekannt wird."
+   },
+   {
+    "id": "tt0121955:26:5",
+    "title": "DikinBaus Hot Dogs",
+    "season": 26,
+    "episode": 5,
+    "overview": "Die South-Park-Jungs renovieren und eröffnen ein historisches Restaurant in Colorado."
+   },
+   {
+    "id": "tt0121955:26:6",
+    "title": "Spring Break",
+    "season": 26,
+    "episode": 6,
+    "overview": "Garrison nutzt den Spring Break als Ausrede, wieder in seinen früheren verkommenen Lebensstil zu verfallen."
+   },
+   {
+    "id": "tt0121955:27:1",
+    "title": "Bergpredigt",
+    "season": 27,
+    "episode": 1,
+    "overview": "Als die Einwohner von South Park kurz vor ihrem Untergang stehen, kehrt Jesus mit einer wichtigen Botschaft zu ihnen zurück."
+   },
+   {
+    "id": "tt0121955:27:2",
+    "title": "Eine harte Nuss",
+    "season": 27,
+    "episode": 2,
+    "overview": "Als Mr. Mackey seinen Job verliert, sucht er verzweifelt nach einer neuen Möglichkeit, Geld zu verdienen."
+   },
+   {
+    "id": "tt0121955:27:3",
+    "title": "Speichellecker",
+    "season": 27,
+    "episode": 3,
+    "overview": "Towelie geht nach Washington, D.C."
+   },
+   {
+    "id": "tt0121955:27:4",
+    "title": "Wok ist tot",
+    "season": 27,
+    "episode": 4,
+    "overview": "Butters erlebt die harte Realität der Zollpolitik, als er seiner Freundin zum Geburtstag eine Labubu-Puppe kaufen muss."
+   },
+   {
+    "id": "tt0121955:27:5",
+    "title": "Interessenkonflikt",
+    "season": 27,
+    "episode": 5,
+    "overview": "Kyle und Cartman geraten in Zwist, als eine Prognosemarkt-App bei ihren Mitschülern populär wird."
+   },
+   {
+    "id": "tt0121955:28:1",
+    "title": "Ein Christ auf Abwegen",
+    "season": 28,
+    "episode": 1,
+    "overview": "Cartman wird vom Teufel besessen und könnte die einzige Hoffnung sein, den Antichristen aufzuhalten."
+   },
+   {
+    "id": "tt0121955:28:2",
+    "title": "Die Frau mit dem Hut",
+    "season": 28,
+    "episode": 2,
+    "overview": "Das Weiße Haus hat mit einem Unruhestifter aus dem Ostflügel zu kämpfen. Unterdessen sorgt sich Stan, dass South Park zu politisch geworden ist."
+   },
+   {
+    "id": "tt0121955:28:3",
+    "title": "Sora statt Sorry",
+    "season": 28,
+    "episode": 3,
+    "overview": "Butters' „KI-Racheplan“ geht nach hinten los und löst eine Flut gefälschter Videos in der Schule aus, sodass Detective Harris Schwierigkeiten hat, Fantasie und Realität auseinanderzuhalten."
+   },
+   {
+    "id": "tt0121955:28:4",
+    "title": "Truthahn-Rennen",
+    "season": 28,
+    "episode": 4,
+    "overview": "Das alljährliche Truthahn-Rennen der Stadt endet im Chaos, als Cartman auf fragwürdige wissenschaftlich begründete Methoden zurückgreift, um das Rennen zu gewinnen."
+   },
+   {
+    "id": "tt0121955:28:5",
+    "title": "Ausgeburt der Hölle",
+    "season": 28,
+    "episode": 5,
+    "overview": "Satan ist fällig, Stan betet, und nur ein Weihnachtswunder kann den Antichrist rechtzeitig zur Welt bringen."
+   },
+   {
+    "id": "tt0121955:29:1",
+    "title": "Die Biker-Gangs von South America",
+    "season": 29,
+    "episode": 1,
+    "overview": "Wenn E-Bikes nach South America kommen, übernehmen die Jungs die Straßen und die Eltern South Americas erkennen South America kaum wieder."
+   },
+   {
+    "id": "tt0121955:29:2",
+    "title": "Milliardäre in Kleinkleckersdorf",
+    "season": 29,
+    "episode": 2,
+    "overview": "Butters ist unzufrieden mit den Rechenzentren, die die Milliardäre in unseren Hinterhöfen bauen."
+   },
+   {
+    "id": "tt0121955:29:3",
+    "title": "Willst du das etwa im Gesicht haben?",
+    "season": 29,
+    "episode": 3,
+    "overview": "Als Aura-Battles South America übernehmen, versucht Kyle seinem kleinen Bruder zu helfen, nicht cringe zu sein."
+   },
+   {
+    "id": "tt0121955:29:4",
+    "title": "Meerschweinchen am Spieß",
+    "season": 29,
+    "episode": 4,
+    "overview": "Als South Americas Rindfleisch äußerst begehrt und heiß umworben wird, kämpfen die vier Jungs darum, es in lokalen Händen zu halten."
+   },
+   {
+    "id": "tt0121955:29:5",
+    "title": "Vereinsmeierei",
+    "season": 29,
+    "episode": 5,
+    "overview": "Craigs Nachmittage und Wochenenden werden immer mehr von Sportvereinen in Beschlag genommen. Als Tweek sich ebenfalls anmeldet, um mehr Zeit mit ihm verbringen zu können, kommt seine Familie kaum noch hinterher."
+   },
+   {
+    "id": "tt0121955:29:6",
+    "title": "Zappenduster",
+    "season": 29,
+    "episode": 6,
+    "overview": "Als South America von mysteriösen Stromausfällen heimgesucht wird, befürchten die Einwohner chinesische Cyberangriffe. Nun liegt es an den Jungs herauszufinden, was wirklich dahintersteckt."
+   }
+  ]
+ }
+}

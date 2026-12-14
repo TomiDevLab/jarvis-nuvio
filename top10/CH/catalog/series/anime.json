@@ -1,0 +1,264 @@
+{
+ "metas": [
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park ",
+   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
+   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
+   "releaseInfo": "1997",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt2560140",
+   "type": "series",
+   "name": "Attack on Titan",
+   "poster": "https://images.justwatch.com/poster/306747132/s332/Attack-on-Titan.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302212233/s1920/Attack-on-Titan.jpg",
+   "description": "In 2000 Jahren lebt die Menschheit – oder das, was davon übrig ist – hinter 50 Meter hohen, gewaltigen Mauern. Diese Festung verspricht Sicherheit, doch wer sich nach draußen wagt, kehrt selten unversehrt zurück. Denn die Welt wird von riesigen Titanen beherrscht, die anscheinend nur ein Ziel haben: Menschen zu fressen! Als eines Tages ein Exemplar von ungeheuren Ausmaßen über die Mauer blickt, ahnen die Einwohner von Shiganshina schnell, dass ihrem Dorf nach hundert Jahren des Friedens erneut eine Katastrophe bevorsteht. Doch während sich die meisten hilflos ihrem Schicksal ergeben, schwört der junge Eren Jäger Rache. Eines Tages wird er die Welt jenseits der Mauern entdecken und die Titanen allesamt vernichten!",
+   "releaseInfo": "2013",
+   "imdbRating": 9.1,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Die Simpsons",
+   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
+   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "27 min"
+  },
+  {
+   "id": "tt4902964",
+   "type": "series",
+   "name": "Rapunzel - Die Serie",
+   "poster": "https://images.justwatch.com/poster/63655063/s332/Rapunzel-Die-Serie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/11991616/s1920/Rapunzel-Die-Serie.jpg",
+   "description": "Serienfortsetzung des Disneyfilms „Rapunzel – Neu verföhnt“: Nachdem Rapunzel durch ein mysteriöses Ereignis ihre magischen, langen blonden Haare wiederbekommen hat, versuchen sie und ihre Freunde herauszufinden, wie es dazu kommen konnte – und ob es eine Möglichkeit gibt, sie wieder loszuwerden. Denn der wallende Kopfschmuck erweist sich als ziemlich – nun ja – eigensinnig.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt32499579",
+   "type": "series",
+   "name": "Haunted Hotel",
+   "poster": "https://images.justwatch.com/poster/334355553/s332/haunted-hotel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326035524/s1920/haunted-hotel.jpg",
+   "description": "Eine alleinerziehende Mutter erbt ein Hotel von ihrem verstorbenen Bruder und zieht mit seinem gutmütigen Geist und weiteren untoten Gästen ein, die nicht gehen wollen.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt39395275",
+   "type": "series",
+   "name": "Dragon Ball Super: Beerus",
+   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
+   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt39957390",
+   "type": "series",
+   "name": "Bass X Machina",
+   "poster": "https://images.justwatch.com/poster/356919415/s332/bass-x-machina.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343197760/s1920/bass-x-machina.jpg",
+   "description": "In einem Wilden Steampunk-Westen, in dem sich Gesetzlose, Maschinen und übernatürliche Mächte tummeln, wird ein Vater zum Richter und Henker, um seine Familie zu schützen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Sci-Fi",
+    "Western"
+   ],
+   "runtime": "35 min"
+  },
+  {
+   "id": "tt23640964",
+   "type": "series",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
+   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt12590266",
+   "type": "series",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.justwatch.com/poster/318127979/s332/Cyberpunk-Edgerunners.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356340736/s1920/Cyberpunk-Edgerunners.jpg",
+   "description": "Nach einem tragischen Schicksalsschlag lässt sich der mittellose Jugendliche David Martinez ein hochgefährliches, militärisches Cyberware-Implantat einbauen, um in der von Verbrechen und Technologie besessenen Metropole Night City zu überleben. Er schließt sich der geheimnisvollen Netrunnerin Lucy sowie einer Truppe von Söldnern um den Anführer Maine und die abgedrehte Rebecca an, um als gesetzloser Söldner seinen eigenen Weg zu gehen. Gemeinsam absolvieren sie immer riskantere Aufträge in der Unterwelt, während der zunehmende Einsatz von Cyber-Upgrades eine ständige Bedrohung für ihren Verstand und ihr Leben darstellt.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "28 min"
+  }
+ ]
+}

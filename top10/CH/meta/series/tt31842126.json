@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt31842126",
+  "type": "series",
+  "name": "The Good Daughter",
+  "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+  "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.6,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt31842126:1:1",
+    "title": "Was Charlie passiert ist",
+    "season": 1,
+    "episode": 1,
+    "overview": "Charlie Quinns Leben wird durch einen Amoklauf auf den Kopf gestellt, der schmerzhafte Erinnerungen zurückbringt."
+   },
+   {
+    "id": "tt31842126:1:2",
+    "title": "Was Sam passiert ist",
+    "season": 1,
+    "episode": 2,
+    "overview": "Sam kommt wegen ihrer Schwester und Kellys Anhörung nach Hause."
+   },
+   {
+    "id": "tt31842126:1:3",
+    "title": "Was in New York passiert ist",
+    "season": 1,
+    "episode": 3,
+    "overview": "Wir sehen den Streit, der Sam und Charlie entfremdet hat. Sam kümmert sich gekonnt um die Anklageverlesung."
+   },
+   {
+    "id": "tt31842126:1:4",
+    "title": "Was mit Rusty passiert ist",
+    "season": 1,
+    "episode": 4,
+    "overview": "Sam und Charlie betreiben Nachforschungen über Kelly. Sams Besuch bei Rusty endet in Trauer."
+   },
+   {
+    "id": "tt31842126:1:5",
+    "title": "Was Charlie wirklich passiert ist",
+    "season": 1,
+    "episode": 5,
+    "overview": "Charlie erzählt Sam, was wirklich im Wald passiert ist. Im Farmhaus kommt es zu einer schockierenden Entdeckung."
+   },
+   {
+    "id": "tt31842126:1:6",
+    "title": "Was wirklich passiert ist",
+    "season": 1,
+    "episode": 6,
+    "overview": "Huck macht eine erschütternde Enthüllung. Die Schwestern finden heraus, was wirklich in der Schule passiert ist."
+   }
+  ]
+ }
+}

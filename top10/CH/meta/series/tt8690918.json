@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "id": "tt8690918",
+  "type": "series",
+  "name": "Resident Alien",
+  "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+  "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+  "releaseInfo": "2021",
+  "imdbRating": 8,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Sci-Fi"
+  ],
+  "runtime": "44 min",
+  "videos": [
+   {
+    "id": "tt8690918:1:1",
+    "title": "Einmal Erde, kein Zurück",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach der Landung taucht das Alien in einer Kleinstadt in Colorado unter und nimmt die Identität des Arztes Harry Vanderspeigle an. Aber es gibt ein Problem: Ein Neunjähriger durchschaut die Tarnung."
+   },
+   {
+    "id": "tt8690918:1:2",
+    "title": "Heimweh, Hass und Hinterhalt",
+    "season": 1,
+    "episode": 2,
+    "overview": "In seiner ersten Woche als Arzt im Krankenhaus hat Harry Mühe, ein seltsames Phänomen zu diagnostizieren: menschliche Emotionen."
+   },
+   {
+    "id": "tt8690918:1:3",
+    "title": "Den Sternen so fern",
+    "season": 1,
+    "episode": 3,
+    "overview": "Asta ist gezwungen, sich ihrer Vergangenheit zu stellen. Harry versucht nun alles, um sein Geheimnis zu wahren."
+   },
+   {
+    "id": "tt8690918:1:4",
+    "title": "Das heimliche Wesen aus einer fremden Welt",
+    "season": 1,
+    "episode": 4,
+    "overview": "Harry reist ins Ute-Reservat, um Astas Großmutter zu helfen. Er lernt, was es heißt dazuzugehören."
+   },
+   {
+    "id": "tt8690918:1:5",
+    "title": "Die Tribute von Patience",
+    "season": 1,
+    "episode": 5,
+    "overview": "Ein Überraschungsbesuch macht Harry mit einer anstrengenden menschlichen Institution bekannt: der Ehe."
+   },
+   {
+    "id": "tt8690918:1:6",
+    "title": "Alien vs. Patience",
+    "season": 1,
+    "episode": 6,
+    "overview": "Im Krankenhaus bekommt Harry ernsthafte Konkurrenz. Er kämpft mit Eifersucht."
+   },
+   {
+    "id": "tt8690918:1:7",
+    "title": "Grünes Leuchten",
+    "season": 1,
+    "episode": 7,
+    "overview": "Aus Angst vorm Scheitern sucht Harry sich einen ungewöhnlichen Verbündeten, der ihm bei der Suche nach seinem Schiff hilft."
+   },
+   {
+    "id": "tt8690918:1:8",
+    "title": "Abgrund des Todes",
+    "season": 1,
+    "episode": 8,
+    "overview": "Harry muss sich auf Asta und D'arcy verlassen, um zu überleben."
+   },
+   {
+    "id": "tt8690918:1:9",
+    "title": "Die Wahrheit ist irgendwo da draußen",
+    "season": 1,
+    "episode": 9,
+    "overview": "Harry und Asta nehmen an einer Außerirdischen-Konferenz teil."
+   },
+   {
+    "id": "tt8690918:1:10",
+    "title": "Planet der Menschen",
+    "season": 1,
+    "episode": 10,
+    "overview": "Kurz vor dem Abschluss seiner Mission stellt sich Harry seiner eigenen Menschlichkeit."
+   },
+   {
+    "id": "tt8690918:2:1",
+    "title": "Episode 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Das Alien ist in Gestalt von Dr. Harry Vanderspeigle zurück auf der Erde. Jedoch leidet Harry unter Gedächtnisverlust und einzig Asta kann ihn jetzt noch beschützen."
+   },
+   {
+    "id": "tt8690918:2:2",
+    "title": "Der Bluff",
+    "season": 2,
+    "episode": 2,
+    "overview": "Harry hat einen Plan, um Asta und sich selbst zu retten, aber dazu muss er erst am Pokerspiel des Sheriffs teilnehmen."
+   },
+   {
+    "id": "tt8690918:2:3",
+    "title": "Girl’s Night",
+    "season": 2,
+    "episode": 3,
+    "overview": "Harry trifft eine Frau, die anders ist als alle anderen, und erkennt, dass sie der Schlüssel zu seiner neuen Mission ist."
+   },
+   {
+    "id": "tt8690918:2:4",
+    "title": "Radio Harry",
+    "season": 2,
+    "episode": 4,
+    "overview": "Baut Harry eine weitere Bombe? Asta findet es heraus, als sie im Reservat zelten gehen."
+   },
+   {
+    "id": "tt8690918:2:5",
+    "title": "Verstehen Sie die Vanderspeigles?",
+    "season": 2,
+    "episode": 5,
+    "overview": "Harrys und Astas Reise wird durch einen ungebetenen Verwandten unterbrochen, als die Stadt ein Familienfest feiert."
+   },
+   {
+    "id": "tt8690918:2:6",
+    "title": "New Yorker & Aliens",
+    "season": 2,
+    "episode": 6,
+    "overview": "Harry und Asta reisen nach New York, um nach einem seiner Leute zu suchen, aber die Dinge gehen schrecklich schief."
+   },
+   {
+    "id": "tt8690918:2:7",
+    "title": "Vivere est militare",
+    "season": 2,
+    "episode": 7,
+    "overview": "Harry und Asta finden, was sie suchen, aber nicht, was sie brauchen, denn die Gefahr kommt näher."
+   },
+   {
+    "id": "tt8690918:2:8",
+    "title": "Neues Leben",
+    "season": 2,
+    "episode": 8,
+    "overview": "Es ist eine Überraschungsparty, bei der sich alle versammeln, um Harry zu feiern, aber einige gefährliche Gäste sorgen für Unruhe."
+   },
+   {
+    "id": "tt8690918:2:9",
+    "title": "Der Tote im Copper Ridge Motel",
+    "season": 2,
+    "episode": 9,
+    "overview": "Asta wird von Schuldgefühlen überwältigt, nachdem sie, Harry und D’arcy die Leiche beseitigt haben."
+   },
+   {
+    "id": "tt8690918:2:10",
+    "title": "Das Leben und der Tod ... und Bobby",
+    "season": 2,
+    "episode": 10,
+    "overview": "Asta hilft Harry, mit seiner neu entdeckten Angst vor dem Tod umzugehen."
+   },
+   {
+    "id": "tt8690918:2:11",
+    "title": "Schwere Last",
+    "season": 2,
+    "episode": 11,
+    "overview": "Asta erzählt Dan von der Schießerei, während Harry lernt, was es heißt, ein guter Freund zu sein."
+   },
+   {
+    "id": "tt8690918:2:12",
+    "title": "Auf gefährlichem Kurs",
+    "season": 2,
+    "episode": 12,
+    "overview": "Halloween kommt nach Patience, und Harry legt seine menschliche Maske ab."
+   },
+   {
+    "id": "tt8690918:2:13",
+    "title": "Der Moment, an dem die Erde stillstand",
+    "season": 2,
+    "episode": 13,
+    "overview": "Nachdem er das außerirdische Baby verloren hat, erfährt Harry, welche außerirdische Rasse sich auf der Erde befindet, und es ist nicht das, was er erwartet hat."
+   },
+   {
+    "id": "tt8690918:2:14",
+    "title": "Begegnungen der dritten Art",
+    "season": 2,
+    "episode": 14,
+    "overview": "Harry bekommt es mit einem seiner größten Feinde zu tun."
+   },
+   {
+    "id": "tt8690918:2:15",
+    "title": "Beste Feinde",
+    "season": 2,
+    "episode": 15,
+    "overview": "Die Suche nach dem Alien-Baby führt Harry vor die Tore einer Militärbasis. Gemeinsam mit einem unerwarteten Begleiter versucht der Außerirdische, die Einrichtung zu infiltrieren."
+   },
+   {
+    "id": "tt8690918:2:16",
+    "title": "Ich glaube an Aliens",
+    "season": 2,
+    "episode": 16,
+    "overview": "Harry sieht sich seinem größten Feind gegenüber. Er trifft eine Entscheidung, die die Zukunft der Menschheit nachhaltig beeinflussen könnte."
+   },
+   {
+    "id": "tt8690918:3:1",
+    "title": "Der einsame Wolf",
+    "season": 3,
+    "episode": 1,
+    "overview": "Harry will mehr Informationen über die Grauen Aliens sammeln. Doch dadurch bringt er Asta in höchste Gefahr."
+   },
+   {
+    "id": "tt8690918:3:2",
+    "title": "Die Oberhand",
+    "season": 3,
+    "episode": 2,
+    "overview": "D'Arcy mischt sich in Harrys Mission ein. Unterdessen fühlt sich Kate in ihrem eigenen Haus zusehends unwohler."
+   },
+   {
+    "id": "tt8690918:3:3",
+    "title": "Episode 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Harry schließt sich dem Ausflug von Bürgermeister Ben und seiner Familie an. Er hofft, im Yellowstone Nationalpark einige Antworten zu den Grauen Aliens zu erhalten."
+   },
+   {
+    "id": "tt8690918:3:4",
+    "title": "Vogelgrippe",
+    "season": 3,
+    "episode": 4,
+    "overview": "Harry verliebt sich in seiner menschlichen Form zum ersten Mal: in Heather, eine Aliendame einer anderen Spezies. Unterdessen machen der Sheriff und Deputy Liv eine entscheidende Entdeckung."
+   },
+   {
+    "id": "tt8690918:3:5",
+    "title": "Turteltäubchen",
+    "season": 3,
+    "episode": 5,
+    "overview": "Harry und Heather kommen sich näher und schmieden Zukunftspläne. Sie wollen die Erde gemeinsam verlassen – was die Menschheit der Gnade der Grauen Aliens überlassen würde."
+   },
+   {
+    "id": "tt8690918:3:6",
+    "title": "Flieg, Vögelchen, flieg",
+    "season": 3,
+    "episode": 6,
+    "overview": "Harry macht eine niederschmetternde Erfahrung. Kate beginnt, die Wahrheit über ihre Entführung durch die Aliens zu erkennen. Sheriff Thompson hilft Liv, sich ihrer größten Angst zu stellen."
+   },
+   {
+    "id": "tt8690918:3:7",
+    "title": "Hier kommt mein Baby",
+    "season": 3,
+    "episode": 7,
+    "overview": "Harry und Asta bekommen überraschenden Besuch. Die Ermittlungen von Sheriff Thompson und Liv machen unterdessen Bürgermeister Ben Hawthorne zusehends misstrauischer."
+   },
+   {
+    "id": "tt8690918:3:8",
+    "title": "Die Heimkehr",
+    "season": 3,
+    "episode": 8,
+    "overview": "Harry und Asta müssen sich mit einem überraschenden Verbündeten zusammenschließen, um die Erde vor der Vernichtung zu retten."
+   },
+   {
+    "id": "tt8690918:4:1",
+    "title": "Gefangene",
+    "season": 4,
+    "episode": 1,
+    "overview": "Harry sitzt als Gefangener auf einer Mondbasis der Grauen Aliens fest. Unterdessen hat in Patience ein gefährliches Mantid-Alien seine Identität übernommen."
+   },
+   {
+    "id": "tt8690918:4:2",
+    "title": "Der einsame Mann",
+    "season": 4,
+    "episode": 2,
+    "overview": "Harry muss seine Freunde vor dem Mantid-Alien beschützen. Was sich als schwierig erweist, denn er scheint seine Alien-Fähigkeiten verloren zu haben. Ben und Kate kommen Joseph auf die Spur."
+   },
+   {
+    "id": "tt8690918:4:3",
+    "title": "Verbindungen",
+    "season": 4,
+    "episode": 3,
+    "overview": "Harry muss ein Gerät bergen, das sein Volk einst zurückgelassen hat. Unterdessen geraten in Patience Beziehungen ins Wanken und alte Allianzen werden auf die Probe gestellt."
+   },
+   {
+    "id": "tt8690918:4:4",
+    "title": "Die unschöne Wahrheit",
+    "season": 4,
+    "episode": 4,
+    "overview": "Harry und Heather treffen wieder aufeinander - was zu einigen Komplikationen führt. Unterdessen versetzt das Verhalten von Harrys Doppelgänger ganz Patience in Aufruhr."
+   },
+   {
+    "id": "tt8690918:4:5",
+    "title": "Menschsein",
+    "season": 4,
+    "episode": 5,
+    "overview": "Harry hat mit seinem neuen Leben als Mensch zu kämpfen - und damit, eine Beziehung zu seinem Sohn aufzubauen. Sheriff Mike und Deputy Liv sind bei Ben und Kate zum Dinner eingeladen."
+   },
+   {
+    "id": "tt8690918:4:6",
+    "title": "Eine Seele für Harry",
+    "season": 4,
+    "episode": 6,
+    "overview": "Sheriff Mike und Deputy Liv geraten bei ihren Ermittlungen in eine gefährliche Lage. Harry muss sich vor einem Alien-Tribunal für seine vermeintlichen Verbrechen rechtfertigen."
+   },
+   {
+    "id": "tt8690918:4:7",
+    "title": "Vaterkomplexe",
+    "season": 4,
+    "episode": 7,
+    "overview": "Harry trifft seinen Vater, der ihm zu drastischen Mitteln rät, um seine Alien-Kräfte wiederzuerlangen. Sheriff Mike und Deputy Liv kommen allmählich dem Mantid-Alien auf die Spur."
+   },
+   {
+    "id": "tt8690918:4:8",
+    "title": "Das Bergbau-Fest",
+    "season": 4,
+    "episode": 8,
+    "overview": "Ganz Patience schwebt in größerer Gefahr als je zuvor, denn das Mantid-Alien hat einen neuen Körper gefunden. Harry und Sheriff Mike hecken einen gefährlichen Plan aus, um es zu stoppen."
+   },
+   {
+    "id": "tt8690918:4:9",
+    "title": "Tunnelblick",
+    "season": 4,
+    "episode": 9,
+    "overview": "Harry und Sheriff Mike locken das Mantid-Alien in eine stillgelegte Mine. Astas Leben hängt unterdessen an einem seidenen Faden: Sie wurde vergiftet und nur Harry kann sie retten."
+   },
+   {
+    "id": "tt8690918:4:10",
+    "title": "War's das?",
+    "season": 4,
+    "episode": 10,
+    "overview": "Asta bereitet sich auf ihre Abreise aus Patience vor. Harry muss sich unterdessen einer Bedrohung stellen, die seine ganzen Alien-Kräfte und seine Intelligenz erfordert - und seine Menschlichkeit."
+   }
+  ]
+ }
+}

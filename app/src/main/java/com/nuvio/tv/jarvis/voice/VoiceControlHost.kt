@@ -198,14 +198,15 @@ fun JarvisVoiceHost(
             var created: TextToSpeech? = null
             created = TextToSpeech(context.applicationContext) { status ->
                 mainHandler.post {
-                    if (status == TextToSpeech.SUCCESS && created != null) {
+                    val engineNow = created
+                    if (status == TextToSpeech.SUCCESS && engineNow != null) {
                         val tag = voiceLanguageTag()
                         val langResult = if (tag != null) {
-                            created.language = Locale.forLanguageTag(tag)
+                            engineNow.language = Locale.forLanguageTag(tag)
                         } else {
                             TextToSpeech.LANG_AVAILABLE
                         }
-                        created.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                        engineNow.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                             override fun onStart(utteranceId: String?) {
                                 mainHandler.post { phase = AssistantPhase.SPEAKING }
                             }
@@ -236,7 +237,7 @@ fun JarvisVoiceHost(
                                 // Still try the default voice; keep the text reply visible.
                                 reply = "$pending\n$ttsUnavailableText"
                             }
-                            speakNow(created, pending)
+                            speakNow(engineNow, pending)
                         }
                     } else {
                         ttsReady = false

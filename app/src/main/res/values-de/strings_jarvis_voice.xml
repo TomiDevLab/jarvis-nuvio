@@ -5,7 +5,7 @@
     <string name="jarvis_voice_unknown">Nicht verstanden: %1$s</string>
     <string name="jarvis_voice_unavailable">Spracherkennung ist auf diesem Gerät nicht verfügbar.</string>
     <string name="jarvis_voice_close">Schließen</string>
-    <string name="jarvis_voice_help">Tippe auf den Assistenten und sage oder schreibe einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp / nächster / vorheriger\n• 10 Sekunden zurück/vorwärts, lauter/leiser, stumm\n• Untertitel / Tonspur (Synchronisation)\n• öffne Startseite, Live TV, Music, YouTube, Sport, Kalender, On Demand, Aufnahmen, Downloads, Statistik, Einstellungen, Suche, Bibliothek, Discover, Apps, Sammlungen, Konto, Profile, Podcasts\n• suche &lt;Titel&gt;, suche Film/Serie &lt;Titel&gt;, suche auf YouTube &lt;Titel&gt;, suche in Musik &lt;Titel&gt;\n• Sender &lt;Name&gt;, Sender hoch/runter\n• Action / Komödie / Märchen / Horror, was heute Abend schauen\n• Hilfe, zurück\n\nAm TV startet auch die Mikrofon-/Suchtaste der Fernbedienung das Zuhören und die Assistenten-Schaltfläche ist per D-Pad fokussierbar. Die Erkennung nutzt die App-Sprache und den Sprachdienst des Geräts, meist mit Internet; ohne ihn den Befehl schreiben.</string>
+    <string name="jarvis_voice_help">Tippe auf den Assistenten und sage oder schreibe einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp / nächster / vorheriger\n• 10 Sekunden zurück/vorwärts, lauter/leiser, stumm\n• Untertitel / Tonspur (Synchronisation)\n• öffne Startseite, Live TV, Music, YouTube, Sport, Kalender, On Demand, Aufnahmen, Downloads, Statistik, Einstellungen, Suche, Bibliothek, Discover, Apps, Sammlungen, Konto, Profile, Podcasts\n• suche &lt;Titel&gt;, suche Film/Serie &lt;Titel&gt;, suche auf YouTube &lt;Titel&gt;, suche in Musik &lt;Titel&gt;\n• Sender &lt;Name&gt;, Sender hoch/runter\n• Action / Komödie / Märchen / Horror, was heute Abend schauen\n• Hilfe, zurück\n• in Music: suche &lt;Künstler&gt;, spiele Lied &lt;Titel&gt;, nächstes/vorheriges Lied, empfehle Musik, Musik zum Entspannen/Training/Party\n• auf YouTube: suche &lt;Titel&gt;, spiele Video &lt;Titel&gt;, nächstes/vorheriges Video, empfehle ein Video\n\nAm TV startet auch die Mikrofon-/Suchtaste der Fernbedienung das Zuhören und die Assistenten-Schaltfläche ist per D-Pad fokussierbar. Die Erkennung nutzt die App-Sprache und den Sprachdienst des Geräts, meist mit Internet; ohne ihn den Befehl schreiben.</string>
     <string name="jarvis_assistant_title">Jarvis Assistent</string>
     <string name="jarvis_assistant_hint">Befehl schreiben, z. B. öffne Music, suche Dune, Pause</string>
     <string name="jarvis_assistant_send">Senden</string>
@@ -34,7 +34,7 @@
     <string name="jarvis_assistant_reply_pause">Pausiert.</string>
     <string name="jarvis_assistant_reply_done">Erledigt: %1$s.</string>
     <string name="jarvis_assistant_reply_unknown">Das verstehe ich nicht: %1$s. Versuche: öffne Music, öffne YouTube, öffne Live TV, suche Dune, Pause, Hilfe.</string>
-    <string name="jarvis_assistant_reply_music_search">Ich öffne Music. Suche in Music nach: %1$s.</string>
+    <string name="jarvis_assistant_reply_music_search">Suche in Music: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Ich suche den Live-TV-Sender: %1$s. Wähle ihn aus den Ergebnissen.</string>
     <string name="jarvis_voice_settings_title">Assistentenstimme</string>
     <string name="jarvis_voice_settings_sub">Männliche Jarvis-Stimme wie im Jarvis HUD</string>
@@ -47,4 +47,15 @@
     <string name="jarvis_voice_test">Stimme testen</string>
     <string name="jarvis_voice_sample">Guten Tag, ich bin Jarvis. Wie kann ich helfen?</string>
     <string name="jarvis_voice_fallback_note">Die männliche Stimme kommt aus der Sprach-Engine des Geräts. Gibt es dort keine männliche Stimme für deine Sprache, wird die Standardstimme mit tieferer Jarvis-Abstimmung verwendet. Weitere Stimmen lassen sich in den Android-Einstellungen unter Text-zu-Sprache installieren.</string>
+    <string name="jarvis_assistant_reply_play_query">Spiele: %1$s.</string>
+    <string name="jarvis_assistant_reply_recommend_music">Hier sind Musikempfehlungen für dich.</string>
+    <string name="jarvis_assistant_reply_recommend_youtube">Hier sind Videoempfehlungen für dich.</string>
+    <string name="jarvis_assistant_music_moods">Musik für deine Stimmung</string>
+    <string name="jarvis_assistant_youtube_picks">Videoempfehlungen</string>
+    <string name="jarvis_mood_relax">Entspannung</string>
+    <string name="jarvis_mood_workout">Training</string>
+    <string name="jarvis_mood_party">Party</string>
+    <string name="jarvis_chip_next_song">Nächstes Lied</string>
+    <string name="jarvis_chip_next_video">Nächstes Video</string>
+    <string name="jarvis_chip_recommend">Empfehlen</string>
 </resources>

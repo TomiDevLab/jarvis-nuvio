@@ -50,6 +50,113 @@ class VoiceCommandParserTest {
         assertEquals(VoiceCommand.ToggleSubtitles, VoiceCommandParser.parse("zapni titulky"))
         assertEquals(VoiceCommand.ToggleAudioTrack, VoiceCommandParser.parse("dabing"))
     }
+    @Test fun musicCommands() {
+        assertEquals(
+            VoiceCommand.PlayQuery("Elán", SearchScope.MUSIC),
+            VoiceCommandParser.parse("pusti pesničku Elán")
+        )
+        assertEquals(
+            VoiceCommand.PlayQuery("Elánu", SearchScope.MUSIC),
+            VoiceCommandParser.parse("zahraj od Elánu")
+        )
+        assertEquals(
+            VoiceCommand.PlayQuery("Elán", SearchScope.MUSIC),
+            VoiceCommandParser.parse("zahraj Elán")
+        )
+        assertEquals(
+            VoiceCommand.Search("Elán", SearchScope.MUSIC),
+            VoiceCommandParser.parse("hľadaj pesničku Elán")
+        )
+        assertEquals(VoiceCommand.Next, VoiceCommandParser.parse("ďalšia pesnička"))
+        assertEquals(VoiceCommand.Previous, VoiceCommandParser.parse("predchádzajúca pesnička"))
+        assertEquals(VoiceCommand.Pause, VoiceCommandParser.parse("pozastav hudbu"))
+        // Inside Music, plain search/play mean the song.
+        assertEquals(
+            VoiceCommand.Search("Elán", SearchScope.MUSIC),
+            VoiceCommandParser.parse("hľadaj Elán", AssistantContext.MUSIC)
+        )
+        assertEquals(
+            VoiceCommand.PlayQuery("Elán", SearchScope.MUSIC),
+            VoiceCommandParser.parse("pusti Elán", AssistantContext.MUSIC)
+        )
+        assertEquals(
+            VoiceCommand.Play,
+            VoiceCommandParser.parse("pusti hudbu", AssistantContext.MUSIC)
+        )
+        assertEquals(
+            VoiceCommand.Navigate(VoiceDestination.MUSIC),
+            VoiceCommandParser.parse("pusti hudbu")
+        )
+    }
+
+    @Test fun youtubeCommands() {
+        assertEquals(
+            VoiceCommand.PlayQuery("mačky", SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("pusti video mačky")
+        )
+        assertEquals(
+            VoiceCommand.PlayQuery("mačky", SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("pusti na YouTube mačky")
+        )
+        assertEquals(VoiceCommand.Next, VoiceCommandParser.parse("ďalšie video"))
+        assertEquals(VoiceCommand.Previous, VoiceCommandParser.parse("predchádzajúce video"))
+        // Inside YouTube, plain search/play mean the video.
+        assertEquals(
+            VoiceCommand.Search("mačky", SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("hľadaj mačky", AssistantContext.YOUTUBE)
+        )
+        assertEquals(
+            VoiceCommand.PlayQuery("mačky", SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("pusti mačky", AssistantContext.YOUTUBE)
+        )
+    }
+
+    @Test fun recommendationsAndMoods() {
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.MUSIC, "relax music"),
+            VoiceCommandParser.parse("odporuč hudbu na relax")
+        )
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.MUSIC, "workout music"),
+            VoiceCommandParser.parse("daj hudbu na cvičenie")
+        )
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.MUSIC),
+            VoiceCommandParser.parse("daj niečo na počúvanie")
+        )
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("odporuč video")
+        )
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.MUSIC),
+            VoiceCommandParser.parse("odporuč niečo", AssistantContext.MUSIC)
+        )
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.YOUTUBE),
+            VoiceCommandParser.parse("pusti niečo", AssistantContext.YOUTUBE)
+        )
+        // In the app, "odporuč niečo" still opens Discover.
+        assertEquals(
+            VoiceCommand.Navigate(VoiceDestination.DISCOVER),
+            VoiceCommandParser.parse("odporuč niečo")
+        )
+        // Bare single-word mood only counts inside Music.
+        assertEquals(
+            VoiceCommand.Recommend(SearchScope.MUSIC, "relax music"),
+            VoiceCommandParser.parse("relax", AssistantContext.MUSIC)
+        )
+    }
+
+    @Test fun playVerbWithTitleInAppSearches() {
+        assertEquals(VoiceCommand.Search("Dunu"), VoiceCommandParser.parse("pusti Dunu"))
+        assertEquals(VoiceCommand.Play, VoiceCommandParser.parse("pusti to"))
+        assertEquals(
+            VoiceCommand.Navigate(VoiceDestination.YOUTUBE),
+            VoiceCommandParser.parse("pusti youtube")
+        )
+    }
+
     @Test fun slovakSpeechErrorTolerance() {
         assertEquals(VoiceCommand.Navigate(VoiceDestination.YOUTUBE), VoiceCommandParser.parse("otvor jutub"))
         assertEquals(VoiceCommand.Pause, VoiceCommandParser.parse("pavza"))

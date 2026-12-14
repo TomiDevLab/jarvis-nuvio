@@ -5,7 +5,7 @@
     <string name="jarvis_voice_unknown">Nerozuměl jsem: %1$s</string>
     <string name="jarvis_voice_unavailable">Rozpoznávání hlasu není na tomto zařízení dostupné.</string>
     <string name="jarvis_voice_close">Zavřít</string>
-    <string name="jarvis_voice_help">Klepni na asistenta a řekni nebo napiš příkaz, například:\n• přehraj / pauza / pokračuj / stop / další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund, hlasitěji/tišeji, ztišit\n• titulky / zvuková stopa (dabing)\n• otevři Domů, Live TV, Music, YouTube, Sport, Kalendář, On Demand, Nahrávky, Stažené, Statistika, Nastavení, Hledání, Knihovna, Discover, Aplikace, Kolekce, Účet, Profily, Podcasty\n• hledej &lt;název&gt;, hledej film/seriál &lt;název&gt;, hledej na YouTube &lt;název&gt;, hledej v hudbě &lt;název&gt;\n• pusť kanál &lt;název&gt;, kanál nahoru/dolů\n• akce / komedie / pohádka / horor, co sledovat dnes večer\n• pomoc, zpět\n\nNa TV spustí poslech i mikrofon/hledání na ovladači a tlačítko asistenta lze vybrat D-padem. Rozpoznávání používá jazyk aplikace a hlasovou službu zařízení, obvykle s internetem; bez ní příkaz napiš.</string>
+    <string name="jarvis_voice_help">Klepni na asistenta a řekni nebo napiš příkaz, například:\n• přehraj / pauza / pokračuj / stop / další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund, hlasitěji/tišeji, ztišit\n• titulky / zvuková stopa (dabing)\n• otevři Domů, Live TV, Music, YouTube, Sport, Kalendář, On Demand, Nahrávky, Stažené, Statistika, Nastavení, Hledání, Knihovna, Discover, Aplikace, Kolekce, Účet, Profily, Podcasty\n• hledej &lt;název&gt;, hledej film/seriál &lt;název&gt;, hledej na YouTube &lt;název&gt;, hledej v hudbě &lt;název&gt;\n• pusť kanál &lt;název&gt;, kanál nahoru/dolů\n• akce / komedie / pohádka / horor, co sledovat dnes večer\n• pomoc, zpět\n• v Music: hledej &lt;interpreta&gt;, pusť písničku &lt;název&gt;, zahraj &lt;interpreta&gt;, další/předchozí písnička, doporuč hudbu, hudba na relax/cvičení/párty\n• na YouTube: hledej &lt;název&gt;, pusť video &lt;název&gt;, další/předchozí video, doporuč video\n\nNa TV spustí poslech i mikrofon/hledání na ovladači a tlačítko asistenta lze vybrat D-padem. Rozpoznávání používá jazyk aplikace a hlasovou službu zařízení, obvykle s internetem; bez ní příkaz napiš.</string>
     <string name="jarvis_assistant_title">Jarvis asistent</string>
     <string name="jarvis_assistant_hint">Napiš příkaz, např. otevři Music, hledej Duna, pauza</string>
     <string name="jarvis_assistant_send">Odeslat</string>
@@ -34,7 +34,7 @@
     <string name="jarvis_assistant_reply_pause">Pozastaveno.</string>
     <string name="jarvis_assistant_reply_done">Hotovo: %1$s.</string>
     <string name="jarvis_assistant_reply_unknown">Tomu nerozumím: %1$s. Zkus: otevři Music, otevři YouTube, otevři Live TV, hledej Duna, pauza, pomoc.</string>
-    <string name="jarvis_assistant_reply_music_search">Otevírám Music. V Music vyhledej: %1$s.</string>
+    <string name="jarvis_assistant_reply_music_search">Hledám v Music: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Hledám Live TV kanál: %1$s. Vyber ho ve výsledcích.</string>
     <string name="jarvis_voice_settings_title">Hlas asistenta</string>
     <string name="jarvis_voice_settings_sub">Mužský hlas Jarvis jako v Jarvis HUD</string>
@@ -47,4 +47,15 @@
     <string name="jarvis_voice_test">Vyzkoušet hlas</string>
     <string name="jarvis_voice_sample">Dobrý den, jsem Jarvis. Jak vám mohu pomoci?</string>
     <string name="jarvis_voice_fallback_note">Mužský hlas bere aplikace z hlasového motoru zařízení. Pokud v něm pro češtinu mužský hlas není, použije se výchozí hlas s hlubším Jarvis laděním. Další hlasy lze doinstalovat v nastavení Androidu, Převod textu na řeč.</string>
+    <string name="jarvis_assistant_reply_play_query">Pouštím: %1$s.</string>
+    <string name="jarvis_assistant_reply_recommend_music">Tady máš hudební doporučení.</string>
+    <string name="jarvis_assistant_reply_recommend_youtube">Tady máš doporučená videa.</string>
+    <string name="jarvis_assistant_music_moods">Hudba podle nálady</string>
+    <string name="jarvis_assistant_youtube_picks">Doporučená videa</string>
+    <string name="jarvis_mood_relax">Relax</string>
+    <string name="jarvis_mood_workout">Na cvičení</string>
+    <string name="jarvis_mood_party">Na párty</string>
+    <string name="jarvis_chip_next_song">Další písnička</string>
+    <string name="jarvis_chip_next_video">Další video</string>
+    <string name="jarvis_chip_recommend">Doporuč</string>
 </resources>

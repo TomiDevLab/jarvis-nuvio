@@ -1727,22 +1727,39 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 }
                             }
 
-                            // Mic must not overlap detail/stream/player/YouTube
-                            // content (it covered Play/actions/cast and the
-                            // YouTube list/detail + bottom nav on a phone), nor
-                            // Settings cards (the floating head covered the
-                            // last rows / values on a phone). Voice stays
-                            // available on other screens and on TV.
-                            val micOverlapsContent = deviceClass == DeviceClass.PHONE &&
-                                (currentRoute?.startsWith("detail/") == true ||
-                                    currentRoute?.startsWith("stream/") == true ||
-                                    currentRoute?.startsWith("player/") == true ||
-                                    currentRoute == Screen.YouTube.route ||
-                                    currentRoute?.contains("settings") == true)
-                            if (!micOverlapsContent) com.nuvio.tv.jarvis.voice.JarvisVoiceHost(
+                            // The floating head must not overlap detail/stream/
+                            // player content (it covered Play/actions/cast on a
+                            // phone), YouTube list/detail + bottom nav, nor
+                            // Settings cards. The host itself stays composed
+                            // everywhere, so the assistant still works there:
+                            // from the YouTube header button, the TV remote
+                            // microphone, and with YouTube commands in context.
+                            val micOverlapsContent =
+                                currentRoute == Screen.YouTube.route ||
+                                (deviceClass == DeviceClass.PHONE &&
+                                    (currentRoute?.startsWith("detail/") == true ||
+                                        currentRoute?.startsWith("stream/") == true ||
+                                        currentRoute?.startsWith("player/") == true ||
+                                        currentRoute?.contains("settings") == true))
+                            // Route asked for from the Music overlay assistant.
+                            val jarvisPendingRoute by com.nuvio.tv.jarvis.voice
+                                .JarvisRouteBridge.pendingRoute.collectAsState()
+                            LaunchedEffect(jarvisPendingRoute) {
+                                val route = jarvisPendingRoute ?: return@LaunchedEffect
+                                com.nuvio.tv.jarvis.voice.JarvisRouteBridge
+                                    .pendingRoute.value = null
+                                navigateToDrawerRoute(navController, currentRoute, route)
+                            }
+                            com.nuvio.tv.jarvis.voice.JarvisVoiceHost(
                                 currentRoute = currentRoute,
                                 onNavigateRoute = { route -> navigateToDrawerRoute(navController, currentRoute, route) },
                                 onBack = { navController.popBackStack() },
+                                assistantContext = if (currentRoute == Screen.YouTube.route) {
+                                    com.nuvio.tv.jarvis.voice.AssistantContext.YOUTUBE
+                                } else {
+                                    com.nuvio.tv.jarvis.voice.AssistantContext.APP
+                                },
+                                floatingButtonVisible = !micOverlapsContent,
                                 modifier = Modifier.align(Alignment.BottomEnd).padding(
                                     end = 16.dp,
                                     bottom = when {

@@ -5,7 +5,7 @@
     <string name="jarvis_voice_unknown">Not understood: %1$s</string>
     <string name="jarvis_voice_unavailable">Voice recognition is not available on this device.</string>
     <string name="jarvis_voice_close">Close</string>
-    <string name="jarvis_voice_help">Tap the assistant and say or write a command, for example:\n• play / pause / resume / stop / next / previous\n• back 10 seconds / forward 10 seconds, volume up/down, mute\n• subtitles / audio track (dubbing)\n• open Home, Live TV, Music, YouTube, Sports, Calendar, On Demand, Recordings, Downloads, Statistics, Settings, Search, Library, Discover, Apps, Collections, Account, Profiles, Podcasts\n• search &lt;title&gt;, search movie/series &lt;title&gt;, search on YouTube &lt;title&gt;, search in music &lt;title&gt;\n• play channel &lt;name&gt;, channel up/down\n• action / comedy / fairy tale / horror (mood picks), what to watch tonight\n• help, back\n\nOn TV, the remote microphone/search button also starts listening and the assistant button is D-pad focusable. Recognition uses the app language and the device speech service, usually with internet; without it, write the command instead.</string>
+    <string name="jarvis_voice_help">Tap the assistant and say or write a command, for example:\n• play / pause / resume / stop / next / previous\n• back 10 seconds / forward 10 seconds, volume up/down, mute\n• subtitles / audio track (dubbing)\n• open Home, Live TV, Music, YouTube, Sports, Calendar, On Demand, Recordings, Downloads, Statistics, Settings, Search, Library, Discover, Apps, Collections, Account, Profiles, Podcasts\n• search &lt;title&gt;, search movie/series &lt;title&gt;, search on YouTube &lt;title&gt;, search in music &lt;title&gt;\n• play channel &lt;name&gt;, channel up/down\n• action / comedy / fairy tale / horror (mood picks), what to watch tonight\n• help, back\n• in Music: search &lt;artist&gt;, play song &lt;title&gt;, play &lt;artist&gt;, next/previous song, recommend music, music for relax/workout/party\n• on YouTube: search &lt;title&gt;, play video &lt;title&gt;, next/previous video, recommend a video\n\nOn TV, the remote microphone/search button also starts listening and the assistant button is D-pad focusable. Recognition uses the app language and the device speech service, usually with internet; without it, write the command instead.</string>
     <string name="jarvis_assistant_title">Jarvis assistant</string>
     <string name="jarvis_assistant_hint">Write a command, e.g. open Music, search Dune, pause</string>
     <string name="jarvis_assistant_send">Send</string>
@@ -34,7 +34,7 @@
     <string name="jarvis_assistant_reply_pause">Paused.</string>
     <string name="jarvis_assistant_reply_done">Done: %1$s.</string>
     <string name="jarvis_assistant_reply_unknown">I do not understand: %1$s. Try: open Music, open YouTube, open Live TV, search Dune, pause, help.</string>
-    <string name="jarvis_assistant_reply_music_search">Opening Music. Search inside Music for: %1$s.</string>
+    <string name="jarvis_assistant_reply_music_search">Searching in Music: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Searching Live TV channel: %1$s. Pick it from the results.</string>
     <string name="jarvis_voice_settings_title">Assistant voice</string>
     <string name="jarvis_voice_settings_sub">Male Jarvis voice, like Jarvis HUD</string>
@@ -47,4 +47,15 @@
     <string name="jarvis_voice_test">Test voice</string>
     <string name="jarvis_voice_sample">Hello, I am Jarvis. How can I help?</string>
     <string name="jarvis_voice_fallback_note">The male voice comes from your device speech engine. If it has no male voice for your language, the default voice is used with deeper Jarvis tuning. You can install more voices in Android Settings, Text-to-speech.</string>
+    <string name="jarvis_assistant_reply_play_query">Playing: %1$s.</string>
+    <string name="jarvis_assistant_reply_recommend_music">Here are music picks for you.</string>
+    <string name="jarvis_assistant_reply_recommend_youtube">Here are video picks for you.</string>
+    <string name="jarvis_assistant_music_moods">Music for your mood</string>
+    <string name="jarvis_assistant_youtube_picks">Video picks</string>
+    <string name="jarvis_mood_relax">Relax</string>
+    <string name="jarvis_mood_workout">Workout</string>
+    <string name="jarvis_mood_party">Party</string>
+    <string name="jarvis_chip_next_song">Next song</string>
+    <string name="jarvis_chip_next_video">Next video</string>
+    <string name="jarvis_chip_recommend">Recommend</string>
 </resources>

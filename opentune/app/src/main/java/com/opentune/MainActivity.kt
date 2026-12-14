@@ -229,6 +229,35 @@ class MainActivity : ComponentActivity(), PipHost {
                                 fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                                 maxLines = 1
                             )
+                            Spacer(Modifier.weight(1f))
+                            // Nuvio Jarvis assistant, in the header flow like
+                            // Domov — never floating over the pages or the
+                            // player. The panel lives in the app module
+                            // (this module cannot depend on it), so it is
+                            // started by class name as a translucent overlay;
+                            // voice/text commands search/play/pause/next here.
+                            androidx.compose.foundation.layout.Box(
+                                modifier = Modifier
+                                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
+                                    .background(androidx.compose.ui.graphics.Color(0xFF24262B))
+                                    .clickable {
+                                        runCatching {
+                                            startActivity(
+                                                Intent().setClassName(
+                                                    packageName,
+                                                    "com.nuvio.tv.jarvis.voice.JarvisAssistantActivity"
+                                                )
+                                            )
+                                        }
+                                    }
+                                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                            ) {
+                                androidx.compose.material3.Text(
+                                    "\uD83C\uDFA4 Jarvis",
+                                    color = androidx.compose.ui.graphics.Color.White,
+                                    fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
+                                )
+                            }
                         }
                     // The header took the status-bar room, so the pages below must
                     // not add it again on top of their own top bars.

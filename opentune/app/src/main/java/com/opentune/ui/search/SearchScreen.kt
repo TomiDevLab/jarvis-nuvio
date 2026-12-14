@@ -100,6 +100,9 @@ import com.opentune.ui.theme.AppIcons
 object SearchFocus {
     internal val requests = kotlinx.coroutines.flow.MutableSharedFlow<Unit>(extraBufferCapacity = 1)
     fun request() { requests.tryEmit(Unit) }
+
+    /** A query handed in from outside (Jarvis assistant), run on arrival. */
+    val pendingQuery = kotlinx.coroutines.flow.MutableStateFlow<String?>(null)
 }
 
 /** The route the Search button reselects, scrolling the page's list back to its top (issue 98). */
@@ -169,6 +172,16 @@ fun SearchScreen(
         SearchFocus.requests.collect {
             runCatching { field.requestFocus() }
             keyboard?.show()
+        }
+    }
+    // Jarvis assistant search ("hladaj v hudbe X"): fill and run it.
+    val pendingQuery by SearchFocus.pendingQuery.collectAsState()
+    androidx.compose.runtime.LaunchedEffect(pendingQuery) {
+        val q = pendingQuery ?: return@LaunchedEffect
+        SearchFocus.pendingQuery.value = null
+        if (q.isNotBlank()) {
+            vm.onQueryChange(q)
+            vm.submit(q)
         }
     }
     // The sources under the bar, focused from it with the remote: the bar is still in use.

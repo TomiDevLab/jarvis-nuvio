@@ -89,7 +89,14 @@ object VoiceSearchBridge {
     val pendingQuery = MutableStateFlow<String?>(null)
     /** Pending YouTube search, consumed by YouTubeScreen. */
     val pendingYoutubeQuery = MutableStateFlow<String?>(null)
+    /** Pending YouTube "play the best match", consumed by YouTubeScreen. */
+    val pendingYoutubePlayQuery = MutableStateFlow<String?>(null)
+    /** Pending YouTube playback command, consumed by YouTubeScreen/detail. */
+    val pendingYoutubeCommand = MutableStateFlow<YoutubeAssistantCommand?>(null)
 }
+
+/** Playback commands for the native YouTube player (no media session). */
+enum class YoutubeAssistantCommand { PLAY, PAUSE, NEXT_RELATED, PREVIOUS, SEEK_BACK, SEEK_FORWARD }
 
 /**
  * Remote-microphone bridge: MainActivity increments [requests] on
@@ -100,6 +107,14 @@ object VoiceSearchBridge {
 object JarvisAssistantBridge {
     val requests = MutableStateFlow(0)
     fun requestListening() { requests.value += 1 }
+}
+
+/**
+ * Route asked for from the Music overlay assistant; MainActivity consumes
+ * it when it comes to the front again.
+ */
+object JarvisRouteBridge {
+    val pendingRoute = MutableStateFlow<String?>(null)
 }
 
 fun voiceLanguageTag(): String? = when (LocaleCache.localeTag.lowercase().take(2)) {
@@ -135,13 +150,28 @@ fun JarvisVoiceHost(
     onNavigateRoute: (String) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    /** Where the assistant was opened from; plain commands follow it. */
+    assistantContext: AssistantContext = AssistantContext.APP,
+    /**
+     * False where the floating head would cover content (YouTube, detail,
+     * player, settings on a phone): the host stays composed so the panel
+     * and listening still work, opened from that screen's header button
+     * or the TV remote microphone instead of the floating head.
+     */
+    floatingButtonVisible: Boolean = true,
+    /**
+     * Overlay mode (Music, a separate activity): no floating head, the
+     * panel opens at once and starts listening; closing it calls [onClose].
+     */
+    panelOnly: Boolean = false,
+    onClose: (() -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var phase by remember { mutableStateOf(AssistantPhase.IDLE) }
     var transcript by remember { mutableStateOf("") }
     var reply by remember { mutableStateOf<String?>(null) }
-    var showPanel by remember { mutableStateOf(false) }
+    var showPanel by remember { mutableStateOf(panelOnly) }
     var assistantText by remember { mutableStateOf("") }
     var rmsLevel by remember { mutableFloatStateOf(0f) }
     val listening = phase == AssistantPhase.LISTENING
@@ -167,6 +197,9 @@ fun JarvisVoiceHost(
     val replyDoneTemplate = stringResource(R.string.jarvis_assistant_reply_done)
     val unknownHintTemplate = stringResource(R.string.jarvis_assistant_reply_unknown)
     val replyMusicSearchTemplate = stringResource(R.string.jarvis_assistant_reply_music_search)
+    val replyPlayQueryTemplate = stringResource(R.string.jarvis_assistant_reply_play_query)
+    val replyRecommendMusicText = stringResource(R.string.jarvis_assistant_reply_recommend_music)
+    val replyRecommendYoutubeText = stringResource(R.string.jarvis_assistant_reply_recommend_youtube)
     val replyChannelTemplate = stringResource(R.string.jarvis_assistant_reply_channel)
     val helpText = stringResource(R.string.jarvis_voice_help)
 
@@ -318,38 +351,66 @@ fun JarvisVoiceHost(
 
     fun execute(command: VoiceCommand, heard: String) {
         val activity = context as? Activity
+        val audio = context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
         fun mediaKey(code: Int) {
             activity?.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, code))
             activity?.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_UP, code))
         }
-        val audio = context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+        // A command that leaves the panel: in overlay mode (Music) the
+        // overlay activity then finishes, after a beat so the spoken
+        // reply is not cut off; reopening the panel cancels the close.
+        fun dismissPanel() {
+            showPanel = false
+            if (panelOnly) {
+                scope.launch {
+                    delay(1_500)
+                    if (!showPanel) onClose?.invoke()
+                }
+            }
+        }
+        // Playback follows the place: YouTube has no media session, so its
+        // screen consumes bridge commands; Music is another activity, so
+        // the key goes to its media session; in the app the key goes to
+        // the current activity's player, as before.
+        fun playback(code: Int, youtubeCommand: YoutubeAssistantCommand) {
+            when (assistantContext) {
+                AssistantContext.YOUTUBE ->
+                    VoiceSearchBridge.pendingYoutubeCommand.value = youtubeCommand
+                AssistantContext.MUSIC -> {
+                    audio?.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, code))
+                    audio?.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, code))
+                }
+                AssistantContext.APP -> mediaKey(code)
+            }
+            if (panelOnly) dismissPanel()
+        }
         when (command) {
             VoiceCommand.Play, VoiceCommand.Resume -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
+                playback(KeyEvent.KEYCODE_MEDIA_PLAY, YoutubeAssistantCommand.PLAY)
                 respond(replyPlayText)
             }
             VoiceCommand.Pause -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
+                playback(KeyEvent.KEYCODE_MEDIA_PAUSE, YoutubeAssistantCommand.PAUSE)
                 respond(replyPauseText)
             }
             VoiceCommand.Stop -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_STOP)
+                playback(KeyEvent.KEYCODE_MEDIA_STOP, YoutubeAssistantCommand.PAUSE)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.Next -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_NEXT)
+                playback(KeyEvent.KEYCODE_MEDIA_NEXT, YoutubeAssistantCommand.NEXT_RELATED)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.Previous -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_PREVIOUS)
+                playback(KeyEvent.KEYCODE_MEDIA_PREVIOUS, YoutubeAssistantCommand.PREVIOUS)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.SeekBack -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_REWIND)
+                playback(KeyEvent.KEYCODE_MEDIA_REWIND, YoutubeAssistantCommand.SEEK_BACK)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.SeekForward -> {
-                mediaKey(KeyEvent.KEYCODE_MEDIA_FAST_FORWARD)
+                playback(KeyEvent.KEYCODE_MEDIA_FAST_FORWARD, YoutubeAssistantCommand.SEEK_FORWARD)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.VolumeUp -> {
@@ -369,12 +430,12 @@ fun JarvisVoiceHost(
                 respond(helpText)
             }
             VoiceCommand.ToggleSubtitles -> {
-                showPanel = false
+                dismissPanel()
                 mediaKey(KeyEvent.KEYCODE_CAPTIONS)
                 respond(replyDoneTemplate.format(heard))
             }
             VoiceCommand.ToggleAudioTrack -> {
-                showPanel = false
+                dismissPanel()
                 mediaKey(KeyEvent.KEYCODE_MEDIA_AUDIO_TRACK)
                 respond(replyDoneTemplate.format(heard))
             }
@@ -390,12 +451,12 @@ fun JarvisVoiceHost(
                 // Search screen shows Live TV channel/program results for
                 // this name; the user picks the exact channel (no guessing).
                 com.nuvio.tv.livetv.ui.LiveTvSearchBridge.pending.value = command.name
-                showPanel = false
+                dismissPanel()
                 onNavigateRoute(VoiceDestination.SEARCH.route)
                 respond(replyChannelTemplate.format(command.name))
             }
             VoiceCommand.Back -> {
-                showPanel = false
+                dismissPanel()
                 onBack()
                 respond(replyDoneTemplate.format(heard))
             }
@@ -403,28 +464,87 @@ fun JarvisVoiceHost(
                 if (command.destination == VoiceDestination.EXTRAS) {
                     com.nuvio.tv.jarvis.extras.ExtrasPrefs.openExtrasSection.value = true
                 }
-                showPanel = false
-                onNavigateRoute(command.destination.route)
+                dismissPanel()
+                // Already in Music (overlay): "open Music" just closes.
+                val alreadyInMusic = panelOnly &&
+                    command.destination == VoiceDestination.MUSIC
+                if (!alreadyInMusic) onNavigateRoute(command.destination.route)
                 respond(replyOpenTemplate.format(destinationLabel(command.destination)))
             }
             is VoiceCommand.Search -> {
-                showPanel = false
+                dismissPanel()
                 when (command.scope) {
                     SearchScope.YOUTUBE -> {
                         VoiceSearchBridge.pendingYoutubeQuery.value = command.query
-                        onNavigateRoute(VoiceDestination.YOUTUBE.route)
+                        if (assistantContext != AssistantContext.YOUTUBE) {
+                            onNavigateRoute(VoiceDestination.YOUTUBE.route)
+                        }
                         respond(replySearchTemplate.format(command.query))
                     }
                     SearchScope.MUSIC -> {
-                        // Music is a separate activity without a query
-                        // bridge: open it and say what to search there.
-                        onNavigateRoute(VoiceDestination.MUSIC.route)
+                        // Music (OpenTune) consumes the query through its
+                        // Links bridge and runs the search there.
+                        com.opentune.ui.Links.searchFor(command.query)
+                        if (assistantContext != AssistantContext.MUSIC) {
+                            onNavigateRoute(VoiceDestination.MUSIC.route)
+                        }
                         respond(replyMusicSearchTemplate.format(command.query))
                     }
                     else -> {
                         VoiceSearchBridge.pendingQuery.value = command.query
                         onNavigateRoute(VoiceDestination.SEARCH.route)
                         respond(replySearchTemplate.format(command.query))
+                    }
+                }
+            }
+            is VoiceCommand.PlayQuery -> {
+                dismissPanel()
+                when (command.scope) {
+                    SearchScope.MUSIC -> {
+                        // Best match plays, radio/autoplay follows it.
+                        com.opentune.ui.Links.playSearch(command.query)
+                        if (assistantContext != AssistantContext.MUSIC) {
+                            onNavigateRoute(VoiceDestination.MUSIC.route)
+                        }
+                    }
+                    SearchScope.YOUTUBE -> {
+                        VoiceSearchBridge.pendingYoutubePlayQuery.value = command.query
+                        if (assistantContext != AssistantContext.YOUTUBE) {
+                            onNavigateRoute(VoiceDestination.YOUTUBE.route)
+                        }
+                    }
+                    else -> {
+                        VoiceSearchBridge.pendingQuery.value = command.query
+                        onNavigateRoute(VoiceDestination.SEARCH.route)
+                    }
+                }
+                respond(replyPlayQueryTemplate.format(command.query))
+            }
+            is VoiceCommand.Recommend -> {
+                dismissPanel()
+                when (command.scope) {
+                    SearchScope.MUSIC -> {
+                        if (command.moodQuery != null) {
+                            // Mood pick plays at once (best match + radio).
+                            com.opentune.ui.Links.playSearch(command.moodQuery)
+                        } else if (assistantContext != AssistantContext.MUSIC) {
+                            // Music home is its recommendations page.
+                            onNavigateRoute(VoiceDestination.MUSIC.route)
+                        }
+                        respond(replyRecommendMusicText)
+                    }
+                    SearchScope.YOUTUBE -> {
+                        // Blank = back to the home feed (its recommendations).
+                        VoiceSearchBridge.pendingYoutubeQuery.value =
+                            command.moodQuery.orEmpty()
+                        if (assistantContext != AssistantContext.YOUTUBE) {
+                            onNavigateRoute(VoiceDestination.YOUTUBE.route)
+                        }
+                        respond(replyRecommendYoutubeText)
+                    }
+                    else -> {
+                        onNavigateRoute(VoiceDestination.DISCOVER.route)
+                        respond(replyOpenTemplate.format(destinationLabel(VoiceDestination.DISCOVER)))
                     }
                 }
             }
@@ -453,7 +573,7 @@ fun JarvisVoiceHost(
         val heard = raw.trim()
         if (heard.isEmpty()) return
         transcript = heard
-        execute(VoiceCommandParser.parse(heard), heard)
+        execute(VoiceCommandParser.parse(heard, assistantContext), heard)
     }
 
     // ---- speech recognition ----
@@ -562,6 +682,12 @@ fun JarvisVoiceHost(
         }
     }
 
+    // Overlay mode (Music header button): panel is already open, start
+    // listening at once so one tap is enough to speak a command.
+    LaunchedEffect(panelOnly) {
+        if (panelOnly) requestListening()
+    }
+
     // Android TV remote microphone/search button (see JarvisAssistantBridge).
     val remoteRequests by JarvisAssistantBridge.requests.collectAsState()
     var seenRemoteRequests by remember { mutableStateOf(remoteRequests) }
@@ -591,7 +717,10 @@ fun JarvisVoiceHost(
     }
 
     // Hide on auth/splash routes where navigation is not ready.
-    if (currentRoute == null || currentRoute.startsWith("auth") || currentRoute == "splash") return
+    // (Overlay mode has no route; it is always ready.)
+    if (!panelOnly &&
+        (currentRoute == null || currentRoute.startsWith("auth") || currentRoute == "splash")
+    ) return
 
     val statusText = when (phase) {
         AssistantPhase.LISTENING -> listeningText
@@ -610,7 +739,11 @@ fun JarvisVoiceHost(
         label = "jarvisAssistantPulseScale",
     )
 
-    Column(modifier = modifier, horizontalAlignment = Alignment.End) {
+    // The floating head + status bubble: only where they cover nothing.
+    // Elsewhere the panel opens from the screen's header / remote mic.
+    if (floatingButtonVisible && !panelOnly) Column(
+        modifier = modifier, horizontalAlignment = Alignment.End
+    ) {
         if (active || reply != null) {
             Box(
                 Modifier
@@ -686,6 +819,7 @@ fun JarvisVoiceHost(
             onDismissRequest = {
                 stopListening()
                 showPanel = false
+                if (panelOnly) onClose?.invoke()
             },
             title = {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -787,26 +921,74 @@ fun JarvisVoiceHost(
                         ) { Text(stringResource(R.string.jarvis_assistant_send)) }
                     }
                     Spacer(Modifier.height(8.dp))
-                    Text(
-                        stringResource(R.string.jarvis_assistant_tonight),
-                        fontSize = 15.sp
-                    )
-                    Spacer(Modifier.height(6.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        AssistantChip(stringResource(R.string.jarvis_mood_action)) {
-                            execute(VoiceCommand.Search("action"), "action")
+                    // Recommendation chips follow the place: music moods in
+                    // Music, feed/next in YouTube, film moods in the app.
+                    when (assistantContext) {
+                        AssistantContext.MUSIC -> {
+                            Text(
+                                stringResource(R.string.jarvis_assistant_music_moods),
+                                fontSize = 15.sp
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                AssistantChip(stringResource(R.string.jarvis_mood_relax)) {
+                                    handleInput("hudba na relax")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_mood_workout)) {
+                                    handleInput("hudba na cvicenie")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_mood_party)) {
+                                    handleInput("hudba na party")
+                                }
+                            }
+                            Spacer(Modifier.height(8.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                AssistantChip(stringResource(R.string.jarvis_chip_next_song)) {
+                                    handleInput("dalsia pesnicka")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_chip_recommend)) {
+                                    handleInput("odporuc hudbu")
+                                }
+                            }
                         }
-                        AssistantChip(stringResource(R.string.jarvis_mood_comedy)) {
-                            execute(VoiceCommand.Search("comedy"), "comedy")
+                        AssistantContext.YOUTUBE -> {
+                            Text(
+                                stringResource(R.string.jarvis_assistant_youtube_picks),
+                                fontSize = 15.sp
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                AssistantChip(stringResource(R.string.jarvis_chip_recommend)) {
+                                    handleInput("odporuc video")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_chip_next_video)) {
+                                    handleInput("dalsie video")
+                                }
+                            }
                         }
-                    }
-                    Spacer(Modifier.height(8.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        AssistantChip(stringResource(R.string.jarvis_mood_fairy)) {
-                            execute(VoiceCommand.Search("rozprávka"), "rozprávka")
-                        }
-                        AssistantChip(stringResource(R.string.jarvis_mood_christmas)) {
-                            execute(VoiceCommand.Search("vianočný"), "vianočný")
+                        AssistantContext.APP -> {
+                            Text(
+                                stringResource(R.string.jarvis_assistant_tonight),
+                                fontSize = 15.sp
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                AssistantChip(stringResource(R.string.jarvis_mood_action)) {
+                                    execute(VoiceCommand.Search("action"), "action")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_mood_comedy)) {
+                                    execute(VoiceCommand.Search("comedy"), "comedy")
+                                }
+                            }
+                            Spacer(Modifier.height(8.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                AssistantChip(stringResource(R.string.jarvis_mood_fairy)) {
+                                    execute(VoiceCommand.Search("rozprávka"), "rozprávka")
+                                }
+                                AssistantChip(stringResource(R.string.jarvis_mood_christmas)) {
+                                    execute(VoiceCommand.Search("vianočný"), "vianočný")
+                                }
+                            }
                         }
                     }
                     Spacer(Modifier.height(12.dp))
@@ -830,6 +1012,7 @@ fun JarvisVoiceHost(
                 TextButton(onClick = {
                     stopListening()
                     showPanel = false
+                    if (panelOnly) onClose?.invoke()
                 }) {
                     Text(stringResource(R.string.jarvis_voice_close))
                 }

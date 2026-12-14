@@ -504,9 +504,15 @@ fun AppRoot(vm: PlayerViewModel) {
             is LinkTarget.Search -> {
                 playerOpen = false
                 nav.navigate(SEARCH_ROUTE) { launchSingleTop = true }
-                // The page asks for the cursor only once it's listening; a request before that was lost.
-                kotlinx.coroutines.withTimeoutOrNull(3_000) { com.opentune.ui.search.SearchFocus.requests.subscriptionCount.first { it > 0 } }
-                com.opentune.ui.search.SearchFocus.request()
+                if (link.query.isNotBlank()) {
+                    // Jarvis assistant search: the Search page runs it as
+                    // soon as it composes (the flow holds it until then).
+                    com.opentune.ui.search.SearchFocus.pendingQuery.value = link.query
+                } else {
+                    // The page asks for the cursor only once it's listening; a request before that was lost.
+                    kotlinx.coroutines.withTimeoutOrNull(3_000) { com.opentune.ui.search.SearchFocus.requests.subscriptionCount.first { it > 0 } }
+                    com.opentune.ui.search.SearchFocus.request()
+                }
             }
             is LinkTarget.ShuffleLiked -> {
                 vm.player.connected.first { it }

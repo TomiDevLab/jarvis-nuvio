@@ -39,7 +39,8 @@ sealed interface LinkTarget {
     /** The app icon's shortcuts (see [LauncherShortcuts]). */
     data object ShuffleLiked : LinkTarget
     data object ShuffleDownloads : LinkTarget
-    data object Search : LinkTarget
+    /** Open Search, running [query] at once when it is not blank. */
+    data class Search(val query: String = "") : LinkTarget
 }
 
 /**
@@ -124,7 +125,7 @@ object Links {
         when (intent.action) {
             ACTION_SHUFFLE_LIKED -> { _incoming.value = LinkTarget.ShuffleLiked; return }
             ACTION_SHUFFLE_DOWNLOADS -> { _incoming.value = LinkTarget.ShuffleDownloads; return }
-            ACTION_SEARCH -> { _incoming.value = LinkTarget.Search; return }
+            ACTION_SEARCH -> { _incoming.value = LinkTarget.Search(); return }
         }
         if (intent.action == MediaStore.INTENT_ACTION_MEDIA_PLAY_FROM_SEARCH) {
             _incoming.value = LinkTarget.PlaySearch(intent.getStringExtra(SearchManager.QUERY).orEmpty())
@@ -166,5 +167,19 @@ object Links {
 
     fun consumed() {
         _incoming.value = null
+    }
+
+    /**
+     * Nuvio Jarvis assistant (same process, app module): play the best
+     * match for [query] ("pusti pesnicku X", music moods), or open Search
+     * with [query] already running ("hladaj v hudbe X"). The assistant
+     * panel itself lives in the app module; Music only receives these.
+     */
+    fun playSearch(query: String) {
+        _incoming.value = LinkTarget.PlaySearch(query)
+    }
+
+    fun searchFor(query: String) {
+        _incoming.value = LinkTarget.Search(query)
     }
 }

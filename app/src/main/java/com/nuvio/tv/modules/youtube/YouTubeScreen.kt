@@ -133,6 +133,9 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     var queryText by remember { mutableStateOf("") }
     var searchQuery by remember { mutableStateOf<String?>(null) }
     var selected by remember { mutableStateOf<YtVideo?>(null) }
+    // Videos opened before the current one, for the assistant's
+    // "predchadzajuce video" (previous video).
+    var videoStack by remember { mutableStateOf<List<YtVideo>>(emptyList()) }
     // True fullscreen in the detail hides this header too.
     var detailFullscreen by remember { mutableStateOf(false) }
     var selectedPlaylistId by remember { mutableStateOf<String?>(null) }
@@ -143,8 +146,17 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
         val q = jarvisYoutubeQuery ?: return@LaunchedEffect
         com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubeQuery.value = null
         selected = null
-        queryText = q
-        searchQuery = q
+        videoStack = emptyList()
+        if (q.isBlank()) {
+            // "Odporuc video": back to the home feed recommendations.
+            tab = YtTab.HOME
+            queryText = ""
+            searchQuery = null
+            selectedPlaylistId = null
+        } else {
+            queryText = q
+            searchQuery = q
+        }
     }
     var videos by remember { mutableStateOf<List<YtVideo>>(emptyList()) }
     var loading by remember { mutableStateOf(false) }
@@ -216,7 +228,69 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
         runCatching { store.addToHistory(video) }
         // Statistics counter hook (no-op unless activity tracking is on).
         YouTubeStatsHook.recordOpen(context, video)
+        selected?.let { if (it.id != video.id) videoStack = videoStack + it }
         selected = video
+    }
+
+    // Jarvis assistant: "pusti video X" plays the best search match; with
+    // no match the search results show instead of a silent failure.
+    val jarvisPlayQuery by com.nuvio.tv.jarvis.voice.VoiceSearchBridge
+        .pendingYoutubePlayQuery.collectAsState()
+    LaunchedEffect(jarvisPlayQuery) {
+        val q = jarvisPlayQuery ?: return@LaunchedEffect
+        com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubePlayQuery.value = null
+        loading = true
+        runCatching { api.search(q) }
+            .onSuccess { results ->
+                val first = results.firstOrNull()
+                if (first != null) {
+                    openVideo(first)
+                } else {
+                    selected = null
+                    videos = results
+                    queryText = q
+                    searchQuery = q
+                }
+            }
+            .onFailure {
+                error = it.message
+                selected = null
+                queryText = q
+                searchQuery = q
+            }
+        loading = false
+    }
+
+    // Jarvis assistant playback: play/pause/next related/seek go to the
+    // open detail's player; previous pops the video stack; on the list,
+    // play/next open the first video.
+    var detailCommandHandler by remember {
+        mutableStateOf<((com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand) -> Unit)?>(null)
+    }
+    val jarvisCommand by com.nuvio.tv.jarvis.voice.VoiceSearchBridge
+        .pendingYoutubeCommand.collectAsState()
+    LaunchedEffect(jarvisCommand) {
+        val cmd = jarvisCommand ?: return@LaunchedEffect
+        com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubeCommand.value = null
+        when (cmd) {
+            com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.PREVIOUS -> {
+                val previous = videoStack.lastOrNull()
+                if (previous != null) {
+                    videoStack = videoStack.dropLast(1)
+                    selected = previous
+                }
+            }
+            else -> {
+                val handler = detailCommandHandler
+                if (selected != null && handler != null) {
+                    handler(cmd)
+                } else if (cmd == com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.PLAY ||
+                    cmd == com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.NEXT_RELATED
+                ) {
+                    videos.firstOrNull()?.let { openVideo(it) }
+                }
+            }
+        }
     }
 
     // Narrow (phone) screens cannot fit Domov + YouTube + search in one row:
@@ -232,6 +306,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     // header Domov pill is the only "Domov" and leaves the module.
     fun openYouTubeHome() {
         selected = null
+        videoStack = emptyList()
         tab = YtTab.HOME
         searchQuery = null
         queryText = ""
@@ -286,6 +361,25 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                     onSearch = ::submitSearch,
                     modifier = Modifier.weight(1f)
                 )
+                Spacer(Modifier.width(8.dp))
+            } else {
+                Spacer(Modifier.weight(1f))
+            }
+            // Jarvis assistant, in the header flow: the floating head is
+            // hidden on YouTube so it never covers the list, detail or
+            // bottom navigation. Voice + text commands work from here
+            // (and from the TV remote microphone).
+            Box(
+                Modifier.size(40.dp).clip(CircleShape).background(YtChip)
+                    .clickable {
+                        com.nuvio.tv.jarvis.voice.JarvisAssistantBridge.requestListening()
+                    },
+                contentAlignment = Alignment.Center
+            ) {
+                com.nuvio.tv.ui.components.JarvisLogo(
+                    modifier = Modifier.size(30.dp),
+                    contentDescription = stringResource(R.string.jarvis_assistant_title)
+                )
             }
         }
         if (isNarrowScreen) {
@@ -308,6 +402,7 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 onBackToList = { closeDetail() },
                 onOpenVideo = ::openVideo,
                 onFullscreenChange = { detailFullscreen = it },
+                onRegisterCommandHandler = { detailCommandHandler = it },
                 modifier = Modifier.weight(1f)
             )
             return@Column
@@ -709,6 +804,9 @@ private fun YouTubeDetail(
     onBackToList: () -> Unit,
     onOpenVideo: (YtVideo) -> Unit,
     onFullscreenChange: (Boolean) -> Unit = {},
+    onRegisterCommandHandler: (
+        ((com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand) -> Unit)?
+    ) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -1071,6 +1169,7 @@ private fun YouTubeDetail(
         }
         controlsVisible = true
     }
+
     fun seekBy(deltaMs: Long) {
         val active = player ?: return
         runCatching {
@@ -1080,6 +1179,29 @@ private fun YouTubeDetail(
         }
         ended = false
         controlsVisible = true
+    }
+    // Jarvis assistant commands for this player (registered with the
+    // screen, which routes them here while a detail is open). Re-registered
+    // when the related list arrives so "dalsie video" knows the next one.
+    DisposableEffect(player, nextVideo) {
+        onRegisterCommandHandler { cmd ->
+            val active = player
+            when (cmd) {
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.PLAY ->
+                    runCatching { active?.play() }
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.PAUSE ->
+                    runCatching { active?.pause() }
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.NEXT_RELATED ->
+                    nextVideo?.let { onOpenVideo(it) }
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.SEEK_BACK ->
+                    seekBy(-10_000)
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.SEEK_FORWARD ->
+                    seekBy(10_000)
+                com.nuvio.tv.jarvis.voice.YoutubeAssistantCommand.PREVIOUS -> Unit
+            }
+            controlsVisible = true
+        }
+        onDispose { onRegisterCommandHandler(null) }
     }
     fun enterPip() {
         val act = activity ?: return

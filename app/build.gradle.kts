@@ -587,6 +587,8 @@ val downloadAudioSyncRuntime by tasks.registering {
 dependencies {
     implementation(project(":vpn-android"))
     // Music module: complete OpenTune app as a library (opentune/ subtree).
+    // OpenTune core: Settings -> Accounts reads the real Music sign-in state.
+    implementation(project(":core"))
     implementation(project(":opentune-app")) {
         // InnerTubeX brings stock quickjs-kt; the host ships its own fork
         // (libs/quickjs-kt-android-1.0.5-nuvio.aar) with the same classes/.so.

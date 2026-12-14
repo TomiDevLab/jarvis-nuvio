@@ -113,7 +113,10 @@ internal fun UpdateBanner(
         state.downloadedApkPath != null -> stringResource(R.string.update_download_complete)
         else -> stringResource(R.string.update_available)
     }
+    // Distinct identity: with official Nuvio / an old copy also installed,
+    // the banner must say plainly that this update is Nuvio Jarvis only.
     val updateLabel = listOfNotNull(
+        "Nuvio Jarvis",
         update.tag,
         update.assetSizeBytes?.takeUnless { isInstalledUpdate }?.let { Formatter.formatShortFileSize(context, it) }
     ).joinToString(separator = " • ")

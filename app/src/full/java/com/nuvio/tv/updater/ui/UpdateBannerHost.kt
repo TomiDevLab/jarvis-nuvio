@@ -119,9 +119,8 @@ fun UpdateBannerHost(
         )
     }
 
-    state.legacyCopyPackage?.let { legacy ->
-        UpdateMigrationDialog(legacyPackage = legacy, onDismiss = onDismissMigration)
-    }
+    // No old-copy/migration dialog: official Nuvio, an old copy and
+    // Nuvio Jarvis coexist; updates target only Nuvio Jarvis.
 
     if (state.showUnknownSourcesDialog) {
         UpdateUnknownSourcesDialog(

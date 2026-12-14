@@ -1859,7 +1859,7 @@
     <string name="cd_expand_sidebar">Rozbaliť bočný panel</string>
 
     <string name="update_checking">Kontroluje sa dostupnosť aktualizácií…</string>
-    <string name="update_download_complete">Sťahovanie dokončené. Pripravené na inštaláciu.</string>
+    <string name="update_download_complete">Stiahnuté. Inštaluje sa len do Nuvio Jarvis.</string>
     <string name="update_up_to_date">Systém je aktuálny. Najnovšie zmeny:</string>
     <string name="update_close">Zavrieť</string>
     <string name="update_open_settings">Otvoriť Nastavenia</string>
@@ -3150,7 +3150,7 @@
     <string name="custom_server_save_failed">Nepodarilo sa uložiť konfiguráciu servera.</string>
     <string name="custom_server_session_clear_failed">Nepodarilo sa bezpečne vymazať aktuálnu reláciu. Server nebol zmenený.</string>
     <string name="custom_server_restart_failed">Server bol uložený, ale aplikáciu sa nepodarilo automaticky reštartovať. Reštartujte ju manuálne.</string>
-    <string name="update_available">K dispozícii je aktualizácia</string>
+    <string name="update_available">Aktualizácia len pre Nuvio Jarvis, ostatné kópie sa nemenia</string>
     <string name="update_downloading_progress">Sťahuje sa %1$d%%</string>
     <string name="update_preparing_download">Pripravuje sa sťahovanie</string>
     <string name="update_release_notes">Poznámky k vydaniu</string>

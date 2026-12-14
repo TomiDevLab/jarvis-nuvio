@@ -1563,12 +1563,12 @@ private fun LiveTvGuideScreenBody(
                     val programAreaWidth: Dp? = if (gridWidthPx <= 0) null
                         else with(androidx.compose.ui.platform.LocalDensity.current) { gridWidthPx.toDp() } - channelColWidth
                     // Tight rows so at least 8 channels fit even with the info panel and preview on.
-                    val rowHeight = if (compactGuide) maxOf(guideRowHeight(settings), 58.dp) else guideRowHeight(settings)
+                    val rowHeight = if (compactGuide) maxOf(guideRowHeight(settings), 96.dp) else guideRowHeight(settings)
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(34.dp * guideScale(settings).coerceAtLeast(1f))
-                            .padding(end = 24.dp, bottom = 4.dp),
+                            .padding(end = if (compactGuide) 0.dp else 24.dp, bottom = 4.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         // Date and time above the channels (like TiviMate), or the Unassigned filter.
@@ -1642,7 +1642,7 @@ private fun LiveTvGuideScreenBody(
                         modifier = Modifier
                             .weight(1f)
                             .fillMaxWidth()
-                            .padding(end = 24.dp, bottom = 12.dp)
+                            .padding(end = if (compactGuide) 0.dp else 24.dp, bottom = 12.dp)
                             .focusRequester(gridFocus)
                             .focusRequester(contentFocus)
                             .onFocusChanged {
@@ -3382,6 +3382,103 @@ private fun GuideRow(
 ) {
     val windowEnd = windowStart + guideWindowMs(settings)
     val cellShape = RoundedCornerShape(liveCorner())
+    if (compact) {
+        // Phone: ONE column. The old channel-cell + EPG-cell split truncated
+        // both sides; now the channel header and Teraz/Ďalej each get the
+        // full width and wrap to two lines instead of being cut off.
+        val current = programs.firstOrNull { now >= it.startMs && now < it.stopMs }
+        val next = programs.firstOrNull { it.startMs > now }
+        val colors = liveCellColors(focused = focusColumn != null || nameFocused, idle = guideSurface())
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(rowHeight)
+                .padding(vertical = 2.dp)
+                .graphicsLayer { alpha = if (visible == false) 0.45f else 1f }
+                .glassTile(
+                    colors.background,
+                    if (isPlaying && settings.markPlayingChannel) NuvioTheme.colors.Error
+                    else if (colors.border == Color.Transparent) GuideGlassEdge else colors.border,
+                    cellShape,
+                    edgeWidth = if (focusColumn != null || nameFocused || isPlaying) 2.dp else 1.dp
+                )
+                .then(if (onToggleVisibility != null) Modifier.clickable(onClick = onToggleVisibility)
+                    else if (onTap != null) Modifier.clickable(onClick = onTap) else Modifier)
+                .padding(horizontal = 10.dp, vertical = 6.dp),
+            verticalArrangement = Arrangement.Center
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                if (settings.showChannelLogos) {
+                    ChannelLogo(channel.logo, backup = channel.logoBackup, size = 26.dp, name = channelName)
+                    Spacer(Modifier.width(8.dp))
+                }
+                LiveText(
+                    channelName,
+                    modifier = Modifier.weight(1f),
+                    color = colors.text, size = 15.sp,
+                    weight = if (isPlaying) FontWeight.Bold else FontWeight.SemiBold,
+                    maxLines = 1
+                )
+                if (quality != null && visible == null) {
+                    LiveText(
+                        quality,
+                        modifier = Modifier
+                            .border(1.dp, NuvioTheme.colors.TextTertiary, RoundedCornerShape(3.dp))
+                            .padding(horizontal = 3.dp),
+                        color = NuvioTheme.colors.TextSecondary, size = 9.sp, weight = FontWeight.Bold
+                    )
+                    Spacer(Modifier.width(4.dp))
+                }
+                if (isFavorite) {
+                    Icon(
+                        imageVector = Icons.Default.Star, contentDescription = null,
+                        tint = NuvioTheme.colors.Rating, modifier = Modifier.size(14.dp)
+                    )
+                }
+                if (visible != null) {
+                    Spacer(Modifier.width(6.dp))
+                    Icon(
+                        imageVector = if (visible) Icons.Default.Visibility else Icons.Default.VisibilityOff,
+                        contentDescription = if (visible) "Shown" else "Hidden",
+                        tint = if (visible) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextTertiary,
+                        modifier = Modifier.size(18.dp)
+                    )
+                }
+            }
+            Spacer(Modifier.height(3.dp))
+            if (current == null && next == null) {
+                LiveText(
+                    stringResource(R.string.livetv_epg_unavailable),
+                    color = NuvioTheme.colors.TextTertiary, size = 13.sp, maxLines = 2,
+                    modifier = Modifier.fillMaxWidth()
+                )
+            } else {
+                if (current != null) {
+                    LiveText(
+                        stringResource(R.string.livetv_epg_now) + "  " +
+                            formatRange(current.startMs, current.stopMs, settings.use24HourClock) + "  ·  " +
+                            titleMarks(current.titleForGuide(englishEvent)).title,
+                        color = colors.text, size = 13.sp, weight = FontWeight.SemiBold,
+                        maxLines = 2, modifier = Modifier.fillMaxWidth()
+                    )
+                    ProgressBar(
+                        fraction = ((now - current.startMs).toFloat() / (current.stopMs - current.startMs).coerceAtLeast(1)).coerceIn(0f, 1f),
+                        modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp)
+                    )
+                }
+                if (next != null) {
+                    LiveText(
+                        stringResource(R.string.livetv_epg_next) + "  " +
+                            formatClock(next.startMs, settings.use24HourClock) + "  ·  " +
+                            titleMarks(next.titleForGuide(englishEvent)).title,
+                        color = NuvioTheme.colors.TextSecondary, size = 12.sp,
+                        maxLines = 2, modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+        }
+        return
+    }
     Row(
         modifier = Modifier
             .fillMaxWidth()

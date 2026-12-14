@@ -62,8 +62,9 @@ object ApkInstaller {
             Log.w("UpdateInstall", "Refusing update: APK package ${archive.packageName} != ${context.packageName}")
             throw IllegalStateException(
                 "Aktualizácia patrí inej aplikácii (${archive.packageName} ${archive.versionName}), " +
-                    "nainštalovaná je ${context.packageName}. Súbor sa zahodí a stiahne znova; " +
-                    "ak to nepomôže, nainštaluj najnovšiu verziu ručne cez Downloader 2512880 a starú kópiu potom odinštaluj."
+                    "táto aplikácia je Nuvio Jarvis (${context.packageName}). " +
+                    "Oficiálna Nuvio ani stará kópia sa nemenia a netreba nič odinštalovať. " +
+                    "Súbor sa zahodí; skús aktualizáciu stiahnuť znova."
             )
         }
         val installed = pm.getPackageInfo(context.packageName, flags)

@@ -2639,7 +2639,7 @@
     <string name="layout_selection_continue">Continue</string>
 
     <string name="update_title">App Update</string>
-    <string name="update_available">Update available</string>
+    <string name="update_available">Update for Nuvio Jarvis only, other copies stay untouched</string>
     <string name="update_downloading">Downloading update</string>
     <string name="update_download">Download</string>
     <string name="update_downloading_ellipsis">Downloading…</string>
@@ -2709,7 +2709,7 @@
 
     <string name="update_checking">Checking for updates…</string>
     <string name="update_waiting_for_stable">You’ll receive the next stable release when it becomes available</string>
-    <string name="update_download_complete">Download complete. Ready to install.</string>
+    <string name="update_download_complete">Downloaded. Installs into Nuvio Jarvis only.</string>
     <string name="update_ready_closes">Download complete. The app closes while the update installs, which can take a minute. Open it again afterwards.</string>
     <string name="update_ready_closes_and_reopens">Download complete. The app closes while the update installs and opens again by itself, which can take a minute.</string>
     <string name="update_installed_automatically">Updated automatically while the device was idle</string>

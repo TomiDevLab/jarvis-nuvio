@@ -61,6 +61,7 @@ import androidx.compose.ui.res.stringResource
 import com.nuvio.tv.R
 import com.nuvio.tv.ui.util.localizeEpisodeTitle
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 
 @Composable
 internal fun StreamSourcesSidePanel(
@@ -269,10 +270,13 @@ internal fun StreamSourcesSidePanel(
         streamListState.scrollToItem(0)
     }
 
+    // Phones are narrower than the TV side panel: full width there, so rows
+    // stay readable instead of being cut off at 520dp.
+    val panelWidthDp = minOf(520, LocalConfiguration.current.screenWidthDp)
     Box(
         modifier = modifier
             .fillMaxHeight()
-            .width(520.dp)
+            .width(panelWidthDp.dp)
             .clip(RoundedCornerShape(topStart = NuvioTheme.spacing.lg, bottomStart = NuvioTheme.spacing.lg))
             .background(NuvioTheme.colors.BackgroundElevated)
     ) {

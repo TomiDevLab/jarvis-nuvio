@@ -199,20 +199,14 @@ class UpdateViewModel @Inject constructor(
             context.getString(R.string.update_latest_version)
         }
 
-    // One-time migration: builds before the own applicationId used com.nuvio.livetv, so
-    // the current app installs beside that copy instead of updating it. Explain once:
-    // sign in through Nuvio here (sync restores library/settings), then uninstall the old copy.
+    // Official Nuvio, an old copy and Nuvio Jarvis may coexist on purpose.
+    // The updater only ever targets this app's own package
+    // (com.tomidevlab.nuviojarvis, enforced in ApkInstaller.verifyUpdateApk);
+    // other copies are ignored — no migration/uninstall dialog, ever.
     private suspend fun detectLegacyCopy() {
-        if (context.packageName != "com.tomidevlab.nuviojarvis") return
-        if (updatePreferences.migrationNoticeShown.first()) return
-        val legacy = listOf(
-            "com.nuvio.livetv",
-            "com.tomidevlab.nuviojarvis.playstore",
-            "com.tomidevlab.nuviojarvis.test"
-        ).firstOrNull { pkg ->
-            runCatching { context.packageManager.getPackageInfo(pkg, 0) }.isSuccess
-        } ?: return
-        _uiState.update { it.copy(legacyCopyPackage = legacy) }
+        if (!updatePreferences.migrationNoticeShown.first()) {
+            updatePreferences.setMigrationNoticeShown()
+        }
     }
 
     fun dismissMigrationNotice() {
@@ -349,10 +343,12 @@ class UpdateViewModel @Inject constructor(
         if (!apkFile.exists()) {
             _uiState.update {
                 it.copy(
+                    downloadedApkPath = null,
                     errorMessage = context.getString(R.string.update_error_apk_missing),
                     showBanner = true
                 )
             }
+            viewModelScope.launch { downloadStore.clear() }
             return
         }
 
@@ -378,9 +374,16 @@ class UpdateViewModel @Inject constructor(
                 .onFailure { error ->
                     if (error is IllegalStateException) {
                         // Wrong package/signature/version: never fall back, that would
-                        // install the update as a separate new app.
+                        // install the update as a separate new app. Discard the file
+                        // so the banner's Retry downloads a fresh copy instead of
+                        // looping forever on the same bad APK.
+                        downloadStore.clear()
                         _uiState.update {
-                            it.copy(errorMessage = error.message, showBanner = true)
+                            it.copy(
+                                downloadedApkPath = null,
+                                errorMessage = error.message,
+                                showBanner = true
+                            )
                         }
                     } else {
                         Log.w(TAG, "Session install failed, falling back to the system installer", error)
@@ -413,8 +416,14 @@ class UpdateViewModel @Inject constructor(
         runCatching { ApkInstaller.launchSystemInstaller(context, apkFile) }
             .onFailure { error ->
                 Log.w(TAG, "System installer failed", error)
+                // Identity mismatch: discard so Retry re-downloads (see above).
+                if (error is IllegalStateException) {
+                    viewModelScope.launch { downloadStore.clear() }
+                }
                 _uiState.update {
                     it.copy(
+                        downloadedApkPath = if (error is IllegalStateException) null
+                        else it.downloadedApkPath,
                         errorMessage = error.message
                             ?: context.getString(R.string.update_error_download_failed),
                         showBanner = true

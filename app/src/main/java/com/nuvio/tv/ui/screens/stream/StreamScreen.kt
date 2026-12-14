@@ -47,6 +47,7 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.AbsoluteAlignment
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
@@ -484,12 +485,15 @@ fun StreamScreen(
                 modifier = Modifier.fillMaxSize()
             )
         } else {
-            // Content overlay
+            // Content overlay. On a narrow (phone portrait) screen the old
+            // 40/60 split squeezed stream rows into an unreadable vertical
+            // strip, so compact is a single full-width column instead.
+            val compactWidth = LocalConfiguration.current.screenWidthDp < 700
             Row(
                 modifier = Modifier.fillMaxSize()
             ) {
-                // Left side - Title/Logo (centered vertically)
-                LeftContentSection(
+                // Left side - Title/Logo (centered vertically), wide screens only
+                if (!compactWidth) LeftContentSection(
                     title = uiState.title,
                     logo = uiState.logo,
                     isEpisode = uiState.isEpisode,
@@ -578,8 +582,10 @@ fun StreamScreen(
                     onRetry = { viewModel.onEvent(StreamScreenEvent.OnRetry) },
                     onExpandStreams = { viewModel.expandFilteredStreamsIfNeeded() },
                     hazeState = streamHazeState,
+                    compact = compactWidth,
+                    compactTitle = if (compactWidth) uiState.title else null,
                     modifier = Modifier
-                        .weight(0.6f)
+                        .weight(if (compactWidth) 1f else 0.6f)
                         .fillMaxHeight()
                 )
             }
@@ -851,6 +857,8 @@ private fun RightStreamSection(
     onRetry: () -> Unit,
     onExpandStreams: () -> Unit = {},
     hazeState: HazeState?,
+    compact: Boolean = false,
+    compactTitle: String? = null,
     modifier: Modifier = Modifier
 ) {
     val isRtl = isRtlLayout()
@@ -941,8 +949,14 @@ private fun RightStreamSection(
     }
 
     Column(
-        modifier = modifier
-            .padding(top = NuvioTheme.spacing.xxxl, end = NuvioTheme.spacing.xxxl, bottom = NuvioTheme.spacing.xxxl)
+        modifier = modifier.padding(
+            if (compact) PaddingValues(12.dp)
+            else PaddingValues(
+                top = NuvioTheme.spacing.xxxl,
+                end = NuvioTheme.spacing.xxxl,
+                bottom = NuvioTheme.spacing.xxxl
+            )
+        )
     ) {
         androidx.compose.animation.AnimatedVisibility(
             visible = enter,
@@ -976,8 +990,21 @@ private fun RightStreamSection(
                             NuvioTheme.colors.BackgroundCard.copy(alpha = 0.5f)
                         }
                     )
-                    .padding(NuvioTheme.spacing.lg)
+                    .padding(if (compact) 12.dp else NuvioTheme.spacing.lg)
             ) {
+                if (!compactTitle.isNullOrBlank()) {
+                    Text(
+                        text = compactTitle,
+                        style = MaterialTheme.typography.titleLarge,
+                        color = NuvioTheme.colors.TextPrimary,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(bottom = NuvioTheme.spacing.sm)
+                    )
+                }
                 val headerText = if (downloadMode) {
                     stringResource(R.string.catalog_download_choose_source)
                 } else resumeText

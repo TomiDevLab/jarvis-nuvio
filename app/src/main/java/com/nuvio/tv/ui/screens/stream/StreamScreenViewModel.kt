@@ -17,6 +17,7 @@ import com.nuvio.tv.core.torrent.TorrentService
 import com.nuvio.tv.core.torrent.TorrentState
 import com.nuvio.tv.core.player.StreamAutoPlayPolicy
 import com.nuvio.tv.core.player.StreamAutoPlaySelector
+import com.nuvio.tv.core.player.StreamQualityRank
 import com.nuvio.tv.core.tracking.TrackingMediaKind
 import com.nuvio.tv.core.tracking.TrackingMediaReference
 import com.nuvio.tv.core.tracking.TrackingScrobbleCoordinator
@@ -467,7 +468,40 @@ class StreamScreenViewModel @Inject constructor(
         playerPreference: PlayerPreference,
         streamAutoPlayMode: StreamAutoPlayMode
     ): Boolean {
-        return streamAutoPlayMode != StreamAutoPlayMode.MANUAL
+        // Play (not manual Zdroje, not download) always auto-picks: a stored
+        // MANUAL mode or an unconfigured regex must never drop the user into
+        // the stream panel. The panel is only for manual selection.
+        return !manualSelection
+    }
+
+    /** Mode actually used for a Play auto-pick (see [shouldUseDirectAutoPlayFlow]). */
+    private fun effectiveAutoPlayMode(settings: com.nuvio.tv.data.local.PlayerSettings): StreamAutoPlayMode =
+        StreamAutoPlayPolicy.effectiveMode(settings, manualSelection)
+
+    /**
+     * Last-resort Play pick when the configured selector finds nothing (e.g. its
+     * source/addon filter excludes every returned stream): best CZ/SK quality
+     * across ALL sources, so Play never falls back to showing the panel while a
+     * playable stream exists.
+     */
+    private fun fallbackAutoPlayStream(
+        streams: List<com.nuvio.tv.domain.model.Stream>,
+        settings: com.nuvio.tv.data.local.PlayerSettings
+    ): com.nuvio.tv.domain.model.Stream? {
+        val playable = streams.filter { stream ->
+            !stream.isExternal() && (
+                !stream.url.isNullOrBlank() || !stream.infoHash.isNullOrBlank() ||
+                    !stream.ytId.isNullOrBlank() || stream.isDirectDebrid() ||
+                    stream.serverTarget != null || stream.isUsenet() ||
+                    stream.torrentMagnetUri() != null
+                )
+        }
+        if (playable.isEmpty()) return null
+        return StreamQualityRank.rank(
+            playable,
+            settings.streamQualityRules,
+            settings.streamLowQualityGroups
+        ).firstOrNull()
     }
 
     private fun recoverSourcesAfterNetwork() {
@@ -554,13 +588,8 @@ class StreamScreenViewModel @Inject constructor(
                 directAutoPlayModeInitializedForSession = true
             }
 
-            if (
-                playerSettings.streamAutoPlayMode == StreamAutoPlayMode.REGEX_MATCH &&
-                !StreamAutoPlayPolicy.isRegexSelectionConfigured(playerSettings.streamAutoPlayRegex)
-            ) {
-                directAutoPlayFlowEnabledForSession = false
-                autoPlayHandledForSession = true
-            }
+            // An unconfigured regex no longer disables Play auto-pick:
+            // effectiveAutoPlayMode() falls back to CZ/SK best quality.
 
             val directFlowActive = directAutoPlayFlowEnabledForSession
             var resolvedAutoPlayTarget = false
@@ -791,7 +820,7 @@ class StreamScreenViewModel @Inject constructor(
                     // Fall back to binge group alone
                     bingeAndFilename ?: bingeAndInfoHash ?: StreamAutoPlaySelector.selectAutoPlayStream(
                         streams = allStreams,
-                        mode = playerSettings.streamAutoPlayMode,
+                        mode = effectiveAutoPlayMode(playerSettings),
                         regexPattern = playerSettings.streamAutoPlayRegex,
                         source = playerSettings.streamAutoPlaySource,
                         installedAddonNames = installedAddonOrder.toSet(),
@@ -817,7 +846,7 @@ class StreamScreenViewModel @Inject constructor(
                 } else {
                     StreamAutoPlaySelector.selectAutoPlayStream(
                         streams = allStreams,
-                        mode = playerSettings.streamAutoPlayMode,
+                        mode = effectiveAutoPlayMode(playerSettings),
                         regexPattern = playerSettings.streamAutoPlayRegex,
                         source = playerSettings.streamAutoPlaySource,
                         installedAddonNames = installedAddonOrder.toSet(),
@@ -827,7 +856,7 @@ class StreamScreenViewModel @Inject constructor(
                         preferBingeGroupInSelection = persistedBingeGroup != null,
                         qualityRules = playerSettings.streamQualityRules,
                         lowQualityGroups = playerSettings.streamLowQualityGroups
-                    )
+                    ) ?: fallbackAutoPlayStream(allStreams, playerSettings)
                 }
                 if (selectedAutoPlayStream != null) {
                     resolvedAutoPlayTarget = true
@@ -1046,7 +1075,7 @@ class StreamScreenViewModel @Inject constructor(
                                 val allStreams = orderedStreams.flattenInSearchOrder()
                                 val earlyMatch = StreamAutoPlaySelector.selectAutoPlayStream(
                                     streams = allStreams,
-                                    mode = playerSettings.streamAutoPlayMode,
+                                    mode = effectiveAutoPlayMode(playerSettings),
                                     regexPattern = playerSettings.streamAutoPlayRegex,
                                     source = playerSettings.streamAutoPlaySource,
                                     installedAddonNames = installedAddonOrder.toSet(),

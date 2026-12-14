@@ -417,3 +417,13 @@ the app module), registered in `NuvioApplication.onCreate`.
   and "zahraj … na YouTube", then with AA connected open a film/YouTube
   video on the phone (audio + Slovak message, no fullscreen), disconnect
   and confirm video/fullscreen return.
+
+## Opravy zo screenshotov (14. 12. 2026)
+- Play vždy automaticky vyberie CZ/SK najlepšiu kvalitu bez panelu (aj pri uloženom
+  MANUAL/neplatnom regexe; fallback cez všetky zdroje). Panel len manuálne cez Zdroje;
+  na mobile jeden stĺpec na celú šírku, in-player Zdroje panel tiež plná šírka.
+- Live TV EPG na mobile: jeden stĺpec – kanál + Teraz/Ďalej celý text (2 riadky).
+- Aktualizácie: oficiálna Nuvio, stará kópia a Nuvio Jarvis môžu byť vedľa seba,
+  nič sa neodinštaluje. Updater mieri len na com.tomidevlab.nuviojarvis, banner
+  ukazuje „Nuvio Jarvis + verzia", žiadny migration dialóg. Zlý/chýbajúci stiahnutý
+  súbor sa zahodí, takže Retry stiahne znova namiesto zaseknutého banneru.

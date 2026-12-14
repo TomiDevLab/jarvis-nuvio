@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="livetv_back">Back</string>
+    <string name="livetv_epg_now">Now</string>
+    <string name="livetv_epg_next">Next</string>
+    <string name="livetv_epg_unavailable">EPG not available for this channel</string>
+    <string name="livetv_epg_unavailable_short">No EPG</string>
+    <string name="livetv_epg_now_next">Now / Next</string>
+</resources>

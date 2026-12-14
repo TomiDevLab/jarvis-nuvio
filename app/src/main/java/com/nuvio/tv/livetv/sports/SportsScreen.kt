@@ -3060,7 +3060,7 @@ internal fun ChannelLine(
         }
         // Highlights and replays have no logo: the team colours stand in, so no empty space for one.
         if (teams == null || !channel.logo.isNullOrBlank()) {
-            ChannelLogo(channel.logo, backup = channel.logoBackup, size = 22.dp)
+            ChannelLogo(channel.logo, backup = channel.logoBackup, size = 22.dp, name = channel.name)
             Spacer(Modifier.width(10.dp))
         }
         // Long names scroll on the highlighted line so the whole thing can be read.

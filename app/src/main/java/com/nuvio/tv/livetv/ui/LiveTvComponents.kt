@@ -456,32 +456,88 @@ internal fun focusedTextColor(focused: Boolean): Color = NuvioTheme.colors.TextP
 @Composable
 internal fun focusedSecondaryTextColor(focused: Boolean): Color = NuvioTheme.colors.TextSecondary
 
+/** Playlist logo links as Coil can actually fetch them, or null for junk values. */
+internal fun normalizeLogoUrl(raw: String?): String? {
+    var u = raw?.trim()?.trim('"', '\'')?.takeIf { it.isNotEmpty() } ?: return null
+    if (u.startsWith("//")) u = "https:$u"
+    // Many playlist logos carry literal spaces, which the fetcher rejects outright.
+    u = u.replace(" ", "%20")
+    val ok = u.startsWith("http://", true) || u.startsWith("https://", true) ||
+        u.startsWith("data:", true) || u.startsWith("file:", true) || u.startsWith("content:", true)
+    return u.takeIf { ok }
+}
+
+/** "JOJ Plus HD" -> "JP": the tile shown while a logo loads and when it never will. */
+internal fun channelInitials(name: String?): String {
+    val words = name.orEmpty().split(Regex("[^\\p{L}\\p{N}]+"))
+        .filter { it.isNotBlank() && it.lowercase() !in setOf("hd", "fhd", "uhd", "4k", "sd", "tv") }
+    val letters = words.take(2).mapNotNull { it.firstOrNull() }.joinToString("").uppercase()
+    return letters.ifBlank { "TV" }
+}
+
 /**
- * A channel logo, fitted (not cropped) into a wide box: logos are usually see-through pictures
- * of any shape. Shown as they are, with nothing behind them.
+ * A channel logo, fitted (not cropped) into a wide box on a soft plate: logos are usually
+ * see-through pictures of any shape, and a white/transparent one vanished into the glass.
+ * While it loads, and when the link is dead or missing, the channel's initials show instead
+ * of a blank rectangle. A failed primary gives way to [backup], then to the initials.
  */
 @Composable
-internal fun ChannelLogo(url: String?, size: Dp, modifier: Modifier = Modifier, backup: String? = null) {
-    // A logo that can't be loaded (a dead link, a site that refuses it) gives way to the other one.
-    var failed by remember(url) { mutableStateOf(false) }
-    val shown = when {
-        !url.isNullOrBlank() && !DeadLogos.isDead(url) && !failed -> url
-        !backup.isNullOrBlank() && backup != url && !DeadLogos.isDead(backup) -> backup
-        else -> null
-    }
+internal fun ChannelLogo(
+    url: String?,
+    size: Dp,
+    modifier: Modifier = Modifier,
+    backup: String? = null,
+    name: String? = null
+) {
+    val primary = remember(url) { normalizeLogoUrl(url) }
+    val spare = remember(backup) { normalizeLogoUrl(backup) }
+    var failed by remember(primary, spare) { mutableStateOf<Set<String>>(emptySet()) }
+    val shown = listOfNotNull(primary, spare).distinct()
+        .firstOrNull { it !in failed && !DeadLogos.isDead(it) }
+    var loaded by remember(shown) { mutableStateOf(false) }
+    val shape = RoundedCornerShape(6.dp)
     Box(
-        modifier = modifier.size(width = size * 1.6f, height = size),
+        modifier = modifier
+            .size(width = size * 1.6f, height = size)
+            .clip(shape)
+            .background(NuvioTheme.colors.BackgroundElevated.copy(alpha = 0.55f))
+            .border(1.dp, GuideGlassEdge, shape),
         contentAlignment = Alignment.Center
     ) {
+        if (!loaded) {
+            LiveText(
+                channelInitials(name),
+                color = NuvioTheme.colors.TextSecondary,
+                size = (size.value * 0.42f).coerceIn(9f, 22f).sp,
+                weight = FontWeight.ExtraBold,
+                align = TextAlign.Center
+            )
+        }
         if (shown != null) {
+            val context = androidx.compose.ui.platform.LocalContext.current
+            val density = androidx.compose.ui.platform.LocalDensity.current
+            // Decode near the box size (playlist logos are often huge) and cache by the
+            // normalized link, so the same logo is one disk entry at every size.
+            val request = remember(shown, size, density) {
+                val w = with(density) { (size * 1.6f).roundToPx() }.coerceIn(32, 512)
+                val h = with(density) { size.roundToPx() }.coerceIn(32, 512)
+                coil3.request.ImageRequest.Builder(context)
+                    .data(shown)
+                    .size(w, h)
+                    .memoryCacheKey("logo:$shown:${w}x$h")
+                    .diskCacheKey("logo:$shown")
+                    .crossfade(false)
+                    .build()
+            }
             AsyncImage(
-                model = shown,
-                contentDescription = null,
+                model = request,
+                contentDescription = name,
                 contentScale = ContentScale.Fit,
-                modifier = Modifier.fillMaxSize().padding(2.dp),
+                modifier = Modifier.fillMaxSize().padding(3.dp),
+                onSuccess = { loaded = true },
                 onError = {
                     DeadLogos.failed(shown, it.result.throwable)
-                    if (shown == url) failed = true
+                    failed = failed + shown
                 }
             )
         }

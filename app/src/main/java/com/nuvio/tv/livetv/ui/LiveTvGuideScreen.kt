@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -66,6 +67,7 @@ import androidx.compose.material.icons.filled.FilterAlt
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.PhoneAndroid
 import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
@@ -923,7 +925,8 @@ private fun LiveTvGuideScreenBody(
             if (!fullscreen) focusGroups()
         }
     }
-    BackHandler(enabled = !sidebarExpanded) {
+    // One Back path for the remote/system Back and the visible Späť button in the header.
+    fun goBack() {
         when {
             column == GuideColumn.PROGRAM -> {
                 column = GuideColumn.CHANNEL
@@ -946,6 +949,7 @@ private fun LiveTvGuideScreenBody(
             else -> openSidebar()
         }
     }
+    BackHandler(enabled = !sidebarExpanded) { goBack() }
 
     fun findInNuvio(program: EpgProgram, channel: LiveChannel?) {
         // One clear match: its page in Nuvio. Otherwise search (for a series with a
@@ -1009,11 +1013,12 @@ private fun LiveTvGuideScreenBody(
     val browsingGroups = groupsOpen && !gridFocused
     val playingChannel = viewModel.shownChannel(playback.channelKey)
     val headerChannel = if (browsingGroups && playingChannel != null) playingChannel else focusedChannel
-    val headerBlock = if (browsingGroups && playingChannel != null) {
-        val headerPrograms = if (playingChannel.key == focusedChannel?.key) focusedPrograms
-        else rememberGuidePrograms(playingChannel, (displayPrograms[playingChannel.key] ?: programs[playingChannel.key]).orEmpty(), now, settings.epgPastHours)
-        blockAt(headerPrograms, now)
-    } else focusedBlock
+    val headerPrograms = if (browsingGroups && playingChannel != null && playingChannel.key != focusedChannel?.key) {
+        rememberGuidePrograms(playingChannel, (displayPrograms[playingChannel.key] ?: programs[playingChannel.key]).orEmpty(), now, settings.epgPastHours)
+    } else focusedPrograms
+    val headerBlock = if (browsingGroups && playingChannel != null) blockAt(headerPrograms, now) else focusedBlock
+    // The next listed show after what's on now (for the header's Ďalej line).
+    val headerNext = headerPrograms.firstOrNull { it.startMs > now && it.startMs >= (headerBlock?.stopMs ?: now) }
     val headerProgramKey = headerChannel?.key to headerBlock?.program?.startMs
     val headerPoster by androidx.compose.runtime.produceState<String?>(initialValue = null, headerProgramKey, headerBlock?.program?.channelNameSchedule) {
         value = null
@@ -1363,8 +1368,12 @@ private fun LiveTvGuideScreenBody(
                     else Modifier
                 )
         ) {
+            // Visible Back + Jarvis AI in the header flow (the floating AI head is hidden
+            // on Live TV, so it never covers channel rows; see MainActivity).
+            GuideTopBar(onBack = { goBack() }, onDown = { runCatching { gridFocus.requestFocus() } })
             // ---------------------------------------------------------------- header
             GuideHeader(
+                nextProgram = headerNext,
                 channel = headerChannel,
                 channelName = headerChannel?.let(::guideChannelName).orEmpty(),
                 englishEvent = headerChannel?.key in presentation.eventLabels ||
@@ -1547,11 +1556,13 @@ private fun LiveTvGuideScreenBody(
                 Column(modifier = if (compactGuide && groupsOpen) Modifier.width(0.dp).fillMaxHeight() else Modifier.weight(1f).fillMaxHeight()) {
                     // ---------------------------------------------------------------- time ruler
                     val dayLabels = rememberGuideDayLabels()
-                    val channelColWidth = channelColumnWidth(settings)
+                    // On a phone the full channel column starved the EPG area to a sliver:
+                    // cap it and show Teraz/Ďalej text instead of the timeline (GuideRow).
+                    val channelColWidth = if (compactGuide) minOf(channelColumnWidth(settings), 150.dp) else channelColumnWidth(settings)
                     val programAreaWidth: Dp? = if (gridWidthPx <= 0) null
                         else with(androidx.compose.ui.platform.LocalDensity.current) { gridWidthPx.toDp() } - channelColWidth
                     // Tight rows so at least 8 channels fit even with the info panel and preview on.
-                    val rowHeight = guideRowHeight(settings)
+                    val rowHeight = if (compactGuide) maxOf(guideRowHeight(settings), 58.dp) else guideRowHeight(settings)
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1575,11 +1586,19 @@ private fun LiveTvGuideScreenBody(
                             }
                         }
                         BoxWithConstraints(modifier = Modifier.weight(1f).fillMaxHeight()) {
+                            if (compactGuide) {
+                                LiveText(
+                                    stringResource(R.string.livetv_epg_now_next),
+                                    color = NuvioTheme.colors.TextSecondary,
+                                    size = 13.sp, weight = FontWeight.SemiBold,
+                                    modifier = Modifier.align(Alignment.CenterStart).padding(start = 6.dp)
+                                )
+                            }
                             val w = maxWidth
                             // The next day starts in view: a tag at midnight ("Tomorrow · Fri").
                             val midnight = nextMidnight(windowStart)
                             val showMidnight = midnight < windowStart + guideWindowMs(settings)
-                            for (i in 0 until (guideWindowMs(settings) / SLOT_MS).toInt()) {
+                            for (i in 0 until if (compactGuide) 0 else (guideWindowMs(settings) / SLOT_MS).toInt()) {
                                 val t = windowStart + i * SLOT_MS
                                 if (showMidnight && t == midnight) continue
                                 LiveText(
@@ -1593,7 +1612,7 @@ private fun LiveTvGuideScreenBody(
                                 )
                             }
                             // The current time at the right end (past the last time label).
-                            LiveText(
+                            if (!compactGuide) LiveText(
                                 formatClock(now, settings.use24HourClock),
                                 modifier = Modifier
                                     .align(Alignment.CenterEnd)
@@ -1604,7 +1623,7 @@ private fun LiveTvGuideScreenBody(
                                 size = (14f * guideScale(settings)).sp,
                                 weight = FontWeight.Bold
                             )
-                            if (showMidnight) {
+                            if (showMidnight && !compactGuide) {
                                 LiveTag(
                                     dayLabels.midnightBadge(midnight, now),
                                     NuvioTheme.colors.FocusBackground,
@@ -1949,7 +1968,8 @@ private fun LiveTvGuideScreenBody(
                                         if (it.height != gridHeightPx) gridHeightPx = it.height
                                     },
                                     contentPadding = PaddingValues(bottom = endPadding),
-                                    userScrollEnabled = false
+                                    // Touch scrolling on a phone; D-pad drives it on TV.
+                                    userScrollEnabled = compactGuide
                                 ) {
                                     itemsIndexed(channels, key = { _, c -> c.key }) { index, ch ->
                                         androidx.compose.runtime.CompositionLocalProvider(LocalGuideScale provides guideScale(settings)) { GuideRow(
@@ -1988,12 +2008,19 @@ private fun LiveTvGuideScreenBody(
                                                 ?: recordingUntil[com.nuvio.tv.livetv.model.ChannelPlacement.baseKeyOf(ch.key)],
                                             scheduledStarts = (scheduledStarts[ch.key]
                                                 ?: scheduledStarts[com.nuvio.tv.livetv.model.ChannelPlacement.baseKeyOf(ch.key)]).orEmpty(),
-                                            programAreaWidth = programAreaWidth
+                                            programAreaWidth = programAreaWidth,
+                                            compact = compactGuide,
+                                            onTap = if (compactGuide && !visibilityMode && !reorderActive && !copyPickMode && !favoritesMode) ({
+                                                row = index
+                                                column = GuideColumn.CHANNEL
+                                                nameFocus = false
+                                                playChannel(ch)
+                                            }) else null
                                         ) }
                                     }
                                 }
                                 // "Now" line across the program area (can be hidden in settings).
-                                if (settings.showNowLine && now in windowStart until windowStart + guideWindowMs(settings)) {
+                                if (!compactGuide && settings.showNowLine && now in windowStart until windowStart + guideWindowMs(settings)) {
                                     BoxWithConstraints(
                                         modifier = Modifier
                                             .fillMaxSize()
@@ -2955,12 +2982,84 @@ private fun channelNameScheduleLabel(schedule: ChannelNameSchedule): String =
         else com.nuvio.tv.R.string.livetv_guide_channel_name_schedule,
     )
 
+
+/** Header bar: visible Späť (same path as system Back) and Jarvis AI, never an overlay. */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@Composable
+private fun GuideTopBar(onBack: () -> Unit, onDown: () -> Unit) {
+    val compact = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
+    Row(
+        modifier = Modifier.fillMaxWidth()
+            .padding(start = if (compact) 12.dp else 56.dp, end = if (compact) 12.dp else 24.dp, top = 10.dp, bottom = 2.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        GuideHeaderButton(onClick = onBack, onDown = onDown) { focused ->
+            Icon(
+                Icons.AutoMirrored.Filled.ArrowBack,
+                contentDescription = stringResource(R.string.livetv_back),
+                tint = focusedTextColor(focused),
+                modifier = Modifier.size(20.dp)
+            )
+            LiveText(stringResource(R.string.livetv_back), color = focusedTextColor(focused), size = 15.sp, weight = FontWeight.SemiBold)
+        }
+        LiveText(
+            stringResource(R.string.jarvis_hardcoded_live_tv_ded151),
+            size = 17.sp, weight = FontWeight.Bold,
+            modifier = Modifier.weight(1f).padding(start = 14.dp)
+        )
+        GuideHeaderButton(
+            onClick = { com.nuvio.tv.jarvis.voice.JarvisAssistantBridge.requestListening() },
+            onDown = onDown
+        ) { focused ->
+            com.nuvio.tv.ui.components.JarvisLogo(
+                modifier = Modifier.size(26.dp),
+                contentDescription = stringResource(R.string.jarvis_assistant_title)
+            )
+            LiveText("AI", color = focusedTextColor(focused), size = 15.sp, weight = FontWeight.Bold)
+        }
+    }
+}
+
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@Composable
+private fun GuideHeaderButton(
+    onClick: () -> Unit,
+    onDown: () -> Unit,
+    content: @Composable RowScope.(focused: Boolean) -> Unit
+) {
+    var focused by remember { mutableStateOf(false) }
+    val cell = liveCellColors(focused, Color.White.copy(alpha = 0.10f))
+    val shape = RoundedCornerShape(12.dp)
+    Row(
+        modifier = Modifier.heightIn(min = 44.dp)
+            .clip(shape)
+            .background(cell.background)
+            .border(if (focused) 2.dp else 1.dp, if (focused) cell.border else GuideGlassEdge, shape)
+            .onFocusChanged { focused = it.isFocused }
+            .onPreviewKeyEvent { e ->
+                if (e.key == Key.DirectionDown) {
+                    if (e.type == KeyEventType.KeyDown) onDown()
+                    true
+                } else false
+            }
+            .combinedClickable(
+                interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() },
+                indication = null,
+                onClick = onClick
+            )
+            .padding(horizontal = 14.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) { content(focused) }
+}
+
 @Composable
 private fun GuideHeader(
     channel: LiveChannel?,
     channelName: String,
     englishEvent: Boolean,
     block: GuideBlock?,
+    nextProgram: EpgProgram? = null,
     poster: String?,
     /** Which playlist the channel comes from (setting "Show playlist in info panel"). */
     playlistName: String?,
@@ -2987,10 +3086,11 @@ private fun GuideHeader(
     onRecordings: () -> Unit = {},
     onMultiview: () -> Unit = {}
 ) {
+    val compact = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
     if (!settings.showProgramDetails && !showPreview) {
         Row(
             // Info panel and preview both off: just a slim bar with the clock.
-            modifier = Modifier.fillMaxWidth().padding(start = 56.dp, end = 24.dp, top = 8.dp, bottom = 2.dp),
+            modifier = Modifier.fillMaxWidth().padding(start = if (compact) 12.dp else 56.dp, end = if (compact) 12.dp else 24.dp, top = 8.dp, bottom = 2.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             LiveText(stringResource(R.string.jarvis_hardcoded_live_tv_ded151), size = 16.sp, weight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -3013,12 +3113,12 @@ private fun GuideHeader(
         return
     }
     // Standard or small ("Small info & preview"): the small one leaves room for more channels.
-    val small = settings.smallHeader
+    val small = settings.smallHeader || compact
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .height(if (small) 116.dp else 176.dp)
-            .padding(start = 56.dp, end = 24.dp, top = if (small) 12.dp else 20.dp, bottom = if (small) 4.dp else 6.dp)
+            .padding(start = if (compact) 12.dp else 56.dp, end = if (compact) 12.dp else 24.dp, top = if (small) 8.dp else 20.dp, bottom = if (small) 4.dp else 6.dp)
             .onGloballyPositioned { onGlassBounds(it.boundsInRoot()) }
             .glass(guideInfoGlass(settings.guideInfoBackground), RoundedCornerShape(if (small) 16.dp else 20.dp))
             .padding(horizontal = 18.dp, vertical = if (small) 8.dp else 14.dp),
@@ -3027,14 +3127,14 @@ private fun GuideHeader(
         // Posters off: just the channel logo, in a logo-shaped space (not a poster box).
         if (settings.showProgramDetails && channel != null && !settings.showPosters) {
             Box(
-                modifier = Modifier.width(if (small) 96.dp else 130.dp).fillMaxHeight(),
+                modifier = Modifier.width(if (compact) 72.dp else if (small) 96.dp else 130.dp).fillMaxHeight(),
                 contentAlignment = Alignment.Center
             ) {
-                ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 46.dp else 64.dp)
+                ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 46.dp else 64.dp, name = channelName)
             }
         }
         // Poster of the highlighted show (channel logo when there isn't one).
-        if (settings.showProgramDetails && channel != null && settings.showPosters) {
+        if (settings.showProgramDetails && channel != null && settings.showPosters && !compact) {
             val posterShape = RoundedCornerShape(liveCorner())
             Box(
                 modifier = Modifier
@@ -3052,10 +3152,10 @@ private fun GuideHeader(
                     com.nuvio.tv.livetv.sports.SportsPosterCard(game, Modifier.fillMaxSize())
                 } else if (!poster.isNullOrBlank()) {
                     LivePosterImage(poster, Modifier.fillMaxSize()) {
-                        ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 24.dp else 34.dp)
+                        ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 24.dp else 34.dp, name = channelName)
                     }
                 } else {
-                    ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 24.dp else 34.dp)
+                    ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (small) 24.dp else 34.dp, name = channelName)
                 }
             }
         }
@@ -3067,7 +3167,7 @@ private fun GuideHeader(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         if (GuideInfoPart.CHANNEL !in hid) {
                         if (settings.showChannelLogos) {
-                            ChannelLogo(channel.logo, backup = channel.logoBackup, size = 28.dp)
+                            ChannelLogo(channel.logo, backup = channel.logoBackup, size = 28.dp, name = channelName)
                             Spacer(Modifier.width(10.dp))
                         }
                         val label = buildString {
@@ -3124,6 +3224,17 @@ private fun GuideHeader(
                         ProgressBar(fraction = ((now - block.startMs).toFloat() / (block.stopMs - block.startMs).coerceAtLeast(1)).coerceIn(0f, 1f))
                     }
                 }
+                if (nextProgram != null) {
+                    LiveText(
+                        stringResource(R.string.livetv_epg_next) + "  " +
+                            formatClock(nextProgram.startMs, settings.use24HourClock) + "  ·  " +
+                            titleMarks(nextProgram.titleForGuide(englishEvent)).title,
+                        color = NuvioTheme.colors.TextSecondary,
+                        size = if (small) 13.sp else 14.sp,
+                        marquee = true,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
                 Spacer(Modifier.height(if (small) 4.dp else 6.dp))
                 // 24/7 channels (no episode info): what the channel plays, from your addons.
                 val about = if (schedule == null) rememberChannelAbout(channel, p) else null
@@ -3142,7 +3253,8 @@ private fun GuideHeader(
                     val lines = (maxHeight / lineHeight).toInt().coerceIn(1, 8)
                     ScrollingDescription(
                         text = about?.description?.takeIf { it.isNotBlank() }
-                            ?: p?.descriptionText ?: if (p == null) "No program information" else "",
+                            ?: p?.descriptionText
+                            ?: if (p == null) stringResource(R.string.livetv_epg_unavailable) else "",
                         color = NuvioTheme.colors.TextSecondary,
                         size = textSize,
                         maxLines = lines
@@ -3164,8 +3276,7 @@ private fun GuideHeader(
         if (showPreview) {
             Box(
                 modifier = Modifier
-                    .fillMaxHeight()
-                    .aspectRatio(16f / 9f)
+                    .then(if (compact) Modifier.width(128.dp).fillMaxHeight() else Modifier.fillMaxHeight().aspectRatio(16f / 9f))
                     .clip(RoundedCornerShape(liveCorner()))
                     .background(Color.Black)
             ) {
@@ -3261,7 +3372,11 @@ private fun GuideRow(
     /** Start times of shows set to record (a red dot too). */
     scheduledStarts: Set<Long> = emptySet(),
     /** Width of the shows part of the row, measured once for the whole guide (null: measure here). */
-    programAreaWidth: Dp? = null
+    programAreaWidth: Dp? = null,
+    /** Phone width: Teraz/Ďalej text instead of the timeline, which cannot fit. */
+    compact: Boolean = false,
+    /** Touch tap on the row (phone): select and play. Null on TV / in edit modes. */
+    onTap: (() -> Unit)? = null
 ) {
     val windowEnd = windowStart + guideWindowMs(settings)
     val cellShape = RoundedCornerShape(liveCorner())
@@ -3271,7 +3386,8 @@ private fun GuideRow(
             .height(rowHeight)
             .padding(vertical = 2.dp)
             .graphicsLayer { alpha = if (visible == false) 0.45f else 1f }
-            .then(if (onToggleVisibility != null) Modifier.clickable(onClick = onToggleVisibility) else Modifier)
+            .then(if (onToggleVisibility != null) Modifier.clickable(onClick = onToggleVisibility)
+                else if (onTap != null) Modifier.clickable(onClick = onTap) else Modifier)
     ) {
         // Channel cell
         // The channel cell is never highlighted; the program under the cursor is.
@@ -3299,7 +3415,7 @@ private fun GuideRow(
                 .padding(horizontal = 8.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            if (settings.showChannelNumbers) {
+            if (settings.showChannelNumbers && !compact) {
                 LiveText(
                     channel.number.toString(),
                     // Wide enough for this list's longest number, right-aligned so every number
@@ -3315,7 +3431,7 @@ private fun GuideRow(
                 Spacer(Modifier.width(6.dp))
             }
             if (settings.showChannelLogos) {
-                ChannelLogo(channel.logo, backup = channel.logoBackup, size = (rowHeight - 12.dp).coerceAtLeast(18.dp))
+                ChannelLogo(channel.logo, backup = channel.logoBackup, size = if (compact) 26.dp else (rowHeight - 12.dp).coerceAtLeast(18.dp), name = channelName)
                 Spacer(Modifier.width(8.dp))
             }
             if (settings.showChannelNames) {
@@ -3405,6 +3521,48 @@ private fun GuideRow(
             }
         }
 
+        if (compact) {
+            // Teraz / Ďalej from the same EPG data the timeline uses; honest when there is none.
+            val current = programs.firstOrNull { now >= it.startMs && now < it.stopMs }
+            val next = programs.firstOrNull { it.startMs > now }
+            val colors = liveCellColors(focused = focusColumn != null, idle = guideSurface())
+            Column(
+                modifier = Modifier.weight(1f).fillMaxHeight().padding(horizontal = 3.dp)
+                    .glassTile(colors.background, if (colors.border == Color.Transparent) GuideGlassEdge else colors.border, cellShape)
+                    .padding(horizontal = 10.dp, vertical = 6.dp),
+                verticalArrangement = Arrangement.Center
+            ) {
+                if (current == null && next == null) {
+                    LiveText(
+                        stringResource(R.string.livetv_epg_unavailable),
+                        color = NuvioTheme.colors.TextTertiary, size = 13.sp, maxLines = 2
+                    )
+                } else {
+                    if (current != null) {
+                        LiveText(
+                            stringResource(R.string.livetv_epg_now) + "  " +
+                                formatRange(current.startMs, current.stopMs, settings.use24HourClock) + "  ·  " +
+                                titleMarks(current.titleForGuide(englishEvent)).title,
+                            color = colors.text, size = 13.sp, weight = FontWeight.SemiBold,
+                            marquee = focusColumn != null, modifier = Modifier.fillMaxWidth()
+                        )
+                        ProgressBar(
+                            fraction = ((now - current.startMs).toFloat() / (current.stopMs - current.startMs).coerceAtLeast(1)).coerceIn(0f, 1f),
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp)
+                        )
+                    }
+                    if (next != null) {
+                        LiveText(
+                            stringResource(R.string.livetv_epg_next) + "  " +
+                                formatClock(next.startMs, settings.use24HourClock) + "  ·  " +
+                                titleMarks(next.titleForGuide(englishEvent)).title,
+                            color = NuvioTheme.colors.TextSecondary, size = 12.sp,
+                            marquee = focusColumn != null, modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
+            }
+        } else {
         // Program blocks
         ProgramArea(programAreaWidth, Modifier.weight(1f).fillMaxHeight()) { totalW ->
             fun xOf(t: Long): Dp = totalW * ((t.coerceIn(windowStart, windowEnd) - windowStart) / guideWindowMs(settings).toFloat())
@@ -3433,9 +3591,8 @@ private fun GuideRow(
                     contentAlignment = Alignment.CenterStart
                 ) {
                     androidx.compose.material3.Text(
-                        // The channel's name, so you can see what the row is (24/7 channels'
-                        // names also say what's on). Dim and italic: nothing's actually listed.
-                        text = channelName,
+                        // Nothing listed for this channel: say so, don't repeat its name.
+                        text = stringResource(R.string.livetv_epg_unavailable),
                         color = if (emptyRowFocused) emptyColors.text else NuvioTheme.colors.TextTertiary,
                         fontSize = gsp(14f),
                         fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
@@ -3457,7 +3614,7 @@ private fun GuideRow(
                     if (gw > 4.dp) strip += StripItem(
                         x = gx, width = gw,
                         // Something is on; the guide just doesn't say what.
-                        title = if (gw > 90.dp) "No information" else "",
+                        title = if (gw > 90.dp) "Bez EPG" else "",
                         subtitle = null,
                         fill = gapFill, edge = Color.White.copy(alpha = 0.09f),
                         text = NuvioTheme.colors.TextTertiary, italic = true
@@ -3532,11 +3689,12 @@ private fun GuideRow(
                 val x = xOf(focusedBlock.startMs)
                 val w = (xOf(focusedBlock.stopMs) - x).coerceAtLeast(2.dp)
                 ProgramBlock(
-                    title = "No information", subtitle = null, x = x, width = w,
+                    title = "Bez EPG", subtitle = null, x = x, width = w,
                     colors = liveCellColors(focused = true, idle = guideSurface()),
                     focused = true, progress = null, continuesLeft = false
                 )
             }
+        }
         }
     }
 }
@@ -5487,7 +5645,7 @@ private fun LogoSidePanel(
             Box(
                 Modifier.clip(RoundedCornerShape(10.dp)).background(guideSurface()).padding(horizontal = 8.dp, vertical = 6.dp),
                 contentAlignment = Alignment.Center
-            ) { ChannelLogo(channel.logo, backup = channel.logoBackup, size = 34.dp) }
+            ) { ChannelLogo(channel.logo, backup = channel.logoBackup, size = 34.dp, name = channel.name) }
         }
         Spacer(Modifier.height(14.dp))
         val buttons = listOf<Triple<androidx.compose.ui.graphics.vector.ImageVector, String, () -> Unit>>(

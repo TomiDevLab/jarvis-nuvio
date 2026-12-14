@@ -816,7 +816,7 @@ private fun ChannelsPanel(
                         Spacer(Modifier.width(8.dp))
                     }
                     if (showLogos) {
-                        ChannelLogo(ch.logo, backup = ch.logoBackup, size = 32.dp)
+                        ChannelLogo(ch.logo, backup = ch.logoBackup, size = 32.dp, name = ch.name)
                         Spacer(Modifier.width(8.dp))
                     }
                     Column(modifier = Modifier.weight(1f)) {
@@ -962,7 +962,7 @@ private fun SchedulePreview(channel: LiveChannel, list: List<EpgProgram>, now: L
     Column(modifier = Modifier.width(320.dp).fillMaxHeight().background(PanelMid)) {
         PanelHeader {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                ChannelLogo(channel.logo, backup = channel.logoBackup, size = 26.dp)
+                ChannelLogo(channel.logo, backup = channel.logoBackup, size = 26.dp, name = channel.name)
                 Spacer(Modifier.width(10.dp))
                 Column {
                     LiveText(channel.name, size = osp(15f), weight = FontWeight.SemiBold)
@@ -1021,7 +1021,7 @@ private fun SchedulePanel(
     Column(modifier = Modifier.width(460.dp).fillMaxHeight().background(PanelDark)) {
         PanelHeader {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                ChannelLogo(channel.logo, backup = channel.logoBackup, size = 28.dp)
+                ChannelLogo(channel.logo, backup = channel.logoBackup, size = 28.dp, name = channel.name)
                 Spacer(Modifier.width(10.dp))
                 Column {
                     LiveText(channel.name, size = osp(16f), weight = FontWeight.SemiBold)
@@ -1385,7 +1385,7 @@ private fun FlyoutRow(
         verticalAlignment = Alignment.CenterVertically
     ) {
         if (showLogos) {
-            ChannelLogo(ch.logo, backup = ch.logoBackup, size = 32.dp)
+            ChannelLogo(ch.logo, backup = ch.logoBackup, size = 32.dp, name = ch.name)
             Spacer(Modifier.width(8.dp))
         }
         Column(modifier = Modifier.weight(1f)) {

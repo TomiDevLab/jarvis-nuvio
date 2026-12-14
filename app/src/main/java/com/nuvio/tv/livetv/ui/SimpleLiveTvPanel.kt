@@ -6,6 +6,9 @@ import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,11 +19,13 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.GridView
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusRequester
@@ -81,6 +86,26 @@ internal fun SimpleLiveTvPanel(
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             item {
+                // Visible Back + Jarvis AI in the panel header, not floating over rows.
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    LiveFocusRow(onClick = onClose) { focused ->
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null,
+                            tint = focusedTextColor(focused), modifier = Modifier.size(22.dp))
+                        LiveText(stringResource(R.string.livetv_back), color = focusedTextColor(focused),
+                            size = 18.sp, weight = FontWeight.SemiBold)
+                    }
+                    Spacer(Modifier.weight(1f))
+                    LiveFocusRow(onClick = { com.nuvio.tv.jarvis.voice.JarvisAssistantBridge.requestListening() }) { focused ->
+                        com.nuvio.tv.ui.components.JarvisLogo(
+                            modifier = Modifier.size(28.dp),
+                            contentDescription = stringResource(R.string.jarvis_assistant_title)
+                        )
+                        LiveText("AI", color = focusedTextColor(focused), size = 18.sp, weight = FontWeight.Bold)
+                    }
+                }
+            }
+
+            item {
                 LiveFocusRow(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -136,7 +161,7 @@ internal fun SimpleLiveTvPanel(
                     modifier = Modifier.fillMaxWidth().heightIn(min = 68.dp),
                     onClick = { onChannel(channel) }
                 ) { focused ->
-                    ChannelLogo(channel.logo, backup = channel.logoBackup, size = 32.dp)
+                    ChannelLogo(channel.logo, backup = channel.logoBackup, size = 32.dp, name = channel.name)
                     Column(Modifier.weight(1f)) {
                         LiveText(
                             channel.name,
@@ -145,8 +170,17 @@ internal fun SimpleLiveTvPanel(
                             weight = FontWeight.SemiBold,
                             maxLines = 2
                         )
-                        currentProgrammeTitles[channel.key]?.takeIf { it.isNotBlank() }?.let { title ->
-                            LiveText(title, color = focusedSecondaryTextColor(focused), size = 18.sp, marquee = focused)
+                        val programme = currentProgrammeTitles[channel.key]?.takeIf { it.isNotBlank() }
+                        if (programme != null) {
+                            LiveText(
+                                stringResource(R.string.livetv_epg_now) + "  ·  " + programme,
+                                color = focusedSecondaryTextColor(focused), size = 18.sp, marquee = focused
+                            )
+                        } else {
+                            LiveText(
+                                stringResource(R.string.livetv_epg_unavailable),
+                                color = NuvioTheme.colors.TextTertiary, size = 16.sp
+                            )
                         }
                     }
                 }

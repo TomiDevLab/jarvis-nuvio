@@ -1736,6 +1736,12 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             // microphone, and with YouTube commands in context.
                             val micOverlapsContent =
                                 currentRoute == Screen.YouTube.route ||
+                                // Live TV: the AI button lives in the guide header, and the
+                                // floating head covered channel rows / EPG (screenshots).
+                                currentRoute == Screen.LiveTv.route ||
+                                currentRoute == Screen.LiveTvPlayer.route ||
+                                currentRoute == Screen.LiveTvMultiview.route ||
+                                currentRoute == Screen.LiveTvSettings.route ||
                                 (deviceClass == DeviceClass.PHONE &&
                                     (currentRoute?.startsWith("detail/") == true ||
                                         currentRoute?.startsWith("stream/") == true ||

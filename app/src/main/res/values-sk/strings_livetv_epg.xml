@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="livetv_back">Späť</string>
+    <string name="livetv_epg_now">Teraz</string>
+    <string name="livetv_epg_next">Ďalej</string>
+    <string name="livetv_epg_unavailable">EPG pre tento kanál nie je k dispozícii</string>
+    <string name="livetv_epg_unavailable_short">Bez EPG</string>
+    <string name="livetv_epg_now_next">Teraz / Ďalej</string>
+</resources>

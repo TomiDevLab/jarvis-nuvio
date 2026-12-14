@@ -5,7 +5,7 @@
     <string name="jarvis_voice_unknown">Nicht verstanden: %1$s</string>
     <string name="jarvis_voice_unavailable">Spracherkennung ist auf diesem Gerät nicht verfügbar.</string>
     <string name="jarvis_voice_close">Schließen</string>
-    <string name="jarvis_voice_help">Tippe auf das Mikrofon und sage einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp\n• nächster / vorheriger\n• 10 Sekunden zurück / 10 Sekunden vorwärts\n• lauter / leiser / stumm\n• öffne Startseite, Live TV, Sport, Kalender, On Demand, Aufnahmen, Downloads, Einstellungen, Suche\n• suche &lt;Titel&gt;\n• zurück\n\nDie Erkennung nutzt die App-Sprache (Einstellungen → Aussehen → Sprache) und braucht den Sprachdienst des Geräts, meist mit Internet.</string>
+    <string name="jarvis_voice_help">Tippe auf den Assistenten und sage oder schreibe einen Befehl, zum Beispiel:\n• abspielen / Pause / weiter / Stopp / nächster / vorheriger\n• 10 Sekunden zurück/vorwärts, lauter/leiser, stumm\n• Untertitel / Tonspur (Synchronisation)\n• öffne Startseite, Live TV, Music, YouTube, Sport, Kalender, On Demand, Aufnahmen, Downloads, Statistik, Einstellungen, Suche, Bibliothek, Discover, Apps, Sammlungen, Konto, Profile, Podcasts\n• suche &lt;Titel&gt;, suche Film/Serie &lt;Titel&gt;, suche auf YouTube &lt;Titel&gt;, suche in Musik &lt;Titel&gt;\n• Sender &lt;Name&gt;, Sender hoch/runter\n• Action / Komödie / Märchen / Horror, was heute Abend schauen\n• Hilfe, zurück\n\nAm TV startet auch die Mikrofon-/Suchtaste der Fernbedienung das Zuhören und die Assistenten-Schaltfläche ist per D-Pad fokussierbar. Die Erkennung nutzt die App-Sprache und den Sprachdienst des Geräts, meist mit Internet; ohne ihn den Befehl schreiben.</string>
     <string name="jarvis_assistant_title">Jarvis Assistent</string>
     <string name="jarvis_assistant_hint">Befehl schreiben, z. B. öffne Music, suche Dune, Pause</string>
     <string name="jarvis_assistant_send">Senden</string>
@@ -14,5 +14,26 @@
     <string name="jarvis_mood_comedy">Komödie</string>
     <string name="jarvis_mood_fairy">Märchen</string>
     <string name="jarvis_mood_christmas">Weihnachten</string>
-    <string name="jarvis_assistant_privacy">Nur Befehle auf dem Gerät. Keine persönlichen Daten werden gesendet; Cloud-KI nur mit eigenem Schlüssel und ausdrücklicher Zustimmung (in diesem Build nicht enthalten).</string>
+    <string name="jarvis_assistant_privacy">Befehle laufen auf dem Gerät. Spracherkennung nutzt den Sprachdienst des Geräts. Eine Cloud-KI wird nur mit deinem eigenen Schlüssel und ausdrücklicher Zustimmung verwendet; sonst wird nichts gesendet.</string>
+    <string name="jarvis_assistant_listening">Ich höre zu…</string>
+    <string name="jarvis_assistant_speaking">Ich spreche…</string>
+    <string name="jarvis_assistant_thinking">Ich denke nach…</string>
+    <string name="jarvis_assistant_idle">Tippe auf das Mikrofon und sprich, oder schreibe einen Befehl.</string>
+    <string name="jarvis_assistant_mic_start">Sprechen</string>
+    <string name="jarvis_assistant_mic_stop">Stopp</string>
+    <string name="jarvis_assistant_error_permission">Ohne Mikrofonberechtigung kann ich nicht zuhören. Erlaube das Mikrofon oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_error_no_match">Ich habe nichts gehört. Versuche es erneut oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_error_network">Spracherkennung braucht den Sprachdienst des Geräts (meist Internet). Versuche es erneut oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_error_audio">Das Mikrofon konnte nicht verwendet werden. Versuche es erneut oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_error_busy">Spracherkennung ist beschäftigt, versuche es gleich erneut oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_error_generic">Spracherkennung fehlgeschlagen (Fehler %1$d). Versuche es erneut oder schreibe unten einen Befehl.</string>
+    <string name="jarvis_assistant_tts_unavailable">Sprachausgabe ist nicht verfügbar, die Antwort steht im Text.</string>
+    <string name="jarvis_assistant_reply_open">Ich öffne %1$s.</string>
+    <string name="jarvis_assistant_reply_search">Ich suche: %1$s.</string>
+    <string name="jarvis_assistant_reply_play">Wiedergabe läuft.</string>
+    <string name="jarvis_assistant_reply_pause">Pausiert.</string>
+    <string name="jarvis_assistant_reply_done">Erledigt: %1$s.</string>
+    <string name="jarvis_assistant_reply_unknown">Das verstehe ich nicht: %1$s. Versuche: öffne Music, öffne YouTube, öffne Live TV, suche Dune, Pause, Hilfe.</string>
+    <string name="jarvis_assistant_reply_music_search">Ich öffne Music. Suche in Music nach: %1$s.</string>
+    <string name="jarvis_assistant_reply_channel">Ich suche den Live-TV-Sender: %1$s. Wähle ihn aus den Ergebnissen.</string>
 </resources>

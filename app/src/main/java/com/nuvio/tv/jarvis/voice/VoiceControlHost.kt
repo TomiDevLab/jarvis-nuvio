@@ -7,31 +7,43 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.media.AudioManager
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
 import android.view.KeyEvent
-import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
-import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
+import androidx.compose.foundation.border
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -39,14 +51,24 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -54,13 +76,30 @@ import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import com.nuvio.tv.LocaleCache
 import com.nuvio.tv.R
+import com.nuvio.tv.jarvis.extras.AiAssistantStore
+import com.nuvio.tv.jarvis.extras.AiChatClient
 import com.nuvio.tv.ui.components.JarvisLogo
+import java.util.Locale
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.launch
 
 /** Pending voice search query consumed by SearchScreen. */
 object VoiceSearchBridge {
     val pendingQuery = MutableStateFlow<String?>(null)
+    /** Pending YouTube search, consumed by YouTubeScreen. */
+    val pendingYoutubeQuery = MutableStateFlow<String?>(null)
+}
+
+/**
+ * Remote-microphone bridge: MainActivity increments [requests] on
+ * KEYCODE_VOICE_ASSIST / KEYCODE_ASSIST / KEYCODE_SEARCH (Android TV
+ * remote mic/search buttons); the host starts listening. If the device
+ * has no speech service, the panel opens with the error + text fallback.
+ */
+object JarvisAssistantBridge {
+    val requests = MutableStateFlow(0)
+    fun requestListening() { requests.value += 1 }
 }
 
 fun voiceLanguageTag(): String? = when (LocaleCache.localeTag.lowercase().take(2)) {
@@ -71,9 +110,23 @@ fun voiceLanguageTag(): String? = when (LocaleCache.localeTag.lowercase().take(2
     else -> null
 }
 
+private enum class AssistantPhase { IDLE, LISTENING, THINKING, SPEAKING, ERROR }
+
 /**
- * Floating mic entry point (phone + TV). Tap: listen in the selected app
- * language (sk-SK/cs-CZ/de-DE/en-US). Long-press: help with example commands.
+ * Floating Jarvis assistant entry point (phone + TV).
+ *
+ * Tap: opens the assistant panel immediately (so there is always visible
+ * feedback and a text-input fallback) and starts listening when the mic
+ * permission and a speech-recognition service are available. The panel and
+ * the floating pill show the live state ("Počúvam…"), the live transcript,
+ * errors, and the reply; the reply is also spoken via on-device TTS.
+ * Long-press: opens the panel without listening.
+ *
+ * App commands run on-device with [VoiceCommandParser]. A free-form question
+ * is sent to a cloud AI only through [AiChatClient], which itself enforces
+ * the user's own key + recorded per-provider consent; otherwise nothing
+ * leaves the device (speech recognition uses the device speech service,
+ * as disclosed in the help/privacy text).
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -84,17 +137,170 @@ fun JarvisVoiceHost(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
-    var listening by remember { mutableStateOf(false) }
-    var feedback by remember { mutableStateOf<String?>(null) }
-    var showHelp by remember { mutableStateOf(false) }
-    val recognizer = remember {
-        if (SpeechRecognizer.isRecognitionAvailable(context)) SpeechRecognizer.createSpeechRecognizer(context) else null
-    }
-    DisposableEffect(recognizer) { onDispose { recognizer?.destroy() } }
+    val scope = rememberCoroutineScope()
+    var phase by remember { mutableStateOf(AssistantPhase.IDLE) }
+    var transcript by remember { mutableStateOf("") }
+    var reply by remember { mutableStateOf<String?>(null) }
+    var showPanel by remember { mutableStateOf(false) }
+    var assistantText by remember { mutableStateOf("") }
+    var rmsLevel by remember { mutableFloatStateOf(0f) }
+    val listening = phase == AssistantPhase.LISTENING
+    val speaking = phase == AssistantPhase.SPEAKING
 
-    val heardTemplate = stringResource(R.string.jarvis_voice_heard)
-    val unknownTemplate = stringResource(R.string.jarvis_voice_unknown)
+    // ---- strings (read in composition; captured by the callbacks below) ----
+    val listeningText = stringResource(R.string.jarvis_assistant_listening)
+    val speakingText = stringResource(R.string.jarvis_assistant_speaking)
+    val thinkingText = stringResource(R.string.jarvis_assistant_thinking)
+    val idleText = stringResource(R.string.jarvis_assistant_idle)
     val unavailableText = stringResource(R.string.jarvis_voice_unavailable)
+    val permissionText = stringResource(R.string.jarvis_assistant_error_permission)
+    val noMatchText = stringResource(R.string.jarvis_assistant_error_no_match)
+    val networkText = stringResource(R.string.jarvis_assistant_error_network)
+    val audioText = stringResource(R.string.jarvis_assistant_error_audio)
+    val busyText = stringResource(R.string.jarvis_assistant_error_busy)
+    val genericErrorTemplate = stringResource(R.string.jarvis_assistant_error_generic)
+    val ttsUnavailableText = stringResource(R.string.jarvis_assistant_tts_unavailable)
+    val replyOpenTemplate = stringResource(R.string.jarvis_assistant_reply_open)
+    val replySearchTemplate = stringResource(R.string.jarvis_assistant_reply_search)
+    val replyPlayText = stringResource(R.string.jarvis_assistant_reply_play)
+    val replyPauseText = stringResource(R.string.jarvis_assistant_reply_pause)
+    val replyDoneTemplate = stringResource(R.string.jarvis_assistant_reply_done)
+    val unknownHintTemplate = stringResource(R.string.jarvis_assistant_reply_unknown)
+    val replyMusicSearchTemplate = stringResource(R.string.jarvis_assistant_reply_music_search)
+    val replyChannelTemplate = stringResource(R.string.jarvis_assistant_reply_channel)
+    val helpText = stringResource(R.string.jarvis_voice_help)
+
+    // ---- TTS (lazy; created on first reply so idle cost is zero) ----
+    var tts by remember { mutableStateOf<TextToSpeech?>(null) }
+    var ttsReady by remember { mutableStateOf(false) }
+    var pendingSpeech by remember { mutableStateOf<String?>(null) }
+    val mainHandler = remember { Handler(Looper.getMainLooper()) }
+
+    fun speakNow(engine: TextToSpeech, text: String) {
+        phase = AssistantPhase.SPEAKING
+        val result = engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-assistant")
+        if (result == TextToSpeech.ERROR) {
+            phase = AssistantPhase.IDLE
+            reply = "$text\n$ttsUnavailableText"
+        }
+    }
+
+    fun speak(text: String) {
+        val clean = text.trim()
+        if (clean.isEmpty()) return
+        val engine = tts
+        if (engine != null && ttsReady) {
+            speakNow(engine, clean)
+            return
+        }
+        pendingSpeech = clean
+        if (engine == null) {
+            var created: TextToSpeech? = null
+            created = TextToSpeech(context.applicationContext) { status ->
+                mainHandler.post {
+                    if (status == TextToSpeech.SUCCESS && created != null) {
+                        val tag = voiceLanguageTag()
+                        val langResult = if (tag != null) {
+                            created.language = Locale.forLanguageTag(tag)
+                        } else {
+                            TextToSpeech.LANG_AVAILABLE
+                        }
+                        created.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                            override fun onStart(utteranceId: String?) {
+                                mainHandler.post { phase = AssistantPhase.SPEAKING }
+                            }
+                            override fun onDone(utteranceId: String?) {
+                                mainHandler.post {
+                                    if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
+                                }
+                            }
+                            @Deprecated("Deprecated in Java")
+                            override fun onError(utteranceId: String?) {
+                                mainHandler.post {
+                                    if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
+                                }
+                            }
+                            override fun onError(utteranceId: String?, errorCode: Int) {
+                                mainHandler.post {
+                                    if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
+                                }
+                            }
+                        })
+                        ttsReady = true
+                        val pending = pendingSpeech
+                        pendingSpeech = null
+                        if (pending != null) {
+                            if (langResult == TextToSpeech.LANG_MISSING_DATA ||
+                                langResult == TextToSpeech.LANG_NOT_SUPPORTED
+                            ) {
+                                // Still try the default voice; keep the text reply visible.
+                                reply = "$pending\n$ttsUnavailableText"
+                            }
+                            speakNow(created, pending)
+                        }
+                    } else {
+                        ttsReady = false
+                        pendingSpeech?.let { reply = "$it\n$ttsUnavailableText" }
+                        pendingSpeech = null
+                        if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
+                    }
+                }
+            }
+            tts = created
+        }
+    }
+
+    fun stopSpeaking() {
+        pendingSpeech = null
+        runCatching { tts?.stop() }
+        if (phase == AssistantPhase.SPEAKING) phase = AssistantPhase.IDLE
+    }
+
+    /** Show [text] as the reply and speak it. */
+    fun respond(text: String) {
+        reply = text
+        speak(text)
+    }
+
+    fun showError(text: String) {
+        phase = AssistantPhase.ERROR
+        reply = text
+        showPanel = true // text fallback must be visible, never a silent failure
+        speak(text)
+    }
+
+    // ---- command execution ----
+    fun destinationLabel(destination: VoiceDestination): String = when (destination) {
+        VoiceDestination.HOME -> "Home"
+        VoiceDestination.LIVE_TV -> "Live TV"
+        VoiceDestination.SPORTS -> "Sport"
+        VoiceDestination.CALENDAR -> "Calendar"
+        VoiceDestination.ON_DEMAND -> "On Demand"
+        VoiceDestination.RECORDINGS -> "Recordings"
+        VoiceDestination.DOWNLOADS -> "Downloads"
+        VoiceDestination.SETTINGS -> "Settings"
+        VoiceDestination.SEARCH -> "Search"
+        VoiceDestination.MUSIC -> "Music"
+        VoiceDestination.LIBRARY -> "Library"
+        VoiceDestination.DISCOVER -> "Discover"
+        VoiceDestination.APPS -> "Apps"
+        VoiceDestination.COLLECTIONS -> "Collections"
+        VoiceDestination.ACCOUNT -> "Account"
+        VoiceDestination.PROFILES -> "Profiles"
+        VoiceDestination.PODCASTS -> "Podcasts"
+        VoiceDestination.YOUTUBE -> "YouTube"
+        VoiceDestination.EXTRAS -> "Jarvis"
+        VoiceDestination.STATISTICS -> "Statistics"
+        VoiceDestination.PLAYBACK_SETTINGS -> "Playback settings"
+        VoiceDestination.THEME_SETTINGS -> "Appearance"
+        VoiceDestination.ABOUT -> "About"
+        VoiceDestination.ADDONS -> "Addons"
+        VoiceDestination.PLUGINS -> "Plugins"
+        VoiceDestination.TRACKING -> "Trakt"
+        VoiceDestination.WATCH_PARTY -> "Watch Party"
+        VoiceDestination.LIVE_TV_SETTINGS -> "Live TV settings"
+        VoiceDestination.MULTIVIEW -> "Multiview"
+    }
 
     fun execute(command: VoiceCommand, heard: String) {
         val activity = context as? Activity
@@ -104,144 +310,438 @@ fun JarvisVoiceHost(
         }
         val audio = context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
         when (command) {
-            VoiceCommand.Play, VoiceCommand.Resume -> mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
-            VoiceCommand.Pause -> mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
-            VoiceCommand.Stop -> mediaKey(KeyEvent.KEYCODE_MEDIA_STOP)
-            VoiceCommand.Next -> mediaKey(KeyEvent.KEYCODE_MEDIA_NEXT)
-            VoiceCommand.Previous -> mediaKey(KeyEvent.KEYCODE_MEDIA_PREVIOUS)
-            VoiceCommand.SeekBack -> mediaKey(KeyEvent.KEYCODE_MEDIA_REWIND)
-            VoiceCommand.SeekForward -> mediaKey(KeyEvent.KEYCODE_MEDIA_FAST_FORWARD)
-            VoiceCommand.VolumeUp -> audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_RAISE, AudioManager.FLAG_SHOW_UI)
-            VoiceCommand.VolumeDown -> audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_LOWER, AudioManager.FLAG_SHOW_UI)
-            VoiceCommand.MuteToggle -> audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.FLAG_SHOW_UI)
-            VoiceCommand.Back -> onBack()
+            VoiceCommand.Play, VoiceCommand.Resume -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
+                respond(replyPlayText)
+            }
+            VoiceCommand.Pause -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
+                respond(replyPauseText)
+            }
+            VoiceCommand.Stop -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_STOP)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.Next -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_NEXT)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.Previous -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_PREVIOUS)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.SeekBack -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_REWIND)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.SeekForward -> {
+                mediaKey(KeyEvent.KEYCODE_MEDIA_FAST_FORWARD)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.VolumeUp -> {
+                audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_RAISE, AudioManager.FLAG_SHOW_UI)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.VolumeDown -> {
+                audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_LOWER, AudioManager.FLAG_SHOW_UI)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.MuteToggle -> {
+                audio?.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.FLAG_SHOW_UI)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.Help -> {
+                showPanel = true
+                respond(helpText)
+            }
+            VoiceCommand.ToggleSubtitles -> {
+                showPanel = false
+                mediaKey(KeyEvent.KEYCODE_CAPTIONS)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.ToggleAudioTrack -> {
+                showPanel = false
+                mediaKey(KeyEvent.KEYCODE_MEDIA_AUDIO_TRACK)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.ChannelUp -> {
+                mediaKey(KeyEvent.KEYCODE_CHANNEL_UP)
+                respond(replyDoneTemplate.format(heard))
+            }
+            VoiceCommand.ChannelDown -> {
+                mediaKey(KeyEvent.KEYCODE_CHANNEL_DOWN)
+                respond(replyDoneTemplate.format(heard))
+            }
+            is VoiceCommand.LiveTvChannel -> {
+                // Search screen shows Live TV channel/program results for
+                // this name; the user picks the exact channel (no guessing).
+                com.nuvio.tv.livetv.ui.LiveTvSearchBridge.pending.value = command.name
+                showPanel = false
+                onNavigateRoute(VoiceDestination.SEARCH.route)
+                respond(replyChannelTemplate.format(command.name))
+            }
+            VoiceCommand.Back -> {
+                showPanel = false
+                onBack()
+                respond(replyDoneTemplate.format(heard))
+            }
             is VoiceCommand.Navigate -> {
                 if (command.destination == VoiceDestination.EXTRAS) {
                     com.nuvio.tv.jarvis.extras.ExtrasPrefs.openExtrasSection.value = true
                 }
+                showPanel = false
                 onNavigateRoute(command.destination.route)
+                respond(replyOpenTemplate.format(destinationLabel(command.destination)))
             }
             is VoiceCommand.Search -> {
-                VoiceSearchBridge.pendingQuery.value = command.query
-                onNavigateRoute(VoiceDestination.SEARCH.route)
+                showPanel = false
+                when (command.scope) {
+                    SearchScope.YOUTUBE -> {
+                        VoiceSearchBridge.pendingYoutubeQuery.value = command.query
+                        onNavigateRoute(VoiceDestination.YOUTUBE.route)
+                        respond(replySearchTemplate.format(command.query))
+                    }
+                    SearchScope.MUSIC -> {
+                        // Music is a separate activity without a query
+                        // bridge: open it and say what to search there.
+                        onNavigateRoute(VoiceDestination.MUSIC.route)
+                        respond(replyMusicSearchTemplate.format(command.query))
+                    }
+                    else -> {
+                        VoiceSearchBridge.pendingQuery.value = command.query
+                        onNavigateRoute(VoiceDestination.SEARCH.route)
+                        respond(replySearchTemplate.format(command.query))
+                    }
+                }
             }
             is VoiceCommand.Unknown -> {
-                feedback = unknownTemplate.format(heard)
-                return
+                // Free-form question: BYO-AI only, and only with the user's
+                // own key + recorded consent (enforced again in AiChatClient).
+                if (AiAssistantStore.hasKey(context) && AiAssistantStore.hasConsent(context)) {
+                    phase = AssistantPhase.THINKING
+                    reply = thinkingText
+                    scope.launch {
+                        when (val result = AiChatClient.ask(context, heard)) {
+                            is AiChatClient.Result.Ok -> respond(result.text)
+                            is AiChatClient.Result.Error ->
+                                showError(unknownHintTemplate.format(heard))
+                        }
+                    }
+                } else {
+                    phase = AssistantPhase.ERROR
+                    respond(unknownHintTemplate.format(heard))
+                }
             }
         }
-        feedback = heardTemplate.format(heard)
+    }
+
+    fun handleInput(raw: String) {
+        val heard = raw.trim()
+        if (heard.isEmpty()) return
+        transcript = heard
+        execute(VoiceCommandParser.parse(heard), heard)
+    }
+
+    // ---- speech recognition ----
+    var recognizer by remember { mutableStateOf<SpeechRecognizer?>(null) }
+
+    fun stopListening(cancel: Boolean = true) {
+        runCatching { if (cancel) recognizer?.cancel() else recognizer?.stopListening() }
+        rmsLevel = 0f
+        if (phase == AssistantPhase.LISTENING) phase = AssistantPhase.IDLE
     }
 
     fun startListening() {
-        val rec = recognizer
-        if (rec == null) {
-            Toast.makeText(context, unavailableText, Toast.LENGTH_LONG).show()
+        stopSpeaking() // never listen to our own TTS
+        if (!SpeechRecognizer.isRecognitionAvailable(context)) {
+            showError(unavailableText)
             return
         }
+        val rec = recognizer ?: SpeechRecognizer.createSpeechRecognizer(context).also { recognizer = it }
+        runCatching { rec.cancel() }
+        transcript = ""
+        reply = null
+        phase = AssistantPhase.LISTENING
         rec.setRecognitionListener(object : RecognitionListener {
-            override fun onResults(results: Bundle?) {
-                listening = false
-                val heard = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)?.firstOrNull().orEmpty()
-                if (heard.isNotBlank()) execute(VoiceCommandParser.parse(heard), heard)
+            override fun onReadyForSpeech(params: Bundle?) {
+                phase = AssistantPhase.LISTENING
             }
-            override fun onError(error: Int) { listening = false }
-            override fun onReadyForSpeech(params: Bundle?) {}
-            override fun onBeginningOfSpeech() {}
-            override fun onRmsChanged(rmsdB: Float) {}
+            override fun onBeginningOfSpeech() {
+                phase = AssistantPhase.LISTENING
+            }
+            override fun onRmsChanged(rmsdB: Float) {
+                rmsLevel = ((rmsdB + 2f) / 12f).coerceIn(0f, 1f)
+            }
             override fun onBufferReceived(buffer: ByteArray?) {}
-            override fun onEndOfSpeech() {}
-            override fun onPartialResults(partialResults: Bundle?) {}
+            override fun onEndOfSpeech() {
+                rmsLevel = 0f
+            }
+            override fun onPartialResults(partialResults: Bundle?) {
+                val partial = partialResults
+                    ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                    ?.firstOrNull().orEmpty()
+                if (partial.isNotBlank()) transcript = partial
+            }
+            override fun onResults(results: Bundle?) {
+                rmsLevel = 0f
+                if (phase == AssistantPhase.LISTENING) phase = AssistantPhase.IDLE
+                val heard = results
+                    ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                    ?.firstOrNull().orEmpty()
+                if (heard.isBlank()) showError(noMatchText) else handleInput(heard)
+            }
+            override fun onError(error: Int) {
+                rmsLevel = 0f
+                // ERROR_CLIENT also fires when we cancel on purpose (stop/close).
+                if (error == SpeechRecognizer.ERROR_CLIENT && phase != AssistantPhase.LISTENING) return
+                showError(
+                    when (error) {
+                        SpeechRecognizer.ERROR_NO_MATCH,
+                        SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> noMatchText
+                        SpeechRecognizer.ERROR_NETWORK,
+                        SpeechRecognizer.ERROR_NETWORK_TIMEOUT,
+                        SpeechRecognizer.ERROR_SERVER,
+                        11 -> networkText // ERROR_SERVER_DISCONNECTED (API 31+)
+                        SpeechRecognizer.ERROR_AUDIO -> audioText
+                        SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> permissionText
+                        SpeechRecognizer.ERROR_RECOGNIZER_BUSY -> busyText
+                        12, 13 -> unavailableText // ERROR_LANGUAGE_* (API 31+)
+                        else -> genericErrorTemplate.format(error)
+                    }
+                )
+            }
             override fun onEvent(eventType: Int, params: Bundle?) {}
         })
         val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
             putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1)
+            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
             voiceLanguageTag()?.let {
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE, it)
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, it)
             }
         }
-        listening = true
-        runCatching { rec.startListening(intent) }.onFailure { listening = false }
+        runCatching { rec.startListening(intent) }
+            .onFailure { showError(genericErrorTemplate.format(SpeechRecognizer.ERROR_CLIENT)) }
     }
 
     val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
-    ) { granted -> if (granted) startListening() }
+    ) { granted ->
+        if (granted) startListening() else showError(permissionText)
+    }
 
-    LaunchedEffect(feedback) {
-        if (feedback != null) { delay(3500); feedback = null }
+    fun requestListening() {
+        showPanel = true // immediate visible feedback + text fallback, always
+        if (listening) {
+            stopListening()
+            return
+        }
+        if (ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            startListening()
+        } else {
+            phase = AssistantPhase.IDLE
+            reply = permissionText
+            permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
+        }
+    }
+
+    // Android TV remote microphone/search button (see JarvisAssistantBridge).
+    val remoteRequests by JarvisAssistantBridge.requests.collectAsState()
+    var seenRemoteRequests by remember { mutableStateOf(remoteRequests) }
+    LaunchedEffect(remoteRequests) {
+        if (remoteRequests != seenRemoteRequests) {
+            seenRemoteRequests = remoteRequests
+            if (speaking) stopSpeaking() else requestListening()
+        }
+    }
+
+    DisposableEffect(Unit) {
+        onDispose {
+            runCatching { recognizer?.destroy() }
+            runCatching { tts?.stop(); tts?.shutdown() }
+        }
+    }
+
+    // Safety net: a recognizer that never calls back must not spin forever.
+    LaunchedEffect(phase) {
+        if (phase == AssistantPhase.LISTENING) {
+            delay(20_000)
+            if (phase == AssistantPhase.LISTENING) {
+                stopListening()
+                showError(noMatchText)
+            }
+        }
     }
 
     // Hide on auth/splash routes where navigation is not ready.
     if (currentRoute == null || currentRoute.startsWith("auth") || currentRoute == "splash") return
 
+    val statusText = when (phase) {
+        AssistantPhase.LISTENING -> listeningText
+        AssistantPhase.THINKING -> thinkingText
+        AssistantPhase.SPEAKING -> speakingText
+        AssistantPhase.ERROR, AssistantPhase.IDLE -> reply ?: idleText
+    }
+    val active = listening || speaking || phase == AssistantPhase.THINKING
+
+    // Pulsing ring while listening/speaking so the state is visible at a glance.
+    val pulseTransition = rememberInfiniteTransition(label = "jarvisAssistantPulse")
+    val pulse by pulseTransition.animateFloat(
+        initialValue = 1f,
+        targetValue = if (active) 1.35f else 1f,
+        animationSpec = infiniteRepeatable(tween(650), RepeatMode.Reverse),
+        label = "jarvisAssistantPulseScale",
+    )
+
     Column(modifier = modifier, horizontalAlignment = Alignment.End) {
-        feedback?.let {
+        if (active || reply != null) {
             Box(
                 Modifier
                     .padding(bottom = 8.dp)
+                    .widthIn(max = 300.dp)
                     .clip(RoundedCornerShape(12.dp))
                     .background(Color(0xE6121316))
+                    .clickable { showPanel = true }
                     .padding(horizontal = 12.dp, vertical = 8.dp)
-            ) { Text(it, color = Color.White, fontSize = 14.sp) }
+            ) {
+                Column {
+                    Text(statusText, color = Color.White, fontSize = 14.sp)
+                    if (listening && transcript.isNotBlank()) {
+                        Text(transcript, color = Color(0xFFC9C7C2), fontSize = 13.sp)
+                    }
+                }
+            }
         }
-        Box(
-            Modifier
-                .size(56.dp)
-                .clip(CircleShape)
-                .background(if (listening) Color(0xFFB00020) else Color(0xFF24262B))
-                .combinedClickable(
-                    onClick = {
-                        if (ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
-                            PackageManager.PERMISSION_GRANTED
-                        ) startListening()
-                        else permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
-                    },
-                    onLongClick = { showHelp = true },
-                ),
-            contentAlignment = Alignment.Center,
-        ) {
-            // Assistant avatar: the same animated Jarvis head as everywhere.
-            JarvisLogo(
-                modifier = Modifier.size(42.dp),
-                contentDescription = stringResource(R.string.jarvis_voice_title),
-                active = listening
-            )
+        Box(contentAlignment = Alignment.Center) {
+            if (active) {
+                Box(
+                    Modifier
+                        .size(56.dp)
+                        .graphicsLayer { scaleX = pulse; scaleY = pulse }
+                        .clip(CircleShape)
+                        .background(
+                            if (listening) Color(0x55B00020) else Color(0x553A7BD5)
+                        )
+                )
+            }
+            var fabFocused by remember { mutableStateOf(false) }
+            Box(
+                Modifier
+                    .size(56.dp)
+                    .clip(CircleShape)
+                    .background(if (listening) Color(0xFFB00020) else Color(0xFF24262B))
+                    .border(
+                        width = if (fabFocused) 3.dp else 0.dp,
+                        color = if (fabFocused) Color.White else Color.Transparent,
+                        shape = CircleShape
+                    )
+                    .onFocusChanged { fabFocused = it.isFocused }
+                    .focusable()
+                    .onKeyEvent { event ->
+                        if (event.type == KeyEventType.KeyDown &&
+                            (event.key == Key.DirectionCenter || event.key == Key.Enter ||
+                                event.key == Key.NumPadEnter)
+                        ) {
+                            if (speaking) stopSpeaking() else requestListening()
+                            true
+                        } else {
+                            false
+                        }
+                    }
+                    .combinedClickable(
+                        onClick = { if (speaking) stopSpeaking() else requestListening() },
+                        onLongClick = { showPanel = true },
+                    ),
+                contentAlignment = Alignment.Center,
+            ) {
+                // Assistant avatar: the same animated Jarvis head as everywhere.
+                JarvisLogo(
+                    modifier = Modifier.size(42.dp),
+                    contentDescription = stringResource(R.string.jarvis_assistant_title),
+                    active = active
+                )
+            }
         }
     }
 
-    if (showHelp) {
-        // Jarvis assistant: text commands + quick actions + mood picks.
-        // Everything runs on-device with the same parser as voice; no data
-        // leaves the device. A cloud AI provider (own key, explicit consent)
-        // is a later stage and is not wired up here.
-        var assistantText by remember { mutableStateOf("") }
-        fun runAssistant(raw: String) {
-            val command = VoiceCommandParser.parse(raw)
-            if (command is VoiceCommand.Unknown) {
-                feedback = unknownTemplate.format(raw)
-            } else {
-                showHelp = false
-                execute(command, raw)
-            }
-        }
+    if (showPanel) {
         AlertDialog(
-            onDismissRequest = { showHelp = false },
+            onDismissRequest = {
+                stopListening()
+                showPanel = false
+            },
             title = {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    JarvisLogo(modifier = Modifier.size(40.dp), active = listening)
-                    Spacer(Modifier.size(10.dp))
+                    JarvisLogo(modifier = Modifier.size(40.dp), active = active)
+                    Spacer(Modifier.width(10.dp))
                     Text(stringResource(R.string.jarvis_assistant_title))
                 }
             },
             text = {
                 Column(
                     modifier = Modifier
-                        .heightIn(max = 520.dp)
+                        .heightIn(max = 560.dp)
                         .verticalScroll(rememberScrollState())
                 ) {
+                    // Live status: listening / thinking / speaking / error / idle.
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            Modifier
+                                .size(12.dp)
+                                .graphicsLayer {
+                                    val s = if (active) pulse else 1f
+                                    scaleX = s; scaleY = s
+                                }
+                                .clip(CircleShape)
+                                .background(
+                                    when (phase) {
+                                        AssistantPhase.LISTENING -> Color(0xFFB00020)
+                                        AssistantPhase.THINKING,
+                                        AssistantPhase.SPEAKING -> Color(0xFF3A7BD5)
+                                        AssistantPhase.ERROR -> Color(0xFFFF9800)
+                                        AssistantPhase.IDLE -> Color(0xFF6B6B6B)
+                                    }
+                                )
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(statusText, fontSize = 15.sp)
+                    }
+                    if (listening) {
+                        Spacer(Modifier.height(8.dp))
+                        // Mic level bar driven by onRmsChanged.
+                        Box(
+                            Modifier
+                                .fillMaxWidth()
+                                .height(6.dp)
+                                .clip(RoundedCornerShape(3.dp))
+                                .background(Color(0xFF2A2C31))
+                        ) {
+                            Box(
+                                Modifier
+                                    .fillMaxWidth(rmsLevel.coerceAtLeast(0.04f))
+                                    .height(6.dp)
+                                    .clip(RoundedCornerShape(3.dp))
+                                    .background(Color(0xFFB00020))
+                            )
+                        }
+                    }
+                    if (transcript.isNotBlank()) {
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            stringResource(R.string.jarvis_voice_heard, transcript),
+                            fontSize = 14.sp,
+                            color = Color(0xFFC9C7C2)
+                        )
+                    }
+                    if (reply != null && phase != AssistantPhase.IDLE && phase != AssistantPhase.ERROR) {
+                        Spacer(Modifier.height(8.dp))
+                        Text(reply!!, fontSize = 14.sp)
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    // Text fallback: always available, mic or not.
                     OutlinedTextField(
                         value = assistantText,
                         onValueChange = { assistantText = it },
@@ -252,44 +752,55 @@ fun JarvisVoiceHost(
                     Spacer(Modifier.height(8.dp))
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.End
+                        horizontalArrangement = Arrangement.End,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        TextButton(onClick = {
-                            if (assistantText.isNotBlank()) runAssistant(assistantText)
-                        }) { Text(stringResource(R.string.jarvis_assistant_send)) }
+                        TextButton(onClick = { requestListening() }) {
+                            Text(
+                                stringResource(
+                                    if (listening) R.string.jarvis_assistant_mic_stop
+                                    else R.string.jarvis_assistant_mic_start
+                                )
+                            )
+                        }
+                        TextButton(
+                            enabled = assistantText.isNotBlank(),
+                            onClick = {
+                                val raw = assistantText
+                                assistantText = ""
+                                handleInput(raw)
+                            }
+                        ) { Text(stringResource(R.string.jarvis_assistant_send)) }
                     }
+                    Spacer(Modifier.height(8.dp))
                     Text(
                         stringResource(R.string.jarvis_assistant_tonight),
-                        color = Color.White,
                         fontSize = 15.sp
                     )
                     Spacer(Modifier.height(6.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         AssistantChip(stringResource(R.string.jarvis_mood_action)) {
-                            showHelp = false
                             execute(VoiceCommand.Search("action"), "action")
                         }
                         AssistantChip(stringResource(R.string.jarvis_mood_comedy)) {
-                            showHelp = false
                             execute(VoiceCommand.Search("comedy"), "comedy")
                         }
                     }
                     Spacer(Modifier.height(8.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         AssistantChip(stringResource(R.string.jarvis_mood_fairy)) {
-                            showHelp = false
                             execute(VoiceCommand.Search("rozprávka"), "rozprávka")
                         }
                         AssistantChip(stringResource(R.string.jarvis_mood_christmas)) {
-                            showHelp = false
                             execute(VoiceCommand.Search("vianočný"), "vianočný")
                         }
                     }
                     Spacer(Modifier.height(12.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        AssistantChip("Music") { runAssistant("music") }
-                        AssistantChip("Live TV") { runAssistant("live tv") }
-                        AssistantChip("Home") { runAssistant("home") }
+                        AssistantChip("Music") { handleInput("music") }
+                        AssistantChip("YouTube") { handleInput("youtube") }
+                        AssistantChip("Live TV") { handleInput("live tv") }
+                        AssistantChip("Home") { handleInput("home") }
                     }
                     Spacer(Modifier.height(12.dp))
                     Text(stringResource(R.string.jarvis_voice_help), fontSize = 13.sp)
@@ -302,14 +813,16 @@ fun JarvisVoiceHost(
                 }
             },
             confirmButton = {
-                TextButton(onClick = { showHelp = false }) {
+                TextButton(onClick = {
+                    stopListening()
+                    showPanel = false
+                }) {
                     Text(stringResource(R.string.jarvis_voice_close))
                 }
             },
         )
     }
 }
-
 
 @Composable
 private fun AssistantChip(label: String, onClick: () -> Unit) {

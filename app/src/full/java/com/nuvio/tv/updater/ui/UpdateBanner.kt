@@ -331,6 +331,7 @@ private fun UpdateBannerIconButton(
 ) {
     // Foundation clickable (touch + D-pad OK), not TV IconButton.
     var isFocused by remember { mutableStateOf(false) }
+    val focusRingColor = NuvioTheme.colors.FocusRing
     Box(
         modifier = Modifier
             .size(44.dp)
@@ -343,7 +344,7 @@ private fun UpdateBannerIconButton(
                 if (isFocused) {
                     Modifier.drawBehind {
                         drawCircle(
-                            color = NuvioTheme.colors.FocusRing,
+                            color = focusRingColor,
                             style = Stroke(width = 2.dp.toPx())
                         )
                     }

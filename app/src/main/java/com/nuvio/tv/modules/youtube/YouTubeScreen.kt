@@ -47,6 +47,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -102,10 +103,21 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     val store = remember { YouTubeStore(context) }
 
     var tab by remember { mutableStateOf(YtTab.HOME) }
+
     var queryText by remember { mutableStateOf("") }
     var searchQuery by remember { mutableStateOf<String?>(null) }
     var selected by remember { mutableStateOf<YtVideo?>(null) }
     var selectedPlaylistId by remember { mutableStateOf<String?>(null) }
+    // Jarvis assistant: "hladaj na YouTube X" arrives via this bridge.
+    val jarvisYoutubeQuery by com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubeQuery
+        .collectAsState()
+    LaunchedEffect(jarvisYoutubeQuery) {
+        val q = jarvisYoutubeQuery ?: return@LaunchedEffect
+        com.nuvio.tv.jarvis.voice.VoiceSearchBridge.pendingYoutubeQuery.value = null
+        selected = null
+        queryText = q
+        searchQuery = q
+    }
     var videos by remember { mutableStateOf<List<YtVideo>>(emptyList()) }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }

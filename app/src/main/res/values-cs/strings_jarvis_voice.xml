@@ -5,7 +5,7 @@
     <string name="jarvis_voice_unknown">Nerozuměl jsem: %1$s</string>
     <string name="jarvis_voice_unavailable">Rozpoznávání hlasu není na tomto zařízení dostupné.</string>
     <string name="jarvis_voice_close">Zavřít</string>
-    <string name="jarvis_voice_help">Klepni na mikrofon a řekni příkaz, například:\n• přehraj / pauza / pokračuj / stop\n• další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund\n• hlasitěji / tišeji / ztišit\n• otevři Domů, Live TV, Sport, Kalendář, On Demand, Nahrávky, Stažené, Nastavení, Hledání\n• najdi &lt;název&gt;\n• zpět\n\nRozpoznávání používá jazyk aplikace (Nastavení → Vzhled → Jazyk) a potřebuje hlasovou službu zařízení, obvykle s internetem.</string>
+    <string name="jarvis_voice_help">Klepni na asistenta a řekni nebo napiš příkaz, například:\n• přehraj / pauza / pokračuj / stop / další / předchozí\n• zpět o 10 sekund / dopředu o 10 sekund, hlasitěji/tišeji, ztišit\n• titulky / zvuková stopa (dabing)\n• otevři Domů, Live TV, Music, YouTube, Sport, Kalendář, On Demand, Nahrávky, Stažené, Statistika, Nastavení, Hledání, Knihovna, Discover, Aplikace, Kolekce, Účet, Profily, Podcasty\n• hledej &lt;název&gt;, hledej film/seriál &lt;název&gt;, hledej na YouTube &lt;název&gt;, hledej v hudbě &lt;název&gt;\n• pusť kanál &lt;název&gt;, kanál nahoru/dolů\n• akce / komedie / pohádka / horor, co sledovat dnes večer\n• pomoc, zpět\n\nNa TV spustí poslech i mikrofon/hledání na ovladači a tlačítko asistenta lze vybrat D-padem. Rozpoznávání používá jazyk aplikace a hlasovou službu zařízení, obvykle s internetem; bez ní příkaz napiš.</string>
     <string name="jarvis_assistant_title">Jarvis asistent</string>
     <string name="jarvis_assistant_hint">Napiš příkaz, např. otevři Music, hledej Duna, pauza</string>
     <string name="jarvis_assistant_send">Odeslat</string>
@@ -14,5 +14,26 @@
     <string name="jarvis_mood_comedy">Komedie</string>
     <string name="jarvis_mood_fairy">Pohádky</string>
     <string name="jarvis_mood_christmas">Vánoční</string>
-    <string name="jarvis_assistant_privacy">Jen příkazy v zařízení. Žádné osobní údaje se nikam neposílají; cloud AI jen s vlastním klíčem a výslovným souhlasem (v tomto buildu není).</string>
+    <string name="jarvis_assistant_privacy">Příkazy běží v zařízení. Rozpoznávání hlasu používá hlasovou službu zařízení. Cloud AI se použije jen s tvým klíčem a výslovným souhlasem; jinak se nic neposílá.</string>
+    <string name="jarvis_assistant_listening">Poslouchám…</string>
+    <string name="jarvis_assistant_speaking">Mluvím…</string>
+    <string name="jarvis_assistant_thinking">Přemýšlím…</string>
+    <string name="jarvis_assistant_idle">Klepni na mikrofon a mluv, nebo napiš příkaz.</string>
+    <string name="jarvis_assistant_mic_start">Mluvit</string>
+    <string name="jarvis_assistant_mic_stop">Zastavit</string>
+    <string name="jarvis_assistant_error_permission">Bez povolení mikrofonu nemohu poslouchat. Povol mikrofon nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_error_no_match">Nic jsem neslyšel. Zkus znovu nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_error_network">Rozpoznávání hlasu potřebuje hlasovou službu zařízení (obvykle internet). Zkus znovu nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_error_audio">Mikrofon se nepodařilo použít. Zkus znovu nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_error_busy">Rozpoznávání hlasu je zaneprázdněné, zkus za chvíli nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_error_generic">Rozpoznávání hlasu selhalo (chyba %1$d). Zkus znovu nebo napiš příkaz níže.</string>
+    <string name="jarvis_assistant_tts_unavailable">Hlasový výstup není dostupný, odpověď je v textu.</string>
+    <string name="jarvis_assistant_reply_open">Otevírám %1$s.</string>
+    <string name="jarvis_assistant_reply_search">Hledám: %1$s.</string>
+    <string name="jarvis_assistant_reply_play">Přehrávám.</string>
+    <string name="jarvis_assistant_reply_pause">Pozastaveno.</string>
+    <string name="jarvis_assistant_reply_done">Hotovo: %1$s.</string>
+    <string name="jarvis_assistant_reply_unknown">Tomu nerozumím: %1$s. Zkus: otevři Music, otevři YouTube, otevři Live TV, hledej Duna, pauza, pomoc.</string>
+    <string name="jarvis_assistant_reply_music_search">Otevírám Music. V Music vyhledej: %1$s.</string>
+    <string name="jarvis_assistant_reply_channel">Hledám Live TV kanál: %1$s. Vyber ho ve výsledcích.</string>
 </resources>

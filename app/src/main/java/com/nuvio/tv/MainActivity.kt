@@ -59,7 +59,10 @@ import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.VideoLibrary
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.FiberManualRecord
+import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.GridView
+import androidx.compose.material.icons.filled.MusicNote
+import androidx.compose.material.icons.filled.PlayCircleFilled
 import androidx.compose.material.icons.filled.RadioButtonChecked
 import androidx.compose.material.icons.filled.ChevronLeft
 import androidx.compose.material.icons.filled.ChevronRight
@@ -1521,7 +1524,12 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 // left a stale entry that trapped bottom-nav taps.
                                 route = module.route ?: Screen.Module.createRoute(module.id),
                                         label = menuModuleLabels[module.id] ?: module.id,
-                                        icon = Icons.Default.GridView
+                                        icon = when (module.id) {
+                                    "music" -> Icons.Default.MusicNote
+                                    "youtube" -> Icons.Default.PlayCircleFilled
+                                    "statistics" -> Icons.Default.BarChart
+                                    else -> Icons.Default.GridView
+                                }
                                     )
                                 )
                             }
@@ -1914,6 +1922,17 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
         // Live TV fork: remember when the remote was last used (the home screen's Live TV row
         // only claims the first highlight while nobody has pressed anything yet).
         if (event.action == KeyEvent.ACTION_DOWN) com.nuvio.tv.livetv.home.LiveTvHomeFocus.lastKeyAt = android.os.SystemClock.uptimeMillis()
+        // Jarvis assistant: Android TV remote microphone / voice-assist
+        // buttons start listening (panel + text fallback if the
+        // device has no speech service). Consumed so the system voice
+        // search does not also open over the app.
+        if (event.action == KeyEvent.ACTION_DOWN &&
+            (event.keyCode == KeyEvent.KEYCODE_VOICE_ASSIST ||
+                event.keyCode == KeyEvent.KEYCODE_ASSIST)
+        ) {
+            com.nuvio.tv.jarvis.voice.JarvisAssistantBridge.requestListening()
+            return true
+        }
         if (ambientIdleController.consumeKeyEvent(event)) return true
         if (event.keyCode == KeyEvent.KEYCODE_BACK) {
             if (longPressBackHeld.value) {
@@ -2171,25 +2190,27 @@ private fun AdaptiveBottomBar(
         if (drawerItems.size <= 5) {
             drawerItems
         } else {
+            // Domov, Live TV, Hladat, Music, YouTube + Viac (user order).
             val priority = listOf(
                 Screen.Home.route,
                 Screen.LiveTv.route,
-                Screen.Search.route
+                Screen.Search.route,
+                Screen.Module.createRoute("music"),
+                Screen.YouTube.route
             )
             val picked = mutableListOf<DrawerItem>()
             priority.forEach { route ->
                 drawerItems.firstOrNull { it.route == route }?.let { picked.add(it) }
             }
-            // Added apps (Music first) come next, then Library / Settings.
             drawerItems.filter { it.route.startsWith("module/") }
-                .forEach { if (picked.size < 4) picked.add(it) }
+                .forEach { if (picked.size < 5 && it !in picked) picked.add(it) }
             listOf(Screen.Library.route, Screen.Settings.route).forEach { route ->
-                if (picked.size < 4) {
+                if (picked.size < 5) {
                     drawerItems.firstOrNull { it.route == route }?.let { picked.add(it) }
                 }
             }
-            drawerItems.forEach { if (picked.size < 4 && it !in picked) picked.add(it) }
-            picked.take(4)
+            drawerItems.forEach { if (picked.size < 5 && it !in picked) picked.add(it) }
+            picked.take(5)
         }
     }
     val showMore = drawerItems.size > primary.size
@@ -2277,7 +2298,7 @@ private fun AdaptiveBottomBarItem(
         Text(
             text = label,
             color = tint,
-            fontSize = 11.sp,
+            fontSize = 10.sp,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal

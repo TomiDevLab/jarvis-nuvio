@@ -1,4 +1,4 @@
-name: Upstream Sync (Nuvio + OpenTune + OpenTubeX)
+name: Upstream Sync (Nuvio + OpenTune + OpenTubeX + LibreTube + SmartTube)
 
 # Daily: pull new code from both upstreams into dev.
 # - homelessbrian/NuvioPlusIPTV (dev) merges into the fork root.
@@ -72,7 +72,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh issue create \
+          gh issue create --repo "$GITHUB_REPOSITORY" \
             --title "Upstream sync conflict: ${{ steps.merge.outputs.conflict }} ($(date +%F))" \
             --body "Daily upstream sync hit a merge conflict with ${{ steps.merge.outputs.conflict }}. Nothing was pushed or published; the last good release stays current. Resolve manually: merge the upstream into dev, keep Nuvio Jarvis name/icon/languages/modules/Music wiring, then push."
 
@@ -162,3 +162,33 @@ jobs:
             issue_once "OpenTubeX update available: ${RELEASE:-$COMMIT}" \
               "OpenTubeX (AGPL-3.0) has a new ${RELEASE:+release $RELEASE / }commit $COMMIT on $BRANCH. The YouTube module is not integrated yet, so nothing was merged or published; the recorded state is in .github/upstream-tracking.json. Integrate it as a native module (youtube/ subtree, Jarvis graphics, license/attribution kept) and set the recorded commit to the integrated one; after that this workflow subtree-pulls updates automatically."
           fi
+
+  libretube:
+    needs: opentubex
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 0
+      - name: Sync LibreTube upstream
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash ci/upstream-module-sync.sh libretube libre-tube/LibreTube GPL-3.0 libretube
+
+  smarttube:
+    needs: libretube
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 0
+      - name: Sync SmartTube upstream
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash ci/upstream-module-sync.sh smarttube yuliskov/SmartTube MIT smarttube

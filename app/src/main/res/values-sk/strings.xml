@@ -3806,6 +3806,7 @@
     <string name="youtube_subscribed">Odoberané</string>
     <string name="youtube_save_to_playlist">＋ Playlist</string>
     <string name="youtube_sponsorblock">SponsorBlock</string>
+    <string name="youtube_background_play">Prehrávanie na pozadí</string>
     <string name="youtube_sponsor_skipped">SponsorBlock preskočil: %1$s</string>
     <string name="youtube_related">Súvisiace videá</string>
     <string name="youtube_play_error">Toto video sa teraz nedá prehrať</string>

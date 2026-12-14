@@ -3440,6 +3440,7 @@
     <string name="web_subtitle_font_uploading">Nahrávání…</string>
     <string name="youtube_resolution_failed">Toto video YouTube se nepodařilo načíst.</string>
     <string name="youtube_resolving_stream">Načítání videa YouTube</string>
+    <string name="youtube_background_play">Přehrávání na pozadí</string>
     <string name="auth_qr_manual_instruction">Nebo přejděte na %1$s a zadejte</string>
     <string name="calendar_aired">Odvysíláno</string>
     <string name="calendar_day_empty">Nic se nevysílá</string>

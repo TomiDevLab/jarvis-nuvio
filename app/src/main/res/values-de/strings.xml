@@ -3218,6 +3218,7 @@
     <string name="subtitle_style_text_opacity_hdr">Textdeckkraft (HDR)</string>
     <string name="youtube_resolution_failed">Dieses YouTube-Video konnte nicht geladen werden.</string>
     <string name="youtube_resolving_stream">YouTube-Video wird geladen</string>
+    <string name="youtube_background_play">Wiedergabe im Hintergrund</string>
     <string name="cloud_library_search_label">Cloud-Bibliothek durchsuchen</string>
     <string name="cloud_library_select_provider">Anbieter auswählen</string>
     <string name="cloud_library_select_type">Typ auswählen</string>

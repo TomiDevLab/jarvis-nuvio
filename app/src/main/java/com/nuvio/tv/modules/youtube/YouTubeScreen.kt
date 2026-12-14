@@ -81,12 +81,14 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
 
-// YouTube-like layout in the app design: near-black blue, white selected pill.
+// LibreTube (mobile) / SmartTube (TV) feature set in the Nuvio Jarvis
+// design: near-black blue glass, white selected pill, Jarvis logo/header.
+// Not the original LibreTube/SmartTube design; red is only the YouTube mark.
 private val YtBg = Color(0xFF05070D)
-private val YtSurface = Color(0xFF1F1F1F)
-private val YtChip = Color(0xFF272727)
+private val YtSurface = Color(0xFF141B2E)
+private val YtChip = Color(0xFF1D2742)
 private val YtRed = Color(0xFFFF0033)
-private val YtMuted = Color(0xFFAAAAAA)
+private val YtMuted = Color(0xFF9AA7C2)
 private val JarvisCyan = Color(0xFFFFFFFF)
 
 private enum class YtTab { HOME, SUBSCRIPTIONS, HISTORY, PLAYLISTS }
@@ -636,6 +638,9 @@ private fun YouTubeDetail(
     var playError by remember(video.id) { mutableStateOf<String?>(null) }
     var resolving by remember(video.id) { mutableStateOf(true) }
     var retry by remember(video.id) { mutableStateOf(0) }
+    var votes by remember(video.id) { mutableStateOf<YtVotes?>(null) }
+    var deArrow by remember(video.id) { mutableStateOf(DeArrowBranding()) }
+    var backgroundPlay by remember { mutableStateOf(true) }
 
     val effective = remember(video, detail) {
         video.copy(
@@ -661,9 +666,23 @@ private fun YouTubeDetail(
             )
         }
         segments = api.sponsorSegments(video.id)
+        votes = api.votes(video.id)
+        deArrow = api.deArrow(video.id)
     }
 
     val player = remember(video.id) { ExoPlayer.Builder(context).build() }
+    // Background playback (LibreTube): keep audio going when the app is
+    // backgrounded unless the user turned it off in the detail actions.
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    DisposableEffect(lifecycleOwner, player, backgroundPlay) {
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
+            if (event == androidx.lifecycle.Lifecycle.Event.ON_STOP && !backgroundPlay) {
+                player.pause()
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
     val watchStartedAtMs = remember(video.id) { System.currentTimeMillis() }
     DisposableEffect(player) {
         onDispose {
@@ -765,7 +784,7 @@ private fun YouTubeDetail(
                     )
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        effective.title, color = Color.White, fontSize = 19.sp,
+                        deArrow.title.ifBlank { effective.title }, color = Color.White, fontSize = 19.sp,
                         fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f)
                     )
                 }
@@ -842,6 +861,44 @@ private fun YouTubeDetail(
                         Switch(
                             checked = sponsorEnabled,
                             onCheckedChange = { sponsorEnabled = it }
+                        )
+                    }
+                }
+                votes?.let { v ->
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        "👍 ${v.likes}   👎 ${v.dislikes}",
+                        color = YtMuted, fontSize = 14.sp
+                    )
+                }
+                Row(
+                    Modifier.horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    OutlinedButton(onClick = {
+                        val activity = context as? android.app.Activity
+                        if (activity != null &&
+                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O
+                        ) {
+                            runCatching {
+                                activity.enterPictureInPictureMode(
+                                    android.app.PictureInPictureParams.Builder()
+                                        .setAspectRatio(android.util.Rational(16, 9))
+                                        .build()
+                                )
+                            }
+                        }
+                    }) { Text("PiP", color = Color.White) }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            stringResource(R.string.youtube_background_play),
+                            color = Color.White, fontSize = 14.sp
+                        )
+                        Spacer(Modifier.width(6.dp))
+                        Switch(
+                            checked = backgroundPlay,
+                            onCheckedChange = { backgroundPlay = it }
                         )
                     }
                 }

@@ -88,6 +88,21 @@ class YouTubeApiParserTest {
     }
 
     @Test
+    fun `dearrow branding and votes are parsed`() {
+        val branding = YouTubeApi.parseDeArrow(
+            """{"titles":[{"title":"Calm title","original":false}],
+                "thumbnails":[{"timestamp":12.5,"original":false}]}""",
+            "dQw4w9WgXcQ"
+        )
+        assertEquals("Calm title", branding.title)
+        assertTrue(branding.thumbnailUrl.contains("videoID=dQw4w9WgXcQ"))
+        assertEquals("", YouTubeApi.parseDeArrow("not json", "x").title)
+        val votes = YouTubeApi.parseVotes("""{"likes":123,"dislikes":4}""")
+        assertEquals(123L, votes?.likes)
+        assertEquals(4L, votes?.dislikes)
+    }
+
+    @Test
     fun `detail response category is parsed from microformat`() {
         val json = """
         {"microformat":{"playerMicroformatRenderer":{"category":"Music"}},

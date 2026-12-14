@@ -22,3 +22,14 @@ Ak používateľ schváli spracovanie ďalšieho projektu, najlepší kandidát 
 LibreTube (GPL-3.0, Kotlin, SponsorBlock/DeArrow/RYD, moderný dizajn) ako
 referencia/extraktor, prípadne SmartTube (MIT) pre TV časť. Kód sa bez
 schválenia nebalí.
+
+## Integrácia 2026-12-14 (schválené používateľom)
+LibreTube (GPL-3.0, mobil) + SmartTube (MIT, TV) feature set je integrovaný
+natívne v YouTube module v dizajne/farbách/logu Nuvio Jarvis, nie v ich
+pôvodnom dizajne: bez reklám, SponsorBlock, DeArrow titulok, Return YouTube
+Dislike, lokálne odbery/história/playlisty, pozadie/PiP na mobile, Domov
+tlačidlo, YouTube v hlavnom menu, TV D-pad + mikrofón ovládača cez asistenta.
+Atribúcia v Nastavenia → Licencie. Denný upstream sync oboch v
+`.github/workflows/upstream-sync.yml` (tracking + issue; konflikt/nezaportovaná
+zmena = nič sa nepublikuje). Celé aplikácie sa nevkladajú — ich UI by porušilo
+jednotný dizajn a SmartTube je TV-only, LibreTube mobil-only.

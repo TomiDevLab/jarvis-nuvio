@@ -3807,6 +3807,7 @@
     <string name="youtube_subscribed">Subscribed</string>
     <string name="youtube_save_to_playlist">＋ Playlist</string>
     <string name="youtube_sponsorblock">SponsorBlock</string>
+    <string name="youtube_background_play">Background play</string>
     <string name="youtube_sponsor_skipped">SponsorBlock skipped: %1$s</string>
     <string name="youtube_related">Related videos</string>
     <string name="youtube_play_error">This video could not be played right now</string>

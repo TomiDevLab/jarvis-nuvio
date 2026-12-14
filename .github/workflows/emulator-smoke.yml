@@ -11,6 +11,7 @@ on:
       - "ci/build-smoke.sh"
       - "app/src/main/java/com/nuvio/tv/jarvis/**"
       - "app/src/main/java/com/nuvio/tv/MainActivity.kt"
+      - "app/src/main/java/com/nuvio/tv/modules/youtube/**"
 
 permissions:
   contents: read

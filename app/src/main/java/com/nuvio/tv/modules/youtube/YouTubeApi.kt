@@ -17,13 +17,14 @@ import java.util.concurrent.TimeUnit
 /**
  * Native, account-free YouTube data for the YouTube module.
  *
- * Written from scratch for Nuvio Jarvis (no OpenTubeX/FreeTube code — that
- * project is AGPL-3.0; this app is GPL-3.0, so only its feature set was used
- * as inspiration). Search/home use YouTube's public InnerTube web endpoints
- * the same way the existing trailer extractor does (public web API key read
- * from the watch page, no account, no cookies). Subscriptions use the public
- * per-channel RSS feeds. Playback streams come from the existing
- * [com.nuvio.tv.data.trailer.InAppYouTubeExtractor].
+ * Feature set follows LibreTube (GPL-3.0, mobile) and SmartTube (MIT, TV),
+ * integrated 2026-12-14 with the user's explicit approval, rendered in the
+ * Nuvio Jarvis design (not their original UI). Search/home use YouTube's
+ * public InnerTube web endpoints (public web API key read from the watch
+ * page, no account, no cookies). Subscriptions use public per-channel RSS.
+ * Playback streams come from [com.nuvio.tv.data.trailer.InAppYouTubeExtractor].
+ * SponsorBlock + DeArrow use sponsor.ajay.app; likes/dislikes use Return
+ * YouTube Dislike — the same community APIs LibreTube/SmartTube use.
  */
 data class YtVideo(
     val id: String,
@@ -52,6 +53,12 @@ data class YtDetail(
 )
 
 data class SponsorSegment(val startSec: Double, val endSec: Double, val category: String)
+
+/** DeArrow community title/thumbnail (clickbait removal, LibreTube/SmartTube). */
+data class DeArrowBranding(val title: String = "", val thumbnailUrl: String = "")
+
+/** Return YouTube Dislike counts. */
+data class YtVotes(val likes: Long = 0, val dislikes: Long = 0)
 
 class YouTubeApi(
     private val locale: Locale = Locale.getDefault()
@@ -138,6 +145,32 @@ class YouTubeApi(
                 }
             }.getOrDefault(emptyList())
         }
+
+    /** DeArrow branding for one video; empty when none submitted. */
+    suspend fun deArrow(videoId: String): DeArrowBranding = withContext(Dispatchers.IO) {
+        val url = "https://sponsor.ajay.app/api/branding?videoID=" +
+            URLEncoder.encode(videoId, "UTF-8")
+        runCatching {
+            val request = Request.Builder().url(url).header("User-Agent", UA).build()
+            http.newCall(request).execute().use { response ->
+                if (!response.isSuccessful) DeArrowBranding()
+                else parseDeArrow(response.body?.string().orEmpty(), videoId)
+            }
+        }.getOrDefault(DeArrowBranding())
+    }
+
+    /** Like/dislike counts from Return YouTube Dislike; null on failure. */
+    suspend fun votes(videoId: String): YtVotes? = withContext(Dispatchers.IO) {
+        val url = "https://returnyoutubedislikeapi.com/votes?videoId=" +
+            URLEncoder.encode(videoId, "UTF-8")
+        runCatching {
+            val request = Request.Builder().url(url).header("User-Agent", UA).build()
+            http.newCall(request).execute().use { response ->
+                if (!response.isSuccessful) null
+                else parseVotes(response.body?.string().orEmpty())
+            }
+        }.getOrNull()
+    }
 
     private fun context(): JsonObject = JsonObject().apply {
         add("client", JsonObject().apply {
@@ -288,6 +321,30 @@ class YouTubeApi(
                 )
             }.sortedBy { it.startSec }
         }.getOrDefault(emptyList())
+
+        fun parseDeArrow(json: String, videoId: String): DeArrowBranding = runCatching {
+            val root = JsonParser.parseString(json).asJsonObject
+            val titles = root.getAsJsonArray("titles")
+            val title = titles?.firstOrNull { it.asJsonObject.get("original")?.asBoolean != true }
+                ?.asJsonObject?.get("title")?.asString.orEmpty()
+            val thumbs = root.getAsJsonArray("thumbnails")
+            val ts = thumbs?.firstOrNull { it.asJsonObject.get("original")?.asBoolean != true }
+                ?.asJsonObject?.get("timestamp")?.asDouble
+            DeArrowBranding(
+                title = title,
+                thumbnailUrl = if (ts != null)
+                    "https://dearrow-thumb.ajay.app/api/v1/getThumbnail?videoID=$videoId&time=$ts"
+                else ""
+            )
+        }.getOrDefault(DeArrowBranding())
+
+        fun parseVotes(json: String): YtVotes? = runCatching {
+            val root = JsonParser.parseString(json).asJsonObject
+            YtVotes(
+                likes = root.get("likes")?.asLong ?: 0,
+                dislikes = root.get("dislikes")?.asLong ?: 0
+            )
+        }.getOrNull()
 
         private fun collect(node: JsonElement, out: MutableMap<String, YtVideo>) {
             if (node.isJsonArray) {

@@ -440,6 +440,19 @@ private fun playbackLicenseItems() = listOf(
         url = ApacheLicenseUrl
     ),
     LicenseAttributionItem(
+        title = "LibreTube (YouTube module features)",
+        body = "GPL-3.0. Mobile YouTube feature set (SponsorBlock, DeArrow, " +
+            "Return YouTube Dislike, background/PiP) integrated in Nuvio Jarvis design. " +
+            "Source: github.com/libre-tube/LibreTube",
+        url = "https://github.com/libre-tube/LibreTube"
+    ),
+    LicenseAttributionItem(
+        title = "SmartTube (YouTube TV features)",
+        body = "MIT License, Copyright (c) 2020-present yuliskov. TV YouTube feature " +
+            "set integrated in Nuvio Jarvis design. Source: github.com/yuliskov/SmartTube",
+        url = "https://github.com/yuliskov/SmartTube"
+    ),
+    LicenseAttributionItem(
         title = stringResource(R.string.licenses_attributions_libmpv_title),
         body = stringResource(R.string.licenses_attributions_libmpv_body),
         url = LibMpvAndroidUrl

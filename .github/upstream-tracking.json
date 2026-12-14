@@ -1,10 +1,24 @@
 {
-  "_comment": "Recorded upstream state for modules not (yet) merged by subtree. Maintained by .github/workflows/upstream-sync.yml (opentubex job); only updated when the upstream commit or latest release changes. NuvioPlusIPTV and OpenTune are merged directly into dev/opentune, so they need no record here. When OpenTubeX is integrated as a subtree (youtube/ or opentubex/), set its commit to the integrated upstream commit and the job will subtree-pull newer commits.",
+  "_comment": "Recorded upstream state for modules not merged by subtree. Maintained by upstream-sync.yml. LibreTube (GPL-3.0) + SmartTube (MIT) feature sets are integrated natively in app/src/main/java/com/nuvio/tv/modules/youtube in Nuvio Jarvis design; daily jobs record new upstream commits/releases and open an issue, publishing nothing on conflict/change until ported and built green. If libretube/ or smarttube/ subtree dirs are added, jobs subtree-pull them (conflict = abort + issue, no publish).",
   "opentubex": {
     "repo": "OpenTubeX/OpenTubeX",
     "license": "AGPL-3.0",
     "moduleDir": null,
     "commit": "8f778450de2027399e5d77c1d0aa3e2b3a3ca9ab",
     "latestRelease": "v0.38.6-beta"
+  },
+  "libretube": {
+    "repo": "libre-tube/LibreTube",
+    "license": "GPL-3.0",
+    "moduleDir": null,
+    "commit": "21f35280164c16801e3191e4915ee1b544006c2f",
+    "latestRelease": null
+  },
+  "smarttube": {
+    "repo": "yuliskov/SmartTube",
+    "license": "MIT",
+    "moduleDir": null,
+    "commit": "53cc10240ccbaf03f5ad55f10163be3a9f6b3a09",
+    "latestRelease": null
   }
 }

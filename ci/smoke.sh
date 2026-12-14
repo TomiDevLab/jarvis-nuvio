@@ -23,6 +23,9 @@ if [ "$CODE" -ne 0 ]; then
   grep -E "INSTRUMENTATION|FAILURES|AssertionError|Exception|Error:|Caused by|No known|died|Unable|not found|INSTALL" smoke-instrument.log smoke-install.log | head -8 | while IFS= read -r line; do
     echo "::error title=smoke-$NAME::${line:0:300}"
   done
+  tail -8 smoke-instrument.log | while IFS= read -r line; do
+    echo "::error title=smoke-$NAME-tail::${line:0:300}"
+  done
 fi
 mkdir -p "smoke-$NAME"
 adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis/files/smoke "smoke-$NAME/device" || true

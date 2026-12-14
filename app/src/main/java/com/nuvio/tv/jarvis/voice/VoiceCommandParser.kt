@@ -306,57 +306,57 @@ object VoiceCommandParser {
 
     /** Mood/genre phrase -> search query. */
     private val MOODS: Map<String, String> = buildMap {
-        fun put(query: String, vararg phrases: String) = phrases.forEach { put(it, query) }
-        put("action", "akcia", "akcny film", "akcni film", "action")
-        put("comedy", "komedia", "komediu", "komedie", "comedy", "vtipny film", "funny")
-        put("rozprávka", "rozpravka", "rozpravku", "pohadka", "pohadku", "fairy tale", "marchen")
-        put("vianočný", "vianocny film", "vianocne", "christmas", "weihnachtsfilm")
-        put("horror", "horor", "hororovy film", "horror")
-        put("romance", "romanticky film", "romantika", "romance", "romantik")
-        put("documentary", "dokument", "dokumentarny film", "documentary", "doku")
-        put("crime", "krimi", "kriminalka", "crime", "detektivka")
-        put("sci-fi", "sci fi", "scifi", "science fiction")
-        put("drama", "drama", "dramaticky film")
-        put("thriller", "triler", "thriller", "napinavy film")
-        put("family", "rodinny film", "family", "familienfilm")
+        fun add(query: String, vararg phrases: String) = phrases.forEach { put(it, query) }
+        add("action", "akcia", "akcny film", "akcni film", "action")
+        add("comedy", "komedia", "komediu", "komedie", "comedy", "vtipny film", "funny")
+        add("rozprávka", "rozpravka", "rozpravku", "pohadka", "pohadku", "fairy tale", "marchen")
+        add("vianočný", "vianocny film", "vianocne", "christmas", "weihnachtsfilm")
+        add("horror", "horor", "hororovy film", "horror")
+        add("romance", "romanticky film", "romantika", "romance", "romantik")
+        add("documentary", "dokument", "dokumentarny film", "documentary", "doku")
+        add("crime", "krimi", "kriminalka", "crime", "detektivka")
+        add("sci-fi", "sci fi", "scifi", "science fiction")
+        add("drama", "drama", "dramaticky film")
+        add("thriller", "triler", "thriller", "napinavy film")
+        add("family", "rodinny film", "family", "familienfilm")
     }
 
     private val DESTINATIONS: Map<String, VoiceDestination> = buildMap {
-        fun put(dest: VoiceDestination, vararg names: String) = names.forEach { put(it, dest) }
-        put(VoiceDestination.HOME, "domov", "domu", "uvod", "startseite", "home", "start", "hlavna obrazovka")
-        put(VoiceDestination.LIVE_TV, "live tv", "zive vysielanie", "zive vysilani", "televizia", "televize", "fernsehen", "tv")
-        put(VoiceDestination.SPORTS, "sport", "sporty", "sports")
-        put(VoiceDestination.CALENDAR, "kalendar", "calendar", "kalender")
-        put(VoiceDestination.ON_DEMAND, "on demand", "na vyziadanie", "na vyzadani", "filmy a serialy", "filme und serien", "movies and series", "filmy", "serialy")
-        put(VoiceDestination.RECORDINGS, "nahravky", "nahravanie", "aufnahmen", "recordings")
-        put(VoiceDestination.DOWNLOADS, "stiahnute", "stazene", "downloads", "heruntergeladen", "download", "stahovanie")
-        put(VoiceDestination.SETTINGS, "nastavenia", "nastaveni", "einstellungen", "settings")
-        put(VoiceDestination.SEARCH, "hladanie", "hledani", "suche", "search")
-        put(VoiceDestination.MUSIC, "music", "hudba", "musik")
-        put(VoiceDestination.LIBRARY, "kniznica", "knihovna", "bibliothek", "library")
-        put(VoiceDestination.APPS, "aplikacie", "aplikace", "apps", "anwendungen", "aplikacia")
-        put(VoiceDestination.COLLECTIONS, "kolekcie", "kolekce", "collections", "sammlungen")
-        put(VoiceDestination.ACCOUNT, "ucet", "konto", "account")
-        put(VoiceDestination.PROFILES, "profily", "profile", "profil", "profiles")
-        put(VoiceDestination.PODCASTS, "podcasty", "podcasts", "podcast")
-        put(VoiceDestination.YOUTUBE, "youtube")
-        put(VoiceDestination.STATISTICS, "statistika", "statistiky", "statistics", "statistik", "stats")
-        put(VoiceDestination.PLAYBACK_SETTINGS,
+        fun add(dest: VoiceDestination, vararg names: String) = names.forEach { put(it, dest) }
+        add(VoiceDestination.HOME, "domov", "domu", "uvod", "startseite", "home", "start", "hlavna obrazovka")
+        add(VoiceDestination.LIVE_TV, "live tv", "zive vysielanie", "zive vysilani", "televizia", "televize", "fernsehen", "tv")
+        add(VoiceDestination.SPORTS, "sport", "sporty", "sports")
+        add(VoiceDestination.CALENDAR, "kalendar", "calendar", "kalender")
+        add(VoiceDestination.ON_DEMAND, "on demand", "na vyziadanie", "na vyzadani", "filmy a serialy", "filme und serien", "movies and series", "filmy", "serialy")
+        add(VoiceDestination.RECORDINGS, "nahravky", "nahravanie", "aufnahmen", "recordings")
+        add(VoiceDestination.DOWNLOADS, "stiahnute", "stazene", "downloads", "heruntergeladen", "download", "stahovanie")
+        add(VoiceDestination.SETTINGS, "nastavenia", "nastaveni", "einstellungen", "settings")
+        add(VoiceDestination.SEARCH, "hladanie", "hledani", "suche", "search")
+        add(VoiceDestination.MUSIC, "music", "hudba", "musik")
+        add(VoiceDestination.LIBRARY, "kniznica", "knihovna", "bibliothek", "library")
+        add(VoiceDestination.APPS, "aplikacie", "aplikace", "apps", "anwendungen", "aplikacia")
+        add(VoiceDestination.COLLECTIONS, "kolekcie", "kolekce", "collections", "sammlungen")
+        add(VoiceDestination.ACCOUNT, "ucet", "konto", "account")
+        add(VoiceDestination.PROFILES, "profily", "profile", "profil", "profiles")
+        add(VoiceDestination.PODCASTS, "podcasty", "podcasts", "podcast")
+        add(VoiceDestination.YOUTUBE, "youtube")
+        add(VoiceDestination.STATISTICS, "statistika", "statistiky", "statistics", "statistik", "stats")
+        add(VoiceDestination.PLAYBACK_SETTINGS,
             "nastavenia prehravania", "prehravanie", "playback settings", "wiedergabe einstellungen")
-        put(VoiceDestination.THEME_SETTINGS,
+        add(VoiceDestination.THEME_SETTINGS,
             "vyzlad", "vzhled", "tema", "theme", "appearance", "aussehen", "farby")
-        put(VoiceDestination.ABOUT, "o aplikacii", "about", "uber die app", "verzia")
-        put(VoiceDestination.ADDONS, "doplnky addons", "addons", "add ons")
-        put(VoiceDestination.PLUGINS, "pluginy", "plugins")
-        put(VoiceDestination.TRACKING, "trakt", "sledovanie", "tracking")
-        put(VoiceDestination.WATCH_PARTY, "watch party", "spolocne pozeranie")
-        put(VoiceDestination.LIVE_TV_SETTINGS,
+        add(VoiceDestination.ABOUT, "o aplikacii", "about", "uber die app", "verzia")
+        add(VoiceDestination.ADDONS, "doplnky addons", "addons", "add ons")
+        add(VoiceDestination.PLUGINS, "pluginy", "plugins")
+        add(VoiceDestination.TRACKING, "trakt", "sledovanie", "tracking")
+        add(VoiceDestination.WATCH_PARTY, "watch party", "spolocne pozeranie")
+        add(VoiceDestination.LIVE_TV_SETTINGS,
             "nastavenia live tv", "nastavenia televizie", "live tv settings")
-        put(VoiceDestination.MULTIVIEW, "multiview", "viac obrazoviek", "mehrfachansicht")
-        put(VoiceDestination.EXTRAS,
+        add(VoiceDestination.MULTIVIEW, "multiview", "viac obrazoviek", "mehrfachansicht")
+        add(VoiceDestination.EXTRAS,
             "jarvis doplnky", "doplnky", "jarvis extras", "extras", "erweiterungen")
         // "What to watch tonight?" opens Discover recommendations.
-        put(VoiceDestination.DISCOVER,
+        add(VoiceDestination.DISCOVER,
             "co pozerat dnes vecer", "co pozerat", "co si pozriet",
             "co se divat dnes vecer", "co sledovat", "odporucania", "discover",
             "was soll ich heute abend schauen", "was schauen",

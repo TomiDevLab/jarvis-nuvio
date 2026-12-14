@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -44,8 +43,6 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Button
-import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.mikepenz.markdown.m3.Markdown
@@ -231,8 +228,14 @@ internal fun UpdateOptimizedInstallDialog(
     }
 }
 
+// Public so the emulator UI test can tap both buttons (regression: the TV
+// Material3 Button used here did not respond to touch on phones, trapping
+// the user in this dialog — same reason the banner/detail use foundation
+// clickable). SettingsDialogActionButton is foundation clickable: touch
+// and D-pad OK both work, min 48dp target.
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-internal fun UpdateUnknownSourcesDialog(
+fun UpdateUnknownSourcesDialog(
     onOpenSettings: () -> Unit,
     onDismiss: () -> Unit
 ) {
@@ -249,36 +252,21 @@ internal fun UpdateUnknownSourcesDialog(
         width = 560.dp,
         suppressFirstKeyUp = false
     ) {
-        Row(
+        FlowRow(
             modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md)
+            horizontalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.md),
+            verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.sm)
         ) {
-            Button(
+            SettingsDialogActionButton(
+                text = stringResource(R.string.update_open_settings),
                 onClick = onOpenSettings,
-                modifier = Modifier.focusRequester(settingsFocusRequester),
-                colors = ButtonDefaults.colors(
-                    containerColor = NuvioTheme.colors.Secondary,
-                    focusedContainerColor = NuvioTheme.colors.SecondaryVariant,
-                    contentColor = NuvioTheme.colors.OnSecondary,
-                    focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
-                ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
-            ) {
-                Text(stringResource(R.string.update_open_settings))
-            }
-
-            Button(
-                onClick = onDismiss,
-                colors = ButtonDefaults.colors(
-                    containerColor = NuvioTheme.colors.BackgroundCard,
-                    focusedContainerColor = NuvioTheme.colors.FocusBackground,
-                    contentColor = NuvioTheme.colors.TextPrimary,
-                    focusedContentColor = NuvioTheme.colors.Primary
-                ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
-            ) {
-                Text(stringResource(R.string.update_close))
-            }
+                primary = true,
+                modifier = Modifier.focusRequester(settingsFocusRequester)
+            )
+            SettingsDialogActionButton(
+                text = stringResource(R.string.update_close),
+                onClick = onDismiss
+            )
         }
     }
 }

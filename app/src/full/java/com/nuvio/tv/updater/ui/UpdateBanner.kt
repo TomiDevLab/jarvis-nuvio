@@ -219,6 +219,7 @@ internal fun UpdateBanner(
                     state.isUpdateAvailable
                 Box(
                     modifier = Modifier
+                        .heightIn(min = 48.dp)
                         .clip(RoundedCornerShape(50))
                         .background(
                             if (downloadFocused) NuvioTheme.colors.SecondaryVariant

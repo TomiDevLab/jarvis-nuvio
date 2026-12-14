@@ -12,6 +12,7 @@ on:
       - "app/src/main/java/com/nuvio/tv/jarvis/**"
       - "app/src/main/java/com/nuvio/tv/MainActivity.kt"
       - "app/src/main/java/com/nuvio/tv/modules/youtube/**"
+      - "app/src/full/java/com/nuvio/tv/updater/**"
 
 permissions:
   contents: read

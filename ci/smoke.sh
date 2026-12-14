@@ -14,7 +14,7 @@ echo "APP_APK=$APP_APK TEST_APK=$TEST_APK"
 adb install -r -t "$APP_APK" > smoke-install.log 2>&1; echo "install app: $?"
 adb install -r -t "$TEST_APK" >> smoke-install.log 2>&1; echo "install test: $?"
 cat smoke-install.log
-adb shell am instrument -w -e class com.nuvio.tv.smoke.JarvisSmokeTest \
+adb shell am instrument -w -e class com.nuvio.tv.smoke.JarvisSmokeTest,com.nuvio.tv.smoke.UpdateDialogTapTest \
   com.tomidevlab.nuviojarvis.test/androidx.test.runner.AndroidJUnitRunner > smoke-instrument.log 2>&1
 cat smoke-instrument.log
 CODE=1

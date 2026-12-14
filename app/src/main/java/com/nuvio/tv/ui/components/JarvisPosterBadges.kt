@@ -77,53 +77,31 @@ fun JarvisRankBadge(rank: Int, modifier: Modifier = Modifier) {
 }
 
 /**
- * ČSFD / Rotten Tomatoes badges. RT shows the real MDBList percentage
- * when the item carries one; ČSFD has no legitimate free rating source,
- * so its badge is a link affordance only (tap opens the title's ČSFD
- * search) and never shows an invented %. pointerInput (not clickable)
+ * Rotten Tomatoes badge, shown ONLY with a real MDBList percentage
+ * (user decision 2026-12-14: no badge without %). ČSFD has no legitimate
+ * free rating source, so there is no ČSFD poster badge at all; the detail
+ * screen keeps a ČSFD link button, and the "CZ Dabing & Streamovací
+ * služby" addon (ČSFD catalogs + RPDB rating posters) plus the "Ratings"
+ * addon (RT %) are offered in Známe addony. pointerInput (not clickable)
  * so TV D-pad focus never stops here.
  */
 @Composable
 fun JarvisRatingBadges(item: MetaPreview, modifier: Modifier = Modifier) {
+    val tomatoes = item.mdbListRatings?.tomatoes ?: return
     val context = LocalContext.current
     val year = item.releaseInfo?.let { YEAR_REGEX.find(it)?.value }
     val query = listOfNotNull(item.name, year).joinToString(" ")
-    val tomatoes = item.mdbListRatings?.tomatoes
-    // Full labels always: RT carries its real MDBList % when present,
-    // ČSFD is label-only (no legitimate rating source, never invented).
-    val rtText = if (tomatoes != null) "RT ${tomatoes.roundToInt().coerceIn(0, 100)}%" else "RT"
     val rtModifier = Modifier.pointerInput(item.id) {
         detectTapGestures {
             val url = "https://www.rottentomatoes.com/search?search=" + Uri.encode(query)
             runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }
         }
     }
-    val csfdModifier = Modifier.pointerInput(item.id) {
-        detectTapGestures {
-            val url = "https://www.csfd.cz/hledat/?q=" + Uri.encode(query)
-            runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }
-        }
-    }
-    // On narrow phone posters the two pills side by side exceed the poster
-    // width and the second one was squeezed to "Č" / RT lost its %. Stack
-    // them (right-aligned, inside the poster) when space is tight; each
-    // pill keeps its intrinsic width so the full text always fits.
-    BoxWithConstraints(modifier = modifier) {
-        if (maxWidth < 150.dp) {
-            Column(
-                horizontalAlignment = Alignment.End,
-                verticalArrangement = Arrangement.spacedBy(4.dp)
-            ) {
-                GlassBadge(text = rtText, color = Color(0xFFFA320A), modifier = rtModifier)
-                GlassBadge(text = "ČSFD", color = Color(0xFFFFC107), modifier = csfdModifier)
-            }
-        } else {
-            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                GlassBadge(text = rtText, color = Color(0xFFFA320A), modifier = rtModifier)
-                GlassBadge(text = "ČSFD", color = Color(0xFFFFC107), modifier = csfdModifier)
-            }
-        }
-    }
+    GlassBadge(
+        text = "RT ${tomatoes.roundToInt().coerceIn(0, 100)}%",
+        color = Color(0xFFFA320A),
+        modifier = modifier.then(rtModifier)
+    )
 }
 
 @Composable

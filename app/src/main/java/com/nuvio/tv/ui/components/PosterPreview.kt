@@ -102,9 +102,12 @@ class PosterPreviewController {
         trailerAudioUrl: String? = null,
         onMoreInfo: () -> Unit
     ): Boolean {
-        if (!isPosterPreviewEligible(item)) return false
-        request = PosterPreviewRequest(item, addonBaseUrl, trailerUrl, trailerAudioUrl, onMoreInfo)
-        return true
+        // User decision 2026-12-14: clicking a film/series opens the FULL
+        // Netflix-style detail (banner, Play, My List/Rate/Share, description,
+        // cast, episodes/similar/trailers) directly — never the small
+        // preview window. Returning false keeps every card's normal click,
+        // which navigates to that full detail.
+        return false
     }
 
     /** A trailer resolved after the preview opened (focus extraction) joins it. */

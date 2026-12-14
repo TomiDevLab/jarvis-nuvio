@@ -35,6 +35,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -742,6 +744,7 @@ fun SearchScreen(
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
+                .statusBarsPadding()
                 .recompositionHighlighter()
                 .dpadRepeatThrottle(),
             state = listState,
@@ -1376,10 +1379,12 @@ private fun SearchInputField(
     var isDiscoverButtonFocused by remember { mutableStateOf(false) }
     var isVoiceButtonFocused by remember { mutableStateOf(false) }
     val isRtl = isRtlLayout()
+    val compactSearch = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
+    val searchButtonSize = if (compactSearch) 48.dp else NuvioTheme.spacing.huge
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .padding(horizontal = NuvioTheme.spacing.xxxl)
+            .padding(horizontal = if (compactSearch) 16.dp else NuvioTheme.spacing.xxxl)
             .focusGroup(),
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -1391,7 +1396,7 @@ private fun SearchInputField(
                         discoverFocusRequester?.let { Modifier.focusRequester(it) } ?: Modifier
                     )
                     .onFocusChanged { isDiscoverButtonFocused = it.isFocused }
-                    .size(NuvioTheme.spacing.huge)
+                    .size(searchButtonSize)
                     .border(
                         width = if (isDiscoverButtonFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
                         color = if (isDiscoverButtonFocused) NuvioTheme.colors.FocusRing else NuvioTheme.colors.Border,
@@ -1445,7 +1450,7 @@ private fun SearchInputField(
 
             Box(
                 contentAlignment = Alignment.Center,
-                modifier = Modifier.size(72.dp) // extra room for rings
+                modifier = Modifier.size(if (compactSearch) 56.dp else 72.dp) // extra room for rings
             ) {
                 // Layer 1: Pulsating ring (constant rhythm)
                 if (isVoiceListening) {
@@ -1487,7 +1492,7 @@ private fun SearchInputField(
                             isVoiceButtonFocused = it.isFocused
                             onVoiceFocusChanged(it.isFocused)
                         }
-                        .size(NuvioTheme.spacing.huge)
+                        .size(searchButtonSize)
                         .border(
                             width = if (isVoiceButtonFocused || isVoiceListening) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
                             color = if (isVoiceListening) themeAccent else if (isVoiceButtonFocused) NuvioTheme.colors.FocusRing else NuvioTheme.colors.Border,
@@ -1585,7 +1590,9 @@ private fun SearchInputField(
             placeholder = {
                 Text(
                     text = placeholder,
-                    color = NuvioTheme.colors.TextTertiary
+                    color = NuvioTheme.colors.TextTertiary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
                 )
             },
             textStyle = TextStyle(

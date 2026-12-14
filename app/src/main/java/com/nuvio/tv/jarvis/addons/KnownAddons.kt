@@ -103,6 +103,29 @@ object KnownAddons {
                 "Po nastavení skopíruj svoj manifest odkaz a vlož ho vyššie."
         ),
         KnownAddon(
+            id = "cz_dabing_katalog",
+            name = "CZ Dabing & Streamovací služby",
+            descriptionSk = "České katalógy a metadáta pre Stremio/Nuvio vrátane " +
+                "ČSFD katalógov (najnavštevovanejšie, VOD rebríčky) a voliteľných " +
+                "RPDB plagátov s hodnotením. Manifest si vygeneruješ na jeho stránke.",
+            manifestUrl = null,
+            configureUrl = "https://katalog.streamstr.stream/",
+            loginNeeded = true,
+            loginNoteSk = "Funguje aj bez účtu; vlastný TMDB/RPDB kľúč je voliteľný " +
+                "a nastavuje sa na jeho stránke. Po vygenerovaní vlož manifest odkaz vyššie."
+        ),
+        KnownAddon(
+            id = "ratings",
+            name = "Ratings",
+            descriptionSk = "Hodnotenia nad streamami: Rotten Tomatoes, Popcornmeter, " +
+                "IMDb, Metacritic, Trakt, TMDB, Letterboxd a ďalšie (zdroj MDBList).",
+            manifestUrl = null,
+            configureUrl = "https://72059fbbd1e5-stremio-addon-ratings.baby-beamup.club",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný bezplatný MDBList API kľúč; nastavíš ho na " +
+                "konfiguračnej stránke addonu a osobný manifest vložíš vyššie."
+        ),
+        KnownAddon(
             id = "nokturno",
             name = "Nokturno",
             descriptionSk = "Prehrávač a vyhľadávač nad vlastným úložiskom (voliteľne " +

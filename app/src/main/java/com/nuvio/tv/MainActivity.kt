@@ -1432,6 +1432,7 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             add(Screen.Calendar.route)
                             add(Screen.DownloadsPage.route)
                             add(Screen.Statistics.route)
+                            add(Screen.YouTube.route)
                             add(Screen.Search.route)
                             add(Screen.Library.route)
                             com.nuvio.tv.modules.AppModuleRegistry.modules.filter { it.inMainMenu }.forEach { add(Screen.Module.createRoute(it.id)) }
@@ -1515,7 +1516,10 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                             menuModules.forEach { module ->
                                 add(
                                     DrawerItem(
-                                        route = Screen.Module.createRoute(module.id),
+                                        // Native modules with their own route go straight
+                                // there (Štatistiky/YouTube): the module-host hop
+                                // left a stale entry that trapped bottom-nav taps.
+                                route = module.route ?: Screen.Module.createRoute(module.id),
                                         label = menuModuleLabels[module.id] ?: module.id,
                                         icon = Icons.Default.GridView
                                     )

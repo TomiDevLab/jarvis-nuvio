@@ -1399,11 +1399,12 @@ private fun LiveTvGuideScreenBody(
 
             // ---------------------------------------------------------------- groups + guide
             ColumnPart { // Its own part of the guide screen (see [BoxPart]).
+            val compactGuide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
             Row(
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxWidth()
-                    .padding(start = 56.dp)
+                    .padding(start = if (compactGuide) 12.dp else 56.dp, end = if (compactGuide) 12.dp else 0.dp)
             ) {
                 // As wide as the longest group name needs, up to the full width (190dp) and never
                 // below a small minimum. Based on every group, so it doesn't move while browsing.
@@ -1425,7 +1426,7 @@ private fun LiveTvGuideScreenBody(
                     with(groupsDensity) { longest.toDp() } + extra
                 }.coerceIn(minOf(130.dp, groupsFullWidth), groupsFullWidth)
                 val groupsWidth by androidx.compose.animation.core.animateDpAsState(
-                    targetValue = if (groupsOpen) groupsFitWidth else 0.dp,
+                    targetValue = if (!groupsOpen) 0.dp else if (compactGuide) (androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp - 24).dp else groupsFitWidth,
                     animationSpec = androidx.compose.animation.core.tween(if (legacyGuide) 0 else 220),
                     label = "groupsWidth"
                 )
@@ -1543,7 +1544,7 @@ private fun LiveTvGuideScreenBody(
                     }
                 ) }
                 RowPart { // Its own part of the guide screen (see [BoxPart]).
-                Column(modifier = Modifier.weight(1f).fillMaxHeight()) {
+                Column(modifier = if (compactGuide && groupsOpen) Modifier.width(0.dp).fillMaxHeight() else Modifier.weight(1f).fillMaxHeight()) {
                     // ---------------------------------------------------------------- time ruler
                     val dayLabels = rememberGuideDayLabels()
                     val channelColWidth = channelColumnWidth(settings)

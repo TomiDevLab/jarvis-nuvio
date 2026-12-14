@@ -6,7 +6,9 @@ import android.util.Log
 import com.nuvio.tv.core.debrid.DirectDebridPlayableResult
 import com.nuvio.tv.core.debrid.DirectDebridResolver
 import com.nuvio.tv.core.network.NetworkResult
+import com.nuvio.tv.core.player.QualityRules
 import com.nuvio.tv.core.player.StreamQualityRank
+import com.nuvio.tv.domain.model.DebridStreamLanguage
 import com.nuvio.tv.data.local.WatchProgressPreferences
 import com.nuvio.tv.data.trailer.InAppYouTubeExtractor
 import com.nuvio.tv.domain.model.MetaPreview
@@ -472,9 +474,18 @@ object CarFilmCandidates {
             url.startsWith("https://", ignoreCase = true)
     }
 
-    /** Best first, same CZ/SK audio → quality order as in-app autoplay. */
+    /**
+     * Best first, CZ/SK audio before quality. Languages are pinned to
+     * Slovak/Czech here instead of following the app/device locale, so a
+     * 2160p English stream never beats a 1080p CZ/SK dub in the car.
+     */
     fun rank(streams: List<Stream>): List<Stream> =
-        StreamQualityRank.rank(streams.filter(::isCarPlayable))
+        StreamQualityRank.rank(
+            streams.filter(::isCarPlayable),
+            QualityRules.DEFAULT.copy(
+                preferredLanguages = listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS)
+            )
+        )
 
     fun mimeFor(url: String): String? {
         val path = url.substringBefore('?').lowercase()

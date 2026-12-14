@@ -8,6 +8,7 @@ on:
       - "app/src/androidTest/java/com/nuvio/tv/smoke/**"
       - ".github/workflows/emulator-smoke.yml"
       - "ci/smoke.sh"
+      - "ci/build-smoke.sh"
 
 permissions:
   contents: read
@@ -54,6 +55,8 @@ jobs:
           KEY=$(printf '%s' "$DISCOVERY" | jq -r '.publishable_key // empty')
           case "$URL" in http://*|https://*) ;; *) URL="https://$URL" ;; esac
           printf 'NUVIO_SUPABASE_URL=%s\nNUVIO_SUPABASE_ANON_KEY=%s\n' "$URL" "$KEY" > keys.properties
+      - name: Build debug APK + test APK (before emulator starts)
+        run: bash ci/build-smoke.sh
       - name: Run smoke test on emulator (${{ matrix.name }})
         uses: reactivecircus/android-emulator-runner@v2
         with:

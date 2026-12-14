@@ -61,11 +61,8 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.onPreviewKeyEvent
-import androidx.tv.material3.Border
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Icon
-import androidx.tv.material3.IconButton
-import androidx.tv.material3.IconButtonDefaults
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import coil3.compose.AsyncImage
@@ -844,49 +841,7 @@ private fun HeroPillButton(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalComposeUiApi::class)
-@Composable
-private fun ActionIconButtonPainter(
-    painter: Painter,
-    contentDescription: String,
-    onClick: () -> Unit,
-    onFocused: () -> Unit = {},
-    enabled: Boolean = true
-) {
-    IconButton(
-        onClick = onClick,
-        enabled = enabled,
-        modifier = Modifier
-            .size(NuvioTheme.spacing.xxxl)
-            .onFocusChanged { state ->
-                if (state.isFocused) onFocused()
-            }
-            .focusProperties { up = FocusRequester.Cancel },
-        colors = IconButtonDefaults.colors(
-            containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.Secondary,
-            contentColor = NuvioTheme.colors.TextPrimary,
-            focusedContentColor = NuvioTheme.colors.OnSecondary
-        ),
-        border = IconButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = CircleShape
-            )
-        ),
-        shape = IconButtonDefaults.shape(
-            shape = CircleShape
-        )
-    ) {
-        Icon(
-            painter = painter,
-            contentDescription = contentDescription,
-            modifier = Modifier.size(22.dp)
-        )
-    }
-}
-
-@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalComposeUiApi::class)
+@OptIn(ExperimentalFoundationApi::class, ExperimentalComposeUiApi::class)
 @Composable
 private fun ActionIconButton(
     icon: androidx.compose.ui.graphics.vector.ImageVector? = null,
@@ -904,22 +859,42 @@ private fun ActionIconButton(
     onFocused: () -> Unit = {},
     focusRequester: FocusRequester? = null
 ) {
+    // Foundation combinedClickable, not the TV Material3 IconButton:
+    // download / bell / eye / shuffle must respond to a finger tap on a
+    // phone, not only to D-pad focus + OK (same fix as Play above).
+    // 48dp minimum touch target.
+    var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
     val longPressKeyTracker = rememberLongPressKeyTracker()
+    val containerColor = when {
+        isFocused -> NuvioTheme.colors.Secondary
+        selected -> selectedContainerColor
+        else -> NuvioTheme.colors.BackgroundCard
+    }
+    val contentColor = when {
+        isFocused -> NuvioTheme.colors.OnSecondary
+        selected -> selectedContentColor
+        else -> NuvioTheme.colors.TextPrimary
+    }
 
-    IconButton(
-        onClick = {
-            if (longPressTriggered) {
-                longPressTriggered = false
-            } else {
-                onClick()
-            }
-        },
-        enabled = enabled,
+    Box(
         modifier = Modifier
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
-            .size(NuvioTheme.spacing.xxxl)
+            .size(maxOf(NuvioTheme.spacing.xxxl, 48.dp))
+            .clip(CircleShape)
+            .background(containerColor)
+            .then(
+                if (isFocused) {
+                    Modifier.border(
+                        NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                        CircleShape
+                    )
+                } else {
+                    Modifier
+                }
+            )
             .onFocusChanged { state ->
+                isFocused = state.isFocused
                 if (state.isFocused) onFocused()
             }
             .onPreviewKeyEvent { event ->
@@ -955,37 +930,38 @@ private fun ActionIconButton(
                 false
             }
             .focusProperties { up = FocusRequester.Cancel }
+            .combinedClickable(
+                enabled = enabled,
+                role = Role.Button,
+                onClick = {
+                    if (longPressTriggered) {
+                        longPressTriggered = false
+                    } else {
+                        onClick()
+                    }
+                },
+                onLongClick = onLongPress
+            )
             .semantics {
+                this.contentDescription = contentDescription
                 if (toggleable) {
                     role = Role.Checkbox
                     toggleableState = if (selected) ToggleableState.On else ToggleableState.Off
                 }
             },
-        colors = IconButtonDefaults.colors(
-            containerColor = if (selected) selectedContainerColor else NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.Secondary,
-            contentColor = if (selected) selectedContentColor else NuvioTheme.colors.TextPrimary,
-            focusedContentColor = NuvioTheme.colors.OnSecondary
-        ),
-        border = IconButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = CircleShape
-            )
-        ),
-        shape = IconButtonDefaults.shape(
-            shape = CircleShape
-        )
+        contentAlignment = Alignment.Center
     ) {
         when {
             painter != null -> Icon(
                 painter = painter,
-                contentDescription = contentDescription,
+                contentDescription = null,
+                tint = contentColor,
                 modifier = Modifier.size(22.dp)
             )
             icon != null -> Icon(
                 imageVector = icon,
-                contentDescription = contentDescription,
+                contentDescription = null,
+                tint = contentColor,
                 modifier = Modifier.size(NuvioTheme.spacing.xl)
             )
         }

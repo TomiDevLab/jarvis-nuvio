@@ -9,17 +9,17 @@ import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -45,18 +45,16 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
-import androidx.tv.material3.Button
-import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Icon
-import androidx.tv.material3.IconButton
-import androidx.tv.material3.IconButtonDefaults
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.R
@@ -118,6 +116,10 @@ internal fun UpdateBanner(
         update.assetSizeBytes?.takeUnless { isInstalledUpdate }?.let { Formatter.formatShortFileSize(context, it) }
     ).joinToString(separator = " • ")
 
+    // Edge-to-edge window: the banner background may extend under the
+    // status bar, but its content (cloud icon, text, Stiahnuť, X) must
+    // sit below it — it used to overlap the clock/icons on phones.
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -136,15 +138,16 @@ internal fun UpdateBanner(
                     size = Size(width = size.width, height = 1.dp.toPx())
                 )
             }
+            .statusBarsPadding()
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .onFocusChanged { bannerHasFocus = it.hasFocus }
                 .heightIn(min = 76.dp)
-                .padding(horizontal = 32.dp, vertical = 10.dp),
+                .padding(horizontal = if (isNarrowScreen) 16.dp else 32.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+            horizontalArrangement = Arrangement.spacedBy(if (isNarrowScreen) 8.dp else 12.dp)
         ) {
             if (isInstalledUpdate) {
                 // Same success green in every theme, with a white check on top.
@@ -206,26 +209,34 @@ internal fun UpdateBanner(
             )
 
             // An update installed automatically has nothing left to download or install.
+            // Foundation clickable, not the TV Material3 Button: tap
+            // handling of D-pad-first components is not guaranteed on
+            // phones (same reason hero Play was moved to clickable).
             if (!isInstalledUpdate) {
-                Button(
-                    onClick = {
-                        when {
-                            state.isDownloading -> Unit
-                            state.downloadedApkPath != null -> onInstall()
-                            else -> onDownload()
+                var downloadFocused by remember { mutableStateOf(false) }
+                val downloadEnabled = state.isDownloading ||
+                    state.downloadedApkPath != null ||
+                    state.isUpdateAvailable
+                Box(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(50))
+                        .background(
+                            if (downloadFocused) NuvioTheme.colors.SecondaryVariant
+                            else NuvioTheme.colors.Secondary
+                        )
+                        .onFocusChanged { downloadFocused = it.isFocused }
+                        .clickable(enabled = downloadEnabled, role = Role.Button) {
+                            when {
+                                state.isDownloading -> Unit
+                                state.downloadedApkPath != null -> onInstall()
+                                else -> onDownload()
+                            }
                         }
-                    },
-                    enabled = state.isDownloading ||
-                        state.downloadedApkPath != null ||
-                        state.isUpdateAvailable,
-                    colors = ButtonDefaults.colors(
-                        containerColor = NuvioTheme.colors.Secondary,
-                        focusedContainerColor = NuvioTheme.colors.SecondaryVariant,
-                        contentColor = NuvioTheme.colors.OnSecondary,
-                        focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
-                    ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(50)),
-                    contentPadding = PaddingValues(horizontal = 18.dp, vertical = 10.dp)
+                        .padding(
+                            horizontal = if (isNarrowScreen) 14.dp else 18.dp,
+                            vertical = 10.dp
+                        ),
+                    contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = when {
@@ -234,7 +245,13 @@ internal fun UpdateBanner(
                             state.errorMessage != null -> stringResource(R.string.action_retry)
                             else -> stringResource(R.string.update_download)
                         },
-                        fontWeight = FontWeight.SemiBold
+                        color = if (downloadFocused) {
+                            NuvioTheme.colors.OnSecondaryVariant
+                        } else {
+                            NuvioTheme.colors.OnSecondary
+                        },
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1
                     )
                 }
             }
@@ -312,27 +329,40 @@ private fun UpdateBannerIconButton(
     onClick: () -> Unit,
     enabled: Boolean = true
 ) {
-    IconButton(
-        onClick = onClick,
-        enabled = enabled,
-        modifier = Modifier.size(44.dp),
-        colors = IconButtonDefaults.colors(
-            containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.Secondary,
-            contentColor = NuvioTheme.colors.TextPrimary,
-            focusedContentColor = NuvioTheme.colors.OnSecondary
-        ),
-        border = IconButtonDefaults.border(
-            focusedBorder = Border(
-                border = BorderStroke(2.dp, NuvioTheme.colors.FocusRing),
-                shape = CircleShape
+    // Foundation clickable (touch + D-pad OK), not TV IconButton.
+    var isFocused by remember { mutableStateOf(false) }
+    Box(
+        modifier = Modifier
+            .size(44.dp)
+            .clip(CircleShape)
+            .background(
+                if (isFocused) NuvioTheme.colors.Secondary
+                else NuvioTheme.colors.BackgroundCard
             )
-        ),
-        shape = IconButtonDefaults.shape(shape = CircleShape)
+            .then(
+                if (isFocused) {
+                    Modifier.drawBehind {
+                        drawCircle(
+                            color = NuvioTheme.colors.FocusRing,
+                            style = Stroke(width = 2.dp.toPx())
+                        )
+                    }
+                } else {
+                    Modifier
+                }
+            )
+            .onFocusChanged { isFocused = it.isFocused }
+            .clickable(enabled = enabled, role = Role.Button, onClick = onClick),
+        contentAlignment = Alignment.Center
     ) {
         Icon(
             imageVector = icon,
             contentDescription = contentDescription,
+            tint = if (isFocused) {
+                NuvioTheme.colors.OnSecondary
+            } else {
+                NuvioTheme.colors.TextPrimary
+            },
             modifier = Modifier.size(22.dp)
         )
     }

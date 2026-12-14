@@ -105,14 +105,95 @@ object KnownAddons {
         KnownAddon(
             id = "cz_dabing_katalog",
             name = "CZ Dabing & Streamovací služby",
-            descriptionSk = "České katalógy a metadáta pre Stremio/Nuvio vrátane " +
-                "ČSFD katalógov (najnavštevovanejšie, VOD rebríčky) a voliteľných " +
-                "RPDB plagátov s hodnotením. Manifest si vygeneruješ na jeho stránke.",
-            manifestUrl = null,
+            descriptionSk = "České katalógy a metadáta pre Stremio/Nuvio: Filmy/Seriály " +
+                "CZ Dabing, ČSFD katalógy (najnavštevovanejšie, Startuje na VOD, " +
+                "TOP 10 VOD), populárne/trendy a IMDb katalógy. Na jeho stránke si " +
+                "do manifestu pridáš aj katalógy streamovacích služieb (Netflix, " +
+                "Disney+, Max, Prime Video, Apple TV+, Prima+, Oneplay, SkyShowtime, " +
+                "Canal+ a ďalšie) a voliteľné RPDB plagáty s hodnotením.",
+            // Verified 2026-12-14: bare manifest is public (200, catalog+meta,
+            // configurationRequired=false) with the CZ Dabing/ČSFD catalogs above.
+            manifestUrl = "https://katalog.streamstr.stream/manifest.json",
             configureUrl = "https://katalog.streamstr.stream/",
             loginNeeded = true,
-            loginNoteSk = "Funguje aj bez účtu; vlastný TMDB/RPDB kľúč je voliteľný " +
-                "a nastavuje sa na jeho stránke. Po vygenerovaní vlož manifest odkaz vyššie."
+            loginNoteSk = "Verejný manifest funguje bez účtu. Vlastný odkaz s vybranými " +
+                "službami/katalógmi si vygeneruješ na jeho stránke; na nový odkaz " +
+                "treba vlastný bezplatný TMDB kľúč (RPDB voliteľne) a odkaz ho " +
+                "obsahuje, preto ho nezdieľaj. Vygenerovaný manifest vlož vyššie."
+        ),
+        KnownAddon(
+            id = "filmas",
+            name = "Filmas (CZ/SK metadáta)",
+            descriptionSk = "Názvy, popisy, plagáty a názvy epizód v češtine alebo " +
+                "slovenčine (dáta z TMDB) pre tituly, ktoré otvoríš. Zvuk ani " +
+                "titulky nemení; manifest je osobný po nastavení na jeho stránke.",
+            manifestUrl = null,
+            configureUrl = "https://filmasaddon.com/filmas-cz/",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný bezplatný TMDB API kľúč; je súčasťou " +
+                "osobného inštalačného odkazu, preto ho nezdieľaj. Po nastavení " +
+                "skopíruj svoj manifest odkaz a vlož ho vyššie."
+        ),
+        KnownAddon(
+            id = "filmas_lists",
+            name = "Filmas Lists (CZ/SK katalógy)",
+            descriptionSk = "Riadky na domovskú obrazovku v češtine/slovenčine: " +
+                "populárne, novinky, Netflix, Prime Video, Disney+, žánre a " +
+                "ďalšie zoznamy. Manifest je osobný po nastavení na jeho stránke.",
+            manifestUrl = null,
+            configureUrl = "https://filmasaddon.com/filmas-cz/lists/",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný bezplatný TMDB API kľúč; je súčasťou " +
+                "osobného inštalačného odkazu, preto ho nezdieľaj. Po nastavení " +
+                "skopíruj svoj manifest odkaz a vlož ho vyššie."
+        ),
+        KnownAddon(
+            id = "webshare_cz",
+            name = "Webshare.cz",
+            descriptionSk = "Komunitný addon (coffei): vyhľadávanie a prehrávanie " +
+                "súborov z Webshare.cz u filmov a seriálov, vrátane katalógu " +
+                "nájdených súborov. Manifest vyžaduje konfiguráciu, preto sa " +
+                "nastavuje na jeho stránke; záložný server je " +
+                "webshare-stremio-addon-fly.fly.dev.",
+            // Verified 2026-12-14: manifest 200 (stream+catalog+meta) but
+            // configurationRequired=true with login/password config, so no
+            // public manifest is bundled.
+            manifestUrl = null,
+            configureUrl = "https://20317bf4c6c6-webshare-stremio-addon.baby-beamup.club/configure",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný Webshare.cz účet (spravidla Premium); " +
+                "prihlasovacie údaje zadávaš len na konfiguračnej stránke addonu " +
+                "a osobný manifest potom vlož vyššie, nezdieľaj ho. Za obsah, " +
+                "ktorý prehrávaš, zodpovedáš ty."
+        ),
+        KnownAddon(
+            id = "subtitle_sync",
+            name = "Subtitle Sync (CZ/SK titulky)",
+            descriptionSk = "Titulky v češtine/slovenčine (a ďalších jazykoch) " +
+                "načasované na presný súbor, ktorý prehrávaš; keď titulky " +
+                "neexistujú, vie ich preložiť AI tvojím vlastným kľúčom. Len " +
+                "titulky, žiadne video. Manifest je osobný po nastavení.",
+            // Verified 2026-12-14: bare manifest 200 (subtitles) but
+            // configurationRequired=true; the bare copy is not set up.
+            manifestUrl = null,
+            configureUrl = "https://subtitlesync.stream/",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný bezplatný OpenSubtitles účet a API kľúč; " +
+                "voliteľne vlastné kľúče SubDL/SubSource a Gemini/DeepL na AI " +
+                "preklad. Po nastavení skopíruj svoj manifest odkaz a vlož ho vyššie."
+        ),
+        KnownAddon(
+            id = "subdl",
+            name = "SubDL titulky (CZ/SK)",
+            descriptionSk = "Oficiálny SubDL addon na titulky k filmom, seriálom " +
+                "a anime; jazyky vrátane češtiny a slovenčiny si vyberieš pri " +
+                "nastavení. Manifest je osobný po konfigurácii.",
+            manifestUrl = null,
+            configureUrl = "https://stremio.subdl.com/configure",
+            loginNeeded = true,
+            loginNoteSk = "Treba vlastný SubDL účet a API kľúč (bezplatný plán " +
+                "stačí); zadávaš ho len na konfiguračnej stránke a osobný " +
+                "manifest potom vlož vyššie, nezdieľaj ho."
         ),
         KnownAddon(
             id = "ratings",

@@ -5,9 +5,11 @@ import android.net.Uri
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.border
 import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -35,12 +37,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
-import androidx.tv.material3.Card
-import androidx.tv.material3.CardDefaults
-import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import coil3.compose.AsyncImage
@@ -58,7 +57,7 @@ import java.util.Locale
 /**
  * Info tab: full synopsis (Slovak first, then Czech/English, language
  * labelled; on-device ML Kit translation with an original toggle when it is
- * not in the app language), ratings (ČSFD link, Rotten Tomatoes, IMDb,
+ * not in the app language), ratings (ČSFD link, IMDb,
  * TMDB), facts (cast/director/writer/country/language…), streaming
  * availability, installed sources and dubbing/subtitle availability.
  * Similar titles and trailers keep their own tabs. Dark island / white
@@ -173,20 +172,13 @@ fun DetailInfoSection(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                // No ČSFD rating source exists in the app; never invent one.
-                InfoChip("ČSFD: $unavailable")
-                val rt = mdbListRatings?.tomatoes
-                InfoChip(
-                    "Rotten Tomatoes: " + (rt?.let { "${it.toInt()}%" } ?: unavailable)
-                )
-                mdbListRatings?.audience?.let { InfoChip("RT Audience: ${it.toInt()}%") }
+                // Jarvis: only real IMDb / TMDB values. No Rotten
+                // Tomatoes, no CSFD rating chip (no legitimate source,
+                // never invent one); the CSFD search button below stays.
                 val imdb = mdbListRatings?.imdb ?: meta.imdbRating?.toDouble()
                 InfoChip("IMDb: " + (imdb?.let { formatDetailRating(it) } ?: unavailable))
                 val tmdb = mdbListRatings?.tmdb ?: tmdbRating?.toDouble()
                 InfoChip("TMDB: " + (tmdb?.let { formatDetailRating(it) } ?: unavailable))
-                mdbListRatings?.metacritic?.let { InfoChip("Metacritic: ${it.toInt()}") }
-                mdbListRatings?.letterboxd?.let { InfoChip("Letterboxd: ${formatDetailRating(it)}") }
-                mdbListRatings?.trakt?.let { InfoChip("Trakt: ${it.toInt()}%") }
             }
             InfoActionButton(
                 label = stringResource(R.string.detail_info_csfd_open),
@@ -496,7 +488,6 @@ private fun InfoChip(text: String) {
     )
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 private fun InfoActionButton(
     label: String,
@@ -504,33 +495,25 @@ private fun InfoActionButton(
     downFocusRequester: FocusRequester? = null,
     onClick: () -> Unit
 ) {
+    // Foundation clickable (touch + D-pad), not TV Material3 Card.
     var isFocused by remember { mutableStateOf(false) }
-    Card(
-        onClick = onClick,
+    Box(
         modifier = Modifier
             .focusProperties {
                 if (upFocusRequester != null) up = upFocusRequester
                 if (downFocusRequester != null) down = downFocusRequester
             }
-            .onFocusChanged { isFocused = it.isFocused },
-        colors = CardDefaults.colors(
-            containerColor = Color.White.copy(alpha = 0.14f),
-            focusedContainerColor = Color.White
-        ),
-        border = CardDefaults.border(
-            focusedBorder = Border(
-                border = BorderStroke(0.dp, Color.Transparent),
-                shape = RoundedCornerShape(999.dp)
-            )
-        ),
-        shape = CardDefaults.shape(RoundedCornerShape(999.dp)),
-        scale = CardDefaults.scale(focusedScale = 1.03f)
+            .clip(RoundedCornerShape(999.dp))
+            .background(if (isFocused) Color.White else Color.White.copy(alpha = 0.14f))
+            .onFocusChanged { isFocused = it.isFocused }
+            .clickable(role = Role.Button, onClick = onClick)
+            .padding(horizontal = 18.dp, vertical = 10.dp),
+        contentAlignment = Alignment.Center
     ) {
         Text(
             text = label,
             style = MaterialTheme.typography.titleMedium,
-            color = if (isFocused) Color.Black else Color.White,
-            modifier = Modifier.padding(horizontal = 18.dp, vertical = 10.dp)
+            color = if (isFocused) Color.Black else Color.White
         )
     }
 }

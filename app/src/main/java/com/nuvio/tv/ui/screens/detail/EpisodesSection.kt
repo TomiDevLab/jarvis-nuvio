@@ -10,6 +10,7 @@ import com.nuvio.tv.ui.theme.NuvioPrimitives
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import androidx.compose.foundation.background
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.border
 import androidx.compose.foundation.Canvas
 import androidx.compose.animation.animateColorAsState
@@ -89,8 +90,6 @@ import com.nuvio.tv.core.util.parseEpisodeReleaseLocalDate
 import androidx.tv.material3.Border
 import androidx.tv.material3.Button
 import androidx.tv.material3.ButtonDefaults
-import androidx.tv.material3.Card
-import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
@@ -329,23 +328,6 @@ private fun SeasonTab(
     val tabShape = remember(isPosterMode) {
         RoundedCornerShape(if (isPosterMode) SEASON_TAB_POSTER_CORNER_RADIUS else 20.dp)
     }
-    val tabBorder = CardDefaults.border(
-        focusedBorder = Border(
-            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-            shape = tabShape
-        )
-    )
-    val selectedPosterTabBorder = CardDefaults.border(
-        border = Border(
-            border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.TextPrimary.copy(alpha = 0.25f)),
-            shape = tabShape
-        ),
-        focusedBorder = Border(
-            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-            shape = tabShape
-        )
-    )
-    val tabScale = CardDefaults.scale(focusedScale = 1.0f)
     val textSecondary = NuvioTheme.extendedColors.textSecondary
     var isFocused by remember { mutableStateOf(false) }
     var longPressTriggered by remember { mutableStateOf(false) }
@@ -368,14 +350,9 @@ private fun SeasonTab(
     )
 
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Card(
-            onClick = {
-                if (longPressTriggered) {
-                    longPressTriggered = false
-                } else {
-                    onClick(season)
-                }
-            },
+        // Foundation combinedClickable (tap + touch long-press + D-pad),
+        // not TV Material3 Card: season tabs must switch on a phone tap.
+        Box(
             modifier = Modifier
                 .focusRequester(focusRequester)
                 .focusProperties {
@@ -424,17 +401,39 @@ private fun SeasonTab(
                     }
                     false
                 }
+                .clip(tabShape)
+                .background(if (isFocused) NuvioTheme.colors.Secondary else containerColor)
+                .then(
+                    when {
+                        isFocused -> Modifier.border(
+                            NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
+                            tabShape
+                        )
+                        isPosterMode && isSelected && !rowHasFocus -> Modifier.border(
+                            BorderStroke(
+                                NuvioTheme.spacing.hairline,
+                                NuvioTheme.colors.TextPrimary.copy(alpha = 0.25f)
+                            ),
+                            tabShape
+                        )
+                        else -> Modifier
+                    }
+                )
+                .combinedClickable(
+                    role = Role.Tab,
+                    onClick = {
+                        if (longPressTriggered) {
+                            longPressTriggered = false
+                        } else {
+                            onClick(season)
+                        }
+                    },
+                    onLongClick = { onLongPress(season) }
+                )
                 .semantics {
                     role = Role.Tab
                     selected = isSelected
-                },
-            shape = CardDefaults.shape(shape = tabShape),
-            colors = CardDefaults.colors(
-                containerColor = containerColor,
-                focusedContainerColor = NuvioTheme.colors.Secondary
-            ),
-            border = if (isPosterMode && isSelected && !rowHasFocus) selectedPosterTabBorder else tabBorder,
-            scale = tabScale
+                }
         ) {
             if (isPosterMode) {
                 SeasonPosterImage(posterUrl = posterUrl, shape = tabShape)
@@ -1516,7 +1515,7 @@ private fun rememberEpisodeCardMetrics(posterCardCornerRadiusDp: Int = 12): Epis
                 rowHorizontalPadding = 16.dp,
                 rowVerticalPadding = 14.dp,
                 itemSpacing = 14.dp,
-                cardWidth = (screenWidthDp - 48).coerceIn(240, 280).dp,
+                cardWidth = (screenWidthDp - 64).coerceIn(220, 280).dp,
                 cardHeight = 179.dp,
                 cornerRadius = userCornerRadius,
                 contentPadding = 14.dp,

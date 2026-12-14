@@ -255,12 +255,16 @@ feat/sources2: normalizácia vkladaného manifest odkazu zjednotená
 aj s konfiguračným segmentom, bez schémy, s query/fragmentom z
 konfiguračnej stránky, aj LAN/self-hosted `http://192.168.…` pre
 Nokturno/Lunu. Pod poľom inštalácie je katalóg „Známe addony“
-(Cinemeta, OpenSubtitles v3, WatchHub, Torrentio s verejným
-manifestom na jedno ťuknutie; AIOStreams/Comet/MediaFusion/Nokturno/
-Luna bez verejného manifestu — otvorí sa oficiálna konfiguračná
-stránka a používateľ vloží vlastný manifest; pri každom je popis,
-či treba prihlásenie/vlastný účet a poznámka). Nainštalované sú
-označené. Nič sa neinštaluje samo, žiadne účty/obsah sa nepribaľujú.
+(Cinemeta, OpenSubtitles v3, WatchHub, Torrentio a CZ Dabing &
+Streamovací služby — verejný manifest overený 14. 12. 2026, katalógy
+CZ Dabing + ČSFD, služby ako Prima+/Oneplay sa pridávajú vlastným
+odkazom s TMDB kľúčom — s manifestom na jedno ťuknutie;
+AIOStreams/Comet/MediaFusion/Filmas/Filmas Lists/Webshare.cz/
+Subtitle Sync/SubDL/Nokturno/Luna bez verejného manifestu — otvorí sa
+oficiálna konfiguračná stránka a používateľ vloží vlastný manifest;
+pri každom je popis, či treba prihlásenie/vlastný účet a poznámka).
+Nainštalované sú označené. Nič sa neinštaluje samo, žiadne
+účty/obsah sa nepribaľujú.
 Neoverené na zariadení ani CI buildom (lokálne bez JDK).
 
 ## Schválené vylepšenia — stav (mobilný dotyk má prednosť)

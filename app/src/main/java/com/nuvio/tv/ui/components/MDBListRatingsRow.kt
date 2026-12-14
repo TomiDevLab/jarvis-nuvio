@@ -33,12 +33,16 @@ fun MDBListRatingsRow(
     order: List<String> = MDBListSettings.DEFAULT_RATING_ORDER,
     iconSize: Dp = NuvioTheme.spacing.xl
 ) {
+    // Jarvis: only real TMDB / IMDb values are shown. Rotten Tomatoes
+    // (tomatoes/audience) and the other MDBList providers are dropped
+    // here so no detail/home row can surface them.
     val orderedProviders = remember(ratings, maxItems, order) {
-        order.filter { provider -> getRatingValue(ratings, provider) != null }
-            .take(maxItems)
+        order.filter { provider ->
+            provider in setOf("imdb", "tmdb") && getRatingValue(ratings, provider) != null
+        }.take(maxItems)
     }
 
-    // FlowRow: IMDb / Rotten Tomatoes / TMDB / … wrap on a phone instead
+    // FlowRow: IMDb / TMDB wrap on a phone instead
     // of clipping at the right edge; one line on TV as before.
     FlowRow(
         modifier = modifier.fillMaxWidth(),

@@ -7,6 +7,7 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
@@ -57,6 +58,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -175,8 +177,27 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
         selected = video
     }
 
+    // Narrow (phone) screens cannot fit Domov + YouTube + search in one row:
+    // the search field then gets its own full-width row below the header.
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
+    fun submitSearch() {
+        if (queryText.isNotBlank()) {
+            selected = null
+            searchQuery = queryText.trim()
+        }
+    }
+    // Tapping the YouTube wordmark returns to the YouTube home feed; the
+    // header Domov pill is the only "Domov" and leaves the module.
+    fun openYouTubeHome() {
+        selected = null
+        tab = YtTab.HOME
+        searchQuery = null
+        queryText = ""
+        selectedPlaylistId = null
+    }
+
     Column(Modifier.fillMaxSize().background(YtBg).statusBarsPadding().navigationBarsPadding()) {
-        // Top bar: Domov always visible, YouTube wordmark, search.
+        // Top bar: single Domov pill, YouTube wordmark, search.
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
             verticalAlignment = Alignment.CenterVertically
@@ -193,53 +214,44 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 Text(stringResource(R.string.nav_home), fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.width(14.dp))
-            Box(
-                Modifier.clip(RoundedCornerShape(6.dp)).background(YtRed)
-                    .padding(horizontal = 7.dp, vertical = 3.dp)
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.clip(RoundedCornerShape(8.dp))
+                    .clickable { openYouTubeHome() }
+                    .padding(horizontal = 4.dp, vertical = 6.dp)
             ) {
-                Icon(
-                    Icons.Default.PlayArrow, contentDescription = null,
-                    tint = Color.White, modifier = Modifier.size(18.dp)
+                Box(
+                    Modifier.clip(RoundedCornerShape(6.dp)).background(YtRed)
+                        .padding(horizontal = 7.dp, vertical = 3.dp)
+                ) {
+                    Icon(
+                        Icons.Default.PlayArrow, contentDescription = null,
+                        tint = Color.White, modifier = Modifier.size(18.dp)
+                    )
+                }
+                Spacer(Modifier.width(6.dp))
+                Text(
+                    "YouTube", color = Color.White, fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold, maxLines = 1
                 )
             }
-            Spacer(Modifier.width(6.dp))
-            Text(
-                "YouTube", color = Color.White, fontSize = 20.sp,
-                fontWeight = FontWeight.Bold
-            )
-            Spacer(Modifier.width(16.dp))
-            OutlinedTextField(
-                value = queryText,
-                onValueChange = { queryText = it },
-                placeholder = { Text(stringResource(R.string.youtube_search_hint)) },
-                singleLine = true,
-                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-                keyboardActions = KeyboardActions(onSearch = {
-                    if (queryText.isNotBlank()) {
-                        selected = null
-                        searchQuery = queryText.trim()
-                    }
-                }),
-                trailingIcon = {
-                    Icon(
-                        Icons.Default.Search,
-                        contentDescription = stringResource(R.string.youtube_search_hint),
-                        tint = Color.White,
-                        modifier = Modifier.clickable {
-                            if (queryText.isNotBlank()) {
-                                selected = null
-                                searchQuery = queryText.trim()
-                            }
-                        }.padding(6.dp)
-                    )
-                },
-                modifier = Modifier.weight(1f).heightIn(min = 48.dp, max = 52.dp),
-                colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
-                    focusedTextColor = Color.White, unfocusedTextColor = Color.White,
-                    focusedBorderColor = Color.White, unfocusedBorderColor = Color(0xFF3A4152),
-                    focusedPlaceholderColor = Color(0xFF9AA3B2),
-                    unfocusedPlaceholderColor = Color(0xFF9AA3B2)
+            if (!isNarrowScreen) {
+                Spacer(Modifier.width(16.dp))
+                YtSearchField(
+                    queryText = queryText,
+                    onQueryChange = { queryText = it },
+                    onSearch = ::submitSearch,
+                    modifier = Modifier.weight(1f)
                 )
+            }
+        }
+        if (isNarrowScreen) {
+            YtSearchField(
+                queryText = queryText,
+                onQueryChange = { queryText = it },
+                onSearch = ::submitSearch,
+                modifier = Modifier.fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 4.dp)
             )
         }
 
@@ -268,9 +280,8 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                     selected = true
                 ) { searchQuery = null; queryText = "" }
             }
-            YtChipButton(stringResource(R.string.youtube_tab_home), tab == YtTab.HOME && searchQuery == null) {
-                tab = YtTab.HOME; searchQuery = null
-            }
+            // No Domov tab: the header pill is the single Domov; the YouTube
+            // wordmark above returns to the home feed.
             YtChipButton(
                 stringResource(R.string.youtube_tab_subscriptions),
                 tab == YtTab.SUBSCRIPTIONS && searchQuery == null
@@ -379,7 +390,12 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                 )
                 else -> LazyVerticalGrid(
                     columns = GridCells.Adaptive(minSize = 300.dp),
-                    modifier = Modifier.fillMaxSize().padding(12.dp),
+                    modifier = Modifier.fillMaxSize(),
+                    // Bottom room so the floating assistant head (TV) and the
+                    // bottom nav never cover the last row.
+                    contentPadding = PaddingValues(
+                        start = 12.dp, end = 12.dp, top = 12.dp, bottom = 96.dp
+                    ),
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
                     verticalArrangement = Arrangement.spacedBy(20.dp)
                 ) {
@@ -396,6 +412,38 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
             }
         }
     }
+}
+
+@Composable
+private fun YtSearchField(
+    queryText: String,
+    onQueryChange: (String) -> Unit,
+    onSearch: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    OutlinedTextField(
+        value = queryText,
+        onValueChange = onQueryChange,
+        placeholder = { Text(stringResource(R.string.youtube_search_hint)) },
+        singleLine = true,
+        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+        keyboardActions = KeyboardActions(onSearch = { onSearch() }),
+        trailingIcon = {
+            Icon(
+                Icons.Default.Search,
+                contentDescription = stringResource(R.string.youtube_search_hint),
+                tint = Color.White,
+                modifier = Modifier.clickable { onSearch() }.padding(6.dp)
+            )
+        },
+        modifier = modifier.heightIn(min = 48.dp, max = 52.dp),
+        colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+            focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+            focusedBorderColor = Color.White, unfocusedBorderColor = Color(0xFF3A4152),
+            focusedPlaceholderColor = Color(0xFF9AA3B2),
+            unfocusedPlaceholderColor = Color(0xFF9AA3B2)
+        )
+    )
 }
 
 @Composable
@@ -496,7 +544,10 @@ private fun PlaylistList(
         if (playlists.isEmpty()) {
             Text(stringResource(R.string.youtube_no_playlists), color = YtMuted, fontSize = 16.sp)
         }
-        LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        LazyColumn(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            contentPadding = PaddingValues(bottom = 96.dp)
+        ) {
             items(playlists, key = { it.id }) { playlist ->
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
@@ -857,6 +908,9 @@ private fun YouTubeDetail(
                 }
             }
         }
+        // Bottom room so the floating assistant head (TV) / bottom nav
+        // never cover the last related video.
+        item { Spacer(Modifier.height(96.dp)) }
     }
 
     if (showPlaylists) {

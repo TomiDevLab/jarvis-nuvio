@@ -17,10 +17,13 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -33,7 +36,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusProperties
@@ -50,6 +55,7 @@ import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
@@ -61,9 +67,12 @@ import androidx.compose.ui.window.DialogProperties
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.nuvio.tv.R
+import com.nuvio.tv.jarvis.translate.rememberOnDeviceTranslation
 import com.nuvio.tv.ui.screens.detail.requestFocusAfterFrames
 import com.nuvio.tv.ui.theme.NuvioTheme
 import com.nuvio.tv.ui.util.contentTextDirection
+import com.nuvio.tv.ui.util.languageCodeToName
+import java.util.Locale
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlin.math.abs
@@ -86,15 +95,20 @@ fun SynopsisDescription(
     val interactionSource = remember { MutableInteractionSource() }
     val highlightInset = 12.dp
     val readMoreLabel = stringResource(R.string.hero_synopsis_read_more)
+    // Auto-translate into the app language on-device (ML Kit, cached); the
+    // original shows until/unless a translation arrives. The full-text
+    // overlay offers the original/translation toggle.
+    val translationState = rememberOnDeviceTranslation(description)
+    val displayDescription = translationState.translation?.text ?: description
     val textStyle = MaterialTheme.typography.bodyMedium.copy(
-        textDirection = description.contentTextDirection()
+        textDirection = displayDescription.contentTextDirection()
     )
     val textMeasurer = rememberTextMeasurer()
     val density = LocalDensity.current
 
     BoxWithConstraints(modifier = modifier) {
         val maxTextWidth = constraints.maxWidth
-        val isTruncated = remember(description, maxLines, textStyle, maxTextWidth, density) {
+        val isTruncated = remember(displayDescription, maxLines, textStyle, maxTextWidth, density) {
             val insetPx = with(density) { (highlightInset * 2).roundToPx() }
             val textConstraints = if (constraints.hasBoundedWidth) {
                 Constraints(maxWidth = (maxTextWidth - insetPx).coerceAtLeast(0))
@@ -102,7 +116,7 @@ fun SynopsisDescription(
                 Constraints()
             }
             textMeasurer.measure(
-                text = description,
+                text = displayDescription,
                 style = textStyle,
                 overflow = TextOverflow.Ellipsis,
                 maxLines = maxLines,
@@ -161,7 +175,7 @@ fun SynopsisDescription(
             )
         ) {
             Text(
-                text = description,
+                text = displayDescription,
                 style = textStyle,
                 color = NuvioTheme.colors.TextPrimary,
                 maxLines = maxLines,
@@ -194,6 +208,19 @@ fun SynopsisOverlay(
     val contentFocusRequester = remember { FocusRequester() }
     var requestedScrollPosition by remember { mutableIntStateOf(0) }
     var scrollAnimationJob by remember { mutableStateOf<Job?>(null) }
+    // Auto-translate into the app language on-device (ML Kit, cached, same
+    // translator as comments/DetailInfo). Falls back to the original text
+    // while translating, when the model download fails, or on any error;
+    // the toggle below switches back to the original.
+    val translationState = rememberOnDeviceTranslation(description)
+    val translated = translationState.translation
+    var showOriginal by remember(description) { mutableStateOf(false) }
+    val displayDescription = if (translated != null && !showOriginal) {
+        translated.text
+    } else {
+        description
+    }
+    val isNarrowScreen = LocalConfiguration.current.screenWidthDp < 600
 
     fun requestSmoothScroll(target: Int) {
         requestedScrollPosition = target.coerceIn(0, scrollState.maxValue)
@@ -223,7 +250,7 @@ fun SynopsisOverlay(
         }
     }
 
-    LaunchedEffect(description) {
+    LaunchedEffect(displayDescription) {
         scrollAnimationJob?.cancel()
         requestedScrollPosition = 0
         scrollState.scrollTo(0)
@@ -248,7 +275,12 @@ fun SynopsisOverlay(
                         )
                     )
                 )
-                .padding(horizontal = NuvioTheme.spacing.xxxl, vertical = NuvioTheme.spacing.xl)
+                // Full-width text on a phone; the wide TV inset squeezed
+                // the synopsis into a narrow column there.
+                .padding(
+                    horizontal = if (isNarrowScreen) 20.dp else NuvioTheme.spacing.xxxl,
+                    vertical = if (isNarrowScreen) 16.dp else NuvioTheme.spacing.xl
+                )
         ) {
             Column(
                 modifier = Modifier.fillMaxSize(),
@@ -263,7 +295,7 @@ fun SynopsisOverlay(
 
                 Box(
                     modifier = Modifier
-                        .fillMaxWidth(0.78f)
+                        .fillMaxWidth(if (isNarrowScreen) 1f else 0.78f)
                         .weight(1f)
                         .drawWithContent {
                             drawContent()
@@ -322,23 +354,76 @@ fun SynopsisOverlay(
                         .verticalScroll(scrollState)
                 ) {
                     Text(
-                        text = description,
+                        text = displayDescription,
                         style = MaterialTheme.typography.bodyLarge.copy(
-                            textDirection = description.contentTextDirection()
+                            textDirection = displayDescription.contentTextDirection()
                         ),
                         color = Color.White.copy(alpha = 0.92f),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(end = NuvioTheme.spacing.lg)
+                            .padding(end = if (isNarrowScreen) 12.dp else NuvioTheme.spacing.lg)
                     )
                 }
 
-                Text(
-                    text = stringResource(R.string.hero_synopsis_dismiss_hint),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.4f)
-                )
+                when {
+                    translated != null -> Text(
+                        text = stringResource(
+                            R.string.detail_info_translated_on_device,
+                            synopsisLanguageName(translated.sourceLanguage)
+                        ),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color.White.copy(alpha = 0.55f)
+                    )
+                    translationState.isTranslating -> Text(
+                        text = stringResource(R.string.detail_info_translating),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color.White.copy(alpha = 0.55f)
+                    )
+                    translationState.modelDownloadNeeded -> Text(
+                        // Model could not be downloaded (e.g. offline): the
+                        // original text above stays, with this explanation.
+                        text = stringResource(R.string.detail_info_model_download),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color.White.copy(alpha = 0.55f)
+                    )
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (translated != null) {
+                        var toggleFocused by remember { mutableStateOf(false) }
+                        Text(
+                            text = stringResource(
+                                if (showOriginal) R.string.detail_info_show_translation
+                                else R.string.detail_info_show_original
+                            ),
+                            style = MaterialTheme.typography.labelLarge,
+                            color = if (toggleFocused) Color.Black else Color.White,
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(999.dp))
+                                .background(
+                                    if (toggleFocused) Color.White
+                                    else Color.White.copy(alpha = 0.14f)
+                                )
+                                .onFocusChanged { toggleFocused = it.isFocused }
+                                .clickable { showOriginal = !showOriginal }
+                                .padding(horizontal = 16.dp, vertical = 8.dp)
+                        )
+                        Spacer(Modifier.width(16.dp))
+                    }
+                    Text(
+                        text = stringResource(R.string.hero_synopsis_dismiss_hint),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color.White.copy(alpha = 0.4f)
+                    )
+                }
             }
         }
     }
+}
+
+private fun synopsisLanguageName(code: String): String {
+    val normalized = code.trim().lowercase().take(2)
+    if (normalized.isBlank()) return code
+    return runCatching { languageCodeToName(normalized) }
+        .getOrDefault(normalized.uppercase(Locale.US))
+        .replaceFirstChar { it.uppercase(Locale.getDefault()) }
 }

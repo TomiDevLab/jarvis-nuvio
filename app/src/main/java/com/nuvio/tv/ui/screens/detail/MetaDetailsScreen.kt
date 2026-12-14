@@ -122,9 +122,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.layout.LazyLayoutCacheWindow
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.ui.draw.clip
-import androidx.tv.material3.Border
-import androidx.tv.material3.Card
-import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Icon
@@ -3928,7 +3925,6 @@ private fun PeopleSectionTabs(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 private fun PeopleSectionTabButton(
     label: String,
@@ -3941,16 +3937,16 @@ private fun PeopleSectionTabButton(
     onFocused: () -> Unit,
     onClick: () -> Unit = onFocused
 ) {
+    // Foundation clickable, not the TV Material3 Card, and no
+    // focus-bounce back to the active tab: a finger tap used to focus
+    // the tapped tab, the bounce effect then re-focused the previously
+    // active tab and its onFocused re-selected it, so Informacie /
+    // Trailery / Tvorcovia / Hodnotenia / Diely never switched on tap.
+    // Now tap (onClick) and D-pad focus (onFocused) both select.
     var isFocused by remember { mutableStateOf(false) }
+    val shape = RoundedCornerShape(NuvioTheme.radii.xl)
 
-    LaunchedEffect(isFocused, selected) {
-        if (isFocused && !selected && activeFocusRequester != null) {
-            runCatching { activeFocusRequester.requestFocus() }
-        }
-    }
-
-    Card(
-        onClick = onClick,
+    Box(
         modifier = Modifier
             .focusRequester(focusRequester)
             .focusProperties {
@@ -3962,6 +3958,14 @@ private fun PeopleSectionTabButton(
                     down = downFocusRequester
                 }
             }
+            .clip(shape)
+            .background(
+                when {
+                    isFocused -> Color.White
+                    selected -> Color(0x1FFFFFFF)
+                    else -> Color.Transparent
+                }
+            )
             .onFocusChanged { state ->
                 val focusedNow = state.isFocused
                 isFocused = focusedNow
@@ -3969,21 +3973,13 @@ private fun PeopleSectionTabButton(
                     onFocused()
                 }
             }
+            .clickable(role = Role.Tab, onClick = onClick)
             .semantics {
                 role = Role.Tab
                 this.selected = selected
-            },
-        colors = CardDefaults.colors(
-            containerColor = if (selected) Color(0x1FFFFFFF) else Color.Transparent,
-            focusedContainerColor = Color.White
-        ),
-        border = CardDefaults.border(
-            focusedBorder = Border(
-                border = BorderStroke(NuvioTheme.spacing.none, Color.Transparent),
-                shape = RoundedCornerShape(NuvioTheme.radii.xl)
-            )
-        ),
-        scale = CardDefaults.scale(focusedScale = 1.03f)
+            }
+            .padding(horizontal = 12.dp, vertical = 10.dp),
+        contentAlignment = Alignment.Center
     ) {
         Text(
             text = label,
@@ -3997,8 +3993,7 @@ private fun PeopleSectionTabButton(
                 selected -> Color.White
                 else -> NuvioTheme.colors.TextPrimary.copy(alpha = 0.75f)
             },
-            modifier = Modifier.padding(horizontal = NuvioTheme.spacing.xxs, vertical = NuvioTheme.spacing.xxs)
+            maxLines = 1
         )
     }
 }
-

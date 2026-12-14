@@ -93,6 +93,27 @@ class JarvisSmokeTest {
         shot("03-home")
         assertTrue("No known home/menu UI after launch+guest. Log:\n$log", homeKnown != null)
 
+        // Detail walk: tap a poster/card area on home, then tabs + buttons.
+        runCatching {
+            val w = device.displayWidth; val h = device.displayHeight
+            device.click(w / 4, (h * 0.55).toInt())
+            SystemClock.sleep(4_000)
+            shot("03b-detail")
+            val play = find("Prehrať", "Play", "Pokračovať", timeoutMs = 6_000)
+            log.appendLine("detail play visible=${play != null}")
+            if (play != null) {
+                tap("tab-info", "Informácie", "Information", "Info")
+                shot("03c-detail-info")
+                tap("tab-cast", "Tvorcovia a herci", "Cast", "Herci")
+                shot("03d-detail-cast")
+                tap("tab-trailers", "Trailery", "Trailers")
+                shot("03e-detail-trailers")
+                tap("tab-episodes", "Diely", "Episodes")
+                shot("03f-detail-episodes")
+                device.pressBack(); SystemClock.sleep(2_000)
+            }
+        }
+
         // Menu: open "Viac/More" sheet on phone if present.
         tap("more", "Viac", "More")
         shot("04-more")

@@ -1718,13 +1718,15 @@ open class MainActivity : ComponentActivity(), com.nuvio.tv.remote.RemoteInputOw
                                 }
                             }
 
-                            // Mic must not overlap detail/stream/player content
-                            // (it covered Play/actions/cast on a phone). Voice
-                            // stays available on root/other screens and on TV.
+                            // Mic must not overlap detail/stream/player/YouTube
+                            // content (it covered Play/actions/cast and the
+                            // YouTube list/detail + bottom nav on a phone).
+                            // Voice stays available on other screens and on TV.
                             val micOverlapsContent = deviceClass == DeviceClass.PHONE &&
                                 (currentRoute?.startsWith("detail/") == true ||
                                     currentRoute?.startsWith("stream/") == true ||
-                                    currentRoute?.startsWith("player/") == true)
+                                    currentRoute?.startsWith("player/") == true ||
+                                    currentRoute == Screen.YouTube.route)
                             if (!micOverlapsContent) com.nuvio.tv.jarvis.voice.JarvisVoiceHost(
                                 currentRoute = currentRoute,
                                 onNavigateRoute = { route -> navigateToDrawerRoute(navController, currentRoute, route) },

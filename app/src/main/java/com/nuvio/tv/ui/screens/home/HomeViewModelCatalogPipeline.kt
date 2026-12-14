@@ -342,13 +342,21 @@ internal suspend fun HomeViewModel.loadAllCatalogsPipeline(
             _uiState.first { it.layoutPreferencesReady }
         }
         val isGridLayout = _uiState.value.homeLayout == HomeLayout.GRID
+        // Jarvis category rows are derived from loaded catalogs. With only
+        // the first few catalogs eager, a fresh TV install showed no
+        // movie/series categories at all until the user scrolled through
+        // every lazy row. Load more up front and the rest in background.
+        val jarvisRowsEnabled =
+            com.nuvio.tv.jarvis.home.JarvisHomeRows.isEnabled(appContext)
+        val effectiveEagerCount =
+            if (jarvisRowsEnabled) maxOf(eagerCatalogLoadCount, 12) else eagerCatalogLoadCount
         val (eagerHomeCatalogs, lazyHomeCatalogs) = if (isGridLayout) {
             catalogsToLoad to emptyList()
         } else {
             catalogsToLoad.withIndex()
                 .partition { (index, entry) ->
                     val (addon, catalog) = entry
-                    index < eagerCatalogLoadCount ||
+                    index < effectiveEagerCount ||
                         catalogKey(addonId = addon.id, type = catalog.apiType, catalogId = catalog.id) in heroCatalogSet
                 }
                 .let { (eager, lazy) -> eager.map { it.value } to lazy.map { it.value } }
@@ -394,6 +402,13 @@ internal suspend fun HomeViewModel.loadAllCatalogsPipeline(
         pendingCatalogLoads = eagerCatalogs.size
         eagerCatalogs.forEach { (addon, catalog) ->
             loadCatalogPipeline(addon, catalog, generation)
+        }
+
+        if (jarvisRowsEnabled && lazyHomeCatalogs.isNotEmpty()) {
+            viewModelScope.launch {
+                delay(2_500L)
+                loadAllPendingLazyCatalogs()
+            }
         }
 
         // Immediately schedule an update so placeholder rows appear in the UI

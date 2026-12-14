@@ -308,4 +308,21 @@ class JarvisHomeRowsTest {
         assertEquals(null, JarvisHomeRows.parseRuntimeMinutes(null))
         assertEquals(null, JarvisHomeRows.parseRuntimeMinutes("unknown"))
     }
+
+    @Test fun freshTvCatalogsWithoutMetadataStillShowCategories() {
+        // Fresh TV install: addon items with no dates and no genres.
+        // Categories must still appear (latest movies/series, trending,
+        // genre rows from catalog names) instead of an empty home.
+        val rows = listOf(
+            catalog("Action Movies", (1..5).map { item("a$it") }),
+            catalog("Komédie", (1..4).map { item("k$it") }),
+            catalog("Seriály", (1..5).map { item("s$it", ContentType.SERIES) }),
+        )
+        val ids = build(rows).map { it.catalogId }.toSet()
+        assertTrue(JarvisHomeRows.ROW_LATEST_MOVIES in ids)
+        assertTrue(JarvisHomeRows.ROW_LATEST_SERIES in ids)
+        assertTrue(JarvisHomeRows.ROW_TRENDING in ids)
+        assertTrue(JarvisHomeRows.ROW_ACTION in ids)
+        assertTrue(JarvisHomeRows.ROW_COMEDY in ids)
+    }
 }

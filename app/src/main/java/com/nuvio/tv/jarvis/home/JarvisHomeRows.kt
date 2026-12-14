@@ -482,15 +482,21 @@ object JarvisHomeRows {
         val byRating = compareByDescending<Entry> { it.item.imdbRating ?: 0f }
             .thenByDescending { it.item.voteCount ?: 0 }
 
-        // Najnovšie filmy
+        // Najnovšie filmy. Catalog items often carry no release date at
+        // all (fresh TV install, lazy catalogs) — then the row falls back
+        // to every loaded movie, newest-known first, instead of vanishing.
+        val recentMovies = all.filter { it.item.type == ContentType.MOVIE && isRecent(it.item) }
         add(
             "jarvis_latest_movies", titles.latestMovies,
-            all.filter { it.item.type == ContentType.MOVIE && isRecent(it.item) }
+            (if (recentMovies.size >= MIN_DERIVED) recentMovies
+             else all.filter { it.item.type == ContentType.MOVIE })
                 .sortedWith(byNewest).map { it.item },
         )
 
         // Najnovšie seriály a nové diely — aired new episodes first.
-        val latestSeries = all.filter { it.item.type == ContentType.SERIES && isRecent(it.item) }
+        val recentSeries = all.filter { it.item.type == ContentType.SERIES && isRecent(it.item) }
+        val latestSeries = (if (recentSeries.size >= MIN_DERIVED) recentSeries
+            else all.filter { it.item.type == ContentType.SERIES })
             .sortedWith(byNewest).map { it.item }
         add(
             "jarvis_latest_series", titles.latestSeries,
@@ -623,12 +629,14 @@ object JarvisHomeRows {
             "trending", "trend", "popular", "popularne", "oblubene", "top",
             "najsledovanejsie", "najpozeranejsie", "beliebt", "angesagt",
         )
+        val trendingSignal = all.filter { entry ->
+            entry.appearances >= 2 ||
+                trendingWords.any { containsPhrase(entry.sourceNorm, it) }
+        }
         addPreferred(
             ROW_TRENDING, titles.trending,
-            all.filter { entry ->
-                entry.appearances >= 2 ||
-                    trendingWords.any { containsPhrase(entry.sourceNorm, it) }
-            }.sortedWith(byPopularity).map { it.item },
+            (if (trendingSignal.size >= MIN_DERIVED) trendingSignal else all)
+                .sortedWith(byPopularity).map { it.item },
         )
 
         // Top 10 krajiny — TMDB popularity among titles streamable in the
@@ -679,7 +687,11 @@ object JarvisHomeRows {
             addPreferred(
                 id, title,
                 all.filter { entry ->
-                    entry.item.genres.any { normalize(it) in aliases }
+                    // Genre metadata is often empty in addon catalogs; the
+                    // catalog name itself ("Action Movies", "Komédie") is
+                    // an explicit genre signal too.
+                    entry.item.genres.any { normalize(it) in aliases } ||
+                        aliases.any { containsPhrase(entry.sourceNorm, it) }
                 }.sortedWith(byPopularity).map { it.item },
             )
         }

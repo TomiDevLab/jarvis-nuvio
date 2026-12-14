@@ -147,6 +147,12 @@ android {
         targetSdk = 36
         versionCode = 1085
         versionName = "1.2.0-beta.6"
+        // Jarvis size diet: the app UI ships in sk/cs/de/en only (the four
+        // first-class languages). Upstream carried 38 locales; each one
+        // added ~0.5 MB to the uncompressed resources.arsc. Other device
+        // languages fall back to English. Subtitle/TMDB language choices
+        // are metadata, not UI resources, and are unaffected.
+        resourceConfigurations += listOf("en", "sk", "cs", "de")
         // Faster Rewind Anytime start (picture first, rewind history saved alongside): on in every
         // build; -PfastTsRewind=false turns it off.
         buildConfigField("boolean", "FAST_TS_REWIND",
@@ -373,7 +379,7 @@ android {
     packaging {
         jniLibs {
             useLegacyPackaging = true
-            keepDebugSymbols += "**/libnuvio_usenet.so"
+            // Size diet: strip native debug symbols (was kept for usenet).
             // Audio Sync uses the JNI API; these unused native APIs duplicate runtime code.
             excludes += listOf("lib/*/libsherpa-onnx-c-api.so", "lib/*/libsherpa-onnx-cxx-api.so")
             // Keep one consistent native set across dependencies.
@@ -389,6 +395,28 @@ android {
                 // Music module: OpenTune bundles its own FFmpeg decoder native
                 // lib; the host AAR copy must win (excluded in :core as well).
                 "lib/*/libffmpegJNI.so"
+            )
+        }
+        resources {
+            // Size diet: player i18n bundles for languages the UI does not
+            // ship (keep cs/de; sk/en fall back to the library default),
+            // BouncyCastle post-quantum parameter blobs (SMB crypto never
+            // uses Picnic), and build-tool metadata.
+            excludes += listOf(
+                "assets/i18n/ar.json", "assets/i18n/bn.json", "assets/i18n/el.json",
+                "assets/i18n/es.json", "assets/i18n/fa.json", "assets/i18n/fr.json",
+                "assets/i18n/gu.json", "assets/i18n/hi.json", "assets/i18n/hu.json",
+                "assets/i18n/id.json", "assets/i18n/it.json", "assets/i18n/ja.json",
+                "assets/i18n/kn.json", "assets/i18n/ko.json", "assets/i18n/ml.json",
+                "assets/i18n/mr.json", "assets/i18n/ms.json", "assets/i18n/nl.json",
+                "assets/i18n/pa.json", "assets/i18n/pl.json", "assets/i18n/pt.json",
+                "assets/i18n/ro.json", "assets/i18n/ru.json", "assets/i18n/sv.json",
+                "assets/i18n/ta.json", "assets/i18n/te.json", "assets/i18n/th.json",
+                "assets/i18n/tr.json", "assets/i18n/uk.json", "assets/i18n/ur.json",
+                "assets/i18n/vi.json", "assets/i18n/zh-CN.json", "assets/i18n/zh-TW.json",
+                "org/bouncycastle/pqc/crypto/picnic/**",
+                "DebugProbesKt.bin",
+                "kotlin-tooling-metadata.json",
             )
         }
     }

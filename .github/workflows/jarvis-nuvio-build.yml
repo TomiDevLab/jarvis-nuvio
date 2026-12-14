@@ -174,6 +174,7 @@ jobs:
             --tests "com.nuvio.tv.core.player.StreamAutoPlayPolicyTest" \
             --tests "com.nuvio.tv.updater.UpdateBannerPolicyTest" \
             --tests "com.nuvio.tv.jarvis.voice.JarvisVoiceTest" \
+            --tests "com.nuvio.tv.jarvis.home.JarvisHomeRowsTest" \
             --stacktrace 2>&1 | tee unit-tests.log
 
       - name: Build ARM APKs (universal, arm64-v8a, armeabi-v7a)
@@ -275,7 +276,9 @@ jobs:
           cp out/*-arm64-v8a.apk out/JarvisNuvio-arm64-v8a.apk
           cp out/*-armeabi-v7a.apk out/JarvisNuvio-armeabi-v7a.apk
           TAG="jarvis-nuvio-${{ steps.version.outputs.base }}.${{ github.run_number }}+${{ steps.version.outputs.short }}"
-          NOTES="Nuvio Jarvis (Slovenčina/Čeština/Deutsch/English). Stabilný odkaz pre Downloader (TV): https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk. Menšie stabilné odkazy: JarvisNuvio-arm64-v8a.apk (väčšina TV a telefónov), JarvisNuvio-armeabi-v7a.apk (32-bit TV boxy). Inštaluje sa popri oficiálnom Nuvio ako samostatná aplikácia (com.tomidevlab.nuviojarvis) – po inštalácii sa treba znova prihlásiť, Nuvio sync obnoví nastavenia a knižnicu."
+          SIZES=$(for f in out/JarvisNuvio-arm64-v8a.apk out/JarvisNuvio-armeabi-v7a.apk out/JarvisNuvio-universal.apk; do printf '%s %s MB; ' "$(basename "$f")" "$(( $(stat -c%s "$f") / 1000000 ))"; done)
+          echo "APK sizes: $SIZES"
+          NOTES="Nuvio Jarvis (Slovenčina/Čeština/Deutsch/English). Veľkosti: $SIZES Pre TV a mobil odporúčame menší JarvisNuvio-arm64-v8a.apk: https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-arm64-v8a.apk (32-bit TV boxy: JarvisNuvio-armeabi-v7a.apk). Downloader kód ukazuje na universal: https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk. Inštaluje sa popri oficiálnom Nuvio ako samostatná aplikácia (com.tomidevlab.nuviojarvis) – po inštalácii sa treba znova prihlásiť, Nuvio sync obnoví nastavenia a knižnicu."
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" out/*.apk out/SHA256SUMS.txt --clobber
           else

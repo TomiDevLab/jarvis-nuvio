@@ -3814,6 +3814,7 @@
     <string name="youtube_fullscreen">Celá obrazovka</string>
     <string name="youtube_exit_fullscreen">Zavrieť celú obrazovku</string>
     <string name="youtube_pip">Obraz v obraze</string>
+    <string name="youtube_pip_failed">Obraz v obraze sa na tomto zariadení nepodarilo spustiť, video hrá ďalej tu</string>
     <string name="youtube_seek_back">Späť o 10 sekúnd</string>
     <string name="youtube_seek_forward">Dopredu o 10 sekúnd</string>
     <string name="youtube_pause">Pauza</string>

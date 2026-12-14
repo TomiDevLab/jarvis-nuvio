@@ -1165,7 +1165,15 @@ private fun YouTubeDetail(
     }
 
     // Fullscreen: landscape + hidden system bars; Back leaves it first.
-    val activity = context as? android.app.Activity
+    // Unwrap configuration/locale ContextWrappers: a plain cast can yield
+    // null, which silently killed PiP and the orientation/bar changes.
+    val activity = remember(context) {
+        var c: android.content.Context = context
+        while (c is android.content.ContextWrapper && c !is android.app.Activity) {
+            c = c.baseContext
+        }
+        c as? android.app.Activity
+    }
     fun setFullscreen(on: Boolean) {
         // No fullscreen video while a car is connected.
         if (on && carAudioOnly) return
@@ -1225,7 +1233,10 @@ private fun YouTubeDetail(
     // player disables the stock media3 controller. Keep that here: Compose
     // controls below, view creation guarded so failure shows the error UI.
     // exo_subtitles is present in the layout, so caption tracks render.
-    val playerView = remember(player) {
+    // A fresh PlayerView per mode: reusing one instance across the inline
+    // and fullscreen AndroidView slots reparented the same view and crashed
+    // ("child already has a parent") when entering fullscreen.
+    val playerView = remember(player, fullscreen) {
         val active = player ?: return@remember null
         runCatching {
             PlayerView(context).apply {
@@ -1286,15 +1297,32 @@ private fun YouTubeDetail(
     }
     fun enterPip() {
         if (carAudioOnly) return
-        val act = activity ?: return
-        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-            runCatching {
-                act.enterPictureInPictureMode(
-                    android.app.PictureInPictureParams.Builder()
-                        .setAspectRatio(android.util.Rational(16, 9))
-                        .build()
-                )
+        val act = activity
+        val supported = act != null &&
+            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O &&
+            act.packageManager.hasSystemFeature(
+                android.content.pm.PackageManager.FEATURE_PICTURE_IN_PICTURE
+            )
+        val entered = supported && runCatching {
+            val builder = android.app.PictureInPictureParams.Builder()
+                .setAspectRatio(android.util.Rational(16, 9))
+            // Smooth shrink from the video area when we know its bounds.
+            playerView?.let { view ->
+                val rect = android.graphics.Rect()
+                if (view.getGlobalVisibleRect(rect) && !rect.isEmpty) {
+                    builder.setSourceRectHint(rect)
+                }
             }
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
+                builder.setAutoEnterEnabled(false)
+            }
+            act!!.enterPictureInPictureMode(builder.build())
+        }.getOrDefault(false)
+        if (!entered) {
+            // Never a silent dead button: say so in Slovak, keep playing inline.
+            android.util.Log.w("YouTubePip", "PiP not entered (supported=$supported)")
+            notice = "pip_failed"
+            controlsVisible = true
         }
     }
     fun share() {
@@ -1810,8 +1838,11 @@ private fun YouTubeDetail(
                     Spacer(Modifier.height(8.dp))
                     Text(
                         stringResource(
-                            if (kind == "started") R.string.youtube_download_started
-                            else R.string.youtube_download_failed
+                            when (kind) {
+                                "started" -> R.string.youtube_download_started
+                                "pip_failed" -> R.string.youtube_pip_failed
+                                else -> R.string.youtube_download_failed
+                            }
                         ),
                         color = JarvisCyan, fontSize = 13.sp
                     )
@@ -2074,7 +2105,7 @@ private fun YtPlayerIcon(
     Icon(
         icon, contentDescription = description, tint = Color.White,
         modifier = Modifier.clip(CircleShape).clickable { onClick() }
-            .padding(8.dp).size(size)
+            .padding(10.dp).size(size)
     )
 }
 

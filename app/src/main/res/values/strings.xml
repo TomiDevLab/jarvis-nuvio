@@ -3815,6 +3815,7 @@
     <string name="youtube_fullscreen">Full screen</string>
     <string name="youtube_exit_fullscreen">Exit full screen</string>
     <string name="youtube_pip">Picture in picture</string>
+    <string name="youtube_pip_failed">Picture-in-picture could not start on this device, video keeps playing here</string>
     <string name="youtube_seek_back">Back 10 seconds</string>
     <string name="youtube_seek_forward">Forward 10 seconds</string>
     <string name="youtube_pause">Pause</string>

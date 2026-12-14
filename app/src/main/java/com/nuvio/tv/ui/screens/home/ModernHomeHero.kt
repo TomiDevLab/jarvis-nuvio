@@ -352,15 +352,15 @@ internal fun ModernHeroGradientLayer(
                     colorStops = if (fullScreen) {
                         arrayOf(
                             0.0f to Color.Transparent,
-                            0.30f to bgColor.copy(alpha = 0.35f),
-                            0.60f to bgColor.copy(alpha = 0.75f),
+                            0.30f to bgColor.copy(alpha = 0.55f),
+                            0.60f to bgColor.copy(alpha = 0.88f),
                             1.0f to bgColor
                         )
                     } else {
                         arrayOf(
                             0.0f to Color.Transparent,
-                            0.40f to bgColor.copy(alpha = 0.25f),
-                            0.75f to bgColor.copy(alpha = 0.65f),
+                            0.40f to bgColor.copy(alpha = 0.45f),
+                            0.75f to bgColor.copy(alpha = 0.85f),
                             1.0f to bgColor
                         )
                     },
@@ -749,6 +749,8 @@ private fun HeroTitleContent(
                 autoScrollEnabled = descriptionAutoScrollEnabled,
                 paused = trailerPlaying,
                 modifier = Modifier.graphicsLayer { alpha = metaAlpha }
+                    .background(Color.Black.copy(alpha = 0.45f), RoundedCornerShape(12.dp))
+                    .padding(horizontal = 12.dp, vertical = 8.dp)
             )
         }
     }

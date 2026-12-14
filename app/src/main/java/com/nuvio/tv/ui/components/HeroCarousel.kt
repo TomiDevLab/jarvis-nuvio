@@ -466,7 +466,8 @@ private fun HeroCarouselSlide(
                     color = NuvioTheme.colors.TextPrimary,
                     maxLines = viewport.heroDescriptionMaxLines,
                     autoScrollEnabled = descriptionAutoScrollEnabled,
-                    onScrollHoldChanged = onDescriptionScrollHoldChanged
+                    onScrollHoldChanged = onDescriptionScrollHoldChanged,
+                    modifier = Modifier.background(Color.Black.copy(alpha = 0.45f), RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 8.dp)
                 )
             }
         }

@@ -49,6 +49,13 @@ class VersionUtilsTest {
     }
 
     @Test
+    fun `installed ef4051d build detects next jarvis release`() {
+        // Installed: versionName 1.2.0-beta.6.114 (tag ...beta.6.114+ef4051d).
+        assertTrue(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.115+8b536b9", "1.2.0-beta.6.114"))
+        assertFalse(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.114+ef4051d", "1.2.0-beta.6.114"))
+    }
+
+    @Test
     fun `test builds compare by build number, even when the Nuvio base changes`() {
         assertTrue(VersionUtils.isRemoteNewer("1.1.0-test.441001+beta.9", "1.1.0-test.441000+beta.9"))
         assertTrue(VersionUtils.isRemoteNewer("1.1.0-test.441001+beta.10", "1.1.0-test.441000+beta.9"))

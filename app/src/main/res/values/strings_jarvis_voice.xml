@@ -36,4 +36,15 @@
     <string name="jarvis_assistant_reply_unknown">I do not understand: %1$s. Try: open Music, open YouTube, open Live TV, search Dune, pause, help.</string>
     <string name="jarvis_assistant_reply_music_search">Opening Music. Search inside Music for: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Searching Live TV channel: %1$s. Pick it from the results.</string>
+    <string name="jarvis_voice_settings_title">Assistant voice</string>
+    <string name="jarvis_voice_settings_sub">Male Jarvis voice, like Jarvis HUD</string>
+    <string name="jarvis_voice_choice">Voice</string>
+    <string name="jarvis_voice_male">Jarvis (male)</string>
+    <string name="jarvis_voice_female">Female</string>
+    <string name="jarvis_voice_default">Device default</string>
+    <string name="jarvis_voice_pitch">Pitch</string>
+    <string name="jarvis_voice_rate">Speed</string>
+    <string name="jarvis_voice_test">Test voice</string>
+    <string name="jarvis_voice_sample">Hello, I am Jarvis. How can I help?</string>
+    <string name="jarvis_voice_fallback_note">The male voice comes from your device speech engine. If it has no male voice for your language, the default voice is used with deeper Jarvis tuning. You can install more voices in Android Settings, Text-to-speech.</string>
 </resources>

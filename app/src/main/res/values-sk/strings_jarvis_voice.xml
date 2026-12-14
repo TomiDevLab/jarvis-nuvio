@@ -36,4 +36,15 @@
     <string name="jarvis_assistant_reply_unknown">Tomu nerozumiem: %1$s. Skús: otvor Music, otvor YouTube, otvor Live TV, hľadaj Duna, pauza, pomoc.</string>
     <string name="jarvis_assistant_reply_music_search">Otváram Music. V Music vyhľadaj: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Hľadám Live TV kanál: %1$s. Vyber ho vo výsledkoch.</string>
+    <string name="jarvis_voice_settings_title">Hlas asistenta</string>
+    <string name="jarvis_voice_settings_sub">Mužský hlas Jarvis ako v Jarvis HUD</string>
+    <string name="jarvis_voice_choice">Hlas</string>
+    <string name="jarvis_voice_male">Jarvis (mužský)</string>
+    <string name="jarvis_voice_female">Ženský</string>
+    <string name="jarvis_voice_default">Predvolený v zariadení</string>
+    <string name="jarvis_voice_pitch">Výška hlasu</string>
+    <string name="jarvis_voice_rate">Rýchlosť</string>
+    <string name="jarvis_voice_test">Vyskúšať hlas</string>
+    <string name="jarvis_voice_sample">Dobrý deň, som Jarvis. Ako vám môžem pomôcť?</string>
+    <string name="jarvis_voice_fallback_note">Mužský hlas berie aplikácia z hlasového motora zariadenia. Ak v ňom pre slovenčinu mužský hlas nie je, použije sa predvolený hlas s hlbším Jarvis ladením. Ďalšie hlasy sa dajú doinštalovať v nastaveniach Androidu, Previesť text na reč.</string>
 </resources>

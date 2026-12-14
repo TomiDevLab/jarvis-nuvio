@@ -433,6 +433,85 @@ fun JarvisExtrasSettingsContent(initialFocusRequester: FocusRequester? = null) {
             }
         }
         item {
+            // Assistant voice: male Jarvis by default, pitch/rate tuning, test.
+            var voiceMode by remember {
+                mutableStateOf(com.nuvio.tv.jarvis.voice.JarvisVoice.mode(context))
+            }
+            var voicePitch by remember {
+                mutableStateOf(com.nuvio.tv.jarvis.voice.JarvisVoice.pitch(context))
+            }
+            var voiceRate by remember {
+                mutableStateOf(com.nuvio.tv.jarvis.voice.JarvisVoice.rate(context))
+            }
+            val sampleText = stringResource(R.string.jarvis_voice_sample)
+            SettingsGroupCard(
+                modifier = Modifier.fillMaxWidth(),
+                title = stringResource(R.string.jarvis_voice_settings_title),
+                subtitle = stringResource(R.string.jarvis_voice_settings_sub)
+            ) {
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_voice_choice),
+                    subtitle = null,
+                    value = stringResource(
+                        when (voiceMode) {
+                            com.nuvio.tv.jarvis.voice.JarvisVoiceMode.JARVIS_MALE ->
+                                R.string.jarvis_voice_male
+                            com.nuvio.tv.jarvis.voice.JarvisVoiceMode.FEMALE ->
+                                R.string.jarvis_voice_female
+                            com.nuvio.tv.jarvis.voice.JarvisVoiceMode.DEVICE_DEFAULT ->
+                                R.string.jarvis_voice_default
+                        }
+                    ),
+                    onClick = {
+                        val modes = com.nuvio.tv.jarvis.voice.JarvisVoiceMode.entries
+                        voiceMode = modes[(voiceMode.ordinal + 1) % modes.size]
+                        com.nuvio.tv.jarvis.voice.JarvisVoice.setMode(context, voiceMode)
+                    }
+                )
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_voice_pitch),
+                    subtitle = null,
+                    value = "%.2f".format(voicePitch),
+                    onClick = {
+                        voicePitch = when {
+                            voicePitch < 0.8f -> 0.85f
+                            voicePitch < 0.9f -> 0.95f
+                            voicePitch < 1.0f -> 1.0f
+                            voicePitch < 1.1f -> 1.1f
+                            else -> 0.75f
+                        }
+                        com.nuvio.tv.jarvis.voice.JarvisVoice.setPitch(context, voicePitch)
+                    }
+                )
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_voice_rate),
+                    subtitle = null,
+                    value = "%.2f".format(voiceRate),
+                    onClick = {
+                        voiceRate = when {
+                            voiceRate < 0.9f -> 0.95f
+                            voiceRate < 1.0f -> 1.0f
+                            voiceRate < 1.1f -> 1.1f
+                            voiceRate < 1.2f -> 1.2f
+                            else -> 0.85f
+                        }
+                        com.nuvio.tv.jarvis.voice.JarvisVoice.setRate(context, voiceRate)
+                    }
+                )
+                SettingsActionRow(
+                    title = stringResource(R.string.jarvis_voice_test),
+                    subtitle = null, value = null,
+                    onClick = {
+                        com.nuvio.tv.jarvis.voice.JarvisVoice.speakSample(
+                            context, sampleText,
+                            com.nuvio.tv.jarvis.voice.voiceLanguageTag()
+                        )
+                    }
+                )
+                SettingsNote(stringResource(R.string.jarvis_voice_fallback_note))
+            }
+        }
+        item {
             SettingsGroupCard(
                 modifier = Modifier.fillMaxWidth(),
                 title = stringResource(R.string.jarvis_extras_ai),

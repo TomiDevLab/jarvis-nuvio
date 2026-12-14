@@ -36,4 +36,15 @@
     <string name="jarvis_assistant_reply_unknown">Das verstehe ich nicht: %1$s. Versuche: öffne Music, öffne YouTube, öffne Live TV, suche Dune, Pause, Hilfe.</string>
     <string name="jarvis_assistant_reply_music_search">Ich öffne Music. Suche in Music nach: %1$s.</string>
     <string name="jarvis_assistant_reply_channel">Ich suche den Live-TV-Sender: %1$s. Wähle ihn aus den Ergebnissen.</string>
+    <string name="jarvis_voice_settings_title">Assistentenstimme</string>
+    <string name="jarvis_voice_settings_sub">Männliche Jarvis-Stimme wie im Jarvis HUD</string>
+    <string name="jarvis_voice_choice">Stimme</string>
+    <string name="jarvis_voice_male">Jarvis (männlich)</string>
+    <string name="jarvis_voice_female">Weiblich</string>
+    <string name="jarvis_voice_default">Gerätestandard</string>
+    <string name="jarvis_voice_pitch">Tonhöhe</string>
+    <string name="jarvis_voice_rate">Geschwindigkeit</string>
+    <string name="jarvis_voice_test">Stimme testen</string>
+    <string name="jarvis_voice_sample">Guten Tag, ich bin Jarvis. Wie kann ich helfen?</string>
+    <string name="jarvis_voice_fallback_note">Die männliche Stimme kommt aus der Sprach-Engine des Geräts. Gibt es dort keine männliche Stimme für deine Sprache, wird die Standardstimme mit tieferer Jarvis-Abstimmung verwendet. Weitere Stimmen lassen sich in den Android-Einstellungen unter Text-zu-Sprache installieren.</string>
 </resources>

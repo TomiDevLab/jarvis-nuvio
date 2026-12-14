@@ -176,7 +176,17 @@ fun JarvisVoiceHost(
     var pendingSpeech by remember { mutableStateOf<String?>(null) }
     val mainHandler = remember { Handler(Looper.getMainLooper()) }
 
+    // Re-apply voice choice/pitch/rate when Settings changed them.
+    var appliedVoiceVersion by remember { mutableStateOf(-1) }
+    fun applyVoice(engine: TextToSpeech) {
+        val version = com.nuvio.tv.jarvis.extras.ExtrasPrefs.version.value
+        if (version == appliedVoiceVersion) return
+        appliedVoiceVersion = version
+        JarvisVoice.apply(context, engine, voiceLanguageTag())
+    }
+
     fun speakNow(engine: TextToSpeech, text: String) {
+        applyVoice(engine)
         phase = AssistantPhase.SPEAKING
         val result = engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "jarvis-assistant")
         if (result == TextToSpeech.ERROR) {
@@ -206,6 +216,9 @@ fun JarvisVoiceHost(
                         } else {
                             TextToSpeech.LANG_AVAILABLE
                         }
+                        // Male Jarvis voice + pitch/rate tuning (Settings).
+                        appliedVoiceVersion = -1
+                        applyVoice(engineNow)
                         engineNow.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                             override fun onStart(utteranceId: String?) {
                                 mainHandler.post { phase = AssistantPhase.SPEAKING }

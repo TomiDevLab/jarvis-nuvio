@@ -1,0 +1,48 @@
+package com.nuvio.tv.jarvis.voice
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class JarvisVoiceTest {
+
+    private val voices = listOf(
+        "sk-sk-x-sfs#female_1-local" to "sk-SK",
+        "sk-sk-x-sfs#male_1-network" to "sk-SK",
+        "sk-sk-x-sfs#male_2-local" to "sk-SK",
+        "de-de-x-dea#male_1-local" to "de-DE",
+        "en-us-x-sfg#female_1-local" to "en-US"
+    )
+
+    @Test
+    fun maleSlovakPrefersLocalMaleVoice() {
+        assertEquals(
+            "sk-sk-x-sfs#male_2-local",
+            JarvisVoice.pickVoiceName(voices, "sk-SK", JarvisVoiceMode.JARVIS_MALE)
+        )
+    }
+
+    @Test
+    fun femaleAndDefault() {
+        assertEquals(
+            "sk-sk-x-sfs#female_1-local",
+            JarvisVoice.pickVoiceName(voices, "sk-SK", JarvisVoiceMode.FEMALE)
+        )
+        assertNull(JarvisVoice.pickVoiceName(voices, "sk-SK", JarvisVoiceMode.DEVICE_DEFAULT))
+    }
+
+    @Test
+    fun noMaleInLanguageFallsBackToNull() {
+        assertNull(JarvisVoice.pickVoiceName(voices, "en-US", JarvisVoiceMode.JARVIS_MALE))
+    }
+
+    @Test
+    fun genderNameHeuristics() {
+        assertTrue(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#male_1-local"))
+        assertFalse(JarvisVoice.isMaleVoiceName("sk-sk-x-sfs#female_1-local"))
+        assertTrue(JarvisVoice.isFemaleVoiceName("sk-sk-x-sfs#female_1-local"))
+        assertFalse(JarvisVoice.isFemaleVoiceName("sk-sk-x-sfs#male_1-local"))
+    }
+}

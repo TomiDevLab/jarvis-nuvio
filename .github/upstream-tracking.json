@@ -12,7 +12,7 @@
     "license": "GPL-3.0",
     "moduleDir": null,
     "commit": "21f35280164c16801e3191e4915ee1b544006c2f",
-    "latestRelease": null
+    "latestRelease": "v32.1"
   },
   "smarttube": {
     "repo": "yuliskov/SmartTube",

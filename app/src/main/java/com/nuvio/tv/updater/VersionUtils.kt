@@ -56,7 +56,12 @@ internal object VersionUtils {
     }
 
     fun parse(raw: String?): SemanticVersion? {
-        val match = versionPattern.matchEntire(normalize(raw)) ?: return null
+        // Our release tags/names carry prefixes ("jarvis-nuvio-1.2.0-beta.6.123-abc1234",
+        // "Nuvio Jarvis 1.2.0-beta.6.123 (abc1234)"): extract the semver core.
+        val normalized = normalize(raw)
+        val extracted = Regex("\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?")
+            .find(normalized)?.value ?: normalized
+        val match = versionPattern.matchEntire(extracted) ?: return null
         return SemanticVersion(
             major = match.groupValues[1].toLongOrNull() ?: return null,
             minor = match.groupValues[2].toLongOrNull() ?: return null,

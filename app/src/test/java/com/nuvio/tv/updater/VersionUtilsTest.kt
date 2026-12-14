@@ -41,6 +41,14 @@ class VersionUtilsTest {
     }
 
     @Test
+    fun `jarvis release tag with prefix and build number is newer than older install`() {
+        assertTrue(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.124+abc1234", "1.2.0-beta.6.123"))
+        assertTrue(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.124+abc1234", "1.2.0-beta.6"))
+        assertFalse(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.124+abc1234", "1.2.0-beta.6.124"))
+        assertFalse(VersionUtils.isRemoteNewer("jarvis-nuvio-1.2.0-beta.6.124+abc1234", "1.2.0-beta.6.125"))
+    }
+
+    @Test
     fun `test builds compare by build number, even when the Nuvio base changes`() {
         assertTrue(VersionUtils.isRemoteNewer("1.1.0-test.441001+beta.9", "1.1.0-test.441000+beta.9"))
         assertTrue(VersionUtils.isRemoteNewer("1.1.0-test.441001+beta.10", "1.1.0-test.441000+beta.9"))

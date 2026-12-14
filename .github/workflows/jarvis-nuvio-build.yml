@@ -168,7 +168,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew :app:assembleFullRelease --stacktrace 2>&1 | tee build-arm.log || {
+          ./gradlew :app:assembleFullRelease --stacktrace -PlivetvVersionName="${{ steps.version.outputs.base }}.${{ github.run_number }}" -PlivetvBuildNumber=${{ github.run_number }} 2>&1 | tee build-arm.log || {
             MSG=$(grep -E '^e: file'  build-arm.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
@@ -193,7 +193,7 @@ jobs:
           LIVETV_APP_KEY: ${{ secrets.LIVETV_APP_KEY }}
         run: |
           set -o pipefail
-          ./gradlew :app:assembleFullRelease --stacktrace -PjarvisAbis=x86_64,x86 2>&1 | tee build-x86.log || {
+          ./gradlew :app:assembleFullRelease --stacktrace -PjarvisAbis=x86_64,x86 -PlivetvVersionName="${{ steps.version.outputs.base }}.${{ github.run_number }}" -PlivetvBuildNumber=${{ github.run_number }} 2>&1 | tee build-x86.log || {
             MSG=$(grep -E '^e: file'  build-x86.log | grep -v 'foundation API is experimental' | head -12 | tr '\n' ' ' | cut -c1-900); echo "::error::${MSG//%/%25}"
             exit 1
           }
@@ -235,7 +235,7 @@ jobs:
           # universal); 32-bit TV boxes use armeabi-v7a. Universal stays for Downloader.
           cp out/*-arm64-v8a.apk out/JarvisNuvio-arm64-v8a.apk
           cp out/*-armeabi-v7a.apk out/JarvisNuvio-armeabi-v7a.apk
-          TAG="jarvis-nuvio-${{ steps.version.outputs.base }}-${{ steps.version.outputs.short }}"
+          TAG="jarvis-nuvio-${{ steps.version.outputs.base }}.${{ github.run_number }}+${{ steps.version.outputs.short }}"
           NOTES="Nuvio Jarvis (Slovenčina/Čeština/Deutsch/English). Stabilný odkaz pre Downloader (TV): https://github.com/TomiDevLab/jarvis-nuvio/releases/latest/download/JarvisNuvio-universal.apk. Menšie stabilné odkazy: JarvisNuvio-arm64-v8a.apk (väčšina TV a telefónov), JarvisNuvio-armeabi-v7a.apk (32-bit TV boxy). Inštaluje sa popri oficiálnom Nuvio ako samostatná aplikácia (com.tomidevlab.nuviojarvis) – po inštalácii sa treba znova prihlásiť, Nuvio sync obnoví nastavenia a knižnicu."
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" out/*.apk out/SHA256SUMS.txt --clobber

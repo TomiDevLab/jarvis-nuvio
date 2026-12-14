@@ -11,7 +11,15 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.width
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -188,7 +196,46 @@ class MainActivity : ComponentActivity(), PipHost {
                 Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                     // In the small window only the picture shows; the app is kept just as it was underneath.
                     HeldInPictureInPicture(inPip, inWindow = { isInPictureInPictureMode }) {
-                    androidx.compose.foundation.layout.Box {
+                    // Nuvio Jarvis: Domov is part of the Music header, in the layout
+                    // flow above the pages — never a floating overlay over content.
+                    // Music is its own activity over the main app, so finishing it
+                    // returns to the main home. Kept composed in picture-in-picture
+                    // too (HeldInPictureInPicture hides it there), so the pages
+                    // below don't jump when the small window opens or closes.
+                    Column(Modifier.fillMaxSize()) {
+                        Row(
+                            Modifier.fillMaxWidth().statusBarsPadding()
+                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+                        ) {
+                            androidx.compose.foundation.layout.Box(
+                                modifier = Modifier
+                                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
+                                    .background(androidx.compose.ui.graphics.Color.White)
+                                    .clickable { finish() }
+                                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                            ) {
+                                androidx.compose.material3.Text(
+                                    "\u2302 Domov",
+                                    color = androidx.compose.ui.graphics.Color.Black,
+                                    fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
+                                )
+                            }
+                            Spacer(Modifier.width(14.dp))
+                            androidx.compose.material3.Text(
+                                "Music",
+                                color = MaterialTheme.colorScheme.onBackground,
+                                style = MaterialTheme.typography.titleLarge,
+                                fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
+                                maxLines = 1
+                            )
+                        }
+                    // The header took the status-bar room, so the pages below must
+                    // not add it again on top of their own top bars.
+                    androidx.compose.foundation.layout.Box(
+                        Modifier.fillMaxWidth().weight(1f)
+                            .consumeWindowInsets(WindowInsets.statusBars)
+                    ) {
                         // More than two releases behind, the app is only its update screen until it's updated.
                         val required by com.opentune.data.UpdateLock.required.collectAsState()
                         val behind by com.opentune.data.UpdateLock.behind.collectAsState()
@@ -217,26 +264,7 @@ class MainActivity : ComponentActivity(), PipHost {
                         }
                         com.opentune.ui.account.ConfirmPairing()
                         com.opentune.ui.account.ConfirmWatch()
-                        // Nuvio Jarvis: visible Domov button — Music is its own activity
-                        // over the main app, so finishing it returns to the main home.
-                        if (!inPip) {
-                            androidx.compose.foundation.layout.Box(
-                                modifier = Modifier
-                                    .align(androidx.compose.ui.Alignment.TopStart)
-                                    .statusBarsPadding()
-                                    .padding(start = 12.dp, top = 56.dp)
-                                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(20.dp))
-                                    .background(androidx.compose.ui.graphics.Color.White)
-                                    .clickable { finish() }
-                                    .padding(horizontal = 16.dp, vertical = 10.dp)
-                            ) {
-                                androidx.compose.material3.Text(
-                                    "\u2302 Domov",
-                                    color = androidx.compose.ui.graphics.Color.Black,
-                                    fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
-                                )
-                            }
-                        }
+                    }
                     }
                     }
                     if (inPip) {

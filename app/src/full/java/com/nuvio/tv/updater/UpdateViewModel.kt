@@ -351,9 +351,17 @@ class UpdateViewModel @Inject constructor(
                 return@launch
             }
             runCatching { ApkInstaller.install(context, apkFile, background = false) }
-                .onFailure {
-                    Log.w(TAG, "Session install failed, falling back to the system installer", it)
-                    launchSystemInstaller(apkFile)
+                .onFailure { error ->
+                    if (error is IllegalStateException) {
+                        // Wrong package/signature/version: never fall back, that would
+                        // install the update as a separate new app.
+                        _uiState.update {
+                            it.copy(errorMessage = error.message, showBanner = true)
+                        }
+                    } else {
+                        Log.w(TAG, "Session install failed, falling back to the system installer", error)
+                        launchSystemInstaller(apkFile)
+                    }
                 }
         }
     }
@@ -379,7 +387,16 @@ class UpdateViewModel @Inject constructor(
 
     private fun launchSystemInstaller(apkFile: File) {
         runCatching { ApkInstaller.launchSystemInstaller(context, apkFile) }
-            .onFailure { error -> Log.w(TAG, "System installer failed", error) }
+            .onFailure { error ->
+                Log.w(TAG, "System installer failed", error)
+                _uiState.update {
+                    it.copy(
+                        errorMessage = error.message
+                            ?: context.getString(R.string.update_error_download_failed),
+                        showBanner = true
+                    )
+                }
+            }
     }
 
     // Shows the "updated" banner once after the idle job installed a release, then forgets it.

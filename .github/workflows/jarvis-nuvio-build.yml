@@ -226,6 +226,27 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      # Guard: every published APK must update the same installed app (same package,
+      # same signing cert, versionCode from this run). A mismatch would install as a
+      # separate new app instead of updating, which users reported.
+      - name: Verify APK identity (package, versionCode, signature)
+        run: |
+          AAPT2=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          BASE_CODE=$(grep -m1 -E "^\s*versionCode = " app/build.gradle.kts | grep -oE "[0-9]+")
+          EXPECTED_CODE=$((BASE_CODE * 100 + ${{ github.run_number }}))
+          CERT=""
+          for apk in out/*.apk; do
+            BADGING=$("$AAPT2" dump badging "$apk" | head -1)
+            echo "$apk: $BADGING"
+            echo "$BADGING" | grep -q "package: name='com.tomidevlab.nuviojarvis'" || { echo "::error::$apk wrong package"; exit 1; }
+            echo "$BADGING" | grep -q "versionCode='$EXPECTED_CODE'" || { echo "::error::$apk versionCode != $EXPECTED_CODE"; exit 1; }
+            DIGEST=$("$APKSIGNER" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
+            echo "$apk cert $DIGEST"
+            if [ -z "$CERT" ]; then CERT="$DIGEST"; elif [ "$CERT" != "$DIGEST" ]; then echo "::error::$apk signature differs"; exit 1; fi
+          done
+          echo "APK identity OK (code $EXPECTED_CODE)"
+
       - name: Publish release with APKs
         env:
           GH_TOKEN: ${{ github.token }}

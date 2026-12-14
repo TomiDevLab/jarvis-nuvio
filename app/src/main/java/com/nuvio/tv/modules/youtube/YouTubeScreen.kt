@@ -34,6 +34,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
@@ -69,6 +70,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
+import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.exoplayer.source.MergingMediaSource
@@ -77,6 +80,7 @@ import coil3.compose.AsyncImage
 import com.nuvio.tv.R
 import com.nuvio.tv.data.trailer.InAppYouTubeExtractor
 import com.nuvio.tv.data.trailer.YoutubeChunkedDataSourceFactory
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
@@ -185,7 +189,9 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
     }
 
     fun openVideo(video: YtVideo) {
-        store.addToHistory(video)
+        // A history/stats write must never take the tap (and the app) down
+        // before the detail even opens.
+        runCatching { store.addToHistory(video) }
         // Statistics counter hook (no-op unless activity tracking is on).
         YouTubeStatsHook.recordOpen(context, video)
         selected = video
@@ -413,7 +419,9 @@ fun YouTubeScreen(onHome: () -> Unit, onBack: () -> Unit) {
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
                     verticalArrangement = Arrangement.spacedBy(20.dp)
                 ) {
-                    items(videos, key = { it.id }) { video ->
+                    // Subscriptions merge several channels, so the same video
+                    // can arrive twice; duplicate lazy keys crash composition.
+                    items(videos.distinctBy { it.id }, key = { it.id }) { video ->
                         YtVideoCard(
                             video = video,
                             onClick = { openVideo(video) },
@@ -653,31 +661,69 @@ private fun YouTubeDetail(
         subscribed = store.isSubscribed(effective.channelId)
     }
     LaunchedEffect(video.id) {
-        val loaded = runCatching { api.detail(video) }.getOrNull()
-        detail = loaded
-        if (loaded != null) {
-            // Category/channel learned here feed the local top lists.
-            store.updateWatchMetadata(
-                video.copy(
-                    channel = video.channel.ifBlank { loaded.channelName },
-                    channelId = video.channelId.ifBlank { loaded.channelId },
-                    category = loaded.category.ifBlank { video.category }
-                )
-            )
+        // Metadata is decoration around playback: any failure here (network,
+        // parse, local store) leaves the detail usable instead of crashing.
+        try {
+            val loaded = runCatching { api.detail(video) }.getOrNull()
+            // Empty detail, not null: null is the "still loading" spinner
+            // state below and would spin forever after a failed fetch.
+            detail = loaded ?: YtDetail()
+            if (loaded != null) {
+                // Category/channel learned here feed the local top lists.
+                runCatching {
+                    store.updateWatchMetadata(
+                        video.copy(
+                            channel = video.channel.ifBlank { loaded.channelName },
+                            channelId = video.channelId.ifBlank { loaded.channelId },
+                            category = loaded.category.ifBlank { video.category }
+                        )
+                    )
+                }
+            }
+            segments = runCatching { api.sponsorSegments(video.id) }
+                .getOrDefault(emptyList())
+            votes = runCatching { api.votes(video.id) }.getOrNull()
+            deArrow = runCatching { api.deArrow(video.id) }
+                .getOrDefault(DeArrowBranding())
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            // Keep whatever loaded; playback below is independent of this.
         }
-        segments = api.sponsorSegments(video.id)
-        votes = api.votes(video.id)
-        deArrow = api.deArrow(video.id)
     }
 
-    val player = remember(video.id) { ExoPlayer.Builder(context).build() }
+    // Player creation itself can fail on a device (codec/renderers/native
+    // engine). That must surface as the play-error UI with retry/back, not
+    // as a crash while opening the video. Keyed on retry so "Try again"
+    // builds a fresh player after a creation/playback failure.
+    val player = remember(video.id, retry) {
+        runCatching { ExoPlayer.Builder(context).build() }.getOrNull()
+    }
+    var isPlaying by remember(video.id) { mutableStateOf(false) }
+    DisposableEffect(player) {
+        val active = player ?: return@DisposableEffect onDispose {}
+        val listener = object : Player.Listener {
+            override fun onIsPlayingChanged(playing: Boolean) {
+                isPlaying = playing
+            }
+
+            override fun onPlayerError(error: PlaybackException) {
+                // Source/decoder failures used to have no listener at all:
+                // black screen, no way forward. Show retry/back instead.
+                resolving = false
+                playError = error.errorCodeName
+            }
+        }
+        runCatching { active.addListener(listener) }
+        onDispose { runCatching { active.removeListener(listener) } }
+    }
     // Background playback (LibreTube): keep audio going when the app is
     // backgrounded unless the user turned it off in the detail actions.
     val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner, player, backgroundPlay) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
             if (event == androidx.lifecycle.Lifecycle.Event.ON_STOP && !backgroundPlay) {
-                player.pause()
+                runCatching { player?.pause() }
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
@@ -686,52 +732,95 @@ private fun YouTubeDetail(
     val watchStartedAtMs = remember(video.id) { System.currentTimeMillis() }
     DisposableEffect(player) {
         onDispose {
+            val active = player ?: return@onDispose
             // Position reached is the honest watched-time proxy (seeks aside).
-            val watchedMs = runCatching { player.currentPosition }.getOrDefault(0L)
+            val watchedMs = runCatching { active.currentPosition }.getOrDefault(0L)
                 .coerceAtLeast(0L)
             YouTubeStatsHook.recordDuration(context, effective, watchStartedAtMs, watchedMs)
-            player.release()
+            runCatching { active.release() }
         }
     }
-    LaunchedEffect(video.id, retry) {
+    LaunchedEffect(video.id, retry, player) {
         resolving = true
         playError = null
-        val source = runCatching {
-            InAppYouTubeExtractor().extractPlaybackSource(video.watchUrl, maxVideoHeight = 1080)
-        }.getOrNull()
-        if (source == null || source.videoUrl.isBlank()) {
+        val active = player
+        if (active == null) {
             resolving = false
-            playError = "extract"
+            playError = "player"
             return@LaunchedEffect
         }
-        val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
-        if (!source.audioUrl.isNullOrBlank()) {
-            player.setMediaSource(
-                MergingMediaSource(
-                    factory.createMediaSource(MediaItem.fromUri(source.videoUrl)),
-                    factory.createMediaSource(MediaItem.fromUri(source.audioUrl))
+        try {
+            val source = InAppYouTubeExtractor()
+                .extractPlaybackSource(video.watchUrl, maxVideoHeight = 1080)
+            if (source == null || source.videoUrl.isBlank()) {
+                resolving = false
+                playError = "extract"
+                return@LaunchedEffect
+            }
+            val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
+            if (!source.audioUrl.isNullOrBlank()) {
+                active.setMediaSource(
+                    MergingMediaSource(
+                        factory.createMediaSource(MediaItem.fromUri(source.videoUrl)),
+                        factory.createMediaSource(MediaItem.fromUri(source.audioUrl))
+                    )
                 )
-            )
-        } else {
-            player.setMediaItem(MediaItem.fromUri(source.videoUrl))
+            } else {
+                active.setMediaItem(MediaItem.fromUri(source.videoUrl))
+            }
+            active.prepare()
+            active.playWhenReady = true
+            resolving = false
+        } catch (e: CancellationException) {
+            // Leaving the detail (or opening a related video) cancels this
+            // effect and releases the player. The old runCatching swallowed
+            // that cancellation and then called setMediaSource/prepare on
+            // the released player, which throws and crashes the app.
+            throw e
+        } catch (_: Exception) {
+            resolving = false
+            playError = "extract"
         }
-        player.prepare()
-        player.playWhenReady = true
-        resolving = false
     }
     // SponsorBlock: jump over marked segments while playing.
     LaunchedEffect(player, segments, sponsorEnabled) {
+        val active = player ?: return@LaunchedEffect
         if (!sponsorEnabled || segments.isEmpty()) return@LaunchedEffect
         while (true) {
             delay(400)
-            if (!player.isPlaying) continue
-            val posSec = player.currentPosition / 1000.0
+            // Guarded: polling a just-released player must not crash.
+            val posSec = runCatching {
+                if (!active.isPlaying) null else active.currentPosition / 1000.0
+            }.getOrNull() ?: continue
             val hit = segments.firstOrNull { posSec >= it.startSec && posSec < it.endSec - 0.3 }
             if (hit != null) {
-                player.seekTo((hit.endSec * 1000).toLong())
+                runCatching { active.seekTo((hit.endSec * 1000).toLong()) }
                 skippedNote = hit.category
             }
         }
+    }
+
+    // The app ships a stripped res/layout/exo_player_view.xml override (no
+    // exo_controller / exo_buffering / exo_error_message) for its own
+    // players, and every other player in the app disables the stock media3
+    // controller (main player useController=false, trailer/Live TV layouts
+    // app:use_controller="false"). This detail was the only place asking
+    // PlayerView for the stock controller on top of that stripped layout,
+    // i.e. the only untested PlayerView path, and opening a video crashed.
+    // Use no stock controller here either: Compose controls below, and view
+    // creation itself is guarded so a failure shows the error UI.
+    val playerView = remember(player) {
+        val active = player ?: return@remember null
+        runCatching {
+            PlayerView(context).apply {
+                useController = false
+                keepScreenOn = true
+                this.player = active
+            }
+        }.getOrNull()
+    }
+    DisposableEffect(playerView) {
+        onDispose { runCatching { playerView?.player = null } }
     }
 
     LazyColumn(modifier.fillMaxWidth()) {
@@ -739,23 +828,73 @@ private fun YouTubeDetail(
             Box(
                 Modifier.fillMaxWidth().aspectRatio(16f / 9f).background(Color.Black)
             ) {
-                AndroidView(
-                    factory = { ctx ->
-                        PlayerView(ctx).apply {
-                            this.player = player
-                            useController = true
-                            keepScreenOn = true
-                        }
-                    },
-                    update = { it.player = player },
-                    modifier = Modifier.fillMaxSize()
-                )
-                if (resolving) {
+                if (playerView != null) {
+                    AndroidView(
+                        factory = { playerView },
+                        update = { view ->
+                            if (view.player !== player) view.player = player
+                        },
+                        modifier = Modifier.fillMaxSize()
+                    )
+                }
+                if (resolving && playError == null && player != null && playerView != null) {
                     CircularProgressIndicator(
                         color = YtRed, modifier = Modifier.align(Alignment.Center)
                     )
                 }
-                if (playError != null) {
+                if (playError == null && player != null && playerView != null) {
+                    // Own controls instead of the stock media3 controller
+                    // (see playerView note above). Touch and TV focus both
+                    // work through the clickable chips.
+                    Row(
+                        Modifier.align(Alignment.BottomCenter)
+                            .padding(bottom = 10.dp)
+                            .clip(RoundedCornerShape(24.dp))
+                            .background(Color.Black.copy(alpha = 0.65f))
+                            .padding(horizontal = 8.dp, vertical = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            "-10s", color = Color.White, fontSize = 14.sp,
+                            modifier = Modifier.clip(CircleShape)
+                                .clickable {
+                                    runCatching {
+                                        player.seekTo(
+                                            (player.currentPosition - 10_000L)
+                                                .coerceAtLeast(0L)
+                                        )
+                                    }
+                                }
+                                .padding(horizontal = 10.dp, vertical = 8.dp)
+                        )
+                        Icon(
+                            if (isPlaying) Icons.Default.Pause
+                            else Icons.Default.PlayArrow,
+                            contentDescription = stringResource(R.string.hero_play),
+                            tint = Color.White,
+                            modifier = Modifier.clip(CircleShape)
+                                .clickable {
+                                    runCatching {
+                                        if (player.isPlaying) player.pause()
+                                        else player.play()
+                                    }
+                                }
+                                .padding(8.dp).size(28.dp)
+                        )
+                        Text(
+                            "+10s", color = Color.White, fontSize = 14.sp,
+                            modifier = Modifier.clip(CircleShape)
+                                .clickable {
+                                    runCatching {
+                                        player.seekTo(player.currentPosition + 10_000L)
+                                    }
+                                }
+                                .padding(horizontal = 10.dp, vertical = 8.dp)
+                        )
+                    }
+                }
+                if (playError != null || player == null || playerView == null) {
                     Column(
                         Modifier.align(Alignment.Center).padding(20.dp),
                         horizontalAlignment = Alignment.CenterHorizontally
@@ -765,8 +904,16 @@ private fun YouTubeDetail(
                             color = Color.White, fontSize = 16.sp
                         )
                         Spacer(Modifier.height(10.dp))
-                        Button(onClick = { retry++ }) {
-                            Text(stringResource(R.string.youtube_retry))
+                        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Button(onClick = { retry++ }) {
+                                Text(stringResource(R.string.youtube_retry))
+                            }
+                            OutlinedButton(onClick = onBackToList) {
+                                Text(
+                                    stringResource(R.string.youtube_back),
+                                    color = Color.White
+                                )
+                            }
                         }
                     }
                 }
@@ -926,7 +1073,10 @@ private fun YouTubeDetail(
                 )
             }
         }
+        // Duplicate lazy keys crash composition; never trust the feed shape.
         val related = detail?.related.orEmpty()
+            .filter { it.id.isNotBlank() }
+            .distinctBy { it.id }
         if (detail == null) {
             item {
                 Box(Modifier.fillMaxWidth().padding(24.dp), contentAlignment = Alignment.Center) {

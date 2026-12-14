@@ -55,6 +55,21 @@ jobs:
           KEY=$(printf '%s' "$DISCOVERY" | jq -r '.publishable_key // empty')
           case "$URL" in http://*|https://*) ;; *) URL="https://$URL" ;; esac
           printf 'NUVIO_SUPABASE_URL=%s\nNUVIO_SUPABASE_ANON_KEY=%s\n' "$URL" "$KEY" > keys.properties
+      - name: Signing
+        env:
+          LIVETV_KEYSTORE_BASE64: ${{ secrets.LIVETV_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$LIVETV_KEYSTORE_BASE64" ]; then
+            printf '%s' "$LIVETV_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/key.jks"
+          else
+            cp keystore/livetv-fork.jks "$RUNNER_TEMP/key.jks"
+          fi
+          {
+            echo "NUVIO_RELEASE_STORE_FILE=$RUNNER_TEMP/key.jks"
+            echo "NUVIO_RELEASE_KEY_ALIAS=livetv"
+            echo "NUVIO_RELEASE_KEY_PASSWORD=livetvfork"
+            echo "NUVIO_RELEASE_STORE_PASSWORD=livetvfork"
+          } >> "$GITHUB_ENV"
       - name: Build debug APK + test APK (before emulator starts)
         run: bash ci/build-smoke.sh
       - name: Run smoke test on emulator (${{ matrix.name }})

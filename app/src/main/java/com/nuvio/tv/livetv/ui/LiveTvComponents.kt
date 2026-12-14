@@ -521,7 +521,7 @@ internal fun ChannelLogo(
             val density = androidx.compose.ui.platform.LocalDensity.current
             // Decode near the box size (playlist logos are often huge) and cache by the
             // normalized link, so the same logo is one disk entry at every size.
-            val request = remember(shown, size, density) {
+            val request: coil3.request.ImageRequest = remember(shown, size, density) {
                 val w = with(density) { (size * 1.6f).roundToPx() }.coerceIn(32, 512)
                 val h = with(density) { size.roundToPx() }.coerceIn(32, 512)
                 coil3.request.ImageRequest.Builder(context)
@@ -529,7 +529,6 @@ internal fun ChannelLogo(
                     .size(w, h)
                     .memoryCacheKey("logo:$shown:${w}x$h")
                     .diskCacheKey("logo:$shown")
-                    .crossfade(false)
                     .build()
             }
             AsyncImage(

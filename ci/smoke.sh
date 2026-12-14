@@ -8,7 +8,7 @@ if [ "$NAME" = "tv" ]; then
 fi
 ./gradlew :app:connectedFullDebugAndroidTest \
   -Pandroid.testInstrumentationRunnerArguments.class=com.nuvio.tv.smoke.JarvisSmokeTest \
-  --max-workers=2 -Dorg.gradle.jvmargs='-Xmx6144m -XX:MaxMetaspaceSize=1024m' \
+  --max-workers=1 --no-parallel -Dorg.gradle.jvmargs='-Xmx10240m -XX:MaxMetaspaceSize=1024m' -Dkotlin.daemon.jvmargs='-Xmx2048m' \
   --stacktrace > smoke-gradle.log 2>&1
 CODE=$?
 tail -120 smoke-gradle.log

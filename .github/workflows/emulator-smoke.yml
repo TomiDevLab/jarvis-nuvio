@@ -9,6 +9,8 @@ on:
       - ".github/workflows/emulator-smoke.yml"
       - "ci/smoke.sh"
       - "ci/build-smoke.sh"
+      - "app/src/main/java/com/nuvio/tv/jarvis/**"
+      - "app/src/main/java/com/nuvio/tv/MainActivity.kt"
 
 permissions:
   contents: read

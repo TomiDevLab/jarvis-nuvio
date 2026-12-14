@@ -33,3 +33,14 @@ Atribúcia v Nastavenia → Licencie. Denný upstream sync oboch v
 `.github/workflows/upstream-sync.yml` (tracking + issue; konflikt/nezaportovaná
 zmena = nič sa nepublikuje). Celé aplikácie sa nevkladajú — ich UI by porušilo
 jednotný dizajn a SmartTube je TV-only, LibreTube mobil-only.
+
+## Grayjay sources (vyhodnotené 2026-12-14)
+`grayjay-source-youtube` je AGPL-3.0 JavaScript plugin (fork FUTO pluginu
+s DeArrow), nie natívny Android modul. Vyžaduje Grayjay JS plugin runtime;
+Grayjay core je Source First License 1.1 (nekomerčné obmedzenie, nie FOSS).
+AGPL kód v GPL-3.0 aplikácii by celé dielo posunul pod AGPL. Oproti
+LibreTube/SmartTube neprináša lepšie TV ovládanie ani SponsorBlock/RYD
+navyše a pridáva JS runtime závislosť. Odporúčanie: neintegrovať; ak by
+používateľ trval, treba jeho výslovné schválenie spracovania AGPL kódu.
+Ostatné grayjay-sources pluginy (MIT/AGPL/rôzne) sú zdroje pre iné služby,
+nie YouTube náhrada.

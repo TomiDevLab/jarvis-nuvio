@@ -11,6 +11,14 @@ fi
   --stacktrace > smoke-gradle.log 2>&1
 CODE=$?
 tail -120 smoke-gradle.log
+if [ "$CODE" -ne 0 ]; then
+  grep -E "FAILED|error:|Exception|Caused by|AssertionError|No tests|Task :app:" smoke-gradle.log | tail -8 | while IFS= read -r line; do
+    echo "::error title=smoke-$NAME::${line:0:300}"
+  done
+  tail -5 smoke-gradle.log | while IFS= read -r line; do
+    echo "::error title=smoke-$NAME-tail::${line:0:300}"
+  done
+fi
 mkdir -p "smoke-$NAME"
 adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis.debug/files/smoke "smoke-$NAME/device" \
   || adb pull /sdcard/Android/data/com.tomidevlab.nuviojarvis/files/smoke "smoke-$NAME/device" \

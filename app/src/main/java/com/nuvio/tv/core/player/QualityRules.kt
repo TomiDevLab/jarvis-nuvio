@@ -1,5 +1,6 @@
 package com.nuvio.tv.core.player
 
+import com.nuvio.tv.LocaleCache
 import com.nuvio.tv.core.debrid.TrashReleaseGroups
 import com.nuvio.tv.domain.model.DebridStreamAudioTag
 import com.nuvio.tv.domain.model.DebridStreamEncode
@@ -7,6 +8,7 @@ import com.nuvio.tv.domain.model.DebridStreamLanguage
 import com.nuvio.tv.domain.model.DebridStreamPreferences
 import com.nuvio.tv.domain.model.DebridStreamQuality
 import com.nuvio.tv.domain.model.DebridStreamVisualTag
+import java.util.Locale
 
 /** What the Quality rules page does with TRaSH's low-quality release groups. */
 enum class LowQualityGroups { PUSH_DOWN, HIDE, NORMAL }
@@ -17,7 +19,37 @@ enum class LowQualityGroups { PUSH_DOWN, HIDE, NORMAL }
  */
 object QualityRules {
 
-    val DEFAULT: DebridStreamPreferences = DebridStreamPreferences(
+    /**
+     * Audio languages auto-selection prefers for an app language, best first. A Slovak app takes
+     * Slovak audio, then Czech; a Czech app the other way round; any other app language takes its
+     * own audio when the stream names can carry it. An unknown or unset tag keeps CZ/SK, the pair
+     * this fork is built for.
+     */
+    fun preferredLanguagesForAppLanguage(languageTag: String?): List<DebridStreamLanguage> {
+        val language = languageTag?.substringBefore('-')?.lowercase(Locale.ROOT)
+        return when (language) {
+            "sk" -> listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS)
+            "cs" -> listOf(DebridStreamLanguage.CS, DebridStreamLanguage.SK)
+            else -> DebridStreamLanguage.entries.firstOrNull { it.code == language }
+                ?.let { listOf(it) }
+                ?: listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS)
+        }
+    }
+
+    /** The app language in force: the in-app setting when set, else the device language. */
+    fun appLanguageTag(): String =
+        LocaleCache.localeTag.takeIf { it.isNotBlank() && it != LocaleCache.UNSET }
+            ?: Locale.getDefault().toLanguageTag()
+
+    /**
+     * The recommended rules, with the preferred audio languages following the app language. Read
+     * fresh each time, so changing the app language changes the default; rules the user saved on
+     * the Quality rules page keep the languages they chose there.
+     */
+    val DEFAULT: DebridStreamPreferences
+        get() = BASE.copy(preferredLanguages = preferredLanguagesForAppLanguage(appLanguageTag()))
+
+    private val BASE: DebridStreamPreferences = DebridStreamPreferences(
         excludedQualities = listOf(
             DebridStreamQuality.CAM,
             DebridStreamQuality.TS,
@@ -54,7 +86,7 @@ object QualityRules {
             DebridStreamEncode.DIVX,
             DebridStreamEncode.UNKNOWN
         ),
-        // CZ/SK audio first (Slovak, then Czech), then best quality within that language.
+        // Replaced by the app language in DEFAULT; kept here as the CZ/SK fallback pair.
         preferredLanguages = listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
         preferredReleaseGroups = TrashReleaseGroups.PREFERRED_LADDER
     )

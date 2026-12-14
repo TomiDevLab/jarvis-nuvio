@@ -4,6 +4,7 @@ import android.content.Intent
 import android.net.Uri
 import android.util.Log
 import androidx.media3.common.util.UnstableApi
+import com.nuvio.tv.R
 import com.nuvio.tv.core.debrid.DirectDebridPlayableResult
 import com.nuvio.tv.core.network.NetworkResult
 import com.nuvio.tv.core.player.StreamAutoPlaySelector
@@ -1373,7 +1374,9 @@ internal fun PlayerRuntimeController.loadStreamsForEpisode(
             else -> playerSettingsDataStore.playerSettings.first()
         }
         val autoPlaySettings = playerSettings?.takeIf { it.streamAutoPlayMode != StreamAutoPlayMode.MANUAL }
-        _uiState.update { it.copy(isEpisodeAutoPlaySearching = autoPlaySettings != null) }
+        // Clear any loading line from the episode that just played: while searching, the overlay
+        // shows the generic line, or the fallback try once a source has failed to resolve.
+        _uiState.update { it.copy(isEpisodeAutoPlaySearching = autoPlaySettings != null, loadingMessage = null) }
         val state = _uiState.value
         val hasCachedPayload = state.episodeAllStreams.isNotEmpty() || state.episodeStreamsError != null
         if (!forceRefresh && requestKey == episodeStreamsCacheRequestKey && hasCachedPayload) {
@@ -2532,6 +2535,16 @@ private suspend fun PlayerRuntimeController.resolveNextEpisodeStream(
                     "Next episode source from ${failed.addonName} could not be resolved, " +
                         "falling back to ${next.name ?: next.addonName} from ${next.addonName}"
                 )
+                // The controller's context follows the app language, so this does too.
+                _uiState.update {
+                    it.copy(
+                        loadingMessage = context.getString(
+                            R.string.jarvis_stream_trying_next,
+                            triedKeys.size + 1,
+                            settings.streamAutoPlayFallbackMaxSources + 1
+                        )
+                    )
+                }
             }
         }
     )

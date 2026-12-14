@@ -66,8 +66,8 @@ object DirectDebridStreamFilter {
         DebridStreamLanguage.DE to listOf("ger", "deu", "german", "deutsch"),
         DebridStreamLanguage.PT to listOf("portuguese", "portugues"),
         DebridStreamLanguage.PL to listOf("pol", "polish"),
-        DebridStreamLanguage.CS to listOf("cze", "czech", "cz", "cesky", "dabingcz"),
-        DebridStreamLanguage.SK to listOf("svk", "slovak", "slovensky", "dabingsk"),
+        DebridStreamLanguage.CS to listOf("cze", "czech", "cz", "cesky", "český", "cestina", "čeština", "dabingcz"),
+        DebridStreamLanguage.SK to listOf("svk", "slovak", "slovensky", "slovenský", "slovencina", "slovenčina", "dabingsk"),
         DebridStreamLanguage.LA to listOf("latino"),
         DebridStreamLanguage.JA to listOf("jpn", "japanese"),
         DebridStreamLanguage.KO to listOf("kor", "korean"),
@@ -77,6 +77,16 @@ object DirectDebridStreamFilter {
     private val languageRegexes = DebridStreamLanguage.entries.map { language ->
         language to languageRegex(listOf(language.code) + languageAliases[language].orEmpty())
     }
+
+    // "CZ titulky" / "EN subs" name a subtitle language, not the audio: the language word next to
+    // a subtitle word is removed before languages are matched, so a Czech-subtitled English stream
+    // is not ranked as Czech audio. A dabing mention elsewhere in the name still counts.
+    private val subtitleLanguageRegex = Regex(
+        "(^|[^a-z0-9čďěňřšťůžáéíóúýäľô])(dabingcz|dabingsk|[a-z]{2,3}|cesky|český|cestina|čeština|slovensky|slovenský|slovencina|slovenčina)" +
+            "[\\s._+\\-/]*(titulky|titulkov|subs?|subtitles?)(?![a-z0-9])" +
+            "|(^|[^a-z0-9čďěňřšťůžáéíóúýäľô])(titulky|titulkov|subs?|subtitles?)[\\s._+\\-/]*" +
+            "(dabingcz|dabingsk|[a-z]{2,3}|cesky|český|cestina|čeština|slovensky|slovenský|slovencina|slovenčina)(?![a-z0-9])"
+    )
 
     fun filterInstant(streams: List<Stream>, settings: DebridSettings? = null): List<Stream> {
         val instantStreams = streams
@@ -531,6 +541,9 @@ object DirectDebridStreamFilter {
             stream.title,
             stream.description,
             stream.quality,
+            // The file name an addon declares carries the release words (2160p, CZ dabing, HDR)
+            // when its title is only a label; the release-group reader already trusts it.
+            stream.behaviorHints?.filename,
             resolve?.torrentName,
             resolve?.filename,
             raw?.torrentName,
@@ -548,9 +561,10 @@ object DirectDebridStreamFilter {
             .mapNotNull { titleRegex(it) }
             .distinctBy { it.pattern }
             .sortedByDescending { it.pattern.length }
-        return streamTexts(stream).joinToString(" ") { text ->
+        val withoutTitle = streamTexts(stream).joinToString(" ") { text ->
             titleRegexes.fold(text.lowercase()) { remaining, regex -> regex.replaceFirst(remaining, " ") }
         }
+        return subtitleLanguageRegex.replace(withoutTitle, " ")
     }
 
     private fun titleRegex(title: String): Regex? {

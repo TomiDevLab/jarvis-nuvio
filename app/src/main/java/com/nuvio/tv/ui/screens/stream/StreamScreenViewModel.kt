@@ -22,6 +22,7 @@ import com.nuvio.tv.core.tracking.TrackingMediaReference
 import com.nuvio.tv.core.tracking.TrackingScrobbleCoordinator
 import com.nuvio.tv.core.tracking.buildTrackingMediaReference
 import com.nuvio.tv.core.util.parseRuntimeMinutes
+import com.nuvio.tv.core.util.withAppLocale
 import com.nuvio.tv.core.streams.StreamBadgePresentation
 import com.nuvio.tv.core.streams.YouTubeStreamResolver
 import com.nuvio.tv.data.local.PlayerPreference
@@ -1856,6 +1857,19 @@ class StreamScreenViewModel @Inject constructor(
                         "Auto-selected source from ${failed.addonName} could not be resolved, " +
                             "falling back to ${next.name ?: next.addonName} from ${next.addonName}"
                     )
+                    // Say so on screen, in the app language, the way the player does when a
+                    // source fails to start: which try this is, out of every source allowed.
+                    updateUiStateIfChanged {
+                        it.copy(
+                            showDirectAutoPlayOverlay = true,
+                            directAutoPlayMessage = context.withAppLocale().getString(
+                                R.string.jarvis_stream_trying_next,
+                                triedKeys.size + 1,
+                                settings.streamAutoPlayFallbackMaxSources + 1
+                            ),
+                            playbackErrorMessage = null
+                        )
+                    }
                 }
             }
         )

@@ -3,6 +3,8 @@ package com.nuvio.tv.core.player
 import com.nuvio.tv.core.debrid.DirectDebridStreamFilter
 import com.nuvio.tv.data.local.StreamAutoPlayMode
 import com.nuvio.tv.data.local.StreamAutoPlaySource
+import com.nuvio.tv.domain.model.DebridStreamLanguage
+import com.nuvio.tv.domain.model.DebridStreamPreferences
 import com.nuvio.tv.domain.model.Stream
 import com.nuvio.tv.domain.model.StreamBehaviorHints
 import org.junit.Assert.assertEquals
@@ -60,19 +62,114 @@ class StreamQualityRankTest {
     }
 
     @Test
+    fun preferredLanguagesFollowTheAppLanguage() {
+        assertEquals(
+            listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
+            QualityRules.preferredLanguagesForAppLanguage("sk")
+        )
+        assertEquals(
+            listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
+            QualityRules.preferredLanguagesForAppLanguage("sk-SK")
+        )
+        assertEquals(
+            listOf(DebridStreamLanguage.CS, DebridStreamLanguage.SK),
+            QualityRules.preferredLanguagesForAppLanguage("cs-CZ")
+        )
+        assertEquals(
+            listOf(DebridStreamLanguage.DE),
+            QualityRules.preferredLanguagesForAppLanguage("de")
+        )
+        // Unknown or unset keeps the CZ/SK pair this fork is built for.
+        assertEquals(
+            listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
+            QualityRules.preferredLanguagesForAppLanguage(null)
+        )
+        assertEquals(
+            listOf(DebridStreamLanguage.SK, DebridStreamLanguage.CS),
+            QualityRules.preferredLanguagesForAppLanguage("")
+        )
+    }
+
+    @Test
     fun czSkAudioBeatsHigherResolutionOtherLanguage() {
         val en4k = stream("Movie.2024.2160p.WEB-DL.ENG.DDP5.1.HEVC-FLUX.mkv")
         val cz1080 = stream("Movie.2024.1080p.WEB-DL.CZ.dabing.DDP5.1.H.264-FLUX.mkv")
         val sk720 = stream("Movie.2024.720p.WEB-DL.SK.dabing.AAC.H.264-FLUX.mkv")
-        // Slovak first, then Czech, then other languages; quality decides inside a language.
-        assertEquals(listOf(sk720, cz1080, en4k), StreamQualityRank.rank(listOf(en4k, cz1080, sk720)))
+        // Slovak app: Slovak first, then Czech, then other languages, whatever the resolution.
+        assertEquals(
+            listOf(sk720, cz1080, en4k),
+            StreamQualityRank.rank(listOf(en4k, cz1080, sk720), rulesForAppLanguage("sk"))
+        )
+        // Czech app: the same pair, the other way round.
+        assertEquals(
+            listOf(cz1080, sk720, en4k),
+            StreamQualityRank.rank(listOf(en4k, cz1080, sk720), rulesForAppLanguage("cs"))
+        )
     }
+
+    @Test
+    fun bestQualityDecidesInsideOneLanguage() {
+        val cz720 = stream("Movie.2024.720p.WEB-DL.CZ.dabing.AAC.H.264-FLUX.mkv")
+        val cz1080Sdr = stream("Movie.2024.1080p.WEB-DL.CZ.dabing.DDP5.1.H.264-FLUX.mkv")
+        val cz1080Hdr = stream("Movie.2024.1080p.WEB-DL.CZ.dabing.HDR.DDP5.1.HEVC-FLUX.mkv")
+        val cz4kSmall = stream(
+            "Movie.2024.2160p.WEB-DL.CZ.dabing.HDR.DDP5.1.HEVC-FLUX.mkv",
+            videoSize = 8_000_000_000L
+        )
+        val cz4kBig = stream(
+            "Movie.2024.2160p.WEB-DL.CZ.dabing.HDR.DDP5.1.HEVC-FLUX.mkv",
+            videoSize = 24_000_000_000L
+        )
+        // Resolution first, then HDR over SDR, then the bigger file (the bitrate proxy).
+        assertEquals(
+            listOf(cz4kBig, cz4kSmall, cz1080Hdr, cz1080Sdr, cz720),
+            StreamQualityRank.rank(
+                listOf(cz720, cz1080Sdr, cz4kSmall, cz1080Hdr, cz4kBig),
+                rulesForAppLanguage("sk")
+            )
+        )
+    }
+
+    @Test
+    fun languageAndQualityAreReadFromTheDeclaredFileName() {
+        // An addon whose title is only a label: the release words live in behaviorHints.filename.
+        val labelled = stream(
+            "Movie.2024.2160p.WEB-DL.SK.dabing.HDR.HEVC-FLUX.mkv",
+            title = "Addon 4K"
+        )
+        val en4k = stream("Movie.2024.2160p.WEB-DL.ENG.DDP5.1.HEVC-FLUX.mkv")
+        assertEquals(
+            listOf(labelled, en4k),
+            StreamQualityRank.rank(listOf(en4k, labelled), rulesForAppLanguage("sk"))
+        )
+    }
+
+    @Test
+    fun czechSubtitlesAreNotCzechAudio() {
+        val enWithCzSubs = stream("Movie.2024.2160p.WEB-DL.ENG.CZ.titulky.DDP5.1.HEVC-FLUX.mkv")
+        val czDub1080 = stream("Movie.2024.1080p.WEB-DL.český.dabing.DDP5.1.H.264-FLUX.mkv")
+        val skDub720 = stream("Movie.2024.720p.WEB-DL.slovenský.dabing.AAC.H.264-FLUX.mkv")
+        // Only the dabing streams count as CZ/SK audio, diacritics included.
+        assertEquals(
+            listOf(skDub720, czDub1080, enWithCzSubs),
+            StreamQualityRank.rank(listOf(enWithCzSubs, czDub1080, skDub720), rulesForAppLanguage("sk"))
+        )
+    }
+
+    private fun rulesForAppLanguage(tag: String): DebridStreamPreferences =
+        QualityRules.DEFAULT.copy(
+            preferredLanguages = QualityRules.preferredLanguagesForAppLanguage(tag)
+        )
 
     private var n = 0
 
-    private fun stream(filename: String): Stream = Stream(
+    private fun stream(
+        filename: String,
+        title: String = filename,
+        videoSize: Long? = null
+    ): Stream = Stream(
         name = "Addon",
-        title = filename,
+        title = title,
         description = null,
         url = "https://example.com/${n++}",
         ytId = null,
@@ -84,6 +181,7 @@ class StreamQualityRankTest {
             bingeGroup = null,
             countryWhitelist = null,
             proxyHeaders = null,
+            videoSize = videoSize,
             filename = filename
         ),
         addonName = "Addon",

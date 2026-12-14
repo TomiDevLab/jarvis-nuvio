@@ -1435,7 +1435,10 @@ fun PlayerScreen(
             logoUrl = uiState.logo,
             title = uiState.title,
             message = if (uiState.isEpisodeAutoPlaySearching) {
-                stringResource(R.string.stream_finding_source).takeIf { uiState.showPlayerLoadingStatus }
+                // A fallback in progress names the try ("trying the next one (2/8)…") instead of
+                // the generic searching line.
+                (uiState.loadingMessage ?: stringResource(R.string.stream_finding_source))
+                    .takeIf { uiState.showPlayerLoadingStatus }
             } else {
                 uiState.loadingMessage.takeIf { uiState.showPlayerLoadingStatus || uiState.isTorrentStream }
             },

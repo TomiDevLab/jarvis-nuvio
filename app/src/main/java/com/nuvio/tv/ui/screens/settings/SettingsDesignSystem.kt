@@ -158,14 +158,16 @@ internal val SettingsZenRowShape = RoundedCornerShape(12.dp)
 internal val SettingsHorizonRowShape = RoundedCornerShape(10.dp)
 internal val SettingsHorizonGroupShape = RoundedCornerShape(16.dp)
 
+/** Phone card corner: rounded rectangle, never the oval a pill radius makes. */
+internal val SettingsCompactCardShape = RoundedCornerShape(16.dp)
+
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
-internal fun settingsGroupShape(): RoundedCornerShape =
-    if (isFlatSettingsStyle()) {
-        SettingsHorizonGroupShape
-    } else {
-        RoundedCornerShape(SettingsSecondaryCardRadius)
-    }
+internal fun settingsGroupShape(): RoundedCornerShape = when {
+    isCompactSettingsWidth() -> SettingsCompactCardShape
+    isFlatSettingsStyle() -> SettingsHorizonGroupShape
+    else -> RoundedCornerShape(SettingsSecondaryCardRadius)
+}
 
 /**
  * Marks a row that holds several options side by side. Without it, moving into the row uses a
@@ -198,16 +200,23 @@ internal fun settingsHeaderInset(): Dp = when (NuvioTheme.settingsUiStyle) {
 
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
-internal fun settingsRowShape(): RoundedCornerShape = when (NuvioTheme.settingsUiStyle) {
-    SettingsUiStyle.CLASSIC -> RoundedCornerShape(SettingsPillRadius)
-    SettingsUiStyle.ZEN -> SettingsZenRowShape
-    SettingsUiStyle.HORIZON -> SettingsHorizonRowShape
-}
+internal fun settingsRowShape(): RoundedCornerShape =
+    // Phone: full-width readable card in every style. The CLASSIC pill
+    // radius (999dp) made wrapped rows oval and clipped their text.
+    if (isCompactSettingsWidth()) SettingsCompactCardShape
+    else when (NuvioTheme.settingsUiStyle) {
+        SettingsUiStyle.CLASSIC -> RoundedCornerShape(SettingsPillRadius)
+        SettingsUiStyle.ZEN -> SettingsZenRowShape
+        SettingsUiStyle.HORIZON -> SettingsHorizonRowShape
+    }
 
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
-internal fun settingsTallRowShape(): RoundedCornerShape =
-    if (isFlatSettingsStyle()) settingsRowShape() else RoundedCornerShape(SettingsSecondaryCardRadius)
+internal fun settingsTallRowShape(): RoundedCornerShape = when {
+    isCompactSettingsWidth() -> SettingsCompactCardShape
+    isFlatSettingsStyle() -> settingsRowShape()
+    else -> RoundedCornerShape(SettingsSecondaryCardRadius)
+}
 
 @Composable
 internal fun settingsRowColors(): CardColors = CardDefaults.colors(
@@ -466,7 +475,7 @@ internal fun SettingsRailButton(
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = maxOf(SettingsRailItemHeight, 56.dp))
-                .padding(horizontal = if (zen) 14.dp else 18.dp),
+                .padding(horizontal = if (zen) 14.dp else 18.dp, vertical = if (compact) 10.dp else 0.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
@@ -640,6 +649,7 @@ internal fun SettingsCompactHeader(
     modifier: Modifier = Modifier
 ) {
     var backFocused by remember { mutableStateOf(false) }
+    val backDescription = stringResource(R.string.cd_back)
     Row(
         modifier = modifier.fillMaxWidth().heightIn(min = 56.dp),
         verticalAlignment = Alignment.CenterVertically
@@ -657,7 +667,7 @@ internal fun SettingsCompactHeader(
                     )
                     .onFocusChanged { backFocused = it.isFocused }
                     .settingsClickable(onClick = onBack)
-                    .semantics { role = Role.Button; contentDescription = "Back" },
+                    .semantics { role = Role.Button; contentDescription = backDescription },
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
@@ -828,7 +838,7 @@ internal fun SettingsToggleRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 62.dp)
-                .padding(horizontal = if (compact) 14.dp else 18.dp, vertical = NuvioTheme.spacing.md),
+                .padding(horizontal = if (compact) 16.dp else 18.dp, vertical = if (compact) 14.dp else NuvioTheme.spacing.md),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
@@ -931,7 +941,7 @@ internal fun SettingsActionRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 62.dp)
-                .padding(horizontal = if (compact) 14.dp else 18.dp, vertical = NuvioTheme.spacing.md),
+                .padding(horizontal = if (compact) 16.dp else 18.dp, vertical = if (compact) 14.dp else NuvioTheme.spacing.md),
             verticalAlignment = Alignment.CenterVertically
         ) {
             if (leadingRawIconRes != null) {
@@ -1289,15 +1299,18 @@ internal fun SettingsDialogActionButton(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val highlighted = (primary || isFocused) && enabled
+    val compact = isCompactSettingsWidth()
+    val buttonShape = if (compact) RoundedCornerShape(14.dp)
+        else RoundedCornerShape(SettingsPillRadius)
     Box(
         modifier = modifier
-            .heightIn(min = 48.dp)
-            .clip(RoundedCornerShape(SettingsPillRadius))
+            .heightIn(min = 52.dp)
+            .clip(buttonShape)
             .background(if (highlighted) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
             .border(
                 width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
                 color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
-                shape = RoundedCornerShape(SettingsPillRadius)
+                shape = buttonShape
             )
             .onFocusChanged { isFocused = it.isFocused }
             .settingsClickable(enabled = enabled, onClick = onClick)
@@ -1312,8 +1325,10 @@ internal fun SettingsDialogActionButton(
             text = text,
             color = (if (highlighted) NuvioTheme.colors.OnSecondary else JarvisTextPrimary)
                 .copy(alpha = if (enabled) 1f else 0.4f),
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis
+            // Phone: wrap instead of clipping (e.g. long file names).
+            maxLines = if (compact) Int.MAX_VALUE else 1,
+            overflow = if (compact) TextOverflow.Visible else TextOverflow.Ellipsis,
+            softWrap = true
         )
     }
 }
@@ -1329,15 +1344,17 @@ internal fun SettingsChoiceChip(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val highlighted = selected || isFocused
+    val chipShape = if (isCompactSettingsWidth()) RoundedCornerShape(14.dp)
+        else RoundedCornerShape(SettingsPillRadius)
     Box(
         modifier = modifier
-            .heightIn(min = 48.dp)
-            .clip(RoundedCornerShape(SettingsPillRadius))
+            .heightIn(min = 52.dp)
+            .clip(chipShape)
             .background(if (highlighted) NuvioTheme.colors.Secondary else JarvisGlassFillStrong)
             .border(
                 width = if (isFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.hairline,
                 color = if (isFocused) NuvioTheme.colors.FocusRing else JarvisGlassBorder,
-                shape = RoundedCornerShape(SettingsPillRadius)
+                shape = chipShape
             )
             .onFocusChanged { state ->
                 val nowFocused = state.isFocused

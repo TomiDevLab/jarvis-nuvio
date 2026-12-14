@@ -878,11 +878,12 @@ private fun YouTubeDetail(
                 .build()
         }
         val factory = DefaultMediaSourceFactory(YoutubeChunkedDataSourceFactory())
-        if (!urls.second.isNullOrBlank()) {
+        val audioUrl = urls.second
+        if (!audioUrl.isNullOrBlank()) {
             active.setMediaSource(
                 MergingMediaSource(
                     factory.createMediaSource(itemBuilder.build()),
-                    factory.createMediaSource(MediaItem.fromUri(urls.second))
+                    factory.createMediaSource(MediaItem.fromUri(audioUrl))
                 ),
                 startMs
             )

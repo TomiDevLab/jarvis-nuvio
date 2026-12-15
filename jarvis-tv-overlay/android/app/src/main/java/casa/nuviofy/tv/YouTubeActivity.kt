@@ -227,6 +227,10 @@ internal object JarvisUi {
         val b = Button(ctx)
         b.text = label
         b.isAllCaps = false
+        b.minWidth = 0
+        b.minimumWidth = 0
+        b.minHeight = 0
+        b.minimumHeight = 0
         b.setTextColor(TEXT)
         b.textSize = if (tv) 16f else 13f
         b.background = focusBg(ctx)
@@ -1836,7 +1840,7 @@ class YouTubeActivity : Activity() {
                     )
                 )
             } else {
-                b.textSize = 10f
+                b.textSize = 9f
                 if (name == "Nastavenia") b.text = "Nastav."
                 b.setPadding(JarvisUi.dp(this, 1), JarvisUi.dp(this, 10), JarvisUi.dp(this, 1), JarvisUi.dp(this, 10))
                 navBar.addView(
@@ -1866,22 +1870,28 @@ class YouTubeActivity : Activity() {
         badge.background = JarvisUi.badgeBg(this)
         headerRow.addView(badge, LinearLayout.LayoutParams(
             JarvisUi.dp(this, if (tv) 52 else 42), JarvisUi.dp(this, if (tv) 38 else 32)))
-        val brand = JarvisUi.label(this, " JARVIS", if (tv) 26f else 22f, true, JarvisUi.SILVER)
+        val brand = JarvisUi.label(this, " JARVIS", if (tv) 26f else 19f, true, JarvisUi.SILVER)
         headerRow.addView(brand)
-        val brandSub = JarvisUi.label(this, " YouTube", if (tv) 20f else 17f, false, JarvisUi.GOLD)
+        val brandSub = JarvisUi.label(this, " YouTube", if (tv) 20f else 14f, false, JarvisUi.GOLD)
         headerRow.addView(brandSub, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         val searchIcon = JarvisUi.button(this, "⌕", tv)
         searchIcon.contentDescription = "Hľadať"
         searchIcon.setOnClickListener { showSection("Hľadať") }
-        headerRow.addView(searchIcon)
+        searchIcon.setPadding(0, 0, 0, 0)
+        headerRow.addView(searchIcon, LinearLayout.LayoutParams(
+            JarvisUi.dp(this, if (tv) 56 else 44), JarvisUi.dp(this, if (tv) 48 else 40)))
         val profileBtn = JarvisUi.button(this, "◯", tv)
         profileBtn.contentDescription = "Profil a nastavenia"
         profileBtn.setOnClickListener { showSection("Nastavenia") }
-        headerRow.addView(profileBtn)
+        profileBtn.setPadding(0, 0, 0, 0)
+        headerRow.addView(profileBtn, LinearLayout.LayoutParams(
+            JarvisUi.dp(this, if (tv) 56 else 44), JarvisUi.dp(this, if (tv) 48 else 40)))
         val backBtn = JarvisUi.button(this, "←", tv)
         backBtn.contentDescription = "Späť"
         backBtn.setOnClickListener { onBackAction() }
-        headerRow.addView(backBtn)
+        backBtn.setPadding(0, 0, 0, 0)
+        headerRow.addView(backBtn, LinearLayout.LayoutParams(
+            JarvisUi.dp(this, if (tv) 56 else 44), JarvisUi.dp(this, if (tv) 48 else 40)))
         content.addView(headerRow)
         heading = JarvisUi.label(this, "Domov", if (tv) 20f else 16f, true, JarvisUi.MUTED)
         content.addView(heading)

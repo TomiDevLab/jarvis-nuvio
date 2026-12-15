@@ -178,8 +178,15 @@ jobs:
             [ -n "$v" ] && present=$((present + 1))
           done
           if [ "$present" -eq 0 ]; then
-            echo "signed=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::No JARVIS_TV_KEYSTORE_* secrets: building DEBUG APKs (*-debug.apk, .strictdebug id, ephemeral key). They cannot update a release install and must not be given a Downloader code."
+            # Stable signing fallback: same committed fork key as Nuvio Jarvis.
+            # Ephemeral debug keys made every build fail to update the previous
+            # install (INSTALL_FAILED_UPDATE_INCOMPATIBLE, "app not installed").
+            cp overlay-repo/keystore/livetv-fork.jks "$RUNNER_TEMP/jarvis-tv-release.keystore"
+            echo "NUVIO_KEYSTORE=$RUNNER_TEMP/jarvis-tv-release.keystore" >> "$GITHUB_ENV"
+            echo "JARVIS_TV_FALLBACK_ALIAS=livetv" >> "$GITHUB_ENV"
+            echo "JARVIS_TV_FALLBACK_PASS=livetvfork" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "Stable fork signing keystore (same cert as Nuvio Jarvis)."
           elif [ "$present" -ne 4 ]; then
             echo "Only $present of 4 JARVIS_TV_KEYSTORE_* secrets are set; set all or none." >&2
             exit 1
@@ -267,10 +274,15 @@ jobs:
           NUVIO_KEYSTORE_PASS: ${{ secrets.JARVIS_TV_KEYSTORE_PASSWORD }}
           NUVIO_KEY_ALIAS: ${{ secrets.JARVIS_TV_KEY_ALIAS }}
           NUVIO_KEY_PASS: ${{ secrets.JARVIS_TV_KEY_PASSWORD }}
+          FALLBACK_ALIAS: ${{ env.JARVIS_TV_FALLBACK_ALIAS }}
+          FALLBACK_PASS: ${{ env.JARVIS_TV_FALLBACK_PASS }}
           NUVIO_REQUIRE_CORE: ${{ inputs.require_core && '1' || '' }}
           SIGNED: ${{ steps.signing.outputs.signed }}
         run: |
           set -euo pipefail
+          export NUVIO_KEYSTORE_PASS="${NUVIO_KEYSTORE_PASS:-$FALLBACK_PASS}"
+          export NUVIO_KEY_ALIAS="${NUVIO_KEY_ALIAS:-$FALLBACK_ALIAS}"
+          export NUVIO_KEY_PASS="${NUVIO_KEY_PASS:-$FALLBACK_PASS}"
           set +e
           if [ "$SIGNED" = "true" ]; then
             tools/android.sh --release-only 2>&1 | tee build.log
@@ -322,6 +334,12 @@ jobs:
             echo "|---|---|---|"
             for apk in dist/*.apk; do
               "$APKSIGNER" verify "$apk"
+              DIGEST=$("$APKSIGNER" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
+              echo "$apk cert $DIGEST"
+              if [ "$SIGNED" = "true" ] && [ -z "${{ secrets.JARVIS_TV_KEYSTORE_BASE64 }}" ]; then
+                [ "$DIGEST" = "e2c9a67239c6297fb28a28b72a088ad32cff8aeb94e0157b02d22ee7aeb5cbd8" ] || { echo "::error::$apk signing cert changed"; exit 1; }
+              fi
+              "$AAPT2" dump badging "$apk" | head -1 | grep -q "package: name='com.tomidevlab.jarvis'" || { echo "::error::$apk wrong package"; exit 1; }
               badging="$("$AAPT2" dump badging "$apk" | grep -E "^(package|native-code):" | tr '\n' ' ')"
               echo "| $(basename "$apk") | $(du -h "$apk" | cut -f1) | $badging |"
             done

@@ -19,7 +19,7 @@ alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt
 adb install -r "$APK" >>"$OUT/log.txt" 2>&1 || { echo INSTALL_FAIL >>"$OUT/log.txt"; exit 1; }
 if [ "$MODE" = tv ]; then adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity --ez jarvis_qa_tv true; else adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity; fi >>"$OUT/log.txt" 2>&1
 sleep 12; shot 01-login 1; alive login
-if [ "$MODE" = tv ]; then tap 0.89 0.185 2; else tap 0.855 0.268 2; fi
+if [ "$MODE" = tv ]; then tap 0.927 0.24 2; else tap 0.855 0.268 2; fi
 tap 0.12 0.195 2   # dismiss possible ANR 'Wait'
 shot 01b-login-after-dialog 1
 

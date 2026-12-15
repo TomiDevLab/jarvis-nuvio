@@ -19,7 +19,11 @@
 
 // The QR is the main path, and not by taste. MEASURED in the server's response: the code has 32 hexadecimal digits and the URL ~63 characters. Nobody
 // transcribes that from the TV to the phone without error - without the QR, this screen does not work.
-#define LG_QR_LADO       440.0f
+static float lgQrLado(void) {
+  if (NV_TELA_W > NV_TELA_H) return 300.0f;          // TV landscape: all buttons must fit
+  return NV_TELA_W * 0.62f;                          // phone portrait: fill the screen
+}
+#define LG_QR_LADO       lgQrLado()
 #define LG_BLOCO_W      lgBlocoW()
 #define LG_PILL_W        360.0f
 #define LG_PILL_H         76.0f
@@ -385,7 +389,7 @@ void login_desenhar(Uint32 agora) {
 
   logoapp_marca((GfxRect){ NV_MARGEM_X, NV_MARGEM_Y, 72.0f, 72.0f }, 1.0f);
 
-  y = 118.0f;
+  y = NV_TELA_W > NV_TELA_H ? 36.0f : NV_TELA_H * 0.07f;
   y += tituloLogin(y);
 
   if (modo == LG_EMAIL && nuvem_pronta()) {
@@ -497,3 +501,4 @@ void login_desenhar(Uint32 agora) {
 }
 
 int login_concluido(void) { return sessao_logada() || convidado; }
+int login_convidado(void) { return convidado; }

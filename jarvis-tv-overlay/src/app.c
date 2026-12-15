@@ -30,6 +30,7 @@
 #include "addonsui.h"
 #include "pluginsui.h"
 #include "login.h"
+int login_convidado(void);  // Jarvis guest mode
 #include "sessao.h"
 #include "perfis.h"
 #include "fontevolta.h"
@@ -5064,6 +5065,11 @@ void app_atualizar(float dt, Uint32 agora) {
     // instante em que o servidor respondeu. Assim a home nunca abre com uma
     // sessao pela metade.
     if (login_concluido()) {
+      if (login_convidado()) {  // guest: straight home, no profile/sync
+        tela = TELA_HOME;
+        menu_definir_destino(MENU_INICIO);
+        return;
+      }
       // Logo apos entrar, o primeiro ciclo de sync: e ele que descobre quantos
       // perfis a conta tem, e sem isso a tela de escolha nao teria o que
       // mostrar.
@@ -5083,7 +5089,7 @@ void app_atualizar(float dt, Uint32 agora) {
   // Sessao perdida no meio do uso (renovacao recusada): voltar ao login e a
   // unica saida honesta. Continuar na home mostraria o catalogo de exemplo do
   // pacote como se fosse o da pessoa.
-  if (!sessao_logada()
+  if (!sessao_logada() && !login_convidado()
 #ifdef NV_LINUX_DESKTOP
       && !uiPreview
 #endif

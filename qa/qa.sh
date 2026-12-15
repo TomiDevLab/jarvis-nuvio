@@ -19,7 +19,7 @@ alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt
 adb install -r "$APK" >>"$OUT/log.txt" 2>&1 || { echo INSTALL_FAIL >>"$OUT/log.txt"; exit 1; }
 if [ "$MODE" = tv ]; then adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity --ez jarvis_qa_tv true; else adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity; fi >>"$OUT/log.txt" 2>&1
 sleep 12; shot 01-login 1; alive login
-if [ "$MODE" = tv ]; then tap 0.927 0.24 2; else tap 0.855 0.268 2; fi
+if [ "$MODE" = tv ]; then adb shell input tap 1780 260; sleep 2; else tap 0.855 0.268 2; fi
 tap 0.12 0.195 2   # dismiss possible ANR 'Wait'
 shot 01b-login-after-dialog 1
 
@@ -36,7 +36,7 @@ if [ "$MODE" = phone ]; then
   tap 0.50 0.965 4; shot 06-livetv 2
   tap 0.07 0.965 4; shot 07-domov 2
   # Detail: tap first poster row
-  tap 0.18 0.62 5; shot 08-detail 2; alive detail
+  tap 0.18 0.38 5; shot 08-detail 2; alive detail
   # Play button on detail
   tap 0.17 0.305 8; shot 09-play 2; alive play
   key 4 3; shot 10-after-back 1
@@ -47,7 +47,7 @@ if [ "$MODE" = phone ]; then
   tap 0.86 0.035 3; key 4 3; shot 13-music-back 1
   # YouTube
   tap 0.79 0.965 8; shot 14-youtube 2; alive youtube
-  tap 0.50 0.30 8; shot 15-youtube-play 2; alive youtube-play
+  tap 0.50 0.19 8; shot 15-youtube-play 2; alive youtube-play
   key 4 3; shot 16-youtube-back 1
   # Settings
   tap 0.93 0.965 4; shot 17-nastavenia 2; alive settings

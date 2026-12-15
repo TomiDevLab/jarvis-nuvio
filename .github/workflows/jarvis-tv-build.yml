@@ -261,13 +261,18 @@ jobs:
           SIGNED: ${{ steps.signing.outputs.signed }}
         run: |
           set -euo pipefail
+          set +e
           if [ "$SIGNED" = "true" ]; then
-            # Signed lite splits only; no debug APK is produced.
-            tools/android.sh --release-only
+            tools/android.sh --release-only 2>&1 | tee build.log
           else
-            # Debug only; never reads release signing keys.
-            tools/android.sh --debug-only
+            tools/android.sh --debug-only 2>&1 | tee build.log
           fi
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            { echo "## Build failure (last 120 lines)"; echo '```'; tail -120 build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            tail -60 build.log
+          fi
+          exit "$rc"
 
       - name: Collect APKs under stable names + verify
         id: collect
@@ -320,6 +325,15 @@ jobs:
             echo "version=$VER"
             echo "release_tag=$TAG"
           } >> "$GITHUB_OUTPUT"
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-tv-build-log
+          path: build.log
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Upload APK artifacts
         uses: actions/upload-artifact@v4

@@ -72,7 +72,8 @@ internal data class YtVideo(
     val views: Long,
     // Live stream (Piped duration=-1, Invidious lengthSeconds=0/liveNow).
     // Trendy sú dnes takmer celé live; live sa hrá cez HLS, nie adaptívne.
-    val isLive: Boolean = false
+    val isLive: Boolean = false,
+    val origin: String = ""
 )
 
 internal data class StreamInfo(
@@ -86,7 +87,8 @@ internal data class StreamInfo(
     val lengthSec: Int,
     val audioBitrate: Long = 0L,
     val videoHeight: Int = 0,
-    val isLive: Boolean = false
+    val isLive: Boolean = false,
+    val origin: String = ""
 )
 
 internal object JarvisUi {
@@ -609,7 +611,8 @@ internal object YtSources {
                 lengthSec = o.optInt("lengthSeconds", 0).coerceAtLeast(0),
                 audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
                 videoHeight = bestVoHeight.coerceAtLeast(0),
-                isLive = live
+                isLive = live,
+                origin = if (ios) "ios" else "vr"
             )
         } catch (_: Exception) {
             null
@@ -705,7 +708,8 @@ internal object YtSources {
                     .coerceAtLeast(0),
                 audioBitrate = if (audio.isEmpty()) 0L else bestBr,
                 videoHeight = bestVoH.coerceAtLeast(0),
-                isLive = live
+                isLive = live,
+                origin = if (ios) "ios" else "vr"
             )
         } catch (_: Exception) {
             null
@@ -765,7 +769,9 @@ internal object YtSources {
                     merged.hlsUrl.isNotEmpty()
                 ) return merged
                 if (merged != null && merged.videoOnlyUrl.isNotEmpty() &&
-                    merged.audioUrl.isNotEmpty()
+                    merged.audioUrl.isNotEmpty() &&
+                    (got.any { it.origin == "vr" || it.origin == "piped" } ||
+                        System.currentTimeMillis() - started > 4500)
                 ) return merged
                 // Už je čo hrať a zvyšné zdroje visia: nečakaj celý deadline.
                 if (merged != null &&
@@ -780,14 +786,24 @@ internal object YtSources {
         return merge(got)
     }
 
-    private fun merge(parts: List<StreamInfo>): StreamInfo? {
-        if (parts.isEmpty()) return null
-        val progressive = parts.firstOrNull { it.progressiveUrl.isNotEmpty() }
+    private fun merge(rawParts: List<StreamInfo>): StreamInfo? {
+        if (rawParts.isEmpty()) return null
+        // ANDROID_VR streamy nepotrebujú poToken a z datacentra
+        // (emulátor CI) nedostávajú 403 ako IOS; proxy/LBRY progresívny
+        // stream je pred googlevideo. IOS ostáva záloha.
+        fun prio(o: String) = when (o) { "vr" -> 0; "piped" -> 1; "ios" -> 2; else -> 3 }
+        val parts = rawParts.sortedBy { prio(it.origin) }
+        val progressive = (parts.firstOrNull {
+            it.progressiveUrl.isNotEmpty() &&
+                !it.progressiveUrl.contains("googlevideo.com")
+        } ?: parts.firstOrNull { it.progressiveUrl.isNotEmpty() })
             ?.progressiveUrl ?: ""
         val bestAudio = parts.filter { it.audioUrl.isNotEmpty() }
-            .maxByOrNull { it.audioBitrate }
+            .maxWithOrNull(compareBy<StreamInfo> { -prio(it.origin) }
+                .thenBy { it.audioBitrate })
         val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
-            .maxByOrNull { it.videoHeight }
+            .maxWithOrNull(compareBy<StreamInfo> { -prio(it.origin) }
+                .thenBy { it.videoHeight })
         val hls = parts.firstOrNull { it.hlsUrl.startsWith("http") }?.hlsUrl ?: ""
         if (progressive.isEmpty() && bestAudio == null &&
             bestVideo == null && hls.isEmpty()

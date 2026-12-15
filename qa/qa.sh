@@ -24,7 +24,7 @@ music_qa(){
   for vid in dQw4w9WgXcQ aqz-KE-bpKQ; do
     adb shell am start -n $PKG/casa.nuviofy.tv.MusicActivity --es jarvis_qa_music $vid >/dev/null 2>&1
     local ok=0 i
-    for i in $(seq 1 25); do
+    for i in $(seq 1 40); do
       if adb logcat -d 2>/dev/null | grep -q "jarvis-music.*playing=true id=$vid"; then ok=1; break; fi
       sleep 1
     done

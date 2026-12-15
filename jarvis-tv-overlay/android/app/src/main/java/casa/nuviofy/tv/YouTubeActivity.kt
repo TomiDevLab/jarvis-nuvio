@@ -780,7 +780,8 @@ internal object YtSources {
                 // Už je čo hrať a zvyšné zdroje visia: nečakaj celý deadline.
                 if (merged != null &&
                     System.currentTimeMillis() - started > 4500 &&
-                    got.any { it.origin == "vr" || it.origin == "piped" }
+                    got.any { it.origin == "vr" || it.origin == "piped" } &&
+                    merged.hlsUrl.isNotEmpty()
                 ) return merged
                 if (System.currentTimeMillis() >= end) break
                 if (remaining.isNotEmpty()) Thread.sleep(40)
@@ -933,6 +934,8 @@ internal object StreamPlayer {
         // fallback (v Hudbe za AUDIO). HLS manifest je pre live prvý
         // v oboch režimoch; ostatné ostávajú ako záloha pri chybe.
         if (info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+        if (!videoMode && !info.isLive && info.hlsUrl.isNotEmpty() &&
+            info.hlsOrigin in listOf("ios", "vr")) out.add(StreamRep.HLS)
         if (videoMode) {
             if (info.videoOnlyUrl.isNotEmpty() && info.audioUrl.isNotEmpty()) {
                 out.add(StreamRep.MERGED)
@@ -952,7 +955,8 @@ internal object StreamPlayer {
                 if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
                 if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
             }
-            if (!info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+            if (!info.isLive && info.hlsUrl.isNotEmpty() &&
+                StreamRep.HLS !in out) out.add(StreamRep.HLS)
         }
         return out
     }

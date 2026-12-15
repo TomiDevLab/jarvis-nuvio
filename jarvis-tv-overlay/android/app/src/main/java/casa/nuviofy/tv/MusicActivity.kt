@@ -528,6 +528,7 @@ class MusicActivity : Activity() {
         p.addListener(object : Player.Listener {
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 playBtn.text = if (isPlaying) "Pauza" else "Prehrať"
+                if (isPlaying) status.text = ""
                 Log.i("jarvis-music", "playing=$isPlaying id=${current?.id} pos=${player?.currentPosition}")
             }
 

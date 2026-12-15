@@ -12,14 +12,14 @@ echo "screen ${W}x${H} mode=$MODE" | tee "$OUT/log.txt"
 shot(){ sleep "${2:-2}"; adb exec-out screencap -p > "$OUT/$1.png"; echo "shot $1" >>"$OUT/log.txt"; }
 tap(){ # fractions of width/height
   local x=$(python3 -c "print(int($W*$1))") y=$(python3 -c "print(int($H*$2))")
-  adb shell input tap "$x" "$y"; sleep "${3:-2}"; }
+  adb shell input swipe "$x" "$y" "$x" "$y" 150; sleep "${3:-2}"; }
 key(){ adb shell input keyevent "$1"; sleep "${2:-1}"; }
 alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt" || echo "DEAD $1" >>"$OUT/log.txt"; }
 
 adb install -r "$APK" >>"$OUT/log.txt" 2>&1 || { echo INSTALL_FAIL >>"$OUT/log.txt"; exit 1; }
 if [ "$MODE" = tv ]; then adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity --ez jarvis_qa_tv true; else adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity; fi >>"$OUT/log.txt" 2>&1
 sleep 12; shot 01-login 1; alive login
-tap 0.855 0.268 2  # dismiss immersive dialog
+if [ "$MODE" = tv ]; then tap 0.89 0.185 2; else tap 0.855 0.268 2; fi
 tap 0.12 0.195 2   # dismiss possible ANR 'Wait'
 shot 01b-login-after-dialog 1
 
@@ -27,7 +27,7 @@ if [ "$MODE" = phone ]; then
   # Guest button: last pill under QR/code/buttons. Try likely spots, checking
   # whether the bottom menu appeared via screenshot file size change is not
   # reliable, so tap once at the designed position.
-  tap 0.50 0.505 3; tap 0.50 0.505 6
+  tap 0.50 0.505 3; shot 01c-guest-tap 1; key 20 1; key 20 1; key 20 1; key 23 6
   shot 02-home 4; alive home
   sleep 9; shot 03-home-hero-rotated 1
   # Bottom menu: Domov Filmy Serialy TV Music YouTube Nastavenia

@@ -22,7 +22,6 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.TextView
-import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
@@ -30,8 +29,9 @@ import org.json.JSONArray
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
-// Hudba bez reklám a bez účtu: hľadanie cez verejné Invidious inštancie
-// (zdieľaný klient z YouTubeActivity.kt), texty piesní z lrclib.net.
+// Hudba bez reklám a bez účtu: hľadanie cez verejné Piped + Invidious
+// inštancie (zdieľaný YtSources klient z YouTubeActivity.kt, paralelný
+// race s deadline), texty piesní z lrclib.net.
 // Režimy Zvuk / Video / Text piesne; zvuk hrá ďalej aj po odchode z
 // prehrávača do zoznamu a po prepnutí aplikácie do pozadia (player žije
 // v aktivite; bez foreground service, takže systém/OEM ho pri nedostatku
@@ -59,6 +59,8 @@ class MusicActivity : Activity() {
     private var seeking = false
     private var lyricsForId = ""
     private var lastSection = "Domov"
+    private var repIndex = 0
+    private var loadGen = 0
 
     private lateinit var heading: TextView
     private lateinit var status: TextView
@@ -80,6 +82,7 @@ class MusicActivity : Activity() {
     private lateinit var playBtn: Button
     private lateinit var volumeBtn: Button
     private lateinit var playlistBtn: Button
+    private lateinit var retryBtn: Button
     private val modeButtons = HashMap<Mode, Button>()
     private val navButtons = HashMap<String, Button>()
 
@@ -327,6 +330,12 @@ class MusicActivity : Activity() {
             refreshPlaylistBtn()
         }
         controls.addView(playlistBtn)
+        retryBtn = JarvisUi.button(this, "Skúsiť znova", tv)
+        retryBtn.visibility = View.GONE
+        retryBtn.setOnClickListener {
+            if (queueIndex in queue.indices) playAt(queueIndex)
+        }
+        controls.addView(retryBtn)
         val controlsScroll = HorizontalScrollView(this)
         controlsScroll.isHorizontalScrollBarEnabled = false
         controlsScroll.addView(controls)
@@ -345,6 +354,7 @@ class MusicActivity : Activity() {
     // ---------- Sekcie / zoznam ----------
 
     private fun showSection(name: String) {
+        loadGen++
         lastSection = name
         // Hudba hrá ďalej aj v zozname; návrat cez „Teraz hrá“.
         playerScroll.visibility = View.GONE
@@ -359,9 +369,9 @@ class MusicActivity : Activity() {
             "Domov" -> {
                 status.text = "Načítavam trendy…"
                 loadAsync(
-                    { Invidious.trending() },
+                    { YtSources.trending(music = true) },
                     "Trendy sa nepodarilo načítať. Skontroluj internet a skús znova."
-                )
+                ) { showSection("Domov") }
             }
             "Hľadať" -> {
                 status.text = "Zadaj skladbu alebo interpreta."
@@ -388,17 +398,26 @@ class MusicActivity : Activity() {
         val q = searchInput.text.toString().trim()
         if (q.isEmpty()) return
         status.text = "Hľadám: $q"
-        loadAsync({ Invidious.search(q) }, "Nič sa nenašlo alebo sú všetky zdroje nedostupné.")
+        loadAsync(
+            { YtSources.search(q, music = true) },
+            "Nič sa nenašlo alebo sú všetky zdroje nedostupné."
+        ) { doSearch() }
     }
 
-    private fun loadAsync(fetch: () -> List<YtVideo>, emptyText: String) {
+    private fun loadAsync(
+        fetch: () -> List<YtVideo>,
+        emptyText: String,
+        retry: (() -> Unit)? = null
+    ) {
+        val gen = ++loadGen
+        listColumn.removeAllViews()
         exec.execute {
             val videos = try { fetch() } catch (_: Exception) { emptyList() }
             main.post {
-                if (isDestroyed || isFinishing) return@post
+                if (isDestroyed || isFinishing || gen != loadGen) return@post
                 if (playerScroll.visibility == View.VISIBLE) return@post
                 status.text = if (videos.isEmpty()) emptyText else ""
-                showList(videos, emptyText)
+                showList(videos, emptyText, retry = if (videos.isEmpty()) retry else null)
             }
         }
     }
@@ -407,7 +426,8 @@ class MusicActivity : Activity() {
         videos: List<YtVideo>,
         emptyText: String,
         actionLabel: String? = null,
-        action: (() -> Unit)? = null
+        action: (() -> Unit)? = null,
+        retry: (() -> Unit)? = null
     ) {
         queue = videos
         listColumn.removeAllViews()
@@ -418,8 +438,14 @@ class MusicActivity : Activity() {
         }
         if (videos.isEmpty()) {
             val t = JarvisUi.label(this, emptyText, 16f, false, JarvisUi.MUTED)
-            t.setPadding(0, JarvisUi.dp(this, 16), 0, 0)
+            t.setPadding(0, JarvisUi.dp(this, 16), 0, JarvisUi.dp(this, 8))
             listColumn.addView(t)
+            if (retry != null) {
+                val b = JarvisUi.button(this, "Skúsiť znova", tv)
+                b.setOnClickListener { retry() }
+                listColumn.addView(b)
+                b.requestFocus()
+            }
             return
         }
         videos.forEachIndexed { index, v -> listColumn.addView(trackCard(v, index)) }
@@ -495,7 +521,17 @@ class MusicActivity : Activity() {
             }
 
             override fun onPlayerError(error: PlaybackException) {
-                status.text = "Prehrávanie zlyhalo. Zdroj možno odmietol stream, skús inú skladbu."
+                val info = stream
+                val reps = if (info == null) emptyList()
+                else StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO)
+                if (info != null && repIndex + 1 < reps.size) {
+                    repIndex++
+                    status.text = "Zdroj zlyhal, skúšam ďalší stream…"
+                    startStream(p.currentPosition.coerceAtLeast(0), true)
+                } else {
+                    status.text = "Prehrávanie zlyhalo. Zdroj možno odmietol stream, skús znova alebo inú skladbu."
+                    retryBtn.visibility = View.VISIBLE
+                }
             }
         })
         player = p
@@ -507,6 +543,8 @@ class MusicActivity : Activity() {
         queueIndex = index
         current = v
         stream = null
+        repIndex = 0
+        retryBtn.visibility = View.GONE
         lyricsForId = ""
         showPlayer()
         titleView.text = v.title
@@ -519,11 +557,15 @@ class MusicActivity : Activity() {
         LocalJson.pushFront(prefs, "history", v, 100)
 
         exec.execute {
-            val info = Invidious.details(v.id)
+            val info = YtSources.details(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post
-                if (info == null || (info.audioUrl.isEmpty() && info.progressiveUrl.isEmpty())) {
+                if (info == null ||
+                    StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO).isEmpty()
+                ) {
                     status.text = "Skladbu sa nepodarilo načítať z dostupných zdrojov. Skús znova o chvíľu."
+                    retryBtn.visibility = View.VISIBLE
+                    retryBtn.requestFocus()
                     return@post
                 }
                 stream = info
@@ -546,16 +588,15 @@ class MusicActivity : Activity() {
     /** Spustí stream podľa režimu; zachová pozíciu a stav prehrávania. */
     private fun startStream(positionMs: Long, play: Boolean) {
         val info = stream ?: return
-        val url = when (mode) {
-            Mode.VIDEO -> info.progressiveUrl.ifEmpty { info.audioUrl }
-            Mode.AUDIO, Mode.LYRICS -> info.audioUrl.ifEmpty { info.progressiveUrl }
-        }
-        if (url.isEmpty()) {
+        val reps = StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO)
+        val rep = reps.getOrNull(repIndex)
+        if (rep == null) {
             status.text = "Pre tento režim nie je dostupný stream."
+            retryBtn.visibility = View.VISIBLE
             return
         }
         val p = ensurePlayer()
-        p.setMediaItem(MediaItem.fromUri(url), positionMs)
+        p.setMediaSource(StreamPlayer.build(info, rep), positionMs)
         p.prepare()
         p.playWhenReady = play
         boost.attach(p.audioSessionId)
@@ -574,6 +615,7 @@ class MusicActivity : Activity() {
         val oldIsAudio = old != Mode.VIDEO
         val newIsAudio = newMode != Mode.VIDEO
         if (oldIsAudio == newIsAudio) return
+        repIndex = 0
         val p = player ?: return
         startStream(p.currentPosition.coerceAtLeast(0), p.playWhenReady)
     }

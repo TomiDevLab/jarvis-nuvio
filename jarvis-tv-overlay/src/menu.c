@@ -802,7 +802,7 @@ static void menuBaixoDesenhar(void) {
                                    atual ? 255 : 216, 255, w - MK(10.0f));
       txt_desenhar_alpha(l, cx - l.w * 0.5f, y + h - MK(42.0f), 1.0f); }
     if (ponteiro_ativo())
-      ponteiro_alvo(w * k, y, w, h, ponteiroBaixo, NULL, i, 0);
+      ponteiro_alvo(w * k, y, w, h, NULL, ponteiroBaixo, i, 0);
   }
 }
 

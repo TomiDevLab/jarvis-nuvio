@@ -33,22 +33,30 @@ import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.TextView
 import androidx.media3.common.MediaItem
+import androidx.media3.common.MimeTypes
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.hls.HlsMediaSource
+import androidx.media3.exoplayer.source.MediaSource
+import androidx.media3.exoplayer.source.MergingMediaSource
+import androidx.media3.exoplayer.source.ProgressiveMediaSource
 import org.json.JSONArray
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
 import java.net.URLEncoder
+import java.util.concurrent.Callable
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
-// YouTube bez reklám a bez účtu cez verejné Invidious inštancie.
-// Žiadne osobné údaje sa neposielajú; von ide len hľadaný text (Invidious),
+// YouTube bez reklám a bez účtu cez verejné Piped + Invidious inštancie
+// (paralelný race s deadline, pozri YtSources).
+// Žiadne osobné údaje sa neposielajú; von ide len hľadaný text,
 // ID videa (SponsorBlock / komentáre) a názov skladby (texty piesní v Music).
 // Páči sa / odbery / história / playlisty sú len lokálne v SharedPreferences.
-// Zdieľané helpery (JarvisUi, Invidious, LocalJson, Thumbs, VolumeBoost)
+// Zdieľané helpery (JarvisUi, YtSources, LocalJson, Thumbs, VolumeBoost)
 // používa aj MusicActivity v tom istom balíku. Len existujúce závislosti:
 // Media3 ExoPlayer (bez media3-ui, preto SurfaceView + vlastné ovládanie),
 // core-ktx sa tu ani nepotrebuje. Bez Compose. minSdk 24.
@@ -66,10 +74,14 @@ internal data class YtVideo(
 internal data class StreamInfo(
     val progressiveUrl: String,
     val audioUrl: String,
+    val videoOnlyUrl: String = "",
+    val hlsUrl: String = "",
     val title: String,
     val author: String,
     val authorId: String,
-    val lengthSec: Int
+    val lengthSec: Int,
+    val audioBitrate: Long = 0L,
+    val videoHeight: Int = 0
 )
 
 internal object JarvisUi {
@@ -161,14 +173,20 @@ internal object JarvisUi {
 }
 
 internal object Net {
+    // Timeouty: max ~8 s na jeden zdroj (connect 4 s + read 6 s, čítanie
+    // je neaktivita, nie celkový čas; celkový deadline drží YtSources).
     fun get(url: String): String? {
         var conn: HttpURLConnection? = null
         return try {
             conn = URL(url).openConnection() as HttpURLConnection
-            conn.connectTimeout = 8000
-            conn.readTimeout = 12000
+            conn.connectTimeout = 4000
+            conn.readTimeout = 6000
             conn.instanceFollowRedirects = true
-            conn.setRequestProperty("User-Agent", "JarvisTV/1.0 (Android)")
+            conn.setRequestProperty(
+                "User-Agent",
+                "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 " +
+                    "(KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36 JarvisTV/1.0"
+            )
             conn.setRequestProperty("Accept", "application/json")
             if (conn.responseCode !in 200..299) null
             else conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
@@ -182,168 +200,444 @@ internal object Net {
     fun enc(s: String): String = URLEncoder.encode(s, "UTF-8")
 }
 
-internal object Invidious {
-    // Verejné inštancie; poradie = preferencia, pri chybe sa skúša ďalšia.
-    // Dostupnosť sa mení, preto fallback a zapamätanie poslednej funkčnej.
-    private val instances = listOf(
-        "https://inv.nadeko.net",
-        "https://invidious.nerdvpn.de",
-        "https://invidious.jing.rocks",
-        "https://yt.artemislena.eu",
-        "https://invidious.privacyredirect.com",
-        "https://invidious.reallyaweso.me",
-        "https://invidious.0011.lt",
-        "https://inv.tux.pizza"
+/**
+ * Dáta z verejných Piped + Invidious inštancií, paralelne (race):
+ * prvý zdroj s platným neprázdnym výsledkom vyhráva, chybové JSON
+ * ({"error":...}), prázdne zoznamy a timeouty sa preskakujú.
+ * Celkový deadline ~9 s, takže UI nikdy nevisí na „Načítavam…“.
+ *
+ * Overené naživo 15. 12. 2026 (trendy/hľadanie/video/komentáre, ~0,7–1,8 s):
+ * pipedapi.ducks.party, api.piped.private.coffee, yt.chocolatemoo53.com.
+ * Pôvodné inštancie (inv.nadeko.net a ďalšie) vracali 401/403/502/timeout,
+ * preto sú tu len ako posledná záloha, ak by sa API znova zaplo.
+ * Poznámka k streamom (overené): Piped dáva len 360p progresívny stream
+ * bez samostatného audia, Invidious dáva adaptívne audio + video-only
+ * (do 1080p avc1) bez progresívneho. details() preto výsledky spája.
+ */
+internal object YtSources {
+    private data class Source(val base: String, val piped: Boolean)
+
+    private val sources = listOf(
+        Source("https://pipedapi.ducks.party", true),
+        Source("https://yt.chocolatemoo53.com", false),
+        Source("https://api.piped.private.coffee", true),
+        Source("https://pipedapi.kavin.rocks", true),
+        Source("https://inv.nadeko.net", false)
     )
 
-    @Volatile
-    private var lastGood: String? = null
+    private val pool: ExecutorService = Executors.newCachedThreadPool { r ->
+        Thread(r, "yt-source").apply { isDaemon = true }
+    }
 
-    private fun fetch(path: String): String? {
-        val ordered = ArrayList<String>()
-        lastGood?.let { ordered.add(it) }
-        for (i in instances) if (i != lastGood) ordered.add(i)
-        for (base in ordered) {
-            val body = Net.get(base + path)
-            val t = body?.trim()
-            if (!t.isNullOrEmpty() && (t.startsWith("{") || t.startsWith("["))) {
-                lastGood = base
-                return body
-            }
+    private const val DEADLINE_MS = 9000L
+
+    /** Prvý neprázdny výsledok vyhráva; ostatné sa zrušia. */
+    private fun <T> race(tasks: List<() -> T?>): T? {
+        val futures = tasks.map { t ->
+            pool.submit(Callable<T?> { try { t() } catch (_: Exception) { null } })
         }
-        return null
-    }
-
-    private fun thumbOf(o: JSONObject): String {
-        val arr = o.optJSONArray("videoThumbnails") ?: return ""
-        var best = ""
-        var bestW = -1
-        for (i in 0 until arr.length()) {
-            val t = arr.optJSONObject(i) ?: continue
-            val url = t.optString("url")
-            if (url.isEmpty()) continue
-            val w = t.optInt("width", 0)
-            // Cieľ ~320 px: najbližšia šírka k 320 zhora/zdola.
-            if (best.isEmpty() || kotlin.math.abs(w - 320) < kotlin.math.abs(bestW - 320)) {
-                best = url; bestW = w
+        val end = System.currentTimeMillis() + DEADLINE_MS
+        val remaining = futures.toMutableList()
+        try {
+            while (remaining.isNotEmpty()) {
+                val it = remaining.iterator()
+                while (it.hasNext()) {
+                    val f = it.next()
+                    if (f.isDone) {
+                        it.remove()
+                        val v = try { f.get() } catch (_: Exception) { null }
+                        if (v != null) return v
+                    }
+                }
+                if (System.currentTimeMillis() >= end) break
+                Thread.sleep(40)
             }
+            return null
+        } finally {
+            for (f in futures) try { f.cancel(true) } catch (_: Exception) { }
         }
-        return best
     }
 
-    private fun parseVideo(o: JSONObject): YtVideo? {
-        val id = o.optString("videoId")
-        if (id.isEmpty()) return null
-        val type = o.optString("type")
-        if (type.isNotEmpty() && type != "video") return null
-        return YtVideo(
-            id = id,
-            title = o.optString("title").ifEmpty { "(bez názvu)" },
-            author = o.optString("author"),
-            authorId = o.optString("authorId"),
-            lengthSec = o.optInt("lengthSeconds", 0),
-            thumbUrl = thumbOf(o),
-            views = o.optLong("viewCount", 0L)
-        )
+    private fun thumb(id: String): String =
+        if (id.isEmpty()) "" else "https://i.ytimg.com/vi/$id/mqdefault.jpg"
+
+    // ---------- Parsovanie zoznamov ----------
+
+    private fun parsePipedList(body: String?, arrayRoot: Boolean): List<YtVideo> {
+        if (body.isNullOrEmpty()) return emptyList()
+        val out = ArrayList<YtVideo>()
+        try {
+            val arr: JSONArray = if (arrayRoot) {
+                val t = body.trim()
+                if (!t.startsWith("[")) return emptyList()
+                JSONArray(t)
+            } else {
+                val o = JSONObject(body)
+                o.optJSONArray("items") ?: o.optJSONArray("relatedStreams")
+                    ?: return emptyList()
+            }
+            for (i in 0 until arr.length()) {
+                val o = arr.optJSONObject(i) ?: continue
+                if (o.optString("type") != "stream") continue
+                val id = o.optString("url").substringAfter("v=", "")
+                    .substringBefore("&").trim()
+                if (id.isEmpty()) continue
+                out.add(
+                    YtVideo(
+                        id = id,
+                        title = o.optString("title").ifEmpty { "(bez názvu)" },
+                        author = o.optString("uploaderName"),
+                        authorId = o.optString("uploaderUrl")
+                            .substringAfterLast("/channel/", ""),
+                        lengthSec = o.optInt("duration", 0).coerceAtLeast(0),
+                        thumbUrl = thumb(id),
+                        views = o.optLong("views", 0L)
+                    )
+                )
+            }
+        } catch (_: Exception) { }
+        return out
     }
 
-    private fun parseList(body: String?): List<YtVideo> {
+    private fun parseInvList(body: String?): List<YtVideo> {
         if (body.isNullOrEmpty()) return emptyList()
         val out = ArrayList<YtVideo>()
         try {
             val t = body.trim()
             val arr: JSONArray = if (t.startsWith("[")) JSONArray(t) else {
                 val o = JSONObject(t)
-                o.optJSONArray("videos") ?: o.optJSONArray("results") ?: JSONArray()
+                if (o.has("error")) return emptyList()
+                o.optJSONArray("videos") ?: o.optJSONArray("results")
+                    ?: return emptyList()
             }
             for (i in 0 until arr.length()) {
                 val o = arr.optJSONObject(i) ?: continue
-                parseVideo(o)?.let { out.add(it) }
+                val id = o.optString("videoId")
+                if (id.isEmpty()) continue
+                val type = o.optString("type")
+                if (type.isNotEmpty() && type != "video") continue
+                out.add(
+                    YtVideo(
+                        id = id,
+                        title = o.optString("title").ifEmpty { "(bez názvu)" },
+                        author = o.optString("author"),
+                        authorId = o.optString("authorId"),
+                        lengthSec = o.optInt("lengthSeconds", 0).coerceAtLeast(0),
+                        thumbUrl = thumb(id),
+                        views = o.optLong("viewCount", 0L)
+                    )
+                )
             }
         } catch (_: Exception) { }
         return out
     }
 
-    fun trending(): List<YtVideo> =
-        parseList(fetch("/api/v1/trending?region=SK&type=default"))
+    private fun listRace(pipedPath: String, invPath: String, pipedArray: Boolean): List<YtVideo> {
+        val tasks = sources.map { s ->
+            {
+                val list = if (s.piped) {
+                    parsePipedList(Net.get(s.base + pipedPath), pipedArray)
+                } else {
+                    parseInvList(Net.get(s.base + invPath))
+                }
+                list.takeIf { it.isNotEmpty() }
+            }
+        }
+        return race(tasks) ?: emptyList()
+    }
 
-    fun search(query: String): List<YtVideo> =
-        parseList(fetch("/api/v1/search?q=" + Net.enc(query) + "&type=video&region=SK"))
+    fun trending(music: Boolean = false): List<YtVideo> = listRace(
+        "/trending?region=SK",
+        "/api/v1/trending?region=SK&type=" + if (music) "music" else "default",
+        pipedArray = true
+    )
 
-    fun channelVideos(authorId: String): List<YtVideo> =
-        parseList(fetch("/api/v1/channels/" + Net.enc(authorId) + "/videos"))
+    fun search(query: String, music: Boolean = false): List<YtVideo> = listRace(
+        "/search?q=" + Net.enc(query) + "&filter=" +
+            if (music) "music_songs" else "videos",
+        "/api/v1/search?q=" + Net.enc(query) + "&type=video&region=SK",
+        pipedArray = false
+    )
 
-    fun details(videoId: String): StreamInfo? {
-        val body = fetch("/api/v1/videos/" + Net.enc(videoId)) ?: return null
+    fun channelVideos(authorId: String): List<YtVideo> = listRace(
+        "/channel/" + Net.enc(authorId),
+        "/api/v1/channels/" + Net.enc(authorId) + "/videos",
+        pipedArray = false
+    )
+
+    // ---------- Detaily / streamy (spájanie zdrojov) ----------
+
+    private fun pipedDetails(base: String, videoId: String): StreamInfo? {
+        val body = Net.get(base + "/streams/" + Net.enc(videoId)) ?: return null
         return try {
             val o = JSONObject(body)
-            // Progresívne (video+audio v jednom) streamy pre Media3.
+            if (o.has("error")) return null
             var progressive = ""
             var bestHeight = -1
-            val fs = o.optJSONArray("formatStreams")
-            if (fs != null) {
-                for (i in 0 until fs.length()) {
-                    val f = fs.optJSONObject(i) ?: continue
+            var videoOnly = ""
+            var bestVoHeight = -1
+            val vs = o.optJSONArray("videoStreams")
+            if (vs != null) {
+                for (i in 0 until vs.length()) {
+                    val f = vs.optJSONObject(i) ?: continue
                     val url = f.optString("url")
                     if (url.isEmpty()) continue
-                    val q = f.optString("qualityLabel") // napr. "720p"
-                    val height = q.takeWhile { it.isDigit() }.toIntOrNull() ?: 0 // "720p60" -> 720
-                    val score = when {
-                        height in 1..720 -> height          // do 720p: vyššie je lepšie
-                        height > 720 -> 1440 - height       // nad 720p penalizuj
-                        else -> 1
+                    // Len číselné kvality (vynechaj LBRY/HLS záznamy).
+                    val height = f.optString("quality")
+                        .takeWhile { it.isDigit() }.toIntOrNull() ?: continue
+                    if (f.optBoolean("videoOnly", false)) {
+                        if (height in 1..1080 && height > bestVoHeight) {
+                            bestVoHeight = height; videoOnly = url
+                        }
+                    } else if (height > bestHeight) {
+                        bestHeight = height; progressive = url
                     }
-                    if (score > bestHeight) { bestHeight = score; progressive = url }
                 }
             }
-            // Samostatné audio (adaptívne) pre Music / režim Zvuk.
             var audio = ""
             var bestBitrate = -1L
-            val af = o.optJSONArray("adaptiveFormats")
-            if (af != null) {
-                for (i in 0 until af.length()) {
-                    val f = af.optJSONObject(i) ?: continue
-                    val type = f.optString("type")
-                    if (!type.startsWith("audio")) continue
+            val aus = o.optJSONArray("audioStreams")
+            if (aus != null) {
+                for (i in 0 until aus.length()) {
+                    val f = aus.optJSONObject(i) ?: continue
                     val url = f.optString("url")
                     if (url.isEmpty()) continue
-                    var br = f.optString("bitrate").toLongOrNull() ?: 0L
-                    if (type.contains("mp4")) br += 1_000_000L // preferuj mp4/aac
+                    var br = f.optLong("bitrate", 0L)
+                    if (f.optString("mimeType").contains("mp4")) br += 1_000_000L
                     if (br > bestBitrate) { bestBitrate = br; audio = url }
                 }
             }
-            if (progressive.isEmpty() && audio.isEmpty()) null else StreamInfo(
+            val hls = o.optString("hls")
+            if (progressive.isEmpty() && audio.isEmpty() &&
+                videoOnly.isEmpty() && hls.isEmpty()
+            ) null else StreamInfo(
                 progressiveUrl = progressive,
                 audioUrl = audio,
+                videoOnlyUrl = videoOnly,
+                hlsUrl = hls,
                 title = o.optString("title"),
-                author = o.optString("author"),
-                authorId = o.optString("authorId"),
-                lengthSec = o.optInt("lengthSeconds", 0)
+                author = o.optString("uploader"),
+                authorId = o.optString("uploaderUrl")
+                    .substringAfterLast("/channel/", ""),
+                lengthSec = o.optInt("duration", 0).coerceAtLeast(0),
+                audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
+                videoHeight = bestVoHeight.coerceAtLeast(0)
             )
         } catch (_: Exception) {
             null
         }
     }
 
-    /** Vráti zoznam (autor, text) alebo prázdny zoznam. */
-    fun comments(videoId: String): List<Pair<String, String>> {
-        val body = fetch("/api/v1/comments/" + Net.enc(videoId)) ?: return emptyList()
+    private fun invDetails(base: String, videoId: String): StreamInfo? {
+        val body = Net.get(base + "/api/v1/videos/" + Net.enc(videoId)) ?: return null
+        return try {
+            val o = JSONObject(body)
+            if (o.has("error")) return null
+            var progressive = ""
+            var bestScore = -1
+            val fs = o.optJSONArray("formatStreams")
+            if (fs != null) {
+                for (i in 0 until fs.length()) {
+                    val f = fs.optJSONObject(i) ?: continue
+                    val url = f.optString("url")
+                    if (url.isEmpty()) continue
+                    val height = f.optString("qualityLabel")
+                        .takeWhile { it.isDigit() }.toIntOrNull() ?: 0
+                    val score = when {
+                        height in 1..720 -> height
+                        height > 720 -> 1440 - height
+                        else -> 1
+                    }
+                    if (score > bestScore) { bestScore = score; progressive = url }
+                }
+            }
+            var audio = ""
+            var bestBitrate = -1L
+            var videoOnly = ""
+            var bestVoHeight = -1
+            var bestVoScore = -1
+            val af = o.optJSONArray("adaptiveFormats")
+            if (af != null) {
+                for (i in 0 until af.length()) {
+                    val f = af.optJSONObject(i) ?: continue
+                    val type = f.optString("type")
+                    val url = f.optString("url")
+                    if (url.isEmpty()) continue
+                    if (type.startsWith("audio")) {
+                        var br = f.optString("bitrate").toLongOrNull() ?: 0L
+                        if (type.contains("mp4")) br += 1_000_000L // preferuj mp4/aac
+                        if (br > bestBitrate) { bestBitrate = br; audio = url }
+                    } else if (type.startsWith("video")) {
+                        val height = f.optString("qualityLabel")
+                            .takeWhile { it.isDigit() }.toIntOrNull() ?: continue
+                        if (height !in 1..1080) continue
+                        // avc1/mp4 je najkompatibilnejšie; vp9/av01 len záloha.
+                        var score = height * 10
+                        if (type.contains("avc1")) score += 5
+                        else if (type.contains("vp9")) score += 2
+                        if (score > bestVoScore) {
+                            bestVoScore = score; bestVoHeight = height; videoOnly = url
+                        }
+                    }
+                }
+            }
+            val hls = o.optString("hlsUrl")
+            if (progressive.isEmpty() && audio.isEmpty() &&
+                videoOnly.isEmpty() && hls.isEmpty()
+            ) null else StreamInfo(
+                progressiveUrl = progressive,
+                audioUrl = audio,
+                videoOnlyUrl = videoOnly,
+                hlsUrl = hls,
+                title = o.optString("title"),
+                author = o.optString("author"),
+                authorId = o.optString("authorId"),
+                lengthSec = o.optInt("lengthSeconds", 0).coerceAtLeast(0),
+                audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
+                videoHeight = bestVoHeight.coerceAtLeast(0)
+            )
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    /**
+     * Spýta sa všetkých zdrojov paralelne a spojí najlepšie časti
+     * (progresívny z Piped + audio/video-only z Invidious). Skončí skôr,
+     * keď má video-only + audio (najlepšia kvalita), inak najneskôr
+     * po deadline; čiastočný výsledok sa použije, nie zahodí.
+     */
+    fun details(videoId: String): StreamInfo? {
+        val futures = sources.map { s ->
+            pool.submit(Callable<StreamInfo?> {
+                try {
+                    if (s.piped) pipedDetails(s.base, videoId)
+                    else invDetails(s.base, videoId)
+                } catch (_: Exception) {
+                    null
+                }
+            })
+        }
+        val started = System.currentTimeMillis()
+        val end = started + DEADLINE_MS
+        val got = ArrayList<StreamInfo>()
+        val remaining = futures.toMutableList()
+        try {
+            while (remaining.isNotEmpty()) {
+                val it = remaining.iterator()
+                while (it.hasNext()) {
+                    val f = it.next()
+                    if (f.isDone) {
+                        it.remove()
+                        try { f.get() } catch (_: Exception) { null }
+                            ?.let { info -> got.add(info) }
+                    }
+                }
+                val merged = merge(got)
+                if (merged != null && merged.videoOnlyUrl.isNotEmpty() &&
+                    merged.audioUrl.isNotEmpty()
+                ) return merged
+                // Už je čo hrať a zvyšné zdroje visia: nečakaj celý deadline.
+                if (merged != null &&
+                    System.currentTimeMillis() - started > 4500
+                ) return merged
+                if (System.currentTimeMillis() >= end) break
+                if (remaining.isNotEmpty()) Thread.sleep(40)
+            }
+        } finally {
+            for (f in futures) try { f.cancel(true) } catch (_: Exception) { }
+        }
+        return merge(got)
+    }
+
+    private fun merge(parts: List<StreamInfo>): StreamInfo? {
+        if (parts.isEmpty()) return null
+        val progressive = parts.firstOrNull { it.progressiveUrl.isNotEmpty() }
+            ?.progressiveUrl ?: ""
+        val bestAudio = parts.filter { it.audioUrl.isNotEmpty() }
+            .maxByOrNull { it.audioBitrate }
+        val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
+            .maxByOrNull { it.videoHeight }
+        val hls = parts.firstOrNull { it.hlsUrl.isNotEmpty() }?.hlsUrl ?: ""
+        if (progressive.isEmpty() && bestAudio == null &&
+            bestVideo == null && hls.isEmpty()
+        ) return null
+        return StreamInfo(
+            progressiveUrl = progressive,
+            audioUrl = bestAudio?.audioUrl ?: "",
+            videoOnlyUrl = bestVideo?.videoOnlyUrl ?: "",
+            hlsUrl = hls,
+            title = parts.firstOrNull { it.title.isNotEmpty() }?.title ?: "",
+            author = parts.firstOrNull { it.author.isNotEmpty() }?.author ?: "",
+            authorId = parts.firstOrNull { it.authorId.isNotEmpty() }?.authorId ?: "",
+            lengthSec = parts.maxOfOrNull { it.lengthSec } ?: 0,
+            audioBitrate = bestAudio?.audioBitrate ?: 0L,
+            videoHeight = bestVideo?.videoHeight ?: 0
+        )
+    }
+
+    // ---------- Komentáre ----------
+
+    private fun unescape(s: String): String = s
+        .replace(Regex("(?i)<br\\s*/?>"), "\n")
+        .replace(Regex("<[^>]+>"), "")
+        .replace("&apos;", "'").replace("&#39;", "'")
+        .replace("&quot;", "\"").replace("&lt;", "<")
+        .replace("&gt;", ">").replace("&amp;", "&")
+
+    private fun pipedComments(base: String, videoId: String): List<Pair<String, String>> {
+        val body = Net.get(base + "/comments/" + Net.enc(videoId)) ?: return emptyList()
         val out = ArrayList<Pair<String, String>>()
         try {
             val arr = JSONObject(body).optJSONArray("comments") ?: return emptyList()
             for (i in 0 until minOf(arr.length(), 50)) {
                 val c = arr.optJSONObject(i) ?: continue
-                val author = c.optString("author")
-                val content = c.optString("content")
-                if (content.isEmpty()) continue
+                val text = unescape(c.optString("commentText"))
+                if (text.isEmpty()) continue
                 val likes = c.optLong("likeCount", 0L)
-                val whenText = c.optString("publishedText")
-                val meta = listOf(whenText, if (likes > 0) "+ $likes" else "")
-                    .filter { it.isNotEmpty() }.joinToString(" · ")
-                out.add(author to if (meta.isEmpty()) content else "$content\n$meta")
+                val meta = listOf(
+                    c.optString("commentedTime"),
+                    if (likes > 0) "+ $likes" else ""
+                ).filter { it.isNotEmpty() }.joinToString(" · ")
+                out.add(c.optString("author") to
+                    if (meta.isEmpty()) text else "$text\n$meta")
             }
         } catch (_: Exception) { }
         return out
+    }
+
+    private fun invComments(base: String, videoId: String): List<Pair<String, String>> {
+        val body = Net.get(base + "/api/v1/comments/" + Net.enc(videoId))
+            ?: return emptyList()
+        val out = ArrayList<Pair<String, String>>()
+        try {
+            val arr = JSONObject(body).optJSONArray("comments") ?: return emptyList()
+            for (i in 0 until minOf(arr.length(), 50)) {
+                val c = arr.optJSONObject(i) ?: continue
+                val content = c.optString("content")
+                if (content.isEmpty()) continue
+                val likes = c.optLong("likeCount", 0L)
+                val meta = listOf(
+                    c.optString("publishedText"),
+                    if (likes > 0) "+ $likes" else ""
+                ).filter { it.isNotEmpty() }.joinToString(" · ")
+                out.add(c.optString("author") to
+                    if (meta.isEmpty()) content else "$content\n$meta")
+            }
+        } catch (_: Exception) { }
+        return out
+    }
+
+    /** Vráti zoznam (autor, text) z prvého funkčného zdroja. */
+    fun comments(videoId: String): List<Pair<String, String>> {
+        val tasks = sources.map { s ->
+            {
+                val list = if (s.piped) pipedComments(s.base, videoId)
+                else invComments(s.base, videoId)
+                list.takeIf { it.isNotEmpty() }
+            }
+        }
+        return race(tasks) ?: emptyList()
     }
 
     /** SponsorBlock segmenty (začiatok s, koniec s, kategória); 404 = žiadne. */
@@ -367,6 +661,55 @@ internal object Invidious {
             }
         } catch (_: Exception) { }
         return out
+    }
+}
+
+/** Reprezentácie streamu v poradí pokusov; pri chybe prehrávača ďalšia. */
+internal enum class StreamRep { MERGED, PROGRESSIVE, HLS, AUDIO }
+
+internal object StreamPlayer {
+    fun reps(info: StreamInfo, videoMode: Boolean): List<StreamRep> {
+        val out = ArrayList<StreamRep>()
+        if (videoMode) {
+            if (info.videoOnlyUrl.isNotEmpty() && info.audioUrl.isNotEmpty()) {
+                out.add(StreamRep.MERGED)
+            }
+            if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
+            if (info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+            if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
+        } else {
+            if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
+            if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
+            if (info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+        }
+        return out
+    }
+
+    private fun httpFactory(): DefaultHttpDataSource.Factory =
+        DefaultHttpDataSource.Factory()
+            .setUserAgent(
+                "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 " +
+                    "(KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"
+            )
+            .setConnectTimeoutMs(8000)
+            .setReadTimeoutMs(15000)
+            .setAllowCrossProtocolRedirects(true)
+
+    private fun progressive(url: String): MediaSource =
+        ProgressiveMediaSource.Factory(httpFactory())
+            .createMediaSource(MediaItem.fromUri(url))
+
+    fun build(info: StreamInfo, rep: StreamRep): MediaSource = when (rep) {
+        StreamRep.MERGED -> MergingMediaSource(
+            progressive(info.videoOnlyUrl), progressive(info.audioUrl)
+        )
+        StreamRep.PROGRESSIVE -> progressive(info.progressiveUrl)
+        StreamRep.AUDIO -> progressive(info.audioUrl)
+        StreamRep.HLS -> HlsMediaSource.Factory(httpFactory())
+            .createMediaSource(
+                MediaItem.Builder().setUri(info.hlsUrl)
+                    .setMimeType(MimeTypes.APPLICATION_M3U8).build()
+            )
     }
 }
 
@@ -467,7 +810,7 @@ internal object Thumbs {
                     val conn = URL(url).openConnection() as HttpURLConnection
                     conn.connectTimeout = 6000
                     conn.readTimeout = 8000
-                    conn.setRequestProperty("User-Agent", "JarvisTV/1.0 (Android)")
+                    conn.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14; Mobile) JarvisTV/1.0")
                     conn.inputStream.use { input ->
                         val opts = BitmapFactory.Options()
                         opts.inSampleSize = 2
@@ -551,6 +894,9 @@ class YouTubeActivity : Activity() {
     private var commentsVisible = true
     private var lastSection = "Domov"
     private var seeking = false
+    private var streamInfo: StreamInfo? = null
+    private var repIndex = 0
+    private var loadGen = 0
 
     private lateinit var navBar: LinearLayout
     private lateinit var headerRow: LinearLayout
@@ -574,6 +920,7 @@ class YouTubeActivity : Activity() {
     private lateinit var subBtn: Button
     private lateinit var playlistBtn: Button
     private lateinit var volumeBtn: Button
+    private lateinit var retryBtn: Button
     private lateinit var commentsColumn: LinearLayout
     private val navButtons = HashMap<String, Button>()
 
@@ -817,6 +1164,10 @@ class YouTubeActivity : Activity() {
             commentsColumn.visibility = if (commentsVisible) View.VISIBLE else View.GONE
         }
         controls.addView(commentsBtn)
+        retryBtn = JarvisUi.button(this, "Skúsiť znova", tv)
+        retryBtn.visibility = View.GONE
+        retryBtn.setOnClickListener { current?.let { playVideo(it) } }
+        controls.addView(retryBtn)
         val controlsScroll = HorizontalScrollView(this)
         controlsScroll.isHorizontalScrollBarEnabled = false
         controlsScroll.addView(controls)
@@ -843,6 +1194,7 @@ class YouTubeActivity : Activity() {
     // ---------- Sekcie / zoznam ----------
 
     private fun showSection(name: String) {
+        loadGen++
         lastSection = name
         player?.pause()
         setFullscreen(false)
@@ -857,7 +1209,10 @@ class YouTubeActivity : Activity() {
         when (name) {
             "Domov" -> {
                 status.text = "Načítavam trendy…"
-                loadAsync({ Invidious.trending() }, "Trendy sa nepodarilo načítať. Skontroluj internet a skús znova.")
+                loadAsync(
+                    { YtSources.trending() },
+                    "Trendy sa nepodarilo načítať. Skontroluj internet a skús znova."
+                ) { showSection("Domov") }
             }
             "Hľadať" -> {
                 status.text = "Zadaj, čo hľadáš."
@@ -886,16 +1241,26 @@ class YouTubeActivity : Activity() {
         if (q.isEmpty()) return
         heading.text = "Hľadať"
         status.text = "Hľadám: $q"
-        loadAsync({ Invidious.search(q) }, "Nič sa nenašlo alebo sú všetky zdroje nedostupné.")
+        loadAsync(
+            { YtSources.search(q) },
+            "Nič sa nenašlo alebo sú všetky zdroje nedostupné."
+        ) { doSearch() }
     }
 
-    private fun loadAsync(fetch: () -> List<YtVideo>, emptyText: String) {
+    private fun loadAsync(
+        fetch: () -> List<YtVideo>,
+        emptyText: String,
+        retry: (() -> Unit)? = null
+    ) {
+        val gen = ++loadGen
+        listColumn.removeAllViews()
         exec.execute {
             val videos = try { fetch() } catch (_: Exception) { emptyList() }
             main.post {
-                if (isDestroyed || isFinishing) return@post
+                if (isDestroyed || isFinishing || gen != loadGen) return@post
+                if (playerScroll.visibility == View.VISIBLE) return@post
                 status.text = if (videos.isEmpty()) emptyText else ""
-                showList(videos, emptyText)
+                showList(videos, emptyText, retry = if (videos.isEmpty()) retry else null)
             }
         }
     }
@@ -904,7 +1269,8 @@ class YouTubeActivity : Activity() {
         videos: List<YtVideo>,
         emptyText: String,
         actionLabel: String? = null,
-        action: (() -> Unit)? = null
+        action: (() -> Unit)? = null,
+        retry: (() -> Unit)? = null
     ) {
         listColumn.removeAllViews()
         if (actionLabel != null && action != null && videos.isNotEmpty()) {
@@ -914,8 +1280,14 @@ class YouTubeActivity : Activity() {
         }
         if (videos.isEmpty()) {
             val t = JarvisUi.label(this, emptyText, 16f, false, JarvisUi.MUTED)
-            t.setPadding(0, JarvisUi.dp(this, 16), 0, 0)
+            t.setPadding(0, JarvisUi.dp(this, 16), 0, JarvisUi.dp(this, 8))
             listColumn.addView(t)
+            if (retry != null) {
+                val b = JarvisUi.button(this, "Skúsiť znova", tv)
+                b.setOnClickListener { retry() }
+                listColumn.addView(b)
+                b.requestFocus()
+            }
             return
         }
         for (v in videos) listColumn.addView(videoCard(v))
@@ -1008,13 +1380,18 @@ class YouTubeActivity : Activity() {
                 showSubscriptions()
             }
             row.addView(remove)
-            row.setOnClickListener {
-                heading.text = name
-                status.text = "Načítavam videá kanála…"
-                loadAsync({ Invidious.channelVideos(id) }, "Videá kanála sa nepodarilo načítať.")
-            }
+            row.setOnClickListener { openChannel(id, name) }
             listColumn.addView(row)
         }
+    }
+
+    private fun openChannel(id: String, name: String) {
+        heading.text = name
+        status.text = "Načítavam videá kanála…"
+        loadAsync(
+            { YtSources.channelVideos(id) },
+            "Videá kanála sa nepodarilo načítať."
+        ) { openChannel(id, name) }
     }
 
     // ---------- Prehrávanie ----------
@@ -1037,7 +1414,17 @@ class YouTubeActivity : Activity() {
             }
 
             override fun onPlayerError(error: PlaybackException) {
-                status.text = "Prehrávanie zlyhalo. Zdroj možno odmietol stream, skús iné video."
+                val info = streamInfo
+                val reps = if (info == null) emptyList()
+                else StreamPlayer.reps(info, videoMode = true)
+                if (info != null && repIndex + 1 < reps.size) {
+                    repIndex++
+                    status.text = "Zdroj zlyhal, skúšam ďalší stream…"
+                    startRep(info, p.currentPosition.coerceAtLeast(0))
+                } else {
+                    status.text = "Prehrávanie zlyhalo. Zdroj možno odmietol stream, skús znova alebo iné video."
+                    retryBtn.visibility = View.VISIBLE
+                }
             }
         })
         player = p
@@ -1061,16 +1448,31 @@ class YouTubeActivity : Activity() {
         LocalJson.pushFront(prefs, "history", v, 100)
         surfaceFrame.requestFocus()
 
+        retryBtn.visibility = View.GONE
+        streamInfo = null
+        repIndex = 0
         exec.execute {
-            val info = Invidious.details(v.id)
-            val segs = Invidious.sponsorSegments(v.id)
+            val segs = YtSources.sponsorSegments(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post
                 segments = segs
-                if (info == null || info.progressiveUrl.isEmpty()) {
+                if (segs.isNotEmpty() && retryBtn.visibility != View.VISIBLE) {
+                    status.text = "SponsorBlock aktívny (${segs.size} úsekov sa preskočí automaticky)."
+                }
+            }
+        }
+        exec.execute {
+            val info = YtSources.details(v.id)
+            main.post {
+                if (isDestroyed || isFinishing || current?.id != v.id) return@post
+                if (info == null || StreamPlayer.reps(info, videoMode = true).isEmpty()) {
                     status.text = "Video sa nepodarilo načítať z dostupných zdrojov. Skús znova o chvíľu."
+                    retryBtn.visibility = View.VISIBLE
+                    retryBtn.requestFocus()
                     return@post
                 }
+                streamInfo = info
+                repIndex = 0
                 if (info.title.isNotEmpty()) titleView.text = info.title
                 if (info.author.isNotEmpty()) authorView.text = info.author
                 if (current != null && info.authorId.isNotEmpty()) {
@@ -1080,18 +1482,12 @@ class YouTubeActivity : Activity() {
                     )
                     refreshLocalButtons()
                 }
-                status.text = if (segs.isNotEmpty()) {
-                    "SponsorBlock aktívny (${segs.size} úsekov sa preskočí automaticky)."
-                } else ""
-                val p = ensurePlayer()
-                p.setMediaItem(MediaItem.fromUri(info.progressiveUrl))
-                p.prepare()
-                p.playWhenReady = true
-                boost.attach(p.audioSessionId)
+                if (segments.isEmpty()) status.text = ""
+                startRep(info, 0L)
             }
         }
         exec.execute {
-            val comments = Invidious.comments(v.id)
+            val comments = YtSources.comments(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post
                 commentsColumn.removeAllViews()
@@ -1111,6 +1507,16 @@ class YouTubeActivity : Activity() {
                 }
             }
         }
+    }
+
+    private fun startRep(info: StreamInfo, positionMs: Long) {
+        val reps = StreamPlayer.reps(info, videoMode = true)
+        val rep = reps.getOrNull(repIndex) ?: return
+        val p = ensurePlayer()
+        p.setMediaSource(StreamPlayer.build(info, rep), positionMs)
+        p.prepare()
+        p.playWhenReady = true
+        boost.attach(p.audioSessionId)
     }
 
     private fun togglePlay() {

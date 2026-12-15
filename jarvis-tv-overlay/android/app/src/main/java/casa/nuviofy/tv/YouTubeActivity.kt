@@ -799,11 +799,11 @@ internal object YtSources {
         } ?: parts.firstOrNull { it.progressiveUrl.isNotEmpty() })
             ?.progressiveUrl ?: ""
         val bestAudio = parts.filter { it.audioUrl.isNotEmpty() }
-            .maxWithOrNull(compareBy<StreamInfo> { -prio(it.origin) }
-                .thenBy { it.audioBitrate })
+            .sortedWith(compareBy<StreamInfo> { prio(it.origin) }
+                .thenByDescending { it.audioBitrate }).firstOrNull()
         val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
-            .maxWithOrNull(compareBy<StreamInfo> { -prio(it.origin) }
-                .thenBy { it.videoHeight })
+            .sortedWith(compareBy<StreamInfo> { prio(it.origin) }
+                .thenByDescending { it.videoHeight }).firstOrNull()
         val hls = parts.firstOrNull { it.hlsUrl.startsWith("http") }?.hlsUrl ?: ""
         if (progressive.isEmpty() && bestAudio == null &&
             bestVideo == null && hls.isEmpty()

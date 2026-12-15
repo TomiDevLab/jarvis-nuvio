@@ -1,4 +1,4 @@
-name: Top 10 Addon Daily Refresh
+name: Catalog Addon Daily Refresh
 
 # Daily: regenerate the static Top 10 by country addon (JustWatch
 # popularity, not Netflix ranking) and publish it to the `addons` branch,
@@ -42,17 +42,19 @@ jobs:
           import json, pathlib, sys
           root = pathlib.Path("top10")
           countries = ["SK", "CZ", "CH", "DE", "AT", "PL", "HU", "GB", "US"]
+          total = 0
           for code in countries:
               manifest = json.loads((root / code / "manifest.json").read_text())
               assert manifest["catalogs"], code
-              for kind, cat in (("movie", "top10_movies"), ("series", "top10_series")):
-                  data = json.loads((root / code / "catalog" / kind / f"{cat}.json").read_text())
-                  metas = data["metas"]
-                  if len(metas) != 10:
-                      sys.exit(f"{code} {cat}: expected 10 items, got {len(metas)}")
+              for cat in manifest["catalogs"]:
+                  data = json.loads((root / code / "catalog" / cat["type"] / f"{cat['id']}.json").read_text())
+                  metas = data["metas"]; total += 1
+                  need = 10 if cat["id"].startswith("top10") else 3
+                  if len(metas) < need:
+                      sys.exit(f"{code} {cat['id']}: expected >={need}, got {len(metas)}")
                   for m in metas:
                       assert m["id"].startswith("tt") and m["name"] and m["poster"], (code, m)
-          print("all catalogs valid: 9 countries x 10 films + 10 series")
+          print(f"all {total} catalogs valid")
           PY
 
       - name: Publish to addons branch if data changed
@@ -69,10 +71,6 @@ jobs:
           git push origin HEAD:addons
           # jsDelivr caches branch files; purge manifests/catalogs so the
           # fresh Top 10 shows up immediately instead of hours later.
-          for code in SK CZ CH DE AT PL HU GB US; do
-            for f in "top10/$code/manifest.json" \
-                     "top10/$code/catalog/movie/top10_movies.json" \
-                     "top10/$code/catalog/series/top10_series.json"; do
-              curl -s "https://purge.jsdelivr.net/gh/TomiDevLab/jarvis-nuvio@addons/$f" > /dev/null || true
-            done
+          find top10 -name manifest.json -o -path '*/catalog/*/*.json' | while read -r f; do
+            curl -s "https://purge.jsdelivr.net/gh/TomiDevLab/jarvis-nuvio@addons/$f" > /dev/null || true
           done

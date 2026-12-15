@@ -1657,7 +1657,7 @@ class YouTubeActivity : Activity() {
 
             override fun onPlayerError(error: PlaybackException) {
                 Log.w("jarvis-yt", "error id=${current?.id} rep=$repIndex " +
-                    "code=${error.errorCode} ${error.message}")
+                    "code=${error.errorCode} ${error.message} cause=${error.cause}")
                 val info = streamInfo
                 val reps = if (info == null) emptyList()
                 else StreamPlayer.reps(info, videoMode = true)
@@ -1757,6 +1757,9 @@ class YouTubeActivity : Activity() {
     private fun startRep(info: StreamInfo, positionMs: Long) {
         val reps = StreamPlayer.reps(info, videoMode = true)
         val rep = reps.getOrNull(repIndex) ?: return
+        Log.i("jarvis-yt", "play id=${current?.id} rep=$rep hosts=" +
+            listOf(info.videoOnlyUrl, info.audioUrl, info.progressiveUrl, info.hlsUrl)
+                .joinToString(",") { u -> try { java.net.URI(u).host ?: "?" } catch (_: Exception) { "?" } })
         val p = ensurePlayer()
         p.setMediaSource(StreamPlayer.build(info, rep), positionMs)
         p.prepare()

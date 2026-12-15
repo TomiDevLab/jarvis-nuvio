@@ -332,7 +332,7 @@ jobs:
   release:
     name: GitHub Release
     needs: build
-    if: ${{ startsWith(github.ref, 'refs/tags/') || inputs.publish_release }}
+    if: ${{ startsWith(github.ref, 'refs/tags/') || inputs.publish_release || github.event_name == 'push' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

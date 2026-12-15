@@ -91,7 +91,7 @@ else
   key 4 3; shot 10-home-again 1
   # Play stream selection via QA test addon
   key 20 2; key 23 6; shot 10b-test-detail 2
-  key 23 12; shot 10c-test-play 2; alive test-play
+  key 23 25; shot 10c-test-play 2; alive test-play
   key 4 3; key 4 3; shot 10d-test-back 1
   # Side menu: Left to open, Down through items screenshotting
   key 21 2; shot 11-menu 1

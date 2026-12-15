@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.graphics.Color
 import android.os.Bundle
+import android.util.Log
 import android.os.Handler
 import android.os.Looper
 import android.text.TextUtils
@@ -521,6 +522,7 @@ class MusicActivity : Activity() {
             }
 
             override fun onPlayerError(error: PlaybackException) {
+                Log.w("jarvis-yt", "music error id=${current?.id} code=${error.errorCode} ${error.message}")
                 val info = stream
                 val reps = if (info == null) emptyList()
                 else StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO)

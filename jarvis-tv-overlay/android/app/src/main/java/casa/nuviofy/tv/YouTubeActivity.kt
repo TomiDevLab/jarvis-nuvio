@@ -923,9 +923,10 @@ internal object StreamPlayer {
 
     private fun httpFactory(): DefaultHttpDataSource.Factory =
         DefaultHttpDataSource.Factory()
+            // googlevideo URL z IOS Innertube klienta: rovnaký UA ako
+            // pri extrakcii (range 206 overené), iný UA vie dostať 403.
             .setUserAgent(
-                "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 " +
-                    "(KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"
+                "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_2 like Mac OS X;)"
             )
             .setConnectTimeoutMs(8000)
             .setReadTimeoutMs(15000)
@@ -1655,6 +1656,8 @@ class YouTubeActivity : Activity() {
             }
 
             override fun onPlayerError(error: PlaybackException) {
+                Log.w("jarvis-yt", "error id=${current?.id} rep=$repIndex " +
+                    "code=${error.errorCode} ${error.message}")
                 val info = streamInfo
                 val reps = if (info == null) emptyList()
                 else StreamPlayer.reps(info, videoMode = true)

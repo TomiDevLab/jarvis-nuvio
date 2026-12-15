@@ -338,7 +338,7 @@ jobs:
               DIGEST=$("$APKSIGNER" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
               echo "$apk cert $DIGEST"
               if [ "$SIGNED" = "true" ] && [ -z "${{ secrets.JARVIS_TV_KEYSTORE_BASE64 }}" ]; then
-                [ "$DIGEST" = "e2c9a67239c6297fb28a28b72a088ad32cff8aeb94e0157b02d22ee7aeb5cbd8" ] || { echo "::error::$apk signing cert changed"; exit 1; }
+                [ "$DIGEST" = "d7b678be1e05dc060052ee80a9f3edca3c8dfa2f2f11a77036aed2624a087f20" ] || { echo "::error::$apk signing cert changed"; exit 1; }
               fi
               "$AAPT2" dump badging "$apk" | head -1 | grep -q "package: name='com.tomidevlab.jarvis'" || { echo "::error::$apk wrong package"; exit 1; }
               badging="$("$AAPT2" dump badging "$apk" | grep -E "^(package|native-code):" | tr '\n' ' ')"

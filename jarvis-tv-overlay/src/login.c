@@ -46,7 +46,8 @@ static int modo, foco, focoQr;
 static int campoAberto = -1;
 static char email[TECLADO_LONGO + 1], senha[TECLADO_LONGO + 1];
 static char aviso[160];          // erro local ("preencha..."), traduzido no desenho
-static float animFoco[LE_N], animFocoQr[4];
+static float animFoco[LE_N], animFocoQr[5];
+static int convidado;  // Jarvis guest mode: catalogs without an account
 static int esperando;            // e-mail request sent, response not back yet
 static int senhaVisivel;         // "Mostrar" na senha (campo e modal)
 
@@ -66,10 +67,11 @@ static int qrTemRetry(void) {
 }
 // Jarvis: while waiting, buttons are Copy code / Open link / E-mail.
 static int qrN(void) {
-  if (!nuvem_pronta()) return 0;
-  if (sessao_estado() == SES_AGUARDANDO) return 3;
-  return qrTemRetry() ? 2 : 1;
+  if (!nuvem_pronta()) return 1;  // guest still works without a server
+  if (sessao_estado() == SES_AGUARDANDO) return 4;
+  return qrTemRetry() ? 3 : 2;
 }
+static int qrConvidado(void) { return qrN() - 1; }
 static int qrEmail(void) {
   if (sessao_estado() == SES_AGUARDANDO) return 2;
   return qrTemRetry() ? 1 : 0;
@@ -188,7 +190,7 @@ static void gerarTexQr(const char *texto) {
 void login_iniciar(void) {
   animBotao = 0.0f;
   pulso = 0.0f;
-  modo = LG_QR; foco = LE_EMAIL; focoQr = 0; campoAberto = -1; aviso[0] = 0; esperando = 0;
+  modo = LG_QR; foco = LE_EMAIL; focoQr = 0; convidado = 0; campoAberto = -1; aviso[0] = 0; esperando = 0;
   senhaVisivel = 0;
   apagarTexto(senha, sizeof senha);
   // Requests the code RIGHT AWAY, without waiting for OK: the person who has just installed the app has nothing to decide on this screen, and an "entrar"
@@ -221,6 +223,7 @@ void login_evento(const SDL_Event *e) {
   else if (k == SDLK_DOWN && focoQr + 1 < qrN()) focoQr++;
   else if (ok && qrN()) {
     if (focoQr >= qrN()) focoQr = qrN() - 1;
+    if (focoQr == qrConvidado()) { convidado = 1; return; }
     if (sessao_estado() == SES_AGUARDANDO && focoQr == 0) {
       SDL_SetClipboardText(codigoLogin()); return;
     }
@@ -271,7 +274,7 @@ void login_atualizar(float dt, Uint32 agora) {
   for (i = 0; i < LE_N; i++)
     animFoco[i] = anim_mola(animFoco[i], modo == LG_EMAIL && foco == i && !teclado_aberto() ? 1.0f : 0.0f,
                             dt, NV_MOLA_FOCO);
-  for (i = 0; i < 4; i++)
+  for (i = 0; i < 5; i++)
     animFocoQr[i] = anim_mola(animFocoQr[i], modo == LG_QR && focoQr == i ? 1.0f : 0.0f, dt, NV_MOLA_FOCO);
 }
 
@@ -399,6 +402,8 @@ void login_desenhar(Uint32 agora) {
     linhaCentrada(TXT_BODY,
                   "Quem gerou o .ipk precisa informar a URL e a chave do projeto.",
                   176, 178, 186, y + 62.0f, 1.0f);
+    pilula(NV_TELA_W * 0.5f, y + 150.0f, LG_EMAIL_PILL_W, "Pokračovať bez účtu",
+           animFocoQr[0], 1.0f, ptFocoQr, 0);
     return;
   }
 
@@ -407,6 +412,8 @@ void login_desenhar(Uint32 agora) {
       linhaCentrada(TXT_HEADLINE, "Preparando o código…", 210, 212, 220, y, 1.0f);
       pilula(NV_TELA_W * 0.5f, y + 110.0f, LG_EMAIL_PILL_W, "Entrar com e-mail e senha",
              animFocoQr[0], 1.0f, ptFocoQr, 0);
+      pilula(NV_TELA_W * 0.5f, y + 110.0f + LG_PILL_H + 24.0f, LG_EMAIL_PILL_W,
+             "Pokračovať bez účtu", animFocoQr[1], 1.0f, ptFocoQr, 1);
       break;
 
     case SES_AGUARDANDO: {
@@ -457,6 +464,9 @@ void login_desenhar(Uint32 agora) {
       y += LG_PILL_H + 24.0f;
       pilula(NV_TELA_W * 0.5f, y, LG_EMAIL_PILL_W, "Entrar com e-mail e senha",
              animFocoQr[2], 1.0f, ptFocoQr, 2);
+      y += LG_PILL_H + 24.0f;
+      pilula(NV_TELA_W * 0.5f, y, LG_EMAIL_PILL_W, "Pokračovať bez účtu",
+             animFocoQr[3], 1.0f, ptFocoQr, 3);
       break;
     }
 
@@ -479,9 +489,11 @@ void login_desenhar(Uint32 agora) {
              animFocoQr[0], animBotao, ptFocoQr, 0);
       pilula(NV_TELA_W * 0.5f, y + LG_PILL_H + 24.0f, LG_EMAIL_PILL_W, "Entrar com e-mail e senha",
              animFocoQr[1], animBotao, ptFocoQr, 1);
+      pilula(NV_TELA_W * 0.5f, y + 2.0f * (LG_PILL_H + 24.0f), LG_EMAIL_PILL_W,
+             "Pokračovať bez účtu", animFocoQr[2], animBotao, ptFocoQr, 2);
       break;
     }
   }
 }
 
-int login_concluido(void) { return sessao_logada(); }
+int login_concluido(void) { return sessao_logada() || convidado; }

@@ -375,7 +375,8 @@ jobs:
   release:
     name: GitHub Release
     needs: build
-    if: ${{ startsWith(github.ref, 'refs/tags/') || inputs.publish_release || github.event_name == 'push' }}
+    # Publish only after QA visual verification: tag or manual dispatch, never plain push.
+    if: ${{ startsWith(github.ref, 'refs/tags/') || inputs.publish_release }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

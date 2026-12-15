@@ -1,0 +1,186 @@
+# Jarvis QA: x86_64 emulator variant, phone portrait + TV landscape,
+# screenshots of every screen pushed to qa-shots-<mode> branches.
+name: Jarvis QA (emulator)
+"on":
+  workflow_dispatch:
+  push:
+    branches: [dev]
+    paths:
+      - "jarvis-tv-overlay/**"
+      - "qa/**"
+      - ".github/workflows/jarvis-qa.yml"
+permissions:
+  contents: write
+concurrency:
+  group: jarvis-qa-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  NDK_VERSION: "27.2.12479018"
+  NUVIO_APK_LITE: "1"
+  NUVIO_P2P_MOTOR: "none"
+  NUVIO_RUST_MKVCORE: "0"
+jobs:
+  build-x86:
+    name: Build x86_64 QA APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: overlay-repo }
+      - uses: actions/checkout@v4
+        with:
+          repository: jyan1992/nuviofy
+          ref: a8d4563873a8ce289c4db953f4990707ba878c7a
+          path: upstream-src
+      - name: Assemble + patch to x86_64 only (QA variant)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp -a upstream-src/. .
+          cp -a overlay-repo/jarvis-tv-overlay/. .
+          cp overlay-repo/keystore/livetv-fork.jks ./jarvis-fork.jks
+          cp -a overlay-repo/qa ./qa
+          base64 -d jarvis-assets/ic_launcher.png.b64 > android/app/src/main/res/mipmap-nodpi/ic_launcher.png
+          base64 -d jarvis-assets/banner.png.b64 > android/app/src/main/res/drawable-nodpi/banner.png
+          rm -rf upstream-src overlay-repo jarvis-assets
+          python3 - <<'PY'
+          import pathlib
+          p = pathlib.Path('tools/android.sh'); s = p.read_text()
+          s = s.replace('for abi in arm64-v8a armeabi-v7a; do', 'for abi in x86_64; do')
+          s = s.replace('ffmpeg-android.sh "$FFMPEG_AAR" arm64-v8a armeabi-v7a',
+                        'ffmpeg-android.sh "$FFMPEG_AAR" x86_64')
+          s = s.replace('for pair in armeabi-v7a:armv7 arm64-v8a:arm64; do',
+                        'for pair in x86_64:x86_64; do')
+          s = s.replace('ABIS=(arm64-v8a armeabi-v7a)', 'ABIS=(x86_64)')
+          s = s.replace('*-lite-arm64*.apk) ABIS=(arm64-v8a);;',
+                        '*-lite-arm64*.apk) ABIS=(arm64-v8a);; *-lite-x86_64*.apk) ABIS=(x86_64);;')
+          p.write_text(s)
+          g = pathlib.Path('android/app/build.gradle.kts'); t = g.read_text()
+          t = t.replace('include("armeabi-v7a", "arm64-v8a")', 'include("x86_64")')
+          g.write_text(t)
+          print('patched')
+          PY
+          grep -n "x86_64" tools/android.sh android/app/build.gradle.kts | head
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - name: Android SDK packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" "platform-tools" "platforms;android-35" "build-tools;35.0.0" \
+            "ndk;${NDK_VERSION}" "cmake;3.22.1"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/${NDK_VERSION}" >> "$GITHUB_ENV"
+      - name: Host tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            build-essential python3 unzip zip file pkg-config perl nasm yasm ffmpeg
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/nuvio-android
+          key: nuvio-android-qa-x86-${{ hashFiles('tools/android/deps.sh', 'tools/android/ffmpeg-android.sh') }}
+          restore-keys: nuvio-android-
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-qa-${{ hashFiles('android/**/*.gradle.kts') }}
+          restore-keys: gradle-
+      - name: local.properties (public discovery backend)
+        shell: bash
+        run: |
+          set -euo pipefail
+          DISCOVERY=$(curl -fsSL --max-time 30 https://api.nuvio.tv/.well-known/nuvio)
+          URL=$(printf '%s' "$DISCOVERY" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("backend_url",""))')
+          KEY=$(printf '%s' "$DISCOVERY" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("publishable_key",""))')
+          case "$URL" in http://*|https://*) ;; *) URL="https://$URL";; esac
+          umask 077
+          printf 'NUVIO_SUPABASE_URL=%s\nNUVIO_SUPABASE_ANON_KEY=%s\nTV_LOGIN_WEB_BASE_URL=https://nuvio.tv/tv-login\n' \
+            "$URL" "$KEY" > local.properties
+      - name: Native deps x86_64
+        run: bash tools/android/deps.sh x86_64
+      - name: Build QA APK (signed, stable key)
+        shell: bash
+        env:
+          NUVIO_KEYSTORE_PASS: livetvfork
+          NUVIO_KEY_ALIAS: livetv
+          NUVIO_KEY_PASS: livetvfork
+        run: |
+          set -euo pipefail
+          cp ./jarvis-fork.jks "$RUNNER_TEMP/jarvis-tv-release.keystore"
+          export NUVIO_KEYSTORE="$RUNNER_TEMP/jarvis-tv-release.keystore"
+          tools/android.sh --release-only 2>&1 | tee build.log
+          ls -lh build/android/*.apk
+          mkdir -p qa-dist
+          cp build/android/Nuvio-*-android-lite-x86_64.apk qa-dist/JarvisTV-x86_64-qa.apk
+          cp -a qa qa-dist/qa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-qa-apk
+          path: qa-dist
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jarvis-qa-build-log
+          path: build.log
+          if-no-files-found: ignore
+          retention-days: 7
+
+  emulator:
+    name: QA ${{ matrix.mode }}
+    needs: build-x86
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { mode: phone, profile: pixel_6 }
+          - { mode: tv, profile: tv_1080p }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: jarvis-qa-apk, path: qa-dist }
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+            | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run QA on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: ${{ matrix.profile }}
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash qa-dist/qa/qa.sh ${{ matrix.mode }} qa-dist/JarvisTV-x86_64-qa.apk qa-shots-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jarvis-qa-shots-${{ matrix.mode }}
+          path: qa-shots-${{ matrix.mode }}
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Push screenshots to branch (retrievable without auth)
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          cd qa-shots-${{ matrix.mode }} || exit 0
+          git init -q -b qa-shots-${{ matrix.mode }}
+          git config user.name "Jarvis QA"
+          git config user.email "qa@localhost"
+          git add -A
+          git commit -qm "QA ${{ matrix.mode }} run ${{ github.run_id }} sha ${{ github.sha }}" || exit 0
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" \
+            "qa-shots-${{ matrix.mode }}:qa-shots-${{ matrix.mode }}"

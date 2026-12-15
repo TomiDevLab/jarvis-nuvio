@@ -23,7 +23,7 @@ val (vx, vy, vz) = versao.split(".").map { it.toInt() }
 
 android {
     namespace = "casa.nuviofy.tv"
-    compileSdk = 35
+    compileSdk = 36  // Jarvis: OpenTune (Music) modules compile against 36; targetSdk stays 35
     ndkVersion = "27.2.12479018"
 
     defaultConfig {
@@ -133,7 +133,26 @@ val copiaSdlJava = tasks.register<Copy>("copiaSdlJava") {
 }
 tasks.named("preBuild") { dependsOn(copiaSdlJava) }
 
+// Music (OpenTune): InnerTubeX's AAR metadata demands compileSdk 37 while
+// the app compiles against 36 (targetSdk stays 35). Skip only the
+// AAR-metadata/lint-vital checks, same as the OpenTune modules and the old
+// host app do.
+tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") }
+    .configureEach { enabled = false }
+tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }
+
 dependencies {
+    // Music: complete OpenTune embedded as libraries (tools/opentune.py
+    // copies app/tv/core/shared from the repo's opentune/ subtree at
+    // assemble time). :core is direct because JarvisApplication and the
+    // MusicActivity router compile against it; Coil versions match
+    // :opentune-app's so Gradle deduplicates to one copy.
+    implementation(project(":opentune-app"))
+    implementation(project(":opentune-tv"))
+    implementation(project(":core"))
+    implementation("io.coil-kt.coil3:coil-compose:3.0.4")
+    implementation("io.coil-kt.coil3:coil-network-okhttp:3.0.4")
+    implementation("io.coil-kt.coil3:coil-svg:3.0.4")
     // Video (NvPlayer.kt, de outro agente): Media3 ExoPlayer.
     implementation("androidx.media3:media3-exoplayer:1.8.0")
     implementation("androidx.media3:media3-exoplayer-hls:1.8.0")

@@ -434,6 +434,15 @@ static AnimBorda bordaFil[MAX_FIL];
 static AnimBorda bordaPag;
 static float bordaX(int r) { return (r >= 0 && r < MAX_FIL) ? bordaFil[r].x : 0.0f; }
 static int sair = 0, pedidoAbrir = 0, pedidoTocar = 0, pedidoMenu = 0;
+// Jarvis (2026-12-15): NO TOP HERO BANNER, on mobile or TV. Home starts
+// directly with the rows/catalogs: no hero title, backdrop or Details
+// button, whatever heroSectionEnabled says in Settings. Every layout,
+// focus, touch and drawing decision that used to ask the setting asks
+// this instead, so the existing hero-off paths (rows reflowed to the
+// top, focus on the first row) are the only ones that can run. The
+// per-row stage/split styles (FILEIRA_PALCO/HEROI_DIVIDIDO) are rows,
+// not the banner, and stay as the person chose them.
+static int heroLigado(void) { return 0; }
 // Casa (07/12/2026): Nuviofy hero buttons (mockup D). With a title in progress there are two,
 // "Resume SxEy" (0) and "Details" (1); otherwise only "Details". heroBotao is the lit one.
 static int heroBotao = 0;
@@ -463,7 +472,7 @@ static float okDip = 1.0f;   // escala do card sob o OK apertado (pressdip.h)
 // base, catId, cards and horizontal scroll), and the highlight has none of that.
 // It has one item at a time and it occupies the screen. A state bit next to the
 // focus describes better what the screen does: there is a step ABOVE row 0.
-static int focoHero = 1;
+static int focoHero = 0;   // Jarvis: no hero step above row 0
 // When the last key was seen. The highlight carousel only moves after the control
 // becomes STILL: with the highlight in focus there is a counter on screen ("3 / 10")
 // and an art the person chose. Swapping under it every seven seconds reads as the
@@ -966,21 +975,26 @@ static float heroVisivelToque(void) {
 
 // Where the row IN FOCUS anchors its title. It is also the reference for the fading of the ones above (the `fade` of home_desenhar).
 static float topoFileiras(void) {
-  int heroOn = ajustes_hero_ligado();
-  if (homeRetratoTelefone() && !heroOn) return ANC(NV_DIN_TOPO_FIL);
+  int heroOn = heroLigado();
+  if (!heroOn)
+    return ANC(layoutHome() == HOME_LAYOUT_PADRAO ? NV_DIN_TOPO_FIL - 10.0f
+                                                   : NV_DIN_TOPO_FIL);
   switch (layoutHome()) {
-    case HOME_LAYOUT_PADRAO:
-      return ANC(heroOn ? NV_PAD_TOPO_FIL : NV_DIN_TOPO_FIL - 10.0f);
+    case HOME_LAYOUT_PADRAO:   return ANC(NV_PAD_TOPO_FIL);
     case HOME_LAYOUT_DINAMICA: return ANC(NV_DIN_TOPO_FIL);
     default:                   return shelfTop();
   }
 }
 // Nothing of a row is drawn above this (gfx_recorte): Moderna lets the rows rise 96 px over the art; Padrao cuts flush with the banner, so the row that leaves does NOT pass over it; Dinamica does not cut: the row vanishes by the fade and the highlight has already risen.
 static float corteFileiras(void) {
-  if (homeRetratoTelefone() && !ajustes_hero_ligado()) return 132.0f;
+  // Jarvis, no hero: only the phone top bar reserves a cut; on TV the rows
+  // fade above the focused one (alfaFileiraHome), as Padrao/Dinamica did.
+  if (!heroLigado()) return (homeRetratoTelefone() || heroCompactoTelefone())
+                              ? 132.0f : 0.0f;
+  if (homeRetratoTelefone()) return 132.0f;
 #ifdef NV_TOUCH_UI
   if (heroCompactoTelefone() && toqueLivreY) {
-    if (!ajustes_hero_ligado()) return 132.0f;
+    if (!heroLigado()) return 132.0f;
     if (layoutHome() == HOME_LAYOUT_PADRAO)
       return fmaxf(132.0f, ANC(NV_PAD_BANNER_Y + NV_PAD_BANNER_H + 8.0f) - scrollY);
     if (layoutHome() == HOME_LAYOUT_DINAMICA) return 132.0f;
@@ -989,15 +1003,15 @@ static float corteFileiras(void) {
 #endif
   switch (layoutHome()) {
     case HOME_LAYOUT_PADRAO:
-      return ajustes_hero_ligado() ? ANC(NV_PAD_BANNER_Y + NV_PAD_BANNER_H + 8.0f) : 0.0f;
+      return heroLigado() ? ANC(NV_PAD_BANNER_Y + NV_PAD_BANNER_H + 8.0f) : 0.0f;
     case HOME_LAYOUT_DINAMICA: return 0.0f;
     default:                   return ANC(shelfTopRaw() - (heroCompactoTelefone() ? 0.0f : 96.0f));
   }
 }
 // How far the rows GO DOWN with the focus on the highlight (the scroll is worth less than this). Padrao: nothing; the banner already shows the whole highlight and row 0 stays where it is. Dinamica: the distance between "first row peeking" and "row in focus", which is how much the highlight rises when going down.
 static float empurraHero(void) {
-  int heroOn = ajustes_hero_ligado();
-  if (homeRetratoTelefone() && !heroOn) return 0.0f;
+  int heroOn = heroLigado();
+  if (!heroOn) return 0.0f;
   switch (layoutHome()) {
     case HOME_LAYOUT_PADRAO:   return 0.0f;
     case HOME_LAYOUT_DINAMICA: return heroOn ? repousoFileirasDin() - ANC(NV_DIN_TOPO_FIL) : 0.0f;
@@ -2207,7 +2221,7 @@ static int toqueHeroValido(void) {
 
 static void toqueHeroAtualizar(float dt, Uint32 agora, int oculto, int reduzido) {
   if (!toqueHero.estado) return;
-  if (!telefoneui_ativo() || oculto || !ajustes_hero_ligado() || !toqueHeroValido()) {
+  if (!telefoneui_ativo() || oculto || !heroLigado() || !toqueHeroValido()) {
     toqueHeroCancelar(); return;
   }
   heroUltTecla = agora;
@@ -2234,7 +2248,7 @@ static void toqueHeroAtualizar(float dt, Uint32 agora, int oculto, int reduzido)
 static int toqueHeroRolar(const PonteiroRolagem *e) {
   if (!telefoneui_ativo()) { toqueHeroCancelar(); return 0; }
   if (e->fase == PONT_ROL_INICIO) {
-    if (e->eixoY || toqueHero.estado || !ajustes_hero_ligado() ||
+    if (e->eixoY || toqueHero.estado || !heroLigado() ||
         heroVisivelToque() <= .25f || detail_aberto() || player_aberto() ||
         e->x < homeConteudoX() || e->x >= NV_TELA_W ||
         e->y < fmaxf(0.0f, heroArteRect.y) ||
@@ -2590,7 +2604,7 @@ static int posAplicarTabela(const HomePos *t, int n,
     int primeira = primeiraFileiraNavegavel();
     foco.fileira = primeira >= 0 ? primeira : 0;
     foco.coluna = 0;
-    if (primeira < 0) focoHero = 1;
+    if (primeira < 0) focoHero = 0;   // Jarvis: no hero to land on
   }
   return achou;
 }
@@ -2642,10 +2656,9 @@ int home_iniciar(const char *dirArte) {
   if (!nBd) { printf("home: nenhum backdrop em %s\n", dirArte); return 0; }
   if (!nPst) { printf("home: sem posters retrato, Top 10 usara backdrop\n"); }
 
-  // HOME OPENS ON THE HIGHLIGHT. This is where the note lived saying the hero is informative and navigation starts
-  // on the first row. It stopped being true: it receives focus, moves sideways and has a button. Row 0 remains the
-  // first step BELOW it, and posAplicarTabela turns this state off when there is a position from yesterday to restore.
-  focoHero = 1;
+  // Jarvis: HOME OPENS ON THE FIRST ROW. There is no highlight above it
+  // (heroLigado), so D-pad/touch start on the catalogs themselves.
+  focoHero = 0;
   int cols[MAX_FIL];
   for (int i = 0; i < nFileiras; i++)
     cols[i] = fileiras[i].n + (fileiras[i].verTudo ? 1 : 0);
@@ -2843,16 +2856,17 @@ static void home_evento_(const SDL_Event *e) {
     //   1. Outside the top-left corner, Back GOES UP to it. It is the "go back one level" gesture the owner already expects, and
     //      it covers the most common case (in the middle of home and wanting to go back to the top).
     //   2. Already in the corner, the first Back only ASKS, for 3 s. Only the second one within the window exits.
-    if (!focoHero) {
-      // The top-left corner has become the HIGHLIGHT: going up to row 0 and stopping there would leave an invisible step between
-      // "the top" and "the real top", and the second Back would close the app with the person thinking there was still somewhere
-      // to go up to.
-      focoHero = 1;
-      foco.fileira = 0;
-      foco.coluna = 0;
-      foco.colunaLembrada[0] = 0;
-      sairPerguntadoEm = 0;
-      return;
+    { // Jarvis: the top-left corner is the first card of the first row;
+      // there is no highlight step above it.
+      int primeira = primeiraFileiraNavegavel();
+      if (primeira >= 0 && (focoHero || foco.fileira != primeira || foco.coluna != 0)) {
+        focoHero = 0;
+        foco.fileira = primeira;
+        foco.coluna = 0;
+        foco.colunaLembrada[primeira] = 0;
+        sairPerguntadoEm = 0;
+        return;
+      }
     }
     // Casa (07/12/2026): on the Movies/Series tab, Back at the top goes to Home, never out.
     if (homeFiltroTipo()) {
@@ -2951,7 +2965,7 @@ static void home_evento_(const SDL_Event *e) {
   }
   else if (k == SDLK_DOWN)  focoVertical(1);
   else if (k == SDLK_UP && !focoVertical(-1)) {
-    if (ajustes_hero_ligado() && cat_n() > 0) focoHero = 1;
+    if (heroLigado() && cat_n() > 0) focoHero = 1;
     else if (ajustes_menu_topo()) pedidoMenu = 1;
   }
 }
@@ -2977,7 +2991,7 @@ static int assinaturaPrefs(void) {
        // another one in Settings re-assembles the list on return.
        | (ajustes_home_layout() << 8)
        // Turning the highlight on or off decides whether the first row becomes the showcase (vitrineNaPrimeira).
-       | (ajustes_hero_ligado() ? 1 << 12 : 0)
+       | (heroLigado() ? 1 << 12 : 0)
        | (ajustes_ocultar_filmes_vistos() ? 1 << 13 : 0)
        | (ajustes_bib_home() ? 1 << 14 : 0);
 }
@@ -2993,7 +3007,7 @@ static int assinaturaPrefs(void) {
 // was the only one on Automatic that did not come out like the others. Whoever wants the showcase there
 // chooses "Paisagem grande" in the row style.
 static int vitrineNaPrimeira(void) {
-  return ajustes_home_layout() == HOME_LAYOUT_DINAMICA || !ajustes_hero_ligado();
+  return ajustes_home_layout() == HOME_LAYOUT_DINAMICA;   // Jarvis: no showcase strip either
 }
 
 // --- DINAMICA: THE SHAPE OF EACH ROW COMES FROM WHAT IT IS ------------------------
@@ -3715,7 +3729,7 @@ void home_ir_topo(void) {
   toqueHomeLimpar();
   toqueHeroCancelar();
 #endif
-  focoHero = 1;
+  focoHero = 0;   // Jarvis: top = first row, there is no hero above it
   foco.fileira = 0;
   foco.coluna = 0;
   memset(foco.colunaLembrada, 0, sizeof foco.colunaLembrada);
@@ -4174,7 +4188,7 @@ static void home_atualizar_(float dt, Uint32 agora) {
     if (layoutHome() == HOME_LAYOUT_DINAMICA) alvoY = dinRolagemCentrada(r, alvoY);
   }
   { // Casa (07/12/2026): Nuviofy, focus on the rows: they rise under the hero synopsis.
-    float sobe = (ajustes_home_nuviofy() && layoutHome() == HOME_LAYOUT_MODERNA &&
+    float sobe = (heroLigado() && ajustes_home_nuviofy() && layoutHome() == HOME_LAYOUT_MODERNA &&
                   !focoHero) ? ANC(NV_NUV_SHELF_SOBE) : 0.0f;
     alvoY += sobe;
     nuvSubida = anim_mola2_reduzida(&nuvSubidaVel, nuvSubida, sobe, dt, NV_MOLA2_SCROLL, motionReduzido);
@@ -4280,7 +4294,7 @@ static const char *dinArteDaCor(void) {
   const Fileira *f;
   int idx, deitado;
   if (dinColArte[0] && dinColAlfa > 0.3f) return dinColArte;   // colecao em foco
-  if (ajustes_hero_ligado()) return arte_por_identidade(heroAtual, 2);
+  if (heroLigado()) return arte_por_identidade(heroAtual, 2);
   if (foco.fileira < 0 || foco.fileira >= nFileiras) return NULL;
   f = &fileiras[foco.fileira];
   if (f->tipo == FILEIRA_SOCIAL || f->tipo == FILEIRA_CATALOGOS) return NULL;
@@ -4319,7 +4333,7 @@ static void dinArteColecao(float dt) {
     dinColAlfa = reduz ? 1.0f : dinColAlfa + dt * 3.0f;
     if (dinColAlfa > 1.0f) dinColAlfa = 1.0f;
   } else dinColAlfa = 0.0f;
-  if (dinColArte[0] && dinColAlfa > 0.004f) {
+  if (heroLigado() && dinColArte[0] && dinColAlfa > 0.004f) {   // Jarvis: no banner art
     GLuint t = tex_obter_hero(dinColArte);
     if (t) {
       GfxRect r = { 0.0f, 0.0f, NV_TELA_W, DIN_COL_H };
@@ -4393,7 +4407,7 @@ float home_topo_fracao(void) {
   // Top bar (#461): only with the focus on the highlight, like the pill on the scrolled page.
   // Casa (07/12/2026): in Nuviofy the tabs stay on screen, as in mockup D.
   if (ajustes_home_nuviofy()) return 1.0f;
-  if (ajustes_home_layout() != HOME_LAYOUT_DINAMICA) return ajustes_menu_topo() ? (float)focoHero : 1.0f;
+  if (ajustes_home_layout() != HOME_LAYOUT_DINAMICA) return (ajustes_menu_topo() && heroLigado()) ? (float)focoHero : 1.0f;
   f = 1.0f + dinHeroY() / 140.0f;
   return f < 0.0f ? 0.0f : (f > 1.0f ? 1.0f : f);
 }
@@ -5796,7 +5810,7 @@ static void ponteiroHero(int a, int b) {
 #ifdef NV_TOUCH_UI
   toqueHomeLimpar();
 #endif
-  focoHero = 1;
+  focoHero = 0;   // Jarvis: no hero to focus; the rows keep the focus
   heroUltTecla = SDL_GetTicks();
   sairPerguntadoEm = 0;
 }
@@ -6151,11 +6165,11 @@ static void home_trailer_passo_(int topo, float dt, Uint32 agora) {
   // nothing plays"), "Trailer do cartaz em foco", the web's focusedPosterBackdropTrailerEnabled, target hero_media. The highlight already follows the resting card
   // (heroAtual, see "THE HERO FOLLOWS THE FOCUS"), so the trailer plays where its art already is. It waits the same time as the poster's expansion, counted from
   // when the focus stopped on it.
-  { int noHero = focoHero && ajustes_hero_ligado() && heroSetting;
+  { int noHero = focoHero && heroLigado() && heroSetting;
     // Use the saved layout: Dinamica keeps hero trailers disabled even when
     // Stage/Split borrow Moderna geometry.
     int noCartaz = !focoHero && posterSetting &&
-                   (destCartao || (ajustes_hero_ligado() && ajustes_home_layout() != HOME_LAYOUT_DINAMICA)) &&
+                   (destCartao || (heroLigado() && ajustes_home_layout() != HOME_LAYOUT_DINAMICA)) &&
                    (destCartao || heroPendente == heroAtual) &&
                    agora - heroPendenteEm >= (Uint32)(fmaxf(ajustes_expandir_poster_atraso(), NV_EXP_TRAILER_S) * 1000.0f);
     // No card: the focused card drawn last frame must accept the video.
@@ -6163,7 +6177,7 @@ static void home_trailer_passo_(int topo, float dt, Uint32 agora) {
     if (destCartao && !cartaoAssentado(agora)) cartaoTrailerServe = 0;
     pronto = topo && (noHero || noCartaz);
     if (!topo) motivo = HERO_GATE_OVERLAY;
-    else if (!destCartao && !ajustes_hero_ligado()) motivo = HERO_GATE_DISABLED;
+    else if (!destCartao && !heroLigado()) motivo = HERO_GATE_DISABLED;
     else if (focoHero ? !heroSetting : !posterSetting) motivo = HERO_GATE_SETTING;
     else if (!destCartao && !focoHero && ajustes_home_layout() == HOME_LAYOUT_DINAMICA) motivo = HERO_GATE_DYNAMIC;
     else if (!noHero && !noCartaz) motivo = HERO_GATE_POSTER_WAIT;
@@ -7733,13 +7747,13 @@ static void home_desenhar_(Uint32 agora) {
   desenhaFundo(agora);
   float pd = detail_progresso();
   const int vazioQr = homevazio_ativo(nFileiras);   // without add-ons: the card with the QR in place of the Home
-  if ((ajustes_hero_ligado() || dinPalcoSplit() || palcoFundoModo != PALCO_ATUAL) &&
+  if ((heroLigado() || palcoFundoModo != PALCO_ATUAL) &&   // Jarvis: palco art only, never the banner
       !vazioQr && palcoFundoAlpha > 0.004f) {
     gfx_opacidade_grupo = palcoFundoModo == PALCO_ATUAL ? palcoFundoAlpha : 1.0f;
     desenhaHero(agora, pd);
     gfx_opacidade_grupo = 1.0f;
   }
-  if (ajustes_hero_ligado() && !vazioQr && heroVisivelToque() > 0.25f) {
+  if (heroLigado() && !vazioQr && heroVisivelToque() > 0.25f) {
     float heroBaixo = layoutHome() == HOME_LAYOUT_DINAMICA
                     ? dinHeroY() + alturaTextoHeroDin() : corteFileiras();
     if (heroBaixo > 0.0f)

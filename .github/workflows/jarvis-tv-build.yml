@@ -48,6 +48,7 @@ name: Jarvis TV Android (new app)
     tags: ["jarvis-tv-v*"]
     paths:
       - "jarvis-tv-overlay/**"
+      - "opentune/**"
       - ".github/workflows/jarvis-tv-build.yml"
 
 # Least privilege: only the release job may write.
@@ -97,6 +98,9 @@ jobs:
           cp -a upstream-src/. .
           cp -a overlay-repo/jarvis-tv-overlay/. .
           cp overlay-repo/keystore/livetv-fork.jks ./jarvis-fork.jks
+          # Music: complete OpenTune modules from the opentune/ subtree
+          # (kept current by upstream-sync), adapted to library form.
+          python3 tools/opentune.py overlay-repo/opentune
           base64 -d jarvis-assets/ic_launcher.png.b64 > android/app/src/main/res/mipmap-nodpi/ic_launcher.png
           base64 -d jarvis-assets/banner.png.b64 > android/app/src/main/res/drawable-nodpi/banner.png
           rm -rf upstream-src overlay-repo jarvis-assets
@@ -129,7 +133,9 @@ jobs:
           "$SDKMANAGER" \
             "platform-tools" \
             "platforms;android-35" \
+            "platforms;android-36" \
             "build-tools;35.0.0" \
+            "build-tools;36.0.0" \
             "ndk;${NDK_VERSION}" \
             "cmake;3.22.1"
           {
@@ -344,6 +350,7 @@ jobs:
                 [ "$DIGEST" = "e2c9a67239c6297fb28a28b72a088ad32cff8aeb94e0157b02d22ee7aeb5cbd8" ] || { echo "::error::$apk signing cert changed"; exit 1; }
               fi
               "$AAPT2" dump badging "$apk" | head -1 | grep -q "package: name='com.tomidevlab.jarvis'" || { echo "::error::$apk wrong package"; exit 1; }
+              unzip -l "$apk" | grep -q "libopentune_audio.so" || { echo "::error::$apk missing OpenTune (Music) native lib"; exit 1; }
               badging="$("$AAPT2" dump badging "$apk" | grep -E "^(package|native-code):" | tr '\n' ' ')"
               echo "| $(basename "$apk") | $(du -h "$apk" | cut -f1) | $badging |"
             done

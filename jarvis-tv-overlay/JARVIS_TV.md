@@ -285,3 +285,40 @@ use their Downloader code.
 9. **Not device-tested**: this plumbing was validated statically (YAML +
    script reading), not by a CI run or on a TV/phone. First green run +
    install test on armv7 TV and arm64 phone are still required.
+
+## Music (complete OpenTune / NepTune)
+
+Music is the complete OpenTune app embedded as libraries, not the old
+lightweight player: `:opentune-app` (phone UI, portrait touch),
+`:opentune-tv` (TV UI, landscape D-pad), `:core`, `:shared`. The modules
+are not in this overlay; CI copies them from the repo's `opentune/`
+subtree (kept current by the upstream-sync workflow, and `opentune/**`
+is a build trigger, so a sync rebuilds Jarvis and the in-app updater
+delivers it) and adapts them with `tools/opentune.py` — pattern
+transforms with assertions, so an upstream shape change fails the build
+loudly. The TV module is converted from application to library there
+(leanback not required, no second launcher entry, duplicate player
+service/provider/receiver dropped); the phone module is already a
+library upstream, self-initialises lazily and needs no Hilt.
+
+Routing: the C core still opens `casa.nuviofy.tv.MusicActivity`, now a
+thin router by hardware (TV/box -> `com.opentune.tv.MainActivity`,
+phone/tablet -> `com.opentune.MainActivity`), labelled "Hudba".
+`JarvisApplication` provides Coil's singleton image loader (OpenTune
+expects its Application class to); Music itself initialises lazily on
+first open, never at app start. Telegram shows as unavailable (native
+TDLib not built), same as a local OpenTune build.
+
+Toolchain: OpenTune's dependencies carry Kotlin 2.4 metadata and its
+modules compile against SDK 36, so the overlay pins the combination the
+old host already builds the same subtree with — AGP 8.13.2, Kotlin
+2.4.0, Gradle 8.13, compileSdk 36 (targetSdk stays 35), SDK platform
+36 + build-tools 36.0.0 installed in CI alongside the 35 pair
+`tools/android.sh` checks for. InnerTubeX demands compileSdk 37 in its
+AAR metadata; only that check (and lint-vital) is disabled, as in the
+OpenTune modules themselves.
+
+Known issue: OpenTune's own in-app update check still points at the
+standalone NepTune releases; if upstream releases ahead of the subtree
+sync, Music may offer that APK (a separate app). Jarvis updates remain
+the delivery path; disabling/redirecting that check is a follow-up.

@@ -1,0 +1,1 @@
+{"id":"jarvis.qa.test","version":"1.0.0","name":"Jarvis QA Test","description":"QA test addon","resources":["catalog","meta","stream"],"types":["movie"],"idPrefixes":["tt"],"catalogs":[{"type":"movie","id":"qa-test","name":"QA Test Film"}]}

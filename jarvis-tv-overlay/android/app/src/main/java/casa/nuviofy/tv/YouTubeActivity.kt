@@ -68,7 +68,10 @@ internal data class YtVideo(
     val authorId: String,
     val lengthSec: Int,
     val thumbUrl: String,
-    val views: Long
+    val views: Long,
+    // Live stream (Piped duration=-1, Invidious lengthSeconds=0/liveNow).
+    // Trendy sú dnes takmer celé live; live sa hrá cez HLS, nie adaptívne.
+    val isLive: Boolean = false
 )
 
 internal data class StreamInfo(
@@ -81,7 +84,8 @@ internal data class StreamInfo(
     val authorId: String,
     val lengthSec: Int,
     val audioBitrate: Long = 0L,
-    val videoHeight: Int = 0
+    val videoHeight: Int = 0,
+    val isLive: Boolean = false
 )
 
 internal object JarvisUi {
@@ -188,6 +192,7 @@ internal object Net {
                     "(KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36 JarvisTV/1.0"
             )
             conn.setRequestProperty("Accept", "application/json")
+            conn.setRequestProperty("Accept-Language", "sk,en;q=0.8")
             if (conn.responseCode !in 200..299) null
             else conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
         } catch (_: Exception) {
@@ -206,24 +211,38 @@ internal object Net {
  * ({"error":...}), prázdne zoznamy a timeouty sa preskakujú.
  * Celkový deadline ~9 s, takže UI nikdy nevisí na „Načítavam…“.
  *
- * Overené naživo 15. 12. 2026 (trendy/hľadanie/video/komentáre, ~0,7–1,8 s):
- * pipedapi.ducks.party, api.piped.private.coffee, yt.chocolatemoo53.com.
- * Pôvodné inštancie (inv.nadeko.net a ďalšie) vracali 401/403/502/timeout,
- * preto sú tu len ako posledná záloha, ak by sa API znova zaplo.
- * Poznámka k streamom (overené): Piped dáva len 360p progresívny stream
- * bez samostatného audia, Invidious dáva adaptívne audio + video-only
- * (do 1080p avc1) bez progresívneho. details() preto výsledky spája.
+ * Overené naživo 15. 12. 2026 (curl, trendy/hľadanie/video/komentáre):
+ * - yt.chocolatemoo53.com (Invidious, jediná API inštancia v zozname
+ *   api.invidious.io) je jediný zdroj, ktorý dá streamy aj pre
+ *   necacheované video/live: adaptívne audio+video aj hlsUrl (~1–3 s).
+ *   Občas vráti 200 bez formátov a ďalší pokus už je plný, preto
+ *   details() pri prázdnom výsledku raz zopakuje celé kolo.
+ * - pipedapi.ducks.party + api.piped.private.coffee: trendy/hľadanie
+ *   200, ale /streams pre necacheované video 500 SignInConfirmNotBot
+ *   (YouTube blokuje IP inštancie); cacheované video dá len 360p
+ *   progresívny stream bez samostatného audia. Sú záloha, nie primár.
+ * - pipedapi.kavin.rocks 403 (Cloudflare), inv.nadeko.net 403
+ *   „Endpoint disabled“ – odstránené, len zaťažovali race.
+ * - Trendy (SK aj iné regióny, Piped aj Invidious, type=music rovnaké
+ *   ako default) sú takmer celé live streamy: Piped duration=-1,
+ *   Invidious lengthSeconds=0 a liveNow v zozname nespoľahlivé (false).
+ *   details() preto výsledky spája a live hrá cez HLS (StreamPlayer).
  */
 internal object YtSources {
     private data class Source(val base: String, val piped: Boolean)
 
+    // Poradie = priorita pri spájaní detailov; race zoznamov berie prvý
+    // hotový neprázdny výsledok bez ohľadu na poradie.
     private val sources = listOf(
-        Source("https://pipedapi.ducks.party", true),
         Source("https://yt.chocolatemoo53.com", false),
-        Source("https://api.piped.private.coffee", true),
-        Source("https://pipedapi.kavin.rocks", true),
-        Source("https://inv.nadeko.net", false)
+        Source("https://pipedapi.ducks.party", true),
+        Source("https://api.piped.private.coffee", true)
     )
+
+    // Android org.json: optString() pre JSON null vracia reťazec "null"
+    // (napr. Piped "hls":null) – bez čistenia by to bol falošný HLS stream,
+    // ktorý v merge() prebil skutočný hlsUrl z Invidious.
+    private fun clean(s: String): String = if (s == "null") "" else s
 
     private val pool: ExecutorService = Executors.newCachedThreadPool { r ->
         Thread(r, "yt-source").apply { isDaemon = true }
@@ -282,6 +301,7 @@ internal object YtSources {
                 val id = o.optString("url").substringAfter("v=", "")
                     .substringBefore("&").trim()
                 if (id.isEmpty()) continue
+                val duration = o.optInt("duration", 0)
                 out.add(
                     YtVideo(
                         id = id,
@@ -289,9 +309,12 @@ internal object YtSources {
                         author = o.optString("uploaderName"),
                         authorId = o.optString("uploaderUrl")
                             .substringAfterLast("/channel/", ""),
-                        lengthSec = o.optInt("duration", 0).coerceAtLeast(0),
+                        lengthSec = duration.coerceAtLeast(0),
                         thumbUrl = thumb(id),
-                        views = o.optLong("views", 0L)
+                        views = o.optLong("views", 0L),
+                        // Piped live v zozname nemá flag, len duration=-1.
+                        isLive = duration < 0 || o.optBoolean("isLive", false) ||
+                            o.optBoolean("livestream", false)
                     )
                 )
             }
@@ -316,15 +339,19 @@ internal object YtSources {
                 if (id.isEmpty()) continue
                 val type = o.optString("type")
                 if (type.isNotEmpty() && type != "video") continue
+                val length = o.optInt("lengthSeconds", 0)
                 out.add(
                     YtVideo(
                         id = id,
                         title = o.optString("title").ifEmpty { "(bez názvu)" },
                         author = o.optString("author"),
                         authorId = o.optString("authorId"),
-                        lengthSec = o.optInt("lengthSeconds", 0).coerceAtLeast(0),
+                        lengthSec = length.coerceAtLeast(0),
                         thumbUrl = thumb(id),
-                        views = o.optLong("viewCount", 0L)
+                        views = o.optLong("viewCount", 0L),
+                        // V zozname je liveNow často false aj pri live;
+                        // lengthSeconds=0 = live alebo premiéra.
+                        isLive = o.optBoolean("liveNow", false) || length <= 0
                     )
                 )
             }
@@ -346,11 +373,24 @@ internal object YtSources {
         return race(tasks) ?: emptyList()
     }
 
-    fun trending(music: Boolean = false): List<YtVideo> = listRace(
-        "/trending?region=SK",
-        "/api/v1/trending?region=SK&type=" + if (music) "music" else "default",
-        pipedArray = true
-    )
+    fun trending(music: Boolean = false): List<YtVideo> {
+        val list = listRace(
+            "/trending?region=SK",
+            "/api/v1/trending?region=SK&type=" + if (music) "music" else "default",
+            pipedArray = true
+        )
+        if (!music) return list
+        // Music: trendy sú takmer celé live (type=music inštancie
+        // ignorujú), samotný filter by nechal 0–2 položky. Live vyhoď
+        // a pri nedostatku doplň hľadaním skladieb (music_songs je
+        // bez live, overené), inak by Domov v Hudbe nehral.
+        val songs = list.filter { !it.isLive }
+        if (songs.size >= 5) return songs
+        val found = search("top hits 2026", music = true).filter { !it.isLive }
+        if (found.isEmpty()) return songs
+        val seen = HashSet<String>()
+        return (songs + found).filter { seen.add(it.id) }
+    }
 
     fun search(query: String, music: Boolean = false): List<YtVideo> = listRace(
         "/search?q=" + Net.enc(query) + "&filter=" +
@@ -376,15 +416,29 @@ internal object YtSources {
             var bestHeight = -1
             var videoOnly = ""
             var bestVoHeight = -1
+            var lbry = ""
+            var streamHls = ""
             val vs = o.optJSONArray("videoStreams")
             if (vs != null) {
                 for (i in 0 until vs.length()) {
                     val f = vs.optJSONObject(i) ?: continue
-                    val url = f.optString("url")
+                    val url = clean(f.optString("url"))
                     if (url.isEmpty()) continue
-                    // Len číselné kvality (vynechaj LBRY/HLS záznamy).
+                    val mime = f.optString("mimeType")
+                    if (mime.contains("mpegurl") || url.contains(".m3u8")) {
+                        if (streamHls.isEmpty()) streamHls = url
+                        continue
+                    }
+                    // LBRY mp4 (odycdn, range 206 overené) len ako
+                    // posledná progresívna záloha bez číselnej kvality.
                     val height = f.optString("quality")
-                        .takeWhile { it.isDigit() }.toIntOrNull() ?: continue
+                        .takeWhile { it.isDigit() }.toIntOrNull()
+                    if (height == null) {
+                        if (!f.optBoolean("videoOnly", false) &&
+                            mime.contains("mp4") && lbry.isEmpty()
+                        ) lbry = url
+                        continue
+                    }
                     if (f.optBoolean("videoOnly", false)) {
                         if (height in 1..1080 && height > bestVoHeight) {
                             bestVoHeight = height; videoOnly = url
@@ -394,6 +448,7 @@ internal object YtSources {
                     }
                 }
             }
+            if (progressive.isEmpty()) progressive = lbry
             var audio = ""
             var bestBitrate = -1L
             val aus = o.optJSONArray("audioStreams")
@@ -407,7 +462,8 @@ internal object YtSources {
                     if (br > bestBitrate) { bestBitrate = br; audio = url }
                 }
             }
-            val hls = o.optString("hls")
+            val hls = clean(o.optString("hls")).ifEmpty { streamHls }
+            val duration = o.optInt("duration", 0)
             if (progressive.isEmpty() && audio.isEmpty() &&
                 videoOnly.isEmpty() && hls.isEmpty()
             ) null else StreamInfo(
@@ -415,13 +471,14 @@ internal object YtSources {
                 audioUrl = audio,
                 videoOnlyUrl = videoOnly,
                 hlsUrl = hls,
-                title = o.optString("title"),
-                author = o.optString("uploader"),
+                title = clean(o.optString("title")),
+                author = clean(o.optString("uploader")),
                 authorId = o.optString("uploaderUrl")
                     .substringAfterLast("/channel/", ""),
-                lengthSec = o.optInt("duration", 0).coerceAtLeast(0),
+                lengthSec = duration.coerceAtLeast(0),
                 audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
-                videoHeight = bestVoHeight.coerceAtLeast(0)
+                videoHeight = bestVoHeight.coerceAtLeast(0),
+                isLive = o.optBoolean("livestream", false) || duration < 0
             )
         } catch (_: Exception) {
             null
@@ -481,7 +538,10 @@ internal object YtSources {
                     }
                 }
             }
-            val hls = o.optString("hlsUrl")
+            val hls = clean(o.optString("hlsUrl"))
+            val live = o.optBoolean("liveNow", false)
+            // 200 bez formátov (občasný výpadok extrakcie) = null,
+            // details() kolo zopakuje; premiéra bez streamu tiež null.
             if (progressive.isEmpty() && audio.isEmpty() &&
                 videoOnly.isEmpty() && hls.isEmpty()
             ) null else StreamInfo(
@@ -489,12 +549,13 @@ internal object YtSources {
                 audioUrl = audio,
                 videoOnlyUrl = videoOnly,
                 hlsUrl = hls,
-                title = o.optString("title"),
-                author = o.optString("author"),
-                authorId = o.optString("authorId"),
+                title = clean(o.optString("title")),
+                author = clean(o.optString("author")),
+                authorId = clean(o.optString("authorId")),
                 lengthSec = o.optInt("lengthSeconds", 0).coerceAtLeast(0),
                 audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
-                videoHeight = bestVoHeight.coerceAtLeast(0)
+                videoHeight = bestVoHeight.coerceAtLeast(0),
+                isLive = live
             )
         } catch (_: Exception) {
             null
@@ -508,6 +569,19 @@ internal object YtSources {
      * po deadline; čiastočný výsledok sa použije, nie zahodí.
      */
     fun details(videoId: String): StreamInfo? {
+        val started = System.currentTimeMillis()
+        val first = detailsRound(videoId)
+        if (first != null) return first
+        // Jediný funkčný zdroj pre necacheované video (Invidious) občas
+        // vráti 200 bez formátov a Piped je bot-blokovaný (500) – bez
+        // opakovania to skončilo „Video/Skladbu sa nepodarilo načítať“,
+        // hoci druhý pokus (overené curlom) streamy vráti. Opakuj len
+        // raz a len ak prvé kolo neskončilo dlhým timeoutom.
+        if (System.currentTimeMillis() - started > 7000) return null
+        return detailsRound(videoId)
+    }
+
+    private fun detailsRound(videoId: String): StreamInfo? {
         val futures = sources.map { s ->
             pool.submit(Callable<StreamInfo?> {
                 try {
@@ -534,6 +608,10 @@ internal object YtSources {
                     }
                 }
                 val merged = merge(got)
+                // Live: HLS je správna reprezentácia, nečakaj na adaptívne.
+                if (merged != null && merged.isLive &&
+                    merged.hlsUrl.isNotEmpty()
+                ) return merged
                 if (merged != null && merged.videoOnlyUrl.isNotEmpty() &&
                     merged.audioUrl.isNotEmpty()
                 ) return merged
@@ -558,7 +636,7 @@ internal object YtSources {
             .maxByOrNull { it.audioBitrate }
         val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
             .maxByOrNull { it.videoHeight }
-        val hls = parts.firstOrNull { it.hlsUrl.isNotEmpty() }?.hlsUrl ?: ""
+        val hls = parts.firstOrNull { it.hlsUrl.startsWith("http") }?.hlsUrl ?: ""
         if (progressive.isEmpty() && bestAudio == null &&
             bestVideo == null && hls.isEmpty()
         ) return null
@@ -572,7 +650,8 @@ internal object YtSources {
             authorId = parts.firstOrNull { it.authorId.isNotEmpty() }?.authorId ?: "",
             lengthSec = parts.maxOfOrNull { it.lengthSec } ?: 0,
             audioBitrate = bestAudio?.audioBitrate ?: 0L,
-            videoHeight = bestVideo?.videoHeight ?: 0
+            videoHeight = bestVideo?.videoHeight ?: 0,
+            isLive = parts.any { it.isLive }
         )
     }
 
@@ -670,17 +749,22 @@ internal enum class StreamRep { MERGED, PROGRESSIVE, HLS, AUDIO }
 internal object StreamPlayer {
     fun reps(info: StreamInfo, videoMode: Boolean): List<StreamRep> {
         val out = ArrayList<StreamRep>()
+        // Live: adaptívne audio/video sú DASH segmenty bez konca,
+        // progresívny prehrávač na nich visí/zlyhá a HLS bol až posledný
+        // fallback (v Hudbe za AUDIO). HLS manifest je pre live prvý
+        // v oboch režimoch; ostatné ostávajú ako záloha pri chybe.
+        if (info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
         if (videoMode) {
             if (info.videoOnlyUrl.isNotEmpty() && info.audioUrl.isNotEmpty()) {
                 out.add(StreamRep.MERGED)
             }
             if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
-            if (info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+            if (!info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
             if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
         } else {
             if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
             if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
-            if (info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
+            if (!info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
         }
         return out
     }
@@ -738,6 +822,7 @@ internal object LocalJson {
         .put("id", v.id).put("title", v.title).put("author", v.author)
         .put("authorId", v.authorId).put("lengthSec", v.lengthSec)
         .put("thumbUrl", v.thumbUrl).put("views", v.views)
+        .put("isLive", v.isLive)
 
     fun videos(prefs: SharedPreferences, key: String): List<YtVideo> {
         val a = arr(prefs, key)
@@ -750,7 +835,8 @@ internal object LocalJson {
                 YtVideo(
                     id, o.optString("title"), o.optString("author"),
                     o.optString("authorId"), o.optInt("lengthSec", 0),
-                    o.optString("thumbUrl"), o.optLong("views", 0L)
+                    o.optString("thumbUrl"), o.optLong("views", 0L),
+                    o.optBoolean("isLive", false)
                 )
             )
         }
@@ -1329,7 +1415,9 @@ class YouTubeActivity : Activity() {
         title.ellipsize = TextUtils.TruncateAt.END
         texts.addView(title)
         val meta = listOf(
-            v.author, JarvisUi.fmtTime(v.lengthSec), JarvisUi.fmtViews(v.views)
+            v.author,
+            if (v.isLive) "LIVE" else JarvisUi.fmtTime(v.lengthSec),
+            JarvisUi.fmtViews(v.views)
         ).filter { it.isNotEmpty() }.joinToString(" · ")
         texts.addView(JarvisUi.label(this, meta, 13f, false, JarvisUi.MUTED))
         card.addView(texts, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
@@ -1462,6 +1550,9 @@ class YouTubeActivity : Activity() {
             }
         }
         exec.execute {
+            // Komentáre až po detailoch v tom istom vlákne: paralelne
+            // by details+comments poslali 2× race na tie isté inštancie
+            // a jediný funkčný zdroj (Invidious) by súťažil sám so sebou.
             val info = YtSources.details(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post
@@ -1485,8 +1576,6 @@ class YouTubeActivity : Activity() {
                 if (segments.isEmpty()) status.text = ""
                 startRep(info, 0L)
             }
-        }
-        exec.execute {
             val comments = YtSources.comments(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post

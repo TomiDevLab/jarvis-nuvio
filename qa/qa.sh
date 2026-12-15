@@ -30,6 +30,10 @@ if [ "$MODE" = phone ]; then
   tap 0.50 0.505 3; shot 01c-guest-tap 1; key 20 1; key 20 1; key 20 1; key 23 14
   shot 02-home 4; alive home
   sleep 9; shot 03-home-hero-rotated 1
+  # First-run onboarding cards (log tip + Salvos explainer) are modal and eat
+  # every tap until dismissed; Back closes each. Without this the menu/poster
+  # taps below hit the modal shield and never reach home (2026-12-15 QA).
+  key 4 2; key 4 2; shot 03b-onboarding-dismissed 1
   # Bottom menu: Domov Filmy Serialy TV Music YouTube Nastavenia
   tap 0.21 0.965 4; shot 04-filmy 2
   tap 0.36 0.965 4; shot 05-serialy 2
@@ -49,14 +53,23 @@ if [ "$MODE" = phone ]; then
   tap 0.79 0.965 8; shot 14-youtube 2; alive youtube
   tap 0.50 0.19 8; shot 15-youtube-play 2; alive youtube-play
   key 4 3; shot 16-youtube-back 1
+  tap 0.86 0.035 3; shot 16b-youtube-exit 1
+  # Play stream selection via QA test addon (deeplink to Big Buck Bunny)
+  adb shell am start -a android.intent.action.VIEW -d 'stremio:///detail/movie/tt1254207' >>"$OUT/log.txt" 2>&1; sleep 6; shot 16c-test-detail 2
+  tap 0.17 0.305 8; shot 16d-test-play 2; alive test-play
+  key 4 3; key 4 3; shot 16e-test-back 1
   # Settings
   tap 0.93 0.965 4; shot 17-nastavenia 2; alive settings
 else
-  # TV login: focus starts on Copy; Down x3 -> guest, OK
-  tap 0.11 0.305 2; tap 0.927 0.24 2
-  key 20 1; key 20 1; key 20 1; shot 02-login-guest-focus 1
+  # TV login: system "Viewing full screen / Got it" dialog covers the QR and
+  # eats the D-pad; its button sits at ~0.70,0.34 (2026-12-15 QA missed it).
+  tap 0.70 0.34 2
+  # Focus starts on Copy; Down x2 -> "Pokracovat bez uctu" (guest), OK.
+  key 20 1; key 20 1; shot 02-login-guest-focus 1
   key 23 14; shot 03-home 4; alive home
   sleep 9; shot 04-home-hero-rotated 1
+  # Dismiss first-run onboarding cards (log tip + Salvos explainer), as phone.
+  key 4 2; key 4 2; shot 04b-onboarding-dismissed 1
   # Explore content with D-pad
   key 20 2; shot 05-home-down 1
   key 22 2; shot 06-home-right 1
@@ -64,6 +77,10 @@ else
   key 23 8; shot 08-play 2; alive play
   key 4 3; shot 09-after-back 1
   key 4 3; shot 10-home-again 1
+  # Play stream selection via QA test addon
+  adb shell am start -a android.intent.action.VIEW -d 'stremio:///detail/movie/tt1254207' >>"$OUT/log.txt" 2>&1; sleep 6; shot 10b-test-detail 2
+  key 23 10; shot 10c-test-play 2; alive test-play
+  key 4 3; key 4 3; shot 10d-test-back 1
   # Side menu: Left to open, Down through items screenshotting
   key 21 2; shot 11-menu 1
   for i in 1 2 3 4 5 6 7 8 9 10 11; do key 20 1; done

@@ -486,8 +486,12 @@ class MusicActivity : Activity() {
         title.maxLines = 2
         title.ellipsize = TextUtils.TruncateAt.END
         texts.addView(title)
-        val meta = listOf(v.author, JarvisUi.fmtTime(v.lengthSec))
-            .filter { it.isNotEmpty() }.joinToString(" · ")
+        // Live sa v Hudbe z trendov filtruje (YtSources.trending),
+        // z hľadania/playlistu hrá cez HLS – označ ho, nech je to jasné.
+        val meta = listOf(
+            v.author,
+            if (v.isLive) "LIVE" else JarvisUi.fmtTime(v.lengthSec)
+        ).filter { it.isNotEmpty() }.joinToString(" · ")
         texts.addView(JarvisUi.label(this, meta, 13f, false, JarvisUi.MUTED))
         card.addView(texts, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         return card

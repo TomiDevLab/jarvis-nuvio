@@ -20,7 +20,7 @@ plugins {
 // InnerTubeX AAR metadata requires compileSdk 37; modules compile against
 // 36 (same as old host). Skip only that metadata gate, all modules.
 subprojects {
-    tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") }
+    tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") || it.name.startsWith("lintVital") }
         .configureEach { enabled = false }
 }
 

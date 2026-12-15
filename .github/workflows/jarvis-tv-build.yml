@@ -45,6 +45,7 @@ name: Jarvis TV Android (new app)
         default: false
   push:
     branches: [dev]
+    tags: ["jarvis-tv-v*"]
     paths:
       - "jarvis-tv-overlay/**"
       - ".github/workflows/jarvis-tv-build.yml"

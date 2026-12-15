@@ -220,7 +220,7 @@ phone_main = dst / "app" / "src" / "main" / "java" / "com" / "opentune" / "MainA
 sub(phone_main, r"private fun receive\(intent: Intent\?\) \{",
     "private fun receive(intent: Intent?) {\n"
     "        intent?.getStringExtra(\"jarvis_qa_music\")?.takeIf { it.isNotBlank() }?.let { id ->\n"
-    "            playerVm.play(com.opentune.data.model.Song(videoId = id, title = \"QA\", artist = \"\", thumbnailUrl = null), \"jarvis-qa\") }",
+    "            lifecycleScope.launch { kotlinx.coroutines.delay(3000); playerVm.play(com.opentune.data.model.Song(videoId = id, title = \"QA\", artist = \"\", thumbnailUrl = null), \"jarvis-qa\") } }",
     "phone QA play")
 sub(phone_main, r"\.collect \{\n(\s*)// Only where the window exists",
     ".collect {\n"

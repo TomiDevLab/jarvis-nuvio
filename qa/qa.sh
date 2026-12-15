@@ -56,8 +56,9 @@ if [ "$MODE" = phone ]; then
   key 4 3; shot 16-youtube-back 1
   tap 0.86 0.035 3; shot 16b-youtube-exit 1
   # Play stream selection via QA test addon (deeplink to Big Buck Bunny)
-  adb shell am start -a android.intent.action.VIEW -d 'nuvio-legacy://play/movie/tt1254207' >>"$OUT/log.txt" 2>&1; sleep 6; shot 16c-test-detail 2
-  sleep 4; shot 16d-test-play 2; alive test-play
+  tap 0.07 0.965 6; shot 16c-test-home 1
+  tap 0.18 0.32 6; shot 16c-test-detail 2
+  tap 0.15 0.31 10; shot 16d-test-play 2; alive test-play
   key 4 3; key 4 3; shot 16e-test-back 1
   # Settings
   tap 0.93 0.965 4; shot 17-nastavenia 2; alive settings
@@ -79,8 +80,8 @@ else
   key 4 3; shot 09-after-back 1
   key 4 3; shot 10-home-again 1
   # Play stream selection via QA test addon
-  adb shell am start -a android.intent.action.VIEW -d 'nuvio-legacy://play/movie/tt1254207' >>"$OUT/log.txt" 2>&1; sleep 6; shot 10b-test-detail 2
-  sleep 6; shot 10c-test-play 2; alive test-play
+  key 20 2; key 23 6; shot 10b-test-detail 2
+  key 23 12; shot 10c-test-play 2; alive test-play
   key 4 3; key 4 3; shot 10d-test-back 1
   # Side menu: Left to open, Down through items screenshotting
   key 21 2; shot 11-menu 1

@@ -1,0 +1,97 @@
+screen 1920x1080 mode=tv
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity (has extras) }
+shot 01-login
+alive login
+shot 01b-login-after-dialog
+shot 02-login-guest-focus
+shot 03-home
+alive home
+shot 04-home-hero-rotated
+shot 04b-onboarding-dismissed
+shot 05-home-down
+shot 06-home-right
+QA-ASSERT WARN tv-home-ok-detail no detail-open marker (focus/cards?)
+shot 07-detail
+alive detail
+QA-ASSERT WARN tv-detail-ok-play OK on detail did not hit Play
+QA-ASSERT WARN tv-arbitrary-playback no playback-proven in 30s: 
+shot 08-play
+alive play
+shot 09-after-back
+shot 10-home-again
+Starting: Intent { act=android.intent.action.VIEW dat=https://www.imdb.com/... cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+QA-ASSERT PASS tv-test-deeplink 12-15 22:51:50.501  3029  3110 I nuvio   : [qa] deeplink tipo=1 imdb=tt1254207 tmdb=0 serie=0 temporada=0 episodio=0
+QA-ASSERT FAIL tv-test-detail Big Buck Bunny detail did not open
+shot 10b-test-detail
+alive test-detail
+QA-ASSERT FAIL tv-test-play OK on BBB detail did not hit Play (initial focus?)
+shot 10c-test-play-fail
+no stream chosen in 60s; OK once (source sheet?) 
+shot 10c-test-sheet-or-stuck
+QA-ASSERT FAIL tv-test-playback no playback-proven: 
+chosen: 
+QA-ASSERT FAIL tv-test-czsk-preference no stream was chosen at all
+shot 10c-test-play
+alive test-play
+shot 10c2-test-playing
+shot 10d-test-back
+shot 11-menu
+shot 12-menu-bottom
+shot 13-menu-last-open
+alive menu-last
+shot 14-menu-top
+shot 15-yt-dQw4w9WgXcQ
+shot 15-yt-aqz-KE-bpKQ
+no jarvis-yt log
+shot 16-music-dQw4w9WgXcQ
+shot 16-music-dQw4w9WgXcQ-dpad
+music top activity:     topResumedActivity=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity t8}
+MUSIC_QA_PASS dQw4w9WgXcQ route=tv playing=0
+shot 16-music-aqz-KE-bpKQ
+shot 16-music-aqz-KE-bpKQ-dpad
+music top activity:     topResumedActivity=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity t8}
+MUSIC_QA_PASS aqz-KE-bpKQ route=tv playing=1
+12-15 22:58:27.492  3029  3029 I jarvis-music: route=tv qa=dQw4w9WgXcQ
+12-15 22:58:27.928  3029  3029 I jarvis-music: playing=false id=
+12-15 22:59:15.185  3029  3029 I jarvis-music: route=tv qa=aqz-KE-bpKQ
+12-15 22:59:15.307  3029  3029 I jarvis-music: playing=true id=aqz-KE-bpKQ
+MUSIC_QA_PASS_ALL
+no crash markers
+no [qa] markers
+QA-ASSERT summary fails=4
+total 4868
+drwxr-xr-x 2 runner runner   4096 Dec 15 22:59 .
+drwxr-xr-x 4 runner runner   4096 Dec 15 22:47 ..
+-rw-r--r-- 1 runner runner 565962 Dec 15 22:48 01-login.png
+-rw-r--r-- 1 runner runner 565962 Dec 15 22:48 01b-login-after-dialog.png
+-rw-r--r-- 1 runner runner 564929 Dec 15 22:48 02-login-guest-focus.png
+-rw-r--r-- 1 runner runner 320855 Dec 15 22:49 03-home.png
+-rw-r--r-- 1 runner runner 320855 Dec 15 22:49 04-home-hero-rotated.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:49 04b-onboarding-dismissed.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:49 05-home-down.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:49 06-home-right.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:50 07-detail.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:51 08-play.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:51 09-after-back.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:51 10-home-again.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:53 10b-test-detail.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:53 10c-test-play-fail.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:56 10c-test-play.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:55 10c-test-sheet-or-stuck.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:56 10c2-test-playing.png
+-rw-r--r-- 1 runner runner  91843 Dec 15 22:56 10d-test-back.png
+-rw-r--r-- 1 runner runner 189443 Dec 15 22:57 11-menu.png
+-rw-r--r-- 1 runner runner 191419 Dec 15 22:57 12-menu-bottom.png
+-rw-r--r-- 1 runner runner 182328 Dec 15 22:57 13-menu-last-open.png
+-rw-r--r-- 1 runner runner 187437 Dec 15 22:57 14-menu-top.png
+-rw-r--r-- 1 runner runner 141956 Dec 15 22:58 15-yt-aqz-KE-bpKQ.png
+-rw-r--r-- 1 runner runner 141956 Dec 15 22:58 15-yt-dQw4w9WgXcQ.png
+-rw-r--r-- 1 runner runner  54770 Dec 15 22:59 16-music-aqz-KE-bpKQ-dpad.png
+-rw-r--r-- 1 runner runner  54351 Dec 15 22:59 16-music-aqz-KE-bpKQ.png
+-rw-r--r-- 1 runner runner  44552 Dec 15 22:59 16-music-dQw4w9WgXcQ-dpad.png
+-rw-r--r-- 1 runner runner  44552 Dec 15 22:59 16-music-dQw4w9WgXcQ.png
+-rw-r--r-- 1 runner runner   2474 Dec 15 22:59 log.txt
+-rw-r--r-- 1 runner runner 144999 Dec 15 22:59 logcat.txt

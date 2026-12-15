@@ -1,0 +1,1073 @@
+--------- beginning of system
+12-15 22:58:27.454   553  2746 W ActivityTaskManager: callingPackage for (uid=2000, pid=5037) has no WPC
+12-15 22:58:27.455   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-15 22:58:27.455   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-15 22:58:27.455   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+--------- beginning of main
+12-15 22:58:27.455   553  2746 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@24e114b, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-15 22:58:27.455   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-15 22:58:27.455   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-15 22:58:27.459   553  2746 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-15 22:58:27.459   907   945 V WindowManagerShell: Transition requested (#17): android.os.BinderProxy@ca1f1db TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity } baseActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} topActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity} origActivity=null realActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} numActivities=4 lastActiveTime=665253 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@306e478} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{5c0751 casa.nuviofy.tv.MusicActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1920 topActivityLetterboxHeight=1080 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 17 }
+12-15 22:58:27.462   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-15 22:58:27.465   553   577 W ProcessStats: Tracking association SourceState{fd57ac3 system/1000 BFgs #2197} whose proc state 4 is better than process ProcessState{3789453 com.google.android.ext.services/10186 pkg=com.google.android.ext.services} proc state 14 (3 skipped)
+12-15 22:58:27.472   429   429 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+--------- beginning of kernel
+12-15 22:58:27.717     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5041 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:27.492  3029  3029 I jarvis-music: route=tv qa=dQw4w9WgXcQ
+12-15 22:58:27.505   553  1709 D ConnectivityService: requestNetwork for uid/pid:10209/3029 activeRequest: null callbackRequest: 102 [NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-15 22:58:27.507   553   823 D ConnectivityService: NetReassign [103 : null → 100] [c 0] [a 1] [i 1]
+12-15 22:58:27.508   553   816 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.508   553   816 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.509   553   816 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.509   553   816 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.514  3029  3029 D CompatChangeReporter: Compat change id reported: 291868760; UID 10209; state: ENABLED
+12-15 22:58:27.750     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5047 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:27.532   553  1709 D ConnectivityService: requestNetwork for uid/pid:10209/3029 activeRequest: null callbackRequest: 104 [NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-15 22:58:27.533   553   816 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.534   553   823 D ConnectivityService: NetReassign [105 : null → 100] [c 0] [a 0] [i 1]
+12-15 22:58:27.534   553   816 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.534   553   816 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.534   553   816 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:27.554   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-15 22:58:27.554   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-15 22:58:27.554   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-15 22:58:27.554   553  1709 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@24e114b, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-15 22:58:27.554   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-15 22:58:27.554   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-15 22:58:27.563   553  1709 I ActivityTaskManager: START u0 {cmp=com.tomidevlab.jarvis/com.opentune.tv.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10209 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-15 22:58:27.568   553  2746 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-15 22:58:27.592  3029  3029 D TrafficStats: tagSocket(164) with statsTag=0xffffffff, statsUid=-1
+12-15 22:58:27.597   553   826 I serviceDiscovery: [MdnsSocketProvider] Start monitoring sockets.
+12-15 22:58:27.597   553   826 D CompatChangeReporter: Compat change id reported: 319212206; UID 1000; state: ENABLED
+12-15 22:58:27.598   553   826 I TetheringManager: registerTetheringEventCallback caller:android
+12-15 22:58:27.598   553  2746 W WindowManager: Failed looking up window session=Session{a78e731 3029:u0a10209} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6311 com.android.server.wm.Session.updateRequestedVisibleTypes:755 android.view.IWindowSession$Stub.onTransact:1078 
+12-15 22:58:27.599   553   823 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 0]
+12-15 22:58:27.602   553   826 I serviceDiscovery: [MdnsAdvertiser] Adding service name: NepTune on sdk_gphone64_x86_64, type: _opentune-tv._tcp, subtypes: , hostAddresses: , hostname: null, port: 47731, network: null, expirationTime: null, txtRecord: {tv=32f82dd168775a36} with ID 2 and subtypes {} advertisingOptions MdnsAdvertisingOptions{mIsOnlyUpdate=false, mTtl=null}
+12-15 22:58:27.604   553   826 D TrafficStats: tagSocket(553) with statsTag=0xffffffff, statsUid=-1
+12-15 22:58:27.605   553   576 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-15 22:58:27.618   553   826 I WifiService: acquireMulticastLock uid=1000 tag=NsdService
+12-15 22:58:27.619  1007  1624 D IpClient.wlan0: set max DTIM multiplier to 1
+12-15 22:58:27.631  3029  3029 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-15 22:58:27.638   553   816 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-15 22:58:27.656  3029  3029 I MediaController: Init ac541a4 [AndroidXMedia3/1.8.0] [emu64xa, sdk_gphone64_x86_64, Google, 35]
+12-15 22:58:27.677   553  1709 D CoreBackPreview: Window{134e04e u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d1e02ac, mPriority=0, mIsAnimationCallback=false}
+12-15 22:58:27.694  3029  3041 W midevlab.jarvis: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+12-15 22:58:27.745  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name inPosition
+12-15 22:58:27.745  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name inColor
+12-15 22:58:27.745  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-15 22:58:27.778  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:58:27.778  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name color
+12-15 22:58:27.778  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name localCoord
+12-15 22:58:27.835  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:58:27.835  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name color
+12-15 22:58:27.835  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name localCoord
+12-15 22:58:27.878  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:58:27.878  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name localCoord
+12-15 22:58:27.928  3029  3029 I jarvis-music: playing=false id=
+12-15 22:58:27.933   907  1715 V WindowManagerShell: onTransitionReady(transaction=2375116915198)
+12-15 22:58:27.934   553   574 I ActivityTaskManager: Displayed com.tomidevlab.jarvis/com.opentune.tv.MainActivity for user 0: +472ms
+12-15 22:58:27.934   553   574 V WindowManager: Sent Transition (#17) createdAt=12-15 22:58:27.456 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity } baseActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} topActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity} origActivity=null realActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} numActivities=4 lastActiveTime=665253 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{499de78 Task{be70ca9 #8 type=standard A=10209:com.tomidevlab.jarvis}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{cbd3457 casa.nuviofy.tv.MusicActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1920 topActivityLetterboxHeight=1080 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 17 }
+12-15 22:58:27.934   553   574 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-15 22:58:27.934   553   574 V WindowManager:     info={id=17 t=OPEN f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[
+12-15 22:58:27.934   553   574 V WindowManager:         {null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xbd99f1 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},
+12-15 22:58:27.934   553   574 V WindowManager:         {null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x42e35e1 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}
+12-15 22:58:27.934   553   574 V WindowManager:     ]}
+12-15 22:58:27.934   907   945 V WindowManagerShell: onTransitionReady (#17) android.os.BinderProxy@ca1f1db: {id=17 t=OPEN f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xb0ffbb6 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x943d0b7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:58:27.934   907   945 V WindowManagerShell: Playing animation for (#17) android.os.BinderProxy@ca1f1db@0
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@8203556
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@c7b19d7
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@593b2c4
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@7f305ad
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@f0250e2
+12-15 22:58:27.934   907   945 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@96d7c73
+12-15 22:58:27.934   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@37b3730
+12-15 22:58:27.934   907   945 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=17 t=OPEN f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xb0ffbb6 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x943d0b7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:58:27.934   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[OPEN,TO_FRONT] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@eafcb1f, appThread = android.app.IApplicationThread$Stub$Proxy@9b71e6c, debugName = OverlaySwipeBack }}
+12-15 22:58:27.935   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@c196ccf, appThread = android.app.IApplicationThread$Stub$Proxy@d14965c, debugName = LauncherToDream }}
+12-15 22:58:27.935   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ebc3d65, appThread = android.app.IApplicationThread$Stub$Proxy@1f91a3a, debugName = QuickstepLaunchHome }}
+12-15 22:58:27.935   907   945 V WindowManagerShell:  Delegate animation for (#17) to null
+12-15 22:58:27.935   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@fea06eb
+12-15 22:58:27.935   907   945 V WindowManagerShell: start default transition animation, info = {id=17 t=OPEN f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xb0ffbb6 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x943d0b7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:58:27.935   907   945 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@59dca90 animAttr=0x5 type=OPEN isEntrance=false
+12-15 22:58:27.939  3029  3029 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-15 22:58:27.939  3029  3029 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-15 22:58:27.950  3029  5054 W System.err: SLF4J(W): No SLF4J providers were found.
+12-15 22:58:27.993  3029  5054 W System.err: SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+12-15 22:58:27.993  3029  5054 W System.err: SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+12-15 22:58:27.996  3029  3029 I ExoPlayerImpl: Init a5d22ba [AndroidXMedia3/1.8.0] [emu64xa, sdk_gphone64_x86_64, Google, 35]
+12-15 22:58:28.002   553  1709 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:58:28.009   907   945 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@9cc5b45 animAttr=0x4 type=OPEN isEntrance=true
+12-15 22:58:28.012   553  1709 D ConnectivityService: requestNetwork for uid/pid:10209/3029 activeRequest: null callbackRequest: 107 [NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-15 22:58:28.013   553   823 D ConnectivityService: NetReassign [108 : null → 100] [c 0] [a 0] [i 1]
+12-15 22:58:28.013   553   816 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:28.013   553   816 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:28.013   553   816 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:28.013   553   816 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: com.tomidevlab.jarvis UnderlyingNetworks: Null] ]
+12-15 22:58:28.029  3029  3029 I MediaSessionImpl: Init b84673c [AndroidXMedia3/1.8.0] [emu64xa, sdk_gphone64_x86_64, Google, 35]
+12-15 22:58:28.051   553  1709 I MR2ServiceImpl: registerRouter2 | package: com.tomidevlab.jarvis, uid: 10209, pid: 3029, router id: 4, hasMediaRoutingControl: false
+12-15 22:58:28.062   907   945 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@fea06eb
+12-15 22:58:28.062   907   945 W Looper  : Slow dispatch took 128ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@7dc66c1 m=0
+12-15 22:58:28.064   553  2746 I MediaSessionStack: addSession to bottom of stack | record: com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0)
+12-15 22:58:28.068  1059  1059 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-15 22:58:28.069  1059  1059 I bluetooth: system/btif/avrcp/avrcp_service.cc:537 SendMediaUpdate: track_changed=false :  play_state=false :  queue=false
+12-15 22:58:28.071   553  2746 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=665865, actions=7339653, custom actions=[], active item id=0, error=null}
+12-15 22:58:28.071   553  1709 D MediaSessionService: onSessionActiveStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=665865, actions=7339653, custom actions=[], active item id=0, error=null}
+12-15 22:58:28.071   553  1709 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=665866, actions=7339653, custom actions=[], active item id=0, error=null}
+12-15 22:58:28.082   553   637 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=665877, actions=7339653, custom actions=[], active item id=0, error=null}
+12-15 22:58:28.086   907   945 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#17) android.os.BinderProxy@ca1f1db@0
+12-15 22:58:28.096  1059  1059 I MediaPlayerList: Adding wrapped media player: com.tomidevlab.jarvis at key: 2
+12-15 22:58:28.096   553   574 V WindowManager: Finish Transition (#17): created at 12-15 22:58:27.456 collect-started=0.023ms request-sent=3.16ms started=4.219ms ready=113.583ms sent=477.503ms finished=630.756ms
+12-15 22:58:28.098  1059  1059 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-15 22:58:28.098  1059  1059 I bluetooth: system/btif/avrcp/avrcp_service.cc:537 SendMediaUpdate: track_changed=false :  play_state=false :  queue=false
+12-15 22:58:28.098   907   945 V WindowManagerShell: Track 0 became idle
+12-15 22:58:28.098   907   945 V WindowManagerShell: All active transition animations finished
+12-15 22:58:28.099  1059  1059 I MediaPlayerList: Adding wrapped media player: com.tomidevlab.jarvis at key: 2
+12-15 22:58:28.099   553  2746 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:58:28.103   553   637 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:58:28.103   553   637 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:58:28.117   553   637 D CompatChangeReporter: Compat change id reported: 297989574; UID 10209; state: ENABLED
+12-15 22:58:28.121   553   587 D CompatChangeReporter: Compat change id reported: 151861875; UID 10094; state: ENABLED
+12-15 22:58:28.121   553   834 D AS.MusicFxHelper: com.tomidevlab.jarvis UID 10209 open MusicFx session 105
+12-15 22:58:28.121   553   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10094, packageName = null, attributionTag = null, token = android.os.Binder@24e114b, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-15 22:58:28.121   553   834 E AppOps  : package com.android.server.audio not found, can't check for attributionTag null
+12-15 22:58:28.121   553   834 E AppOps  : Bad call made by uid 1000. Package "com.android.server.audio" does not belong to uid 1000.
+12-15 22:58:28.122   553   834 E AppOps  : Cannot noteOperation: non-application UID 1000
+12-15 22:58:28.125  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:58:28.125  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name localCoord
+12-15 22:58:28.127   553   834 I AS.MusicFxHelper: bindService to com.android.musicfx
+12-15 22:58:28.127   553   834 I AS.MusicFxHelper: com.android.musicfx procState 20
+12-15 22:58:28.127   553   834 E AppOps  : package com.android.server.audio not found, can't check for attributionTag null
+12-15 22:58:28.127   553   834 E AppOps  : Bad call made by uid 1000. Package "com.android.server.audio" does not belong to uid 1000.
+12-15 22:58:28.128   553   834 E AppOps  : Cannot noteOperation: non-application UID 1000
+12-15 22:58:28.128   553   834 I AS.MusicFxHelper: registered to observer with UID 10209
+12-15 22:58:28.134   358   358 D Zygote  : Forked child process 5065
+12-15 22:58:28.136   553   576 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-15 22:58:28.136   361   542 I EffectsFactory: EffectCreate() create_effect
+12-15 22:58:28.138   553   588 I ActivityManager: Start proc 5065:com.android.musicfx/u0a94 for broadcast {com.android.musicfx/com.android.musicfx.ControlPanelReceiver}
+12-15 22:58:28.141   352   393 I netd    : tetherGetStats() -> {[]} <0.27ms>
+12-15 22:58:28.148  3029  3029 D VRI[YouTubeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-15 22:58:28.149   553  1709 D MediaMetricsManagerService: failed to get player_metrics_app_blocklist from DeviceConfig
+12-15 22:58:28.151  5065  5065 I android.musicfx: Using CollectorTypeCMC GC.
+12-15 22:58:28.154  5065  5065 W android.musicfx: Unexpected CPU variant for x86: x86_64.
+12-15 22:58:28.154  5065  5065 W android.musicfx: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-15 22:58:28.155  5065  5065 E android.musicfx: Not starting debugger since process cannot load the jdwp agent.
+12-15 22:58:28.158  5065  5065 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-15 22:58:28.162   553  1709 V MediaMetricsManagerService: Logging level blocked: Failed to get PLAYER_METRICS_APP_BLOCKLIST.
+12-15 22:58:28.170  5065  5065 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-15 22:58:28.170  5065  5065 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-15 22:58:28.190  5065  5065 D nativeloader: Configuring clns-shared-7 for other apk /system/priv-app/MusicFX/MusicFX.apk. target_sdk_version=35, uses_libraries=, library_path=/system/priv-app/MusicFX/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.musicfx:/system/priv-app/MusicFX:/system/lib64:/system_ext/lib64
+12-15 22:58:28.191  5065  5065 D CompatChangeReporter: Compat change id reported: 202956589; UID 10094; state: ENABLED
+12-15 22:58:28.198   553   676 I ImeTracker: com.tomidevlab.jarvis:3f5e28ec: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-15 22:58:28.198   553   676 I ImeTracker: com.tomidevlab.jarvis:3f5e28ec: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-15 22:58:28.199  5065  5065 V GraphicsEnvironment: Currently set values for:
+12-15 22:58:28.199  5065  5065 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-15 22:58:28.199  5065  5065 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-15 22:58:28.199  5065  5065 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-15 22:58:28.199  5065  5065 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-15 22:58:28.201  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-15 22:58:28.202  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-15 22:58:28.202  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomidevlab.jarvis, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-15 22:58:28.202  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-15 22:58:28.202  1314  1314 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password_floating_hard_qwerty
+12-15 22:58:28.203   553  1009 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomidevlab.jarvis and userId: 0
+12-15 22:58:28.214  3029  3029 I MediaController: Init c27dc17 [AndroidXMedia3/1.8.0] [emu64xa, sdk_gphone64_x86_64, Google, 35]
+12-15 22:58:28.214   553  1709 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=666009, actions=7339653, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:58:28.216  5065  5065 I MusicFxKeepAliveService: onBind with intent Intent { cmp=com.android.musicfx/.KeepAliveService }
+12-15 22:58:28.217   553   553 D AS.MusicFxHelper:  service connected to ComponentInfo{com.android.musicfx/com.android.musicfx.KeepAliveService}
+12-15 22:58:28.218  5065  5065 V MusicFXControlPanelReceiver: onReceive
+12-15 22:58:28.218  5065  5065 V MusicFXControlPanelReceiver: Action: android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
+12-15 22:58:28.218  5065  5065 V MusicFXControlPanelReceiver: Package name: com.tomidevlab.jarvis
+12-15 22:58:28.218  5065  5065 V MusicFXControlPanelReceiver: Audio session: 105
+12-15 22:58:28.222  5065  5065 V MusicFXControlPanelEffect: openSession(android.app.ReceiverRestrictedContext@adf3d47, com.tomidevlab.jarvis, 105)
+12-15 22:58:28.222  5065  5065 V MusicFXControlPanelEffect: closeSession(android.app.ReceiverRestrictedContext@adf3d47, com.tomidevlab.jarvis, 0)
+12-15 22:58:28.226  5065  5065 V MusicFXControlPanelReceiver: onReceive
+12-15 22:58:28.226  5065  5065 V MusicFXControlPanelReceiver: Action: android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
+12-15 22:58:28.226  5065  5065 V MusicFXControlPanelReceiver: Package name: com.tomidevlab.jarvis
+12-15 22:58:28.226  5065  5065 V MusicFXControlPanelReceiver: Audio session: 105
+12-15 22:58:28.226  5065  5065 V MusicFXControlPanelEffect: openSession(android.app.ReceiverRestrictedContext@adf3d47, com.tomidevlab.jarvis, 105)
+12-15 22:58:28.768     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5079 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:28.782     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5082 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:28.589   553   826 I serviceDiscovery: [MdnsAdvertiser.wlan0] Probing finished for service 2
+12-15 22:58:28.594   553   826 W system_server: Core platform API violation: Llibcore/io/Memory;->pokeByte(JB)V from Landroid/net/connectivity/com/google/protobuf/UnsafeUtil; using reflection
+12-15 22:58:28.594   553   826 W system_server: Core platform API violation: Llibcore/io/Memory;->peekByte(J)B from Landroid/net/connectivity/com/google/protobuf/UnsafeUtil; using reflection
+12-15 22:58:28.682   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:28.682   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:28.682   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:28.683   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:28.683   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:28.686   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:28.686   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:28.686   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:28.686   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:28.690  1208  1605 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-15 22:58:28.690  1208  1605 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-15 22:58:29.797     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5085 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:29.810     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5088 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:29.591   352  5092 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:58:29.592   352  5093 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:58:29.592   352  5093 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:58:29.592   352  5093 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:29.592   352  5093 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:29.592   352  5093 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:58:29.596  3029  5054 W InnerTubeX: InnerTube: fetchFreshVisitorData failed on attempt 1/3 (UnknownHostException), retrying in 500ms
+12-15 22:58:30.099  3029  5046 W InnerTubeX: InnerTube: fetchFreshVisitorData failed on attempt 2/3 (UnknownHostException), retrying in 1000ms
+12-15 22:58:30.826     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5094 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:30.838     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5097 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:30.960   553  2620 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-15 22:58:31.101  3029  5046 W InnerTubeX: InnerTube: fetchFreshVisitorData failed after 3 attempts (UnknownHostException)
+12-15 22:58:31.103   352  5100 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:58:31.103   352  5101 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:58:31.103   352  5101 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:58:31.103   352  5101 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:31.103   352  5101 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:31.103   352  5101 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:58:31.104  3029  5051 W InnerTubeX: InnerTube: fetchFreshVisitorData failed on attempt 1/3 (UnknownHostException), retrying in 500ms
+12-15 22:58:31.607  3029  5050 W InnerTubeX: InnerTube: fetchFreshVisitorData failed on attempt 2/3 (UnknownHostException), retrying in 1000ms
+12-15 22:58:31.854     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5102 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:31.867     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5105 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:31.687   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:31.687   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:31.688   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:31.688   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:31.688   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:32.341     0     0 W healthd : battery none chg=a
+12-15 22:58:32.610  3029  5045 W InnerTubeX: InnerTube: fetchFreshVisitorData failed after 3 attempts (UnknownHostException)
+12-15 22:58:32.610  3029  5045 W InnerTubeX: InnerTube: fetchFreshVisitorData failed (UnknownHostException)
+12-15 22:58:32.613   352  5108 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:58:32.613   352  5109 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:58:32.613   352  5109 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:58:32.613   352  5109 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:32.613   352  5109 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:32.613   352  5109 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:58:32.614  3029  5054 W InnerTubeX: InnerTubeExtractor: player config prewarm failed [exceptionType=UnknownHostException]
+12-15 22:58:32.616  3029  5110 D nativeloader: Load /data/app/~~jN-iiwn60diovHh-6zwIPQ==/com.tomidevlab.jarvis-oIcGXJN7Gijr4TlI8oo7zw==/lib/x86_64/libquickjs.so using ns clns-7 from class loader (caller=/data/app/~~jN-iiwn60diovHh-6zwIPQ==/com.tomidevlab.jarvis-oIcGXJN7Gijr4TlI8oo7zw==/base.apk!classes3.dex): ok
+12-15 22:58:32.639  3029  5054 D InnerTubeX: warmed in 3052ms
+12-15 22:58:32.883     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5111 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:32.897     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5114 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:33.143   352  5117 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-15 22:58:33.143   352  5118 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:58:33.143   352  5118 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:58:33.143   352  5118 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:33.143   352  5118 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:58:33.143   352  5118 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:58:33.143  1208  4441 W gclk    : [{0}] Failed to resolve name. status={1}
+12-15 22:58:33.912     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5119 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:33.926     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5122 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:34.266  3029  3052 W midevlab.jarvis: Profile data size exceeds 500000 bytes. It has 637996 bytes.
+12-15 22:58:34.690   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:34.690   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:34.690   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:34.690   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:34.690   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:34.942     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5125 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:34.955     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5128 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:35.972     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5131 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:35.985     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5134 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:37.001     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5137 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:37.014     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5140 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:37.105   553  1709 D WifiNl80211Manager: Scan result ready event
+12-15 22:58:37.105   553  1709 D WifiNative: Scan result ready event
+12-15 22:58:37.107   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.107   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.107   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.108   553   816 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 22:58:37.692   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.692   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.692   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.693   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:37.695   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:37.695   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:37.697   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:37.697   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:37.699  1208  1605 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-15 22:58:37.699  1208  1605 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-15 22:58:38.029     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5143 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:38.042     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5146 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:39.058     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5149 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:39.072     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5152 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:40.087     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5155 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:40.100     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5158 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:40.697   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:40.697   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:40.697   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:40.697   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:40.697   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:41.116     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5161 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:41.130     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5164 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:42.145     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5167 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:42.158     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5170 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:42.688   553   568 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk' with 1 weak references
+12-15 22:58:43.174     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5173 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:43.187     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5176 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:43.702   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:43.702   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:43.702   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:43.702   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:43.702   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:43.705   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:43.705   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:43.705   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:43.705   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:43.707  1208  1604 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-15 22:58:43.707  1208  1604 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-15 22:58:44.203     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5179 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:44.216     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5182 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:45.232     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5185 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:45.245     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5188 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:46.261     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5191 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:46.274     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5194 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:46.705   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:46.705   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:46.705   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:46.705   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:46.705   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:46.709   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:46.709  1208  1604 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-15 22:58:46.709   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:46.709   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:46.709  1208  1604 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-15 22:58:46.710   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:58:47.289     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5197 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:47.303     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5200 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:48.319     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5203 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:48.334     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5206 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:49.349     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5209 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:49.363     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5212 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:49.709   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:49.710   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:49.710   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:49.710   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:49.710   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:50.378     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5215 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:50.392     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5218 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:51.408     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5221 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:51.421     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5224 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:52.437     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5227 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:52.450     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5230 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:52.714   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:52.714   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:52.714   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:52.714   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:52.714   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:53.467     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5233 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:53.481     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5236 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:54.141   352   393 I netd    : tetherGetStats() -> {[]} <0.38ms>
+12-15 22:58:54.166  1383  1655 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-15 22:58:54.497     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5239 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:54.511     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5242 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:55.527     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5245 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:55.542     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5248 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:55.718   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:55.719   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:55.719   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:55.719   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:55.719   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:56.558     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5251 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:56.572     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5254 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:57.588     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5257 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:57.601     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5260 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:58.618     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5263 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:58.631     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5266 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:58.721   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:58.722   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:58.722   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:58.722   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:58.722   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:58:59.647     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5269 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:58:59.661     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5272 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: EchoTargets: 
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 22:59:00.025  1380  1711 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: EchoTargets: 
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 22:59:00.025  1380  1711 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 22:59:00.025  1380  1711 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 22:59:00.026  1380  1711 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-15 22:59:00.026  1380  1711 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-15 22:59:00.026  1153  1153 D SsBaseTemplateCard: No text view can be set up
+12-15 22:59:00.026  1153  1153 D SsBaseTemplateCard: Passed-in item info is null
+12-15 22:59:00.027  1153  1153 D SsBaseTemplateCard: Passed-in item info is null
+12-15 22:59:00.027  1153  1153 D SsBaseTemplateCard: Passed-in item info is null
+12-15 22:59:00.027  1153  1153 I SsBaseTemplateCard: Secondary card pane is null
+12-15 22:59:00.028   907  1011 D EGL_emulation: app_time_stats: avg=30008.11ms min=163.90ms max=59852.32ms count=2
+12-15 22:59:00.039   907   907 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-15 22:59:00.677     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5275 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:00.692     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5278 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:01.708     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5281 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:01.722     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5284 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:01.726   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:01.727   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:01.727   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:01.727   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:01.727   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:01.731  1208  1604 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-15 22:59:01.731  1208  1604 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-15 22:59:01.731   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:01.731   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:01.732   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:01.732   553   823 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:02.739     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5288 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:02.754     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5291 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:03.770     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5294 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:03.784     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5297 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:04.800     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5300 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:04.814     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5303 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:04.732   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:04.732   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:04.732   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:04.732   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:04.732   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:05.831     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5306 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:05.844     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5309 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:06.860     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5312 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:06.874     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5315 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:07.890     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5318 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:07.904     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5321 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:07.736   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:07.737   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:07.737   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:07.737   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:07.737   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:09.194   352   393 I netd    : tetherGetStats() -> {[]} <0.97ms>
+12-15 22:59:09.737  5326  5326 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 22:59:09.737  5326  5326 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 22:59:09.749   142   142 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-15 22:59:09.750  5326  5327 I Gralloc4: mapper 4.x is not supported
+12-15 22:59:09.974     0     0 I servicemanager: Caller(pid=5326,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 22:59:09.883  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:10.740   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:10.740   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:10.740   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:10.740   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:10.740   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:10.906  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:10.920  3029  3052 W midevlab.jarvis: Profile data size exceeds 500000 bytes. It has 640128 bytes.
+12-15 22:59:12.974  5340  5340 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 22:59:12.974  5340  5340 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 22:59:13.210     0     0 I servicemanager: Caller(pid=5340,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 22:59:12.984   142   142 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-15 22:59:12.987  5340  5341 I Gralloc4: mapper 4.x is not supported
+12-15 22:59:13.140  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:13.142   553   575 D AutofillManagerService: onBackKeyPressed()
+12-15 22:59:13.177  3029  3056 D EGL_emulation: app_time_stats: avg=15083.74ms min=57.63ms max=44984.52ms count=3
+12-15 22:59:13.188   352  5351 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:13.208   352  5352 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:13.208   352  5352 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:13.208   352  5352 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:13.208   352  5352 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:13.208   352  5352 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:13.745   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:13.745   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:13.745   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:13.745   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:13.745   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:14.746  3029  3056 D EGL_emulation: app_time_stats: avg=784.67ms min=30.27ms max=1539.07ms count=2
+12-15 22:59:15.163   553  1461 W ActivityTaskManager: callingPackage for (uid=2000, pid=5355) has no WPC
+12-15 22:59:15.164   553  1461 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-15 22:59:15.164   553  1461 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-15 22:59:15.164   553  1461 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-15 22:59:15.164   553  1461 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@24e114b, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-15 22:59:15.165   553  1461 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-15 22:59:15.165   553  1461 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-15 22:59:15.168   553  1461 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-15 22:59:15.168   907   945 V WindowManagerShell: Transition requested (#18): android.os.BinderProxy@94dfab9 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity } baseActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} topActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity} origActivity=null realActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} numActivities=5 lastActiveTime=712962 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@cae4efe} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{8bd365f casa.nuviofy.tv.MusicActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1920 topActivityLetterboxHeight=1080 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 18 }
+12-15 22:59:15.171   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-15 22:59:15.172   429   429 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-15 22:59:15.185  3029  3029 I jarvis-music: route=tv qa=aqz-KE-bpKQ
+12-15 22:59:15.186   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-15 22:59:15.186   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-15 22:59:15.186   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-15 22:59:15.186   553   577 W ProcessStats: Tracking association SourceState{fd57ac3 system/1000 BFgs #2216} whose proc state 4 is better than process ProcessState{3789453 com.google.android.ext.services/10186 pkg=com.google.android.ext.services} proc state 14 (2 skipped)
+12-15 22:59:15.186   553  1709 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@24e114b, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-15 22:59:15.186   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-15 22:59:15.186   553  1709 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-15 22:59:15.192   553  1709 I ActivityTaskManager: START u0 {cmp=com.tomidevlab.jarvis/com.opentune.tv.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10209 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-15 22:59:15.193   553  1709 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{841e5f7 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity t8 f}}
+12-15 22:59:15.195   907   945 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.tomidevlab.jarvis/com.opentune.tv.MainActivity}
+12-15 22:59:15.203   907  1715 V WindowManagerShell: onTransitionReady(transaction=2375116915219)
+12-15 22:59:15.203   553   574 V WindowManager: Sent Transition (#18) createdAt=12-15 22:59:15.165 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity } baseActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} topActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.MusicActivity} origActivity=null realActivity=ComponentInfo{com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity} numActivities=5 lastActiveTime=712962 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{499de78 Task{be70ca9 #8 type=standard A=10209:com.tomidevlab.jarvis}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4a2bac9 casa.nuviofy.tv.MusicActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1920 topActivityLetterboxHeight=1080 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 18 }
+12-15 22:59:15.431     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5359 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:15.203   553   574 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-15 22:59:15.203   553   574 V WindowManager:     info={id=18 t=OPEN f=0x0 trk=0 r=[] c=[]}
+12-15 22:59:15.211   907   945 V WindowManagerShell: onTransitionReady (#18) android.os.BinderProxy@94dfab9: {id=18 t=OPEN f=0x0 trk=0 r=[] c=[]}
+12-15 22:59:15.211   907   945 V WindowManagerShell: No transition roots in (#18) android.os.BinderProxy@94dfab9@0 so abort
+12-15 22:59:15.211   907   945 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#18) android.os.BinderProxy@94dfab9@0
+12-15 22:59:15.212   553  1461 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:15.212   553   574 V WindowManager: Finish Transition (#18): created at 12-15 22:59:15.165 collect-started=0.078ms request-sent=2.64ms started=3.384ms ready=36.734ms sent=37.325ms finished=47.108ms
+12-15 22:59:15.214   907   945 V WindowManagerShell: Track 0 became idle
+12-15 22:59:15.214   907   945 V WindowManagerShell: All active transition animations finished
+12-15 22:59:15.218   553  1461 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:15.218   553  1461 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:15.466     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5362 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:15.244   352  5365 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:15.244   352  5366 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:15.244   352  5366 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:15.245   352  5366 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.245   352  5366 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.245   352  5366 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:15.252   553  1009 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=713047, actions=7339669, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.252   553  1009 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=713047, actions=7339669, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.253   553  1009 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=713048, actions=7339669, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.258   553  1009 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0)
+12-15 22:59:15.259   553  1009 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=713053, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.260   553  1709 I MediaFocusControl: requestAudioFocus() from uid/pid 10209/3029 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@f287adfandroidx.media3.exoplayer.AudioFocusManager$$ExternalSyntheticLambda0@126732c callingPack=com.tomidevlab.jarvis req=1 flags=0x0 sdk=35
+12-15 22:59:15.261   553  1709 I AS.FadeOutManager: unfadeOutUid() uid:10209
+12-15 22:59:15.262   553  1009 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=713056, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.262   553  1709 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=713057, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.265   553  1709 D MediaMetricsManagerService: failed to get player_metrics_app_blocklist from DeviceConfig
+12-15 22:59:15.266   553  1709 V MediaMetricsManagerService: Logging level blocked: Failed to get PLAYER_METRICS_APP_BLOCKLIST.
+12-15 22:59:15.267   553  2746 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=713062, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:15.270   553   676 I ImeTracker: com.tomidevlab.jarvis:f1dac76b: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+12-15 22:59:15.271   553   676 I ImeTracker: com.tomidevlab.jarvis:f1dac76b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-15 22:59:15.275   553  1709 D CompatChangeReporter: Compat change id reported: 311208749; UID 10209; state: ENABLED
+12-15 22:59:15.275  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-15 22:59:15.275  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-15 22:59:15.275  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomidevlab.jarvis, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-15 22:59:15.275  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-15 22:59:15.275   553  1709 I ActivityManager: Background started FGS: Allowed [callingPackage: com.tomidevlab.jarvis; callingUid: 10209; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.tomidevlab.jarvis/com.opentune.playback.PlaybackService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 22:59:15.276   553  1709 D CompatChangeReporter: Compat change id reported: 311208629; UID 10209; state: ENABLED
+12-15 22:59:15.276  1314  1314 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password_floating_hard_qwerty
+12-15 22:59:15.276   553  2746 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomidevlab.jarvis and userId: 0
+12-15 22:59:15.278   553  1461 D CompatChangeReporter: Compat change id reported: 296558535; UID 10209; state: ENABLED
+12-15 22:59:15.278   553  1461 D CompatChangeReporter: Compat change id reported: 317799821; UID 10209; state: ENABLED
+12-15 22:59:15.278   553  1461 D CompatChangeReporter: Compat change id reported: 313677553; UID 10209; state: ENABLED
+12-15 22:59:15.278   553  1461 I ActivityManager: Background started FGS: Allowed [callingPackage: com.tomidevlab.jarvis; callingUid: 10209; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { act=androidx.media3.session.MediaSessionService cmp=com.tomidevlab.jarvis/com.opentune.playback.PlaybackService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]; startForegroundDelayMs:47620
+12-15 22:59:15.282   352  5368 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:15.282   352  5369 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:15.283   352  5369 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:15.283   352  5369 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.283   352  5369 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.283   352  5369 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:15.285   553   587 D CompatChangeReporter: Compat change id reported: 264179692; UID 10209; state: ENABLED
+12-15 22:59:15.290  3029  3029 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-15 22:59:15.290  3029  3029 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-15 22:59:15.307  3029  3029 I jarvis-music: playing=true id=aqz-KE-bpKQ
+12-15 22:59:15.313  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name inPosition
+12-15 22:59:15.313  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name inColor
+12-15 22:59:15.313  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-15 22:59:15.320  3029  5054 W InnerTubeX: InnerTube: player:VISIONOS failed after 1 attempts (UnknownHostException)
+12-15 22:59:15.320  3029  5054 W InnerTubeX: PlayerClientDirector: player request failed [client=VISIONOS, profilePresent=true, exceptionType=UnknownHostException]
+12-15 22:59:15.321  3029  5054 W InnerTubeX: PlayerClientDirector: client response unavailable [client=VISIONOS, profilePresent=true, tokenUnavailable=false, requestFailure=true, failurePresent=false]
+12-15 22:59:15.321  3029  5054 W InnerTubeX: InnerTubeExtractor: no playable clients
+12-15 22:59:15.358  3029  5049 W InnerTubeX: InnerTubeExtractor: embedded config unavailable [exceptionType=UnknownHostException]
+12-15 22:59:15.359  3029  5049 W OpenTune: InnerTubeX failed for aqz-KE-bpKQ: StreamResolveException: Unable to fetch stream data from YouTube.
+12-15 22:59:15.359  3029  5049 D OpenTune: TIMING aqz-KE-bpKQ innerTubeXStream: 82ms
+12-15 22:59:15.361  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name inPosition
+12-15 22:59:15.361  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name inColor
+12-15 22:59:15.361  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-15 22:59:15.368  3029  5049 D OpenTune: TIMING aqz-KE-bpKQ ensureVisitorData: 9ms
+12-15 22:59:15.372  3029  5049 W OpenTune: ANDROID_MUSIC failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.374  3029  5046 W OpenTune: TVHTML5 failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.375  3029  5055 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.378  3029  5046 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.380  3029  5049 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.382  3029  5046 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.383  3029  5046 W OpenTune: extractor fetch FAILED after 0ms GET https://www.youtube.com/iframe_api: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.383  3029  5046 W OpenTune: extractor fetch FAILED after 0ms GET https://www.youtube.com/embed/aqz-KE-bpKQ: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:15.383  3029  5046 W OpenTune: no signature timestamp: Could not fetch embedded watch page
+12-15 22:59:15.384  3029  5046 D OpenTune: TIMING aqz-KE-bpKQ getSignatureTimestamp: 1ms
+12-15 22:59:15.384  3029  5046 D OpenTune: TIMING aqz-KE-bpKQ playerStream: 24ms
+12-15 22:59:15.384  3029  5046 D OpenTune: TIMING aqz-KE-bpKQ authenticatedWebRemixStream: 0ms
+12-15 22:59:15.384  3029  5046 W OpenTune: every player client and InnerTubeX failed for aqz-KE-bpKQ; falling back to extraction
+12-15 22:59:15.391   352  5373 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:15.418   352  5374 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:15.418   352  5374 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:15.418   352  5374 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.418   352  5374 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:15.418   352  5374 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:15.419  3029  5046 W OpenTune: extractor fetch FAILED after 29ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:15.419  3029  5046 W OpenTune: extraction attempt 1 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:15.498   553   553 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-15 22:59:15.500  1380  1828 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-15 22:59:15.500  1380  1828 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-15 22:59:15.639  1380  1828 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-15 22:59:15.640  1380  1828 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-15 22:59:15.645   907   907 D MediaResumeListener: Checking for service component for com.tomidevlab.jarvis
+12-15 22:59:15.646   907   983 D MediaResumeListener: Testing if we can connect to ComponentInfo{com.tomidevlab.jarvis/com.opentune.playback.PlaybackService}
+12-15 22:59:15.649   553  1461 I MR2ServiceImpl: registerManager | callerUid: 10181, callerPid: 907, callerPackage: com.android.systemui, targetPackageName: com.tomidevlab.jarvis, targetUserId: UserHandle{0}, hasMediaRoutingControl: false
+12-15 22:59:15.650   553   861 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:15.650   553   861 W IPCThreadState: Sending oneway calls to frozen process.
+12-15 22:59:15.654   907   983 D ResumeMediaBrowser: Service connected for ComponentInfo{com.tomidevlab.jarvis/com.opentune.playback.PlaybackService}
+12-15 22:59:15.655   907   983 D MediaResumeListener: Connected to ComponentInfo{com.tomidevlab.jarvis/com.opentune.playback.PlaybackService}
+12-15 22:59:15.661   907   983 D MediaResumeListener: Can get resumable media for 0 from ComponentInfo{com.tomidevlab.jarvis/com.opentune.playback.PlaybackService}
+12-15 22:59:15.670   907   911 I ndroid.systemui: Compiler allocated 5014KB to compile java.lang.Object com.google.android.systemui.dagger.DaggerSysUIGoogleGlobalRootComponent$WMComponentImpl$SwitchingProvider.get3()
+12-15 22:59:15.672   907   907 D QSPanel : setUsingHorizontalLayout: true, false
+12-15 22:59:15.673   907   907 D QSPanel : Reattaching media host: true, current com.android.systemui.qs.QSPanel{332819b I.E...... ......ID 0,0-1856,704 #7f0a065a app:id/quick_settings_panel}, new com.android.internal.widget.RemeasuringLinearLayout{d572aed G.E...... ......I. 0,-1404-0,-1404}
+12-15 22:59:15.673   907   907 D QuickQSPanel: setUsingHorizontalLayout: true, false
+12-15 22:59:15.674   907   907 D QuickQSPanel: Reattaching media host: true, current com.android.systemui.qs.QuickQSPanel{ead9c77 VFE...... ......ID 0,16-1856,184 #7f0a0658 app:id/quick_qs_panel}, new com.android.internal.widget.RemeasuringLinearLayout{6943b3 G.E...... ......I. 0,-174-0,-174}
+12-15 22:59:15.676   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.677   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.683   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.685   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.685   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.686   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.687   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.689   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.690   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.691   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.693   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.694   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.697   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.698   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.698   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.699   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.701   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.702   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.704   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.705   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.729   907  2681 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.843   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.856   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.857   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown center_vertical_guideline
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown action_button_guideline
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown icon
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown media_seamless
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown media_action_barrier_start
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown media_action_barrier_end
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown media_action_barrier_top
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown remove_text
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown settings
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown dismiss
+12-15 22:59:15.858   907   907 W ConstraintSet: id unknown cancel
+12-15 22:59:16.491     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5376 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:16.505     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5379 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:16.421  3029  5049 W OpenTune: extractor fetch FAILED after 0ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:16.421  3029  5049 W OpenTune: extraction attempt 2 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:16.749   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:16.750   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:16.750   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:16.750   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:16.750   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:16.755  3029  3029 W OpenTune: Couldn't tell whether aqz-KE-bpKQ is an art track: UnknownHostException: Unable to resolve host "music.youtube.com": No address associated with hostname
+12-15 22:59:17.337  5384  5384 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 22:59:17.338  5384  5384 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 22:59:17.351   142   142 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-15 22:59:17.351  5384  5385 I Gralloc4: mapper 4.x is not supported
+12-15 22:59:17.577     0     0 I servicemanager: Caller(pid=5384,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 22:59:17.485  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:17.512  3029  3056 D EGL_emulation: app_time_stats: avg=691.33ms min=36.01ms max=2041.82ms count=4
+12-15 22:59:18.302   553  1709 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=716097, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:18.423   352  5391 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:18.423   352  5392 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:18.423   352  5392 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:18.423   352  5392 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.423   352  5392 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.423   352  5392 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:18.424  3029  5045 W OpenTune: extractor fetch FAILED after 1ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:18.424  3029  5045 W OpenTune: extraction attempt 3 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:18.424  3029  5045 W OpenTune: resolve failed for aqz-KE-bpKQ after 3147ms: java.net.UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:18.429   352  5393 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:18.429   352  5394 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:18.429   352  5394 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:18.429   352  5394 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.429   352  5394 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.429   352  5394 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:18.435   352  5395 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:18.436   352  5396 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:18.436   352  5396 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:18.436   352  5396 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.436   352  5396 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:18.436   352  5396 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:18.437  3029  5045 W InnerTubeX: InnerTube: player:VISIONOS failed after 1 attempts (UnknownHostException)
+12-15 22:59:18.437  3029  5045 W InnerTubeX: PlayerClientDirector: player request failed [client=VISIONOS, profilePresent=true, exceptionType=UnknownHostException]
+12-15 22:59:18.437  3029  5045 W InnerTubeX: PlayerClientDirector: client response unavailable [client=VISIONOS, profilePresent=true, tokenUnavailable=false, requestFailure=true, failurePresent=false]
+12-15 22:59:18.437  3029  5045 W InnerTubeX: InnerTubeExtractor: no playable clients
+12-15 22:59:18.439  3029  5045 W InnerTubeX: InnerTubeExtractor: embedded config unavailable [exceptionType=UnknownHostException]
+12-15 22:59:18.440  3029  5045 W OpenTune: InnerTubeX failed for aqz-KE-bpKQ: StreamResolveException: Unable to fetch stream data from YouTube.
+12-15 22:59:18.440  3029  5045 D OpenTune: TIMING aqz-KE-bpKQ innerTubeXStream: 14ms
+12-15 22:59:18.441  3029  5045 D OpenTune: TIMING aqz-KE-bpKQ ensureVisitorData: 1ms
+12-15 22:59:18.444  3029  5045 W OpenTune: ANDROID_MUSIC failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.446  3029  5045 W OpenTune: TVHTML5 failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.448  3029  5045 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.450  3029  5045 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.453  3029  5045 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.455  3029  5045 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.456  3029  5045 W OpenTune: extractor fetch FAILED after 1ms GET https://www.youtube.com/iframe_api: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.456  3029  5045 W OpenTune: extractor fetch FAILED after 0ms GET https://www.youtube.com/embed/aqz-KE-bpKQ: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:18.456  3029  5045 W OpenTune: no signature timestamp: Could not fetch embedded watch page
+12-15 22:59:18.456  3029  5045 D OpenTune: TIMING aqz-KE-bpKQ getSignatureTimestamp: 1ms
+12-15 22:59:18.456  3029  5045 D OpenTune: TIMING aqz-KE-bpKQ playerStream: 17ms
+12-15 22:59:18.456  3029  5045 D OpenTune: TIMING aqz-KE-bpKQ authenticatedWebRemixStream: 0ms
+12-15 22:59:18.456  3029  5045 W OpenTune: every player client and InnerTubeX failed for aqz-KE-bpKQ; falling back to extraction
+12-15 22:59:18.457  3029  5045 W OpenTune: extractor fetch FAILED after 0ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:18.457  3029  5045 W OpenTune: extraction attempt 1 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:18.508  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:18.670   553  2620 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-15 22:59:19.310   352  5409 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.310   352  5412 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.311   352  5412 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.311   352  5412 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.311   352  5412 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.311   352  5412 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.313   352  5414 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.313   352  5415 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.313   352  5415 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.313   352  5415 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.313   352  5415 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.313   352  5415 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.314   352  5416 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.314   352  5417 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.314   352  5417 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.314   352  5417 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.314   352  5417 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.314   352  5417 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.317   352  5419 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.317   352  5420 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.317   352  5421 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.317   352  5421 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.317   352  5421 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.317   352  5421 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.317   352  5421 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.318   352  5422 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.318   352  5424 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.318   352  5424 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.318   352  5424 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.318   352  5423 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.318   352  5423 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.319   352  5424 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.319   352  5424 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.319   352  5423 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.319   352  5423 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.319   352  5423 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.319   352  5425 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.320   352  5426 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.320   352  5426 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.320   352  5427 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.320   352  5426 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.320   352  5426 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.320   352  5426 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.320   352  5428 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.320   352  5428 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.320   352  5428 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.320   352  5428 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.320   352  5428 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.320   352  5429 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.321   352  5430 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.321   352  5430 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.321   352  5430 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.321   352  5430 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.321   352  5430 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.322   352  5431 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.323   352  5432 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.323   352  5432 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.323   352  5432 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.323   352  5432 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.323   352  5432 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.323   352  5433 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.324   352  5434 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.324   352  5434 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.324   352  5434 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.324   352  5434 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.324   352  5434 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.326   352  5435 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:19.326   352  5436 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:19.326   352  5436 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:19.326   352  5436 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.326   352  5436 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:19.326   352  5436 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:19.459  3029  5403 W OpenTune: extractor fetch FAILED after 0ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:19.459  3029  5403 W OpenTune: extraction attempt 2 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:19.754   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:19.754   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:19.755   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:19.755   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:19.755   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:20.573  5439  5439 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 22:59:20.573  5439  5439 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 22:59:20.586   142   142 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-15 22:59:20.586  5439  5440 I Gralloc4: mapper 4.x is not supported
+12-15 22:59:20.813     0     0 I servicemanager: Caller(pid=5439,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 22:59:20.734  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:20.735   553   575 D AutofillManagerService: onBackKeyPressed()
+12-15 22:59:20.756  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:59:20.757  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name color
+12-15 22:59:20.758   352  5449 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:20.758   352  5450 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:20.758   352  5450 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:20.758   352  5450 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:20.758   352  5450 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:20.758   352  5450 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:20.803  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 0 name position
+12-15 22:59:20.803  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 1 name color
+12-15 22:59:20.803  3029  3110 I nuvio   : s_glBindAttribLocation: bind attrib 2 name localCoord
+12-15 22:59:20.867  3029  3056 D EGL_emulation: app_time_stats: avg=3354.60ms min=3354.60ms max=3354.60ms count=1
+12-15 22:59:21.304   553  2746 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=719099, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:21.461   352  5451 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:21.461   352  5452 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:21.461   352  5452 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:21.461   352  5452 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:21.461   352  5452 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:21.461   352  5452 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:21.462  3029  5406 W OpenTune: extractor fetch FAILED after 1ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:21.462  3029  5406 W OpenTune: extraction attempt 3 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:21.462  3029  5406 W OpenTune: resolve failed for aqz-KE-bpKQ after 3037ms: java.net.UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:22.300  3029  3056 D EGL_emulation: app_time_stats: avg=711.33ms min=14.36ms max=1408.30ms count=2
+12-15 22:59:22.466   352  5453 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:22.466   352  5454 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:22.467   352  5454 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:22.467   352  5454 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:22.467   352  5454 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:22.467   352  5454 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:22.473  3029  5410 W InnerTubeX: InnerTube: player:VISIONOS failed after 1 attempts (UnknownHostException)
+12-15 22:59:22.473  3029  5410 W InnerTubeX: PlayerClientDirector: player request failed [client=VISIONOS, profilePresent=true, exceptionType=UnknownHostException]
+12-15 22:59:22.473  3029  5410 W InnerTubeX: PlayerClientDirector: client response unavailable [client=VISIONOS, profilePresent=true, tokenUnavailable=false, requestFailure=true, failurePresent=false]
+12-15 22:59:22.473  3029  5410 W InnerTubeX: InnerTubeExtractor: no playable clients
+12-15 22:59:22.475  3029  5410 W InnerTubeX: InnerTubeExtractor: embedded config unavailable [exceptionType=UnknownHostException]
+12-15 22:59:22.475  3029  5410 W OpenTune: InnerTubeX failed for aqz-KE-bpKQ: StreamResolveException: Unable to fetch stream data from YouTube.
+12-15 22:59:22.475  3029  5410 D OpenTune: TIMING aqz-KE-bpKQ innerTubeXStream: 11ms
+12-15 22:59:22.477  3029  5405 D OpenTune: TIMING aqz-KE-bpKQ ensureVisitorData: 2ms
+12-15 22:59:22.480  3029  5405 W OpenTune: ANDROID_MUSIC failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.482  3029  5405 W OpenTune: TVHTML5 failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.483  3029  5405 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.485  3029  5405 W OpenTune: ANDROID_VR failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.487  3029  5413 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.489  3029  5413 W OpenTune: IOS failed for aqz-KE-bpKQ: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.490  3029  5413 W OpenTune: extractor fetch FAILED after 0ms GET https://www.youtube.com/iframe_api: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.490  3029  5413 W OpenTune: extractor fetch FAILED after 0ms GET https://www.youtube.com/embed/aqz-KE-bpKQ: UnknownHostException: Unable to resolve host "www.youtube.com": No address associated with hostname
+12-15 22:59:22.490  3029  5413 W OpenTune: no signature timestamp: Could not fetch embedded watch page
+12-15 22:59:22.490  3029  5413 D OpenTune: TIMING aqz-KE-bpKQ getSignatureTimestamp: 1ms
+12-15 22:59:22.490  3029  5413 D OpenTune: TIMING aqz-KE-bpKQ playerStream: 15ms
+12-15 22:59:22.490  3029  5413 D OpenTune: TIMING aqz-KE-bpKQ authenticatedWebRemixStream: 0ms
+12-15 22:59:22.490  3029  5413 W OpenTune: every player client and InnerTubeX failed for aqz-KE-bpKQ; falling back to extraction
+12-15 22:59:22.491  3029  5413 W OpenTune: extractor fetch FAILED after 1ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:22.491  3029  5413 W OpenTune: extraction attempt 1 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:22.980     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5455 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-15 22:59:22.757   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:22.757   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:22.757   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:22.757   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:22.757   553   816 W BestClock: java.time.DateTimeException: Missing network time fix
+12-15 22:59:22.770  1314  1314 W ModuleManager: ModuleManager.loadModule():473 Module lpi is not available
+12-15 22:59:22.770   553   575 D AutofillManagerService: onBackKeyPressed()
+12-15 22:59:22.772   907   945 V WindowManagerShell: Transition requested (#19): android.os.BinderProxy@1a032f TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 19 }
+12-15 22:59:22.789   429   429 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-15 22:59:22.818   907   973 V WindowManagerShell: onTransitionReady(transaction=2375116915237)
+12-15 22:59:22.821   907   945 V WindowManagerShell: onTransitionReady (#19) android.os.BinderProxy@1a032f: {id=19 t=CLOSE f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xd65dd3c sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x62faac5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:59:22.821   907   945 V WindowManagerShell: Playing animation for (#19) android.os.BinderProxy@1a032f@0
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@8203556
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@c7b19d7
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@593b2c4
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@7f305ad
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@f0250e2
+12-15 22:59:22.821   907   945 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@96d7c73
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@37b3730
+12-15 22:59:22.821   907   945 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=19 t=CLOSE f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xd65dd3c sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x62faac5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:59:22.821   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[OPEN,TO_FRONT] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@eafcb1f, appThread = android.app.IApplicationThread$Stub$Proxy@9b71e6c, debugName = OverlaySwipeBack }}
+12-15 22:59:22.821   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@c196ccf, appThread = android.app.IApplicationThread$Stub$Proxy@d14965c, debugName = LauncherToDream }}
+12-15 22:59:22.821   907   945 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ebc3d65, appThread = android.app.IApplicationThread$Stub$Proxy@1f91a3a, debugName = QuickstepLaunchHome }}
+12-15 22:59:22.821   907   945 V WindowManagerShell:  Delegate animation for (#19) to null
+12-15 22:59:22.821   907   945 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@fea06eb
+12-15 22:59:22.821   907   945 V WindowManagerShell: start default transition animation, info = {id=19 t=CLOSE f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xd65dd3c sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x62faac5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}]}
+12-15 22:59:22.830   907   945 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@bf2afe6 animAttr=0x6 type=CLOSE isEntrance=true
+12-15 22:59:22.831   907   945 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@3c297d4 animAttr=0x7 type=CLOSE isEntrance=false
+12-15 22:59:22.834   553   574 V WindowManager: Sent Transition (#19) createdAt=12-15 22:59:22.771 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 19 }
+12-15 22:59:22.834   553   574 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-15 22:59:22.834   553   574 V WindowManager:     info={id=19 t=CLOSE f=0x0 trk=0 opt={t=FROM_STYLE} r=[0@Point(0, 0)] c=[
+12-15 22:59:22.834   553   574 V WindowManager:         {null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{67fbb4d u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity)/@0xbd99f1 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/com.opentune.tv.MainActivity},
+12-15 22:59:22.834   553   574 V WindowManager:         {null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7658fe2 u0 com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity)/@0x42e35e1 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0 bc=ff303030 component=com.tomidevlab.jarvis/casa.nuviofy.tv.YouTubeActivity}
+12-15 22:59:22.834   553   574 V WindowManager:     ]}
+12-15 22:59:22.840   553  1709 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:22.876   553   676 I ImeTracker: com.tomidevlab.jarvis:500b4704: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-15 22:59:22.876   553   676 I ImeTracker: com.tomidevlab.jarvis:500b4704: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-15 22:59:22.877  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-15 22:59:22.878  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-15 22:59:22.878  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomidevlab.jarvis, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-15 22:59:22.878  1314  1314 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-15 22:59:22.878  1314  1314 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password_floating_hard_qwerty
+12-15 22:59:22.879   553  1709 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomidevlab.jarvis and userId: 0
+12-15 22:59:22.894   907   945 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@fea06eb
+12-15 22:59:22.895   907   945 W Looper  : Slow dispatch took 76ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@22dd5be m=0
+12-15 22:59:22.921   907   945 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#19) android.os.BinderProxy@1a032f@0
+12-15 22:59:22.928   553   574 V WindowManager: Finish Transition (#19): created at 12-15 22:59:22.771 collect-started=0.026ms request-sent=0.05ms started=2.37ms ready=6.041ms sent=46.605ms finished=157.187ms
+12-15 22:59:22.932  3029  3029 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-15 22:59:22.932   907   945 V WindowManagerShell: Track 0 became idle
+12-15 22:59:22.932   907   945 V WindowManagerShell: All active transition animations finished
+12-15 22:59:22.933   553  1709 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:22.933   553  1461 W UserManagerService: Requested status bar icon for non-badged user 0
+12-15 22:59:22.958  3029  3029 I MediaController: Release ac541a4 [AndroidXMedia3/1.8.0] [emu64xa, sdk_gphone64_x86_64, Google, 35] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.database, media3.datasource.okhttp, media3.datasource]
+12-15 22:59:22.962   553   826 I WifiService: releaseMulticastLock uid=1000 tag=NsdService
+12-15 22:59:22.963  1007  1624 D IpClient.wlan0: set max DTIM multiplier to 2
+12-15 22:59:22.963   553   826 I serviceDiscovery: [MdnsAdvertiser] Removing service with ID 2
+12-15 22:59:22.965   553   816 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-15 22:59:22.965  3029  3029 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@991555f
+12-15 22:59:22.966   553  1709 D CoreBackPreview: Window{134e04e u0 com.tomidevlab.jarvis/com.opentune.tv.MainActivity}: Setting back callback null
+12-15 22:59:22.967   553  1709 W InputManager-JNI: Input channel object '134e04e com.tomidevlab.jarvis/com.opentune.tv.MainActivity (client)' was disposed without first being removed with the input manager!
+12-15 22:59:23.264   352  5464 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:23.265   352  5465 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:23.265   352  5465 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:23.265   352  5465 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:23.265   352  5465 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:23.265   352  5465 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:23.493   352  5466 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-15 22:59:23.493   352  5467 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-15 22:59:23.493   352  5467 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-15 22:59:23.493   352  5467 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:23.493   352  5467 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-15 22:59:23.493   352  5467 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-15 22:59:23.494  3029  5405 W OpenTune: extractor fetch FAILED after 1ms POST https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false: UnknownHostException: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:23.494  3029  5405 W OpenTune: extraction attempt 2 of 3 failed for aqz-KE-bpKQ: Unable to resolve host "youtubei.googleapis.com": No address associated with hostname
+12-15 22:59:24.306   553  2746 D MediaSessionService: onSessionPlaybackStateChanged: record=com.tomidevlab.jarvis/androidx.media3.session.id./7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=722101, actions=7339667, custom actions=[Action:mName='Like, mIcon=2131165343, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Shuffle on, mIcon=2131165375, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-15 22:59:24.408  3029  3056 D EGL_emulation: app_time_stats: avg=530.99ms min=12.12ms max=1480.01ms count=3
+12-15 22:59:25.016     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5468 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

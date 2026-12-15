@@ -1,0 +1,132 @@
+screen 1080x2400 mode=phone
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.tomidevlab.jarvis/casa.nuviofy.tv.NuvioActivity }
+shot 01-login
+alive login
+shot 01b-login-after-dialog
+shot 01c-guest-tap
+shot 02-home
+alive home
+shot 03-home-hero-rotated
+shot 03b-onboarding-dismissed
+shot 04-filmy
+shot 05-serialy
+shot 06-livetv
+shot 07-domov
+shot 08-detail
+alive detail
+shot 09-play
+alive play
+shot 10-after-back
+shot 10b-domov-again
+shot 11-music
+alive music
+shot 12-music-play
+alive music-play
+shot 13-music-back
+shot 14-youtube
+alive youtube
+shot 15-youtube-play
+alive youtube-play
+shot 16-youtube-back
+shot 16b-youtube-exit
+shot 16c-test-home
+shot 16c-test-detail
+shot 16d-test-play
+alive test-play
+shot 16e-test-back
+shot 16f-yt-dQw4w9WgXcQ
+shot 16f-yt-aqz-KE-bpKQ
+shot 16f-yt-e-ORhEE9VVg
+12-15 22:51:16.548  3399  3399 I jarvis-yt: play id=Hm9z8XMrkZA rep=MERGED hosts=rr1---sn-nuagpm-nuae.googlevideo.com,rr1---sn-nuagpm-nuae.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:20.625  3399  3399 W jarvis-yt: error id=Hm9z8XMrkZA rep=0 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:51:20.626  3399  3399 I jarvis-yt: play id=Hm9z8XMrkZA rep=HLS hosts=rr1---sn-nuagpm-nuae.googlevideo.com,rr1---sn-nuagpm-nuae.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:26.700  3399  3399 W jarvis-yt: error id=Hm9z8XMrkZA rep=1 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:51:26.700  3399  3399 I jarvis-yt: play id=Hm9z8XMrkZA rep=AUDIO hosts=rr1---sn-nuagpm-nuae.googlevideo.com,rr1---sn-nuagpm-nuae.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:31.219  3399  3399 W jarvis-yt: error id=Hm9z8XMrkZA rep=2 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:51:43.682  3399  3399 I jarvis-yt: play id=BqouSu8bSgo rep=HLS hosts=rr3---sn-2ovgq5-cc.googlevideo.com,rr3---sn-2ovgq5-cc.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:47.572  3399  3399 W jarvis-yt: error id=BqouSu8bSgo rep=0 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:51:47.573  3399  3399 I jarvis-yt: play id=BqouSu8bSgo rep=MERGED hosts=rr3---sn-2ovgq5-cc.googlevideo.com,rr3---sn-2ovgq5-cc.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:51.588  3399  3399 W jarvis-yt: error id=BqouSu8bSgo rep=1 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:51:51.591  3399  3399 I jarvis-yt: play id=BqouSu8bSgo rep=AUDIO hosts=rr3---sn-2ovgq5-cc.googlevideo.com,rr3---sn-2ovgq5-cc.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:51:57.929  3399  3399 W jarvis-yt: error id=BqouSu8bSgo rep=2 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:14.787  3399  3399 I jarvis-yt: play id=dQw4w9WgXcQ rep=MERGED hosts=rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,yt.chocolatemoo53.com
+12-15 22:52:18.256  3399  3399 W jarvis-yt: error id=dQw4w9WgXcQ rep=0 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:18.257  3399  3399 I jarvis-yt: play id=dQw4w9WgXcQ rep=PROGRESSIVE hosts=rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,yt.chocolatemoo53.com
+12-15 22:52:22.772  3399  3399 W jarvis-yt: error id=dQw4w9WgXcQ rep=1 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:22.772  3399  3399 I jarvis-yt: play id=dQw4w9WgXcQ rep=HLS hosts=rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,rr4---sn-vgqsrnld.googlevideo.com,yt.chocolatemoo53.com
+12-15 22:52:24.750  3399  3399 I jarvis-yt: playing=true id=dQw4w9WgXcQ pos=0
+12-15 22:52:33.359  3399  3399 I jarvis-yt: play id=aqz-KE-bpKQ rep=MERGED hosts=rr2---sn-ojvgq5-cv.googlevideo.com,rr2---sn-ojvgq5-cv.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:52:34.040  3399  3399 I jarvis-yt: playing=false id=dQw4w9WgXcQ pos=7337
+12-15 22:52:37.894  3399  3399 W jarvis-yt: error id=aqz-KE-bpKQ rep=0 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:37.894  3399  3399 I jarvis-yt: play id=aqz-KE-bpKQ rep=HLS hosts=rr2---sn-ojvgq5-cv.googlevideo.com,rr2---sn-ojvgq5-cv.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:52:41.950  3399  3399 W jarvis-yt: error id=aqz-KE-bpKQ rep=1 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:41.950  3399  3399 I jarvis-yt: play id=aqz-KE-bpKQ rep=AUDIO hosts=rr2---sn-ojvgq5-cv.googlevideo.com,rr2---sn-ojvgq5-cv.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:52:47.213  3399  3399 W jarvis-yt: error id=aqz-KE-bpKQ rep=2 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:48.300  3399  3399 I jarvis-yt: play id=e-ORhEE9VVg rep=MERGED hosts=rr2---sn-2ovgq5-cx.googlevideo.com,rr2---sn-2ovgq5-cx.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:52:51.918  3399  3399 W jarvis-yt: error id=e-ORhEE9VVg rep=0 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:51.919  3399  3399 I jarvis-yt: play id=e-ORhEE9VVg rep=HLS hosts=rr2---sn-2ovgq5-cx.googlevideo.com,rr2---sn-2ovgq5-cx.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:52:56.592  3399  3399 W jarvis-yt: error id=e-ORhEE9VVg rep=1 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+12-15 22:52:56.593  3399  3399 I jarvis-yt: play id=e-ORhEE9VVg rep=AUDIO hosts=rr2---sn-2ovgq5-cx.googlevideo.com,rr2---sn-2ovgq5-cx.googlevideo.com,?,yt.chocolatemoo53.com
+12-15 22:53:02.554  3399  3399 W jarvis-yt: error id=e-ORhEE9VVg rep=2 code=2004 Source error cause=androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 403
+shot 16h-music-dQw4w9WgXcQ
+music top activity:     topResumedActivity=ActivityRecord{3888238 u0 com.tomidevlab.jarvis/com.opentune.MainActivity t8}
+MUSIC_QA_PASS dQw4w9WgXcQ route=phone playing=1
+shot 16h-music-aqz-KE-bpKQ
+music top activity:     topResumedActivity=ActivityRecord{2588bb8 u0 com.tomidevlab.jarvis/com.opentune.MainActivity t8}
+MUSIC_QA_PASS aqz-KE-bpKQ route=phone playing=1
+12-15 22:53:02.747  3399  3399 I jarvis-music: route=phone qa=dQw4w9WgXcQ
+12-15 22:53:03.070  3399  3399 I jarvis-music: playing=false id=
+12-15 22:53:05.803  3399  3399 I jarvis-music: playing=false id=dQw4w9WgXcQ
+12-15 22:53:05.881  3399  3399 I jarvis-music: playing=true id=dQw4w9WgXcQ
+12-15 22:53:06.676  3399  3399 I jarvis-music: playing=true id=dQw4w9WgXcQ
+12-15 22:53:09.287  3399  3399 I jarvis-music: route=phone qa=aqz-KE-bpKQ
+12-15 22:53:09.488  3399  3399 I jarvis-music: playing=true id=dQw4w9WgXcQ
+12-15 22:53:12.330  3399  3399 I jarvis-music: playing=true id=aqz-KE-bpKQ
+12-15 22:53:12.393  3399  3399 I jarvis-music: playing=true id=aqz-KE-bpKQ
+12-15 22:53:12.790  3399  3399 I jarvis-music: playing=true id=aqz-KE-bpKQ
+MUSIC_QA_PASS_ALL
+shot 16g-domov-again
+shot 17-nastavenia
+alive settings
+no crash markers
+no [qa] markers
+QA-ASSERT summary fails=0
+total 27472
+drwxr-xr-x 2 runner runner    4096 Dec 15 22:53 .
+drwxr-xr-x 4 runner runner    4096 Dec 15 22:47 ..
+-rw-r--r-- 1 runner runner  577083 Dec 15 22:47 01-login.png
+-rw-r--r-- 1 runner runner  576908 Dec 15 22:48 01b-login-after-dialog.png
+-rw-r--r-- 1 runner runner  577651 Dec 15 22:48 01c-guest-tap.png
+-rw-r--r-- 1 runner runner 1114381 Dec 15 22:48 02-home.png
+-rw-r--r-- 1 runner runner 1114381 Dec 15 22:48 03-home-hero-rotated.png
+-rw-r--r-- 1 runner runner 1420776 Dec 15 22:49 03b-onboarding-dismissed.png
+-rw-r--r-- 1 runner runner 1598395 Dec 15 22:49 04-filmy.png
+-rw-r--r-- 1 runner runner 1363898 Dec 15 22:49 05-serialy.png
+-rw-r--r-- 1 runner runner  211023 Dec 15 22:49 06-livetv.png
+-rw-r--r-- 1 runner runner 1366162 Dec 15 22:49 07-domov.png
+-rw-r--r-- 1 runner runner 2227640 Dec 15 22:49 08-detail.png
+-rw-r--r-- 1 runner runner 2015331 Dec 15 22:50 09-play.png
+-rw-r--r-- 1 runner runner 2859287 Dec 15 22:50 10-after-back.png
+-rw-r--r-- 1 runner runner  662034 Dec 15 22:50 10b-domov-again.png
+-rw-r--r-- 1 runner runner  218042 Dec 15 22:50 11-music.png
+-rw-r--r-- 1 runner runner  218042 Dec 15 22:50 12-music-play.png
+-rw-r--r-- 1 runner runner  662034 Dec 15 22:51 13-music-back.png
+-rw-r--r-- 1 runner runner 1558321 Dec 15 22:51 14-youtube.png
+-rw-r--r-- 1 runner runner  256911 Dec 15 22:51 15-youtube-play.png
+-rw-r--r-- 1 runner runner 1537089 Dec 15 22:51 16-youtube-back.png
+-rw-r--r-- 1 runner runner  229687 Dec 15 22:51 16b-youtube-exit.png
+-rw-r--r-- 1 runner runner  351229 Dec 15 22:51 16c-test-detail.png
+-rw-r--r-- 1 runner runner 1033386 Dec 15 22:51 16c-test-home.png
+-rw-r--r-- 1 runner runner  300844 Dec 15 22:52 16d-test-play.png
+-rw-r--r-- 1 runner runner  662034 Dec 15 22:52 16e-test-back.png
+-rw-r--r-- 1 runner runner  290927 Dec 15 22:52 16f-yt-aqz-KE-bpKQ.png
+-rw-r--r-- 1 runner runner  646953 Dec 15 22:52 16f-yt-dQw4w9WgXcQ.png
+-rw-r--r-- 1 runner runner  276924 Dec 15 22:53 16f-yt-e-ORhEE9VVg.png
+-rw-r--r-- 1 runner runner 1035998 Dec 15 22:53 16g-domov-again.png
+-rw-r--r-- 1 runner runner  218042 Dec 15 22:53 16h-music-aqz-KE-bpKQ.png
+-rw-r--r-- 1 runner runner  218042 Dec 15 22:53 16h-music-dQw4w9WgXcQ.png
+-rw-r--r-- 1 runner runner  218959 Dec 15 22:53 17-nastavenia.png
+-rw-r--r-- 1 runner runner    7615 Dec 15 22:53 log.txt
+-rw-r--r-- 1 runner runner  425303 Dec 15 22:53 logcat.txt

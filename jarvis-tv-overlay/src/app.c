@@ -5066,6 +5066,7 @@ void app_atualizar(float dt, Uint32 agora) {
     // sessao pela metade.
     if (login_concluido()) {
       if (login_convidado()) {  // guest: straight home, no profile/sync
+        desc_abrir_sessao();  // catalog discovery otherwise waits for a profile session
         tela = TELA_HOME;
         menu_definir_destino(MENU_INICIO);
         return;

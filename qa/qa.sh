@@ -27,7 +27,7 @@ if [ "$MODE" = phone ]; then
   # Guest button: last pill under QR/code/buttons. Try likely spots, checking
   # whether the bottom menu appeared via screenshot file size change is not
   # reliable, so tap once at the designed position.
-  tap 0.50 0.505 3; shot 01c-guest-tap 1; key 20 1; key 20 1; key 20 1; key 23 6
+  tap 0.50 0.505 3; shot 01c-guest-tap 1; key 20 1; key 20 1; key 20 1; key 23 14
   shot 02-home 4; alive home
   sleep 9; shot 03-home-hero-rotated 1
   # Bottom menu: Domov Filmy Serialy TV Music YouTube Nastavenia
@@ -36,7 +36,7 @@ if [ "$MODE" = phone ]; then
   tap 0.50 0.965 4; shot 06-livetv 2
   tap 0.07 0.965 4; shot 07-domov 2
   # Detail: tap first poster row
-  tap 0.18 0.56 5; shot 08-detail 2; alive detail
+  tap 0.18 0.62 5; shot 08-detail 2; alive detail
   # Play button on detail
   tap 0.17 0.305 8; shot 09-play 2; alive play
   key 4 3; shot 10-after-back 1
@@ -44,7 +44,7 @@ if [ "$MODE" = phone ]; then
   # Music
   tap 0.64 0.965 8; shot 11-music 2; alive music
   tap 0.50 0.30 6; shot 12-music-play 2; alive music-play
-  key 4 3; shot 13-music-back 1
+  tap 0.86 0.035 4; shot 13-music-back 1
   # YouTube
   tap 0.79 0.965 8; shot 14-youtube 2; alive youtube
   tap 0.50 0.30 8; shot 15-youtube-play 2; alive youtube-play
@@ -53,8 +53,9 @@ if [ "$MODE" = phone ]; then
   tap 0.93 0.965 4; shot 17-nastavenia 2; alive settings
 else
   # TV login: focus starts on Copy; Down x3 -> guest, OK
+  tap 0.11 0.305 2; tap 0.927 0.24 2
   key 20 1; key 20 1; key 20 1; shot 02-login-guest-focus 1
-  key 23 8; shot 03-home 4; alive home
+  key 23 14; shot 03-home 4; alive home
   sleep 9; shot 04-home-hero-rotated 1
   # Explore content with D-pad
   key 20 2; shot 05-home-down 1

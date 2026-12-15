@@ -95,6 +95,7 @@ jobs:
           set -euo pipefail
           cp -a upstream-src/. .
           cp -a overlay-repo/jarvis-tv-overlay/. .
+          cp overlay-repo/keystore/livetv-fork.jks ./jarvis-fork.jks
           base64 -d jarvis-assets/ic_launcher.png.b64 > android/app/src/main/res/mipmap-nodpi/ic_launcher.png
           base64 -d jarvis-assets/banner.png.b64 > android/app/src/main/res/drawable-nodpi/banner.png
           rm -rf upstream-src overlay-repo jarvis-assets
@@ -181,7 +182,7 @@ jobs:
             # Stable signing fallback: same committed fork key as Nuvio Jarvis.
             # Ephemeral debug keys made every build fail to update the previous
             # install (INSTALL_FAILED_UPDATE_INCOMPATIBLE, "app not installed").
-            cp overlay-repo/keystore/livetv-fork.jks "$RUNNER_TEMP/jarvis-tv-release.keystore"
+            cp ./jarvis-fork.jks "$RUNNER_TEMP/jarvis-tv-release.keystore"
             echo "NUVIO_KEYSTORE=$RUNNER_TEMP/jarvis-tv-release.keystore" >> "$GITHUB_ENV"
             echo "JARVIS_TV_FALLBACK_ALIAS=livetv" >> "$GITHUB_ENV"
             echo "JARVIS_TV_FALLBACK_PASS=livetvfork" >> "$GITHUB_ENV"

@@ -142,7 +142,7 @@ jobs:
       matrix:
         include:
           - { mode: phone, profile: pixel_6, api: 35, target: google_apis }
-          - { mode: tv, profile: tv_1080p, api: 34, target: android-tv }
+          - { mode: tv, profile: tv_1080p, api: 35, target: google_apis }
     steps:
       - uses: actions/download-artifact@v4
         with: { name: jarvis-qa-apk, path: qa-dist }

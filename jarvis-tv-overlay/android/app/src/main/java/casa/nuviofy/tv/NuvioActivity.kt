@@ -806,7 +806,9 @@ class NuvioActivity : SDLActivity() {
     private fun prepararAmbiente() {
         val dados = File(filesDir, "dados").apply { mkdirs() }
         val uiMode = (getSystemService(Context.UI_MODE_SERVICE) as? UiModeManager)?.currentModeType
-        val automaticMobile = InterfaceMode.automaticMobile(
+        // QA hook: emulator TV images without leanback can force TV mode.
+        val qaTv = intent?.getBooleanExtra("jarvis_qa_tv", false) == true
+        val automaticMobile = !qaTv && InterfaceMode.automaticMobile(
             uiMode == Configuration.UI_MODE_TYPE_TELEVISION,
             packageManager.hasSystemFeature(PackageManager.FEATURE_TELEVISION),
             packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK))

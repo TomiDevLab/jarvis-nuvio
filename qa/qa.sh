@@ -44,7 +44,7 @@ if [ "$MODE" = phone ]; then
   # Music
   tap 0.64 0.965 8; shot 11-music 2; alive music
   tap 0.50 0.30 6; shot 12-music-play 2; alive music-play
-  tap 0.86 0.035 4; shot 13-music-back 1
+  tap 0.86 0.035 3; key 4 3; shot 13-music-back 1
   # YouTube
   tap 0.79 0.965 8; shot 14-youtube 2; alive youtube
   tap 0.50 0.30 8; shot 15-youtube-play 2; alive youtube-play

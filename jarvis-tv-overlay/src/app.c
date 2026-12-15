@@ -5067,6 +5067,7 @@ void app_atualizar(float dt, Uint32 agora) {
     if (login_concluido()) {
       if (login_convidado()) {  // guest: straight home, no profile/sync
         desc_abrir_sessao();  // catalog discovery otherwise waits for a profile session
+        desc_sessao_preparada();  // guest sources are the default addons, already ready
         tela = TELA_HOME;
         menu_definir_destino(MENU_INICIO);
         return;

@@ -72,8 +72,7 @@ internal data class YtVideo(
     val views: Long,
     // Live stream (Piped duration=-1, Invidious lengthSeconds=0/liveNow).
     // Trendy sú dnes takmer celé live; live sa hrá cez HLS, nie adaptívne.
-    val isLive: Boolean = false,
-    val origin: String = ""
+    val isLive: Boolean = false
 )
 
 internal data class StreamInfo(
@@ -532,6 +531,7 @@ internal object YtSources {
                 authorId = o.optString("uploaderUrl")
                     .substringAfterLast("/channel/", ""),
                 lengthSec = duration.coerceAtLeast(0),
+                origin = "piped",
                 audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
                 videoHeight = bestVoHeight.coerceAtLeast(0),
                 isLive = o.optBoolean("livestream", false) || duration < 0
@@ -612,7 +612,7 @@ internal object YtSources {
                 audioBitrate = if (audio.isEmpty()) 0L else bestBitrate,
                 videoHeight = bestVoHeight.coerceAtLeast(0),
                 isLive = live,
-                origin = if (ios) "ios" else "vr"
+                origin = "inv"
             )
         } catch (_: Exception) {
             null

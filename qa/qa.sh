@@ -20,16 +20,23 @@ alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt
 
 music_qa(){
   local prefix=$1 fails=0
+  local want_route=phone want_activity=com.opentune.MainActivity
+  if [ "$MODE" = tv ]; then want_route=tv; want_activity=com.opentune.tv.MainActivity; fi
   adb logcat -c >/dev/null 2>&1 || true
   for vid in dQw4w9WgXcQ aqz-KE-bpKQ; do
     adb shell am start -n $PKG/casa.nuviofy.tv.MusicActivity --es jarvis_qa_music $vid >/dev/null 2>&1
-    local ok=0 i
+    local ok=0 route_ok=0 i
     for i in $(seq 1 40); do
+      adb logcat -d 2>/dev/null | grep -q "jarvis-music.*route=$want_route" && route_ok=1
       if adb logcat -d 2>/dev/null | grep -q "jarvis-music.*playing=true id=$vid"; then ok=1; break; fi
       sleep 1
     done
     shot $prefix-music-$vid 1
-    if [ $ok = 1 ]; then echo "MUSIC_QA_PASS $vid" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL $vid" >>"$OUT/log.txt"; fails=1; fi
+    if [ "$MODE" = tv ]; then key 22 1; key 20 1; shot $prefix-music-$vid-dpad 1; fi
+    local top=$(adb shell dumpsys activity activities 2>/dev/null | grep -m1 -E 'topResumedActivity|ResumedActivity' || true)
+    echo "music top activity: $top" >>"$OUT/log.txt"
+    case "$top" in *"$want_activity"*) ;; *) route_ok=0 ;; esac
+    if [ $ok = 1 ] && [ $route_ok = 1 ]; then echo "MUSIC_QA_PASS $vid route=$want_route" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL $vid route_ok=$route_ok playing_ok=$ok want=$want_route/$want_activity" >>"$OUT/log.txt"; fails=1; fi
     key 4 2
   done
   adb logcat -d 2>/dev/null | grep "jarvis-music" >>"$OUT/log.txt" || true

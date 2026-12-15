@@ -11,8 +11,6 @@ import android.net.Uri
 import android.os.Environment
 import android.util.Rational
 import android.content.SharedPreferences
-import android.content.pm.PackageManager
-import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
@@ -174,19 +172,9 @@ internal object JarvisUi {
         BG = c[0]; CARD = c[1]; CARD_FOCUS = c[2]; ACCENT = c[3]
     }
 
-    @Suppress("DEPRECATION") // FEATURE_TELEVISION
-    fun isTv(ctx: Context): Boolean {
-        val cfg = ctx.resources.configuration
-        val uiModeType = cfg.uiMode and Configuration.UI_MODE_TYPE_MASK
-        if (uiModeType == Configuration.UI_MODE_TYPE_TELEVISION) return true
-        val pm = ctx.packageManager
-        if (pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK) ||
-            pm.hasSystemFeature(PackageManager.FEATURE_TELEVISION)
-        ) return true
-        // Veľká obrazovka bez dotyku = TV/box; telefón/tablet s dotykom = mobil.
-        return cfg.smallestScreenWidthDp >= 600 &&
-            !pm.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)
-    }
+    // Same interface decision as the shell and Music (InterfaceMode):
+    // TV hardware / large no-touch box / preference / QA-forced TV.
+    fun isTv(ctx: Context): Boolean = InterfaceMode.tvInterface(ctx)
 
     fun dp(ctx: Context, v: Int): Int =
         (v * ctx.resources.displayMetrics.density).toInt().coerceAtLeast(1)

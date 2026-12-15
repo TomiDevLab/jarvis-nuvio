@@ -13,8 +13,9 @@ import java.util.concurrent.atomic.AtomicBoolean
 // the repo's opentune/ subtree at assemble time by tools/opentune.py).
 // This activity is only the router the C core opens ("music" in
 // src/android.c): a TV/box gets the D-pad UI, a phone/tablet the portrait
-// touch UI. Routing is by hardware, not by the Jarvis interface-mode
-// override, so exactly one OpenTune init path runs per process.
+// touch UI. Routing follows the Jarvis interface mode (InterfaceMode:
+// TV hardware, large no-touch box, stored preference, QA-forced TV), so
+// Music never opens the phone UI inside the TV shell or vice versa.
 //
 // Init is lazy, only when Music opens (eager init froze startup in the old
 // app): the phone activity initialises itself (OpenTuneApp.init, guarded),
@@ -24,13 +25,15 @@ class MusicActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val tv = JarvisUi.isTv(this)
+        val tv = InterfaceMode.tvInterface(this) ||
+            intent?.getBooleanExtra("jarvis_qa_tv", false) == true
         val qaId = intent?.getStringExtra("jarvis_qa_music")
             ?: intent?.getStringExtra("jarvis_qa_video")
         Log.i("jarvis-music", "route=${if (tv) "tv" else "phone"} qa=${qaId ?: ""}")
         val target = if (tv) {
             initTv(application)
             Intent().setClassName(this, "com.opentune.tv.MainActivity")
+                .apply { qaId?.let { putExtra("jarvis_qa_music", it) } }
         } else if (!qaId.isNullOrBlank()) {
             // QA: open the song through OpenTune's own link handling.
             Intent(Intent.ACTION_VIEW, Uri.parse("https://music.youtube.com/watch?v=$qaId"))

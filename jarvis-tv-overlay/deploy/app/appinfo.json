@@ -1,6 +1,6 @@
 {
   "id": "casa.nuviofy.tv",
-  "version": "2.1.14",
+  "version": "2.1.15",
   "vendor": "Nuviofy",
   "type": "native",
   "main": "nuvio-proto",

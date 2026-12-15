@@ -177,4 +177,48 @@ for p in list(res.rglob("ic_launcher*")) + [res / "drawable-xhdpi" / "tv_banner.
         p.unlink()
         print(f"opentune: removed {p.relative_to(dst)}")
 
+# --- Jarvis QA hooks ---------------------------------------------------------
+# TV: the router passes jarvis_qa_music through; play that song in the TV UI
+# and log playing state, so emulator QA proves D-pad UI + playback, not
+# just that an activity opened. Phone: log the same marker from the
+# existing player-state watcher. Inert without the QA extra.
+tv_main = dst / "tv" / "src" / "main" / "java" / "com" / "opentune" / "tv" / "MainActivity.kt"
+sub(tv_main, r"private val voice = MutableStateFlow<String\?\>\(null\)",
+    "private val voice = MutableStateFlow<String?>(null)\n"
+    "    private val qaSong = MutableStateFlow<String?>(null)",
+    "tv QA song flow")
+sub(tv_main, r"voice\.value = spokenQuery\(intent\)",
+    "voice.value = spokenQuery(intent)\n"
+    "        qaSong.value = intent?.getStringExtra(\"jarvis_qa_music\")",
+    "tv QA song extra")
+sub(tv_main, r"setContent \{ TvTheme \{ TvRoot\(viewModel\(\), voice, remote\) \} \}",
+    "setContent { TvTheme { TvRoot(viewModel(), voice, remote, qaSong) } }",
+    "tv QA song root")
+sub(tv_main, r"spokenQuery\(intent\)\?\.let \{ voice\.value = it \}",
+    "spokenQuery(intent)?.let { voice.value = it }\n"
+    "        intent.getStringExtra(\"jarvis_qa_music\")?.let { qaSong.value = it }",
+    "tv QA song new intent")
+tv_root = dst / "tv" / "src" / "main" / "java" / "com" / "opentune" / "tv" / "TvRoot.kt"
+sub(tv_root,
+    r"fun TvRoot\(player: TvPlayer, voice: MutableStateFlow<String\?> = MutableStateFlow\(null\), remote: TvRemote\? = null\) \{",
+    "fun TvRoot(player: TvPlayer, voice: MutableStateFlow<String?> = MutableStateFlow(null), remote: TvRemote? = null, "
+    "qaSong: MutableStateFlow<String?> = MutableStateFlow(null)) {",
+    "tv QA root signature")
+sub(tv_root, r"val nav = remember\(player, remote\) \{ TvNav\(stack, player, remote\) \}",
+    "val nav = remember(player, remote) { TvNav(stack, player, remote) }\n"
+    "    val qa by qaSong.collectAsState()\n"
+    "    LaunchedEffect(qa) { qa?.takeIf { it.isNotBlank() }?.let { id ->\n"
+    "        nav.play(Song(videoId = id, title = \"QA\", artist = \"\", thumbnailUrl = null), \"jarvis-qa\"); qaSong.value = null } }\n"
+    "    val qaPlaying by player.isPlaying.collectAsState()\n"
+    "    val qaCurrent by player.currentSong.collectAsState()\n"
+    "    LaunchedEffect(qaPlaying, qaCurrent?.videoId) {\n"
+    "        android.util.Log.i(\"jarvis-music\", \"playing=$qaPlaying id=${qaCurrent?.videoId ?: \"\"}\") }",
+    "tv QA play + log")
+phone_main = dst / "app" / "src" / "main" / "java" / "com" / "opentune" / "MainActivity.kt"
+sub(phone_main, r"\.collect \{\n(\s*)// Only where the window exists",
+    ".collect {\n"
+    "                    android.util.Log.i(\"jarvis-music\", \"playing=${vm.isPlaying.value} id=${vm.currentSong.value?.videoId ?: \"\"}\")\n"
+    r"\1// Only where the window exists",
+    "phone QA playing log")
+
 print("opentune: integration transforms applied")

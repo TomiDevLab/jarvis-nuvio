@@ -1,5 +1,9 @@
 package casa.nuviofy.tv
 
+import android.app.UiModeManager
+import android.content.Context
+import android.content.pm.PackageManager
+import android.content.res.Configuration
 import java.io.File
 
 // Device classification and the persisted numbers are independent of screen
@@ -18,6 +22,36 @@ object InterfaceMode {
     // even if an old TV preference was stored on it.
     fun resolve(preference: Int, automaticMobile: Boolean): Boolean =
         automaticMobile || preference == MOBILE
+
+    // Music/YouTube must follow the same interface the Jarvis shell is
+    // showing. Hardware alone misrouted TV QA (google_apis emulator: no
+    // leanback feature, touchscreen present, TV forced via jarvis_qa_tv)
+    // to the phone OpenTune UI, and TV boxes without leanback likewise.
+    fun tvInterface(qaTv: Boolean, automaticMobile: Boolean,
+                    largeNoTouch: Boolean, preference: Int): Boolean = when {
+        qaTv -> true
+        preference == MOBILE -> false
+        !automaticMobile -> true
+        else -> largeNoTouch
+    }
+
+    @Suppress("DEPRECATION") // FEATURE_TELEVISION
+    fun tvInterface(ctx: Context): Boolean {
+        val pm = ctx.packageManager
+        val uiMode = (ctx.getSystemService(Context.UI_MODE_SERVICE) as? UiModeManager)
+            ?.currentModeType
+        val automaticMobile = automaticMobile(
+            uiMode == Configuration.UI_MODE_TYPE_TELEVISION,
+            pm.hasSystemFeature(PackageManager.FEATURE_TELEVISION),
+            pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK))
+        val cfg = ctx.resources.configuration
+        val largeNoTouch = cfg.smallestScreenWidthDp >= 600 &&
+            !pm.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)
+        val qaTv = ctx.getSharedPreferences("jarvis_qa", Context.MODE_PRIVATE)
+            .getBoolean("tv", false)
+        val preference = readPreference(File(ctx.filesDir, "dados/ajustes.txt"))
+        return tvInterface(qaTv, automaticMobile, largeNoTouch, preference)
+    }
 
     fun orientation(mobile: Boolean, fullScreenPlayer: Boolean): Orientation = when {
         !mobile -> Orientation.LANDSCAPE

@@ -23,7 +23,7 @@ val (vx, vy, vz) = versao.split(".").map { it.toInt() }
 
 android {
     namespace = "casa.nuviofy.tv"
-    compileSdk = 36  // Jarvis: OpenTune (Music) modules compile against 36; targetSdk stays 35
+    compileSdk = 37  // Jarvis: OpenTune/InnerTubeX demand 37; targetSdk stays 35
     ndkVersion = "27.2.12479018"
 
     defaultConfig {
@@ -133,13 +133,6 @@ val copiaSdlJava = tasks.register<Copy>("copiaSdlJava") {
 }
 tasks.named("preBuild") { dependsOn(copiaSdlJava) }
 
-// Music (OpenTune): InnerTubeX's AAR metadata demands compileSdk 37 while
-// the app compiles against 36 (targetSdk stays 35). Skip only the
-// AAR-metadata/lint-vital checks, same as the OpenTune modules and the old
-// host app do.
-tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") }
-    .configureEach { enabled = false }
-tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }
 
 dependencies {
     // Music: complete OpenTune embedded as libraries (tools/opentune.py

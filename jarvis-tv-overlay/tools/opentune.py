@@ -96,6 +96,18 @@ must('id("com.android.library")' in app_gradle,
 ver = re.search(r'versionName = "([^"]+)"', app_gradle)
 print(f"opentune: copied app+tv+core+shared, version {ver.group(1) if ver else '?'}")
 
+# compileSdk 37 everywhere (InnerTubeX AAR metadata); strip upstream
+# metadata/lint disable blocks that break BundleAar inputs.
+for mod in ("app", "core"):
+    g = dst / mod / "build.gradle.kts"
+    sub(g, r'compileSdk = 36', 'compileSdk = 37', f"{mod} compileSdk")
+for mod in ("app", "core", "shared", "tv"):
+    g = dst / mod / "build.gradle.kts"
+    t = g.read_text()
+    t = re.sub(r'tasks\.matching \{[^}]*AarMetadata[^}]*\}\s*\.configureEach \{ enabled = false \}\n', '', t)
+    t = re.sub(r'tasks\.matching \{ it\.name\.startsWith\("lintVital"\) \}\.configureEach \{ enabled = false \}\n', '', t)
+    g.write_text(t)
+
 # --- core -------------------------------------------------------------------
 core = dst / "core" / "build.gradle.kts"
 sub(core, r'compileOnly\(files\("\.\./\.\./app/libs/lib-decoder-ffmpeg-release\.aar"\)\)',
@@ -108,7 +120,6 @@ sub(core, r'(defaultConfig \{\n\s*minSdk = 24\n)',
 # --- tv: application -> library ---------------------------------------------
 tv = dst / "tv" / "build.gradle.kts"
 sub(tv, r'id\("com\.android\.application"\)', 'id("com.android.library")', "tv plugin")
-sub(tv, r'compileSdk = 37', 'compileSdk = 36', "tv compileSdk")
 sub(tv, r'minSdk = 26', 'minSdk = 24', "tv minSdk")
 # Version is read from the phone module via rootProject; in this build the
 # root is android/, so point it at the copied phone module, then drop the

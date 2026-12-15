@@ -17,12 +17,6 @@ plugins {
     id("org.jetbrains.kotlin.multiplatform") version "2.4.0" apply false
 }
 
-// InnerTubeX AAR metadata requires compileSdk 37; modules compile against
-// 36 (same as old host). Skip only that metadata gate, all modules.
-subprojects {
-    tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") || it.name.endsWith("LocalLintAar") || it.name.startsWith("lintVital") }
-        .configureEach { enabled = false }
-}
 
 // Keep CI annotations readable (duplicate-class errors were buried in warnings).
 subprojects {

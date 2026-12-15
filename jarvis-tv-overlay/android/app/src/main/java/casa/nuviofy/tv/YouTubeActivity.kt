@@ -1813,6 +1813,7 @@ class YouTubeActivity : Activity() {
         val root = LinearLayout(this)
         root.orientation = if (tv) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
         root.setBackgroundColor(JarvisUi.BG)
+        if (!tv) root.setPadding(0, 0, 0, JarvisUi.dp(this, 30))
 
         // Navigácia: TV = ľavý panel (OpenTubeX štýl), mobil = spodná lišta.
         navBar = LinearLayout(this)

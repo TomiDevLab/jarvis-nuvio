@@ -1,0 +1,399 @@
+# Jarvis TV (fork of nuviofy) — Android APK build + release.
+#
+# What this builds: the "lite" per-ABI splits of tools/android.sh
+# (NUVIO_APK_LITE=1), i.e. one APK per ABI, no embedded P2P motor:
+#   JarvisTV-arm64-v8a.apk      (64-bit phones / TV boxes)
+#   JarvisTV-armeabi-v7a.apk    (32-bit, most TV boxes/sticks)
+# The same APK serves mobile and TV: the manifest declares both
+# LAUNCHER and LEANBACK_LAUNCHER and neither leanback nor touchscreen
+# is required. See JARVIS_TV.md for the full picture and the blockers.
+#
+# Signing: if the JARVIS_TV_KEYSTORE_* secrets are set, a signed release
+# build is produced under the stable names above (safe to point a
+# Downloader code at .../releases/latest/download/JarvisTV-armeabi-v7a.apk).
+# Without them only a debug build is produced, named *-debug.apk, with
+# applicationId suffix .strictdebug and an ephemeral runner debug key:
+# it installs next to the real app and can NOT update it. A release
+# created from a debug build is always a pre-release.
+#
+# Release: push a tag v<version> matching deploy/app/appinfo.json, or
+# run manually with publish_release=true.
+name: Jarvis TV Android (new app)
+
+"on":
+  workflow_dispatch:
+    inputs:
+      publish_release:
+        description: "Create/update a GitHub Release from this build"
+        type: boolean
+        default: false
+      release_tag:
+        description: "Release tag (empty = v<version> from deploy/app/appinfo.json)"
+        type: string
+        default: ""
+      prerelease:
+        description: "Mark the release as pre-release (debug builds always are)"
+        type: boolean
+        default: false
+      rust_mkvcore:
+        description: "Build Rust mkvcore instead of the C core (experimental in CI, untested)"
+        type: boolean
+        default: false
+      require_core:
+        description: "Fail if Supabase/TV-login config secrets are missing (NUVIO_REQUIRE_CORE=1)"
+        type: boolean
+        default: false
+  push:
+    branches: [dev]
+    paths:
+      - "jarvis-tv-overlay/**"
+      - ".github/workflows/jarvis-tv-build.yml"
+
+# Least privilege: only the release job may write.
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-tv-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+env:
+  # tools/android.sh refuses to start unless these exact versions exist
+  # under $ANDROID_HOME: ndk/27.2.12479018, platforms/android-35,
+  # build-tools/35.0.0, cmake/3.22.1.
+  NDK_VERSION: "27.2.12479018"
+  # Lite splits never embed the P2P motor; say so explicitly instead of
+  # relying on the motor folder simply being absent (tools/p2p-motor/pasta.sh).
+  NUVIO_APK_LITE: "1"
+  NUVIO_P2P_MOTOR: "none"
+  # C mkv core by default (README build recipe). The Rust path defaults
+  # RUSTUP_HOME/CARGO_HOME to a macOS external SSD in tools/rust-mkvcore.sh,
+  # so the optional Rust step below overrides both.
+  NUVIO_RUST_MKVCORE: ${{ inputs.rust_mkvcore && '1' || '0' }}
+
+jobs:
+  build:
+    name: Build APKs (arm64-v8a + armeabi-v7a)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      version: ${{ steps.collect.outputs.version }}
+      signed: ${{ steps.signing.outputs.signed }}
+      release_tag: ${{ steps.collect.outputs.release_tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: overlay-repo
+      - uses: actions/checkout@v4
+        with:
+          repository: jyan1992/nuviofy
+          ref: a8d4563
+          path: upstream-src
+      - name: Assemble Jarvis app (upstream + overlay, everything kept)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp -a upstream-src/. .
+          cp -a overlay-repo/jarvis-tv-overlay/. .
+          base64 -d jarvis-assets/ic_launcher.png.b64 > android/app/src/main/res/mipmap-nodpi/ic_launcher.png
+          base64 -d jarvis-assets/banner.png.b64 > android/app/src/main/res/drawable-nodpi/banner.png
+          rm -rf upstream-src overlay-repo jarvis-assets
+          grep -q 'applicationId = "com.tomidevlab.jarvis"' android/app/build.gradle.kts
+          grep -q '<string name="app_name">Jarvis</string>' android/app/src/main/res/values/strings.xml
+          echo "Assembled: $(grep -m1 '"version"' deploy/app/appinfo.json)"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+        # Sets JAVA_HOME. Required: tools/android.sh otherwise defaults
+        # JAVA_HOME to a macOS path (~/.local/jdks/jdk-17*/Contents/Home)
+        # and aborts on Linux.
+
+      - name: Install Android SDK packages (exact versions android.sh checks)
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${ANDROID_HOME:?runner must provide ANDROID_HOME}"
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then
+            SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager -type f | head -1)"
+          fi
+          [ -n "$SDKMANAGER" ] && [ -x "$SDKMANAGER" ] || { echo "sdkmanager not found under $ANDROID_HOME" >&2; exit 1; }
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" \
+            "platform-tools" \
+            "platforms;android-35" \
+            "build-tools;35.0.0" \
+            "ndk;${NDK_VERSION}" \
+            "cmake;3.22.1"
+          {
+            echo "ANDROID_SDK_ROOT=$ANDROID_HOME"
+            echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/${NDK_VERSION}"
+          } >> "$GITHUB_ENV"
+
+      - name: Install host build tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            build-essential python3 unzip zip file pkg-config perl nasm yasm
+
+      # Native deps (libcurl/libjpeg/libwebp prefix), SDL sources and the
+      # FFmpeg/Media3 AAR rebuild all live in ~/.cache/nuvio-android.
+      # NOTE: never cache or upload build/ — build/android/nuvio-env.cmake
+      # contains the local.properties values compiled into the app.
+      - name: Cache native deps, SDL sources, FFmpeg AAR
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/nuvio-android
+          key: nuvio-android-${{ runner.os }}-ndk${{ env.NDK_VERSION }}-${{ hashFiles('tools/android/deps.sh', 'tools/android/ffmpeg-android.sh', 'tools/android.sh') }}
+          restore-keys: |
+            nuvio-android-${{ runner.os }}-ndk${{ env.NDK_VERSION }}-
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle.kts', 'android/gradle.properties', 'android/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            gradle-${{ runner.os }}-
+
+      - name: Prepare signing (optional secrets)
+        id: signing
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.JARVIS_TV_KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.JARVIS_TV_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.JARVIS_TV_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.JARVIS_TV_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          present=0
+          for v in "$KEYSTORE_BASE64" "$KEYSTORE_PASS" "$KEY_ALIAS" "$KEY_PASS"; do
+            [ -n "$v" ] && present=$((present + 1))
+          done
+          if [ "$present" -eq 0 ]; then
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::No JARVIS_TV_KEYSTORE_* secrets: building DEBUG APKs (*-debug.apk, .strictdebug id, ephemeral key). They cannot update a release install and must not be given a Downloader code."
+          elif [ "$present" -ne 4 ]; then
+            echo "Only $present of 4 JARVIS_TV_KEYSTORE_* secrets are set; set all or none." >&2
+            exit 1
+          else
+            umask 077
+            printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/jarvis-tv-release.keystore"
+            echo "NUVIO_KEYSTORE=$RUNNER_TEMP/jarvis-tv-release.keystore" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "Release signing keystore decoded (passwords stay in step env only)."
+          fi
+
+      # tools/env.sh reads local.properties (gitignored) and compiles the
+      # values in as -D macros. Without the core three, the app builds but
+      # account login is unconfigured. Values are never printed.
+      - name: Write local.properties from optional config secrets
+        shell: bash
+        env:
+          NUVIO_SUPABASE_URL: ${{ secrets.NUVIO_SUPABASE_URL }}
+          NUVIO_SUPABASE_ANON_KEY: ${{ secrets.NUVIO_SUPABASE_ANON_KEY }}
+          TV_LOGIN_WEB_BASE_URL: ${{ secrets.TV_LOGIN_WEB_BASE_URL }}
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          TRAKT_CLIENT_SECRET: ${{ secrets.TRAKT_CLIENT_SECRET }}
+          SIMKL_CLIENT_ID: ${{ secrets.SIMKL_CLIENT_ID }}
+          SIMKL_APP_NAME: ${{ secrets.SIMKL_APP_NAME }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          NUVIO_REC_URL: ${{ secrets.NUVIO_REC_URL }}
+          DISCORD_CLIENT_ID: ${{ secrets.DISCORD_CLIENT_ID }}
+          WETRAKR_CLIENT_ID: ${{ secrets.WETRAKR_CLIENT_ID }}
+        run: |
+          set -euo pipefail
+          umask 077
+          : > local.properties
+          core_missing=""
+          for k in NUVIO_SUPABASE_URL NUVIO_SUPABASE_ANON_KEY TV_LOGIN_WEB_BASE_URL \
+                   TRAKT_CLIENT_ID TRAKT_CLIENT_SECRET SIMKL_CLIENT_ID SIMKL_APP_NAME \
+                   TMDB_API_KEY NUVIO_REC_URL DISCORD_CLIENT_ID WETRAKR_CLIENT_ID; do
+            v="${!k:-}"
+            if [ -n "$v" ]; then printf '%s=%s\n' "$k" "$v" >> local.properties; fi
+          done
+          for k in NUVIO_SUPABASE_URL NUVIO_SUPABASE_ANON_KEY TV_LOGIN_WEB_BASE_URL; do
+            [ -n "${!k:-}" ] || core_missing="$core_missing $k"
+          done
+          if [ -n "$core_missing" ]; then
+            echo "::warning::Core config secrets missing:$core_missing — APK will build, but Nuvio account login is unconfigured in it."
+          fi
+          echo "local.properties written ($(wc -l < local.properties) keys, values not shown)."
+
+      - name: Set up Rust targets (optional mkvcore)
+        if: ${{ inputs.rust_mkvcore }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Override the macOS SSD defaults in tools/rust-mkvcore.sh.
+          {
+            echo "RUSTUP_HOME=$HOME/.rustup"
+            echo "CARGO_HOME=$HOME/.cargo"
+          } >> "$GITHUB_ENV"
+          export RUSTUP_HOME="$HOME/.rustup" CARGO_HOME="$HOME/.cargo"
+          export PATH="$CARGO_HOME/bin:$PATH"
+          command -v rustup >/dev/null || curl --proto '=https' --tlsv1.2 -fsSL https://sh.rustup.rs | sh -s -- -y --profile minimal
+          rustup target add aarch64-linux-android armv7-linux-androideabi
+
+      # Builds ~/.cache/nuvio-android/prefix/<abi>/lib/{libcurl,libjpeg,libwebp}.so.
+      # Mandatory: android.sh aborts without libcurl.so (unless NUVIO_SEM_CURL=1,
+      # but its final APK check still requires libcurl/libjpeg/libwebp inside the
+      # APK, so NUVIO_SEM_CURL=1 cannot produce a passing build — do not use it).
+      - name: Build native deps prefix (curl/mbedTLS, libjpeg, libwebp)
+        shell: bash
+        run: bash tools/android/deps.sh arm64-v8a armeabi-v7a
+
+      - name: Build APKs via tools/android.sh
+        shell: bash
+        env:
+          # Read by android/app/build.gradle.kts signingConfigs.release.
+          NUVIO_KEYSTORE_PASS: ${{ secrets.JARVIS_TV_KEYSTORE_PASSWORD }}
+          NUVIO_KEY_ALIAS: ${{ secrets.JARVIS_TV_KEY_ALIAS }}
+          NUVIO_KEY_PASS: ${{ secrets.JARVIS_TV_KEY_PASSWORD }}
+          NUVIO_REQUIRE_CORE: ${{ inputs.require_core && '1' || '' }}
+          SIGNED: ${{ steps.signing.outputs.signed }}
+        run: |
+          set -euo pipefail
+          if [ "$SIGNED" = "true" ]; then
+            # Signed lite splits only; no debug APK is produced.
+            tools/android.sh --release-only
+          else
+            # Debug only; never reads release signing keys.
+            tools/android.sh --debug-only
+          fi
+
+      - name: Collect APKs under stable names + verify
+        id: collect
+        shell: bash
+        env:
+          SIGNED: ${{ steps.signing.outputs.signed }}
+          INPUT_TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          VER="$(sed -n 's/^[[:space:]]*"version":[[:space:]]*"\([^"]*\)".*/\1/p' deploy/app/appinfo.json | head -1)"
+          [ -n "$VER" ] || { echo "no version in deploy/app/appinfo.json" >&2; exit 1; }
+          if [[ "$GITHUB_REF" == refs/tags/* && "$GITHUB_REF_NAME" != "jarvis-tv-v$VER" ]]; then
+            echo "Tag $GITHUB_REF_NAME != v$VER (deploy/app/appinfo.json). Bump appinfo.json AND tools/tizen-config.xml to the tagged version first (tools/env.sh enforces they match); the in-app updater compares the release tag with the app version." >&2
+            exit 1
+          fi
+          mkdir -p dist
+          if [ "$SIGNED" = "true" ]; then
+            cp "build/android/Nuvio-$VER-android-lite-arm64.apk" dist/JarvisTV-arm64-v8a.apk
+            cp "build/android/Nuvio-$VER-android-lite-armv7.apk"  dist/JarvisTV-armeabi-v7a.apk
+            # Versioned copies: the in-app updater (src/atualizacao.c) looks for
+            # an asset ending -android-lite-arm64.apk / -android-lite-armv7.apk.
+            # It only helps once NV_REPO_SLUG in src/nuviofyrepo.h points at
+            # this fork; until then it still queries upstream. See JARVIS_TV.md.
+            cp dist/JarvisTV-arm64-v8a.apk   "dist/Nuvio-$VER-android-lite-arm64.apk"
+            cp dist/JarvisTV-armeabi-v7a.apk "dist/Nuvio-$VER-android-lite-armv7.apk"
+          else
+            cp "build/android/Nuvio-$VER-android-lite-arm64-debug.apk" dist/JarvisTV-arm64-v8a-debug.apk
+            cp "build/android/Nuvio-$VER-android-lite-armv7-debug.apk"  dist/JarvisTV-armeabi-v7a-debug.apk
+          fi
+          (cd dist && sha256sum ./*.apk > JarvisTV-sha256sums.txt)
+          APKSIGNER="$ANDROID_HOME/build-tools/35.0.0/apksigner"
+          AAPT2="$ANDROID_HOME/build-tools/35.0.0/aapt2"
+          {
+            echo "## Jarvis TV $VER (signed=$SIGNED)"
+            echo ""
+            echo "| Asset | Size | Package / versionName / native-code |"
+            echo "|---|---|---|"
+            for apk in dist/*.apk; do
+              "$APKSIGNER" verify "$apk"
+              badging="$("$AAPT2" dump badging "$apk" | grep -E "^(package|native-code):" | tr '\n' ' ')"
+              echo "| $(basename "$apk") | $(du -h "$apk" | cut -f1) | $badging |"
+            done
+            echo ""
+            echo "Lite splits: no embedded P2P motor. Same APK for mobile + TV (LAUNCHER + LEANBACK_LAUNCHER)."
+          } >> "$GITHUB_STEP_SUMMARY"
+          ls -lh dist/
+          TAG="${INPUT_TAG:-jarvis-tv-v$VER}"
+          [[ "$GITHUB_REF" == refs/tags/* ]] && TAG="$GITHUB_REF_NAME"
+          {
+            echo "version=$VER"
+            echo "release_tag=$TAG"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Upload APK artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-tv-${{ steps.collect.outputs.version }}-${{ steps.signing.outputs.signed == 'true' && 'signed' || 'debug' }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: GitHub Release
+    needs: build
+    if: ${{ startsWith(github.ref, 'refs/tags/') || inputs.publish_release }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Download APK artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: jarvis-tv-*
+          path: dist
+          merge-multiple: true
+
+      - name: Create or update release (stable asset names)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.build.outputs.release_tag }}
+          VERSION: ${{ needs.build.outputs.version }}
+          SIGNED: ${{ needs.build.outputs.signed }}
+          INPUT_PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          set -euo pipefail
+          ls -lh dist/
+          {
+            echo "Jarvis TV $VERSION — Android APKs (mobile + Android TV, same APK per ABI)."
+            echo ""
+            if [ "$SIGNED" = "true" ]; then
+              echo "- \`JarvisTV-armeabi-v7a.apk\` — most TV boxes/sticks (32-bit). Point the Downloader code at:"
+              echo "  https://github.com/$GITHUB_REPOSITORY/releases/latest/download/JarvisTV-armeabi-v7a.apk"
+              echo "- \`JarvisTV-arm64-v8a.apk\` — 64-bit phones and TV boxes."
+              echo "- \`Nuvio-$VERSION-android-lite-*.apk\` — same files under the names the in-app updater searches for."
+            else
+              echo "> [!WARNING]"
+              echo "> DEBUG build: \`.strictdebug\` package id, ephemeral debug signature."
+              echo "> It installs next to the release app and cannot update it."
+              echo "> Do not register a Downloader code for these assets; add the"
+              echo "> JARVIS_TV_KEYSTORE_* secrets and rebuild for a signed release."
+              echo ""
+              echo "- \`JarvisTV-armeabi-v7a-debug.apk\` — most TV boxes/sticks (32-bit)."
+              echo "- \`JarvisTV-arm64-v8a-debug.apk\` — 64-bit phones and TV boxes."
+            fi
+            echo ""
+            echo "Lite build: no embedded P2P/torrent motor (direct/debrid links and"
+            echo "an external Stremio streaming server still work). No catalogues or"
+            echo "content are bundled — add your own add-ons/playlists in Settings."
+            echo ""
+            echo "Commit: $GITHUB_SHA"
+          } > release-notes.md
+          PRERELEASE=()
+          if [ "$SIGNED" != "true" ] || [ "$INPUT_PRERELEASE" = "true" ]; then
+            PRERELEASE=(--prerelease)
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.md "${PRERELEASE[@]}"
+          else
+            gh release create "$TAG" dist/* \
+              --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" \
+              --title "Jarvis TV $VERSION" \
+              --notes-file release-notes.md \
+              "${PRERELEASE[@]}"
+          fi
+          echo "Release $TAG updated: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"

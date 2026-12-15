@@ -126,6 +126,8 @@
             android:name=".YouTubeActivity"
             android:exported="false"
             android:label="YouTube"
+            android:supportsPictureInPicture="true"
+            android:resizeableActivity="true"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout|uiMode|navigation|density|locale|layoutDirection|fontScale|colorMode|touchscreen|mcc|mnc"
             android:theme="@style/Tema.Nuvio" />
         <activity

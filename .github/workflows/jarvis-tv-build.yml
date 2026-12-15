@@ -302,7 +302,7 @@ jobs:
           rc=${PIPESTATUS[0]}
           if [ "$rc" -ne 0 ]; then
             { echo "## Build failure (last 120 lines)"; echo '```'; tail -120 build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-            grep -E "android.sh:|android-apk-pages|FAIL|error" build.log | head -40 | while IFS= read -r line; do echo "::error::${line:0:300}"; done
+            grep -E "UNALIGNED|INVALID|android.sh:" build.log | head -40 | while IFS= read -r line; do echo "::error::${line:0:300}"; done
           fi
           exit "$rc"
 

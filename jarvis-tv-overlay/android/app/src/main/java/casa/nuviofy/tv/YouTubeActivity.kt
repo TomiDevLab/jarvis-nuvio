@@ -87,7 +87,11 @@ internal data class StreamInfo(
     val audioBitrate: Long = 0L,
     val videoHeight: Int = 0,
     val isLive: Boolean = false,
-    val origin: String = ""
+    val origin: String = "",
+    val audioOrigin: String = "",
+    val videoOrigin: String = "",
+    val progressiveOrigin: String = "",
+    val hlsOrigin: String = ""
 )
 
 internal object JarvisUi {
@@ -775,7 +779,8 @@ internal object YtSources {
                 ) return merged
                 // Už je čo hrať a zvyšné zdroje visia: nečakaj celý deadline.
                 if (merged != null &&
-                    System.currentTimeMillis() - started > 4500
+                    System.currentTimeMillis() - started > 4500 &&
+                    got.any { it.origin == "vr" || it.origin == "piped" }
                 ) return merged
                 if (System.currentTimeMillis() >= end) break
                 if (remaining.isNotEmpty()) Thread.sleep(40)
@@ -793,18 +798,19 @@ internal object YtSources {
         // stream je pred googlevideo. IOS ostáva záloha.
         fun prio(o: String) = when (o) { "vr" -> 0; "piped" -> 1; "ios" -> 2; else -> 3 }
         val parts = rawParts.sortedBy { prio(it.origin) }
-        val progressive = (parts.firstOrNull {
+        val progPart = parts.firstOrNull {
             it.progressiveUrl.isNotEmpty() &&
                 !it.progressiveUrl.contains("googlevideo.com")
-        } ?: parts.firstOrNull { it.progressiveUrl.isNotEmpty() })
-            ?.progressiveUrl ?: ""
+        } ?: parts.firstOrNull { it.progressiveUrl.isNotEmpty() }
+        val progressive = progPart?.progressiveUrl ?: ""
         val bestAudio = parts.filter { it.audioUrl.isNotEmpty() }
             .sortedWith(compareBy<StreamInfo> { prio(it.origin) }
                 .thenByDescending { it.audioBitrate }).firstOrNull()
         val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
             .sortedWith(compareBy<StreamInfo> { prio(it.origin) }
                 .thenByDescending { it.videoHeight }).firstOrNull()
-        val hls = parts.firstOrNull { it.hlsUrl.startsWith("http") }?.hlsUrl ?: ""
+        val hlsPart = parts.firstOrNull { it.hlsUrl.startsWith("http") }
+        val hls = hlsPart?.hlsUrl ?: ""
         if (progressive.isEmpty() && bestAudio == null &&
             bestVideo == null && hls.isEmpty()
         ) return null
@@ -819,7 +825,12 @@ internal object YtSources {
             lengthSec = parts.maxOfOrNull { it.lengthSec } ?: 0,
             audioBitrate = bestAudio?.audioBitrate ?: 0L,
             videoHeight = bestVideo?.videoHeight ?: 0,
-            isLive = parts.any { it.isLive }
+            isLive = parts.any { it.isLive },
+            origin = bestAudio?.origin ?: progPart?.origin ?: "",
+            audioOrigin = bestAudio?.origin ?: "",
+            videoOrigin = bestVideo?.origin ?: "",
+            progressiveOrigin = progPart?.origin ?: "",
+            hlsOrigin = hlsPart?.origin ?: ""
         )
     }
 
@@ -930,35 +941,46 @@ internal object StreamPlayer {
             if (!info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
             if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
         } else {
-            if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
-            if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
+            val riskyAudio = info.audioUrl.contains("googlevideo.com") &&
+                info.audioOrigin in listOf("ios", "inv")
+            val proxyProg = info.progressiveUrl.isNotEmpty() &&
+                !info.progressiveUrl.contains("googlevideo.com")
+            if (riskyAudio && proxyProg) {
+                out.add(StreamRep.PROGRESSIVE)
+                if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
+            } else {
+                if (info.audioUrl.isNotEmpty()) out.add(StreamRep.AUDIO)
+                if (info.progressiveUrl.isNotEmpty()) out.add(StreamRep.PROGRESSIVE)
+            }
             if (!info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
         }
         return out
     }
 
-    private fun httpFactory(): DefaultHttpDataSource.Factory =
+    private fun httpFactory(origin: String = ""): DefaultHttpDataSource.Factory =
         DefaultHttpDataSource.Factory()
-            // googlevideo URL z IOS Innertube klienta: rovnaký UA ako
-            // pri extrakcii (range 206 overené), iný UA vie dostať 403.
-            .setUserAgent(
-                "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_2 like Mac OS X;)"
-            )
+            // UA musí sedieť s klientom extrakcie, inak googlevideo 403.
+            .setUserAgent(when (origin) {
+                "vr" -> "com.google.android.apps.youtube.vr.oculus/1.65.10 (Linux; U; Android 12L) gzip"
+                "ios" -> "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_2 like Mac OS X;)"
+                else -> "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+            })
             .setConnectTimeoutMs(8000)
             .setReadTimeoutMs(15000)
             .setAllowCrossProtocolRedirects(true)
 
-    private fun progressive(url: String): MediaSource =
-        ProgressiveMediaSource.Factory(httpFactory())
+    private fun progressive(url: String, origin: String = ""): MediaSource =
+        ProgressiveMediaSource.Factory(httpFactory(origin))
             .createMediaSource(MediaItem.fromUri(url))
 
     fun build(info: StreamInfo, rep: StreamRep): MediaSource = when (rep) {
         StreamRep.MERGED -> MergingMediaSource(
-            progressive(info.videoOnlyUrl), progressive(info.audioUrl)
+            progressive(info.videoOnlyUrl, info.videoOrigin),
+            progressive(info.audioUrl, info.audioOrigin)
         )
-        StreamRep.PROGRESSIVE -> progressive(info.progressiveUrl)
-        StreamRep.AUDIO -> progressive(info.audioUrl)
-        StreamRep.HLS -> HlsMediaSource.Factory(httpFactory())
+        StreamRep.PROGRESSIVE -> progressive(info.progressiveUrl, info.progressiveOrigin)
+        StreamRep.AUDIO -> progressive(info.audioUrl, info.audioOrigin)
+        StreamRep.HLS -> HlsMediaSource.Factory(httpFactory(info.hlsOrigin))
             .createMediaSource(
                 MediaItem.Builder().setUri(info.hlsUrl)
                     .setMimeType(MimeTypes.APPLICATION_M3U8).build()

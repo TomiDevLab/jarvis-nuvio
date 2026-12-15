@@ -63,7 +63,9 @@ jobs:
           mf = pathlib.Path('android/app/src/main/AndroidManifest.xml')
           mf.write_text(mf.read_text().replace(
               'android:name=".YouTubeActivity"\n            android:exported="false"',
-              'android:name=".YouTubeActivity"\n            android:exported="true"'))
+              'android:name=".YouTubeActivity"\n            android:exported="true"').replace(
+              'android:name=".MusicActivity"\n            android:exported="false"',
+              'android:name=".MusicActivity"\n            android:exported="true"'))
           a = pathlib.Path('src/addons.c'); u = a.read_text()
           u = u.replace('{ "Streamstr Katalog"',
             '{ "Jarvis QA Test", "http://10.0.2.2:8931/manifest.json" },\n      { "Streamstr Katalog"', 1)

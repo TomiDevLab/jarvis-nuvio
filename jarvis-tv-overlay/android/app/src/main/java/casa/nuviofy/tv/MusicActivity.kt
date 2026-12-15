@@ -2,6 +2,7 @@ package casa.nuviofy.tv
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import android.content.SharedPreferences
 import android.graphics.Color
 import android.os.Bundle
@@ -99,6 +100,22 @@ class MusicActivity : Activity() {
         tv = JarvisUi.isTv(this)
         buildUi()
         showSection("Domov")
+        handleQaIntent(intent)
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleQaIntent(intent)
+    }
+
+    private fun handleQaIntent(intent: Intent?) {
+        val id = intent?.getStringExtra("jarvis_qa_music")
+            ?: intent?.getStringExtra("jarvis_qa_video") ?: return
+        if (id.isBlank()) return
+        queue = listOf(YtVideo(id, "QA", "", "", 0,
+            "https://i.ytimg.com/vi/$id/mqdefault.jpg", 0))
+        playAt(0)
     }
 
     // ---------- UI ----------
@@ -511,6 +528,7 @@ class MusicActivity : Activity() {
         p.addListener(object : Player.Listener {
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 playBtn.text = if (isPlaying) "Pauza" else "Prehrať"
+                Log.i("jarvis-music", "playing=$isPlaying id=${current?.id} pos=${player?.currentPosition}")
             }
 
             override fun onPlaybackStateChanged(playbackState: Int) {
@@ -522,7 +540,7 @@ class MusicActivity : Activity() {
             }
 
             override fun onPlayerError(error: PlaybackException) {
-                Log.w("jarvis-yt", "music error id=${current?.id} code=${error.errorCode} ${error.message}")
+                Log.w("jarvis-music", "error id=${current?.id} rep=$repIndex code=${error.errorCode} cause=${error.cause} ${error.message}")
                 val info = stream
                 val reps = if (info == null) emptyList()
                 else StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO)
@@ -562,6 +580,7 @@ class MusicActivity : Activity() {
             val info = YtSources.details(v.id)
             main.post {
                 if (isDestroyed || isFinishing || current?.id != v.id) return@post
+                if (info == null) Log.w("jarvis-music", "details-null id=${v.id}")
                 if (info == null ||
                     StreamPlayer.reps(info, videoMode = mode == Mode.VIDEO).isEmpty()
                 ) {
@@ -597,6 +616,7 @@ class MusicActivity : Activity() {
             retryBtn.visibility = View.VISIBLE
             return
         }
+        Log.i("jarvis-music", "play id=${current?.id} rep=$rep mode=$mode audioOrigin=${info.audioOrigin} progressiveOrigin=${info.progressiveOrigin}")
         val p = ensurePlayer()
         p.setMediaSource(StreamPlayer.build(info, rep), positionMs)
         p.prepare()

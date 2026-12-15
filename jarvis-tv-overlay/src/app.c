@@ -520,7 +520,16 @@ static int fonteProvouTocar(void) {
   p = video_pos();
   if (provaPos >= 0 && p > provaPos && p - provaPos <= 5.0) provaSeg += p - provaPos;
   provaPos = p;
-  if (provaSeg >= 2.0) provaTocou = 1;
+  if (provaSeg >= 2.0) {
+    provaTocou = 1;
+    // Jarvis QA marker (qa/qa.sh TV): the position really advanced >= 2 s on
+    // this candidate, so a screenshot/log can prove playback instead of
+    // guessing from a still frame. Once per candidate (provaZerar re-arms).
+    const Stream *s = stream_item(stream_atual());
+    printf("[qa] playback-proven pos=%.1f seg=%.1f stream=%s\n",
+           p, provaSeg, s ? s->rotulo : "?");
+    fflush(stdout);
+  }
   return provaTocou;
 }
 static void marcarFonteMorta(int indice) {
@@ -990,6 +999,13 @@ static Uint32 trocaPerfilDesde;
 // `descartarRetido` = 0 so no pos-play (nunca descartou a sessao retida).
 static void abrirTitulo(const HomeItem *it, int exigeArte, int descartarRetido) {
   if (!it || (exigeArte && !it->arte)) return;
+  // Jarvis QA marker: which title the D-pad/deeplink actually opened. Home
+  // row order is async (catalogs arrive in any order), so QA must assert the
+  // id from the log, never assume "first poster = test title".
+  { const CatItem *c = cat_item(it->indice);
+    printf("[qa] detail-open indice=%d id=%s tipo=%s titulo=%s\n", it->indice,
+           c ? c->imdb : "?", c ? c->tipo : "?", c ? c->titulo : "?");
+    fflush(stdout); }
   // Uma pagina nova pode abrir trailer no mesmo plano. Retomar na ilha ja
   // foi tratado antes deste caminho, sem passar pela pagina nem por fontes.
   if (descartarRetido) player_descartar_retido();
@@ -4154,6 +4170,13 @@ static int spotPode(void) {
 // busca num fio); o episodio pedido so toca se ele ja esta no catalogo.
 static void deeplinkAbrir(const DeepLink *d) {
   int k = -1, i;
+  // Jarvis QA marker: proves the external link reached the C core and how it
+  // parsed (the old QA used scheme nuvio-legacy://, which no intent-filter
+  // declares -- manifest has nuviofy://, stremio:// and imdb.com/title/).
+  printf("[qa] deeplink tipo=%d imdb=%s tmdb=%d serie=%d temporada=%d episodio=%d\n",
+         (int)d->tipo, d->imdb, (int)d->tmdb, (int)d->serie,
+         (int)d->temporada, (int)d->episodio);
+  fflush(stdout);
   // Invalidate outgoing source work before a new title can request Play.
   preparoInvalidar();
   novaGeracaoFonte();
@@ -6038,6 +6061,12 @@ void app_atualizar(float dt, Uint32 agora) {
       // sem verificar entregava o video de aviso do debrid — que toca normal e
       // por isso passa por sucesso.
       const CatItem *ci = cat_item(detail_indice());
+      // Jarvis QA marker: OK on the detail page really hit Play (and whether
+      // the source sheet will intercept: manual=1), for which title.
+      printf("[qa] detail-play id=%s titulo=%s manual=%d streams=%d doInicio=%d\n",
+             ci ? ci->imdb : "?", ci ? ci->titulo : "?",
+             ajustes_fonte_manual(), stream_n(), doInicio);
+      fflush(stdout);
       limparFonteVOD();
       char alvoPreparo[64], basePreparo[24];
       int idxPreparado = -1;
@@ -6297,6 +6326,11 @@ void app_atualizar(float dt, Uint32 agora) {
     antAberta = -1;
     aguardandoFonte = 0;
     printf("automatico (verificado): %s\n", s ? s->rotulo : "(nenhuma fonte serve)");
+    // Jarvis QA marker: the automatic pick (CZ/SK + quality ranking and any
+    // failover before it are only observable from this label + the count).
+    printf("[qa] stream-chosen auto=1 idx=%d de=%d rotulo=%s\n",
+           fonteEscolhida, stream_n(), s ? s->rotulo : "(nenhuma)");
+    fflush(stdout);
     // A afirmacao de HDR/DV vai ANTES do tocar: e ela que o bind do ACB
     // descreve ao tv.display. Sem isto o C9 exibe tudo mapeado em SDR.
     if (s) video_definir_dv(s->dolbyVision);
@@ -6732,6 +6766,9 @@ void app_atualizar(float dt, Uint32 agora) {
     }
     folhaParaTocar = 0;
     printf("fonte escolhida: %s\n", s ? s->rotulo : "?");
+    printf("[qa] stream-chosen auto=0 idx=%d de=%d rotulo=%s\n",
+           fonte, stream_n(), s ? s->rotulo : "(nenhuma)");
+    fflush(stdout);
     // GUARDAR A ESCOLHA, e SO a manual. O que o automatico escolhe nao vira
     // preferencia: quem nunca abriu esta folha continua com a regra da
     // pontuacao para sempre, que e a condicao de nao quebrar o app de quem

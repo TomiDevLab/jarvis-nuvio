@@ -130,6 +130,7 @@
         <activity
             android:name=".MusicActivity"
             android:exported="false"
+            android:launchMode="singleTop"
             android:label="Hudba"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout|uiMode|navigation|density|locale|layoutDirection|fontScale|colorMode|touchscreen|mcc|mnc"
             android:theme="@style/Tema.Nuvio" />

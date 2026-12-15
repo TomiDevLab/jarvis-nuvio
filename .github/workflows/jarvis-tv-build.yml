@@ -212,6 +212,16 @@ jobs:
           set -euo pipefail
           umask 077
           : > local.properties
+          # Official backend is public via discovery (same as old app);
+          # without it login is blocked as "built without a server".
+          if [ -z "${NUVIO_SUPABASE_URL:-}" ] || [ -z "${NUVIO_SUPABASE_ANON_KEY:-}" ]; then
+            DISCOVERY=$(curl -fsSL --max-time 30 https://api.nuvio.tv/.well-known/nuvio)
+            NUVIO_SUPABASE_URL=$(printf '%s' "$DISCOVERY" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("backend_url",""))')
+            NUVIO_SUPABASE_ANON_KEY=$(printf '%s' "$DISCOVERY" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("publishable_key",""))')
+            case "$NUVIO_SUPABASE_URL" in http://*|https://*) ;; *) NUVIO_SUPABASE_URL="https://$NUVIO_SUPABASE_URL";; esac
+          fi
+          TV_LOGIN_WEB_BASE_URL="${TV_LOGIN_WEB_BASE_URL:-https://nuvio.tv/tv-login}"
+          export NUVIO_SUPABASE_URL NUVIO_SUPABASE_ANON_KEY TV_LOGIN_WEB_BASE_URL
           core_missing=""
           for k in NUVIO_SUPABASE_URL NUVIO_SUPABASE_ANON_KEY TV_LOGIN_WEB_BASE_URL \
                    TRAKT_CLIENT_ID TRAKT_CLIENT_SECRET SIMKL_CLIENT_ID SIMKL_APP_NAME \

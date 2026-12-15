@@ -480,7 +480,7 @@ class NuvioActivity : SDLActivity() {
                         @Suppress("DEPRECATION")
                         val screen = windowManager.defaultDisplay
                         val caps = screen.hdrCapabilities
-                        Log.i("Nuvio", "[hdr-ui] cap=display types=${caps.supportedHdrTypes.joinToString(",")} maxLuminance=${caps.desiredMaxLuminance} mode=${screen.mode} isHdr=${if (Build.VERSION.SDK_INT >= 34) screen.isHdr else "unavailable"} colorMode=${window.colorMode} wideColorGamut=${screen.isWideColorGamut}")
+                        Log.i("Nuvio", "[hdr-ui] cap=display types=${caps?.supportedHdrTypes?.joinToString(",")} maxLuminance=${caps?.desiredMaxLuminance} mode=${screen.mode} isHdr=${if (Build.VERSION.SDK_INT >= 34) screen.isHdr else "unavailable"} colorMode=${window.colorMode} wideColorGamut=${screen.isWideColorGamut}")
                     } catch (error: Exception) {
                         Log.w("Nuvio", "[hdr-ui] cap=error ${error.javaClass.simpleName}: ${error.message}")
                     }

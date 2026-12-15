@@ -23,3 +23,10 @@ subprojects {
     tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") }
         .configureEach { enabled = false }
 }
+
+// Keep CI annotations readable (duplicate-class errors were buried in warnings).
+subprojects {
+    tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+        compilerOptions.freeCompilerArgs.add("-nowarn")
+    }
+}

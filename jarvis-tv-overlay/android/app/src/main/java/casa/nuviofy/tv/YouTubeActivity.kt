@@ -307,7 +307,7 @@ internal object YtSources {
         Thread(r, "yt-source").apply { isDaemon = true }
     }
 
-    private const val DEADLINE_MS = 9000L
+    private const val DEADLINE_MS = 14000L
 
     /** Prvý neprázdny výsledok vyhráva; ostatné sa zrušia. */
     private fun <T> race(tasks: List<() -> T?>): T? {
@@ -772,13 +772,13 @@ internal object YtSources {
                 if (merged != null && merged.isLive &&
                     merged.hlsUrl.isNotEmpty()
                 ) return merged
-                if (merged != null && merged.videoOnlyUrl.isNotEmpty() &&
+                if (merged != null && remaining.isEmpty() && merged.videoOnlyUrl.isNotEmpty() &&
                     merged.audioUrl.isNotEmpty() &&
                     (got.any { it.origin == "vr" || it.origin == "piped" } ||
                         System.currentTimeMillis() - started > 4500)
                 ) return merged
                 // Už je čo hrať a zvyšné zdroje visia: nečakaj celý deadline.
-                if (merged != null &&
+                if (merged != null && remaining.isEmpty() &&
                     System.currentTimeMillis() - started > 4500 &&
                     got.any { it.origin == "vr" || it.origin == "piped" } &&
                     merged.hlsUrl.isNotEmpty()
@@ -810,7 +810,7 @@ internal object YtSources {
         val bestVideo = parts.filter { it.videoOnlyUrl.isNotEmpty() }
             .sortedWith(compareBy<StreamInfo> { prio(it.origin) }
                 .thenByDescending { it.videoHeight }).firstOrNull()
-        val hlsPart = parts.firstOrNull { it.hlsUrl.startsWith("http") }
+        val hlsPart = parts.filter { it.hlsUrl.startsWith("http") }.sortedBy { when(it.origin){"inv"->0;"piped"->1;else->2} }.firstOrNull()
         val hls = hlsPart?.hlsUrl ?: ""
         if (progressive.isEmpty() && bestAudio == null &&
             bestVideo == null && hls.isEmpty()
@@ -935,7 +935,7 @@ internal object StreamPlayer {
         // v oboch režimoch; ostatné ostávajú ako záloha pri chybe.
         if (info.isLive && info.hlsUrl.isNotEmpty()) out.add(StreamRep.HLS)
         if (!videoMode && !info.isLive && info.hlsUrl.isNotEmpty() &&
-            info.hlsOrigin in listOf("ios", "vr")) out.add(StreamRep.HLS)
+            info.hlsOrigin.isNotEmpty()) out.add(StreamRep.HLS)
         if (videoMode) {
             if (info.videoOnlyUrl.isNotEmpty() && info.audioUrl.isNotEmpty()) {
                 out.add(StreamRep.MERGED)

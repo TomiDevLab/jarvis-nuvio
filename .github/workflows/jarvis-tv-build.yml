@@ -87,7 +87,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: jyan1992/nuviofy
-          ref: a8d4563
+          ref: a8d4563873a8ce289c4db953f4990707ba878c7a
           path: upstream-src
       - name: Assemble Jarvis app (upstream + overlay, everything kept)
         shell: bash

@@ -215,6 +215,13 @@ sub(tv_root, r"val nav = remember\(player, remote\) \{ TvNav\(stack, player, rem
     "        android.util.Log.i(\"jarvis-music\", \"playing=$qaPlaying id=${qaCurrent?.videoId ?: \"\"}\") }",
     "tv QA play + log")
 phone_main = dst / "app" / "src" / "main" / "java" / "com" / "opentune" / "MainActivity.kt"
+# Phone first-run onboarding (language picker) swallows the deeplink, so QA
+# plays through the player directly, same as the TV hook above.
+sub(phone_main, r"private fun receive\(intent: Intent\?\) \{",
+    "private fun receive(intent: Intent?) {\n"
+    "        intent?.getStringExtra(\"jarvis_qa_music\")?.takeIf { it.isNotBlank() }?.let { id ->\n"
+    "            playerVm.play(com.opentune.data.model.Song(videoId = id, title = \"QA\", artist = \"\", thumbnailUrl = null), \"jarvis-qa\") }",
+    "phone QA play")
 sub(phone_main, r"\.collect \{\n(\s*)// Only where the window exists",
     ".collect {\n"
     "                    android.util.Log.i(\"jarvis-music\", \"playing=${vm.isPlaying.value} id=${vm.currentSong.value?.videoId ?: \"\"}\")\n"

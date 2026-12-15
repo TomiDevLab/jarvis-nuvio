@@ -38,6 +38,7 @@ class MusicActivity : Activity() {
             // QA: open the song through OpenTune's own link handling.
             Intent(Intent.ACTION_VIEW, Uri.parse("https://music.youtube.com/watch?v=$qaId"))
                 .setClassName(this, "com.opentune.MainActivity")
+                .putExtra("jarvis_qa_music", qaId)
         } else {
             Intent().setClassName(this, "com.opentune.MainActivity")
         }

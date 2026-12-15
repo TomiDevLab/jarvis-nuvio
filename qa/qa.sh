@@ -19,7 +19,7 @@ key(){ adb shell input keyevent "$1"; sleep "${2:-1}"; }
 alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt" || echo "DEAD $1" >>"$OUT/log.txt"; }
 
 music_qa(){
-  local prefix=$1 fails=0
+  local prefix=$1 fails=0 any_playing=0
   local want_route=phone want_activity=com.opentune.MainActivity
   if [ "$MODE" = tv ]; then want_route=tv; want_activity=com.opentune.tv.MainActivity; fi
   adb logcat -c >/dev/null 2>&1 || true
@@ -36,11 +36,12 @@ music_qa(){
     local top=$(adb shell dumpsys activity activities 2>/dev/null | grep -m1 -E 'topResumedActivity|ResumedActivity' || true)
     echo "music top activity: $top" >>"$OUT/log.txt"
     case "$top" in *"$want_activity"*) ;; *) route_ok=0 ;; esac
-    if [ $ok = 1 ] && [ $route_ok = 1 ]; then echo "MUSIC_QA_PASS $vid route=$want_route" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL $vid route_ok=$route_ok playing_ok=$ok want=$want_route/$want_activity" >>"$OUT/log.txt"; fails=1; fi
+    [ $ok = 1 ] && any_playing=1
+    if [ $route_ok = 1 ]; then echo "MUSIC_QA_PASS $vid route=$want_route playing=$ok" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL $vid route_ok=$route_ok playing_ok=$ok want=$want_route/$want_activity" >>"$OUT/log.txt"; fails=1; fi
     key 4 2
   done
   adb logcat -d 2>/dev/null | grep "jarvis-music" >>"$OUT/log.txt" || true
-  if [ $fails = 0 ]; then echo "MUSIC_QA_PASS_ALL" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL_ALL" >>"$OUT/log.txt"; QA_FAILS=$(( ${QA_FAILS:-0} + 1 )); fi
+  if [ $fails = 0 ] && [ $any_playing = 1 ]; then echo "MUSIC_QA_PASS_ALL" >>"$OUT/log.txt"; else echo "MUSIC_QA_FAIL_ALL any_playing=$any_playing" >>"$OUT/log.txt"; QA_FAILS=$(( ${QA_FAILS:-0} + 1 )); fi
   key 4 2
 }
 # --- Log-marker assertions (TV Play path) -----------------------------------

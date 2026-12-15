@@ -137,18 +137,20 @@ internal data class StreamInfo(
 internal object JarvisUi {
     // Témy YouTube (Nastavenia): hodnoty sa prepíšu pred buildUi().
     // MusicActivity číta tie isté farby, takže téma drží jednotný dizajn.
-    var BG: Int = Color.rgb(14, 15, 18)
-    var CARD: Int = Color.rgb(28, 30, 36)
-    var CARD_FOCUS: Int = Color.rgb(48, 20, 24)
+    var BG: Int = Color.rgb(5, 5, 7)
+    var CARD: Int = Color.argb(215, 34, 35, 40)
+    var CARD_FOCUS: Int = Color.argb(235, 52, 48, 42)
     val TEXT: Int = Color.WHITE
-    val MUTED: Int = Color.rgb(170, 175, 185)
+    val MUTED: Int = Color.rgb(190, 193, 200)
+    val GOLD: Int = Color.rgb(201, 164, 92)
+    val SILVER: Int = Color.rgb(205, 210, 218)
     var ACCENT: Int = Color.rgb(229, 9, 20)
 
     /** Témy: názov, BG, CARD, CARD_FOCUS, ACCENT. */
     val THEMES: List<Pair<String, IntArray>> = listOf(
-        "Jarvis červená" to intArrayOf(
-            Color.rgb(14, 15, 18), Color.rgb(28, 30, 36),
-            Color.rgb(48, 20, 24), Color.rgb(229, 9, 20)
+        "Jarvis sklo" to intArrayOf(
+            Color.rgb(5, 5, 7), Color.argb(215, 34, 35, 40),
+            Color.argb(235, 52, 48, 42), Color.rgb(229, 9, 20)
         ),
         "Modrá" to intArrayOf(
             Color.rgb(10, 14, 24), Color.rgb(22, 30, 48),
@@ -192,14 +194,34 @@ internal object JarvisUi {
     /** Viditeľný D-pad fokus: biely rám + zvýraznené pozadie. */
     fun focusBg(ctx: Context, fill: Int = CARD): StateListDrawable {
         val s = StateListDrawable()
-        s.addState(intArrayOf(android.R.attr.state_focused), rounded(ctx, CARD_FOCUS, Color.WHITE, 3))
-        s.addState(intArrayOf(android.R.attr.state_pressed), rounded(ctx, CARD_FOCUS, ACCENT, 2))
-        s.addState(intArrayOf(), rounded(ctx, fill, Color.TRANSPARENT, 0))
+        s.addState(intArrayOf(android.R.attr.state_focused), rounded(ctx, CARD_FOCUS, SILVER, 2))
+        s.addState(intArrayOf(android.R.attr.state_pressed), rounded(ctx, CARD_FOCUS, GOLD, 2))
+        s.addState(intArrayOf(), rounded(ctx, fill, Color.argb(90, 205, 210, 218), 1))
         return s
     }
 
-    fun badgeBg(ctx: Context): GradientDrawable =
-        rounded(ctx, ACCENT, Color.TRANSPARENT, 0)
+    fun glassBg(ctx: Context): GradientDrawable {
+        val d = GradientDrawable(
+            GradientDrawable.Orientation.TL_BR,
+            intArrayOf(Color.argb(225, 58, 58, 64), Color.argb(215, 22, 22, 27),
+                Color.argb(225, 44, 39, 32))
+        )
+        d.shape = GradientDrawable.RECTANGLE
+        d.cornerRadius = dp(ctx, 14).toFloat()
+        d.setStroke(dp(ctx, 1), Color.argb(150, 201, 164, 92))
+        return d
+    }
+
+    fun badgeBg(ctx: Context): GradientDrawable {
+        val d = GradientDrawable(
+            GradientDrawable.Orientation.TL_BR,
+            intArrayOf(Color.rgb(74, 18, 22), Color.rgb(28, 24, 26))
+        )
+        d.shape = GradientDrawable.RECTANGLE
+        d.cornerRadius = dp(ctx, 12).toFloat()
+        d.setStroke(dp(ctx, 1), GOLD)
+        return d
+    }
 
     fun button(ctx: Context, label: String, tv: Boolean): Button {
         val b = Button(ctx)
@@ -1791,7 +1813,7 @@ class YouTubeActivity : Activity() {
         // Navigácia: TV = ľavý panel (OpenTubeX štýl), mobil = spodná lišta.
         navBar = LinearLayout(this)
         navBar.orientation = if (tv) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
-        navBar.setBackgroundColor(Color.rgb(20, 21, 26))
+        navBar.background = JarvisUi.glassBg(this)
         if (tv) {
             val logo = JarvisUi.label(this, "▶ Jarvis YouTube", 22f, true, JarvisUi.TEXT)
             logo.setPadding(JarvisUi.dp(this, 16), JarvisUi.dp(this, 20), 0, JarvisUi.dp(this, 16))
@@ -1844,9 +1866,9 @@ class YouTubeActivity : Activity() {
         badge.background = JarvisUi.badgeBg(this)
         headerRow.addView(badge, LinearLayout.LayoutParams(
             JarvisUi.dp(this, if (tv) 52 else 42), JarvisUi.dp(this, if (tv) 38 else 32)))
-        val brand = JarvisUi.label(this, " Jarvis", if (tv) 26f else 22f, true, JarvisUi.TEXT)
+        val brand = JarvisUi.label(this, " JARVIS", if (tv) 26f else 22f, true, JarvisUi.SILVER)
         headerRow.addView(brand)
-        val brandSub = JarvisUi.label(this, " YouTube", if (tv) 20f else 17f, false, JarvisUi.MUTED)
+        val brandSub = JarvisUi.label(this, " YouTube", if (tv) 20f else 17f, false, JarvisUi.GOLD)
         headerRow.addView(brandSub, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         val searchIcon = JarvisUi.button(this, "⌕", tv)
         searchIcon.contentDescription = "Hľadať"
@@ -2269,7 +2291,7 @@ class YouTubeActivity : Activity() {
         for ((name, b) in chipButtons) {
             val on = name == active ||
                 (active == "Domov" && name == "Pre vás")
-            b.setTextColor(if (on) Color.WHITE else JarvisUi.TEXT)
+            b.setTextColor(if (on) JarvisUi.ACCENT else JarvisUi.TEXT)
             b.background = if (on) JarvisUi.badgeBg(this) else JarvisUi.focusBg(this)
         }
     }

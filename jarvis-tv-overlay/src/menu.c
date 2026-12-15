@@ -787,23 +787,27 @@ static void menuBaixoDesenhar(void) {
   float h = MK(118.0f), y = NV_TELA_H - h, w = NV_TELA_W / 7.0f;
   float ar, ag, ab;
   ajustes_acento(&ar, &ag, &ab);
-  // Jarvis header (approved design, nuviofy dark/red): logo left,
+  // Jarvis header (approved design, black/white, subtle red, gold/silver glass): logo left,
   // search + profile right. Rows are cut at 132 px on portrait phones
   // (home.c corteFileiras), so this bar never covers the first row.
   { float hh = MK(104.0f);
     gfx_cor((GfxRect){ 0, 0, NV_TELA_W, hh }, 0.0f, 0.05f, 0.05f, 0.07f, 0.97f);
     gfx_cor((GfxRect){ 0, hh - MK(2.0f), NV_TELA_W, MK(2.0f) }, 0.0f, 1, 1, 1, 0.14f);
     // Red play badge + wordmark.
+    gfx_cor((GfxRect){ MK(26.0f), MK(28.0f), MK(68.0f), MK(50.0f) }, 0.30f,
+            201.0f / 255.0f, 164.0f / 255.0f, 92.0f / 255.0f, 0.95f);
     gfx_cor((GfxRect){ MK(28.0f), MK(30.0f), MK(64.0f), MK(46.0f) }, 0.28f,
-            229.0f / 255.0f, 9.0f / 255.0f, 20.0f / 255.0f, 1.0f);
+            0.16f, 0.07f, 0.09f, 0.97f);
     iconeTraco(MENU_YOUTUBE, MK(60.0f), MK(53.0f), MK(34.0f), 1, 1, 1, 1.0f);
     { TxtLinha l = txt_linha(TXT_HEADLINE, "Jarvis", 255, 255, 255, 255);
       txt_desenhar_alpha(l, MK(108.0f), MK(53.0f) - l.h * 0.5f, 1.0f);
       TxtLinha sec = txt_linha_corta(TXT_BODY, ROTULOS[destino], 170, 175, 185, 255, MK(320.0f));
       txt_desenhar_alpha(sec, MK(108.0f) + l.w + MK(18.0f), MK(53.0f) - sec.h * 0.5f, 1.0f); }
     iconeTraco(MENU_BUSCAR, NV_TELA_W - MK(150.0f), MK(53.0f), MK(42.0f), 1, 1, 1, 1.0f);
+    gfx_cor((GfxRect){ NV_TELA_W - MK(98.0f), MK(28.0f), MK(50.0f), MK(50.0f) }, 0.5f,
+            205.0f / 255.0f, 210.0f / 255.0f, 218.0f / 255.0f, 0.95f);
     gfx_cor((GfxRect){ NV_TELA_W - MK(96.0f), MK(30.0f), MK(46.0f), MK(46.0f) }, 0.5f,
-            229.0f / 255.0f, 9.0f / 255.0f, 20.0f / 255.0f, 1.0f);
+            0.13f, 0.13f, 0.16f, 0.97f);
     iconeTraco(MENU_PERFIL, NV_TELA_W - MK(73.0f), MK(53.0f), MK(30.0f), 1, 1, 1, 1.0f);
     if (ponteiro_ativo()) {
       ponteiro_alvo(NV_TELA_W - MK(190.0f), 0, MK(84.0f), hh, NULL, ponteiroBaixo, MENU_BUSCAR, 0);
@@ -1744,9 +1748,12 @@ static void topoDesenhar(void) {
   }
   desenhaMaterial(&g, a);
   if (ajustes_home_nuviofy()) {
-    // Jarvis logo left of the top strip (approved design, dark/red).
+    // Jarvis logo left of the top strip (approved black/white glass design).
+    gfx_cor((GfxRect){ TOPO_X - TK(2.0f), TOPO_Y + TOPO_TRILHA - TK(2.0f),
+                       TOPO_PILULA_H * 1.25f + TK(4.0f), TOPO_PILULA_H + TK(4.0f) },
+            0.30f, 201.0f / 255.0f, 164.0f / 255.0f, 92.0f / 255.0f, a);
     gfx_cor((GfxRect){ TOPO_X, TOPO_Y + TOPO_TRILHA, TOPO_PILULA_H * 1.25f, TOPO_PILULA_H },
-            0.28f, 229.0f / 255.0f, 9.0f / 255.0f, 20.0f / 255.0f, a);
+            0.28f, 0.16f, 0.07f, 0.09f, a);
     iconeTraco(MENU_YOUTUBE, TOPO_X + TOPO_PILULA_H * 0.625f, TOPO_CY, TOPO_ICONE, 1, 1, 1, a);
     { TxtLinha l = txt_linha(TXT_HEADLINE, "Jarvis", 255, 255, 255, 255);
       txt_desenhar_alpha(l, TOPO_X + TOPO_PILULA_H * 1.25f + TK(16.0f),

@@ -19,12 +19,14 @@ alive(){ adb shell pidof $PKG >/dev/null 2>&1 && echo "alive $1" >>"$OUT/log.txt
 adb install -r "$APK" >>"$OUT/log.txt" 2>&1 || { echo INSTALL_FAIL >>"$OUT/log.txt"; exit 1; }
 adb shell am start -n $PKG/casa.nuviofy.tv.NuvioActivity >>"$OUT/log.txt" 2>&1
 sleep 12; shot 01-login 1; alive login
+tap 0.855 0.268 2  # dismiss immersive "Viewing full screen / Got it" dialog
+shot 01b-login-after-dialog 1
 
 if [ "$MODE" = phone ]; then
   # Guest button: last pill under QR/code/buttons. Try likely spots, checking
   # whether the bottom menu appeared via screenshot file size change is not
   # reliable, so tap once at the designed position.
-  tap 0.50 0.885 6
+  tap 0.50 0.505 6
   shot 02-home 4; alive home
   sleep 9; shot 03-home-hero-rotated 1
   # Bottom menu: Domov Filmy Serialy TV Music YouTube Nastavenia

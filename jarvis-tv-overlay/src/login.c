@@ -459,7 +459,7 @@ void login_desenhar(Uint32 agora) {
       y += 64.0f;
       pilula(NV_TELA_W * 0.5f - 190.0f, y, 360.0f, "Copiar",
              animFocoQr[0], 1.0f, ptFocoQr, 0);
-      pilula(NV_TELA_W * 0.5f + 190.0f, y, 360.0f, "Abrir link",
+      pilula(NV_TELA_W * 0.5f + 190.0f, y, 360.0f, "Otvoriť odkaz",
              animFocoQr[1], 1.0f, ptFocoQr, 1);
       y += LG_PILL_H + 24.0f;
       pilula(NV_TELA_W * 0.5f, y, LG_EMAIL_PILL_W, "Entrar com e-mail e senha",

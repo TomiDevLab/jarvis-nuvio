@@ -141,8 +141,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { mode: phone, profile: pixel_6 }
-          - { mode: tv, profile: tv_1080p }
+          - { mode: phone, profile: pixel_6, api: 35, target: google_apis }
+          - { mode: tv, profile: tv_1080p, api: 34, target: android-tv }
     steps:
       - uses: actions/download-artifact@v4
         with: { name: jarvis-qa-apk, path: qa-dist }
@@ -155,8 +155,8 @@ jobs:
       - name: Run QA on emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
-          target: google_apis
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
           arch: x86_64
           profile: ${{ matrix.profile }}
           disable-animations: true

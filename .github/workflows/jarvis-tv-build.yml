@@ -139,7 +139,7 @@ jobs:
           set -euo pipefail
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends \
-            build-essential python3 unzip zip file pkg-config perl nasm yasm
+            build-essential python3 unzip zip file pkg-config perl nasm yasm ffmpeg
 
       # Native deps (libcurl/libjpeg/libwebp prefix), SDL sources and the
       # FFmpeg/Media3 AAR rebuild all live in ~/.cache/nuvio-android.

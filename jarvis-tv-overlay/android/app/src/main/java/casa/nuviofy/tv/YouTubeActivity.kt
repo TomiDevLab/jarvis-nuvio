@@ -198,6 +198,9 @@ internal object JarvisUi {
         return s
     }
 
+    fun badgeBg(ctx: Context): GradientDrawable =
+        rounded(ctx, ACCENT, Color.TRANSPARENT, 0)
+
     fun button(ctx: Context, label: String, tv: Boolean): Button {
         val b = Button(ctx)
         b.text = label
@@ -1739,6 +1742,8 @@ class YouTubeActivity : Activity() {
     private lateinit var retryBtn: Button
     private lateinit var commentsColumn: LinearLayout
     private lateinit var filterRow: LinearLayout
+    private lateinit var chipRow: LinearLayout
+    private val chipButtons = HashMap<String, Button>()
     private lateinit var suggestRow: LinearLayout
     private lateinit var miniBar: LinearLayout
     private lateinit var miniTitle: TextView
@@ -1788,7 +1793,7 @@ class YouTubeActivity : Activity() {
         navBar.orientation = if (tv) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
         navBar.setBackgroundColor(Color.rgb(20, 21, 26))
         if (tv) {
-            val logo = JarvisUi.label(this, "YouTube", 22f, true, JarvisUi.TEXT)
+            val logo = JarvisUi.label(this, "▶ Jarvis YouTube", 22f, true, JarvisUi.TEXT)
             logo.setPadding(JarvisUi.dp(this, 16), JarvisUi.dp(this, 20), 0, JarvisUi.dp(this, 16))
             navBar.addView(logo)
         }
@@ -1830,17 +1835,59 @@ class YouTubeActivity : Activity() {
         val pad = JarvisUi.dp(this, if (tv) 20 else 12)
         content.setPadding(pad, pad, pad, pad)
 
+        // Hlavička ako YouTube/NepTune: logo Jarvis, hľadanie, profil.
         headerRow = LinearLayout(this)
         headerRow.orientation = LinearLayout.HORIZONTAL
         headerRow.gravity = Gravity.CENTER_VERTICAL
-        heading = JarvisUi.label(this, "Domov", if (tv) 26f else 20f, true, JarvisUi.TEXT)
-        headerRow.addView(
-            heading, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-        )
-        val backBtn = JarvisUi.button(this, "← Späť", tv)
+        val badge = JarvisUi.label(this, "▶", if (tv) 20f else 16f, true, Color.WHITE)
+        badge.gravity = Gravity.CENTER
+        badge.background = JarvisUi.badgeBg(this)
+        headerRow.addView(badge, LinearLayout.LayoutParams(
+            JarvisUi.dp(this, if (tv) 52 else 42), JarvisUi.dp(this, if (tv) 38 else 32)))
+        val brand = JarvisUi.label(this, " Jarvis", if (tv) 26f else 22f, true, JarvisUi.TEXT)
+        headerRow.addView(brand)
+        val brandSub = JarvisUi.label(this, " YouTube", if (tv) 20f else 17f, false, JarvisUi.MUTED)
+        headerRow.addView(brandSub, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        val searchIcon = JarvisUi.button(this, "⌕", tv)
+        searchIcon.contentDescription = "Hľadať"
+        searchIcon.setOnClickListener { showSection("Hľadať") }
+        headerRow.addView(searchIcon)
+        val profileBtn = JarvisUi.button(this, "◯", tv)
+        profileBtn.contentDescription = "Profil a nastavenia"
+        profileBtn.setOnClickListener { showSection("Nastavenia") }
+        headerRow.addView(profileBtn)
+        val backBtn = JarvisUi.button(this, "←", tv)
+        backBtn.contentDescription = "Späť"
         backBtn.setOnClickListener { onBackAction() }
         headerRow.addView(backBtn)
         content.addView(headerRow)
+        heading = JarvisUi.label(this, "Domov", if (tv) 20f else 16f, true, JarvisUi.MUTED)
+        content.addView(heading)
+        // Kategórie ako na YouTube.
+        chipRow = LinearLayout(this)
+        chipRow.orientation = LinearLayout.HORIZONTAL
+        val chips = listOf("Pre vás", "Trendy", "Odbery", "Naživo", "Hudba", "Playlisty", "História")
+        for (chip in chips) {
+            val b = JarvisUi.button(this, chip, tv)
+            b.setOnClickListener {
+                when (chip) {
+                    "Pre vás", "Trendy" -> showSection("Domov")
+                    "Odbery" -> showSection("Odbery")
+                    "Playlisty" -> showSection("Playlisty")
+                    "História" -> showSection("História")
+                    "Naživo" -> { showSection("Hľadať"); searchFilter = "Živé"; searchInput.setText("live"); doSearch() }
+                    "Hudba" -> { showSection("Hľadať"); searchInput.setText("hudba"); doSearch() }
+                }
+                refreshChips(chip)
+            }
+            chipButtons[chip] = b
+            chipRow.addView(b)
+        }
+        val chipScroll = HorizontalScrollView(this)
+        chipScroll.isHorizontalScrollBarEnabled = false
+        chipScroll.addView(chipRow)
+        content.addView(chipScroll)
+        refreshChips("Pre vás")
 
         status = JarvisUi.label(this, "", 14f, false, JarvisUi.MUTED)
         content.addView(status)
@@ -2218,6 +2265,15 @@ class YouTubeActivity : Activity() {
 
     // ---------- Sekcie / zoznam ----------
 
+    private fun refreshChips(active: String) {
+        for ((name, b) in chipButtons) {
+            val on = name == active ||
+                (active == "Domov" && name == "Pre vás")
+            b.setTextColor(if (on) Color.WHITE else JarvisUi.TEXT)
+            b.background = if (on) JarvisUi.badgeBg(this) else JarvisUi.focusBg(this)
+        }
+    }
+
     private fun showSection(name: String) {
         loadGen++
         lastSection = name
@@ -2230,6 +2286,7 @@ class YouTubeActivity : Activity() {
         listScroll.visibility = View.VISIBLE
         headerRow.visibility = View.VISIBLE
         heading.text = name
+        refreshChips(name)
         searchRow.visibility = if (name == "Hľadať") View.VISIBLE else View.GONE
         filterRow.visibility = if (name == "Hľadať") View.VISIBLE else View.GONE
         if (name != "Hľadať") suggestRow.visibility = View.GONE
@@ -2449,45 +2506,76 @@ class YouTubeActivity : Activity() {
     }
 
     private fun videoCard(v: YtVideo): View {
+        // Veľká karta ako YouTube: náhľad cez celú šírku, pod ním avatar
+        // kanála, názov a meta. TV rovnako, len väčšie.
         val card = LinearLayout(this)
-        card.orientation = LinearLayout.HORIZONTAL
-        card.gravity = Gravity.CENTER_VERTICAL
-        card.background = JarvisUi.focusBg(this)
+        card.orientation = LinearLayout.VERTICAL
+        card.background = JarvisUi.focusBg(this, JarvisUi.BG)
         card.isFocusable = true
         card.isFocusableInTouchMode = false
         card.isClickable = true
-        val pad = JarvisUi.dp(this, 8)
+        val pad = JarvisUi.dp(this, 6)
         card.setPadding(pad, pad, pad, pad)
         val lp = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT
         )
-        lp.setMargins(0, JarvisUi.dp(this, 4), 0, JarvisUi.dp(this, 4))
+        lp.setMargins(0, JarvisUi.dp(this, 8), 0, JarvisUi.dp(this, 8))
         card.layoutParams = lp
         card.setOnClickListener { playVideo(v) }
         card.setOnLongClickListener { addToQueue(v); true }
 
+        val thumbFrame = FrameLayout(this)
         val thumb = ImageView(this)
         thumb.scaleType = ImageView.ScaleType.CENTER_CROP
         thumb.setBackgroundColor(Color.rgb(40, 42, 50))
-        card.addView(
-            thumb, LinearLayout.LayoutParams(
-                JarvisUi.dp(this, if (tv) 192 else 128),
-                JarvisUi.dp(this, if (tv) 108 else 72)
-            )
-        )
+        thumbFrame.addView(thumb, FrameLayout.LayoutParams(
+            FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
+        val badgeText = if (v.isLive) "● LIVE" else JarvisUi.fmtTime(v.lengthSec)
+        if (badgeText.isNotEmpty()) {
+            val dur = JarvisUi.label(this, badgeText, 12f, true, Color.WHITE)
+            dur.setPadding(JarvisUi.dp(this, 6), JarvisUi.dp(this, 2),
+                JarvisUi.dp(this, 6), JarvisUi.dp(this, 2))
+            dur.background = if (v.isLive) JarvisUi.badgeBg(this)
+                else JarvisUi.focusBg(this, Color.argb(200, 0, 0, 0))
+            val dlp = FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT)
+            dlp.gravity = Gravity.BOTTOM or Gravity.END
+            dlp.setMargins(0, 0, JarvisUi.dp(this, 8), JarvisUi.dp(this, 8))
+            thumbFrame.addView(dur, dlp)
+        }
+        val queueBtn = JarvisUi.button(this, "+ Fronta", tv)
+        queueBtn.textSize = if (tv) 13f else 11f
+        queueBtn.setOnClickListener { addToQueue(v) }
+        val qlp = FrameLayout.LayoutParams(
+            FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT)
+        qlp.gravity = Gravity.TOP or Gravity.END
+        thumbFrame.addView(queueBtn, qlp)
+        card.addView(thumbFrame, LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            JarvisUi.dp(this, if (tv) 300 else 205)))
         Thumbs.load(v.thumbUrl, thumb, exec, main)
 
+        val below = LinearLayout(this)
+        below.orientation = LinearLayout.HORIZONTAL
+        below.gravity = Gravity.CENTER_VERTICAL
+        below.setPadding(0, JarvisUi.dp(this, 10), 0, JarvisUi.dp(this, 4))
+        val avatar = JarvisUi.label(this,
+            v.author.trim().take(1).uppercase().ifEmpty { "J" },
+            if (tv) 18f else 15f, true, Color.WHITE)
+        avatar.gravity = Gravity.CENTER
+        avatar.background = JarvisUi.badgeBg(this)
+        val avSize = JarvisUi.dp(this, if (tv) 48 else 40)
+        below.addView(avatar, LinearLayout.LayoutParams(avSize, avSize))
         val texts = LinearLayout(this)
         texts.orientation = LinearLayout.VERTICAL
         texts.setPadding(JarvisUi.dp(this, 12), 0, 0, 0)
-        val title = JarvisUi.label(this, v.title, if (tv) 17f else 15f, true, JarvisUi.TEXT)
+        val title = JarvisUi.label(this, v.title, if (tv) 19f else 16f, true, JarvisUi.TEXT)
         title.maxLines = 2
         title.ellipsize = TextUtils.TruncateAt.END
         texts.addView(title)
         val resumeMs = savedPosition(v.id)
         val meta = listOf(
             v.author,
-            if (v.isLive) "LIVE" else JarvisUi.fmtTime(v.lengthSec),
             JarvisUi.fmtViews(v.views),
             v.publishedText,
             if (resumeMs > 10_000 && !v.isLive) {
@@ -2495,11 +2583,8 @@ class YouTubeActivity : Activity() {
             } else ""
         ).filter { it.isNotEmpty() }.joinToString(" · ")
         texts.addView(JarvisUi.label(this, meta, 13f, false, JarvisUi.MUTED))
-        card.addView(texts, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
-        val queueBtn = JarvisUi.button(this, "+ Fronta", tv)
-        queueBtn.textSize = if (tv) 13f else 11f
-        queueBtn.setOnClickListener { addToQueue(v) }
-        card.addView(queueBtn)
+        below.addView(texts, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        card.addView(below)
         applyDeArrow(v, title, thumb)
         return card
     }

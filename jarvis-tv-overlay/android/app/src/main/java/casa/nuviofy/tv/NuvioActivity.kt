@@ -807,7 +807,16 @@ class NuvioActivity : SDLActivity() {
         val dados = File(filesDir, "dados").apply { mkdirs() }
         val uiMode = (getSystemService(Context.UI_MODE_SERVICE) as? UiModeManager)?.currentModeType
         // QA hook: emulator TV images without leanback can force TV mode.
-        val qaTv = intent?.getBooleanExtra("jarvis_qa_tv", false) == true
+        // Persisted: the process restarts itself on first launch and the
+        // intent extra is lost, which silently flipped QA TV to mobile
+        // portrait (2026-12-15 screenshots were a phone, not a TV).
+        val qaPrefs = getSharedPreferences("jarvis_qa", Context.MODE_PRIVATE)
+        if (intent?.hasExtra("jarvis_qa_tv") == true) {
+            qaPrefs.edit()
+                .putBoolean("tv", intent.getBooleanExtra("jarvis_qa_tv", false))
+                .apply()
+        }
+        val qaTv = qaPrefs.getBoolean("tv", false)
         Log.i("nuvio", "[qa] jarvis_qa_tv=$qaTv")
         val automaticMobile = !qaTv && InterfaceMode.automaticMobile(
             uiMode == Configuration.UI_MODE_TYPE_TELEVISION,

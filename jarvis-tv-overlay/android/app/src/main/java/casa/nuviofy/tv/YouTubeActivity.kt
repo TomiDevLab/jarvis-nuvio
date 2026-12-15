@@ -17,6 +17,7 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.text.TextUtils
+import android.util.Log
 import android.view.Gravity
 import android.view.KeyEvent
 import android.view.SurfaceView
@@ -151,6 +152,39 @@ internal object JarvisUi {
         return b
     }
 
+
+    /** Ovládacie tlačidlá: TV jeden posúvateľný riadok, mobil riadky po 3
+     *  s váhami, aby žiadne tlačidlo nebolo orezané okrajom (QA 15. 12.:
+     *  "Zvuk 100 %" aj "Celá obrazovka" boli useknuté). */
+    fun controls(ctx: Context, tv: Boolean, buttons: List<Button>): View {
+        if (tv) {
+            val row = LinearLayout(ctx)
+            row.orientation = LinearLayout.HORIZONTAL
+            for (b in buttons) row.addView(b)
+            val scroll = HorizontalScrollView(ctx)
+            scroll.isHorizontalScrollBarEnabled = false
+            scroll.addView(row)
+            return scroll
+        }
+        val column = LinearLayout(ctx)
+        column.orientation = LinearLayout.VERTICAL
+        for (chunk in buttons.chunked(3)) {
+            val row = LinearLayout(ctx)
+            row.orientation = LinearLayout.HORIZONTAL
+            for (b in chunk) {
+                b.textSize = 12f
+                b.setPadding(dp(ctx, 2), dp(ctx, 8), dp(ctx, 2), dp(ctx, 8))
+                val lp = LinearLayout.LayoutParams(
+                    0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f
+                )
+                lp.setMargins(dp(ctx, 3), dp(ctx, 3), dp(ctx, 3), dp(ctx, 3))
+                row.addView(b, lp)
+            }
+            column.addView(row)
+        }
+        return column
+    }
+
     fun label(ctx: Context, text: String, sizeSp: Float, bold: Boolean, color: Int): TextView {
         val t = TextView(ctx)
         t.text = text
@@ -193,6 +227,26 @@ internal object Net {
             )
             conn.setRequestProperty("Accept", "application/json")
             conn.setRequestProperty("Accept-Language", "sk,en;q=0.8")
+            if (conn.responseCode !in 200..299) null
+            else conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+        } catch (_: Exception) {
+            null
+        } finally {
+            try { conn?.disconnect() } catch (_: Exception) { }
+        }
+    }
+
+    fun postJson(url: String, body: String, headers: Map<String, String>): String? {
+        var conn: HttpURLConnection? = null
+        return try {
+            conn = URL(url).openConnection() as HttpURLConnection
+            conn.connectTimeout = 4000
+            conn.readTimeout = 8000
+            conn.requestMethod = "POST"
+            conn.doOutput = true
+            conn.setRequestProperty("Content-Type", "application/json")
+            for ((k, v) in headers) conn.setRequestProperty(k, v)
+            conn.outputStream.use { it.write(body.toByteArray(Charsets.UTF_8)) }
             if (conn.responseCode !in 200..299) null
             else conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
         } catch (_: Exception) {
@@ -562,6 +616,102 @@ internal object YtSources {
         }
     }
 
+
+    // Priamy Innertube extraktor z zariadenia (ako LibreTube/NewPipe):
+    // verejné inštancie sú z mnohých IP bot-blokované (emulátor QA aj
+    // Music/YouTube na mobile vrátili "nepodarilo sa načítať"), kým
+    // požiadavka priamo z IP zariadenia streamy dá. Overené 15. 12. 2026
+    // curlom na 6 videách: IOS klient OK 5/6 (live UNPLAYABLE, HLS záloha
+    // z inštancií), ANDROID_VR OK 1/3, stream URL range 206.
+    private fun innertubeDetails(videoId: String, ios: Boolean): StreamInfo? {
+        val client = if (ios) JSONObject()
+            .put("clientName", "IOS").put("clientVersion", "20.10.4")
+            .put("deviceModel", "iPhone16,2").put("hl", "sk").put("gl", "SK")
+        else JSONObject()
+            .put("clientName", "ANDROID_VR").put("clientVersion", "1.65.10")
+            .put("deviceMake", "Oculus").put("deviceModel", "Quest 3")
+            .put("androidSdkVersion", 32).put("osName", "Android")
+            .put("osVersion", "12L").put("hl", "sk").put("gl", "SK")
+        val body = JSONObject()
+            .put("context", JSONObject().put("client", client))
+            .put("videoId", videoId)
+            .put("racyCheckOk", true).put("contentCheckOk", true)
+            .toString()
+        val headers = if (ios) mapOf(
+            "User-Agent" to "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_2 like Mac OS X;)",
+            "X-YouTube-Client-Name" to "5",
+            "X-YouTube-Client-Version" to "20.10.4"
+        ) else mapOf(
+            "User-Agent" to "com.google.android.apps.youtube.vr.oculus/1.65.10 (Linux; U; Android 12L) gzip",
+            "X-YouTube-Client-Name" to "28",
+            "X-YouTube-Client-Version" to "1.65.10"
+        )
+        val resp = Net.postJson(
+            "https://www.youtube.com/youtubei/v1/player?prettyPrint=false",
+            body, headers
+        ) ?: return null
+        return try {
+            val o = JSONObject(resp)
+            if (o.optJSONObject("playabilityStatus")?.optString("status") != "OK") {
+                return null
+            }
+            val sd = o.optJSONObject("streamingData") ?: return null
+            var progressive = ""
+            var bestProg = -1
+            val fmts = sd.optJSONArray("formats")
+            if (fmts != null) for (i in 0 until fmts.length()) {
+                val f = fmts.optJSONObject(i) ?: continue
+                val url = clean(f.optString("url"))
+                val h = f.optInt("height", 0)
+                if (url.isNotEmpty() && h > bestProg) { bestProg = h; progressive = url }
+            }
+            var audio = ""; var bestBr = -1L
+            var videoOnly = ""; var bestVoH = -1; var bestVoScore = -1
+            val af = sd.optJSONArray("adaptiveFormats")
+            if (af != null) for (i in 0 until af.length()) {
+                val f = af.optJSONObject(i) ?: continue
+                val url = clean(f.optString("url"))
+                if (url.isEmpty()) continue
+                val mime = f.optString("mimeType")
+                if (mime.startsWith("audio")) {
+                    var br = f.optLong("bitrate", 0L)
+                    if (mime.contains("mp4")) br += 1_000_000L
+                    if (br > bestBr) { bestBr = br; audio = url }
+                } else if (mime.startsWith("video")) {
+                    val h = f.optInt("height", 0)
+                    if (h !in 1..1080) continue
+                    var score = h * 10
+                    if (mime.contains("avc1")) score += 5
+                    else if (mime.contains("vp9")) score += 2
+                    if (score > bestVoScore) {
+                        bestVoScore = score; bestVoH = h; videoOnly = url
+                    }
+                }
+            }
+            val hls = clean(sd.optString("hlsManifestUrl"))
+            val vd = o.optJSONObject("videoDetails")
+            val live = vd?.optBoolean("isLive", false) == true
+            if (progressive.isEmpty() && audio.isEmpty() &&
+                videoOnly.isEmpty() && hls.isEmpty()
+            ) null else StreamInfo(
+                progressiveUrl = progressive,
+                audioUrl = audio,
+                videoOnlyUrl = videoOnly,
+                hlsUrl = hls,
+                title = clean(vd?.optString("title") ?: ""),
+                author = clean(vd?.optString("author") ?: ""),
+                authorId = clean(vd?.optString("channelId") ?: ""),
+                lengthSec = (vd?.optString("lengthSeconds")?.toIntOrNull() ?: 0)
+                    .coerceAtLeast(0),
+                audioBitrate = if (audio.isEmpty()) 0L else bestBr,
+                videoHeight = bestVoH.coerceAtLeast(0),
+                isLive = live
+            )
+        } catch (_: Exception) {
+            null
+        }
+    }
+
     /**
      * Spýta sa všetkých zdrojov paralelne a spojí najlepšie časti
      * (progresívny z Piped + audio/video-only z Invidious). Skončí skôr,
@@ -582,14 +732,16 @@ internal object YtSources {
     }
 
     private fun detailsRound(videoId: String): StreamInfo? {
-        val futures = sources.map { s ->
+        val tasks = ArrayList<() -> StreamInfo?>()
+        tasks.add { innertubeDetails(videoId, ios = true) }
+        tasks.add { innertubeDetails(videoId, ios = false) }
+        for (s in sources) tasks.add {
+            if (s.piped) pipedDetails(s.base, videoId)
+            else invDetails(s.base, videoId)
+        }
+        val futures = tasks.map { t ->
             pool.submit(Callable<StreamInfo?> {
-                try {
-                    if (s.piped) pipedDetails(s.base, videoId)
-                    else invDetails(s.base, videoId)
-                } catch (_: Exception) {
-                    null
-                }
+                try { t() } catch (_: Exception) { null }
             })
         }
         val started = System.currentTimeMillis()
@@ -1022,6 +1174,10 @@ class YouTubeActivity : Activity() {
         tv = JarvisUi.isTv(this)
         buildUi()
         showSection("Domov")
+        // QA deeplink: am start -n .../YouTubeActivity --es jarvis_qa_video <id>
+        intent?.getStringExtra("jarvis_qa_video")?.takeIf { it.isNotEmpty() }?.let { id ->
+            playVideo(YtVideo(id, "QA video", "", "", 0, "", 0L, false))
+        }
     }
 
     // ---------- UI ----------
@@ -1213,51 +1369,47 @@ class YouTubeActivity : Activity() {
         seekRow.addView(timeView)
         belowPlayer.addView(seekRow)
 
-        val controls = LinearLayout(this)
-        controls.orientation = LinearLayout.HORIZONTAL
+        val controlButtons = ArrayList<Button>()
         playBtn = JarvisUi.button(this, "Pauza", tv)
         playBtn.setOnClickListener { togglePlay() }
-        controls.addView(playBtn)
+        controlButtons.add(playBtn)
         val back10 = JarvisUi.button(this, "−10 s", tv)
         back10.setOnClickListener { seekBy(-10_000) }
-        controls.addView(back10)
+        controlButtons.add(back10)
         val fwd10 = JarvisUi.button(this, "+10 s", tv)
         fwd10.setOnClickListener { seekBy(10_000) }
-        controls.addView(fwd10)
+        controlButtons.add(fwd10)
         val fsBtn = JarvisUi.button(this, "Celá obrazovka", tv)
         fsBtn.setOnClickListener { setFullscreen(!fullscreen) }
-        controls.addView(fsBtn)
+        controlButtons.add(fsBtn)
         volumeBtn = JarvisUi.button(this, "Zvuk 100 %", tv)
         volumeBtn.setOnClickListener {
             volumeBtn.text = "Zvuk ${boost.cycle()} %"
         }
-        controls.addView(volumeBtn)
+        controlButtons.add(volumeBtn)
         likeBtn = JarvisUi.button(this, "Páči sa", tv)
         likeBtn.setOnClickListener { setLike(1) }
-        controls.addView(likeBtn)
+        controlButtons.add(likeBtn)
         dislikeBtn = JarvisUi.button(this, "Nepáči sa", tv)
         dislikeBtn.setOnClickListener { setLike(-1) }
-        controls.addView(dislikeBtn)
+        controlButtons.add(dislikeBtn)
         subBtn = JarvisUi.button(this, "Odoberať", tv)
         subBtn.setOnClickListener { toggleSubscribe() }
-        controls.addView(subBtn)
+        controlButtons.add(subBtn)
         playlistBtn = JarvisUi.button(this, "+ Playlist", tv)
         playlistBtn.setOnClickListener { togglePlaylist() }
-        controls.addView(playlistBtn)
+        controlButtons.add(playlistBtn)
         val commentsBtn = JarvisUi.button(this, "Komentáre", tv)
         commentsBtn.setOnClickListener {
             commentsVisible = !commentsVisible
             commentsColumn.visibility = if (commentsVisible) View.VISIBLE else View.GONE
         }
-        controls.addView(commentsBtn)
+        controlButtons.add(commentsBtn)
         retryBtn = JarvisUi.button(this, "Skúsiť znova", tv)
         retryBtn.visibility = View.GONE
         retryBtn.setOnClickListener { current?.let { playVideo(it) } }
-        controls.addView(retryBtn)
-        val controlsScroll = HorizontalScrollView(this)
-        controlsScroll.isHorizontalScrollBarEnabled = false
-        controlsScroll.addView(controls)
-        belowPlayer.addView(controlsScroll)
+        controlButtons.add(retryBtn)
+        belowPlayer.addView(JarvisUi.controls(this, tv, controlButtons))
 
         val commentsTitle = JarvisUi.label(this, "Komentáre", 17f, true, JarvisUi.TEXT)
         commentsTitle.setPadding(0, JarvisUi.dp(this, 14), 0, JarvisUi.dp(this, 6))
@@ -1495,6 +1647,7 @@ class YouTubeActivity : Activity() {
 
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 playBtn.text = if (isPlaying) "Pauza" else "Prehrať"
+                Log.i("jarvis-yt", "playing=$isPlaying id=${current?.id} pos=${p.currentPosition}")
             }
 
             override fun onAudioSessionIdChanged(audioSessionId: Int) {

@@ -278,7 +278,7 @@ class MusicActivity : Activity() {
             val b = JarvisUi.button(this, label, tv)
             b.setOnClickListener { setMode(m) }
             modeButtons[m] = b
-            modeRow.addView(b)
+            if (tv) modeRow.addView(b) else modeRow.addView(b, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         }
         column.addView(modeRow)
 
@@ -309,37 +309,33 @@ class MusicActivity : Activity() {
         seekRow.addView(timeView)
         column.addView(seekRow)
 
-        val controls = LinearLayout(this)
-        controls.orientation = LinearLayout.HORIZONTAL
+        val controlButtons = ArrayList<Button>()
         val prevBtn = JarvisUi.button(this, "Predchádzajúca", tv)
         prevBtn.setOnClickListener { playRelative(-1) }
-        controls.addView(prevBtn)
+        controlButtons.add(prevBtn)
         playBtn = JarvisUi.button(this, "Pauza", tv)
         playBtn.setOnClickListener { togglePlay() }
-        controls.addView(playBtn)
+        controlButtons.add(playBtn)
         val nextBtn = JarvisUi.button(this, "Ďalšia", tv)
         nextBtn.setOnClickListener { playRelative(1) }
-        controls.addView(nextBtn)
+        controlButtons.add(nextBtn)
         volumeBtn = JarvisUi.button(this, "Zvuk 100 %", tv)
         volumeBtn.setOnClickListener { volumeBtn.text = "Zvuk ${boost.cycle()} %" }
-        controls.addView(volumeBtn)
+        controlButtons.add(volumeBtn)
         playlistBtn = JarvisUi.button(this, "+ Playlist", tv)
         playlistBtn.setOnClickListener {
             val v = current ?: return@setOnClickListener
             LocalJson.toggle(prefs, "playlist", v)
             refreshPlaylistBtn()
         }
-        controls.addView(playlistBtn)
+        controlButtons.add(playlistBtn)
         retryBtn = JarvisUi.button(this, "Skúsiť znova", tv)
         retryBtn.visibility = View.GONE
         retryBtn.setOnClickListener {
             if (queueIndex in queue.indices) playAt(queueIndex)
         }
-        controls.addView(retryBtn)
-        val controlsScroll = HorizontalScrollView(this)
-        controlsScroll.isHorizontalScrollBarEnabled = false
-        controlsScroll.addView(controls)
-        column.addView(controlsScroll)
+        controlButtons.add(retryBtn)
+        column.addView(JarvisUi.controls(this, tv, controlButtons))
 
         playerScroll = ScrollView(this)
         playerScroll.addView(column)

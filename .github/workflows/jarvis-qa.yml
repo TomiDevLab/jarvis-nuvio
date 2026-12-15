@@ -43,48 +43,8 @@ jobs:
           base64 -d jarvis-assets/ic_launcher.png.b64 > android/app/src/main/res/mipmap-nodpi/ic_launcher.png
           base64 -d jarvis-assets/banner.png.b64 > android/app/src/main/res/drawable-nodpi/banner.png
           rm -rf upstream-src overlay-repo jarvis-assets
-          # Jarvis branding in Settings: same step as jarvis-tv-build.yml
-          # (user-visible "Nuviofy" -> "Jarvis" in settings strings and the
-          # matching idioma*.h lines; identifiers/comments untouched).
-          python3 - <<'PY'
-          import pathlib, re
-          root = pathlib.Path('src')
-          STR = re.compile(r'"(?:\\.|[^"\\])*"')
-          def quoted(s):
-              n = 0
-              def rep(m):
-                  nonlocal n
-                  n += m.group(0).count('Nuviofy')
-                  return m.group(0).replace('Nuviofy', 'Jarvis')
-              return STR.sub(rep, s), n
-          total = 0
-          for name in ('ajustes.c', 'ajustes_ux_previa.inc',
-                       'ajustes_ux_cenas_casa.inc', 'apoio.c'):
-              p = root / name
-              s, n = quoted(p.read_text()); p.write_text(s); total += n
-              print('brand', name, n)
-          markers = ('curadoria do Nuviofy', 'Cinema ou Nuviofy.',
-                     'maiores. Nuviofy:', 'desenvolvimento do Nuviofy,')
-          for p in sorted(root.glob('idioma*.h')):
-              lines = p.read_text().split('\n'); changed = []
-              for i, line in enumerate(lines):
-                  if any(m in line for m in markers):
-                      lines[i], n = quoted(line); total += n; changed.append(i)
-              if not changed:
-                  continue
-              if p.name == 'idioma_tab.h':
-                  def key(line):
-                      m = STR.search(line)
-                      return m.group(0)[1:-1] if m else ''
-                  for i in changed:
-                      prev = next((key(lines[j]) for j in range(i - 1, -1, -1)
-                                   if STR.search(lines[j])), '')
-                      nxt = next((key(lines[j]) for j in range(i + 1, len(lines))
-                                  if STR.search(lines[j])), '')
-                      assert prev < key(lines[i]) < nxt, (i, key(lines[i]))
-              p.write_text('\n'.join(lines))
-          print('brand total', total)
-          PY
+          # Jarvis branding: visible Nuviofy -> Jarvis (attribution kept).
+          python3 tools/brand.py
           python3 - <<'PY'
           import pathlib
           p = pathlib.Path('tools/android.sh'); s = p.read_text()

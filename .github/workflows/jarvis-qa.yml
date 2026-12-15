@@ -130,7 +130,14 @@ jobs:
           set -euo pipefail
           cp ./jarvis-fork.jks "$RUNNER_TEMP/jarvis-tv-release.keystore"
           export NUVIO_KEYSTORE="$RUNNER_TEMP/jarvis-tv-release.keystore"
+          set +e
           tools/android.sh --release-only 2>&1 | tee build.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            grep -E "^e: |error:|FAILED|UNALIGNED|INVALID|android.sh:" build.log | head -40 | while IFS= read -r line; do echo "::error::${line:0:400}"; done
+            { echo "## QA build failure (last 120 lines)"; echo '```'; tail -120 build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$rc" -eq 0 ] || exit "$rc"
           ls -lh build/android/*.apk
           mkdir -p qa-dist
           cp build/android/Nuvio-*-android-lite-x86_64.apk qa-dist/JarvisTV-x86_64-qa.apk

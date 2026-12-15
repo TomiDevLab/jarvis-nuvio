@@ -355,7 +355,7 @@ jobs:
       - name: Download APK artifacts
         uses: actions/download-artifact@v4
         with:
-          pattern: jarvis-tv-*
+          pattern: jarvis-tv-2*
           path: dist
           merge-multiple: true
 

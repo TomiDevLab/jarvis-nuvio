@@ -764,10 +764,50 @@ void menu_desenhar(Uint32 agora) {
   menu_desenharCorpo_(agora);
   gfx_escala_sair(ant);
 }
-static void menu_desenharCorpo_(Uint32 agora) {
+
+// Jarvis mobile: always-visible bottom navigation (portrait phones). The
+// upstream mobile menu only appears after an edge swipe, so on a phone there
+// were no visible menu buttons at all. Tap chooses the destination directly.
+static void ponteiroBaixo(int i, int b) {
+  (void)b;
+  if (i < 0 || i >= MENU_N) return;
+  linha = i;
+  escolher();
+}
+static int menuMobileRetrato(void) {
 #ifdef NV_TOUCH_UI
-  if (layout_modo_mobile() && !aberto && !ponteiro_borda_registrada()) return;
+  return layout_modo_mobile() && NV_TELA_H > NV_TELA_W;
+#else
+  return 0;
 #endif
+}
+static void menuBaixoDesenhar(void) {
+  static const int itens[7] = { MENU_INICIO, MENU_FILMES, MENU_SERIES, MENU_GUIA,
+                                MENU_MUSIC, MENU_YOUTUBE, MENU_AJUSTES };
+  float h = MK(118.0f), y = NV_TELA_H - h, w = NV_TELA_W / 7.0f;
+  float ar, ag, ab;
+  ajustes_acento(&ar, &ag, &ab);
+  gfx_cor((GfxRect){ 0, y, NV_TELA_W, h }, 0.0f, 0.05f, 0.05f, 0.07f, 0.96f);
+  gfx_cor((GfxRect){ 0, y, NV_TELA_W, MK(2.0f) }, 0.0f, 1, 1, 1, 0.14f);
+  for (int k = 0; k < 7; k++) {
+    int i = itens[k], atual = (i == destino);
+    float cx = w * (k + 0.5f);
+    if (atual)
+      gfx_cor((GfxRect){ w * k + MK(8.0f), y + MK(10.0f), w - MK(16.0f), h - MK(20.0f) },
+              0.22f, ar, ag, ab, 0.30f);
+    iconeTraco(i, cx, y + MK(42.0f), MK(44.0f),
+               atual ? 1.0f : 0.82f, atual ? 1.0f : 0.82f, atual ? 1.0f : 0.86f, 1.0f);
+    { TxtLinha l = txt_linha_corta(TXT_CAPTION2, ROTULOS[i],
+                                   atual ? 255 : 210, atual ? 255 : 210,
+                                   atual ? 255 : 216, 255, w - MK(10.0f));
+      txt_desenhar_alpha(l, cx - l.w * 0.5f, y + h - MK(42.0f), 1.0f); }
+    if (ponteiro_ativo())
+      ponteiro_alvo(w * k, y, w, h, ponteiroBaixo, NULL, i, 0);
+  }
+}
+
+static void menu_desenharCorpo_(Uint32 agora) {
+  if (menuMobileRetrato() && !aberto) { menuBaixoDesenhar(); return; }
   (void)agora;
   if (tvAtivo()) { tvDesenhar(); return; }
   if (topo()) { topoDesenhar(); return; }

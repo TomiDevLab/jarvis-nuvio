@@ -729,14 +729,17 @@ internal object YtSources {
     fun details(videoId: String): StreamInfo? {
         val started = System.currentTimeMillis()
         val first = detailsRound(videoId)
-        if (first != null) return first
+        if (first != null && first.hlsUrl.isNotEmpty()) return first
+        if (first != null && System.currentTimeMillis() - started > 7000) {
+            val second = detailsRound(videoId)
+            return if (second != null && second.hlsUrl.isNotEmpty()) second else first
+        }
         // Jediný funkčný zdroj pre necacheované video (Invidious) občas
         // vráti 200 bez formátov a Piped je bot-blokovaný (500) – bez
         // opakovania to skončilo „Video/Skladbu sa nepodarilo načítať“,
         // hoci druhý pokus (overené curlom) streamy vráti. Opakuj len
         // raz a len ak prvé kolo neskončilo dlhým timeoutom.
-        if (System.currentTimeMillis() - started > 7000) return null
-        return detailsRound(videoId)
+        return detailsRound(videoId) ?: first
     }
 
     private fun detailsRound(videoId: String): StreamInfo? {

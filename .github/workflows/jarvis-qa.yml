@@ -170,7 +170,7 @@ jobs:
           ffmpeg -y -v error -f lavfi -i testsrc2=size=1280x720:rate=15:duration=180 -f lavfi -i sine=frequency=440:duration=180 -c:v libx264 -preset ultrafast -pix_fmt yuv420p -c:a aac -shortest qa-dist/qa/test-addon/qa-720.mp4
           cp qa-dist/qa/test-addon/qa-720.mp4 qa-dist/qa/test-addon/qa-1080.mp4
           cp qa-dist/qa/test-addon/qa-720.mp4 qa-dist/qa/test-addon/qa-480.mp4
-          nohup python3 -m http.server 8931 --directory qa-dist/qa/test-addon > /tmp/test-addon.log 2>&1 &
+          nohup python3 -c "from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler; ThreadingHTTPServer(('0.0.0.0',8931),lambda *a,**k: SimpleHTTPRequestHandler(*a,directory='qa-dist/qa/test-addon',**k)).serve_forever()" > /tmp/test-addon.log 2>&1 &
           sleep 1; curl -fsS http://127.0.0.1:8931/manifest.json
       - name: Run QA on emulator
         uses: reactivecircus/android-emulator-runner@v2

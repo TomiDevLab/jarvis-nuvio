@@ -180,7 +180,7 @@ jobs:
           profile: ${{ matrix.profile }}
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: bash qa-dist/qa/qa.sh ${{ matrix.mode }} qa-dist/JarvisTV-x86_64-qa.apk qa-shots-${{ matrix.mode }}
+          script: bash qa-dist/qa/qa.sh ${{ matrix.mode }} qa-dist/JarvisTV-x86_64-qa.apk $GITHUB_WORKSPACE/qa-shots-${{ matrix.mode }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -194,12 +194,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -u
-          cd qa-shots-${{ matrix.mode }} || exit 0
+          set -ux
+          ls -la; find . -maxdepth 3 -name log.txt | head
+          cd qa-shots-${{ matrix.mode }}
           git init -q -b qa-shots-${{ matrix.mode }}
           git config user.name "Jarvis QA"
           git config user.email "qa@localhost"
           git add -A
-          git commit -qm "QA ${{ matrix.mode }} run ${{ github.run_id }} sha ${{ github.sha }}" || exit 0
+          git commit -qm "QA ${{ matrix.mode }} run ${{ github.run_id }} sha ${{ github.sha }}"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" \
             "qa-shots-${{ matrix.mode }}:qa-shots-${{ matrix.mode }}"

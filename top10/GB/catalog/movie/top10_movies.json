@@ -85,6 +85,23 @@
    "runtime": "134 min"
   },
   {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.justwatch.com/poster/312362420/s332/dune-part-two.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/dune-part-two.jpg",
+   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
+  },
+  {
    "id": "tt0103074",
    "type": "movie",
    "name": "Thelma & Louise",
@@ -120,21 +137,21 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt15239678",
+   "id": "tt22084616",
    "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.justwatch.com/poster/312362420/s332/dune-part-two.jpg",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.justwatch.com/poster/347907260/s332/spider-man-brand-new-day.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/dune-part-two.jpg",
-   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/348616294/s1920/spider-man-brand-new-day.jpg",
+   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
    "genres": [
     "Akčný",
-    "Dráma",
+    "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "167 min"
+   "runtime": "145 min"
   },
   {
    "id": "tt10545296",
@@ -151,22 +168,6 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.justwatch.com/poster/347907260/s332/spider-man-brand-new-day.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348616294/s1920/spider-man-brand-new-day.jpg",
-   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Sci-Fi"
-   ],
-   "runtime": "145 min"
   }
  ]
 }

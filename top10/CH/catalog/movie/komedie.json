@@ -18,24 +18,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt28996126",
-   "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "89 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Warrior Kid",
@@ -70,6 +52,24 @@
     "Romantický"
    ],
    "runtime": "107 min"
+  },
+  {
+   "id": "tt28996126",
+   "type": "movie",
+   "name": "Nobody 2",
+   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
+   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "89 min"
   },
   {
    "id": "tt6611324",
@@ -160,6 +160,22 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Kevin - Allein zu Haus",
+   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
+   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt7131622",
    "type": "movie",
    "name": "Once Upon a Time In... Hollywood",
@@ -176,22 +192,6 @@
     "Thriller"
    ],
    "runtime": "162 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Kevin - Allein zu Haus",
-   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
-   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt4357198",
@@ -246,21 +246,22 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt28607951",
+   "id": "tt33071426",
    "type": "movie",
-   "name": "Anora",
-   "poster": "https://images.justwatch.com/poster/324493218/s332/anora.jpg",
+   "name": "The Drama",
+   "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326396997/s1920/anora.jpg",
-   "description": "Die selbstbewusste Anora, eine junge Stripperin aus Brooklyn, erhält die Chance auf einen Ausstieg, als sie Ivan, den Sohn eines Oligarchen, kennenlernt und ihn kurze Zeit später spontan in Las Vegas heiratet. Als die Nachricht Russland erreicht, ist ihr Traum von einer besseren Zukunft jedoch in Gefahr: Ivans Eltern reisen nach New York, um die Ehe zu annullieren.\n\nRegisseur Sean Baker (The Florida Project) erzählt mit ANORA eine bewegende Geschichte voller Lebenslust und pointiertem Humor, die bei den 77. Filmfestspielen in Cannes die Goldene Palme als bester Film gewann.\n\nVon den schummrigen Sex-Clubs voll unerfüllter Träume bis zu den luxuriösen Appartements russischer Milliardäre: ANORA ist eine wilde Odyssee durch die Gegensätze der Gegenwart und kontrastreichen Genres, zwischen denen die Außenseiter des Lebens ihren persönlichen Silberstreif am Horizont entdecken.\n\nDie titelgebende Hauptrolle übernimmt Mikey Madison (Once Upon A Time in … Hollywood). Mark Eydelshteyn (The Land of Sasha), Yura Borisov (Abteil Nr. 6), Karren Karagulian (Red Rocket) und Vache Tovmasyan (Lost and Found in Armenia) komplettieren den Cast der preisgekrönten Tragikomödie.\n\nNeben Sean Baker zeichnen Alex Coco (Red Rocket) und Samantha Quan (Red Rocket) für die Produktion von ANORA verantwortlich. Als Ausführende Produzent*innen ergänzen Ken Meyer (Dog – Das Glück hat vier Pfoten), Clay Pecorin (Parachute), Glen Basner (Treasure – Familie ist ein fremdes Land), Alison Cohen (Promising Young Woman) und Milan Popelka (The Outfit – Verbrechen nach Maß) das Team.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
+   "description": "Emma und Charlie sind bereit, ihre Beziehung offiziell zu machen: Ihre Hochzeit steht kurz bevor. Sie feilen an ihren Gelübden, der Termin für ein Test-Fotoshooting steht, die D-Jane ist gebucht. Alles läuft nach Plan. Bei einem letzten Probeessen mit der angehenden Trauzeugin und ihrem Ehemann lassen sie sich auf ein verhängnisvolles Spiel ein: Alle vier sollen die schlimmste Sache offenbaren, die sie in ihrem bisherigen Leben verbrochen haben. Emmas Beichte schockiert die Anwesenden – und löst eine Kette chaotischer Ereignisse aus. Obwohl Charlie versucht, Verständnis für Emmas Geständnis aufzubringen, steht die Beziehung kurz vor der Trauung plötzlich vor dem Aus. Doch was ist Emmas grosses Geheimnis?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
     "Komédia",
+    "Krimi",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "139 min"
+   "runtime": "106 min"
   }
  ]
 }

@@ -19,24 +19,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "51 min"
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson a bohovia Olympu",
@@ -54,6 +36,24 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt7631058",
@@ -159,6 +159,24 @@
    "runtime": "58 min"
   },
   {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Bratstvo neohrozených",
+   "poster": "https://images.justwatch.com/poster/340856535/s332/bratstvo-neohrozenych.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176597110/s1920/bratstvo-neohrozenych.jpg",
+   "description": "Príbeh o druhej svetovej vojne. Od vstupu amerických vojsk na európske bojisko, cez významné Vylodenie v Normandii, Bastogne, smrť Adolfa Hitlera až po bezpodmienečnú kapituláciu Japonska. Seriál je obohatený výpoveďami účastníkov druhej svetovej vojny.",
+   "releaseInfo": "2001",
+   "imdbRating": 9.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Vojnový"
+   ],
+   "runtime": "59 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -194,24 +212,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt0185906",
-   "type": "series",
-   "name": "Bratstvo neohrozených",
-   "poster": "https://images.justwatch.com/poster/340856535/s332/bratstvo-neohrozenych.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176597110/s1920/bratstvo-neohrozenych.jpg",
-   "description": "Príbeh o druhej svetovej vojne. Od vstupu amerických vojsk na európske bojisko, cez významné Vylodenie v Normandii, Bastogne, smrť Adolfa Hitlera až po bezpodmienečnú kapituláciu Japonska. Seriál je obohatený výpoveďami účastníkov druhej svetovej vojny.",
-   "releaseInfo": "2001",
-   "imdbRating": 9.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Vojnový"
-   ],
-   "runtime": "59 min"
-  },
-  {
    "id": "tt0436992",
    "type": "series",
    "name": "Pán času",
@@ -229,38 +229,41 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt10857160",
+   "id": "tt1520211",
    "type": "series",
-   "name": "She-Hulk: Neuveriteľná právnička",
-   "poster": "https://images.justwatch.com/poster/298218934/s332/she-hulk-neuveritelna-pravnicka.jpg",
+   "name": "Walking Dead",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300528937/s1920/she-hulk-neuveritelna-pravnicka.jpg",
-   "description": "V seriáli She-Hulk: Neuveriteľná právnička od štúdia Marvel musí Jennifer Waltersová - právnička zaoberajúca sa právnymi prípadmi spojenými so superľuďmi - žiť komplikovaným životom single ženy po tridsiatke, ktorá je zhodou náhod tiež zelená, dvojmetrová a supersilná obryňa.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.2,
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt1190634",
+   "type": "series",
+   "name": "The Boys",
+   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
+   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.5,
    "genres": [
     "Akčný",
     "Komédia",
-    "Dráma",
+    "Krimi",
     "Sci-Fi"
    ],
-   "runtime": "32 min"
-  },
-  {
-   "id": "tt2261391",
-   "type": "series",
-   "name": "Chicagskí hasiči",
-   "poster": "https://images.justwatch.com/poster/355375742/s332/chicago-fire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355375744/s1920/chicago-fire.jpg",
-   "description": "Chicago Fire nás zavedie na 51. hasičskú stanicu k elitnej požiarnej, záchranné a zdravotnícke jednotke. Ukazuje povolanie, ktoré je neuveriteľne nebezpečné, vyčerpávajúce a stresujúce, ale tiež naplňujúce a vzrušujúce. Žiadny stereotyp tu nenájdete. Hrdinovia z 51. smerujú do miest, odkiaľ ostatný utekajú. Napriek všetkým rozdielom, rozporom či osobným antipatiám sa v profesionálnom živote tento tím snaží čeliť situáciám spojeným so životom a smrťou ako rodina.",
-   "releaseInfo": "2012",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma"
-   ],
-   "runtime": "42 min"
+   "runtime": "62 min"
   }
  ]
 }

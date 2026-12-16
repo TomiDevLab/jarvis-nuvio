@@ -39,23 +39,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter und der Stein der Weisen",
-   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "152 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -72,6 +55,23 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter und der Stein der Weisen",
+   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "152 min"
   },
   {
    "id": "tt0314331",
@@ -99,7 +99,7 @@
    "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
    "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
    "releaseInfo": "2026",
-   "imdbRating": 8.5,
+   "imdbRating": 8.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -142,26 +142,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "108 min"
-  },
-  {
    "id": "tt26743210",
    "type": "movie",
    "name": "Drachenzähmen leicht gemacht",
@@ -199,22 +179,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -231,6 +195,42 @@
     "Romantický"
    ],
    "runtime": "86 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt3416532",
+   "type": "movie",
+   "name": "Sieben Minuten nach Mitternacht",
+   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
+   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
+   "releaseInfo": "2016",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt0058536",
@@ -253,23 +253,21 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt32565993",
+   "id": "tt3850590",
    "type": "movie",
-   "name": "Glennkill: Ein Schafskrimi",
-   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
+   "name": "Krampus",
+   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
-   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
+   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
    "genres": [
-    "Akčný",
-    "Animovaný",
     "Komédia",
-    "Rodinný",
-    "Thriller"
+    "Fantasy",
+    "Horor"
    ],
-   "runtime": "109 min"
+   "runtime": "98 min"
   }
  ]
 }

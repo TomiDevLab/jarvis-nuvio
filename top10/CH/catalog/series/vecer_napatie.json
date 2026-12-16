@@ -70,23 +70,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt17491088",
-   "type": "series",
-   "name": "Diplomatische Beziehungen",
-   "poster": "https://images.justwatch.com/poster/338464501/s332/the-diplomat.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355789186/s1920/the-diplomat.jpg",
-   "description": "Inmitten einer globalen Krise muss eine US-Diplomatin ihren Job als Botschafterin im Vereinigten Königreich sowie ihre angespannte Ehe mit einem Starpolitiker meistern.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Vojnový"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt8690918",
    "type": "series",
    "name": "Resident Alien",
@@ -102,6 +85,24 @@
     "Sci-Fi"
    ],
    "runtime": "44 min"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.justwatch.com/poster/358081280/s332/Only-Murders-in-the-Building.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335510971/s1920/Only-Murders-in-the-Building.jpg",
+   "description": "Drei Fremde, die eine Obsession für wahre Verbrechen teilen, finden sich plötzlich in einem solchen wieder, als sie dem mysteriösen Tod eines Nachbarn in ihrem New Yorker Wohnhaus nachgehen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "35 min"
   },
   {
    "id": "tt9813792",

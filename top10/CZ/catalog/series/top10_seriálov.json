@@ -122,6 +122,22 @@
    "runtime": "55 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall: Svět mezi námi",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "Ruby se stane svědkem bulvární události na soukromé škole Maxton Hall. Arogantní dědic milionáře, James Beaufort, musí rychle vyřešit, jak charismatickou, inteligentní studentku umlčet. Jejich hádka zároveň zažehne i jiskru.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson a Olympané",
@@ -155,22 +171,6 @@
     "Dokumentárny"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall: Svět mezi námi",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "Ruby se stane svědkem bulvární události na soukromé škole Maxton Hall. Arogantní dědic milionáře, James Beaufort, musí rychle vyřešit, jak charismatickou, inteligentní studentku umlčet. Jejich hádka zároveň zažehne i jiskru.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
   }
  ]
 }

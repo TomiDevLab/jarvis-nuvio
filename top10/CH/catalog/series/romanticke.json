@@ -54,21 +54,20 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt1442437",
+   "id": "tt0330251",
    "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "name": "The L Word - Wenn Frauen Frauen lieben",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
+   "description": "Vier Jahre nachdem der Fernsehsender Showtime schwule Männer zum Dreh- und Angelpunkt seiner Serie \"Queer as Folk\" machte, war es Zeit für eine kleine Wende durch L Word. Dieses Drama, das sich mit einer stark verwurzelten Gruppe von Lesben in Los Angeles beschäftigt, war sowohl in Sachen Stil als auch Inhalt weit von seinem männlichen Arbeiterklasse-Gegenstück entfernt. Während die Männer von \"Queer as Folk\" ein tolles, wenn auch melodramatisches Leben in einer Mittelklasse-Gegend von Pittsburgh führten, waren die Frauen von L Word im sonnigen Kalifornien zuhause, mit all ihren beeindruckenden Häusern, erfolgreichen Jobs und sexy Klamotten. Jedoch orientierte sich L Word eher an den täglichen Dramen von Serien wie Die besten Jahre als an den Seifenoper-Schemata von \"Queer as Folk\", und das Resultat war überraschend emotional und effektiv – passend durchgestylt, aber nie übertrieben.",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "21 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt3006802",
@@ -88,20 +87,21 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0330251",
+   "id": "tt1442437",
    "type": "series",
-   "name": "The L Word - Wenn Frauen Frauen lieben",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
-   "description": "Vier Jahre nachdem der Fernsehsender Showtime schwule Männer zum Dreh- und Angelpunkt seiner Serie \"Queer as Folk\" machte, war es Zeit für eine kleine Wende durch L Word. Dieses Drama, das sich mit einer stark verwurzelten Gruppe von Lesben in Los Angeles beschäftigt, war sowohl in Sachen Stil als auch Inhalt weit von seinem männlichen Arbeiterklasse-Gegenstück entfernt. Während die Männer von \"Queer as Folk\" ein tolles, wenn auch melodramatisches Leben in einer Mittelklasse-Gegend von Pittsburgh führten, waren die Frauen von L Word im sonnigen Kalifornien zuhause, mit all ihren beeindruckenden Häusern, erfolgreichen Jobs und sexy Klamotten. Jedoch orientierte sich L Word eher an den täglichen Dramen von Serien wie Die besten Jahre als an den Seifenoper-Schemata von \"Queer as Folk\", und das Resultat war überraschend emotional und effektiv – passend durchgestylt, aber nie übertrieben.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
    "genres": [
+    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "53 min"
+   "runtime": "21 min"
   },
   {
    "id": "tt4955642",
@@ -119,6 +119,39 @@
     "Fantasy",
     "Romantický",
     "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt35495073",
+   "type": "series",
+   "name": " Heated Rivalry",
+   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
+   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Športový"
+   ],
+   "runtime": "49 min"
+  },
+  {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Friends",
+   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
+   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
    ],
    "runtime": "23 min"
   },
@@ -144,37 +177,37 @@
    "runtime": "71 min"
   },
   {
-   "id": "tt0108778",
+   "id": "tt36475261",
    "type": "series",
-   "name": "Friends",
-   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "name": "Stolz und Vorurteil",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
-   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "The Big Bang Theory",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
+   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Romantický"
    ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt35495073",
-   "type": "series",
-   "name": " Heated Rivalry",
-   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
-   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
-   ],
-   "runtime": "49 min"
+   "runtime": "20 min"
   },
   {
    "id": "tt0413573",
@@ -191,23 +224,6 @@
     "Romantický"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt36475261",
-   "type": "series",
-   "name": "Stolz und Vorurteil",
-   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
-   "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt37022512",
@@ -227,36 +243,21 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt0898266",
+   "id": "tt0410975",
    "type": "series",
-   "name": "The Big Bang Theory",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
+   "name": "Desperate Housewives",
+   "poster": "https://images.justwatch.com/poster/242812769/s332/Desperate-Housewives.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
-   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/304427249/s1920/Desperate-Housewives.jpg",
+   "description": "Die vier Freundinnen Bree, Susan, Lynette und Gabrielle leben in der beschaulichen Wysteria Lane in einer typischen Vorstadtsiedlung. Neben den alltäglichen Freuden und Nöten in der Familie werden die Frauen auch immer wieder in spannende Geschichten hineingezogen, denn hinter den Fassaden der zahlreichen Wohnzimmerfenster der Gegend verbergen sich verborgene Skandale, versteckte Geheimnisse und große Dramen.",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
    "genres": [
     "Komédia",
-    "Romantický"
-   ],
-   "runtime": "20 min"
-  },
-  {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Loïs kommt mit Max, der Liebe ihres Lebens, in Belrose an. Lane, der Entwickler von \"Campus Drivers\", der angesagtesten App auf dem Campus, ist dafür bekannt, dass er sich auf niemanden einlässt. Ihre Wege hätten sich nie kreuzen sollen. Doch manche Begegnungen verändern alles und reißen alte Wunden wieder auf. Und wenn die Liebe unerwartet aufflammt, ist nichts mehr sicher.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
     "Dráma",
     "Romantický"
    ],
-   "runtime": "40 min"
+   "runtime": "43 min"
   }
  ]
 }

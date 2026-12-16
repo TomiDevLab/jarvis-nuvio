@@ -17,22 +17,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt2044056",
    "type": "series",
    "name": "The Story of Film: An Odyssey",
@@ -48,6 +32,22 @@
     "Európsky"
    ],
    "runtime": "62 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt8907334",
@@ -85,6 +85,21 @@
    "runtime": "28 min"
   },
   {
+   "id": "tt23552982",
+   "type": "series",
+   "name": "U.S. Navy SEALs",
+   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
+   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
+   "releaseInfo": "1996",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "50 min"
+  },
+  {
    "id": "tt33745056",
    "type": "series",
    "name": "Je to Florida, človeče",
@@ -102,19 +117,21 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt23552982",
+   "id": "tt52448063",
    "type": "series",
-   "name": "U.S. Navy SEALs",
-   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
+   "name": "The Greatest",
+   "poster": "https://images.justwatch.com/poster/318907080/s332/the-greatest.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
-   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
-   "releaseInfo": "1996",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/356313828/s1920/the-greatest.jpg",
+   "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
    "genres": [
-    "Dokumentárny"
+    "Dokumentárny",
+    "Dráma",
+    "Športový"
    ],
-   "runtime": "50 min"
+   "runtime": "51 min"
   },
   {
    "id": "tt3455408",
@@ -168,6 +185,21 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt35435624",
    "type": "series",
    "name": "Surviving Black Hawk Down",
@@ -185,21 +217,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
-  },
-  {
    "id": "tt10541088",
    "type": "series",
    "name": "Clarksonova farma",
@@ -215,22 +232,6 @@
     "Reality"
    ],
    "runtime": "48 min"
-  },
-  {
-   "id": "tt48343927",
-   "type": "series",
-   "name": "The Boy Who Stole Billions",
-   "poster": "https://images.justwatch.com/poster/356245652/s332/the-boy-who-stole-billions.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356322984/s1920/the-boy-who-stole-billions.jpg",
-   "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "46 min"
   }
  ]
 }

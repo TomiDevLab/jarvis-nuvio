@@ -128,6 +128,23 @@
    "runtime": "45 min"
   },
   {
+   "id": "tt4063800",
+   "type": "series",
+   "name": "Úrad legiend",
+   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
+   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt6468322",
    "type": "series",
    "name": "Dom z papiera",
@@ -147,23 +164,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "Úrad legiend",
-   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
-   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt1606375",
    "type": "series",
    "name": "Pánstvo Downton",
@@ -179,22 +179,6 @@
     "Európsky"
    ],
    "runtime": "58 min"
-  },
-  {
-   "id": "tt4082744",
-   "type": "series",
-   "name": "Lovci pokladov",
-   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
-   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.6,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "29 min"
   },
   {
    "id": "tt0384766",
@@ -234,22 +218,39 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0118401",
+   "id": "tt4082744",
    "type": "series",
-   "name": "Vraždy v Midsomeri",
-   "poster": "https://images.justwatch.com/poster/256745077/s332/vrazdy-v-midsomeri.jpg",
+   "name": "Lovci pokladov",
+   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/178281544/s1920/vrazdy-v-midsomeri.jpg",
-   "description": "Midsomer – nádherné miesto uprostred Anglicka, kde žijú celkom mierumilovní ľudia. Avšak len do doby, kedy niekomu z nich „preskočí“ a začne vraždiť. A od toho tu je detektív šéf inšpektor Tom Barnaby a jeho spoločníci – detektív seržant Gavin Troy, detektív seržant Dan Scott a detektív Ben Jones, aby spoločnými silami prišli týmto častokrát brutálnym zločinom na koreň...",
-   "releaseInfo": "1997",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
+   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
+   "releaseInfo": "2014",
+   "imdbRating": 8.6,
    "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
+    "Komédia",
     "Európsky"
    ],
-   "runtime": "93 min"
+   "runtime": "29 min"
+  },
+  {
+   "id": "tt4179452",
+   "type": "series",
+   "name": "Posledné kráľovstvo",
+   "poster": "https://images.justwatch.com/poster/267592574/s332/the-last-kingdom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/9206595/s1920/the-last-kingdom.jpg",
+   "description": "V roku 872, keď veľa kráľovstiev na mieste dnešného Anglicka padlo do rúk Vikingov, veľké kráľovstvo Wessex zostalo samotné vo odpore pod velením kráľa Alfréda Veľkého. Uhtred, syn saského šľachtica, sa stane vďaka Vikingom sirotou a tí ho následne unesú a vychovajú medzi sebou. Donútený vybrať si medzi krajinou svojho pôvodu a ľuďmi, ktorí ho vychovali, jeho lojalita je večne testovaná.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt0758790",

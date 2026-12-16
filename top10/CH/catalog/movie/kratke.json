@@ -69,7 +69,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "94 min"
+   "runtime": "89 min"
   },
   {
    "id": "tt31195136",
@@ -87,22 +87,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt36586020",
-   "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "93 min"
   },
   {
    "id": "tt5133572",
@@ -123,21 +107,20 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0089907",
+   "id": "tt36586020",
    "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "name": "Other Mommy",
+   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
+   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.3,
    "genres": [
-    "Komédia",
     "Horor",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "91 min"
+   "runtime": "93 min"
   },
   {
    "id": "tt1020530",
@@ -176,6 +159,40 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt0089907",
+   "type": "movie",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt6953974",
+   "type": "movie",
+   "name": "Sex Weather",
+   "poster": "https://images.justwatch.com/poster/110242055/s332/Sex-Weather.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/110242059/s1920/Sex-Weather.jpg",
+   "description": "Nach einem missglückten One Night Stand mit Sydney möchte Daniel sich am nächsten Morgen am liebsten davonschleichen. Umso mehr überrascht ihn Sydneys Einladung, dass man ja noch ein wenig zusammen im Bett bleiben könne. Ein nettes Gespräch beim Kaffee führt zum intensiven Flirt und daraus entwickelt sich tatsächlich erneut Sex. Allerdings klappt es dieses Mal viel besser als in der Nacht zuvor.",
+   "releaseInfo": "2018",
+   "imdbRating": 4.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "90 min"
+  },
+  {
    "id": "tt12358104",
    "type": "movie",
    "name": "Zwei",
@@ -193,38 +210,22 @@
    "runtime": "71 min"
   },
   {
-   "id": "tt30988739",
+   "id": "tt4772188",
    "type": "movie",
-   "name": "Black Bag - Doppeltes Spiel",
-   "poster": "https://images.justwatch.com/poster/334024446/s332/black-bag.jpg",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327311134/s1920/black-bag.jpg",
-   "description": "Die legendären Geheimagenten George Woodhouse (Michael Fassbender) und seine Frau Kathryn (Cate Blanchett) stehen im Zentrum eines politischen Sturms, als Kathryn plötzlich des Landesverrats beschuldigt wird. Für George, der sowohl seiner Frau als auch seinem Land bedingungslos treu ist, beginnt ein innerer Konflikt. Während er versucht, die Wahrheit hinter den Anschuldigungen aufzudecken, muss er entscheiden, wem seine Loyalität wirklich gilt – der Frau, die er liebt, oder dem Land, dem er geschworen hat zu dienen.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
    "genres": [
-    "Dráma",
-    "Thriller",
-    "Romantický"
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt4024814",
-   "type": "movie",
-   "name": "Fucking Berlin",
-   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
-   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
-   "releaseInfo": "2016",
-   "imdbRating": 5.2,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "94 min"
+   "runtime": "85 min"
   },
   {
    "id": "tt2866360",
@@ -243,19 +244,22 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt2343713",
+   "id": "tt0105217",
    "type": "movie",
-   "name": "Sexy Baby",
-   "poster": "https://images.justwatch.com/poster/110481250/s332/sexy-baby.jpg",
+   "name": "Mein Bruder Kain",
+   "poster": "https://images.justwatch.com/poster/301254125/s332/Mein-Bruder-Kain.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345658268/s1920/sexy-baby.jpg",
-   "description": "Das digitale Zeitalter erschafft eine neue sexuelle Landschaft. Während unserer Recherche für den Film führten wir vertrauensvolle und offene Gespräche mit Jugendlichen in Schulklassen, Einkaufszentren, Nachtclubs, Studentenwohnheimen und veranstalteten sogar eine informelle Diskussionsrunde auf einer Hausparty. Dabei entdeckten wir folgende Trends bei Jugendlichen aus Kleinstädten und Metropolen: Schamhaare gelten als unattraktiv und \"ekelhaft\". Die meisten kennen jemanden, der Nacktfotos von sich per E-Mail oder SMS verschickt hat. Viele Jugendliche hatten ihren ersten Kontakt mit Sexualität, ob gewollt oder ungewollt, durch Hardcore-Pornos im Internet. Facebook bietet eine Plattform, auf der Jugendliche um \"Likes\" konkurrieren und sich ständig Gedanken darüber machen, welches Bild sie von sich präsentieren – vieles, was früher privat war, ist heute öffentlich. Und das ist nur die Spitze des Eisbergs.\r\n",
-   "releaseInfo": "2012",
-   "imdbRating": 6,
+   "background": "https://images.justwatch.com/backdrop/301254127/s1920/Mein-Bruder-Kain.jpg",
+   "description": "Vor Jahren wurde Carter Nix von seinem Vater in einer Gruppe mit vier weiteren Kindern zu Versuchszwecken mißbraucht. Als erwachsener Mann lebt er in dem Wahn, seinem Vater erneut vier Kinder sammeln zu müssen. Dabei schreckt der in zahlreiche Persönlichkeiten aufgespaltene Carter auch vor Mord, wenn es sein muß an der eigenen Ehefrau, nicht zurück. Doch dafür schickt Carter sein Alter ego Kain vor.",
+   "releaseInfo": "1992",
+   "imdbRating": 6.1,
    "genres": [
-    "Dokumentárny"
+    "Krimi",
+    "Dráma",
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "83 min"
+   "runtime": "92 min"
   }
  ]
 }

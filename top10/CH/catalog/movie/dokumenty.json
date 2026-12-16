@@ -100,22 +100,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt5618318",
-   "type": "movie",
-   "name": "Fiddlin'",
-   "poster": "https://images.justwatch.com/poster/141868813/s332/fiddlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/153881058/s1920/fiddlin.jpg",
-   "description": "Fiddlin' ist ein Dokumentarfilm aus dem Jahr 2019, der die Welt der Old-Time-Musik und des Bluegrass in den Appalachen erkundet. Der Film bietet einen intimen Einblick in die Gemeinschaften, die diese Musiktraditionen am Leben erhalten, und zeigt talentierte Musiker, die ihre Leidenschaft und ihr Können teilen.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Dokumentárny",
-    "Hudobný"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt39453404",
    "type": "movie",
    "name": "Schumacher ’94 – Die Geburt einer Legende",
@@ -132,19 +116,38 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt46060457",
+   "id": "tt12361974",
    "type": "movie",
-   "name": "The Swan: Behind the Mirror",
-   "poster": "https://images.justwatch.com/poster/355029989/s332/the-swan-behind-the-mirror.jpg",
+   "name": "Zack Snyders Justice League",
+   "poster": "https://images.justwatch.com/poster/358171759/s332/Zack-Snyders-Justice-League.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355029918/s1920/the-swan-behind-the-mirror.jpg",
-   "description": "2004, auf dem Höhepunkt des Reality-TVs: Ganz normalen Frauen wird die Chance versprochen, ihr Leben zu verändern und zu „Schwänen“ zu werden. Doch es folgen drei Monate voller Schönheitsoperationen, Isolation, zermürbender Workouts und ein Schönheitswettbewerb, dem sie nie zugestimmt hatten. Mehr als 20 Jahre später enthüllen die Frauen und die Macher der Show, was wirklich hinter dem Spiegel geschah.\n\nIn schonungslosen Interviews und mit nie dagewesenen Einblicken blickt „The Swan: Behind the Mirror“ hinter die Kulissen einer der umstrittensten Reality-Shows und auf das Leben der Frauen im Mittelpunkt. Die Frauen treffen sich wieder, um eine Erfahrung aufzuarbeiten, die sie erst aufbaute, dann zerbrach und schließlich zusammenführte. Eine Geschichte über Ruhm, Schönheit und die wilden Exzesse des Reality-TVs. „The Swan: Behind the Mirror“ ist die definitive Aufarbeitung eines kulturellen Phänomens, das man gesehen haben muss, um es zu glauben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/296454823/s1920/Zack-Snyders-Justice-League.jpg",
+   "description": "Batman und Wonder Woman stellen ein Team aus Superhelden zusammen, um die Erde vor der apokalyptischen Bedrohung durch einen mächtigen Superschurken zu retten.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.9,
    "genres": [
-    "Dokumentárny"
+    "Akčný",
+    "Dokumentárny",
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "100 min"
+   "runtime": "242 min"
+  },
+  {
+   "id": "tt5618318",
+   "type": "movie",
+   "name": "Fiddlin'",
+   "poster": "https://images.justwatch.com/poster/141868813/s332/fiddlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/153881058/s1920/fiddlin.jpg",
+   "description": "Fiddlin' ist ein Dokumentarfilm aus dem Jahr 2019, der die Welt der Old-Time-Musik und des Bluegrass in den Appalachen erkundet. Der Film bietet einen intimen Einblick in die Gemeinschaften, die diese Musiktraditionen am Leben erhalten, und zeigt talentierte Musiker, die ihre Leidenschaft und ihr Können teilen.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Dokumentárny",
+    "Hudobný"
+   ],
+   "runtime": "92 min"
   },
   {
    "id": "tt1152758",
@@ -162,6 +165,21 @@
     "Dráma"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt46060457",
+   "type": "movie",
+   "name": "The Swan: Behind the Mirror",
+   "poster": "https://images.justwatch.com/poster/355029989/s332/the-swan-behind-the-mirror.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355029918/s1920/the-swan-behind-the-mirror.jpg",
+   "description": "2004, auf dem Höhepunkt des Reality-TVs: Ganz normalen Frauen wird die Chance versprochen, ihr Leben zu verändern und zu „Schwänen“ zu werden. Doch es folgen drei Monate voller Schönheitsoperationen, Isolation, zermürbender Workouts und ein Schönheitswettbewerb, dem sie nie zugestimmt hatten. Mehr als 20 Jahre später enthüllen die Frauen und die Macher der Show, was wirklich hinter dem Spiegel geschah.\n\nIn schonungslosen Interviews und mit nie dagewesenen Einblicken blickt „The Swan: Behind the Mirror“ hinter die Kulissen einer der umstrittensten Reality-Shows und auf das Leben der Frauen im Mittelpunkt. Die Frauen treffen sich wieder, um eine Erfahrung aufzuarbeiten, die sie erst aufbaute, dann zerbrach und schließlich zusammenführte. Eine Geschichte über Ruhm, Schönheit und die wilden Exzesse des Reality-TVs. „The Swan: Behind the Mirror“ ist die definitive Aufarbeitung eines kulturellen Phänomens, das man gesehen haben muss, um es zu glauben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "100 min"
   },
   {
    "id": "tt5773986",
@@ -211,24 +229,6 @@
     "Western"
    ],
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0385752",
-   "type": "movie",
-   "name": "Der goldene Kompass",
-   "poster": "https://images.justwatch.com/poster/150179483/s332/Der-goldene-Kompass.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302111717/s1920/Der-goldene-Kompass.jpg",
-   "description": "Lyra wächst im Jordan College in Oxford auf, in einer Welt, in der jeder Mensch untrennbar mit seinem persönlichen “Dämon” verbunden ist, der ihn sein Leben lang begleitet und die Gestalt verschiedener Tiere annehmen kann. Als versucht wird, Lyras Onkel, Lord Asriel, zu vergiften und als auch noch der beste Freund des Mädchens, der Küchenjunge Roger von den “Gobblers” entführt wird, die im ganzen Land Kinder verschleppen, beginnt für Lyra eine aufregende und gefährliche Reise, die sie von Oxford über London bis in den hohen Norden führt.",
-   "releaseInfo": "2007",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "113 min"
   }
  ]
 }

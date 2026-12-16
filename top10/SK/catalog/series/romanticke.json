@@ -18,23 +18,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt26933824",
-   "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -52,22 +35,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt0108778",
    "type": "series",
    "name": "Priatelia",
@@ -82,6 +49,23 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt26933824",
+   "type": "series",
+   "name": "Nobody Wants This",
+   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
+   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "27 min"
   },
   {
    "id": "tt33546863",
@@ -101,37 +85,54 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt13366604",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
-  },
-  {
-   "id": "tt37022512",
-   "type": "series",
-   "name": "The Other Bennet Sister",
-   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
-   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "30 min"
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
+  },
+  {
+   "id": "tt41939482",
+   "type": "series",
+   "name": "Sinui Guseul",
+   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
+   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Romantický"
+   ],
+   "runtime": "72 min"
   },
   {
    "id": "tt26743760",
@@ -152,22 +153,36 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt41939482",
+   "id": "tt13366604",
    "type": "series",
-   "name": "Sinui Guseul",
-   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
-   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
+    "Komédia",
     "Romantický"
    ],
-   "runtime": "72 min"
+   "runtime": "31 min"
+  },
+  {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "Teória veľkého tresku",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
+   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "20 min"
   },
   {
    "id": "tt19800324",
@@ -185,22 +200,6 @@
     "Romantický"
    ],
    "runtime": "60 min"
-  },
-  {
-   "id": "tt0898266",
-   "type": "series",
-   "name": "Teória veľkého tresku",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
-   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "20 min"
   },
   {
    "id": "tt1567432",
@@ -223,6 +222,23 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "30 min"
+  },
+  {
    "id": "tt0413573",
    "type": "series",
    "name": "Klinika Grace",
@@ -237,26 +253,6 @@
     "Romantický"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
   }
  ]
 }

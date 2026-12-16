@@ -34,6 +34,23 @@
    "runtime": "55 min"
   },
   {
+   "id": "tt1196946",
+   "type": "series",
+   "name": "Mentalista",
+   "poster": "https://images.justwatch.com/poster/176049752/s332/mentalista.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8592169/s1920/mentalista.jpg",
+   "description": "Patrick Jane, nezávislý konzultant CBI, ma pozoruhodnú schopnosť riešiť zločiny, k čomu mu dopomáhajú jeho vynikajúce pozorovacie schopnosti. Jane je notoricky známy tým, že sa nespráva podľa protokolu, no napriek tomu je jeho rola v riešení prípadov vysoko oceňovaná jeho kolegami. Avšak agentka Teresa Lisbon odoláva zobrať Janea do svojho tímu; na jednej strane neochotne priznáva, že je užitočný, no na druhej strane jej nevyhovuje jeho teatrálnosť, narcizmus a pracovné prešľapy. Do tímu Lisbonovej patria aj agenti Kimball Cho, Wayne Rigsby a nováčik Grace Van Pelt, ktorí obdivujú jeho šarm a talent riešiť prípady napriek tomu, že ho považujú za stratený prípad.",
+   "releaseInfo": "2008",
+   "imdbRating": 8.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt18224594",
    "type": "series",
    "name": "Blade Runner 2099",
@@ -69,41 +86,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt1196946",
-   "type": "series",
-   "name": "Mentalista",
-   "poster": "https://images.justwatch.com/poster/176049752/s332/mentalista.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8592169/s1920/mentalista.jpg",
-   "description": "Patrick Jane, nezávislý konzultant CBI, ma pozoruhodnú schopnosť riešiť zločiny, k čomu mu dopomáhajú jeho vynikajúce pozorovacie schopnosti. Jane je notoricky známy tým, že sa nespráva podľa protokolu, no napriek tomu je jeho rola v riešení prípadov vysoko oceňovaná jeho kolegami. Avšak agentka Teresa Lisbon odoláva zobrať Janea do svojho tímu; na jednej strane neochotne priznáva, že je užitočný, no na druhej strane jej nevyhovuje jeho teatrálnosť, narcizmus a pracovné prešľapy. Do tímu Lisbonovej patria aj agenti Kimball Cho, Wayne Rigsby a nováčik Grace Van Pelt, ktorí obdivujú jeho šarm a talent riešiť prípady napriek tomu, že ho považujú za stratený prípad.",
-   "releaseInfo": "2008",
-   "imdbRating": 8.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "51 min"
-  },
-  {
    "id": "tt4406178",
    "type": "series",
    "name": "Pozlátený vek",
@@ -136,6 +118,24 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt9813792",

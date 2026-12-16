@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -20,21 +37,51 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt10986410",
+   "id": "tt2297757",
    "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Športový"
+    "Dokumentárny"
    ],
-   "runtime": "43 min"
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": " Community",
+   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
+   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt1442437",
@@ -54,21 +101,6 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt1439629",
-   "type": "series",
-   "name": " Community",
-   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
-   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt7587890",
    "type": "series",
    "name": "The Rookie",
@@ -85,22 +117,6 @@
     "Dráma"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
-   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt8690918",
@@ -138,24 +154,6 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt13210838",
    "type": "series",
    "name": "The Gentlemen",
@@ -173,23 +171,22 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt4955642",
+   "id": "tt33332385",
    "type": "series",
-   "name": "The Good Place",
-   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
-   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "23 min"
+   "runtime": "38 min"
   },
   {
    "id": "tt13406094",
@@ -215,7 +212,7 @@
    "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Nachdem die Karriere und die Ehe eines ehemaligen Golfprofispielers gescheitert sind, heckt dieser den Plan aus, ein 17-jähriges Golftalent zu fördern.",
+   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
    "releaseInfo": "2025",
    "imdbRating": 7.3,
    "genres": [

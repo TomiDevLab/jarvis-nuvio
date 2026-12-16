@@ -18,23 +18,6 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt0103064",
-   "type": "movie",
-   "name": "Terminátor 2: Deň zúčtovania",
-   "poster": "https://images.justwatch.com/poster/292128109/s332/terminator-2-den-zuctovania.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307125771/s1920/terminator-2-den-zuctovania.jpg",
-   "description": "Desať rokov po neúspešnom pokuse zabiť Sarah Connorovú, matku budúceho vodcu ľudstva vo vojne proti strojom, sa do Los Angeles vracia z budúcnosti nový Terminátor, typ T-1000, aby zlikvidoval už narodeného Johna Connora. Dospelý Connor v roku 2029 na svoju ochranu posiela do minulosti druhého terminátora T-800. Oba stroje nezávisle od seba pátrajú tínedžerovi Johnovi, ktorý zakrátko zistí, že T-800 je naprogramovaný na jeho ochranu a s jeho pomocou oslobodí svoju matku z psychiatrického ústavu, kde ju liečia z údajnej schizofrénie. T-800 obom vysvetlí, čo prinesie budúcnosť - tú však možno zmeniť... Teda, samozrejme, len ak sa im podarí uniknúť nemilosrdnému a zdanlivo nezničiteľnému T-1000!",
-   "releaseInfo": "1991",
-   "imdbRating": 8.6,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "137 min"
-  },
-  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Posledná šanca",
@@ -171,6 +154,23 @@
    "runtime": "142 min"
   },
   {
+   "id": "tt31193180",
+   "type": "movie",
+   "name": "Hriešnici",
+   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
+   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "137 min"
+  },
+  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -196,7 +196,7 @@
    "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
    "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
    "releaseInfo": "2026",
-   "imdbRating": 6.9,
+   "imdbRating": 6.8,
    "genres": [
     "Horor",
     "Thriller"

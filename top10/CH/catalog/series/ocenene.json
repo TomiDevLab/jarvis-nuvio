@@ -103,6 +103,25 @@
    "runtime": "40 min"
   },
   {
+   "id": "tt9813792",
+   "type": "series",
+   "name": "From",
+   "poster": "https://images.justwatch.com/poster/321587621/s332/From.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344518677/s1920/From.jpg",
+   "description": "Enträtseln Sie das Geheimnis einer albtraumhaften Stadt in Mittelamerika, die alle, die sie betreten, gefangen hält. Während die unfreiwilligen Bewohner darum kämpfen, ein Gefühl der Normalität zu bewahren und nach einem Ausweg zu suchen, müssen sie auch die Bedrohungen des umliegenden Waldes überleben – einschließlich der schrecklichen Kreaturen, die von dort kommen, wenn die Sonne untergeht.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "51 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -118,24 +137,6 @@
     "Sci-Fi"
    ],
    "runtime": "54 min"
-  },
-  {
-   "id": "tt2531336",
-   "type": "series",
-   "name": "Lupin",
-   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
-   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "46 min"
   }
  ]
 }

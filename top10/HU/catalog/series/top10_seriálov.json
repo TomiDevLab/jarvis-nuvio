@@ -70,23 +70,6 @@
    "runtime": "40 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "A test",
-   "poster": "https://images.justwatch.com/poster/356944725/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "Halloween éjjelén egy lányokból álló tánccsapat a katolikus bűntudat, szentségtelen vágyak és kísérteties látomások örvényébe kerül egy pokollá váló beavatási szertartáson.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -102,6 +85,23 @@
     "Thriller"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "A test",
+   "poster": "https://images.justwatch.com/poster/356944725/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "Halloween éjjelén egy lányokból álló tánccsapat a katolikus bűntudat, szentségtelen vágyak és kísérteties látomások örvényébe kerül egy pokollá váló beavatási szertartáson.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt9288030",
@@ -120,6 +120,22 @@
     "Thriller"
    ],
    "runtime": "48 min"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – A világ, ami elválaszt",
+   "poster": "https://images.justwatch.com/poster/338999348/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "Amikor Ruby véletlenül egy döbbenetes titokra derít fényt a Maxton Hall magániskolában, az arrogáns milliomos örökös, James Beaufort legnagyobb bánatára, a srác kénytelen felvenni a kesztyűt a gyors észjárású ösztöndíjas diákkal. Eltökéli, hogy elhallgattatja Rubyt. Szenvedélyes csatározásuk során váratlanul fellobban a szikra...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt5622316",
@@ -154,22 +170,6 @@
     "Thriller"
    ],
    "runtime": "54 min"
-  },
-  {
-   "id": "tt0426761",
-   "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dokumentárny"
-   ],
-   "runtime": "47 min"
   }
  ]
 }

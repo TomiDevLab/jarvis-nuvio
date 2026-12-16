@@ -89,6 +89,23 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt21097264",
    "type": "series",
    "name": "East of Eden",
@@ -118,23 +135,6 @@
     "Dokumentárny"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt36475261",
-   "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
-   "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt23112594",
@@ -171,23 +171,22 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt39980704",
+   "id": "tt33332385",
    "type": "series",
-   "name": "YAGA",
-   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
-   "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 8.1,
    "genres": [
+    "Komédia",
     "Dráma",
-    "Fantasy",
     "Horor",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "30 min"
+   "runtime": "38 min"
   },
   {
    "id": "tt40197357",

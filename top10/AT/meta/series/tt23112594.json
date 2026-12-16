@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt23112594",
+  "type": "series",
+  "name": "VisionQuest",
+  "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+  "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.6,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Sci-Fi"
+  ],
+  "runtime": "54 min",
+  "videos": [
+   {
+    "id": "tt23112594:1:1",
+    "title": "Keine Fäden",
+    "season": 1,
+    "episode": 1,
+    "overview": "Vision begibt sich auf eine Reise der Selbstfindung und gerät ins Visier einer tödlichen Gefahr."
+   },
+   {
+    "id": "tt23112594:1:2",
+    "title": "Theseus",
+    "season": 1,
+    "episode": 2,
+    "overview": "Vision stellt sich seinem Angreifer und geht der Frage nach, ob Tommy tatsächlich sein Sohn ist."
+   },
+   {
+    "id": "tt23112594:1:3",
+    "title": "Neustart",
+    "season": 1,
+    "episode": 3,
+    "overview": "Vision und Tommy müssen zusammenarbeiten, während ein grausamer Killer ein weiteres Opfer fordert."
+   },
+   {
+    "id": "tt23112594:1:4",
+    "title": "Malware",
+    "season": 1,
+    "episode": 4,
+    "overview": "Vision stellt sich einem neuen Gegner und Ultron und Tommy treffen zum ersten Mal aufeinander."
+   },
+   {
+    "id": "tt23112594:1:5",
+    "title": "Firewall",
+    "season": 1,
+    "episode": 5,
+    "overview": "Ultron verbündet sich mit Jocasta. Lisa hilft Vision, seiner Gefangennahme zu entgehen."
+   },
+   {
+    "id": "tt23112594:1:6",
+    "title": "Sackgasse",
+    "season": 1,
+    "episode": 6,
+    "overview": "Vision und Paladin bilden eine unerwartete Allianz, während Tommy von seiner Vergangenheit erfährt."
+   },
+   {
+    "id": "tt23112594:1:7",
+    "title": "Opferung",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die vertrackte Beziehung zwischen Vision und Ultron beginnt sich aufzulösen."
+   },
+   {
+    "id": "tt23112594:1:8",
+    "title": "Für immer",
+    "season": 1,
+    "episode": 8,
+    "overview": "Visions Suche nach seiner wahren Identität findet schließlich ihren Abschluss."
+   }
+  ]
+ }
+}

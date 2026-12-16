@@ -164,23 +164,6 @@
    "runtime": "64 min"
   },
   {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story - Die dunkle Seite in dir",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
-   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt3581920",
    "type": "series",
    "name": "The Last of Us",
@@ -220,21 +203,21 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt35934755",
+   "id": "tt1844624",
    "type": "series",
-   "name": "Below",
-   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
+   "name": "American Horror Story - Die dunkle Seite in dir",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
-   "description": "Als ein geheimnisvolles Wesen aus dem Meer eine Kleinstadt auf Neufundland terrorisiert, setzen ein abgebrühter Fischer und seine Familie alles daran, die Gemeinschaft zu schützen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
+   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
    "genres": [
     "Dráma",
     "Horor",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "40 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt2243973",
@@ -272,6 +255,23 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt35934755",
+   "type": "series",
+   "name": "Below",
+   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
+   "description": "Als ein geheimnisvolles Wesen aus dem Meer eine Kleinstadt auf Neufundland terrorisiert, setzen ein abgebrühter Fischer und seine Familie alles daran, die Gemeinschaft zu schützen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "40 min"
   }
  ]
 }

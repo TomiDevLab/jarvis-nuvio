@@ -52,23 +52,6 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt26933824",
-   "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt0898266",
    "type": "series",
    "name": "Teória veľkého tresku",
@@ -117,6 +100,23 @@
     "Športový"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt26933824",
+   "type": "series",
+   "name": "Nobody Wants This",
+   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
+   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "27 min"
   },
   {
    "id": "tt27792190",
@@ -188,6 +188,22 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt13366604",
    "type": "series",
    "name": "Čisto platonicky",
@@ -204,26 +220,6 @@
    "runtime": "31 min"
   },
   {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt41939482",
    "type": "series",
    "name": "Sinui Guseul",
@@ -232,7 +228,7 @@
    "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
+   "imdbRating": 7.1,
    "genres": [
     "Akčný",
     "Dráma",

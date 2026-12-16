@@ -88,6 +88,24 @@
    "runtime": "50 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt39980704",
    "type": "series",
    "name": "YAGA",
@@ -105,24 +123,6 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
-  },
-  {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
   },
   {
    "id": "tt1844624",
@@ -161,23 +161,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt35934755",
-   "type": "series",
-   "name": "Below",
-   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
-   "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "40 min"
-  },
-  {
    "id": "tt13210788",
    "type": "series",
    "name": "Monštrum - Príbeh Jeffreyho Dahmera",
@@ -196,21 +179,21 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt11540908",
+   "id": "tt35934755",
    "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "name": "Below",
+   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
+   "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
    "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "imdbRating": 6.2,
    "genres": [
     "Dráma",
     "Horor",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "52 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt36303968",
@@ -226,6 +209,23 @@
     "Krimi",
     "Dráma",
     "Thriller"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
    ],
    "runtime": "52 min"
   },
@@ -249,23 +249,22 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt3581920",
+   "id": "tt2708480",
    "type": "series",
-   "name": "Posledný z nás",
-   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
+   "name": "The Terror",
+   "poster": "https://images.justwatch.com/poster/56620971/s332/the-terror.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
-   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/345731264/s1920/the-terror.jpg",
+   "description": "Posádka dvoch lodí je na ceste za majestátnym objavom. Ich túžbou je nájdenie prieplavu, ktorý by umožnil zjednodušenie obchodných stykov a objavenie nových území. Drsným prírodným podmienkam lode nedokážu odolať a posádka uviazne v nehostinnom prostredí. Jej členovia musia odolávať brutálnej zime a nájsť spôsob, ako prežiť.",
+   "releaseInfo": "2018",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
     "Dráma",
     "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "57 min"
+   "runtime": "46 min"
   }
  ]
 }

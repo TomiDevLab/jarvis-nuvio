@@ -120,22 +120,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Duna: Časť druhá",
@@ -151,6 +135,22 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt1856101",
@@ -207,6 +207,22 @@
    "runtime": "92 min"
   },
   {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt2798920",
    "type": "movie",
    "name": "Vyhladenie",
@@ -242,22 +258,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0073115",
-   "type": "movie",
-   "name": "Príbeh dievčaťa O",
-   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
-   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
-   "releaseInfo": "1975",
-   "imdbRating": 5.3,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   }
  ]
 }

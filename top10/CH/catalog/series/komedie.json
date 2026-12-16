@@ -25,7 +25,7 @@
    "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Nachdem die Karriere und die Ehe eines ehemaligen Golfprofispielers gescheitert sind, heckt dieser den Plan aus, ein 17-jähriges Golftalent zu fördern.",
+   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
    "releaseInfo": "2025",
    "imdbRating": 7.3,
    "genres": [
@@ -71,6 +71,22 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt10986410",
    "type": "series",
    "name": "Ted Lasso",
@@ -88,22 +104,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
-   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt15203646",
    "type": "series",
    "name": "Carl Hiaasen's Bad Monkey",
@@ -119,6 +119,23 @@
     "Dráma"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "The Gentlemen",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
+   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt33332385",
@@ -139,57 +156,22 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt0388629",
+   "id": "tt22091076",
    "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "The Gentlemen",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
-   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
    "releaseInfo": "2024",
-   "imdbRating": 8.1,
+   "imdbRating": 7.5,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "21 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt1439629",
@@ -224,41 +206,56 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt22091076",
+   "id": "tt1442437",
    "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
    "genres": [
     "Komédia",
-    "Krimi",
     "Dráma",
-    "Thriller"
+    "Romantický"
    ],
-   "runtime": "43 min"
+   "runtime": "21 min"
   },
   {
-   "id": "tt4955642",
+   "id": "tt0388629",
    "type": "series",
-   "name": "The Good Place",
-   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
-   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
     "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
+    "Fantasy"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
   }
  ]
 }

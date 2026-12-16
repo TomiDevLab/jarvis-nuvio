@@ -1,21 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt0103064",
+   "id": "tt0114369",
    "type": "movie",
-   "name": "Terminátor 2: Deň zúčtovania",
-   "poster": "https://images.justwatch.com/poster/292128109/s332/terminator-2-den-zuctovania.jpg",
+   "name": "Sedem",
+   "poster": "https://images.justwatch.com/poster/292126885/s332/sedem.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307125771/s1920/terminator-2-den-zuctovania.jpg",
-   "description": "Desať rokov po neúspešnom pokuse zabiť Sarah Connorovú, matku budúceho vodcu ľudstva vo vojne proti strojom, sa do Los Angeles vracia z budúcnosti nový Terminátor, typ T-1000, aby zlikvidoval už narodeného Johna Connora. Dospelý Connor v roku 2029 na svoju ochranu posiela do minulosti druhého terminátora T-800. Oba stroje nezávisle od seba pátrajú tínedžerovi Johnovi, ktorý zakrátko zistí, že T-800 je naprogramovaný na jeho ochranu a s jeho pomocou oslobodí svoju matku z psychiatrického ústavu, kde ju liečia z údajnej schizofrénie. T-800 obom vysvetlí, čo prinesie budúcnosť - tú však možno zmeniť... Teda, samozrejme, len ak sa im podarí uniknúť nemilosrdnému a zdanlivo nezničiteľnému T-1000!",
-   "releaseInfo": "1991",
+   "background": "https://images.justwatch.com/backdrop/176318581/s1920/sedem.jpg",
+   "description": "Detektív poručík William Somerset pomaly končí svoju kariéru a jeho poslednou úlohou je zaučiť mladého a ambiciózneho detektíva Davida Millsa. Obaja sú nasadení na vyšetrovanie prípadu brutálnej vraždy, ktorý ich neodvolateľne vtiahne do pomýleného a zvráteného sveta psychicky narušeného, ale inteligentného a rafinovaného zločinca, s krycím menom Johna Doe. Vražedný maniak v besnom zabíjaní pokračuje - už na druhý deň sa nájde zohavené telo najlepšieho advokáta v meste, vedľa ktorého je krvou napísané slovo „chamtivosť“. Zdá sa, že to nie je posledná obeť a kým polícia vraha vypátra, bude každý zo siedmich smrteľných hriechov - obžerstvo, chamtivosť, lenivosť, smilstvo, pýcha, závisť a hnev - kruto potrestaný.",
+   "releaseInfo": "1995",
    "imdbRating": 8.6,
    "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
+    "Krimi",
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "137 min"
+   "runtime": "127 min"
   },
   {
    "id": "tt1130884",
@@ -145,7 +145,7 @@
    "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
    "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
    "releaseInfo": "2026",
-   "imdbRating": 6.9,
+   "imdbRating": 6.8,
    "genres": [
     "Horor",
     "Thriller"

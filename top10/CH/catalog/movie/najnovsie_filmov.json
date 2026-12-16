@@ -29,6 +29,7 @@
    "imdbRating": 7.8,
    "genres": [
     "Akčný",
+    "Fantasy",
     "Sci-Fi"
    ],
    "runtime": "145 min"
@@ -69,23 +70,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Der Astronaut – Project Hail Mary",
-   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
-   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt37287335",
    "type": "movie",
    "name": "Obsession – Du sollst mich lieben",
@@ -101,6 +85,23 @@
     "Thriller"
    ],
    "runtime": "109 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Der Astronaut – Project Hail Mary",
+   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
+   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
   },
   {
    "id": "tt27165187",
@@ -173,22 +174,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt32357218",
-   "type": "movie",
-   "name": "Shelter",
-   "poster": "https://images.justwatch.com/poster/343792951/s332/shelter-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343722667/s1920/shelter-2026.jpg",
-   "description": "Der ehemalige Elite-Agent Michael Mason lebt auf einer schottischen Insel in völliger Isolation. Als eines Tages ein schwerer Sturm aufzieht und ein Boot kentert, rettet er ein Mädchen vor dem Ertrinken. Für den Bootsführer kommt jede Hilfe zu spät. Kurzerhand nimmt Michael Jessie bei sich auf und löst damit eine Kette unvorhergesehener Ereignisse aus: Sein Versteck wird entdeckt und von einem brutalen Squad-Team überfallen. Michael sieht sich gezwungen, seinen Zufluchtsort zu verlassen und in jene Welt zurückzukehren, der er für immer entkommen wollte. Um die Teenagerin in Sicherheit zu bringen, muss er sich den Dämonen seiner Vergangenheit stellen …",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Thriller"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Geklaute Weihnachten",
@@ -206,6 +191,22 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt32357218",
+   "type": "movie",
+   "name": "Shelter",
+   "poster": "https://images.justwatch.com/poster/343792951/s332/shelter-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343722667/s1920/shelter-2026.jpg",
+   "description": "Der ehemalige Elite-Agent Michael Mason lebt auf einer schottischen Insel in völliger Isolation. Als eines Tages ein schwerer Sturm aufzieht und ein Boot kentert, rettet er ein Mädchen vor dem Ertrinken. Für den Bootsführer kommt jede Hilfe zu spät. Kurzerhand nimmt Michael Jessie bei sich auf und löst damit eine Kette unvorhergesehener Ereignisse aus: Sein Versteck wird entdeckt und von einem brutalen Squad-Team überfallen. Michael sieht sich gezwungen, seinen Zufluchtsort zu verlassen und in jene Welt zurückzukehren, der er für immer entkommen wollte. Um die Teenagerin in Sicherheit zu bringen, muss er sich den Dämonen seiner Vergangenheit stellen …",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Akčný",
+    "Thriller"
+   ],
+   "runtime": "107 min"
   },
   {
    "id": "tt1756855",
@@ -226,23 +227,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt36413910",
    "type": "movie",
    "name": "The Mosquito Bowl",
@@ -259,6 +243,23 @@
     "Vojnový"
    ],
    "runtime": "127 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   }
  ]
 }

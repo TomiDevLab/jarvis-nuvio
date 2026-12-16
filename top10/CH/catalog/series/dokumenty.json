@@ -50,6 +50,21 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt47021035",
    "type": "series",
    "name": "Cunk on Cinema",
@@ -81,21 +96,6 @@
     "Reality"
    ],
    "runtime": "48 min"
-  },
-  {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
   },
   {
    "id": "tt8420184",
@@ -156,7 +156,7 @@
    "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
    "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
    "releaseInfo": "2026",
-   "imdbRating": 8.8,
+   "imdbRating": 8.9,
    "genres": [
     "Krimi",
     "Dokumentárny",
@@ -181,23 +181,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt50940908",
-   "type": "series",
-   "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
-   "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt50688819",
    "type": "series",
    "name": "Oobah: Scams for a Better Tomorrow",
@@ -215,35 +198,53 @@
    "runtime": "31 min"
   },
   {
-   "id": "tt44941753",
+   "id": "tt50986405",
    "type": "series",
-   "name": "The One About Matthew Perry",
-   "poster": "https://images.justwatch.com/poster/355270562/s332/the-one-about-matthew-perry.jpg",
+   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355270564/s1920/the-one-about-matthew-perry.jpg",
-   "description": "Diese Dokuserie handelt von den Hollywood-Erfolgen, dem Eintreten für Suchtbewältigung und dem tragischen Tod des beliebten „Friends“-Stars aus Sicht seines Umfelds.",
+   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
+   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
    "releaseInfo": "2026",
    "imdbRating": 7.6,
    "genres": [
-    "Dokumentárny"
+    "Dokumentárny",
+    "Historický",
+    "Vojnový"
    ],
-   "runtime": "61 min"
+   "runtime": "45 min"
   },
   {
-   "id": "tt48343927",
+   "id": "tt50940908",
    "type": "series",
-   "name": "Der Junge, der Milliarden gestohlen hat?",
-   "poster": "https://images.justwatch.com/poster/356245652/s332/the-boy-who-stole-billions.jpg",
+   "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
+   "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356322984/s1920/the-boy-who-stole-billions.jpg",
-   "description": "Mit 30 führte Sam Bankman-Fried ein 32 Milliarden Dollar schweres Krypto-Imperium, bis er des Diebstahls von historischen 8 Milliarden Dollar an Kundengeldern überführt wurde. Erstmals erzählt er im Gefängnis seine Geschichte. War es Betrug oder entgleiste Risikofreude? Die Serie erforscht SBFs Turbo-Welt, seine Vertrauten und seine toxische Beziehung zu Freundin und CEO Caroline Ellison.",
+   "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
+   "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 6.5,
    "genres": [
     "Krimi",
+    "Dokumentárny",
+    "Dráma"
+   ],
+   "runtime": "47 min"
+  },
+  {
+   "id": "tt49013050",
+   "type": "series",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "releaseInfo": "2026",
+   "imdbRating": 2.4,
+   "genres": [
     "Dokumentárny"
    ],
-   "runtime": "46 min"
+   "runtime": "36 min"
   }
  ]
 }

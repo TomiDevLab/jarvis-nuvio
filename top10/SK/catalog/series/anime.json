@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt43613803",
    "type": "series",
    "name": "Fool Night",
@@ -52,6 +33,25 @@
     "Dráma",
     "Historický",
     "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
    ],
    "runtime": "23 min"
   },
@@ -93,26 +93,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt6741278",
    "type": "series",
    "name": "Nepremožiteľný",
@@ -131,6 +111,26 @@
     "Sci-Fi"
    ],
    "runtime": "49 min"
+  },
+  {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt0096697",
@@ -192,6 +192,24 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
    "id": "tt12590266",
    "type": "series",
    "name": "Cyberpunk: Edgerunners",
@@ -210,24 +228,6 @@
     "Sci-Fi"
    ],
    "runtime": "28 min"
-  },
-  {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
   },
   {
    "id": "tt2560140",

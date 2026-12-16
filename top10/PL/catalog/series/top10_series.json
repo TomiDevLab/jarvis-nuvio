@@ -52,21 +52,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt38681812",
-   "type": "series",
-   "name": "Znieczulenie",
-   "poster": "https://images.justwatch.com/poster/355366259/s332/znieczulenie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356649200/s1920/znieczulenie.jpg",
-   "description": "Doktor Łazarz to wybitny neurochirurg, którego kariera w dużym szpitalu nagle dobiega końca po śmiałej, lecz nieudanej operacji. Zmuszony do opuszczenia wielkiego ośrodka, podejmuje pracę w szpitalu na prowincji. Poznając zżytą lokalną społeczność i panujące tam, nieznane mu reguły, Łazarz odkrywa, że jego gotowość do łamania zasad, by ratować pacjentów, budzi zarówno podziw, jak i kontrowersje. ",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "49 min"
-  },
-  {
    "id": "tt7631058",
    "type": "series",
    "name": "Władca Pierścieni: Pierścienie Władzy",
@@ -83,6 +68,21 @@
     "Sci-Fi"
    ],
    "runtime": "67 min"
+  },
+  {
+   "id": "tt38681812",
+   "type": "series",
+   "name": "Znieczulenie",
+   "poster": "https://images.justwatch.com/poster/355366259/s332/znieczulenie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356649200/s1920/znieczulenie.jpg",
+   "description": "Doktor Łazarz to wybitny neurochirurg, którego kariera w dużym szpitalu nagle dobiega końca po śmiałej, lecz nieudanej operacji. Zmuszony do opuszczenia wielkiego ośrodka, podejmuje pracę w szpitalu na prowincji. Poznając zżytą lokalną społeczność i panujące tam, nieznane mu reguły, Łazarz odkrywa, że jego gotowość do łamania zasad, by ratować pacjentów, budzi zarówno podziw, jak i kontrowersje. ",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "49 min"
   },
   {
    "id": "tt26598805",
@@ -102,6 +102,21 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt38681839",
+   "type": "series",
+   "name": "Bunt",
+   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
+   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt44079238",
    "type": "series",
    "name": "Prawo bestii",
@@ -116,21 +131,6 @@
     "Dráma"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt38681839",
-   "type": "series",
-   "name": "Bunt",
-   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
-   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt8014982",
@@ -150,22 +150,21 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt32375763",
+   "id": "tt33043892",
    "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "name": "Dexter: Zmartwychwstanie",
+   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "Napad planuje się 12 miesięcy, realizuje w 12 godzin, a złodziej, który nie zostanie złapany w ciągu 12 dni, już nie zostanie ujęty. W tym porywającym serialu, toczącym się na trzech płaszczyznach czasowych, agent FBI i zawodowy przestępca krążą po Europie, prowadząc niebezpieczną grę w kotka i myszkę.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
    "genres": [
-    "Akčný",
     "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "54 min"
   }
  ]
 }

@@ -35,23 +35,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
-   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
-  },
-  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Das Ende der Sterne",
@@ -68,6 +51,23 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
+   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
   },
   {
    "id": "tt15239678",
@@ -140,21 +140,22 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0314331",
+   "id": "tt36413910",
    "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "name": "The Mosquito Bowl",
+   "poster": "https://images.justwatch.com/poster/358171710/s332/the-mosquito-bowl.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Nach dem Angriff auf Pearl Harbor verpflichten sich vier College-Football-Stars bei den US-Marines, wo sie Brüderlichkeit und den Preis des Krieges erleben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
    "genres": [
-    "Komédia",
     "Dráma",
-    "Romantický"
+    "Historický",
+    "Športový",
+    "Vojnový"
    ],
-   "runtime": "135 min"
+   "runtime": "127 min"
   },
   {
    "id": "tt1877830",
@@ -174,22 +175,21 @@
    "runtime": "177 min"
   },
   {
-   "id": "tt36413910",
+   "id": "tt0314331",
    "type": "movie",
-   "name": "The Mosquito Bowl",
-   "poster": "https://images.justwatch.com/poster/358171710/s332/the-mosquito-bowl.jpg",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
-   "description": "Nach dem Angriff auf Pearl Harbor verpflichten sich vier College-Football-Stars bei den US-Marines, wo sie Brüderlichkeit und den Preis des Krieges erleben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
    "genres": [
+    "Komédia",
     "Dráma",
-    "Historický",
-    "Športový",
-    "Vojnový"
+    "Romantický"
    ],
-   "runtime": "127 min"
+   "runtime": "135 min"
   },
   {
    "id": "tt0071359",

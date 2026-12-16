@@ -167,23 +167,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt37287335",
-   "type": "movie",
-   "name": "Posadnutosť",
-   "poster": "https://images.justwatch.com/poster/346330443/s332/obsession-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
-   "description": "Bear je obyčajný mladý chalan, ktorého láska ku kolegyni Nikki je rovnako intenzívna ako jeho plachosť a neschopnosť pozvať ju na rande. Zúfalí ľudia robia zúfalé veci, a tak si Bear v pochybnom starožitníctve kúpi pofidérnu hračku, ktorá mu podľa návodu môže splniť jedno želanie. A to akékoľvek. Mladík o tom svojom nemusí dlho premýšľať. Chce, aby ho Nikki milovala. Výsledok sa dostaví prakticky okamžite. Nikki je do Beara zamilovaná. Vášnivo a šialene. Až tak šialene, že je to nebezpečné a Bearovi to začne prekážať. Najskôr trošku a potom už poriadne. Čím viac mu to prekáža, tým chladnejšie sú jeho city voči Nikki. Ale Nikki je doňho stále blázon. A ako blázon sa pre všetku tú milostnú nerovnováhu začína aj správať. Mierne vydesený Bear by rád svoje želanie reklamoval, lenže majiteľ obchodu, v ktorom „nástroj na želania“ kúpil, mu veľmi nepomôže – respektíve mu dá radu, ktorú nechcel počuť. Kúzlo želania môže ukončiť iba smrť, najlepšie tá jeho.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Fantasy",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -201,6 +184,40 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt37287335",
+   "type": "movie",
+   "name": "Posadnutosť",
+   "poster": "https://images.justwatch.com/poster/346330443/s332/obsession-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
+   "description": "Bear je obyčajný mladý chalan, ktorého láska ku kolegyni Nikki je rovnako intenzívna ako jeho plachosť a neschopnosť pozvať ju na rande. Zúfalí ľudia robia zúfalé veci, a tak si Bear v pochybnom starožitníctve kúpi pofidérnu hračku, ktorá mu podľa návodu môže splniť jedno želanie. A to akékoľvek. Mladík o tom svojom nemusí dlho premýšľať. Chce, aby ho Nikki milovala. Výsledok sa dostaví prakticky okamžite. Nikki je do Beara zamilovaná. Vášnivo a šialene. Až tak šialene, že je to nebezpečné a Bearovi to začne prekážať. Najskôr trošku a potom už poriadne. Čím viac mu to prekáža, tým chladnejšie sú jeho city voči Nikki. Ale Nikki je doňho stále blázon. A ako blázon sa pre všetku tú milostnú nerovnováhu začína aj správať. Mierne vydesený Bear by rád svoje želanie reklamoval, lenže majiteľ obchodu, v ktorom „nástroj na želania“ kúpil, mu veľmi nepomôže – respektíve mu dá radu, ktorú nechcel počuť. Kúzlo želania môže ukončiť iba smrť, najlepšie tá jeho.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Fantasy",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
   },
   {
    "id": "tt0338348",
@@ -221,38 +238,19 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt1130884",
    "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "155 min"
-  },
-  {
-   "id": "tt11378946",
-   "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "127 min"
+   "runtime": "138 min"
   }
  ]
 }

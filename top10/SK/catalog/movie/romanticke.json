@@ -137,23 +137,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt37853455",
-   "type": "movie",
-   "name": "Na jednu noc",
-   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
-   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt0372782",
    "type": "movie",
    "name": "A Good Lawyer's Wife",
@@ -168,25 +151,6 @@
     "Romantický"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt35298123",
-   "type": "movie",
-   "name": "Teenage Sex and Death at Camp Miasma",
-   "poster": "https://images.justwatch.com/poster/354821138/s332/teenage-sex-and-death-at-camp-miasma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440189/s1920/teenage-sex-and-death-at-camp-miasma.jpg",
-   "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "112 min"
   },
   {
    "id": "tt32588798",
@@ -222,6 +186,42 @@
     "Sci-Fi"
    ],
    "runtime": "146 min"
+  },
+  {
+   "id": "tt37853455",
+   "type": "movie",
+   "name": "Na jednu noc",
+   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
+   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
+   "releaseInfo": "2026",
+   "imdbRating": 6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt35298123",
+   "type": "movie",
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "poster": "https://images.justwatch.com/poster/354821138/s332/teenage-sex-and-death-at-camp-miasma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440189/s1920/teenage-sex-and-death-at-camp-miasma.jpg",
+   "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "112 min"
   },
   {
    "id": "tt39316936",

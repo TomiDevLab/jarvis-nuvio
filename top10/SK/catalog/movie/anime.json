@@ -59,26 +59,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Super Mario Galaktický film",
-   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
-   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
-  },
-  {
    "id": "tt0060345",
    "type": "movie",
    "name": "How the Grinch Stole Christmas!",
@@ -135,6 +115,25 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "Super Mario Galaktický film",
+   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
+   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "98 min"
+  },
+  {
    "id": "tt1067106",
    "type": "movie",
    "name": "Vianočná koleda",
@@ -152,24 +151,7 @@
     "Rodinný",
     "Európsky"
    ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "Predvianočná nočná mora",
-   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
-   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
+   "runtime": "96 min"
   },
   {
    "id": "tt45117594",
@@ -226,6 +208,23 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Predvianočná nočná mora",
+   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
+   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
    "id": "tt26443597",
    "type": "movie",
    "name": "Zootropolis 2",
@@ -265,15 +264,15 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt32890033",
+   "id": "tt3566834",
    "type": "movie",
-   "name": "Mimoni a monštrá",
-   "poster": "https://images.justwatch.com/poster/346160562/s332/minions-and-monsters.jpg",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-and-monsters.jpg",
-   "description": "Hoci sú to poriadni babráci, patria k  najobľúbenejšie a najúspešnejším filmovým postavám všetkých čias. Kto? Predsa Mimoni! V ich novom filme zistíte, že práve oni stáli pri zrode zlatej éry Hollywoodu. To ste tiež nevedeli, však? Životným poslaním Mimoňov je nájsť toho najväčšieho zloducha pod slnkom a oddane mu slúžiť až do roztrhania tela – väčšinou toho jeho. Mimoni sú totiž magnetom na katastrofy, ktoré dopadnú tragicky výlučne pre ich okolie. S každým šéfom, ktorého nešťastnou náhodou pripravia o život, prichádza pálčivá otázka: „Kde nájsť ďalšieho?“ Počas strastiplnej výpravy za novým lotrom sa ocitnú v Hollywoode, kde svojím neodolateľným štýlom narušia nakrúcanie veľkofilmu. Režisér je našťastie taký vizionár, že v žltých votrelcoch, ktorí sa mu votreli pred kameru, objaví obrovský potenciál.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -281,7 +280,7 @@
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "90 min"
+   "runtime": "101 min"
   }
  ]
 }

@@ -55,6 +55,24 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
+  },
+  {
    "id": "tt0112159",
    "type": "series",
    "name": "Neon Genesis Evangelion",
@@ -71,6 +89,24 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt2560140",
@@ -91,42 +127,6 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "26 min"
-  },
-  {
-   "id": "tt2861424",
-   "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt13918446",
@@ -199,22 +199,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1086761",
-   "type": "series",
-   "name": "Keeping Up with the Kardashians",
-   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
-   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
-   "releaseInfo": "2007",
-   "imdbRating": 2.9,
-   "genres": [
-    "Rodinný",
-    "Reality"
-   ],
-   "runtime": "39 min"
-  },
-  {
    "id": "tt12637874",
    "type": "series",
    "name": "Fallout",
@@ -231,6 +215,22 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt1086761",
+   "type": "series",
+   "name": "Keeping Up with the Kardashians",
+   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
+   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
+   "releaseInfo": "2007",
+   "imdbRating": 2.9,
+   "genres": [
+    "Rodinný",
+    "Reality"
+   ],
+   "runtime": "39 min"
   },
   {
    "id": "tt39395275",

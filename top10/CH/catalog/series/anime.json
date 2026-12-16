@@ -36,6 +36,24 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
+  },
+  {
    "id": "tt0112159",
    "type": "series",
    "name": "Neon Genesis Evangelion",
@@ -52,6 +70,24 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt2560140",
@@ -72,42 +108,6 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "26 min"
-  },
-  {
-   "id": "tt2861424",
-   "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt0096697",
@@ -182,6 +182,25 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt2098220",
+   "type": "series",
+   "name": "Hunter x Hunter",
+   "poster": "https://images.justwatch.com/poster/350189679/s332/Hunter-x-Hunter.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249913495/s1920/Hunter-x-Hunter.jpg",
+   "description": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen Weggefährten Kurapika, Leorio und Killua erlebt Gon eine abenteuerliche Geschichte, deren Ausmaß er sich bei der Hunter-Prüfung noch nicht einmal vorstellen kann...",
+   "releaseInfo": "2011",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt32499579",
    "type": "series",
    "name": "Haunted Hotel",
@@ -218,25 +237,6 @@
     "Western"
    ],
    "runtime": "35 min"
-  },
-  {
-   "id": "tt2098220",
-   "type": "series",
-   "name": "Hunter x Hunter",
-   "poster": "https://images.justwatch.com/poster/350189679/s332/Hunter-x-Hunter.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249913495/s1920/Hunter-x-Hunter.jpg",
-   "description": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen Weggefährten Kurapika, Leorio und Killua erlebt Gon eine abenteuerliche Geschichte, deren Ausmaß er sich bei der Hunter-Prüfung noch nicht einmal vorstellen kann...",
-   "releaseInfo": "2011",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt12590266",

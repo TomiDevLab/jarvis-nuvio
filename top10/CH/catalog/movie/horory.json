@@ -87,6 +87,22 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt5040012",
+   "type": "movie",
+   "name": "Nosferatu - Der Untote",
+   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
+   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.1,
+   "genres": [
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "133 min"
+  },
+  {
    "id": "tt32358390",
    "type": "movie",
    "name": "The Cycle - Die Wiederkehr",
@@ -104,22 +120,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt5040012",
-   "type": "movie",
-   "name": "Nosferatu - Der Untote",
-   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
-   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.1,
-   "genres": [
-    "Fantasy",
-    "Horor"
-   ],
-   "runtime": "133 min"
-  },
-  {
    "id": "tt16300962",
    "type": "movie",
    "name": "When Evil Lurks",
@@ -134,26 +134,6 @@
     "Thriller"
    ],
    "runtime": "99 min"
-  },
-  {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "108 min"
   },
   {
    "id": "tt34890576",
@@ -227,6 +207,26 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt3416532",
+   "type": "movie",
+   "name": "Sieben Minuten nach Mitternacht",
+   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
+   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
+   "releaseInfo": "2016",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "108 min"
+  },
+  {
    "id": "tt36586020",
    "type": "movie",
    "name": "Other Mommy",
@@ -243,19 +243,18 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0089907",
+   "id": "tt1020530",
    "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "name": "Eden Lake",
+   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/313454190/s1920/Eden-Lake.jpg",
+   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
+   "releaseInfo": "2008",
+   "imdbRating": 6.7,
    "genres": [
-    "Komédia",
     "Horor",
-    "Sci-Fi"
+    "Thriller"
    ],
    "runtime": "91 min"
   }

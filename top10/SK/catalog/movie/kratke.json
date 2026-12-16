@@ -50,22 +50,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt32093575",
-   "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.8,
-   "genres": [
-    "Komédia",
-    "Horor"
-   ],
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -84,6 +68,22 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt32093575",
+   "type": "movie",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.8,
+   "genres": [
+    "Komédia",
+    "Horor"
+   ],
+   "runtime": "95 min"
   },
   {
    "id": "tt0093748",
@@ -137,22 +137,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt1800308",
-   "type": "movie",
-   "name": "Inside Lara Roxx",
-   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
-   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
-   "releaseInfo": "2011",
-   "imdbRating": 6.6,
-   "genres": [
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "77 min"
-  },
-  {
    "id": "tt0307987",
    "type": "movie",
    "name": "Santa je úchyl!",
@@ -170,19 +154,20 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt1645170",
+   "id": "tt1800308",
    "type": "movie",
-   "name": "Diktátor",
-   "poster": "https://images.justwatch.com/poster/294318334/s332/diktator.jpg",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8665599/s1920/diktator.jpg",
-   "description": "Volá sa Aladdin a od smrti Kim Čong Ila je považovaný za posledného mohykána medzi diktátormi. Komik a mystifikátor Sacha Baron Cohen si po kazašskom Boratovi a rakúskom Brunovi navliekol mužnú bradu a spolu s ním masku neobmedzeného vládcu zemičky menom Wadiya, ktorú chce zo všetkých síl zachrániť pred demokraciou. Takého borca by chcel mať za svojho prezidenta každý.",
-   "releaseInfo": "2012",
-   "imdbRating": 6.5,
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
    "genres": [
-    "Komédia"
+    "Dokumentárny",
+    "Dráma"
    ],
-   "runtime": "83 min"
+   "runtime": "77 min"
   },
   {
    "id": "tt0060345",
@@ -220,6 +205,21 @@
     "Hudobný"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt1645170",
+   "type": "movie",
+   "name": "Diktátor",
+   "poster": "https://images.justwatch.com/poster/294318334/s332/diktator.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8665599/s1920/diktator.jpg",
+   "description": "Volá sa Aladdin a od smrti Kim Čong Ila je považovaný za posledného mohykána medzi diktátormi. Komik a mystifikátor Sacha Baron Cohen si po kazašskom Boratovi a rakúskom Brunovi navliekol mužnú bradu a spolu s ním masku neobmedzeného vládcu zemičky menom Wadiya, ktorú chce zo všetkých síl zachrániť pred demokraciou. Takého borca by chcel mať za svojho prezidenta každý.",
+   "releaseInfo": "2012",
+   "imdbRating": 6.5,
+   "genres": [
+    "Komédia"
+   ],
+   "runtime": "83 min"
   }
  ]
 }

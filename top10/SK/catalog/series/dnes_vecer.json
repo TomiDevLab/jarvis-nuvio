@@ -168,6 +168,23 @@
    "runtime": "55 min"
   },
   {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Čierna holubica",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson a bohovia Olympu",
@@ -185,23 +202,6 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
-  },
-  {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Čierna holubica",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt7631058",

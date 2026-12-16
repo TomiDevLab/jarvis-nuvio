@@ -72,6 +72,29 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt3718778",
+   "type": "series",
+   "name": "Za stenou záhrady",
+   "poster": "https://images.justwatch.com/poster/86693805/s332/over-the-garden-wall.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321029763/s1920/over-the-garden-wall.jpg",
+   "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
+   "releaseInfo": "2014",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Hudobný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "11 min"
+  },
+  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -112,23 +135,6 @@
    "runtime": "18 min"
   },
   {
-   "id": "tt1094229",
-   "type": "series",
-   "name": "Heartland",
-   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
-   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar: Seven Havens",
@@ -146,6 +152,24 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt0165598",
+   "type": "series",
+   "name": "Tie roky sedemdesiate",
+   "poster": "https://images.justwatch.com/poster/177937538/s332/tie-roky-sedemdesiate.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/126442202/s1920/tie-roky-sedemdesiate.jpg",
+   "description": "Príbehy šestice stredoškolských teenagerov a ich rodičov v americkom fiktívnom meste Point Place v štáte Wisconsin počas rokov 1976-1979. Partička šiestich kamarátov – Eric, Donna, Fez, Jackie, Michael, Steven – sa schádzajú u Erica v pivnici a tam debatujú o živote a o všetkom, čo ich trápi. Teenageri nemusia riešiť nič zložité, väčšinou sa bavia o tom, ako dostať babu, kto s kým chodí, avšak keď si páni dajú aj nejakú tú trávu, tak prídu na rad dokonca aj ťažké úvahy o zmysle sveta i života.",
+   "releaseInfo": "1998",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt23640964",
@@ -239,26 +263,6 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
-  },
-  {
-   "id": "tt9018736",
-   "type": "series",
-   "name": "Avatar: Posledný vládca vetra",
-   "poster": "https://images.justwatch.com/poster/312101799/s332/avatar-the-last-airbender-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348353586/s1920/avatar-the-last-airbender-2024.jpg",
-   "description": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.1,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "59 min"
   }
  ]
 }

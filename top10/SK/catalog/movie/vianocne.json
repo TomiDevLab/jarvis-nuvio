@@ -72,22 +72,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -106,6 +90,39 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus: Choď do Čerta",
+   "poster": "https://images.justwatch.com/poster/314529359/s332/krampus-chod-do-certa.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/krampus-chod-do-certa.jpg",
+   "description": "Temný protipól všetkých pekných symbolov najkrajších sviatkov v roku dokáže spoľahlivo vystrašiť nie len deti, ale aj neveriacich dospelých. K tomu, aby sa vám zjavil a strčil vás do mechu, pritom stačí tak veľmi málo. Pubertálny Max žije v obyčajnej rodine, kde sú vzťahy a emócie ako na hojdačke, teda chvíľu hore a chvíľu dole. Aktuálne sú na bode mrazu, pretože sa blíži trochu vypäté obdobie Štedrého dňa a navyše ešte dorazila rodina mamky sestra, ktorá patrí k trochu inému civilizačnému okruhu, diplomaticky povedané. Miesto kľudu, tieto sviatky prenasleduje nepokoj, na čo Max zareagujeme vyhlásením, žeby najradšej Vianoce zrušil. V tej chvíli začne  metelica, po ktorej už nič nebude také ako predtým. Nie len, že nejde elektrina a nedá sa nikde dovolať. Za oknami sa im začnú objavovať strašidelné tiene, ktoré získavajú čím ďalej strašidelnejšie obrysy. Krampus sa rozhodol potrestať všetkých, ktorí zavrhli Vianoce, a nikto netuší, ako ich zastaviť.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
   },
   {
    "id": "tt2709692",
@@ -128,21 +145,21 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt3850590",
+   "id": "tt0170016",
    "type": "movie",
-   "name": "Krampus: Choď do Čerta",
-   "poster": "https://images.justwatch.com/poster/314529359/s332/krampus-chod-do-certa.jpg",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8642694/s1920/krampus-chod-do-certa.jpg",
-   "description": "Temný protipól všetkých pekných symbolov najkrajších sviatkov v roku dokáže spoľahlivo vystrašiť nie len deti, ale aj neveriacich dospelých. K tomu, aby sa vám zjavil a strčil vás do mechu, pritom stačí tak veľmi málo. Pubertálny Max žije v obyčajnej rodine, kde sú vzťahy a emócie ako na hojdačke, teda chvíľu hore a chvíľu dole. Aktuálne sú na bode mrazu, pretože sa blíži trochu vypäté obdobie Štedrého dňa a navyše ešte dorazila rodina mamky sestra, ktorá patrí k trochu inému civilizačnému okruhu, diplomaticky povedané. Miesto kľudu, tieto sviatky prenasleduje nepokoj, na čo Max zareagujeme vyhlásením, žeby najradšej Vianoce zrušil. V tej chvíli začne  metelica, po ktorej už nič nebude také ako predtým. Nie len, že nejde elektrina a nedá sa nikde dovolať. Za oknami sa im začnú objavovať strašidelné tiene, ktoré získavajú čím ďalej strašidelnejšie obrysy. Krampus sa rozhodol potrestať všetkých, ktorí zavrhli Vianoce, a nikto netuší, ako ich zastaviť.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.2,
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
    "genres": [
     "Komédia",
     "Fantasy",
-    "Horor"
+    "Rodinný"
    ],
-   "runtime": "98 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt0388419",
@@ -178,21 +195,22 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0170016",
+   "id": "tt0060345",
    "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "name": "How the Grinch Stole Christmas!",
+   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
+   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
    "genres": [
+    "Animovaný",
     "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "105 min"
+   "runtime": "26 min"
   }
  ]
 }

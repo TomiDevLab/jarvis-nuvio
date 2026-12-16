@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "id": "tt3581920",
+  "type": "series",
+  "name": "Posledný z nás",
+  "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
+  "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
+  "releaseInfo": "2023",
+  "imdbRating": 8.4,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Horor",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt3581920:1:1",
+    "title": "Keď si stratený v temnote",
+    "season": 1,
+    "episode": 1,
+    "overview": "Dvadsať rokov po tom, čo planétu spustošila smrtiaca epidémia, sa preživší Joel a Tess vydávajú na misiu, ktorá všetko zmení."
+   },
+   {
+    "id": "tt3581920:1:2",
+    "title": "Nakazení",
+    "season": 1,
+    "episode": 2,
+    "overview": "Po úteku z karanténnej zóny sa Joel a Tess dohadujú o osude Ellie, zatiaľ čo idú troskami dávno opusteného Bostonu."
+   },
+   {
+    "id": "tt3581920:1:3",
+    "title": "Long, Long Time",
+    "season": 1,
+    "episode": 3,
+    "overview": "V Billovom tábore sa objaví cudzinec a z oboch preživších sa stanú nesúrodí spojenci. Joel a Ellie neskôr požiadajú Billa o pomoc."
+   },
+   {
+    "id": "tt3581920:1:4",
+    "title": "Prosím, drž ma za ruku",
+    "season": 1,
+    "episode": 4,
+    "overview": "Joel a Ellie zanechajú auto v Kansas City a snažia sa uniknúť bez toho, aby na seba upútali pozornosť pomstychtivého vodcu rebelov."
+   },
+   {
+    "id": "tt3581920:1:5",
+    "title": "Vytrvať a prežiť",
+    "season": 1,
+    "episode": 5,
+    "overview": "Joel a Ellie sa snažia uniknúť povstalcom a pritom sa dostanú do stretu s najhľadanejším mužom v Kansas City. Kathleen pokračuje vo svojej misii."
+   },
+   {
+    "id": "tt3581920:1:6",
+    "title": "Rodina",
+    "season": 1,
+    "episode": 6,
+    "overview": "Joel a Ellie nedbajú na rady miestnych obyvateľov a prenikajú hlbšie do nebezpečného územia, aby našli Svetlušky a Tommyho."
+   },
+   {
+    "id": "tt3581920:1:7",
+    "title": "Opustení",
+    "season": 1,
+    "episode": 7,
+    "overview": "Kým Joel bojuje o prežitie, Ellie spomína na noc, ktorá všetko zmenila."
+   },
+   {
+    "id": "tt3581920:1:8",
+    "title": "Keď sme v núdzi",
+    "season": 1,
+    "episode": 8,
+    "overview": "Ellie narazí na skupinu pomstychtivých preživších - a zaujme pozornosť ich vodcu. Oslabený Joel čelí novej hrozbe."
+   },
+   {
+    "id": "tt3581920:1:9",
+    "title": "Hľadaj svetlo",
+    "season": 1,
+    "episode": 9,
+    "overview": "Tehotná Anna vkladá dôveru do celoživotného priateľa. Joel a Ellie dôjdu na koniec svojej cesty."
+   },
+   {
+    "id": "tt3581920:2:1",
+    "title": "Budúce dni",
+    "season": 2,
+    "episode": 1,
+    "overview": "O päť rokov neskôr. Zatiaľ čo Joel hľadá pomoc pri náprave svojho vzťahu so vzdialenou Ellie, 19-ročná dievčina sa stretáva s novou hrozbou."
+   },
+   {
+    "id": "tt3581920:2:2",
+    "title": "Cez údolie",
+    "season": 2,
+    "episode": 2,
+    "overview": "Zatiaľ čo Abby zvažuje svoje možnosti, Jackson Hole sa pripravuje na búrku uprostred rastúceho počtu hlásení o Infikovaných."
+   },
+   {
+    "id": "tt3581920:2:3",
+    "title": "Cesta",
+    "season": 2,
+    "episode": 3,
+    "overview": "Po tom, čo sa Dina podelí o dôležité informácie, sa Ellie pripravuje na podanie petície mestskej rade."
+   },
+   {
+    "id": "tt3581920:2:4",
+    "title": "Deň prvý",
+    "season": 2,
+    "episode": 4,
+    "overview": "V Seattli sa Ellie a Dina ocitnú uprostred brutálnej bitky medzi horlivými Serafitmi a nemilosrdnou milíciou."
+   },
+   {
+    "id": "tt3581920:2:5",
+    "title": "Cítiť jej lásku",
+    "season": 2,
+    "episode": 5,
+    "overview": "Zatiaľ čo WLF urobí nebezpečný objav, Ellie čelí kľúčovému rozhodnutiu. Neskôr nečakaný zdroj odhalí šokujúcu pravdu."
+   },
+   {
+    "id": "tt3581920:2:6",
+    "title": "Cena",
+    "season": 2,
+    "episode": 6,
+    "overview": "Joel prekvapí Ellie k narodeninám. O niekoľko rokov neskôr sa Ellie pripravuje konfrontovať Joela ohľadom svojej minulosti."
+   },
+   {
+    "id": "tt3581920:2:7",
+    "title": "Konvergencia⁩",
+    "season": 2,
+    "episode": 7,
+    "overview": "Uprostred boja medzi znepriatelenými frakciami v Seattli vedie pátranie Ellie k ničivej konfrontácii."
+   }
+  ]
+ }
+}

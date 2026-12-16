@@ -107,6 +107,23 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
+   "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt2531336",
    "type": "series",
    "name": "Lupin",
@@ -123,23 +140,6 @@
     "Thriller"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
-   "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt5622316",
@@ -212,6 +212,21 @@
    "runtime": "56 min"
   },
   {
+   "id": "tt31938062",
+   "type": "series",
+   "name": " The Pitt",
+   "poster": "https://images.justwatch.com/poster/341619842/s332/the-pitt.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322035531/s1920/the-pitt.jpg",
+   "description": "Die Mitarbeiter der Notaufnahme des Trauma Medical Centers in Pittsburgh arbeiten rund um die Uhr, um in der überfüllten und unterfinanzierten Abteilung Leben zu retten.\r\n",
+   "releaseInfo": "2025",
+   "imdbRating": 8.9,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "48 min"
+  },
+  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -229,21 +244,6 @@
     "Sci-Fi"
    ],
    "runtime": "63 min"
-  },
-  {
-   "id": "tt31938062",
-   "type": "series",
-   "name": " The Pitt",
-   "poster": "https://images.justwatch.com/poster/341619842/s332/the-pitt.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322035531/s1920/the-pitt.jpg",
-   "description": "Die Mitarbeiter der Notaufnahme des Trauma Medical Centers in Pittsburgh arbeiten rund um die Uhr, um in der überfüllten und unterfinanzierten Abteilung Leben zu retten.\r\n",
-   "releaseInfo": "2025",
-   "imdbRating": 8.9,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "48 min"
   },
   {
    "id": "tt11743610",

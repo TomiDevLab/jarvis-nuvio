@@ -36,6 +36,24 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -54,24 +72,6 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt0112159",
-   "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt43613803",
@@ -110,24 +110,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt0096697",
    "type": "series",
    "name": "Die Simpsons",
@@ -164,23 +146,22 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt32499579",
+   "id": "tt12637874",
    "type": "series",
-   "name": "Haunted Hotel",
-   "poster": "https://images.justwatch.com/poster/334355553/s332/haunted-hotel.jpg",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326035524/s1920/haunted-hotel.jpg",
-   "description": "Eine alleinerziehende Mutter erbt ein Hotel von ihrem verstorbenen Bruder und zieht mit seinem gutmütigen Geist und weiteren untoten Gästen ein, die nicht gehen wollen.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Komédia",
-    "Horor",
+    "Dráma",
     "Sci-Fi"
    ],
-   "runtime": "25 min"
+   "runtime": "57 min"
   },
   {
    "id": "tt39395275",
@@ -199,6 +180,25 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt32499579",
+   "type": "series",
+   "name": "Haunted Hotel",
+   "poster": "https://images.justwatch.com/poster/334355553/s332/haunted-hotel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326035524/s1920/haunted-hotel.jpg",
+   "description": "Eine alleinerziehende Mutter erbt ein Hotel von ihrem verstorbenen Bruder und zieht mit seinem gutmütigen Geist und weiteren untoten Gästen ein, die nicht gehen wollen.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "25 min"
   },
   {
    "id": "tt39957390",
@@ -220,22 +220,20 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt23640964",
+   "id": "tt2098220",
    "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
+   "name": "Hunter x Hunter",
+   "poster": "https://images.justwatch.com/poster/350189679/s332/Hunter-x-Hunter.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
-   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/249913495/s1920/Hunter-x-Hunter.jpg",
+   "description": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen Weggefährten Kurapika, Leorio und Killua erlebt Gon eine abenteuerliche Geschichte, deren Ausmaß er sich bei der Hunter-Prüfung noch nicht einmal vorstellen kann...",
+   "releaseInfo": "2011",
+   "imdbRating": 9,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Dráma",
     "Fantasy",
-    "Rodinný",
     "Sci-Fi"
    ],
    "runtime": "23 min"

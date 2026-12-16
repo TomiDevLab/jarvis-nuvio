@@ -53,24 +53,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/355644205/s332/12-12-12.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "51 min"
-  },
-  {
    "id": "tt8014982",
    "type": "series",
    "name": "The Body",
@@ -88,22 +70,22 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt7587890",
+   "id": "tt32375763",
    "type": "series",
-   "name": "The Rookie",
-   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/355644205/s332/12-12-12.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
-   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
-   "releaseInfo": "2018",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
    "genres": [
     "Akčný",
-    "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "43 min"
+   "runtime": "51 min"
   },
   {
    "id": "tt37433759",
@@ -124,6 +106,24 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt7587890",
+   "type": "series",
+   "name": "The Rookie",
+   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
+   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "releaseInfo": "2018",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -141,23 +141,6 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Black Doves",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "Eine Spionin, die sich als Frau eines Politikers ausgibt, erfährt vom Mord an ihrem Geliebten und sucht nun mit einem befreundeten Auftragsmörder nach der Wahrheit – und Rache.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -173,6 +156,23 @@
     "Thriller"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt6905756",
+   "type": "series",
+   "name": "Der Pass",
+   "poster": "https://images.justwatch.com/poster/107140780/s332/Der-Pass.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/107158001/s1920/Der-Pass.jpg",
+   "description": "In den verschneiten Bergen, auf einem Grenzstein zwischen Deutschland und Österreich liegt eine seltsam inszenierte Leiche.\n\nBeide Länder schicken Ermittler: die junge Ellie Stocker aus Berchtesgaden und Gedeon Winter von der Kripo Salzburg. Stocker übernimmt hochmotiviert ihren ersten großen Fall, während Winter, ein desillusionierter Zyniker, die Ermittlungen am liebsten ganz auf seine deutsche Kollegin abschieben würde. Zwischenmenschliche Spannungen sind vorprogrammiert.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   }
  ]
 }

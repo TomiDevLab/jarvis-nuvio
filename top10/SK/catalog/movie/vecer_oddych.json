@@ -71,22 +71,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Vianočné prázdniny",
@@ -101,6 +85,22 @@
     "Európsky"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
   },
   {
    "id": "tt33095251",
@@ -137,23 +137,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -169,7 +152,24 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
   }
  ]
 }

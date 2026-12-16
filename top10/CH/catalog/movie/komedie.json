@@ -36,23 +36,6 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Warrior Kid",
@@ -70,6 +53,23 @@
     "Thriller"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "107 min"
   },
   {
    "id": "tt6611324",
@@ -160,6 +160,24 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt7131622",
+   "type": "movie",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "162 min"
+  },
+  {
    "id": "tt0099785",
    "type": "movie",
    "name": "Kevin - Allein zu Haus",
@@ -192,24 +210,6 @@
     "Thriller"
    ],
    "runtime": "105 min"
-  },
-  {
-   "id": "tt7131622",
-   "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "162 min"
   },
   {
    "id": "tt39316936",
@@ -246,21 +246,21 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt0070130",
+   "id": "tt28607951",
    "type": "movie",
-   "name": "Das große Fressen",
-   "poster": "https://images.justwatch.com/poster/310099323/s332/Das-grosse-Fressen.jpg",
+   "name": "Anora",
+   "poster": "https://images.justwatch.com/poster/324493218/s332/anora.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355672579/s1920/Das-grosse-Fressen.jpg",
-   "description": "Marcello, Michel, Ugo und Phillippe haben ihre besten Jahre hinter sich. Gelangweilt vom Leben im Überfluss und angeödet vom Mangel an neuen Herausforderungen beschließen sie, sich in einer abgelegenen Villa zu Tode zu fressen. Drei Callgirls und die üppige Lehrerin Andrea leisten den Lebensmüden bei ihrem Selbstmord durch orale Genusszuführung Gesellschaft. Fressgier und Sextrieb verschmelzen miteinander und nach und nach ereilt die Männer ihr selbst gewähltes Schicksal...",
-   "releaseInfo": "1973",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/326396997/s1920/anora.jpg",
+   "description": "Die selbstbewusste Anora, eine junge Stripperin aus Brooklyn, erhält die Chance auf einen Ausstieg, als sie Ivan, den Sohn eines Oligarchen, kennenlernt und ihn kurze Zeit später spontan in Las Vegas heiratet. Als die Nachricht Russland erreicht, ist ihr Traum von einer besseren Zukunft jedoch in Gefahr: Ivans Eltern reisen nach New York, um die Ehe zu annullieren.\n\nRegisseur Sean Baker (The Florida Project) erzählt mit ANORA eine bewegende Geschichte voller Lebenslust und pointiertem Humor, die bei den 77. Filmfestspielen in Cannes die Goldene Palme als bester Film gewann.\n\nVon den schummrigen Sex-Clubs voll unerfüllter Träume bis zu den luxuriösen Appartements russischer Milliardäre: ANORA ist eine wilde Odyssee durch die Gegensätze der Gegenwart und kontrastreichen Genres, zwischen denen die Außenseiter des Lebens ihren persönlichen Silberstreif am Horizont entdecken.\n\nDie titelgebende Hauptrolle übernimmt Mikey Madison (Once Upon A Time in … Hollywood). Mark Eydelshteyn (The Land of Sasha), Yura Borisov (Abteil Nr. 6), Karren Karagulian (Red Rocket) und Vache Tovmasyan (Lost and Found in Armenia) komplettieren den Cast der preisgekrönten Tragikomödie.\n\nNeben Sean Baker zeichnen Alex Coco (Red Rocket) und Samantha Quan (Red Rocket) für die Produktion von ANORA verantwortlich. Als Ausführende Produzent*innen ergänzen Ken Meyer (Dog – Das Glück hat vier Pfoten), Clay Pecorin (Parachute), Glen Basner (Treasure – Familie ist ein fremdes Land), Alison Cohen (Promising Young Woman) und Milan Popelka (The Outfit – Verbrechen nach Maß) das Team.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
     "Dráma",
-    "Európsky"
+    "Romantický"
    ],
-   "runtime": "130 min"
+   "runtime": "139 min"
   }
  ]
 }

@@ -85,38 +85,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt11378946",
    "type": "movie",
    "name": "Michael",
@@ -134,22 +102,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -165,7 +117,23 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt15239678",
@@ -203,23 +171,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt0114369",
-   "type": "movie",
-   "name": "Sedem",
-   "poster": "https://images.justwatch.com/poster/292126885/s332/sedem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176318581/s1920/sedem.jpg",
-   "description": "Detektív poručík William Somerset pomaly končí svoju kariéru a jeho poslednou úlohou je zaučiť mladého a ambiciózneho detektíva Davida Millsa. Obaja sú nasadení na vyšetrovanie prípadu brutálnej vraždy, ktorý ich neodvolateľne vtiahne do pomýleného a zvráteného sveta psychicky narušeného, ale inteligentného a rafinovaného zločinca, s krycím menom Johna Doe. Vražedný maniak v besnom zabíjaní pokračuje - už na druhý deň sa nájde zohavené telo najlepšieho advokáta v meste, vedľa ktorého je krvou napísané slovo „chamtivosť“. Zdá sa, že to nie je posledná obeť a kým polícia vraha vypátra, bude každý zo siedmich smrteľných hriechov - obžerstvo, chamtivosť, lenivosť, smilstvo, pýcha, závisť a hnev - kruto potrestaný.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.6,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "127 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -240,6 +191,22 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt2798920",
    "type": "movie",
    "name": "Vyhladenie",
@@ -256,6 +223,41 @@
     "Sci-Fi"
    ],
    "runtime": "115 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   }
  ]
 }

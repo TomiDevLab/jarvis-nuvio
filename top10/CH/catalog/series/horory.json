@@ -37,6 +37,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
+   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -55,21 +72,23 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt11041332",
+   "id": "tt39980704",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
+   "name": "Yaga",
+   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
-   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
+   "description": "Ein Privatdetektiv untersucht das Verschwinden eines jungen Fischerei-Erben und gerät in Konflikt mit einem Detektiv, einem charismatischen Professor und einem Labyrinth rätselhafter Verdächtiger und alter Magie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
     "Dráma",
+    "Fantasy",
     "Horor",
-    "Thriller"
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "58 min"
+   "runtime": "30 min"
   },
   {
    "id": "tt2560140",
@@ -92,25 +111,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt39980704",
-   "type": "series",
-   "name": "Yaga",
-   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
-   "description": "Ein Privatdetektiv untersucht das Verschwinden eines jungen Fischerei-Erben und gerät in Konflikt mit einem Detektiv, einem charismatischen Professor und einem Labyrinth rätselhafter Verdächtiger und alter Magie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "30 min"
-  },
-  {
    "id": "tt23148340",
    "type": "series",
    "name": "Crystal Lake",
@@ -126,23 +126,6 @@
     "Thriller"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story - Die dunkle Seite in dir",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
-   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
   },
   {
    "id": "tt11540908",
@@ -181,24 +164,21 @@
    "runtime": "64 min"
   },
   {
-   "id": "tt1405406",
+   "id": "tt1844624",
    "type": "series",
-   "name": "Vampire Diaries",
-   "poster": "https://images.justwatch.com/poster/181451675/s332/Vampire-Diaries.jpg",
+   "name": "American Horror Story - Die dunkle Seite in dir",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/178039414/s1920/Vampire-Diaries.jpg",
-   "description": "Die Highschool-Schülerin Elena Gilbert hat ihre Eltern bei einem Autounfall verloren. Ihre Tante Jenna Sommers, die jüngere Schwester der Mutter, ist nach Mystic Falls gekommen, um sich um sie und ihren jüngeren Bruder Jeremy zu kümmern. Als der neue Mitschüler Stefan Salvatore auf der Bildfläche erscheint, weckt er sofort Elenas Interesse. Sie ahnt nicht, dass es sich bei Stefan um einen bereits jahrhundertealten Vampir handelt. Als dann noch Stefans älterer Bruder Damon auftaucht, der von Elena ebenfalls angezogen ist, überschlagen sich die Ereignisse. Stefan wird misstrauisch, denn er weiß, dass Damon nichts Gutes im Sinn hat. Elena wird in eine Welt hineingeworfen, von deren Existenz sie bislang nichts geahnt hat.",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
+   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
    "genres": [
     "Dráma",
-    "Fantasy",
     "Horor",
-    "Thriller",
-    "Romantický",
     "Sci-Fi"
    ],
-   "runtime": "42 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt3581920",
@@ -218,6 +198,26 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt1405406",
+   "type": "series",
+   "name": "Vampire Diaries",
+   "poster": "https://images.justwatch.com/poster/181451675/s332/Vampire-Diaries.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/178039414/s1920/Vampire-Diaries.jpg",
+   "description": "Die Highschool-Schülerin Elena Gilbert hat ihre Eltern bei einem Autounfall verloren. Ihre Tante Jenna Sommers, die jüngere Schwester der Mutter, ist nach Mystic Falls gekommen, um sich um sie und ihren jüngeren Bruder Jeremy zu kümmern. Als der neue Mitschüler Stefan Salvatore auf der Bildfläche erscheint, weckt er sofort Elenas Interesse. Sie ahnt nicht, dass es sich bei Stefan um einen bereits jahrhundertealten Vampir handelt. Als dann noch Stefans älterer Bruder Damon auftaucht, der von Elena ebenfalls angezogen ist, überschlagen sich die Ereignisse. Stefan wird misstrauisch, denn er weiß, dass Damon nichts Gutes im Sinn hat. Elena wird in eine Welt hineingeworfen, von deren Existenz sie bislang nichts geahnt hat.",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "42 min"
   },
   {
    "id": "tt35934755",

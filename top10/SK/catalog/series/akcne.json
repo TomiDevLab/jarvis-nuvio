@@ -141,6 +141,24 @@
    "runtime": "58 min"
   },
   {
+   "id": "tt0944947",
+   "type": "series",
+   "name": "Hra o tróny",
+   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
+   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
+   "releaseInfo": "2011",
+   "imdbRating": 9.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -158,22 +176,40 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt0944947",
+   "id": "tt33332385",
    "type": "series",
-   "name": "Hra o tróny",
-   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
-   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
-   "releaseInfo": "2011",
-   "imdbRating": 9.2,
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Bratstvo neohrozených",
+   "poster": "https://images.justwatch.com/poster/340856535/s332/bratstvo-neohrozenych.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176597110/s1920/bratstvo-neohrozenych.jpg",
+   "description": "Príbeh o druhej svetovej vojne. Od vstupu amerických vojsk na európske bojisko, cez významné Vylodenie v Normandii, Bastogne, smrť Adolfa Hitlera až po bezpodmienečnú kapituláciu Japonska. Seriál je obohatený výpoveďami účastníkov druhej svetovej vojny.",
+   "releaseInfo": "2001",
+   "imdbRating": 9.4,
    "genres": [
     "Akčný",
     "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Historický",
+    "Vojnový"
    ],
-   "runtime": "58 min"
+   "runtime": "59 min"
   },
   {
    "id": "tt0436992",
@@ -211,59 +247,20 @@
    "runtime": "32 min"
   },
   {
-   "id": "tt24053860",
+   "id": "tt2261391",
    "type": "series",
-   "name": "The Day of the Jackal",
-   "poster": "https://images.justwatch.com/poster/322756732/s332/the-day-of-the-jackal.jpg",
+   "name": "Chicagskí hasiči",
+   "poster": "https://images.justwatch.com/poster/355375742/s332/chicago-fire.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322756746/s1920/the-day-of-the-jackal.jpg",
-   "description": "Šakal, jedinečný a nepolapiteľný zabijak, stretne rovnocenného súpera vo vytrvalej britskej tajnej agentke, ktorá ho prenasleduje po celej Európe.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/355375744/s1920/chicago-fire.jpg",
+   "description": "Chicago Fire nás zavedie na 51. hasičskú stanicu k elitnej požiarnej, záchranné a zdravotnícke jednotke. Ukazuje povolanie, ktoré je neuveriteľne nebezpečné, vyčerpávajúce a stresujúce, ale tiež naplňujúce a vzrušujúce. Žiadny stereotyp tu nenájdete. Hrdinovia z 51. smerujú do miest, odkiaľ ostatný utekajú. Napriek všetkým rozdielom, rozporom či osobným antipatiám sa v profesionálnom živote tento tím snaží čeliť situáciám spojeným so životom a smrťou ako rodina.",
+   "releaseInfo": "2012",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "51 min"
-  },
-  {
-   "id": "tt0185906",
-   "type": "series",
-   "name": "Bratstvo neohrozených",
-   "poster": "https://images.justwatch.com/poster/340856535/s332/bratstvo-neohrozenych.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176597110/s1920/bratstvo-neohrozenych.jpg",
-   "description": "Príbeh o druhej svetovej vojne. Od vstupu amerických vojsk na európske bojisko, cez významné Vylodenie v Normandii, Bastogne, smrť Adolfa Hitlera až po bezpodmienečnú kapituláciu Japonska. Seriál je obohatený výpoveďami účastníkov druhej svetovej vojny.",
-   "releaseInfo": "2001",
-   "imdbRating": 9.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Vojnový"
-   ],
-   "runtime": "59 min"
-  },
-  {
-   "id": "tt1520211",
-   "type": "series",
-   "name": "Walking Dead",
-   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
-   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.1,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "46 min"
+   "runtime": "42 min"
   }
  ]
 }

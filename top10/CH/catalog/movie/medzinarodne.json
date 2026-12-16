@@ -55,23 +55,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt0070130",
-   "type": "movie",
-   "name": "Das große Fressen",
-   "poster": "https://images.justwatch.com/poster/310099323/s332/Das-grosse-Fressen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355672579/s1920/Das-grosse-Fressen.jpg",
-   "description": "Marcello, Michel, Ugo und Phillippe haben ihre besten Jahre hinter sich. Gelangweilt vom Leben im Überfluss und angeödet vom Mangel an neuen Herausforderungen beschließen sie, sich in einer abgelegenen Villa zu Tode zu fressen. Drei Callgirls und die üppige Lehrerin Andrea leisten den Lebensmüden bei ihrem Selbstmord durch orale Genusszuführung Gesellschaft. Fressgier und Sextrieb verschmelzen miteinander und nach und nach ereilt die Männer ihr selbst gewähltes Schicksal...",
-   "releaseInfo": "1973",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "130 min"
-  },
-  {
    "id": "tt1951266",
    "type": "movie",
    "name": "Die Tribute von Panem - Mockingjay Teil 2",
@@ -87,24 +70,24 @@
     "Sci-Fi",
     "Európsky"
    ],
-   "runtime": "136 min"
+   "runtime": "137 min"
   },
   {
-   "id": "tt0457939",
+   "id": "tt0070130",
    "type": "movie",
-   "name": "Liebe braucht keine Ferien",
-   "poster": "https://images.justwatch.com/poster/239196048/s332/Liebe-braucht-keine-Ferien.jpg",
+   "name": "Das große Fressen",
+   "poster": "https://images.justwatch.com/poster/310099323/s332/Das-grosse-Fressen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/Liebe-braucht-keine-Ferien.jpg",
-   "description": "Eine Kinotrailerproduzentin in L. A. und eine Journalistin in London wollen dem Liebesdrama entfliehen, indem sie über Weihnachten zwei Wochen lang die Häuser tauschen.",
-   "releaseInfo": "2006",
+   "background": "https://images.justwatch.com/backdrop/355672579/s1920/Das-grosse-Fressen.jpg",
+   "description": "Marcello, Michel, Ugo und Phillippe haben ihre besten Jahre hinter sich. Gelangweilt vom Leben im Überfluss und angeödet vom Mangel an neuen Herausforderungen beschließen sie, sich in einer abgelegenen Villa zu Tode zu fressen. Drei Callgirls und die üppige Lehrerin Andrea leisten den Lebensmüden bei ihrem Selbstmord durch orale Genusszuführung Gesellschaft. Fressgier und Sextrieb verschmelzen miteinander und nach und nach ereilt die Männer ihr selbst gewähltes Schicksal...",
+   "releaseInfo": "1973",
    "imdbRating": 7,
    "genres": [
     "Komédia",
-    "Romantický",
+    "Dráma",
     "Európsky"
    ],
-   "runtime": "136 min"
+   "runtime": "130 min"
   },
   {
    "id": "tt1255953",
@@ -141,6 +124,23 @@
     "Európsky"
    ],
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Liebe braucht keine Ferien",
+   "poster": "https://images.justwatch.com/poster/239196048/s332/Liebe-braucht-keine-Ferien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/Liebe-braucht-keine-Ferien.jpg",
+   "description": "Eine Kinotrailerproduzentin in L. A. und eine Journalistin in London wollen dem Liebesdrama entfliehen, indem sie über Weihnachten zwei Wochen lang die Häuser tauschen.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
   },
   {
    "id": "tt3166500",
@@ -189,7 +189,7 @@
     "Thriller",
     "Európsky"
    ],
-   "runtime": "144 min"
+   "runtime": "147 min"
   },
   {
    "id": "tt1748179",
@@ -211,6 +211,23 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt4024814",
+   "type": "movie",
+   "name": "Fucking Berlin",
+   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
+   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
+   "releaseInfo": "2016",
+   "imdbRating": 5.2,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0363163",
    "type": "movie",
    "name": "Der Untergang",
@@ -229,39 +246,23 @@
    "runtime": "156 min"
   },
   {
-   "id": "tt0252503",
+   "id": "tt0119167",
    "type": "movie",
-   "name": "Heist - Der letzte Coup",
-   "poster": "https://images.justwatch.com/poster/10669805/s332/Heist-Der-letzte-Coup.jpg",
+   "name": "Funny Games",
+   "poster": "https://images.justwatch.com/poster/300636314/s332/Funny-Games.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344845428/s1920/Heist-Der-letzte-Coup.jpg",
-   "description": "Joe Moore hat eine schöne junge Frau, man schuldet ihm Geld, er liebt seinen Beruf. Er ist ein Dieb. Sein Profi-Image bekommt einen Knacks, als er sich von einer Überwachungskamera filmen lässt. Sein Hehler Bergman verhandelt daraufhin noch einmal neu über die Summe, die er Moore schuldet. Und möglicherweise betrügt Moores Frau Fran ihn mit dem jungen Assistenten des Hehlers. Plötzlich sind Moore, sein Partner Bobby Blane und ihr Faktotum Pinky Pincus völlig pleite – sie werden hintergangen und erpresst. Moore sieht sich gezwungen, für Bergman noch einen letzten großen Job zu erledigen.",
-   "releaseInfo": "2001",
-   "imdbRating": 6.5,
+   "background": "https://images.justwatch.com/backdrop/302429294/s1920/Funny-Games.jpg",
+   "description": "Für Anna, Georg, Sohnemann und den lieben Hundi soll es ein schöner Urlaub werden. Im großen Ferienhaus will die wohlhabende Familie endlich mal ausspannen, golfen, Boot fahren und grillen. Doch die Ruhe wird durch zwei wohl erzogene junge Männer gestört, die sich als waschechte Psychopathen entpuppen. Beide rufen sich als Peter und Paul, Tom und Jerry oder auch Beavis und Butthead und terrorisieren die Familie …",
+   "releaseInfo": "1997",
+   "imdbRating": 7.5,
    "genres": [
-    "Akčný",
     "Krimi",
     "Dráma",
+    "Horor",
     "Thriller",
     "Európsky"
    ],
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt2987732",
-   "type": "movie",
-   "name": "Fack ju Göhte",
-   "poster": "https://images.justwatch.com/poster/53182803/s332/Fack-ju-Goehte.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/268004046/s1920/Fack-ju-Goehte.jpg",
-   "description": "Kleinganove Zeki Müller landet bei der Suche nach seiner Diebesbeute als Aushilfslehrer an einer Schule. Den Lehrerberuf führt er laut eigener Aussage nur nebenberuflich aus und das merkt man schnell: Er bedient sich unkonventioneller Methoden, wie beispielsweise seiner an Schülern erprobten Paintball-Pädagogik, und hat auch sonst keinen blassen Schimmer von den Unterrichtsthemen. Als Neuer an der Schule bekommt er gleich die Problemklasse aufs Auge gedrückt. Mit seinen rabiaten Mitteln und ungewöhnlichen Lehrmethoden mischt er die Chaosklasse und auch die Lehrerschaft ordentlich auf. Und schließlich ist da noch die Referendarin Lisi Schnabelstedt, die ihm nicht nur dank ihrer pädagogischen Ratschläge etwas bedeutet... Zeki muss sich entscheiden, ob er die Chance auf ein anständiges Leben und die große Liebe ergreifen will.",
-   "releaseInfo": "2013",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "117 min"
+   "runtime": "108 min"
   }
  ]
 }

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "id": "tt2431250",
+  "type": "series",
+  "name": "Unsere kleine Farm",
+  "poster": "https://images.justwatch.com/poster/345783068/s332/little-house-on-the-prairie.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/345783078/s1920/little-house-on-the-prairie.jpg",
+  "description": "Familie Ingalls beginnt ein neues Leben im Wilden Westen, wo die Freude an der Natur und der Kampf ums Überleben eng miteinander verbunden sind.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.3,
+  "genres": [
+   "Dráma",
+   "Historický",
+   "Rodinný",
+   "Romantický",
+   "Western"
+  ],
+  "runtime": "49 min",
+  "videos": [
+   {
+    "id": "tt2431250:1:1",
+    "title": "Independence",
+    "season": 1,
+    "episode": 1,
+    "overview": "Familie Ingalls tauscht die Wälder Wisconsins gegen die weiten Prärien von Kansas ein, wo ihr neues Leben sowohl atemberaubende Naturschönheit als auch große Gefahren birgt."
+   },
+   {
+    "id": "tt2431250:1:2",
+    "title": "Die Farm in der Prärie",
+    "season": 1,
+    "episode": 2,
+    "overview": "Ein Nachbar hilft den Ingalls beim Bau ihres neuen Farmhauses. Ihre wachsende Verbundenheit wird aber durch die Schatten seiner – und Carolines – Vergangenheit gefährdet."
+   },
+   {
+    "id": "tt2431250:1:3",
+    "title": "Nachrichten aus aller Welt",
+    "season": 1,
+    "episode": 3,
+    "overview": "Die kleine Farm ist fast fertig. Eine verstörende Begegnung führt jedoch dazu, dass die Familie ihre Entscheidung, sich in Independence niederzulassen, infrage stellt."
+   },
+   {
+    "id": "tt2431250:1:4",
+    "title": "Das Leben schätzen",
+    "season": 1,
+    "episode": 4,
+    "overview": "In der Stadt greift das Fieber um sich und Medikamente sind knapp. Die Ingalls stehen vor ihrer bisher gefährlichsten Herausforderung."
+   },
+   {
+    "id": "tt2431250:1:5",
+    "title": "Ein Kreis blauer Himmel",
+    "season": 1,
+    "episode": 5,
+    "overview": "Caroline und die Mädchen versuchen, bei einer Damenveranstaltung dazuzugehören. Charles sucht nach den verschwundenen Pferden der Familie und hilft einem Unschuldigen."
+   },
+   {
+    "id": "tt2431250:1:6",
+    "title": "Friede auf Erden",
+    "season": 1,
+    "episode": 6,
+    "overview": "Eingeschneit und von allen abgeschnitten versuchen die Ingalls an Heiligabend, in Weihnachtsstimmung zu kommen. Der Weihnachtsmann hat jedoch einige Überraschungen parat."
+   },
+   {
+    "id": "tt2431250:1:7",
+    "title": "Ein sanfterer Ton im Klang des Windes",
+    "season": 1,
+    "episode": 7,
+    "overview": "Die Osage kommen zu einem wichtigen Stammestreffen zusammen. Es geht um das Schicksal des Landes – und um Lauras Freundschaft mit Guter Adler."
+   },
+   {
+    "id": "tt2431250:1:8",
+    "title": "Das ist jetzt",
+    "season": 1,
+    "episode": 8,
+    "overview": "Nachdem sie von den Schulden ihrer Eltern erfahren haben, beschließen Laura und Mary mitzuhelfen, indem sie das Preisgeld zur Gründungsfeier der Stadt gewinnen."
+   }
+  ]
+ }
+}

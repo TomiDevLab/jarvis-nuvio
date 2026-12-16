@@ -68,7 +68,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "54 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt23148340",
@@ -105,6 +105,41 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt1844624",
+   "type": "series",
+   "name": "American Horror Story",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
+   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt1520211",
@@ -161,6 +196,23 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt36303968",
    "type": "series",
    "name": "Furious",
@@ -176,58 +228,6 @@
     "Thriller"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
-   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
-   "id": "tt10970552",
-   "type": "series",
-   "name": "Strašidelné sídlo Bly",
-   "poster": "https://images.justwatch.com/poster/207993159/s332/the-haunting-of-bly-manor.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/207235046/s1920/the-haunting-of-bly-manor.jpg",
-   "description": "Keď je niekto mŕtvy, ešte to neznamená, že už tu nie je. Gotický romantický príbeh, v ktorom opatrovateľka padá do priepasti desivých tajomstiev.",
-   "releaseInfo": "2020",
-   "imdbRating": 7.4,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
   },
   {
    "id": "tt0460681",
@@ -249,21 +249,23 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt11540908",
+   "id": "tt3581920",
    "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "name": "Posledný z nás",
+   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
+   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.4,
    "genres": [
+    "Akčný",
     "Dráma",
     "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "52 min"
+   "runtime": "57 min"
   }
  ]
 }

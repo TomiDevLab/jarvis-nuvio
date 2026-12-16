@@ -15,7 +15,7 @@
     "Horor",
     "Thriller"
    ],
-   "runtime": "108 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt26657236",
@@ -45,6 +45,7 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
+    "Akčný",
     "Horor",
     "Sci-Fi"
    ],
@@ -103,22 +104,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "100 min"
-  },
-  {
    "id": "tt5040012",
    "type": "movie",
    "name": "Nosferatu - Der Untote",
@@ -133,6 +118,22 @@
     "Horor"
    ],
    "runtime": "133 min"
+  },
+  {
+   "id": "tt16300962",
+   "type": "movie",
+   "name": "When Evil Lurks",
+   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
+   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.9,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "99 min"
   },
   {
    "id": "tt3416532",
@@ -151,6 +152,23 @@
     "Horor",
     "Rodinný",
     "Európsky"
+   ],
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "poster": "https://images.justwatch.com/poster/356243373/s332/clayface.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344565168/s1920/clayface.jpg",
+   "description": "Diese Hollywood-Horrorgeschichte handelt von einem B-Movie-Schauspieler, der sich eine Substanz injiziert, um relevant zu bleiben. Doch er muss feststellen, dass er dadurch sein Gesicht und seinen Körper beliebig verändern kann und zu einem wandelnden Klumpen Lehm wird.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
    ],
    "runtime": "108 min"
   },
@@ -174,21 +192,22 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt34890576",
+   "id": "tt4857264",
    "type": "movie",
-   "name": "Clayface",
-   "poster": "https://images.justwatch.com/poster/356243373/s332/clayface.jpg",
+   "name": "Der unsichtbare Gast",
+   "poster": "https://images.justwatch.com/poster/207109891/s332/Der-unsichtbare-Gast.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344565168/s1920/clayface.jpg",
-   "description": "Diese Hollywood-Horrorgeschichte handelt von einem B-Movie-Schauspieler, der sich eine Substanz injiziert, um relevant zu bleiben. Doch er muss feststellen, dass er dadurch sein Gesicht und seinen Körper beliebig verändern kann und zu einem wandelnden Klumpen Lehm wird.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/5236870/s1920/Der-unsichtbare-Gast.jpg",
+   "description": "Ein junger Geschäftsmann wacht in einem Hotelzimmer neben seiner toten Geliebten auf. Er engagiert eine Top-Anwältin, um zu klären, wie er unter Mordverdacht geriet.",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
    "genres": [
-    "Horor",
+    "Krimi",
+    "Dráma",
     "Thriller",
-    "Sci-Fi"
+    "Európsky"
    ],
-   "runtime": "108 min"
+   "runtime": "107 min"
   },
   {
    "id": "tt9619824",
@@ -208,24 +227,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt4857264",
-   "type": "movie",
-   "name": "Der unsichtbare Gast",
-   "poster": "https://images.justwatch.com/poster/207109891/s332/Der-unsichtbare-Gast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/5236870/s1920/Der-unsichtbare-Gast.jpg",
-   "description": "Ein junger Geschäftsmann wacht in einem Hotelzimmer neben seiner toten Geliebten auf. Er engagiert eine Top-Anwältin, um zu klären, wie er unter Mordverdacht geriet.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt36586020",
    "type": "movie",
    "name": "Other Mommy",
@@ -242,21 +243,21 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0087363",
+   "id": "tt0089907",
    "type": "movie",
-   "name": "Gremlins - Kleine Monster",
-   "poster": "https://images.justwatch.com/poster/249251031/s332/Gremlins-Kleine-Monster.jpg",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/248734646/s1920/Gremlins-Kleine-Monster.jpg",
-   "description": "Warnung: halte sie von Wasser fern – halte sie von Licht fern – aber das Wichtigste überhaupt: egal, wie sehr sie betteln: in keinem Fall dürfen sie nach Mitternacht gefüttert werden – niemals! Drei mysteriöse Warnungen, bevor Billy Pelzer sein neues kuscheliges Haustier in die Arme schließen kann. Doch er hätte besser auf die Warnungen gehört, denn aus dem possierlichen Weihnachtsgeschenk wird ein Albtraum für eine ganze Stadt. Ein kleines, drolliges Tier vermehrt sich in Sekundenschnelle und es entstehen grauenvolle und doch hochintelligente Monster.",
-   "releaseInfo": "1984",
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
    "imdbRating": 7.3,
    "genres": [
     "Komédia",
-    "Fantasy",
-    "Horor"
+    "Horor",
+    "Sci-Fi"
    ],
-   "runtime": "106 min"
+   "runtime": "91 min"
   }
  ]
 }

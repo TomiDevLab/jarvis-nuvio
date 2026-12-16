@@ -68,41 +68,23 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "106 min"
   },
   {
-   "id": "tt0120791",
+   "id": "tt0212338",
    "type": "movie",
-   "name": "Magická posadnutosť",
-   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
+   "name": "Foter je lotor",
+   "poster": "https://images.justwatch.com/poster/294240857/s332/foter-je-lotor.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
-   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
-   "releaseInfo": "1998",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/201803686/s1920/foter-je-lotor.jpg",
+   "description": "Greg Focker miluje Pamelu, že je schopný pre ňu aj zomrieť. Keď sa objaví vhodná zámienka, ako spoznať jej rodičov a požiadať ich o ruku, neváha. Pamelin otec je však bývalý agent CIA, ktorý sa zrejme ako podozrievavý už narodil. A prvorodená dcéra sa rozhodne nezískava ľahko, zvlášť, ak Greg nemá pozitívny vzťah k mačkám, pracuje ako zdravotná sestra, má nemožné priezvisko a detektor lži ho usvedčí, že vie, čo sú to pornofilmy. Budúci svokor je jednoducho extrémne náročný chlapík a tak to vyzerá, že zo svadby nič nebude...",
+   "releaseInfo": "2000",
+   "imdbRating": 7,
    "genres": [
     "Komédia",
-    "Fantasy",
     "Romantický"
    ],
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Magická posadnutosť 2",
-   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
-   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "130 min"
+   "runtime": "108 min"
   },
   {
    "id": "tt6611324",
@@ -122,6 +104,23 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0120791",
+   "type": "movie",
+   "name": "Magická posadnutosť",
+   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
+   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
+   "releaseInfo": "1998",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "104 min"
+  },
+  {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
@@ -136,22 +135,6 @@
     "Romantický"
    ],
    "runtime": "164 min"
-  },
-  {
-   "id": "tt16578828",
-   "type": "movie",
-   "name": "Borders of Love",
-   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
-   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.4,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "95 min"
   },
   {
    "id": "tt37853455",
@@ -206,36 +189,39 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0212338",
+   "id": "tt32588798",
    "type": "movie",
-   "name": "Foter je lotor",
-   "poster": "https://images.justwatch.com/poster/294240857/s332/foter-je-lotor.jpg",
+   "name": "Magická posadnutosť 2",
+   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201803686/s1920/foter-je-lotor.jpg",
-   "description": "Greg Focker miluje Pamelu, že je schopný pre ňu aj zomrieť. Keď sa objaví vhodná zámienka, ako spoznať jej rodičov a požiadať ich o ruku, neváha. Pamelin otec je však bývalý agent CIA, ktorý sa zrejme ako podozrievavý už narodil. A prvorodená dcéra sa rozhodne nezískava ľahko, zvlášť, ak Greg nemá pozitívny vzťah k mačkám, pracuje ako zdravotná sestra, má nemožné priezvisko a detektor lži ho usvedčí, že vie, čo sú to pornofilmy. Budúci svokor je jednoducho extrémne náročný chlapík a tak to vyzerá, že zo svadby nič nebude...",
-   "releaseInfo": "2000",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
+   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
    "genres": [
     "Komédia",
+    "Fantasy",
     "Romantický"
    ],
-   "runtime": "108 min"
+   "runtime": "130 min"
   },
   {
-   "id": "tt0290002",
+   "id": "tt1951264",
    "type": "movie",
-   "name": "Jeho foter, to je lotor!",
-   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
+   "name": "Hry o život: Skúška ohňom",
+   "poster": "https://images.justwatch.com/poster/292093948/s332/hry-o-zivot-skuska-ohnom.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
-   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
-   "releaseInfo": "2004",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/335344995/s1920/hry-o-zivot-skuska-ohnom.jpg",
+   "description": "V druhom pokračovaní filmového hitu Hry o život sa hlavná hrdinka Katniss Everdeenová vracia domov spolu s Peetom Mellarkom. Obom sa im podarilo prežiť prvý boj v aréne a môžu ísť navštíviť svoje rodiny a priateľov. Ako víťazi Hier sa však čoskoro musia vydať na okružnú cestu po všetkých krajoch Panemu. Počas návštev jednotlivých krajov Katniss vycíti, že sa neodvratne schyľuje k revolúcii. Prezident Snow v snahe upevniť moc Kapitolu vyhlási výnimočné 75. Hry o život, ktoré rozhodnú o budúcnosti celého Panemu a navždy zmenia život jeho obyvateľov.",
+   "releaseInfo": "2013",
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
-    "Romantický"
+    "Akčný",
+    "Thriller",
+    "Romantický",
+    "Sci-Fi"
    ],
-   "runtime": "115 min"
+   "runtime": "146 min"
   },
   {
    "id": "tt39316936",

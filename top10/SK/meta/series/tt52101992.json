@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "tt52101992",
+  "type": "series",
+  "name": "TIMBERLAKE",
+  "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+  "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
+  "releaseInfo": "2026",
+  "imdbRating": 4.4,
+  "genres": [
+   "Dokumentárny"
+  ],
+  "runtime": "62 min",
+  "videos": [
+   {
+    "id": "tt52101992:1:1",
+    "title": "Veľký Justin, malý Justin",
+    "season": 1,
+    "episode": 1,
+    "overview": "Od detstva až po hviezdnu chlapčenskú skupinu. Justin spomína na prvé roky, keď sa to celé začalo."
+   },
+   {
+    "id": "tt52101992:1:2",
+    "title": "Justified",
+    "season": 1,
+    "episode": 2,
+    "overview": "Justin hovorí o chaotickom živote popovej superstar, o prvej láske aj o vystúpení v polčase v roku 2004."
+   },
+   {
+    "id": "tt52101992:1:3",
+    "title": "Kráľ džungle",
+    "season": 1,
+    "episode": 3,
+    "overview": "Justin a Jessica hovoria o zosúladení úspešnej kariéry s rodinným životom a o náročných situáciach, ktorým čelili."
+   },
+   {
+    "id": "tt52101992:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": ""
+   }
+  ]
+ }
+}

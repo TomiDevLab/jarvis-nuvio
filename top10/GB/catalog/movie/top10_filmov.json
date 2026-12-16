@@ -101,22 +101,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt10545296",
-   "type": "movie",
-   "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
-   "poster": "https://images.justwatch.com/poster/307659151/s332/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322397097/s1920/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
-   "description": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt0985699",
    "type": "movie",
    "name": "Valkyrie",
@@ -136,6 +120,39 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.justwatch.com/poster/312362420/s332/dune-part-two.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/dune-part-two.jpg",
+   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
+  },
+  {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "poster": "https://images.justwatch.com/poster/307659151/s332/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322397097/s1920/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+   "description": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
+  },
+  {
    "id": "tt22084616",
    "type": "movie",
    "name": "Spider-Man: Brand New Day",
@@ -150,23 +167,6 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
-  },
-  {
-   "id": "tt37287335",
-   "type": "movie",
-   "name": "Obsession",
-   "poster": "https://images.justwatch.com/poster/346817191/s332/obsession-2025.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2025.jpg",
-   "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Fantasy",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "108 min"
   }
  ]
 }

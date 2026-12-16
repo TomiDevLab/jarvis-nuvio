@@ -35,7 +35,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "66 min"
+   "runtime": "65 min"
   },
   {
    "id": "tt1281973",
@@ -109,27 +109,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt23640964",
-   "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
-   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt1442464",
    "type": "series",
    "name": "The Middle",
@@ -161,6 +140,27 @@
     "Reality"
    ],
    "runtime": "50 min"
+  },
+  {
+   "id": "tt23640964",
+   "type": "series",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
+   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt7441658",
@@ -258,6 +258,25 @@
     "Romantický"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt2431250",
+   "type": "series",
+   "name": "Unsere kleine Farm",
+   "poster": "https://images.justwatch.com/poster/345783068/s332/little-house-on-the-prairie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345783078/s1920/little-house-on-the-prairie.jpg",
+   "description": "Familie Ingalls beginnt ein neues Leben im Wilden Westen, wo die Freude an der Natur und der Kampf ums Überleben eng miteinander verbunden sind.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Rodinný",
+    "Romantický",
+    "Western"
+   ],
+   "runtime": "49 min"
   }
  ]
 }

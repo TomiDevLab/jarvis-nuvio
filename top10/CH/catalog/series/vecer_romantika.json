@@ -127,6 +127,23 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Die Serie folgt zunächst der Handlung von Stolz und Vorurteil aus der Sicht der Nebenfigur Mary Bennet. Sie wirkt neben ihren Schwestern eher unscheinbar und wenig ansprechend für Werber, ist Brillenträgerin und Bücherwurm. In das Leben der Bennets treten die Gentlemen Bingley und Darcy sowie Collins, ein Cousin des Vaters. Nachdem durch den Verlauf des Romans nach und nach alle Schwestern Marys verheiratet sind, bleibt Mary allein bei den Eltern zurück. Eine neue Handlung beginnt durch den Tod des Vaters, worauf Mary ein Angebot erhält, bei den Verwandten Gardiners in London als Gouvernante zu leben. Dort erlebt sie ihre Selbstfindung und ein eigenes Liebesabenteuer.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "30 min"
+  },
+  {
    "id": "tt13720112",
    "type": "series",
    "name": "Die Kaiserin",
@@ -190,22 +207,6 @@
     "Romantický"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt30505625",
-   "type": "series",
-   "name": "Mix Tape",
-   "poster": "https://images.justwatch.com/poster/332814552/s332/mix-tape.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331936477/s1920/mix-tape.jpg",
-   "description": "Ein Song. Zwei Kontinente. Eine zweite Chance? Jahrzehnte später lässt ein Mixtape Dans und Alisons erste Liebe neu aufleben.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "57 min"
   },
   {
    "id": "tt39943756",

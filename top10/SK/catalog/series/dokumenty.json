@@ -17,6 +17,22 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt2044056",
    "type": "series",
    "name": "The Story of Film: An Odyssey",
@@ -53,21 +69,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt23552982",
-   "type": "series",
-   "name": "U.S. Navy SEALs",
-   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
-   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
-   "releaseInfo": "1996",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt13530014",
    "type": "series",
    "name": "Signs of a Psychopath",
@@ -99,6 +100,21 @@
     "Dráma"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt23552982",
+   "type": "series",
+   "name": "U.S. Navy SEALs",
+   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
+   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
+   "releaseInfo": "1996",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt3455408",
@@ -169,6 +185,21 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt10541088",
    "type": "series",
    "name": "Clarksonova farma",
@@ -200,39 +231,6 @@
     "Dokumentárny"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt43681696",
-   "type": "series",
-   "name": "Taken: Natalee Holloway",
-   "poster": "https://images.justwatch.com/poster/355784537/s332/taken-natalee-holloway.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357283411/s1920/taken-natalee-holloway.jpg",
-   "description": "Explores the 2005 disappearance of 18-year-old Natalee Holloway during a graduation trip to Aruba and her mother Beth's two-decade search for answers and justice.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "37 min"
-  },
-  {
-   "id": "tt50986405",
-   "type": "series",
-   "name": "World War II: Behind Enemy Lines",
-   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
-   "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Vojnový"
-   ],
-   "runtime": "45 min"
   }
  ]
 }

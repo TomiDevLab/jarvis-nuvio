@@ -104,6 +104,25 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt4955642",
+   "type": "series",
+   "name": "The Good Place",
+   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
+   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
+   "releaseInfo": "2016",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt39201866",
    "type": "series",
    "name": "100 Days of Deception",
@@ -125,25 +144,6 @@
    "runtime": "71 min"
   },
   {
-   "id": "tt4955642",
-   "type": "series",
-   "name": "The Good Place",
-   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
-   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt0108778",
    "type": "series",
    "name": "Friends",
@@ -158,38 +158,6 @@
     "Romantický"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt0413573",
-   "type": "series",
-   "name": "Grey's Anatomy: Die jungen Ärzte",
-   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
-   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "47 min"
-  },
-  {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Loïs kommt mit Max, der Liebe ihres Lebens, in Belrose an. Lane, der Entwickler von \"Campus Drivers\", der angesagtesten App auf dem Campus, ist dafür bekannt, dass er sich auf niemanden einlässt. Ihre Wege hätten sich nie kreuzen sollen. Doch manche Begegnungen verändern alles und reißen alte Wunden wieder auf. Und wenn die Liebe unerwartet aufflammt, ist nichts mehr sicher.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt35495073",
@@ -209,20 +177,20 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt30505625",
+   "id": "tt0413573",
    "type": "series",
-   "name": "Mix Tape",
-   "poster": "https://images.justwatch.com/poster/332814552/s332/mix-tape.jpg",
+   "name": "Grey's Anatomy: Die jungen Ärzte",
+   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331936477/s1920/mix-tape.jpg",
-   "description": "Ein Song. Zwei Kontinente. Eine zweite Chance? Jahrzehnte später lässt ein Mixtape Dans und Alisons erste Liebe neu aufleben.",
-   "releaseInfo": "2025",
+   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
+   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+   "releaseInfo": "2005",
    "imdbRating": 7.6,
    "genres": [
     "Dráma",
     "Romantický"
    ],
-   "runtime": "57 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt36475261",
@@ -242,6 +210,23 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Die Serie folgt zunächst der Handlung von Stolz und Vorurteil aus der Sicht der Nebenfigur Mary Bennet. Sie wirkt neben ihren Schwestern eher unscheinbar und wenig ansprechend für Werber, ist Brillenträgerin und Bücherwurm. In das Leben der Bennets treten die Gentlemen Bingley und Darcy sowie Collins, ein Cousin des Vaters. Nachdem durch den Verlauf des Romans nach und nach alle Schwestern Marys verheiratet sind, bleibt Mary allein bei den Eltern zurück. Eine neue Handlung beginnt durch den Tod des Vaters, worauf Mary ein Angebot erhält, bei den Verwandten Gardiners in London als Gouvernante zu leben. Dort erlebt sie ihre Selbstfindung und ein eigenes Liebesabenteuer.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "30 min"
+  },
+  {
    "id": "tt0898266",
    "type": "series",
    "name": "The Big Bang Theory",
@@ -256,6 +241,22 @@
     "Romantický"
    ],
    "runtime": "20 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Loïs kommt mit Max, der Liebe ihres Lebens, in Belrose an. Lane, der Entwickler von \"Campus Drivers\", der angesagtesten App auf dem Campus, ist dafür bekannt, dass er sich auf niemanden einlässt. Ihre Wege hätten sich nie kreuzen sollen. Doch manche Begegnungen verändern alles und reißen alte Wunden wieder auf. Und wenn die Liebe unerwartet aufflammt, ist nichts mehr sicher.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   }
  ]
 }

@@ -11,6 +11,7 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
+    "Akčný",
     "Horor",
     "Sci-Fi"
    ],
@@ -25,27 +26,11 @@
    "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
    "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
    "releaseInfo": "2022",
-   "imdbRating": 9.3,
+   "imdbRating": 9.2,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
   },
   {
    "id": "tt31195136",
@@ -101,6 +86,22 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt10218112",
    "type": "movie",
    "name": "Courageous Warriors Beauty from the Ashes",
@@ -136,35 +137,20 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt16578828",
+   "id": "tt1800308",
    "type": "movie",
-   "name": "Borders of Love",
-   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
-   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.4,
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
    "genres": [
-    "Dráma",
-    "Romantický"
+    "Dokumentárny",
+    "Dráma"
    ],
-   "runtime": "95 min"
-  },
-  {
-   "id": "tt1645170",
-   "type": "movie",
-   "name": "Diktátor",
-   "poster": "https://images.justwatch.com/poster/294318334/s332/diktator.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8665599/s1920/diktator.jpg",
-   "description": "Volá sa Aladdin a od smrti Kim Čong Ila je považovaný za posledného mohykána medzi diktátormi. Komik a mystifikátor Sacha Baron Cohen si po kazašskom Boratovi a rakúskom Brunovi navliekol mužnú bradu a spolu s ním masku neobmedzeného vládcu zemičky menom Wadiya, ktorú chce zo všetkých síl zachrániť pred demokraciou. Takého borca by chcel mať za svojho prezidenta každý.",
-   "releaseInfo": "2012",
-   "imdbRating": 6.5,
-   "genres": [
-    "Komédia"
-   ],
-   "runtime": "83 min"
+   "runtime": "77 min"
   },
   {
    "id": "tt0307987",
@@ -184,6 +170,21 @@
    "runtime": "92 min"
   },
   {
+   "id": "tt1645170",
+   "type": "movie",
+   "name": "Diktátor",
+   "poster": "https://images.justwatch.com/poster/294318334/s332/diktator.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8665599/s1920/diktator.jpg",
+   "description": "Volá sa Aladdin a od smrti Kim Čong Ila je považovaný za posledného mohykána medzi diktátormi. Komik a mystifikátor Sacha Baron Cohen si po kazašskom Boratovi a rakúskom Brunovi navliekol mužnú bradu a spolu s ním masku neobmedzeného vládcu zemičky menom Wadiya, ktorú chce zo všetkých síl zachrániť pred demokraciou. Takého borca by chcel mať za svojho prezidenta každý.",
+   "releaseInfo": "2012",
+   "imdbRating": 6.5,
+   "genres": [
+    "Komédia"
+   ],
+   "runtime": "83 min"
+  },
+  {
    "id": "tt0060345",
    "type": "movie",
    "name": "How the Grinch Stole Christmas!",
@@ -200,23 +201,6 @@
     "Rodinný"
    ],
    "runtime": "26 min"
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "Predvianočná nočná mora",
-   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
-   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
   },
   {
    "id": "tt0059026",

@@ -54,25 +54,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0455275",
-   "type": "series",
-   "name": "Prison Break: Útek z väzenia",
-   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
-   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
-   "releaseInfo": "2005",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt1399664",
    "type": "series",
    "name": "Nočný recepčný",
@@ -109,6 +90,25 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt0455275",
+   "type": "series",
+   "name": "Prison Break: Útek z väzenia",
+   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
+   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
+   "releaseInfo": "2005",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt2306299",
    "type": "series",
    "name": "Vikingovia",
@@ -126,23 +126,6 @@
     "Európsky"
    ],
    "runtime": "45 min"
-  },
-  {
-   "id": "tt1606375",
-   "type": "series",
-   "name": "Pánstvo Downton",
-   "poster": "https://images.justwatch.com/poster/177312157/s332/downton-abbey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177312161/s1920/downton-abbey.jpg",
-   "description": "Aké by to bolo žiť na anglickom panstve v čase vlády kráľa Juraja V. potom, čo stroskotá loď Titanic? Nahliadnite do životov šľachtickej rodiny Crawleyových a ich početného služobníctva, ktorí žijú na panstve Downton.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "58 min"
   },
   {
    "id": "tt6468322",
@@ -181,6 +164,23 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt1606375",
+   "type": "series",
+   "name": "Pánstvo Downton",
+   "poster": "https://images.justwatch.com/poster/177312157/s332/downton-abbey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177312161/s1920/downton-abbey.jpg",
+   "description": "Aké by to bolo žiť na anglickom panstve v čase vlády kráľa Juraja V. potom, čo stroskotá loď Titanic? Nahliadnite do životov šľachtickej rodiny Crawleyových a ich početného služobníctva, ktorí žijú na panstve Downton.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt4082744",
    "type": "series",
    "name": "Lovci pokladov",
@@ -216,24 +216,6 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt0118401",
-   "type": "series",
-   "name": "Vraždy v Midsomeri",
-   "poster": "https://images.justwatch.com/poster/256745077/s332/vrazdy-v-midsomeri.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/178281544/s1920/vrazdy-v-midsomeri.jpg",
-   "description": "Midsomer – nádherné miesto uprostred Anglicka, kde žijú celkom mierumilovní ľudia. Avšak len do doby, kedy niekomu z nich „preskočí“ a začne vraždiť. A od toho tu je detektív šéf inšpektor Tom Barnaby a jeho spoločníci – detektív seržant Gavin Troy, detektív seržant Dan Scott a detektív Ben Jones, aby spoločnými silami prišli týmto častokrát brutálnym zločinom na koreň...",
-   "releaseInfo": "1997",
-   "imdbRating": 7.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "93 min"
-  },
-  {
    "id": "tt2951788",
    "type": "series",
    "name": "Death Comes to Pemberley",
@@ -252,23 +234,41 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt4179452",
+   "id": "tt0118401",
    "type": "series",
-   "name": "Posledné kráľovstvo",
-   "poster": "https://images.justwatch.com/poster/267592574/s332/the-last-kingdom.jpg",
+   "name": "Vraždy v Midsomeri",
+   "poster": "https://images.justwatch.com/poster/256745077/s332/vrazdy-v-midsomeri.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/9206595/s1920/the-last-kingdom.jpg",
-   "description": "V roku 872, keď veľa kráľovstiev na mieste dnešného Anglicka padlo do rúk Vikingov, veľké kráľovstvo Wessex zostalo samotné vo odpore pod velením kráľa Alfréda Veľkého. Uhtred, syn saského šľachtica, sa stane vďaka Vikingom sirotou a tí ho následne unesú a vychovajú medzi sebou. Donútený vybrať si medzi krajinou svojho pôvodu a ľuďmi, ktorí ho vychovali, jeho lojalita je večne testovaná.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/178281544/s1920/vrazdy-v-midsomeri.jpg",
+   "description": "Midsomer – nádherné miesto uprostred Anglicka, kde žijú celkom mierumilovní ľudia. Avšak len do doby, kedy niekomu z nich „preskočí“ a začne vraždiť. A od toho tu je detektív šéf inšpektor Tom Barnaby a jeho spoločníci – detektív seržant Gavin Troy, detektív seržant Dan Scott a detektív Ben Jones, aby spoločnými silami prišli týmto častokrát brutálnym zločinom na koreň...",
+   "releaseInfo": "1997",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "93 min"
+  },
+  {
+   "id": "tt0758790",
+   "type": "series",
+   "name": "Tudorovci",
+   "poster": "https://images.justwatch.com/poster/347850883/s332/tudorovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/247329115/s1920/tudorovci.jpg",
+   "description": "Rozvedená, popravená, zomrela, rozvedená, popravená, prežila. Taký je osud šiestich žien Henricha VIII., neblaho presláveného anglického kráľa (1491-1547), ktorý vládol svojej krajine štyridsať rokov a je považovaný za najkontroverznejšieho z jej panovníkov. Henrich VIII usadá na trón v devätnástich rokoch. Štátne záležitosti ho veľmi nezaujímajú, a preto ich radšej prenecháva mocnému kardinálovi Thomasovi Wolseyovi a venuje sa svojim \"dôležitejším\" záujmom. Je to veľmi zvláštna situácia pre tých, ktorí patria ku kráľovmu najbližšiemu okruhu a chcú si udržať panovníkovu priazeň. Henrich VIII. bol kráľ, ktorý hltal jedlo aj ženy s rovnakou nenásytnosťou s akou likvidoval tých, kto mu skrížili cestu. V histórii býva zobrazovaný ako tučný muž s bezohľadnými chúťkami, ako monštruózny sebec, ktorý odstránil akúkoľvek tradíciu, ak stála v ceste jeho ambíciám",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
     "Dráma",
     "Historický",
+    "Romantický",
     "Vojnový",
     "Európsky"
    ],
-   "runtime": "55 min"
+   "runtime": "53 min"
   }
  ]
 }

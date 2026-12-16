@@ -20,24 +20,6 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "26 min"
-  },
-  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -57,23 +39,22 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1695360",
+   "id": "tt43613803",
    "type": "series",
-   "name": "Legenda Korra",
-   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
-   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
-   "releaseInfo": "2012",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Fantasy",
-    "Rodinný",
+    "Dráma",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "23 min"
+   "runtime": "26 min"
   },
   {
    "id": "tt26743760",
@@ -90,6 +71,25 @@
     "Dráma",
     "Historický",
     "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "Legenda Korra",
+   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
+   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
+   "releaseInfo": "2012",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
    ],
    "runtime": "23 min"
   },
@@ -152,26 +152,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt12590266",
-   "type": "series",
-   "name": "Cyberpunk: Edgerunners",
-   "poster": "https://images.justwatch.com/poster/354197319/s332/cyberpunk-edgerunners.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356340736/s1920/cyberpunk-edgerunners.jpg",
-   "description": "V dystopickom svete prešpikovanom korupciou a plnom kybernetických implantátov sa nadaný, no bezohľadný chlapec z ulice snaží stať žoldnierom a odpadlíkom v jednom a žiť na hrane.",
-   "releaseInfo": "2022",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "28 min"
-  },
-  {
    "id": "tt0096697",
    "type": "series",
    "name": "Simpsonovci",
@@ -229,6 +209,26 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt12590266",
+   "type": "series",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.justwatch.com/poster/354197319/s332/cyberpunk-edgerunners.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356340736/s1920/cyberpunk-edgerunners.jpg",
+   "description": "V dystopickom svete prešpikovanom korupciou a plnom kybernetických implantátov sa nadaný, no bezohľadný chlapec z ulice snaží stať žoldnierom a odpadlíkom v jednom a žiť na hrane.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "28 min"
   },
   {
    "id": "tt12637874",

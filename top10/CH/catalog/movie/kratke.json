@@ -29,6 +29,7 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
+    "Akčný",
     "Horor",
     "Sci-Fi"
    ],
@@ -43,7 +44,7 @@
    "background": "https://images.justwatch.com/backdrop/248469919/s1920/Nobody-2021.jpg",
    "description": "Hutch Mansell (Bob Odenkirk) ist ein unterschätzter und übersehener Familienvater, der die Demütigungen des Lebens stillschweigend erträgt. Als zwei Einbrecher in sein Haus eindringen, weigert er sich, seine Familie zu verteidigen, was zu Enttäuschung bei seinem Sohn Blake (Gage Munroe) und seiner Frau Becca (Connie Nielsen) führt. Die Nachwirkungen des Vorfalls entfachen Hutchs lange unterdrückte Wut und setzen ihn auf einen brutalen Pfad, der dunkle Geheimnisse enthüllt und tödliche Fähigkeiten offenbart. In einer Flut von Fäusten, Schüssen und quietschenden Reifen muss Hutch seine Familie vor einem gefährlichen Feind (Aleksey Serebryakov) schützen und sicherstellen, dass er nie wieder unterschätzt wird.",
    "releaseInfo": "2021",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Akčný",
     "Krimi",
@@ -88,6 +89,22 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
+   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.3,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "93 min"
+  },
+  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -106,20 +123,37 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt36586020",
+   "id": "tt0089907",
    "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt1020530",
+   "type": "movie",
+   "name": "Eden Lake",
+   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313454190/s1920/Eden-Lake.jpg",
+   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
+   "releaseInfo": "2008",
+   "imdbRating": 6.7,
    "genres": [
     "Horor",
     "Thriller"
    ],
-   "runtime": "93 min"
+   "runtime": "91 min"
   },
   {
    "id": "tt0058536",
@@ -142,39 +176,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt1020530",
-   "type": "movie",
-   "name": "Eden Lake",
-   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313454190/s1920/Eden-Lake.jpg",
-   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
-   "releaseInfo": "2008",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt0089907",
-   "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt12358104",
    "type": "movie",
    "name": "Zwei",
@@ -190,39 +191,6 @@
     "Thriller"
    ],
    "runtime": "71 min"
-  },
-  {
-   "id": "tt32890033",
-   "type": "movie",
-   "name": "Minions & Monster",
-   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
-   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "90 min"
-  },
-  {
-   "id": "tt2343713",
-   "type": "movie",
-   "name": "Sexy Baby",
-   "poster": "https://images.justwatch.com/poster/110481250/s332/sexy-baby.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345658268/s1920/sexy-baby.jpg",
-   "description": "Das digitale Zeitalter erschafft eine neue sexuelle Landschaft. Während unserer Recherche für den Film führten wir vertrauensvolle und offene Gespräche mit Jugendlichen in Schulklassen, Einkaufszentren, Nachtclubs, Studentenwohnheimen und veranstalteten sogar eine informelle Diskussionsrunde auf einer Hausparty. Dabei entdeckten wir folgende Trends bei Jugendlichen aus Kleinstädten und Metropolen: Schamhaare gelten als unattraktiv und \"ekelhaft\". Die meisten kennen jemanden, der Nacktfotos von sich per E-Mail oder SMS verschickt hat. Viele Jugendliche hatten ihren ersten Kontakt mit Sexualität, ob gewollt oder ungewollt, durch Hardcore-Pornos im Internet. Facebook bietet eine Plattform, auf der Jugendliche um \"Likes\" konkurrieren und sich ständig Gedanken darüber machen, welches Bild sie von sich präsentieren – vieles, was früher privat war, ist heute öffentlich. Und das ist nur die Spitze des Eisbergs.\r\n",
-   "releaseInfo": "2012",
-   "imdbRating": 6,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "83 min"
   },
   {
    "id": "tt30988739",
@@ -242,20 +210,52 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt1465522",
+   "id": "tt4024814",
    "type": "movie",
-   "name": "Tucker & Dale vs Evil",
-   "poster": "https://images.justwatch.com/poster/206533/s332/Tucker-und-Dale-vs-Evil.jpg",
+   "name": "Fucking Berlin",
+   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/323242733/s1920/Tucker-und-Dale-vs-Evil.jpg",
-   "description": "Tucker und Dale sind beste Freunde, die ihre Zeit in den abgeschiedenen Wäldern von West Virginia mit all dem verbringen, was beste Freunde eben so tun – sie trinken Bier, gehen jagen und schauen auch mal schüchtern den Mädchen hinterher. Als sie eines Tages während eines Ausflugs mit einer Schar großstädtischer Teenager kollidieren, glauben die, echt perverse Hinterwäldler vor sich zu haben: Hilfe! Panik! Gestammelte Erklärungen machen alles nur noch schlimmer. Als die Landeier wenig später die hübsche Allison vor dem Ertrinken retten, wird dies prompt als Entführungsversuch fehlinterpretiert. Schon schreiten die Städter entschlossen und mit allem, was der Geräteschuppen hergibt, zur Gegenwehr. Jetzt wird guter Rat teuer, bald stapeln sich die ersten Leichen im Wald.",
-   "releaseInfo": "2010",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
+   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
+   "releaseInfo": "2016",
+   "imdbRating": 5.2,
    "genres": [
-    "Komédia",
-    "Horor"
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt2866360",
+   "type": "movie",
+   "name": "Coherence",
+   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
+   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
+   "releaseInfo": "2014",
+   "imdbRating": 7.1,
+   "genres": [
+    "Thriller",
+    "Sci-Fi"
    ],
    "runtime": "89 min"
+  },
+  {
+   "id": "tt2343713",
+   "type": "movie",
+   "name": "Sexy Baby",
+   "poster": "https://images.justwatch.com/poster/110481250/s332/sexy-baby.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345658268/s1920/sexy-baby.jpg",
+   "description": "Das digitale Zeitalter erschafft eine neue sexuelle Landschaft. Während unserer Recherche für den Film führten wir vertrauensvolle und offene Gespräche mit Jugendlichen in Schulklassen, Einkaufszentren, Nachtclubs, Studentenwohnheimen und veranstalteten sogar eine informelle Diskussionsrunde auf einer Hausparty. Dabei entdeckten wir folgende Trends bei Jugendlichen aus Kleinstädten und Metropolen: Schamhaare gelten als unattraktiv und \"ekelhaft\". Die meisten kennen jemanden, der Nacktfotos von sich per E-Mail oder SMS verschickt hat. Viele Jugendliche hatten ihren ersten Kontakt mit Sexualität, ob gewollt oder ungewollt, durch Hardcore-Pornos im Internet. Facebook bietet eine Plattform, auf der Jugendliche um \"Likes\" konkurrieren und sich ständig Gedanken darüber machen, welches Bild sie von sich präsentieren – vieles, was früher privat war, ist heute öffentlich. Und das ist nur die Spitze des Eisbergs.\r\n",
+   "releaseInfo": "2012",
+   "imdbRating": 6,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "83 min"
   }
  ]
 }

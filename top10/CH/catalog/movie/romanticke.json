@@ -121,43 +121,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt33071426",
-   "type": "movie",
-   "name": "The Drama",
-   "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
-   "description": "Emma und Charlie sind bereit, ihre Beziehung offiziell zu machen: Ihre Hochzeit steht kurz bevor. Sie feilen an ihren Gelübden, der Termin für ein Test-Fotoshooting steht, die D-Jane ist gebucht. Alles läuft nach Plan. Bei einem letzten Probeessen mit der angehenden Trauzeugin und ihrem Ehemann lassen sie sich auf ein verhängnisvolles Spiel ein: Alle vier sollen die schlimmste Sache offenbaren, die sie in ihrem bisherigen Leben verbrochen haben. Emmas Beichte schockiert die Anwesenden – und löst eine Kette chaotischer Ereignisse aus. Obwohl Charlie versucht, Verständnis für Emmas Geständnis aufzubringen, steht die Beziehung kurz vor der Trauung plötzlich vor dem Aus. Doch was ist Emmas grosses Geheimnis?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "The Piano Tuner",
-   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
-   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
-  },
-  {
    "id": "tt28607951",
    "type": "movie",
    "name": "Anora",
@@ -173,6 +136,24 @@
     "Romantický"
    ],
    "runtime": "139 min"
+  },
+  {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "The Drama",
+   "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
+   "description": "Emma und Charlie sind bereit, ihre Beziehung offiziell zu machen: Ihre Hochzeit steht kurz bevor. Sie feilen an ihren Gelübden, der Termin für ein Test-Fotoshooting steht, die D-Jane ist gebucht. Alles läuft nach Plan. Bei einem letzten Probeessen mit der angehenden Trauzeugin und ihrem Ehemann lassen sie sich auf ein verhängnisvolles Spiel ein: Alle vier sollen die schlimmste Sache offenbaren, die sie in ihrem bisherigen Leben verbrochen haben. Emmas Beichte schockiert die Anwesenden – und löst eine Kette chaotischer Ereignisse aus. Obwohl Charlie versucht, Verständnis für Emmas Geständnis aufzubringen, steht die Beziehung kurz vor der Trauung plötzlich vor dem Aus. Doch was ist Emmas grosses Geheimnis?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt0457939",
@@ -206,6 +187,25 @@
     "Romantický"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "The Piano Tuner",
+   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
+   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt3799694",
@@ -244,22 +244,21 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt5133572",
+   "id": "tt32588798",
    "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "name": "Practical Magic 2 – Zauberhafte Schwestern",
+   "poster": "https://images.justwatch.com/poster/355416855/s332/practical-magic-2-zauberhafte-schwestern.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/practical-magic-2-zauberhafte-schwestern.jpg",
+   "description": "Eine Hexenfamilie aus mehreren Generationen, die jahrhundertelang dazu verdammt war, lieblos zu sein, versucht, den Zauber zu brechen, indem sie sich dunklen Geheimnissen stellt und füreinander Opfer bringt.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Rodinný",
+    "Fantasy",
     "Romantický"
    ],
-   "runtime": "86 min"
+   "runtime": "130 min"
   }
  ]
 }

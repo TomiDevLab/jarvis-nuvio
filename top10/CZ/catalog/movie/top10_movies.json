@@ -9,28 +9,11 @@
    "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
    "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
    "releaseInfo": "2022",
-   "imdbRating": 9.3,
+   "imdbRating": 9.2,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "Odyssea",
-   "poster": "https://images.justwatch.com/poster/346878942/s332/odyssea.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/odyssea.jpg",
-   "description": "Odysseus  byl král řeckého ostrova Ithaka, který dle legend a básníka Homéra vymyslel slavného Trójského koně, jenž výraznou měrou pomohl obelstít obránce Tróji a ukončit tak vyčerpávající dobývání tohoto města. Po skončení bojů netouží Odysseus po ničem jiném než vrátit se domů, za manželkou Pénelopé a synem Télemachem. Svými odvážnými činy však dle pověstí rozhněval bohy a ti se mu rozhodli návrat co nejvíc zkomplikovat. I proto se slovo „odysea“ stalo synonymem pro cestu plnou překážek, které poutníka odvádějí od jeho cíle, místo toho, aby ho k němu přibližovaly. Zatímco Odysseus vzdoruje bohům, obrům, svůdné kouzelnici Kirké a dalším nebezpečím, jeho žena Pénelopé vzdoruje mužům, kteří chtějí uchvátit ji a s ní celé ithacké království.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
   },
   {
    "id": "tt32558705",
@@ -49,6 +32,23 @@
     "Sci-Fi"
    ],
    "runtime": "159 min"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "Odyssea",
+   "poster": "https://images.justwatch.com/poster/346878942/s332/odyssea.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/odyssea.jpg",
+   "description": "Odysseus  byl král řeckého ostrova Ithaka, který dle legend a básníka Homéra vymyslel slavného Trójského koně, jenž výraznou měrou pomohl obelstít obránce Tróji a ukončit tak vyčerpávající dobývání tohoto města. Po skončení bojů netouží Odysseus po ničem jiném než vrátit se domů, za manželkou Pénelopé a synem Télemachem. Svými odvážnými činy však dle pověstí rozhněval bohy a ti se mu rozhodli návrat co nejvíc zkomplikovat. I proto se slovo „odysea“ stalo synonymem pro cestu plnou překážek, které poutníka odvádějí od jeho cíle, místo toho, aby ho k němu přibližovaly. Zatímco Odysseus vzdoruje bohům, obrům, svůdné kouzelnici Kirké a dalším nebezpečím, jeho žena Pénelopé vzdoruje mužům, kteří chtějí uchvátit ji a s ní celé ithacké království.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
   },
   {
    "id": "tt22084616",
@@ -99,24 +99,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt27165187",
-   "type": "movie",
-   "name": "Konec Oak Street",
-   "poster": "https://images.justwatch.com/poster/354681351/s332/flowervale-street.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
-   "description": "Po záhadné kosmické události je Oak Street vytržena z poklidného předměstí a přenesena na neznámé místo. Rodina Plattových brzy zjišťuje, že jejich přežití závisí na jediné věci – držet při sobě. V prostředí, které se proměnilo k nepoznání, musí společně čelit nejistotě, strachu i nečekaným výzvám a najít cestu, jak obstát v novém, zcela cizím světě.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "100 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt0099785",
@@ -152,21 +135,38 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt27165187",
    "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/354581030/s332/v-srdci-divociny.jpg",
+   "name": "Konec Oak Street",
+   "poster": "https://images.justwatch.com/poster/354681351/s332/flowervale-street.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "James Belmont, penzionovaný vojenský expert, se se svým psem Odinem, taktéž válečným veteránem, vydává na výlet do aljašské divočiny. Jejich výprava se povážlivě zkomplikuje, když James vinou zdravotní indispozice nezvládne pilotování malého letadla a havaruje. Ti dva už v minulosti ve válečné zóně dokázali, že se jeden na druhého můžou stoprocentně spolehnout. Zvládnou ale spolu zdolat nástrahy aljašské divočiny, kde číhá smrtelné nebezpečí na každém kroku? A poté, co oba letecká havárie nepěkně pocuchala? A protože jedinou nadějí na přežití je pro oba návrat do civilizace, musí se vydat na cestu, která se promění v boj s přírodou v její nejdrsnější podobě. Když ale máte po boku dobrého parťáka, lze zvládnout cokoliv.",
+   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
+   "description": "Po záhadné kosmické události je Oak Street vytržena z poklidného předměstí a přenesena na neznámé místo. Rodina Plattových brzy zjišťuje, že jejich přežití závisí na jediné věci – držet při sobě. V prostředí, které se proměnilo k nepoznání, musí společně čelit nejistotě, strachu i nečekaným výzvám a najít cestu, jak obstát v novém, zcela cizím světě.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
+   "imdbRating": 6.1,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/311357532/s332/duna-2021.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Dráma",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "102 min"
+   "runtime": "155 min"
   }
  ]
 }

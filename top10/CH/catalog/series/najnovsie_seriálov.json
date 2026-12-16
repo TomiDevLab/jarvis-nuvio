@@ -19,6 +19,23 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -35,23 +52,6 @@
     "Thriller"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
   },
   {
    "id": "tt37433759",
@@ -173,6 +173,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt31614143",
+   "type": "series",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
+   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -207,42 +224,22 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt31614143",
+   "id": "tt35515227",
    "type": "series",
-   "name": "The Murder of JonBenét Ramsey",
-   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
+   "name": "CIA",
+   "poster": "https://images.justwatch.com/poster/355121805/s332/cia.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
-   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
+   "background": "https://images.justwatch.com/backdrop/354518262/s1920/cia.jpg",
+   "description": "Im Büro der New Yorker CIA-Zweigstelle müssen zwei gegensätzliche Ermittler mit ihrem Team unterschiedliche Fälle aufklären und Kriminellen das Handwerk legen, die eine Gefahr für die USA darstellen. CIA-Agent Colin Glass eckt mit seinem losen Mundwerk gerne bei anderen Kollegen an und hält sich selten an die Regeln. Ihm gegenüber steht FBI-Agent Bill Goodman, der sich bei der Arbeit vornehmlich strikt an Vorschriften und das Gesetz hält. Schon bald müssen Glass und Goodman jedoch einsehen, dass sich ihre widersprüchlichen Persönlichkeiten als große Stärke bei ihrer gemeinsamen Arbeit herausstellen.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
-   "id": "tt39201866",
-   "type": "series",
-   "name": "100 Days of Deception",
-   "poster": "https://images.justwatch.com/poster/354995295/s332/100-days-of-deception.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356382154/s1920/100-days-of-deception.jpg",
-   "description": "Die historische Spionage-Serie 100 Days of Deception (2026) (auch bekannt als 100 Days of Lies) spielt im Gyeongseong der 1930er Jahre während der japanischen Kolonisation Koreas.\n\nIm Mittelpunkt steht Lee Ga-gyeong (Kim You-jung), die geschickteste Taschendiebin und Betrügerin der Stadt. Ihr einziger Traum ist es, genug Geld zu stehlen, um Korea zu verlassen. Für diesen Traum lässt sie sich auf einen gefährlichen Deal mit der Unabhängigkeitsbewegung ein: Sie soll für genau 100 Tage verdeckt als Dolmetscher-Anwärterin in der japanischen Kolonialregierung spionieren. Dort trifft sie auf den Elite-Dolmetscher Kim Tae-woong (Park Jin-young), der ein Netz aus Geheimnissen hütet. Zwischen Spionage, Lebensgefahr und politischen Intrigen geraten die beiden tief in den Strudel des koreanischen Freiheitskampfes.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.7,
+   "imdbRating": 6.3,
    "genres": [
     "Akčný",
     "Krimi",
     "Dráma",
-    "Historický",
-    "Thriller",
-    "Romantický",
-    "Reality"
+    "Thriller"
    ],
-   "runtime": "71 min"
+   "runtime": "42 min"
   }
  ]
 }

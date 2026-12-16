@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "id": "tt47021035",
+  "type": "series",
+  "name": "Cunk on Cinema",
+  "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+  "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.4,
+  "genres": [
+   "Komédia",
+   "Dokumentárny"
+  ],
+  "runtime": "22 min",
+  "videos": [
+   {
+    "id": "tt47021035:1:1",
+    "title": "Erste Einstellung",
+    "season": 1,
+    "episode": 1,
+    "overview": "Philomena Cunk spult an die Anfänge des Kinos zurück, als Nacktfotos, wackelige Einstellungen und Stummfilme irgendwie reichten, um eine revolutionäre Kunstform ins Leben zu rufen."
+   },
+   {
+    "id": "tt47021035:1:2",
+    "title": "Der süße Klang des Erfolgs",
+    "season": 1,
+    "episode": 2,
+    "overview": "Filme lernen endlich das Sprechen – und verbreiten prompt sowjetische Propaganda, deutsche Albträume und anzügliche Hollywood-Musicals."
+   },
+   {
+    "id": "tt47021035:1:3",
+    "title": "Ein/Mehrere Star(s) wird/werden geboren",
+    "season": 1,
+    "episode": 3,
+    "overview": "Das Kino besiegt die Nazis, nimmt den Kampf mit dem Fernsehen auf und perfektioniert mit Marilyn Monroe das Hollywood-Sexsymbol – „der Marilyn Monroe ihrer Zeit“."
+   },
+   {
+    "id": "tt47021035:1:4",
+    "title": "Sex und Gewalt und Haie",
+    "season": 1,
+    "episode": 4,
+    "overview": "Philomena Cunk entdeckt Hitchcock, Kubrick, Scorsese und Spielberg – Männer, die so berühmt sind, dass niemand ihre Vornamen kennt."
+   },
+   {
+    "id": "tt47021035:1:5",
+    "title": "Star langsam",
+    "season": 1,
+    "episode": 5,
+    "overview": "Blockbuster erobern die Kinos, VHS-Kassetten die Wohnzimmer. Cunk befragt Schauspieler Benedict Cumberbatch zur „Kunst“, einen Raum zu durchqueren."
+   },
+   {
+    "id": "tt47021035:1:6",
+    "title": "Hollypocalypse Now",
+    "season": 1,
+    "episode": 6,
+    "overview": "Streaming-Kriege. Superhelden-Sagas. Sprechende CGI-Spielzeuge. Das moderne Kino ist da – passend dazu, dass KI die Frage aufwirft, ob es den Menschen überhaupt noch braucht."
+   }
+  ]
+ }
+}

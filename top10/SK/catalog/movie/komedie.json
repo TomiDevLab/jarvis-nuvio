@@ -35,6 +35,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -54,22 +70,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -85,22 +85,6 @@
     "Európsky"
    ],
    "runtime": "136 min"
-  },
-  {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
   },
   {
    "id": "tt0319343",
@@ -121,6 +105,24 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt33095251",
    "type": "movie",
    "name": "Tony",
@@ -137,36 +139,18 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt33071426",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 5.8,
    "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
+    "Akčný",
+    "Komédia"
    ],
    "runtime": "103 min"
   },
@@ -187,18 +171,18 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt37593192",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.8,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Komédia"
+    "Komédia",
+    "Rodinný"
    ],
    "runtime": "103 min"
   },
@@ -223,38 +207,20 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt0120791",
+   "id": "tt0093748",
    "type": "movie",
-   "name": "Magická posadnutosť",
-   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
-   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
-   "releaseInfo": "1998",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
    "genres": [
     "Komédia",
-    "Fantasy",
-    "Romantický"
+    "Dráma"
    ],
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Magická posadnutosť 2",
-   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
-   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "130 min"
+   "runtime": "92 min"
   }
  ]
 }

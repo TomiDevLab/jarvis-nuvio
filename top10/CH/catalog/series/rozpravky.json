@@ -55,6 +55,24 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -73,24 +91,6 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt0112159",
-   "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt43613803",
@@ -144,25 +144,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "66 min"
-  },
-  {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
+   "runtime": "65 min"
   },
   {
    "id": "tt1281973",
@@ -233,23 +215,22 @@
    "runtime": "39 min"
   },
   {
-   "id": "tt32499579",
+   "id": "tt12637874",
    "type": "series",
-   "name": "Haunted Hotel",
-   "poster": "https://images.justwatch.com/poster/334355553/s332/haunted-hotel.jpg",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326035524/s1920/haunted-hotel.jpg",
-   "description": "Eine alleinerziehende Mutter erbt ein Hotel von ihrem verstorbenen Bruder und zieht mit seinem gutmütigen Geist und weiteren untoten Gästen ein, die nicht gehen wollen.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Komédia",
-    "Horor",
+    "Dráma",
     "Sci-Fi"
    ],
-   "runtime": "25 min"
+   "runtime": "57 min"
   },
   {
    "id": "tt39395275",

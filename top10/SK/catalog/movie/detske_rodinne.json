@@ -18,6 +18,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -53,22 +69,6 @@
     "Rodinný"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt0319343",
@@ -144,23 +144,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter a Kameň mudrcov",
-   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
-   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "152 min"
-  },
-  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -198,21 +181,21 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0170016",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "name": "Harry Potter a Kameň mudrcov",
+   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
+   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
    "genres": [
-    "Komédia",
+    "Akčný",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "105 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt0388419",
@@ -229,6 +212,40 @@
     "Rodinný"
    ],
    "runtime": "99 min"
+  },
+  {
+   "id": "tt0307987",
+   "type": "movie",
+   "name": "Santa je úchyl!",
+   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
+   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
   },
   {
    "id": "tt28650488",
@@ -249,23 +266,6 @@
     "Sci-Fi"
    ],
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
   }
  ]
 }

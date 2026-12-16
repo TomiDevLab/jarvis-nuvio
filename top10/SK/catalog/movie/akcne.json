@@ -35,23 +35,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Posledná šanca",
@@ -67,6 +50,40 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "102 min"
   },
   {
    "id": "tt1483013",
@@ -173,23 +190,6 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Duna: Časť druhá",
@@ -225,13 +225,30 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
    "id": "tt37593192",
    "type": "movie",
-   "name": "Bad Day",
+   "name": "Zlý deň",
    "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
    "releaseInfo": "2026",
    "imdbRating": 5.8,
    "genres": [
@@ -239,23 +256,6 @@
     "Komédia"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0103064",
-   "type": "movie",
-   "name": "Terminátor 2: Deň zúčtovania",
-   "poster": "https://images.justwatch.com/poster/292128109/s332/terminator-2-den-zuctovania.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307125771/s1920/terminator-2-den-zuctovania.jpg",
-   "description": "Desať rokov po neúspešnom pokuse zabiť Sarah Connorovú, matku budúceho vodcu ľudstva vo vojne proti strojom, sa do Los Angeles vracia z budúcnosti nový Terminátor, typ T-1000, aby zlikvidoval už narodeného Johna Connora. Dospelý Connor v roku 2029 na svoju ochranu posiela do minulosti druhého terminátora T-800. Oba stroje nezávisle od seba pátrajú tínedžerovi Johnovi, ktorý zakrátko zistí, že T-800 je naprogramovaný na jeho ochranu a s jeho pomocou oslobodí svoju matku z psychiatrického ústavu, kde ju liečia z údajnej schizofrénie. T-800 obom vysvetlí, čo prinesie budúcnosť - tú však možno zmeniť... Teda, samozrejme, len ak sa im podarí uniknúť nemilosrdnému a zdanlivo nezničiteľnému T-1000!",
-   "releaseInfo": "1991",
-   "imdbRating": 8.6,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "137 min"
   }
  ]
 }

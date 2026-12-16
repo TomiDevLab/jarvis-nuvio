@@ -42,7 +42,7 @@
    "background": "https://images.justwatch.com/backdrop/355005636/s1920/ein-nobody-gegen-putin.jpg",
    "description": "Während Russland seine groß angelegte Invasion der Ukraine startet, werden Grundschulen im gesamten Hinterland Russlands zu Rekrutierungsstätten für den Krieg umfunktioniert. Angesichts des ethischen Dilemmas, in einem von Propaganda und Gewalt geprägten System zu arbeiten, begibt sich ein mutiger Lehrer undercover auf die Suche, um zu filmen, was in seiner eigenen Schule wirklich so vor sich geht.",
    "releaseInfo": "2025",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Dokumentárny"
    ],
@@ -52,7 +52,7 @@
    "id": "tt51547822",
    "type": "movie",
    "name": "Chiara Ferragni: Ungefiltert",
-   "poster": "https://images.justwatch.com/poster/358271165/s332/chiara-ferragni-front-facing.jpg",
+   "poster": "https://images.justwatch.com/poster/359252768/s332/chiara-ferragni-front-facing.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/358271172/s1920/chiara-ferragni-front-facing.jpg",
    "description": "Wie brachte ein teurer Kuchen eine Influencerin mit 29 Millionen Followern zu Fall? Chiara Ferragni selbst spricht über die privaten Folgen eines öffentlichen Skandals.",
@@ -64,7 +64,7 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt5264462",
+   "id": "tt0486576",
    "type": "movie",
    "name": "Fantastic Four - Rise of the Silver Surfer",
    "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
@@ -147,23 +147,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt5773986",
-   "type": "movie",
-   "name": "Studio 54 - Die legendärste Disco aller Zeiten",
-   "poster": "https://images.justwatch.com/poster/100830927/s332/Studio-54-The-Documentary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347840978/s1920/Studio-54-The-Documentary.jpg",
-   "description": "Ende der 1970er Jahre wurde ein Nachtclub zum Paradies für Hedonismus und Toleranz, Glitzer und Glamour. Noch heute gilt das STUDIO 54 als Symbol für eine Zeit voller wilder Partys, Drogen und Sex. Zum ersten Mal erzählt einer der beiden Gründer, wie der größte Nachtclub der Welt erschaffen wurde.",
-   "releaseInfo": "2018",
-   "imdbRating": 7,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "98 min"
-  },
-  {
    "id": "tt1152758",
    "type": "movie",
    "name": "Dear Zachary: A Letter to a Son About His Father",
@@ -179,6 +162,23 @@
     "Dráma"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt5773986",
+   "type": "movie",
+   "name": "Studio 54 - Die legendärste Disco aller Zeiten",
+   "poster": "https://images.justwatch.com/poster/100830927/s332/Studio-54-The-Documentary.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347840978/s1920/Studio-54-The-Documentary.jpg",
+   "description": "Ende der 1970er Jahre wurde ein Nachtclub zum Paradies für Hedonismus und Toleranz, Glitzer und Glamour. Noch heute gilt das STUDIO 54 als Symbol für eine Zeit voller wilder Partys, Drogen und Sex. Zum ersten Mal erzählt einer der beiden Gründer, wie der größte Nachtclub der Welt erschaffen wurde.",
+   "releaseInfo": "2018",
+   "imdbRating": 7,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "98 min"
   },
   {
    "id": "tt30843675",

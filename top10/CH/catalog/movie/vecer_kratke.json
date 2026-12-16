@@ -31,6 +31,7 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
+    "Akčný",
     "Horor",
     "Sci-Fi"
    ],
@@ -45,7 +46,7 @@
    "background": "https://images.justwatch.com/backdrop/248469919/s1920/Nobody-2021.jpg",
    "description": "Hutch Mansell (Bob Odenkirk) ist ein unterschätzter und übersehener Familienvater, der die Demütigungen des Lebens stillschweigend erträgt. Als zwei Einbrecher in sein Haus eindringen, weigert er sich, seine Familie zu verteidigen, was zu Enttäuschung bei seinem Sohn Blake (Gage Munroe) und seiner Frau Becca (Connie Nielsen) führt. Die Nachwirkungen des Vorfalls entfachen Hutchs lange unterdrückte Wut und setzen ihn auf einen brutalen Pfad, der dunkle Geheimnisse enthüllt und tödliche Fähigkeiten offenbart. In einer Flut von Fäusten, Schüssen und quietschenden Reifen muss Hutch seine Familie vor einem gefährlichen Feind (Aleksey Serebryakov) schützen und sicherstellen, dass er nie wieder unterschätzt wird.",
    "releaseInfo": "2021",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Akčný",
     "Krimi",
@@ -53,24 +54,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt2397535",
-   "type": "movie",
-   "name": "Predestination",
-   "poster": "https://images.justwatch.com/poster/177333422/s332/Predestination.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8892847/s1920/Predestination.jpg",
-   "description": "Als der zunächst unscheinbar wirkende John die Bar betritt, ahnt der Barkeeper noch nicht, was nun auf ihn zukommt. John überredet ihn zu einer Wette und verspricht ihm, die außergewöhnlichste Geschichte auf Lager zu haben, die dem Barkeeper je zu Ohren gekommen ist. Der Wetteinsatz besteht aus einer Flasche Whiskey. Bereits bei den ersten Worten von John wird dem Barkeeper klar, das er verloren hat:  \"Als ich ein kleines Mädchen war…\" Was nun folgt, ist die traumatische Geschichte von der Kindheit, Jugend und Erwachsenenzeit Johns als Jane, die nach einer Geschlechtsumwandlung zum verbitterten, einsamen John wurde. Der Barkeeper, der einst als Zeitreise Agent tätig war, bietet seinem Gegenüber an, den Menschen ungestraft zu töten, der sein Leben ruiniert hat.",
-   "releaseInfo": "2014",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt0097958",
@@ -89,6 +72,23 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt0089907",
+   "type": "movie",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "91 min"
+  },
+  {
    "id": "tt16300962",
    "type": "movie",
    "name": "When Evil Lurks",
@@ -102,7 +102,7 @@
     "Horor",
     "Thriller"
    ],
-   "runtime": "100 min"
+   "runtime": "99 min"
   },
   {
    "id": "tt5133572",

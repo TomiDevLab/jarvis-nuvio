@@ -35,6 +35,23 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -51,23 +68,6 @@
     "Thriller"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
   },
   {
    "id": "tt37433759",
@@ -173,21 +173,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt31938062",
-   "type": "series",
-   "name": " The Pitt",
-   "poster": "https://images.justwatch.com/poster/341619842/s332/the-pitt.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322035531/s1920/the-pitt.jpg",
-   "description": "Die Mitarbeiter der Notaufnahme des Trauma Medical Centers in Pittsburgh arbeiten rund um die Uhr, um in der überfüllten und unterfinanzierten Abteilung Leben zu retten.\r\n",
-   "releaseInfo": "2025",
-   "imdbRating": 8.9,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "48 min"
-  },
-  {
    "id": "tt31038430",
    "type": "series",
    "name": "The Hunting Wives",
@@ -202,6 +187,21 @@
     "Thriller"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt31938062",
+   "type": "series",
+   "name": " The Pitt",
+   "poster": "https://images.justwatch.com/poster/341619842/s332/the-pitt.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322035531/s1920/the-pitt.jpg",
+   "description": "Die Mitarbeiter der Notaufnahme des Trauma Medical Centers in Pittsburgh arbeiten rund um die Uhr, um in der überfüllten und unterfinanzierten Abteilung Leben zu retten.\r\n",
+   "releaseInfo": "2025",
+   "imdbRating": 8.9,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "48 min"
   },
   {
    "id": "tt40197357",
@@ -235,6 +235,23 @@
     "Sci-Fi"
    ],
    "runtime": "64 min"
+  },
+  {
+   "id": "tt31842126",
+   "type": "series",
+   "name": "The Good Daughter",
+   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+   "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "id": "tt0018192",
+  "type": "movie",
+  "name": "Napoleon",
+  "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
+  "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
+  "releaseInfo": "1927",
+  "imdbRating": 8.2,
+  "genres": [
+   "Dráma",
+   "Historický",
+   "Vojnový",
+   "Európsky"
+  ],
+  "runtime": "332 min"
+ }
+}

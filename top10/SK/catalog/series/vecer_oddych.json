@@ -48,25 +48,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt8907334",
-   "type": "series",
-   "name": "The Lost Tapes",
-   "poster": "https://images.justwatch.com/poster/309381493/s332/the-lost-tapes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300612677/s1920/the-lost-tapes.jpg",
-   "description": "Encounter the Pearl Harbor attacks, the L.A. riots, the Son of Sam murders and Patty Hearst's kidnapping the way they unfolded on TVs and radios across America. We present these shocking events from the 20th century, not through traditional journalistic reportage, but in real-time, as they were covered by national and local news broadcasts. This footage, much of which has not been seen in decades, gives an intimacy and immediacy to stories we thought we knew but will now rediscover through a unique perspective.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Historický",
-    "Hudobný",
-    "Reality"
-   ],
-   "runtime": "49 min"
-  },
-  {
    "id": "tt13210838",
    "type": "series",
    "name": "Gentlemani",
@@ -100,6 +81,24 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt26933824",
    "type": "series",
    "name": "Nobody Wants This",
@@ -129,10 +128,25 @@
    "genres": [
     "Komédia",
     "Dráma",
-    "Thriller",
     "Romantický"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt21906238",
+   "type": "series",
+   "name": "Rivali",
+   "poster": "https://images.justwatch.com/poster/321480799/s332/rivals.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321480828/s1920/rivals.jpg",
+   "description": "Píše sa rok 1986 a Británia zažíva rozmach. Seriál „Rivali“ nás zavedie do bezohľadného sveta televízie, v ktorom majú všetci veľké účesy a ešte väčšie ambície. Dohody sa uzatvárajú v zasadačkách aj spálňach. Nikto nevie, kto sa nakoniec dostane na vrchol. Dokáže v tejto dlho očakávanej adaptácii bestselleru zo série Rutshire Chronicles od Jilly Cooper pravá láska rozkvitnúť, keď všetci, muži aj ženy, bojujú len sami za seba?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "54 min"
   },
   {
    "id": "tt47021035",
@@ -145,7 +159,8 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
-    "Komédia"
+    "Komédia",
+    "Dokumentárny"
    ],
    "runtime": "22 min"
   },
@@ -183,22 +198,6 @@
     "Thriller"
    ],
    "runtime": "45 min"
-  },
-  {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
   }
  ]
 }

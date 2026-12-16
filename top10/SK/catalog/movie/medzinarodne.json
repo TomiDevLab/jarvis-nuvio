@@ -51,6 +51,22 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -71,22 +87,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0073115",
-   "type": "movie",
-   "name": "Príbeh dievčaťa O",
-   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
-   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
-   "releaseInfo": "1975",
-   "imdbRating": 5.3,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt3166500",
    "type": "movie",
    "name": "Homesick",
@@ -103,6 +103,24 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt1951266",
+   "type": "movie",
+   "name": "Hry o život: Drozdajka 2",
+   "poster": "https://images.justwatch.com/poster/292833004/s332/hry-o-zivot-drozdajka-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/185347246/s1920/hry-o-zivot-drozdajka-2.jpg",
+   "description": "V poslednej kapitole nepôjde len o prežitie, ale bude sa bojovať o budúcnosť obyvateľov celého Panemu. Konečné zúčtovanie s nenávideným prezidentom Snowom sa blíži. Drozdajka spolu so skupinou najbližších priateľov, vrátane Gala, Finnicka a Peetu, povedie rebelov v ich boji za slobodu. Jednotka z 13. obvodu sa vydáva na misiu, ktorej cieľom je zlikvidovať prezidenta a skoncovať s jeho tyraniou. Na Katniss však tentokrát čaká omnoho nebezpečnejší nepriateľ ako boli všetci tí z Arény Hier o život.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "137 min"
+  },
+  {
    "id": "tt0381061",
    "type": "movie",
    "name": "Casino Royale",
@@ -117,7 +135,7 @@
     "Thriller",
     "Európsky"
    ],
-   "runtime": "144 min"
+   "runtime": "147 min"
   },
   {
    "id": "tt1067106",
@@ -137,7 +155,25 @@
     "Rodinný",
     "Európsky"
    ],
-   "runtime": "96 min"
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt10886166",
+   "type": "movie",
+   "name": "365 dní",
+   "poster": "https://images.justwatch.com/poster/188677401/s332/365-dni.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330781237/s1920/365-dni.jpg",
+   "description": "Lauru Biel je úspešná hotelová manažérka, ktorej manžel ale sedí do noci pri počítači a jej nezostáva nič iné, než si vybrať ten správny vibrátor. Na dovolenke na Sicílii ju ale zbadá mladý gangster Massimo Torricelli, ktorému nedávno zastrelili otca (dosť krvavo a pred očami). Massimo sa do Laury zamiluje, unesie ju a oznámi ju, že ju bude 365 dní držať v luxusnej vile, kým sa do neho nezamiluje.",
+   "releaseInfo": "2020",
+   "imdbRating": 3.3,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "114 min"
   },
   {
    "id": "tt0070832",
@@ -159,42 +195,6 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt1951266",
-   "type": "movie",
-   "name": "Hry o život: Drozdajka 2",
-   "poster": "https://images.justwatch.com/poster/292833004/s332/hry-o-zivot-drozdajka-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/185347246/s1920/hry-o-zivot-drozdajka-2.jpg",
-   "description": "V poslednej kapitole nepôjde len o prežitie, ale bude sa bojovať o budúcnosť obyvateľov celého Panemu. Konečné zúčtovanie s nenávideným prezidentom Snowom sa blíži. Drozdajka spolu so skupinou najbližších priateľov, vrátane Gala, Finnicka a Peetu, povedie rebelov v ich boji za slobodu. Jednotka z 13. obvodu sa vydáva na misiu, ktorej cieľom je zlikvidovať prezidenta a skoncovať s jeho tyraniou. Na Katniss však tentokrát čaká omnoho nebezpečnejší nepriateľ ako boli všetci tí z Arény Hier o život.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt10886166",
-   "type": "movie",
-   "name": "365 dní",
-   "poster": "https://images.justwatch.com/poster/188677401/s332/365-dni.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330781237/s1920/365-dni.jpg",
-   "description": "Lauru Biel je úspešná hotelová manažérka, ktorej manžel ale sedí do noci pri počítači a jej nezostáva nič iné, než si vybrať ten správny vibrátor. Na dovolenke na Sicílii ju ale zbadá mladý gangster Massimo Torricelli, ktorému nedávno zastrelili otca (dosť krvavo a pred očami). Massimo sa do Laury zamiluje, unesie ju a oznámi ju, že ju bude 365 dní držať v luxusnej vile, kým sa do neho nezamiluje.",
-   "releaseInfo": "2020",
-   "imdbRating": 3.3,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "114 min"
-  },
-  {
    "id": "tt0211915",
    "type": "movie",
    "name": "Amélia z Montmartru",
@@ -210,6 +210,42 @@
     "Európsky"
    ],
    "runtime": "122 min"
+  },
+  {
+   "id": "tt0018192",
+   "type": "movie",
+   "name": "Napoleon",
+   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
+   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
+   "releaseInfo": "1927",
+   "imdbRating": 8.2,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "332 min"
+  },
+  {
+   "id": "tt0085334",
+   "type": "movie",
+   "name": "Vianočný príbeh",
+   "poster": "https://images.justwatch.com/poster/302298009/s332/vianocny-pribeh.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342788078/s1920/vianocny-pribeh.jpg",
+   "description": "Blíži sa čas Vianoc a malý Ralph má veľký sen. Chcel by dostať pod stromček prekrásnu pušku Červeného jazdca, komiksového hrdinu, ktorú chodí obdivovať pred výklad obchodu. Ralph nevie, ako by mohol rodičov presvedčiť, aby mu pušku kúpili. Mama je zásadne proti, bojí sa, aby si puškou neublížil a považuje ju za veľmi nebezpečnú. Vianoce sa však nezadržateľne blížia, nuž Ralph nezaváha a rozhodne sa navštíviť aj samého Santa Clausa v obchodnom dome v nádeji, že vyhovie jeho žiadosti a splní mu sen o vytúženom darčeku. Podarí sa malému Ralphovi uspieť?",
+   "releaseInfo": "1983",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "93 min"
   },
   {
    "id": "tt2194499",
@@ -230,42 +266,6 @@
     "Európsky"
    ],
    "runtime": "123 min"
-  },
-  {
-   "id": "tt5093026",
-   "type": "movie",
-   "name": "Motýľ: Útek z väzenia",
-   "poster": "https://images.justwatch.com/poster/304030247/s332/motyl-utek-z-vazenia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/63226025/s1920/motyl-utek-z-vazenia.jpg",
-   "description": "Paríž roku 1931. Zlodejský elegán Henri Charriére prezývaný Papillon - Motýľ, je neprávom odsúdený za vraždu miestneho člena podsvetia a vzápätí poslaný do trestaneckej kolónie vo Francúzskej Guyane. Tu sa stretne s Louisom Degom, neduživým falšovateľom dlhopisov, ktorý čoskoro pochopí, že sa ako zbohatlík môže každú chvíľu stať obeťou vraha. Spojí sa preto s Motýľom a chce po ňom, aby ho chránil. Na oplátku od neho Motýľ žiada peniaze na útek. Do doby, než príde vhodná príležitosť, sú v kolónii obaja odkázaní sami na seba a v neľudských podmienkach vystavení ťažkej práci, spaľujúcemu slnku a chorobám. Louis je presvedčený, že zomrie skôr, ako ho jeho blízki dostanú von, a preto sa chce o útek pokúsiť s Motýľom...",
-   "releaseInfo": "2017",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "134 min"
-  },
-  {
-   "id": "tt0369436",
-   "type": "movie",
-   "name": "Vianoce na štvrtú",
-   "poster": "https://images.justwatch.com/poster/302211844/s332/vianoce-na-stvrtu.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340458281/s1920/vianoce-na-stvrtu.jpg",
-   "description": "Každý rok na Vianoce šťastne slobodní Brad a Kat unikajú svojim rozvedeným rodičom a nepríjemným príbuzným, každý rok nasadajú do lietadla a mieria niekam ďaleko. Tento rok ale padla nepreniknuteľná hmla, letisko bolo uzavreté a nešťastnej dvojici nezostáva nič iné ako počas jedného hektického, bláznivého dňa osláviť štvoro rodinných Vianoc. Brad sa naučí, ako nainštalovať satelit, Kate sa v nafukovacom vianočnom hrade stretne s armádou skutočne neposlušných detí a obaja sa zapletú do uleteného vianočného predstavenia. Dokáže vzťah Brada a Kate prežiť štvoro Vianoc?",
-   "releaseInfo": "2008",
-   "imdbRating": 5.8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "88 min"
   }
  ]
 }

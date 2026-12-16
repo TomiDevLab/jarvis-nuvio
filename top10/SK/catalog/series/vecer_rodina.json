@@ -20,6 +20,23 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt7678620",
+   "type": "series",
+   "name": "Bluey",
+   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
+   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
+   "releaseInfo": "2018",
+   "imdbRating": 9.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "7 min"
+  },
+  {
    "id": "tt5421602",
    "type": "series",
    "name": "Anna zo Zeleného domu",
@@ -77,29 +94,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt3718778",
-   "type": "series",
-   "name": "Za stenou záhrady",
-   "poster": "https://images.justwatch.com/poster/86693805/s332/over-the-garden-wall.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321029763/s1920/over-the-garden-wall.jpg",
-   "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.7,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Hudobný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "11 min"
-  },
-  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -116,6 +110,23 @@
     "Rodinný"
    ],
    "runtime": "18 min"
+  },
+  {
+   "id": "tt1094229",
+   "type": "series",
+   "name": "Heartland",
+   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
+   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "44 min"
   },
   {
    "id": "tt35854736",
@@ -135,25 +146,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt13443470",
-   "type": "series",
-   "name": "Wednesday",
-   "poster": "https://images.justwatch.com/poster/301078631/s332/wednesday.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301994024/s1920/wednesday.jpg",
-   "description": "Na Nevermore Academy nastupuje mladá Wednesday Addams, ktorá sa snaží ovládnuť svoje novoobjavené nadprirodzené schopnosti a vyriešiť 25 rokov starú záhadu týkajúcu sa jej rodičov.",
-   "releaseInfo": "2022",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt23640964",

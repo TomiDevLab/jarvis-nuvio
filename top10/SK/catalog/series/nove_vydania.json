@@ -105,6 +105,38 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
+   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
+   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "59 min"
+  },
+  {
    "id": "tt47021035",
    "type": "series",
    "name": "Cunk on Cinema",
@@ -115,9 +147,27 @@
    "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
-    "Komédia"
+    "Komédia",
+    "Dokumentárny"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt23112594",
@@ -132,23 +182,6 @@
    "genres": [
     "Akčný",
     "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
     "Sci-Fi"
    ],
    "runtime": "54 min"
@@ -169,41 +202,6 @@
     "Thriller"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt44402959",
-   "type": "series",
-   "name": "Hriech",
-   "poster": "https://images.justwatch.com/poster/348533591/s332/hriech.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354178472/s1920/hriech.jpg",
-   "description": "Na pláži pri jazere dôjde za bieleho dňa k brutálnej vražde. Lucia zavraždí mladého lekára, priamo pred očami desiatok svedkov. Ku vražde sa prizná, no nedokáže vysvetliť, prečo čin spáchala. Prípad začne vyšetrovať major Ondrej. Od začiatku cíti akési nejasné prepojenie s Luciou, ktoré zatiaľ sám nedokáže pomenovať.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.9,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "51 min"
-  },
-  {
-   "id": "tt39980704",
-   "type": "series",
-   "name": "YAGA",
-   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
-   "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "30 min"
   }
  ]
 }

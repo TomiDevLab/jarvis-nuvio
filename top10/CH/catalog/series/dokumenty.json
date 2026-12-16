@@ -50,6 +50,22 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt33294894",
    "type": "series",
    "name": "Startaufstellung",
@@ -65,6 +81,21 @@
     "Reality"
    ],
    "runtime": "48 min"
+  },
+  {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
   },
   {
    "id": "tt8420184",
@@ -134,6 +165,22 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt4803766",
+   "type": "series",
+   "name": "Alone - Überleben in der Wildnis",
+   "poster": "https://images.justwatch.com/poster/305953272/s332/Alone.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305953274/s1920/Alone.jpg",
+   "description": "Hardcore Überlebenskünstler landen in der Wildnis von Vancouver Island, ohne Kamerateams oder Produzenten – mit einer einzigen Mission, so lange wie möglich zu überleben.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.4,
+   "genres": [
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt50940908",
    "type": "series",
    "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
@@ -142,7 +189,7 @@
    "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
    "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
    "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "imdbRating": 6.5,
    "genres": [
     "Krimi",
     "Dokumentárny",
@@ -151,20 +198,21 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt48343927",
+   "id": "tt50688819",
    "type": "series",
-   "name": "Der Junge, der Milliarden gestohlen hat?",
-   "poster": "https://images.justwatch.com/poster/356245652/s332/the-boy-who-stole-billions.jpg",
+   "name": "Oobah: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356322984/s1920/the-boy-who-stole-billions.jpg",
-   "description": "Mit 30 führte Sam Bankman-Fried ein 32 Milliarden Dollar schweres Krypto-Imperium, bis er des Diebstahls von historischen 8 Milliarden Dollar an Kundengeldern überführt wurde. Erstmals erzählt er im Gefängnis seine Geschichte. War es Betrug oder entgleiste Risikofreude? Die Serie erforscht SBFs Turbo-Welt, seine Vertrauten und seine toxische Beziehung zu Freundin und CEO Caroline Ellison.",
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 7.8,
    "genres": [
-    "Krimi",
-    "Dokumentárny"
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
    ],
-   "runtime": "46 min"
+   "runtime": "31 min"
   },
   {
    "id": "tt44941753",
@@ -182,69 +230,20 @@
    "runtime": "61 min"
   },
   {
-   "id": "tt4803766",
+   "id": "tt48343927",
    "type": "series",
-   "name": "Alone - Überleben in der Wildnis",
-   "poster": "https://images.justwatch.com/poster/305953272/s332/Alone.jpg",
+   "name": "Der Junge, der Milliarden gestohlen hat?",
+   "poster": "https://images.justwatch.com/poster/356245652/s332/the-boy-who-stole-billions.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305953274/s1920/Alone.jpg",
-   "description": "Hardcore Überlebenskünstler landen in der Wildnis von Vancouver Island, ohne Kamerateams oder Produzenten – mit einer einzigen Mission, so lange wie möglich zu überleben.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.4,
-   "genres": [
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt43681696",
-   "type": "series",
-   "name": "Taken: Natalee Holloway",
-   "poster": "https://images.justwatch.com/poster/355784537/s332/taken-natalee-holloway.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357283411/s1920/taken-natalee-holloway.jpg",
-   "description": "Natalee Holloway verschwand 2005 spurlos in Aruba. Diese True-Crime-Serie handelt von der jahrelangen Suche, bis ihre Mutter dem Tatverdächtigen gegenübersteht.",
+   "background": "https://images.justwatch.com/backdrop/356322984/s1920/the-boy-who-stole-billions.jpg",
+   "description": "Mit 30 führte Sam Bankman-Fried ein 32 Milliarden Dollar schweres Krypto-Imperium, bis er des Diebstahls von historischen 8 Milliarden Dollar an Kundengeldern überführt wurde. Erstmals erzählt er im Gefängnis seine Geschichte. War es Betrug oder entgleiste Risikofreude? Die Serie erforscht SBFs Turbo-Welt, seine Vertrauten und seine toxische Beziehung zu Freundin und CEO Caroline Ellison.",
    "releaseInfo": "2026",
-   "imdbRating": 6.5,
+   "imdbRating": 6.4,
    "genres": [
     "Krimi",
     "Dokumentárny"
    ],
-   "runtime": "37 min"
-  },
-  {
-   "id": "tt49013050",
-   "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
-   "releaseInfo": "2026",
-   "imdbRating": 2.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
-   "id": "tt3455408",
-   "type": "series",
-   "name": "Oak Island - Fluch und Legende",
-   "poster": "https://images.justwatch.com/poster/350741912/s332/Oak-Island-Fluch-und-Legende.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253628078/s1920/Oak-Island-Fluch-und-Legende.jpg",
-   "description": "Im Nordatlantik liegt die sagenumwobene Insel Oak Island, die angeblich einen wertvollen Schatz versteckt halten soll. Seit mehr als 200 Jahren begeben sich immer wieder wagemutige Schatzsucher auf die gefährliche Reise dorthin. Die Doku „Oak Island – Fluch und Legende“ begleitet die Brüder Marty und Rick Lagina, die sich ebenfalls ins waghalsige Abenteuer stürzen, und liefert zudem historisches Videomaterial.",
-   "releaseInfo": "2014",
-   "imdbRating": 6.8,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Thriller",
-    "Reality"
-   ],
-   "runtime": "44 min"
+   "runtime": "46 min"
   }
  ]
 }

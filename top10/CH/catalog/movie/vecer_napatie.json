@@ -15,24 +15,7 @@
     "Horor",
     "Thriller"
    ],
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt1877830",
-   "type": "movie",
-   "name": "Der Batman",
-   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
-   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "177 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt1856101",
@@ -51,6 +34,23 @@
     "Sci-Fi"
    ],
    "runtime": "164 min"
+  },
+  {
+   "id": "tt1877830",
+   "type": "movie",
+   "name": "Der Batman",
+   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
+   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "177 min"
   },
   {
    "id": "tt1951264",
@@ -156,6 +156,24 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt21285562",
+   "type": "movie",
+   "name": "Das Ende der Sterne",
+   "poster": "https://images.justwatch.com/poster/356318520/s332/the-dog-stars.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
+   "description": "Nachdem die Weltbevölkerung von einer Pandemie heimgesucht wurde, lebt ein Mann ein einsames Dasein in einem Flugzeughangar in Colorado, zusammen mit seinem Hund und einem mürrischen Schützen, mit dem er sich angefreundet hat. Als er mit seiner alten Cessna fliegt, empfängt er eine mysteriöse Funkübertragung, die ihn dazu veranlasst, nach der Herkunft des Signals zu suchen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Warrior Kid",
@@ -173,24 +191,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt21285562",
-   "type": "movie",
-   "name": "Das Ende der Sterne",
-   "poster": "https://images.justwatch.com/poster/356318520/s332/the-dog-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
-   "description": "Nachdem die Weltbevölkerung von einer Pandemie heimgesucht wurde, lebt ein Mann ein einsames Dasein in einem Flugzeughangar in Colorado, zusammen mit seinem Hund und einem mürrischen Schützen, mit dem er sich angefreundet hat. Als er mit seiner alten Cessna fliegt, empfängt er eine mysteriöse Funkübertragung, die ihn dazu veranlasst, nach der Herkunft des Signals zu suchen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "118 min"
   },
   {
    "id": "tt28996126",

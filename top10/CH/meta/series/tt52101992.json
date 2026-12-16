@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "tt52101992",
+  "type": "series",
+  "name": "TIMBERLAKE",
+  "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+  "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
+  "releaseInfo": "2026",
+  "imdbRating": 4.4,
+  "genres": [
+   "Dokumentárny"
+  ],
+  "runtime": "62 min",
+  "videos": [
+   {
+    "id": "tt52101992:1:1",
+    "title": "GROSSER JUSTIN, KLEINER JUSTIN",
+    "season": 1,
+    "episode": 1,
+    "overview": "Von der Kindheit bis zum Leben als Boyband-Superstar: Justin erzählt, wie alles begann."
+   },
+   {
+    "id": "tt52101992:1:2",
+    "title": "JUSTIFIED",
+    "season": 1,
+    "episode": 2,
+    "overview": "Justin blickt auf das chaotische Leben als Pop-Superstar, seine erste Liebe und die Halbzeitshow 2004 zurück."
+   },
+   {
+    "id": "tt52101992:1:3",
+    "title": "KÖNIG DES DSCHUNGELS",
+    "season": 1,
+    "episode": 3,
+    "overview": "Zwischen außergewöhnlicher Karriere und Familienleben: Justin und Jessica sprechen über die damit einhergehenden Herausforderungen."
+   },
+   {
+    "id": "tt52101992:1:4",
+    "title": "Episode 4",
+    "season": 1,
+    "episode": 4,
+    "overview": ""
+   }
+  ]
+ }
+}

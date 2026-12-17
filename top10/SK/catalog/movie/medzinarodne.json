@@ -105,6 +105,23 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt10481868",
+   "type": "movie",
+   "name": "Čierne Vianoce",
+   "poster": "https://images.justwatch.com/poster/294113972/s332/cierne-vianoce.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338498287/s1920/cierne-vianoce.jpg",
+   "description": "Študentka Reily je po zľahka traumatickom zážitku zo stretnutia s opačným pohlavím vysadená na všetkých chlapov. Jej spolubývajúce na internáte ju v tom mohutne podporujú, veď od čoho iného sú tu kamarátky ? Všetky sa tešia, ako si užijú vianočné sviatky v prázdnom  vysokoškolskom internáte, z ktorého väčšina študentov odišla tráviť sviatky so svojimi rodinami. Dokonalú idylu plnú snehu a blikajúcich svetiel naruší séria textových správ, ktoré im začnú chodiť na mobily. Následne jedna z nich zmizne a ďalšiu zavraždí maskovaný útočník. Než si Reily a ostatné dievčatá uvedomia, že im všetkým ide o život, stratia akúkoľvek nádej na únik. Majú len dve možnosti – pasívne čakať, až si smrť príde aj pre ne, alebo sa postaviť na odpor. Kľúčová otázka znie, kto proti nim vlastne stojí, a či môžu veriť niektorému z kamarátov, ktorí im prišli na pomoc.",
+   "releaseInfo": "2019",
+   "imdbRating": 3.6,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt3166500",
    "type": "movie",
    "name": "Homesick",
@@ -119,41 +136,6 @@
     "Európsky"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0018192",
-   "type": "movie",
-   "name": "Napoleon",
-   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
-   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
-   "releaseInfo": "1927",
-   "imdbRating": 8.2,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "332 min"
-  },
-  {
-   "id": "tt0381061",
-   "type": "movie",
-   "name": "Casino Royale",
-   "poster": "https://images.justwatch.com/poster/344704100/s332/casino-royale-2006.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344704101/s1920/casino-royale-2006.jpg",
-   "description": "James Bond je na svojej prvej veľkej misii ako agent 007. Úloha ho privedie k Le Chiffreovi, bankárovi svetových teroristov. V snahe zastaviť ho a zneškodniť teroristickú sieť, musí Bond poraziť Le Chiffreho vo vysokom pokri v Casino Royale. Bond je spočiatku otrávený, kým mu nepadne do oka prekrásna pracovníčka ministerstva financií, Vesper Lyndová, ktorá má za úlohu odovzdať mu vklad do hry a dozrieť na štátne peniaze. Keď Bond a Vesper prežijú sériu vražedných útokov Le Chiffreho a jeho prisluhovača, iskra, ktorá medzi nimi preskočila, prerastie do vzájomného očarenia, ktoré ich ženie do ďalších nebezpečenstiev, a tými je poznačený už celý ďalší Bondov život...",
-   "releaseInfo": "2006",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "147 min"
   },
   {
    "id": "tt1067106",
@@ -174,6 +156,24 @@
     "Európsky"
    ],
    "runtime": "96 min"
+  },
+  {
+   "id": "tt2872732",
+   "type": "movie",
+   "name": "Lucy",
+   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
+   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
+   "releaseInfo": "2014",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "90 min"
   },
   {
    "id": "tt10886166",
@@ -213,23 +213,6 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt0211915",
-   "type": "movie",
-   "name": "Amélia z Montmartru",
-   "poster": "https://images.justwatch.com/poster/304085621/s332/amelia-z-montmartru.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309118014/s1920/amelia-z-montmartru.jpg",
-   "description": "Amélia žije v parížskej štvrti Montmartre, ktorá je svetom sama pre seba. Je čašníčkou v miestnom bistre, nakupuje u miestneho zeleninára, zdraví susedov ako v malom meste. V jej živote sa nikdy neudialo nič zvláštneho, až na matkinu kurióznu smrť, nad ktorou Améliin otec stále trúchli. Amélia by asi ostala zmierená so svojim osamelým údelom, keby jedného dňa neobjavila v svojom byte ukrytý poklad v podobe starej krabice s pamiatkami na detstvo bývalého nájomníka.",
-   "releaseInfo": "2001",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0085334",
    "type": "movie",
    "name": "Vianočný príbeh",
@@ -262,7 +245,24 @@
     "Romantický",
     "Európsky"
    ],
-   "runtime": "180 min"
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt0211915",
+   "type": "movie",
+   "name": "Amélia z Montmartru",
+   "poster": "https://images.justwatch.com/poster/304085621/s332/amelia-z-montmartru.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309118014/s1920/amelia-z-montmartru.jpg",
+   "description": "Amélia žije v parížskej štvrti Montmartre, ktorá je svetom sama pre seba. Je čašníčkou v miestnom bistre, nakupuje u miestneho zeleninára, zdraví susedov ako v malom meste. V jej živote sa nikdy neudialo nič zvláštneho, až na matkinu kurióznu smrť, nad ktorou Améliin otec stále trúchli. Amélia by asi ostala zmierená so svojim osamelým údelom, keby jedného dňa neobjavila v svojom byte ukrytý poklad v podobe starej krabice s pamiatkami na detstvo bývalého nájomníka.",
+   "releaseInfo": "2001",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "122 min"
   }
  ]
 }

@@ -70,41 +70,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt0319343",
-   "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -123,6 +88,55 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt33095251",
    "type": "movie",
    "name": "Tony",
@@ -137,22 +151,6 @@
     "Dráma"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.8,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt0058536",
@@ -175,6 +173,24 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt32093575",
    "type": "movie",
    "name": "Scary Movie",
@@ -191,36 +207,23 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt32213169",
    "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Rodinný"
+    "Dráma",
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
+   "runtime": "106 min"
   }
  ]
 }

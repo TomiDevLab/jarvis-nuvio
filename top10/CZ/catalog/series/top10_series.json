@@ -69,23 +69,6 @@
    "runtime": "40 min"
   },
   {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Vzkříšení",
-   "poster": "https://images.justwatch.com/poster/341610912/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta ven",
@@ -103,6 +86,23 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Vzkříšení",
+   "poster": "https://images.justwatch.com/poster/341610912/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
   },
   {
    "id": "tt8014982",

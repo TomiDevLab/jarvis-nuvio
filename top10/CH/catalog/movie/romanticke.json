@@ -19,23 +19,6 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -103,24 +86,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt5311514",
-   "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "The Drama",
@@ -134,6 +99,24 @@
     "Komédia",
     "Krimi",
     "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
     "Romantický"
    ],
    "runtime": "106 min"
@@ -211,6 +194,23 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Liebe braucht keine Ferien",
+   "poster": "https://images.justwatch.com/poster/239196048/s332/Liebe-braucht-keine-Ferien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/Liebe-braucht-keine-Ferien.jpg",
+   "description": "Eine Kinotrailerproduzentin in L. A. und eine Journalistin in London wollen dem Liebesdrama entfliehen, indem sie über Weihnachten zwei Wochen lang die Häuser tauschen.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
+  },
+  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -229,37 +229,37 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0457939",
+   "id": "tt34691287",
    "type": "movie",
-   "name": "Liebe braucht keine Ferien",
-   "poster": "https://images.justwatch.com/poster/239196048/s332/Liebe-braucht-keine-Ferien.jpg",
+   "name": "In a Holidaze",
+   "poster": "https://images.justwatch.com/poster/358547208/s332/in-a-holidaze.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/Liebe-braucht-keine-Ferien.jpg",
-   "description": "Eine Kinotrailerproduzentin in L. A. und eine Journalistin in London wollen dem Liebesdrama entfliehen, indem sie über Weihnachten zwei Wochen lang die Häuser tauschen.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/355267159/s1920/in-a-holidaze.jpg",
+   "description": "Mae verbringt das letzte gemeinsame Weihnachtsfest ihrer frisch getrennten Eltern in einer Berghütte in Utah, bevor diese verkauft werden soll. Nach einem peinlichen Kuss mit Theo vor den Augen ihres heimlichen Schwarms Andrew gerät sie nach einem Unfall in eine Zeitschleife und erlebt denselben Urlaub immer wieder, bis sie herausfindet, was sie wirklich glücklich macht.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
    "genres": [
     "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt27131358",
-   "type": "movie",
-   "name": "We Live in Time",
-   "poster": "https://images.justwatch.com/poster/322380694/s332/we-live-in-time.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322380699/s1920/we-live-in-time.jpg",
-   "description": "Almut und Tobias begegnen sich in einem völlig unerwarteten Moment ihres Lebens, der den Auftakt ihrer gemeinsamen Geschichte bildet: der Zauber des Kennenlernens, wie sie eine Familie gründen und als Paar ihre Zukunft planen. Doch ihre Beziehung wird überschattet von einer Nachricht, die beide auf eine harte Probe stellt und sie schlussendlich erkennen lässt, jeden Moment ihrer besonderen Liebe im Hier und Jetzt zu genießen.",
-   "releaseInfo": "2024",
-   "imdbRating": 7,
-   "genres": [
-    "Dráma",
     "Romantický"
    ],
-   "runtime": "108 min"
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt32588798",
+   "type": "movie",
+   "name": "Practical Magic 2 – Zauberhafte Schwestern",
+   "poster": "https://images.justwatch.com/poster/355416855/s332/practical-magic-2-zauberhafte-schwestern.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/practical-magic-2-zauberhafte-schwestern.jpg",
+   "description": "Eine Hexenfamilie aus mehreren Generationen, die jahrhundertelang dazu verdammt war, lieblos zu sein, versucht, den Zauber zu brechen, indem sie sich dunklen Geheimnissen stellt und füreinander Opfer bringt.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "130 min"
   }
  ]
 }

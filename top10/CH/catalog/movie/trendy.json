@@ -69,6 +69,23 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
+   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Das Ende der Sterne",
@@ -85,23 +102,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
-   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
   },
   {
    "id": "tt15239678",
@@ -236,28 +236,27 @@
    "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Dráma"
    ],
    "runtime": "107 min"
   },
   {
-   "id": "tt28996126",
+   "id": "tt1756855",
    "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
    "genres": [
-    "Akčný",
+    "Animovaný",
     "Komédia",
-    "Krimi",
-    "Thriller"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "89 min"
+   "runtime": "103 min"
   }
  ]
 }

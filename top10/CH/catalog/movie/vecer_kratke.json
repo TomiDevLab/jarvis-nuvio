@@ -88,23 +88,6 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt0089907",
-   "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -207,6 +190,23 @@
     "Thriller"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt31349844",
+   "type": "movie",
+   "name": "Runner",
+   "poster": "https://images.justwatch.com/poster/355013851/s332/runner-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344313699/s1920/runner-2026.jpg",
+   "description": "Der ehemalige Elitesoldat Hank Malone verdient sein Geld als Kurier für besonders heikle Frachten und macht dabei um Ärger stets lieber einen großen Bogen – bis ihn eines Tages ein besonders lukrativer Auftrag mitten in eine mörderische Verfolgungsjagd katapultiert. Gemeinsam mit dem medizinischen Kurier Ben soll Hank ein überlebenswichtiges Organ für ein todkrankes, siebenjähriges Mädchen transportieren. Doch ein skrupelloser Verbrecherboss hat es ebenfalls auf die wertvolle Fracht abgesehen. Die Mission eskaliert, als die brutale Killertruppe vor nichts zurückschreckt, das Organ für den Schwarzmarkt in ihre Gewalt zu bringen. Hank und Ben geraten plötzlich in einen gnadenlosen Wettlauf gegen die Zeit. Während die Straßen entlang der australischen Gold Coast immer mehr zum Schlachtfeld werden, muss sich Hank auch noch den Dämonen seiner eigenen Vergangenheit stellen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Thriller"
+   ],
+   "runtime": "98 min"
   },
   {
    "id": "tt32338669",

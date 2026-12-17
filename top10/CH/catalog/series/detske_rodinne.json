@@ -35,7 +35,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "65 min"
+   "runtime": "66 min"
   },
   {
    "id": "tt1281973",
@@ -109,22 +109,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "The Middle",
-   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
-   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -146,21 +130,20 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0285335",
+   "id": "tt1442464",
    "type": "series",
-   "name": "Das große Rennen",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
+   "name": "The Middle",
+   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
-   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
+   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
    "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
+    "Komédia",
+    "Rodinný"
    ],
-   "runtime": "50 min"
+   "runtime": "21 min"
   },
   {
    "id": "tt7441658",
@@ -185,24 +168,21 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt1305826",
+   "id": "tt0285335",
    "type": "series",
-   "name": "Adventure Time - Abenteuerzeit mit Finn und Jake",
-   "poster": "https://images.justwatch.com/poster/259490003/s332/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
+   "name": "Das große Rennen",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305591494/s1920/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
-   "description": "Der 14-jährige Finn, ein Junge mit einem merkwürdigen Hut, erlebt zusammen mit seinem besten Freund, dem magischen Hund Jake, schräge, teils surreale, aber stets spannende Abenteuer im Lande „Ooo“.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
+   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
     "Rodinný",
-    "Sci-Fi"
+    "Športový",
+    "Reality"
    ],
-   "runtime": "12 min"
+   "runtime": "50 min"
   },
   {
    "id": "tt0414766",
@@ -258,6 +238,26 @@
     "Rodinný"
    ],
    "runtime": "14 min"
+  },
+  {
+   "id": "tt1305826",
+   "type": "series",
+   "name": "Adventure Time - Abenteuerzeit mit Finn und Jake",
+   "poster": "https://images.justwatch.com/poster/259490003/s332/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305591494/s1920/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
+   "description": "Der 14-jährige Finn, ein Junge mit einem merkwürdigen Hut, erlebt zusammen mit seinem besten Freund, dem magischen Hund Jake, schräge, teils surreale, aber stets spannende Abenteuer im Lande „Ooo“.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "12 min"
   },
   {
    "id": "tt2580046",

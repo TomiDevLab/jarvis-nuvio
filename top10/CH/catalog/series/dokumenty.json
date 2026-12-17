@@ -65,20 +65,21 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt47021035",
+   "id": "tt33004920",
    "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "name": "Der Fall Karen Read",
+   "poster": "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "background": "https://images.justwatch.com/backdrop/358276240/s1920/the-trials-of-karen-read.jpg",
+   "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 6.3,
    "genres": [
-    "Komédia",
-    "Dokumentárny"
+    "Krimi",
+    "Dokumentárny",
+    "Dráma"
    ],
-   "runtime": "22 min"
+   "runtime": "48 min"
   },
   {
    "id": "tt33294894",
@@ -96,6 +97,56 @@
     "Reality"
    ],
    "runtime": "48 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt50986405",
+   "type": "series",
+   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
+   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Vojnový"
+   ],
+   "runtime": "45 min"
+  },
+  {
+   "id": "tt39219780",
+   "type": "series",
+   "name": "Crime in Progress – Verbrechen in Echtzeit",
+   "poster": "https://images.justwatch.com/poster/340405510/s332/crime-in-progress-verbrechen-in-echtzeit.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
+   "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.9,
+   "genres": [
+    "Krimi",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "42 min"
   },
   {
    "id": "tt8420184",
@@ -131,40 +182,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt33004920",
-   "type": "series",
-   "name": "Der Fall Karen Read",
-   "poster": "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358276240/s1920/the-trials-of-karen-read.jpg",
-   "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "48 min"
-  },
-  {
-   "id": "tt39219780",
-   "type": "series",
-   "name": "Crime in Progress – Verbrechen in Echtzeit",
-   "poster": "https://images.justwatch.com/poster/340405510/s332/crime-in-progress-verbrechen-in-echtzeit.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
-   "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.9,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "42 min"
-  },
-  {
    "id": "tt4803766",
    "type": "series",
    "name": "Alone - Überleben in der Wildnis",
@@ -195,24 +212,7 @@
     "Dokumentárny",
     "Reality"
    ],
-   "runtime": "31 min"
-  },
-  {
-   "id": "tt50986405",
-   "type": "series",
-   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
-   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Vojnový"
-   ],
-   "runtime": "45 min"
+   "runtime": "30 min"
   },
   {
    "id": "tt50940908",

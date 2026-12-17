@@ -54,22 +54,20 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0319343",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
     "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
+    "Rodinný"
    ],
-   "runtime": "97 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt0058536",
@@ -92,20 +90,22 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt0319343",
    "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
    "genres": [
     "Komédia",
-    "Rodinný"
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
    ],
-   "runtime": "103 min"
+   "runtime": "97 min"
   },
   {
    "id": "tt3850590",
@@ -123,6 +123,23 @@
     "Horor"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
   },
   {
    "id": "tt2709692",
@@ -143,23 +160,6 @@
     "Európsky"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   },
   {
    "id": "tt0388419",
@@ -195,22 +195,23 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt0059026",
    "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "name": "Vianoce Charlieho Browna",
+   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
+   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
+   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
+   "releaseInfo": "1965",
    "imdbRating": 8.3,
    "genres": [
     "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Dráma",
+    "Rodinný",
+    "Hudobný"
    ],
-   "runtime": "26 min"
+   "runtime": "25 min"
   }
  ]
 }

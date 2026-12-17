@@ -137,39 +137,6 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -187,6 +154,23 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt23148340",
    "type": "series",
    "name": "Crystal Lake",
@@ -202,6 +186,40 @@
     "Thriller"
    ],
    "runtime": "50 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
+   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
   }
  ]
 }

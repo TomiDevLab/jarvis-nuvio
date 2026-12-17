@@ -176,23 +176,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt6953974",
-   "type": "movie",
-   "name": "Sex Weather",
-   "poster": "https://images.justwatch.com/poster/110242055/s332/Sex-Weather.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/110242059/s1920/Sex-Weather.jpg",
-   "description": "Nach einem missglückten One Night Stand mit Sydney möchte Daniel sich am nächsten Morgen am liebsten davonschleichen. Umso mehr überrascht ihn Sydneys Einladung, dass man ja noch ein wenig zusammen im Bett bleiben könne. Ein nettes Gespräch beim Kaffee führt zum intensiven Flirt und daraus entwickelt sich tatsächlich erneut Sex. Allerdings klappt es dieses Mal viel besser als in der Nacht zuvor.",
-   "releaseInfo": "2018",
-   "imdbRating": 4.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "90 min"
-  },
-  {
    "id": "tt12358104",
    "type": "movie",
    "name": "Zwei",
@@ -244,22 +227,39 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt0105217",
+   "id": "tt0307987",
    "type": "movie",
-   "name": "Mein Bruder Kain",
-   "poster": "https://images.justwatch.com/poster/301254125/s332/Mein-Bruder-Kain.jpg",
+   "name": "Bad Santa: Extended Version",
+   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301254127/s1920/Mein-Bruder-Kain.jpg",
-   "description": "Vor Jahren wurde Carter Nix von seinem Vater in einer Gruppe mit vier weiteren Kindern zu Versuchszwecken mißbraucht. Als erwachsener Mann lebt er in dem Wahn, seinem Vater erneut vier Kinder sammeln zu müssen. Dabei schreckt der in zahlreiche Persönlichkeiten aufgespaltene Carter auch vor Mord, wenn es sein muß an der eigenen Ehefrau, nicht zurück. Doch dafür schickt Carter sein Alter ego Kain vor.",
-   "releaseInfo": "1992",
-   "imdbRating": 6.1,
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
+   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
    "genres": [
+    "Komédia",
     "Krimi",
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Dráma"
    ],
    "runtime": "92 min"
+  },
+  {
+   "id": "tt0060345",
+   "type": "movie",
+   "name": "Die gestohlenen Weihnachtsgeschenke",
+   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "26 min"
   }
  ]
 }

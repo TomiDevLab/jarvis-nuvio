@@ -121,22 +121,6 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -203,6 +187,38 @@
     "Dráma"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   }
  ]
 }

@@ -20,6 +20,24 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Geklaute Weihnachten",
@@ -39,39 +57,21 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt1756855",
+   "id": "tt2056785",
    "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "name": "Wildwood",
+   "poster": "https://images.justwatch.com/poster/359040395/s332/wildwood.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
+   "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter und der Stein der Weisen",
-   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
+   "imdbRating": 8.4,
    "genres": [
     "Akčný",
-    "Fantasy",
-    "Rodinný"
+    "Animovaný",
+    "Fantasy"
    ],
-   "runtime": "152 min"
+   "runtime": "130 min"
   },
   {
    "id": "tt0314331",
@@ -91,21 +91,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt2056785",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://images.justwatch.com/poster/359040395/s332/wildwood.jpg",
+   "name": "Harry Potter und der Stein der Weisen",
+   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
-   "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
    "genres": [
     "Akčný",
-    "Animovaný",
-    "Fantasy"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "130 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt0099785",
@@ -142,25 +142,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt26743210",
-   "type": "movie",
-   "name": "Drachenzähmen leicht gemacht",
-   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
-   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "125 min"
-  },
-  {
    "id": "tt14413964",
    "type": "movie",
    "name": "Steps: Die Stiefschwestern",
@@ -177,6 +158,22 @@
     "Rodinný"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt5133572",
@@ -197,40 +194,23 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0097958",
+   "id": "tt26743210",
    "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
    "genres": [
     "Akčný",
+    "Komédia",
     "Dráma",
     "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
+    "Rodinný"
    ],
-   "runtime": "108 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt0058536",
@@ -268,6 +248,26 @@
     "Horor"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt3416532",
+   "type": "movie",
+   "name": "Sieben Minuten nach Mitternacht",
+   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
+   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
+   "releaseInfo": "2016",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "108 min"
   }
  ]
 }

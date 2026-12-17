@@ -20,6 +20,24 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Geklaute Weihnachten",
@@ -39,22 +57,21 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt1756855",
+   "id": "tt0314331",
    "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
    "genres": [
-    "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "103 min"
+   "runtime": "135 min"
   },
   {
    "id": "tt0241527",
@@ -74,23 +91,6 @@
    "runtime": "152 min"
   },
   {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0099785",
    "type": "movie",
    "name": "Kevin - Allein zu Haus",
@@ -105,25 +105,6 @@
     "Rodinný"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt26743210",
-   "type": "movie",
-   "name": "Drachenzähmen leicht gemacht",
-   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
-   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "125 min"
   },
   {
    "id": "tt14413964",
@@ -144,6 +125,22 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -162,40 +159,23 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0097958",
+   "id": "tt26743210",
    "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
    "genres": [
     "Akčný",
+    "Komédia",
     "Dráma",
     "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
+    "Rodinný"
    ],
-   "runtime": "108 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt0058536",
@@ -235,6 +215,26 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt3416532",
+   "type": "movie",
+   "name": "Sieben Minuten nach Mitternacht",
+   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
+   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
+   "releaseInfo": "2016",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "108 min"
+  },
+  {
    "id": "tt30825738",
    "type": "movie",
    "name": "The Mandalorian and Grogu",
@@ -253,23 +253,23 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt32565993",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "Glennkill: Ein Schafskrimi",
-   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
+   "name": "Der Super Mario Galaxy Film",
+   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
-   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
+   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 6.2,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
+    "Fantasy",
     "Rodinný",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "109 min"
+   "runtime": "98 min"
   }
  ]
 }

@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "Gengsztervilág",
-   "poster": "https://images.justwatch.com/poster/331242983/s332/gengsztervilag.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/gengsztervilag.jpg",
-   "description": "A két ellenséges londoni maffiadinasztia, a Harrigan- és a Stevenson-család vérre menő, pusztító háborúba bocsátkozik, hogy eldöntsék, kié a végső hatalom. Harry Da Souza, a rafkós problémamegoldó ember, aki pont olyan veszélyes, mint amennyire jóképű és pontosan tudja, mit számít a hűség az ilyen összecsapásokban, két tűz közé kerül. Ahogy a két birodalom a végsőkig küzd az élet-halál harcban, - ahol már semmi sem szent - csak egyetlen dolog marad, amiben bízni lehet: a család, mindenek felett.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt7631058",
    "type": "series",
    "name": "A Gyűrűk Ura: A hatalom gyűrűi",
@@ -33,6 +17,22 @@
     "Sci-Fi"
    ],
    "runtime": "67 min"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Gengsztervilág",
+   "poster": "https://images.justwatch.com/poster/331242983/s332/gengsztervilag.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/gengsztervilag.jpg",
+   "description": "A két ellenséges londoni maffiadinasztia, a Harrigan- és a Stevenson-család vérre menő, pusztító háborúba bocsátkozik, hogy eldöntsék, kié a végső hatalom. Harry Da Souza, a rafkós problémamegoldó ember, aki pont olyan veszélyes, mint amennyire jóképű és pontosan tudja, mit számít a hűség az ilyen összecsapásokban, két tűz közé kerül. Ahogy a két birodalom a végsőkig küzd az élet-halál harcban, - ahol már semmi sem szent - csak egyetlen dolog marad, amiben bízni lehet: a család, mindenek felett.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt18224594",
@@ -87,6 +87,22 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – A világ, ami elválaszt",
+   "poster": "https://images.justwatch.com/poster/338999348/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "Amikor Ruby véletlenül egy döbbenetes titokra derít fényt a Maxton Hall magániskolában, az arrogáns milliomos örökös, James Beaufort legnagyobb bánatára, a srác kénytelen felvenni a kesztyűt a gyors észjárású ösztöndíjas diákkal. Eltökéli, hogy elhallgattatja Rubyt. Szenvedélyes csatározásuk során váratlanul fellobban a szikra...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt8014982",
    "type": "series",
    "name": "A test",
@@ -122,22 +138,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – A világ, ami elválaszt",
-   "poster": "https://images.justwatch.com/poster/338999348/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "Amikor Ruby véletlenül egy döbbenetes titokra derít fényt a Maxton Hall magániskolában, az arrogáns milliomos örökös, James Beaufort legnagyobb bánatára, a srác kénytelen felvenni a kesztyűt a gyors észjárású ösztöndíjas diákkal. Eltökéli, hogy elhallgattatja Rubyt. Szenvedélyes csatározásuk során váratlanul fellobban a szikra...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt5622316",
    "type": "series",
    "name": "A kiválasztottak",
@@ -155,21 +155,22 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt33043892",
+   "id": "tt37433759",
    "type": "series",
-   "name": "Dexter: Feltámadás",
-   "poster": "https://images.justwatch.com/poster/335837915/s332/dexter-resurrection.jpg",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "A történet három héttel azt követően veszi fel a fonalat, hogy Dextert lelőtte a fia, majd a kómából felébredve szembesül Harrison rejtélyes eltűnésével. Elhatározza, hogy New Yorkba utazik, hogy megtalálja őt, és jóvátegye a múltbéli hibáit. Eközben Angel Batista nyomozó gyanakodni kezd, ami ráébreszti Dextert arra, hogy régi élete ismét kísérteni kezdi. A soha nem alvó metropolisz sötét és veszélyekkel teli színtérré válik számukra, ahol mindketten kénytelenek szembenézni saját belső árnyaikkal.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "Egy hősies tengerésztiszt új kapcsolata a védelmi miniszterrel olyan titkokra derít fényt, amelyek a minisztert egy globális fenyegetéshez köthetik.",
+   "releaseInfo": "2026",
+   "imdbRating": 5,
    "genres": [
     "Krimi",
     "Dráma",
-    "Thriller"
+    "Thriller",
+    "Vojnový"
    ],
-   "runtime": "54 min"
+   "runtime": "37 min"
   }
  ]
 }

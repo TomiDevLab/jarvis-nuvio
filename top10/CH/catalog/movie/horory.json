@@ -18,23 +18,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -50,6 +33,23 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt31193180",
@@ -103,6 +103,22 @@
    "runtime": "133 min"
   },
   {
+   "id": "tt16300962",
+   "type": "movie",
+   "name": "When Evil Lurks",
+   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
+   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.9,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "99 min"
+  },
+  {
    "id": "tt32358390",
    "type": "movie",
    "name": "The Cycle - Die Wiederkehr",
@@ -118,22 +134,6 @@
     "Thriller"
    ],
    "runtime": "111 min"
-  },
-  {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "99 min"
   },
   {
    "id": "tt34890576",
@@ -207,26 +207,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "108 min"
-  },
-  {
    "id": "tt36586020",
    "type": "movie",
    "name": "Other Mommy",
@@ -257,6 +237,23 @@
     "Thriller"
    ],
    "runtime": "91 min"
+  },
+  {
+   "id": "tt8036976",
+   "type": "movie",
+   "name": "Send Help",
+   "poster": "https://images.justwatch.com/poster/347285192/s332/send-help.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336857109/s1920/send-help.jpg",
+   "description": "Linda Liddle zählt zu den Angestellten, die im Unternehmen (nicht unbedingt freiwillig) unter dem Radar fliegt und deshalb kaum Beachtung findet. Ihr Alltag ändert sich jedoch von einem Moment auf den anderen, als sie gemeinsam mit ihrem Vorgesetzten Bradley Preston nach einem Flugzeugabsturz auf einer einsamen Insel strandet. Als einzige Überlebende stehen die beiden nun vor der Herausforderung, sich in dieser unwirtlichen Umgebung nicht nur zurechtzufinden, sondern den Überlebenskampf sicher für sich zu entscheiden. Früh treten die alten beruflichen Spannungen und unausgefochtene Konflikte an die Oberfläche, während die beiden gezwungen sind, zusammenzuarbeiten, um Nahrung, Schutz und einen Weg zur Rettung zu finden. Doch aus dem gemeinsamen Überlebenskampf entwickelt sich ein Spiel aus Kontrolle und Misstrauen, in dem keiner bereit ist, die Oberhand zu verlieren.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "113 min"
   }
  ]
 }

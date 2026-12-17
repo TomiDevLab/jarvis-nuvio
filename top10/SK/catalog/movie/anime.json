@@ -59,24 +59,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0060345",
-   "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "26 min"
-  },
-  {
    "id": "tt0059026",
    "type": "movie",
    "name": "Vianoce Charlieho Browna",
@@ -94,6 +76,24 @@
     "Hudobný"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "Ovce na stope",
+   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
+   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "109 min"
   },
   {
    "id": "tt0327597",
@@ -134,6 +134,24 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0060345",
+   "type": "movie",
+   "name": "How the Grinch Stole Christmas!",
+   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
+   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "26 min"
+  },
+  {
    "id": "tt1067106",
    "type": "movie",
    "name": "Vianočná koleda",
@@ -170,42 +188,24 @@
    "runtime": "36 min"
   },
   {
-   "id": "tt32565993",
+   "id": "tt3469046",
    "type": "movie",
-   "name": "Ovce na stope",
-   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
+   "name": "Ja, zloduch 3",
+   "poster": "https://images.justwatch.com/poster/292531025/s332/ja-zloduch-3.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
-   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/9641145/s1920/ja-zloduch-3.jpg",
+   "description": "Bývalý zloduch Gru má problém. Medzi prstami si nechal utiecť aktuálne najhľadanejšieho zlosyna na svete, a tak ho vyhodili z práce v Antizloduchovskej lige. Jeho Mimoni sú navyše čím ďalej nespokojnejší lebo ich pán už nie je zlý. A do toho všetkého sa Gru dozvie, že má dvojča, ktoré je mu na nerozoznanie podobné. Gruov brat Dru, je neuveriteľne priateľský a milý chlapík, ktorý si zo všetkého najviac praje, aby ho brat zasvätil do umenia zločinu. Jediný, kvôli komu by bol Gru ochotný prejsť aspoň dočasne na stranu zla, je jeho večný súper Balthazar Bratt. A keď si mu dovolí tento nedokonalý klon Michaela Jacksona siahnuť na rodinu, využije všetky zloduchovské skúsenosti k tomu, aby svojich blízkych zachránil.",
+   "releaseInfo": "2017",
+   "imdbRating": 6.3,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt18259086",
-   "type": "movie",
-   "name": "Ježko SONIC 3",
-   "poster": "https://images.justwatch.com/poster/322428193/s332/sonic-the-hedgehog-3.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322978432/s1920/sonic-the-hedgehog-3.jpg",
-   "description": "Ježko Sonic je legendou videohier a vďaka dvom úspešným filmom je už aj hviezdou strieborného plátna. Po tom, čo sa mu podarilo zachrániť planétu a svojich priateľov pred všemocným zloduchom doktorom Robotnikom, by si mohol vziať trvalú dovolenku. To by však nesmel existovať tajný vládny program označením „Projekt Shadow“ (taký starý, že na ňom pracoval už Robotnikov starý otec). Jeho výsledkom bolo vytvorenie Sonicovho zlého dvojčaťa, tvora s neuveriteľnou silou a schopnosťou teleportácie. A teraz sa tento záškodník chystá ísť milovanému modrému ježkovi po krku. Keď si Sonic uvedomí, že Shadow je nad jeho sily, rozhodne sa pre vyššie dobro spojiť s niekým, s kým by sa za normálnych okolností nikdy nespojil – s doktorom Robotnikom.",
-   "releaseInfo": "2024",
-   "imdbRating": 6.9,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Fantasy",
+    "Krimi",
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "110 min"
+   "runtime": "90 min"
   },
   {
    "id": "tt0107688",
@@ -264,23 +264,24 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt3566834",
+   "id": "tt36583977",
    "type": "movie",
-   "name": "Minecraft vo Filme",
-   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "name": "Zabudnutý ostrov",
+   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
-   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
-   "releaseInfo": "2025",
-   "imdbRating": 5.5,
+   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
+   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
-    "Rodinný"
+    "Rodinný",
+    "Hudobný"
    ],
-   "runtime": "101 min"
+   "runtime": "109 min"
   }
  ]
 }

@@ -34,6 +34,23 @@
    "runtime": "49 min"
   },
   {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
+  },
+  {
    "id": "tt39201866",
    "type": "series",
    "name": "100 Days of Deception",
@@ -53,23 +70,6 @@
     "Reality"
    ],
    "runtime": "71 min"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt11198330",
@@ -193,23 +193,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0410975",
-   "type": "series",
-   "name": "Desperate Housewives",
-   "poster": "https://images.justwatch.com/poster/242812769/s332/Desperate-Housewives.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304427249/s1920/Desperate-Housewives.jpg",
-   "description": "Die vier Freundinnen Bree, Susan, Lynette und Gabrielle leben in der beschaulichen Wysteria Lane in einer typischen Vorstadtsiedlung. Neben den alltäglichen Freuden und Nöten in der Familie werden die Frauen auch immer wieder in spannende Geschichten hineingezogen, denn hinter den Fassaden der zahlreichen Wohnzimmerfenster der Gegend verbergen sich verborgene Skandale, versteckte Geheimnisse und große Dramen.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt0413573",
    "type": "series",
    "name": "Grey's Anatomy: Die jungen Ärzte",
@@ -224,6 +207,22 @@
     "Romantický"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – Die Welt zwischen uns",
+   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
+   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
   }
  ]
 }

@@ -51,20 +51,20 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt1632701",
+   "id": "tt0426761",
    "type": "series",
-   "name": "Kravaťáci",
-   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "name": "Navy SEALS - BUDS Class 234",
+   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
-   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
-   "releaseInfo": "2011",
+   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "releaseInfo": "2000",
    "imdbRating": 8.4,
    "genres": [
-    "Komédia",
-    "Dráma"
+    "Akčný",
+    "Dokumentárny"
    ],
-   "runtime": "44 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt4406178",
@@ -80,22 +80,6 @@
     "Dráma"
    ],
    "runtime": "55 min"
-  },
-  {
-   "id": "tt0426761",
-   "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dokumentárny"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt16358384",
@@ -151,6 +135,23 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
+   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt8014982",
    "type": "series",
    "name": "The Body",
@@ -166,23 +167,6 @@
     "Thriller"
    ],
    "runtime": "55 min"
-  },
-  {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Čierna holubica",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt12324366",
@@ -202,6 +186,23 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Čierna holubica",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt7631058",

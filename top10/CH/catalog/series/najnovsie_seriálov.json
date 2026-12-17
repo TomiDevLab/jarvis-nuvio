@@ -139,23 +139,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt23734948",
-   "type": "series",
-   "name": "The Pendragon Cycle: Rise of the Merlin",
-   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "64 min"
-  },
-  {
    "id": "tt31842126",
    "type": "series",
    "name": "The Good Daughter",
@@ -188,6 +171,24 @@
     "Thriller"
    ],
    "runtime": "55 min"
+  },
+  {
+   "id": "tt23734948",
+   "type": "series",
+   "name": "The Pendragon Cycle: Rise of the Merlin",
+   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "64 min"
   },
   {
    "id": "tt33332385",

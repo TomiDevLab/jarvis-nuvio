@@ -52,23 +52,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -84,6 +67,23 @@
     "Thriller"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
   },
   {
    "id": "tt1483013",
@@ -173,23 +173,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
-  },
-  {
    "id": "tt37593192",
    "type": "movie",
    "name": "Zlý deň",
@@ -198,29 +181,12 @@
    "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
    "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
    "releaseInfo": "2026",
-   "imdbRating": 5.8,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Komédia"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt15047880",
-   "type": "movie",
-   "name": "Deň odhalenia",
-   "poster": "https://images.justwatch.com/poster/345861508/s332/den-odhalenia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340235595/s1920/den-odhalenia.jpg",
-   "description": "Deň odhalenia má byť dňom, keď sa ľudstvo konečne dozvie pravdu. O čom? To zatiaľ tuší len zopár jedincov, medzi nimi aj dátový analytik Daniel, ktorý má byť tým, kto všetko zverejní. V ceste mu však stojí tím ľudí, ktorí sa nezastavia pred ničím.  Ich poslaním je tomuto úniku informácií zabrániť – za každú cenu. Majú na to celý rad dobrých aj zlých dôvodov. Medzi tie lepšie patrí fakt, že odhalenie pravdy by mohlo úplne rozvrátiť svetový poriadok a spôsobiť nenapraviteľné škody. Okrem Daniela sa do hľadáčika prenasledovateľov pod vedením Noaha Scanlona dostane aj Margaret, moderátorka počasia z malej lokálnej televízie. To, čo diváci pôvodne považovali za nervové zrútenie v priamom prenose, je však v skutočnosti… Nie, viac prezradiť nemôžeme. Deň odhalenia ešte nenastal.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "146 min"
   },
   {
    "id": "tt31195136",
@@ -238,6 +204,43 @@
     "Thriller"
    ],
    "runtime": "91 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt1856101",

@@ -35,6 +35,23 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
+   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Das Ende der Sterne",
@@ -51,23 +68,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune.jpg",
-   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
   },
   {
    "id": "tt15239678",
@@ -117,8 +117,7 @@
    "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Dráma"
    ],
    "runtime": "107 min"
   },
@@ -158,23 +157,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt1877830",
-   "type": "movie",
-   "name": "Der Batman",
-   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
-   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "177 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Tatsächlich… Liebe",
@@ -192,21 +174,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0071359",
+   "id": "tt1877830",
    "type": "movie",
-   "name": "Unmoralische Geschichten",
-   "poster": "https://images.justwatch.com/poster/103596067/s332/Unmoralische-Geschichten.jpg",
+   "name": "Der Batman",
+   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240463075/s1920/Unmoralische-Geschichten.jpg",
-   "description": "Unmoralische Geschichten ist in vier einzelne Kurzgeschichten über eine bestimmte tabuisierte sexuelle Praxis unterteilt, die in keinem direkten Zusammenhang zu einander stehen. Alle vier spielen in einem anderen Jahrhundert: La Mareé (1974), Thérèse Philosophe (1890), Erzsébet Báthory (1610) und Lucrezia Borgia (1498).",
-   "releaseInfo": "1974",
-   "imdbRating": 5.6,
+   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
+   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.8,
    "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
+    "Akčný",
+    "Krimi",
+    "Thriller"
    ],
-   "runtime": "103 min"
+   "runtime": "177 min"
   },
   {
    "id": "tt32261958",
@@ -224,6 +206,23 @@
     "Thriller"
    ],
    "runtime": "117 min"
+  },
+  {
+   "id": "tt0071359",
+   "type": "movie",
+   "name": "Unmoralische Geschichten",
+   "poster": "https://images.justwatch.com/poster/103596067/s332/Unmoralische-Geschichten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/240463075/s1920/Unmoralische-Geschichten.jpg",
+   "description": "Unmoralische Geschichten ist in vier einzelne Kurzgeschichten über eine bestimmte tabuisierte sexuelle Praxis unterteilt, die in keinem direkten Zusammenhang zu einander stehen. Alle vier spielen in einem anderen Jahrhundert: La Mareé (1974), Thérèse Philosophe (1890), Erzsébet Báthory (1610) und Lucrezia Borgia (1498).",
+   "releaseInfo": "1974",
+   "imdbRating": 5.6,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt1856101",

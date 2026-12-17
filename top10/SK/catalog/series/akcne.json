@@ -108,22 +108,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0426761",
-   "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dokumentárny"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -141,22 +125,20 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt0944947",
+   "id": "tt0426761",
    "type": "series",
-   "name": "Hra o tróny",
-   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
+   "name": "Navy SEALS - BUDS Class 234",
+   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
-   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
-   "releaseInfo": "2011",
-   "imdbRating": 9.2,
+   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "releaseInfo": "2000",
+   "imdbRating": 8.4,
    "genres": [
     "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Dokumentárny"
    ],
-   "runtime": "58 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt0185906",
@@ -194,6 +176,24 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt0944947",
+   "type": "series",
+   "name": "Hra o tróny",
+   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
+   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
+   "releaseInfo": "2011",
+   "imdbRating": 9.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -210,6 +210,25 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt0436992",
@@ -246,24 +265,6 @@
     "Sci-Fi"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt1190634",
-   "type": "series",
-   "name": "The Boys",
-   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
-   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Sci-Fi"
-   ],
-   "runtime": "62 min"
   }
  ]
 }

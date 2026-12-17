@@ -1,22 +1,23 @@
 {
  "metas": [
   {
-   "id": "tt43613803",
+   "id": "tt0388629",
    "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
    "genres": [
+    "Akčný",
     "Animovaný",
+    "Komédia",
     "Dráma",
-    "Thriller",
-    "Sci-Fi"
+    "Fantasy"
    ],
-   "runtime": "26 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt26743760",
@@ -33,25 +34,6 @@
     "Dráma",
     "Historický",
     "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
    ],
    "runtime": "23 min"
   },
@@ -147,6 +129,24 @@
     "Komédia"
    ],
    "runtime": "27 min"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
   },
   {
    "id": "tt7441658",
@@ -250,6 +250,22 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt0182576",
+   "type": "series",
+   "name": "Griffinovci",
+   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
+   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt12343534",
    "type": "series",
    "name": "Jujutsu Kaisen",
@@ -267,22 +283,6 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
-  },
-  {
-   "id": "tt0182576",
-   "type": "series",
-   "name": "Griffinovci",
-   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
-   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "23 min"
   }
  ]
 }

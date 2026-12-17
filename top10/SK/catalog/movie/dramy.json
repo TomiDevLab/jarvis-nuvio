@@ -35,22 +35,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt31514146",
-   "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
-   "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -68,6 +52,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
+  },
+  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -83,23 +83,6 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
-  },
-  {
-   "id": "tt11378946",
-   "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "127 min"
   },
   {
    "id": "tt33071426",
@@ -120,21 +103,21 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt15239678",
+   "id": "tt11378946",
    "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
     "Dráma",
-    "Sci-Fi"
+    "Historický",
+    "Hudobný"
    ],
-   "runtime": "167 min"
+   "runtime": "127 min"
   },
   {
    "id": "tt33095251",
@@ -151,24 +134,6 @@
     "Dráma"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
-   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
   },
   {
    "id": "tt0058536",
@@ -191,54 +156,57 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt0093748",
+   "id": "tt15239678",
    "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
    "genres": [
-    "Komédia",
-    "Dráma"
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
    ],
-   "runtime": "92 min"
+   "runtime": "167 min"
   },
   {
-   "id": "tt0073115",
+   "id": "tt1856101",
    "type": "movie",
-   "name": "Príbeh dievčaťa O",
-   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
-   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
-   "releaseInfo": "1975",
-   "imdbRating": 5.3,
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
+   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Dráma",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt2798920",
-   "type": "movie",
-   "name": "Vyhladenie",
-   "poster": "https://images.justwatch.com/poster/240319429/s332/annihilation.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/43122449/s1920/annihilation.jpg",
-   "description": "Na Zemi sa objavil nový, neznámy ekosystém. Na tajomné územie zvané Oblasť X sa vydáva v poradí už dvanásta vedecká expedícia, keďže tie predchádzajúce sa za záhadných okolností nikdy nevrátili. Tento tím však po príchode na miesto neobjaví len obrovskú topografickú anomáliu, ale aj formy života vymykajúce sa celkovému chápaniu.",
-   "releaseInfo": "2018",
-   "imdbRating": 6.8,
-   "genres": [
-    "Dráma",
-    "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "115 min"
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "Komárí pohár",
+   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Športový",
+    "Vojnový"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt32213169",
@@ -258,6 +226,38 @@
     "Thriller"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
   }
  ]
 }

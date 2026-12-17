@@ -21,22 +21,23 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt0059026",
    "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "name": "Vianoce Charlieho Browna",
+   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
+   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
+   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
+   "releaseInfo": "1965",
    "imdbRating": 8.3,
    "genres": [
     "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Dráma",
+    "Rodinný",
+    "Hudobný"
    ],
-   "runtime": "26 min"
+   "runtime": "25 min"
   },
   {
    "id": "tt0099785",
@@ -177,6 +178,23 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
+  },
+  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -195,23 +213,6 @@
     "Európsky"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   },
   {
    "id": "tt3850590",

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "id": "tt37433759",
+  "type": "series",
+  "name": "Trinity",
+  "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+  "description": "Egy hősies tengerésztiszt új kapcsolata a védelmi miniszterrel olyan titkokra derít fényt, amelyek a minisztert egy globális fenyegetéshez köthetik.",
+  "releaseInfo": "2026",
+  "imdbRating": 5,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Vojnový"
+  ],
+  "runtime": "37 min",
+  "videos": [
+   {
+    "id": "tt37433759:1:1",
+    "title": "A hajó az első",
+    "season": 1,
+    "episode": 1,
+    "overview": "Az atom-tengeralattjáróján történt válság után Katherine Decker parancsnoknak össze kell zárnia a sorokat, miközben Webb Preston védelmi miniszter válaszokat keres."
+   },
+   {
+    "id": "tt37433759:1:2",
+    "title": "Idegen kód",
+    "season": 1,
+    "episode": 2,
+    "overview": "Decker a titkolózó barátjához, Yorkhoz fordul válaszokért, miközben Preston közeledik hozzá. A USS Kansasen egy terheléses teszt kétségessé teszi a kihajózást."
+   },
+   {
+    "id": "tt37433759:1:3",
+    "title": "A világ többi része",
+    "season": 1,
+    "episode": 3,
+    "overview": "Az annapolisi út során Decker mélyebb betekintést nyer Preston terveibe. Létfontosságú információkkal bíró kulcsfigura bukkan fel a világrengető elnöki rendelet kiadása előtt."
+   },
+   {
+    "id": "tt37433759:1:4",
+    "title": "Történelmünk legnagyobb vérontása",
+    "season": 1,
+    "episode": 4,
+    "overview": "Egy halálos tengeri támadás után Decker arra sürgeti Prestont, hogy vesse be találmányát a további csapások megállítására. Ám a Fehér Ház háborús lehetőséget lát benne."
+   },
+   {
+    "id": "tt37433759:1:5",
+    "title": "A Szentlélek",
+    "season": 1,
+    "episode": 5,
+    "overview": "Egy hajszál híján elkerült atomtámadás világméretű pánikot kelt. A Fehér Ház Deckert küldi Preston és pusztító szuperfegyverének kulcseleme után."
+   },
+   {
+    "id": "tt37433759:1:6",
+    "title": "Tükörkép",
+    "season": 1,
+    "episode": 6,
+    "overview": "A robbanás után Decker és Preston más-más megpróbáltatással néz szembe: a férfi elveszíti élete munkáját, míg a nő egy felkavaró családi titokra bukkan."
+   },
+   {
+    "id": "tt37433759:1:7",
+    "title": "Egy országnál is fontosabb",
+    "season": 1,
+    "episode": 7,
+    "overview": "A USS Kansast minden oldalról támadás éri, Decker, Preston és a legénység pedig a túlélésért küzd, miközben Trinity képtelen megkülönböztetni a békét a háborútól."
+   }
+  ]
+ }
+}

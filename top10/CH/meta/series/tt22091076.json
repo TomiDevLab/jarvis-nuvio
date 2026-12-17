@@ -12,8 +12,7 @@
   "genres": [
    "Komédia",
    "Krimi",
-   "Dráma",
-   "Thriller"
+   "Dráma"
   ],
   "runtime": "43 min",
   "videos": [
@@ -288,6 +287,13 @@
     "title": "Episode 8",
     "season": 3,
     "episode": 8,
+    "overview": ""
+   },
+   {
+    "id": "tt22091076:3:9",
+    "title": "Episode 9",
+    "season": 3,
+    "episode": 9,
     "overview": ""
    }
   ]

@@ -1,0 +1,342 @@
+{
+ "meta": {
+  "id": "tt14452776",
+  "type": "series",
+  "name": "Medveď",
+  "poster": "https://images.justwatch.com/poster/332382438/s332/the-bear.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/346664278/s1920/the-bear.jpg",
+  "description": "Mladý šéfkuchár bojuje za premenu obchodu so sendvičmi a jeho neohrabaného personálu.",
+  "releaseInfo": "2022",
+  "imdbRating": 8.5,
+  "genres": [
+   "Komédia",
+   "Dráma"
+  ],
+  "runtime": "35 min",
+  "videos": [
+   {
+    "id": "tt14452776:1:1",
+    "title": "Systém",
+    "season": 1,
+    "episode": 1,
+    "overview": "Carmy sa pokúša nanovo vyškoliť zamestnancov reštaurácie The Original Beef of Chicagoland."
+   },
+   {
+    "id": "tt14452776:1:2",
+    "title": "Ruky",
+    "season": 1,
+    "episode": 2,
+    "overview": "Nečakaná inšpekcia hygieny odhalí praskliny v základoch reštaurácie."
+   },
+   {
+    "id": "tt14452776:1:3",
+    "title": "Oddiel",
+    "season": 1,
+    "episode": 3,
+    "overview": "Carmy sa zúčastní podujatia Al-Anon. Sydney má problémy získať si rešpekt personálu."
+   },
+   {
+    "id": "tt14452776:1:4",
+    "title": "Psy",
+    "season": 1,
+    "episode": 4,
+    "overview": "Carmy a Richie zaisťujú občerstvenie na detskú oslavu narodením."
+   },
+   {
+    "id": "tt14452776:1:5",
+    "title": "Sheridan",
+    "season": 1,
+    "episode": 5,
+    "overview": "V kuchyni nejdú veci tak, ako majú. Sydney nájde riešenia."
+   },
+   {
+    "id": "tt14452776:1:6",
+    "title": "Ceres",
+    "season": 1,
+    "episode": 6,
+    "overview": "Richie si všimne, že okolie sa mení. Sugar a Carmy upratujú kanceláriu."
+   },
+   {
+    "id": "tt14452776:1:7",
+    "title": "Hodnotenie",
+    "season": 1,
+    "episode": 7,
+    "overview": "Zlý deň v kuchyni. Napätie stúpa."
+   },
+   {
+    "id": "tt14452776:1:8",
+    "title": "Vtáčik",
+    "season": 1,
+    "episode": 8,
+    "overview": "Veci sa vymknú spod kontroly. Carmy čelí rozhodnutiu."
+   },
+   {
+    "id": "tt14452776:2:1",
+    "title": "Hovädzie",
+    "season": 2,
+    "episode": 1,
+    "overview": "Personál čelí skutočnosti, že ide otvoriť novú reštauráciu, preto musí vymyslieť plán."
+   },
+   {
+    "id": "tt14452776:2:2",
+    "title": "Cestoviny",
+    "season": 2,
+    "episode": 2,
+    "overview": "Personál sa rozdelí, aby pracoval na svojej novej vízii."
+   },
+   {
+    "id": "tt14452776:2:3",
+    "title": "Zmrzlinový pohár",
+    "season": 2,
+    "episode": 3,
+    "overview": "Sydney prehľadáva Chicago, aby našla kulinársku inšpiráciu."
+   },
+   {
+    "id": "tt14452776:2:4",
+    "title": "Medovica",
+    "season": 2,
+    "episode": 4,
+    "overview": "Marcus si vymyslí náročnú úlohu."
+   },
+   {
+    "id": "tt14452776:2:5",
+    "title": "Foter",
+    "season": 2,
+    "episode": 5,
+    "overview": "Niečo naruší renováciu."
+   },
+   {
+    "id": "tt14452776:2:6",
+    "title": "Ryby",
+    "season": 2,
+    "episode": 6,
+    "overview": "Hody Siedmych rýb."
+   },
+   {
+    "id": "tt14452776:2:7",
+    "title": "Vidličky",
+    "season": 2,
+    "episode": 7,
+    "overview": "Richie sa zúčastní neplatenej praxe."
+   },
+   {
+    "id": "tt14452776:2:8",
+    "title": "Boloňská",
+    "season": 2,
+    "episode": 8,
+    "overview": "Personál čaká na otestovanie hasičských prístrojov."
+   },
+   {
+    "id": "tt14452776:2:9",
+    "title": "Omeleta",
+    "season": 2,
+    "episode": 9,
+    "overview": "Záverečné prípravy na prvú obsluhu u Medveďa vrcholia."
+   },
+   {
+    "id": "tt14452776:2:10",
+    "title": "Medveď",
+    "season": 2,
+    "episode": 10,
+    "overview": "Večer pre rodiny a priateľov u Medveďa."
+   },
+   {
+    "id": "tt14452776:3:1",
+    "title": "Zajtra",
+    "season": 3,
+    "episode": 1,
+    "overview": "Ďalší deň a dni, ktoré k nemu viedli."
+   },
+   {
+    "id": "tt14452776:3:2",
+    "title": "Ďalší",
+    "season": 3,
+    "episode": 2,
+    "overview": "Carmy nastaví nový štandard."
+   },
+   {
+    "id": "tt14452776:3:3",
+    "title": "Dvere",
+    "season": 3,
+    "episode": 3,
+    "overview": "Personál sa nadrie počas mesiaca služieb."
+   },
+   {
+    "id": "tt14452776:3:4",
+    "title": "Fialová",
+    "season": 3,
+    "episode": 4,
+    "overview": "Sydney získa nový byt. Marcus nájde inšpiráciu."
+   },
+   {
+    "id": "tt14452776:3:5",
+    "title": "Deti",
+    "season": 3,
+    "episode": 5,
+    "overview": "Počítač určí Medveďovi vyhliadky."
+   },
+   {
+    "id": "tt14452776:3:6",
+    "title": "Servítky",
+    "season": 3,
+    "episode": 6,
+    "overview": "Tina hľadá novú príležitosť."
+   },
+   {
+    "id": "tt14452776:3:7",
+    "title": "Odkaz",
+    "season": 3,
+    "episode": 7,
+    "overview": "Reštaurácii došli servítky. Sydney stojí pred príležitosťou."
+   },
+   {
+    "id": "tt14452776:3:8",
+    "title": "Kúsky ľadu",
+    "season": 3,
+    "episode": 8,
+    "overview": "Sugar nájde podporu na nečakanom mieste."
+   },
+   {
+    "id": "tt14452776:3:9",
+    "title": "Ospravedlnenia",
+    "season": 3,
+    "episode": 9,
+    "overview": "Carmy premýšľa nad ospravedlnením."
+   },
+   {
+    "id": "tt14452776:3:10",
+    "title": "Navždy",
+    "season": 3,
+    "episode": 10,
+    "overview": "Ďalší pohreb."
+   },
+   {
+    "id": "tt14452776:4:1",
+    "title": "Svište",
+    "season": 4,
+    "episode": 1,
+    "overview": "Dnešok vyzerá ako včerajšok."
+   },
+   {
+    "id": "tt14452776:4:2",
+    "title": "Soubise",
+    "season": 4,
+    "episode": 2,
+    "overview": "Ozubené kolesá sa začínajú otáčať."
+   },
+   {
+    "id": "tt14452776:4:3",
+    "title": "Hrebenatka",
+    "season": 4,
+    "episode": 3,
+    "overview": "Príležitosť."
+   },
+   {
+    "id": "tt14452776:4:4",
+    "title": "Červy",
+    "season": 4,
+    "episode": 4,
+    "overview": "Rozhodnutia."
+   },
+   {
+    "id": "tt14452776:4:5",
+    "title": "Replikanti",
+    "season": 4,
+    "episode": 5,
+    "overview": "Tím sa reštartuje. Scenár: Karen Joseph Adcock; réžia: Christopher Storer."
+   },
+   {
+    "id": "tt14452776:4:6",
+    "title": "Sophie",
+    "season": 4,
+    "episode": 6,
+    "overview": "Je tu Sophie."
+   },
+   {
+    "id": "tt14452776:4:7",
+    "title": "Medvede",
+    "season": 4,
+    "episode": 7,
+    "overview": "Svadba. Scenár: Joanna Calo; réžia: Christopher Storer."
+   },
+   {
+    "id": "tt14452776:4:8",
+    "title": "Zelená",
+    "season": 4,
+    "episode": 8,
+    "overview": "Všetci pokračujú ďalej."
+   },
+   {
+    "id": "tt14452776:4:9",
+    "title": "Tonnato",
+    "season": 4,
+    "episode": 9,
+    "overview": "Carmy sa zvezie."
+   },
+   {
+    "id": "tt14452776:4:10",
+    "title": "Zbohom",
+    "season": 4,
+    "episode": 10,
+    "overview": "Čas na nikoho nečaká."
+   },
+   {
+    "id": "tt14452776:5:1",
+    "title": "Medveď",
+    "season": 5,
+    "episode": 1,
+    "overview": "Udrie búrka."
+   },
+   {
+    "id": "tt14452776:5:2",
+    "title": "Epizóda 2",
+    "season": 5,
+    "episode": 2,
+    "overview": "The staff prepares for the day."
+   },
+   {
+    "id": "tt14452776:5:3",
+    "title": "Epizóda 3",
+    "season": 5,
+    "episode": 3,
+    "overview": "A new direction."
+   },
+   {
+    "id": "tt14452776:5:4",
+    "title": "Epizóda 4",
+    "season": 5,
+    "episode": 4,
+    "overview": "Family meal."
+   },
+   {
+    "id": "tt14452776:5:5",
+    "title": "Medveď",
+    "season": 5,
+    "episode": 5,
+    "overview": "Dopravná zápcha."
+   },
+   {
+    "id": "tt14452776:5:6",
+    "title": "Medveď",
+    "season": 5,
+    "episode": 6,
+    "overview": "Ako všetkých usadiť?"
+   },
+   {
+    "id": "tt14452776:5:7",
+    "title": "Medveď",
+    "season": 5,
+    "episode": 7,
+    "overview": "Náročná služba."
+   },
+   {
+    "id": "tt14452776:5:8",
+    "title": "Epizóda 8",
+    "season": 5,
+    "episode": 8,
+    "overview": "After service."
+   }
+  ]
+ }
+}

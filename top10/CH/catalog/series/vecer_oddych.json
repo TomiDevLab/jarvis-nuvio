@@ -119,23 +119,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt8690918",
-   "type": "series",
-   "name": "Resident Alien",
-   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
-   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -152,6 +135,23 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt8690918",
+   "type": "series",
+   "name": "Resident Alien",
+   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "44 min"
   },
   {
    "id": "tt13210838",
@@ -206,6 +206,23 @@
    "runtime": "62 min"
   },
   {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Carl Hiaasen's Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "47 min"
+  },
+  {
    "id": "tt31710249",
    "type": "series",
    "name": "Stick",
@@ -223,23 +240,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Carl Hiaasen's Bad Monkey",
-   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt22091076",
    "type": "series",
    "name": "High Potential",
@@ -252,8 +252,7 @@
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
    "runtime": "43 min"
   }

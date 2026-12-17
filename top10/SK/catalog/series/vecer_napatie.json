@@ -171,7 +171,25 @@
     "Krimi",
     "Dráma"
    ],
-   "runtime": "46 min"
+   "runtime": "47 min"
+  },
+  {
+   "id": "tt11218290",
+   "type": "series",
+   "name": "Sweetpea",
+   "poster": "https://images.justwatch.com/poster/321537502/s332/sweetpea.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321537519/s1920/sweetpea.jpg",
+   "description": "Rhiannon, tichá, nenápadná dievčina, sa vydá na opojnú cestu sebapoznávania so smrteľnými následkami.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "45 min"
   }
  ]
 }

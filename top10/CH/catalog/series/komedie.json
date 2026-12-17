@@ -19,40 +19,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "33 min"
-  },
-  {
-   "id": "tt8690918",
-   "type": "series",
-   "name": "Resident Alien",
-   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
-   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -87,6 +53,23 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt8690918",
+   "type": "series",
+   "name": "Resident Alien",
+   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt10986410",
    "type": "series",
    "name": "Ted Lasso",
@@ -104,6 +87,23 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
+   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
+  },
+  {
    "id": "tt15203646",
    "type": "series",
    "name": "Carl Hiaasen's Bad Monkey",
@@ -118,7 +118,7 @@
     "Krimi",
     "Dráma"
    ],
-   "runtime": "46 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt13210838",
@@ -156,24 +156,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt22091076",
-   "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt1439629",
    "type": "series",
    "name": " Community",
@@ -187,23 +169,6 @@
     "Komédia"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt13406094",
-   "type": "series",
-   "name": "The White Lotus",
-   "poster": "https://images.justwatch.com/poster/301627692/s332/The-White-Lotus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326052622/s1920/The-White-Lotus.jpg",
-   "description": "Ein Urlaub im Paradies: die Hölle auf Erden. Bissige, sechsteilige Satire rund um ein hawaiianisches Luxusresort und seine exklusiven Gäste.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "62 min"
   },
   {
    "id": "tt1442437",
@@ -221,6 +186,39 @@
     "Romantický"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt0388629",
@@ -242,20 +240,21 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt2297757",
+   "id": "tt13406094",
    "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
+   "name": "The White Lotus",
+   "poster": "https://images.justwatch.com/poster/301627692/s332/The-White-Lotus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
-   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
+   "background": "https://images.justwatch.com/backdrop/326052622/s1920/The-White-Lotus.jpg",
+   "description": "Ein Urlaub im Paradies: die Hölle auf Erden. Bissige, sechsteilige Satire rund um ein hawaiianisches Luxusresort und seine exklusiven Gäste.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Komédia",
-    "Dokumentárny"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "24 min"
+   "runtime": "62 min"
   }
  ]
 }

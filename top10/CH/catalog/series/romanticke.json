@@ -70,23 +70,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt3006802",
-   "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
-   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
-   "releaseInfo": "2014",
-   "imdbRating": 8.3,
-   "genres": [
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt1442437",
    "type": "series",
    "name": "Modern Family",
@@ -102,6 +85,23 @@
     "Romantický"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt3006802",
+   "type": "series",
+   "name": "Outlander",
+   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+   "releaseInfo": "2014",
+   "imdbRating": 8.3,
+   "genres": [
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt4955642",
@@ -123,6 +123,22 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Friends",
+   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
+   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt35495073",
    "type": "series",
    "name": " Heated Rivalry",
@@ -138,22 +154,6 @@
     "Športový"
    ],
    "runtime": "49 min"
-  },
-  {
-   "id": "tt0108778",
-   "type": "series",
-   "name": "Friends",
-   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
-   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt39201866",
@@ -210,6 +210,22 @@
    "runtime": "20 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – Die Welt zwischen uns",
+   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
+   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt0413573",
    "type": "series",
    "name": "Grey's Anatomy: Die jungen Ärzte",
@@ -241,23 +257,6 @@
     "Romantický"
    ],
    "runtime": "30 min"
-  },
-  {
-   "id": "tt0410975",
-   "type": "series",
-   "name": "Desperate Housewives",
-   "poster": "https://images.justwatch.com/poster/242812769/s332/Desperate-Housewives.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304427249/s1920/Desperate-Housewives.jpg",
-   "description": "Die vier Freundinnen Bree, Susan, Lynette und Gabrielle leben in der beschaulichen Wysteria Lane in einer typischen Vorstadtsiedlung. Neben den alltäglichen Freuden und Nöten in der Familie werden die Frauen auch immer wieder in spannende Geschichten hineingezogen, denn hinter den Fassaden der zahlreichen Wohnzimmerfenster der Gegend verbergen sich verborgene Skandale, versteckte Geheimnisse und große Dramen.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "43 min"
   }
  ]
 }

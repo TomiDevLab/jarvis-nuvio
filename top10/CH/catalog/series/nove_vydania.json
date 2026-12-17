@@ -172,6 +172,22 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt31710249",
    "type": "series",
    "name": "Stick",
@@ -189,22 +205,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
-   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt31938062",
    "type": "series",
    "name": " The Pitt",
@@ -220,21 +220,21 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt23734948",
+   "id": "tt31842126",
    "type": "series",
-   "name": "The Pendragon Cycle: Rise of the Merlin",
-   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "name": "The Good Daughter",
+   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+   "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 7.6,
    "genres": [
+    "Krimi",
     "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "64 min"
+   "runtime": "51 min"
   }
  ]
 }

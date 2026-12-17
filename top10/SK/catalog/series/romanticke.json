@@ -35,20 +35,20 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt0108778",
+   "id": "tt39943756",
    "type": "series",
-   "name": "Priatelia",
-   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
-   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
    "genres": [
-    "Komédia",
+    "Dráma",
     "Romantický"
    ],
-   "runtime": "23 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt26933824",
@@ -68,23 +68,6 @@
    "runtime": "27 min"
   },
   {
-   "id": "tt33546863",
-   "type": "series",
-   "name": "Off Campus",
-   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
-   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt27792190",
    "type": "series",
    "name": "Maxton Hall – The World Between Us",
@@ -101,20 +84,20 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt39943756",
+   "id": "tt0108778",
    "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "name": "Priatelia",
+   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
+   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
    "genres": [
-    "Dráma",
+    "Komédia",
     "Romantický"
    ],
-   "runtime": "40 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt41939482",
@@ -133,6 +116,43 @@
     "Romantický"
    ],
    "runtime": "72 min"
+  },
+  {
+   "id": "tt33546863",
+   "type": "series",
+   "name": "Off Campus",
+   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
+   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Športový"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt1567432",
+   "type": "series",
+   "name": "Vlčie mláďa",
+   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
+   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Thriller",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "42 min"
   },
   {
    "id": "tt26743760",
@@ -185,43 +205,6 @@
    "runtime": "20 min"
   },
   {
-   "id": "tt19800324",
-   "type": "series",
-   "name": "Sh**ting Stars",
-   "poster": "https://images.justwatch.com/poster/348307560/s332/sh-ting-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348307563/s1920/sh-ting-stars.jpg",
-   "description": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "60 min"
-  },
-  {
-   "id": "tt1567432",
-   "type": "series",
-   "name": "Vlčie mláďa",
-   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
-   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "42 min"
-  },
-  {
    "id": "tt37022512",
    "type": "series",
    "name": "The Other Bennet Sister",
@@ -237,6 +220,23 @@
     "Romantický"
    ],
    "runtime": "30 min"
+  },
+  {
+   "id": "tt19800324",
+   "type": "series",
+   "name": "Sh**ting Stars",
+   "poster": "https://images.justwatch.com/poster/348307560/s332/sh-ting-stars.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348307563/s1920/sh-ting-stars.jpg",
+   "description": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt0413573",

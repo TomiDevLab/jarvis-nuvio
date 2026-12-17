@@ -35,23 +35,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -67,6 +50,23 @@
     "Thriller"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
   },
   {
    "id": "tt16995302",
@@ -105,39 +105,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt11378946",
-   "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "127 min"
-  },
-  {
-   "id": "tt38984184",
-   "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -156,20 +123,37 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt33095251",
+   "id": "tt38984184",
    "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "name": "418",
+   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
+   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 6.8,
    "genres": [
-    "Komédia",
-    "Dráma"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "106 min"
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt11378946",
+   "type": "movie",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt37593192",
@@ -180,29 +164,12 @@
    "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
    "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
    "releaseInfo": "2026",
-   "imdbRating": 5.8,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Komédia"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt15047880",
-   "type": "movie",
-   "name": "Deň odhalenia",
-   "poster": "https://images.justwatch.com/poster/345861508/s332/den-odhalenia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340235595/s1920/den-odhalenia.jpg",
-   "description": "Deň odhalenia má byť dňom, keď sa ľudstvo konečne dozvie pravdu. O čom? To zatiaľ tuší len zopár jedincov, medzi nimi aj dátový analytik Daniel, ktorý má byť tým, kto všetko zverejní. V ceste mu však stojí tím ľudí, ktorí sa nezastavia pred ničím.  Ich poslaním je tomuto úniku informácií zabrániť – za každú cenu. Majú na to celý rad dobrých aj zlých dôvodov. Medzi tie lepšie patrí fakt, že odhalenie pravdy by mohlo úplne rozvrátiť svetový poriadok a spôsobiť nenapraviteľné škody. Okrem Daniela sa do hľadáčika prenasledovateľov pod vedením Noaha Scanlona dostane aj Margaret, moderátorka počasia z malej lokálnej televízie. To, čo diváci pôvodne považovali za nervové zrútenie v priamom prenose, je však v skutočnosti… Nie, viac prezradiť nemôžeme. Deň odhalenia ešte nenastal.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "146 min"
   },
   {
    "id": "tt31195136",
@@ -220,6 +187,22 @@
     "Thriller"
    ],
    "runtime": "91 min"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt32093575",

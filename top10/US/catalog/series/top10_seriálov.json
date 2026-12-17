@@ -120,6 +120,25 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://images.justwatch.com/poster/309999240/s332/percy-jackson-and-the-olympians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
+   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
    "id": "tt4406178",
    "type": "series",
    "name": "The Gilded Age",
@@ -135,40 +154,21 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt32375763",
+   "id": "tt2044056",
    "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "name": "The Story of Film: An Odyssey",
+   "poster": "https://images.justwatch.com/poster/244251441/s332/the-story-of-film-an-odyssey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "background": "https://images.justwatch.com/backdrop/348785293/s1920/the-story-of-film-an-odyssey.jpg",
+   "description": "A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
    "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dokumentárny",
+    "Historický",
+    "Európsky"
    ],
-   "runtime": "51 min"
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.justwatch.com/poster/260075695/s332/the-lord-of-the-rings-the-rings-of-power.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/320045052/s1920/the-lord-of-the-rings-the-rings-of-power.jpg",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "67 min"
+   "runtime": "62 min"
   }
  ]
 }

@@ -136,22 +136,6 @@
    "runtime": "18 min"
   },
   {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
-  },
-  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar: Seven Havens",
@@ -186,6 +170,22 @@
     "Reality"
    ],
    "runtime": "50 min"
+  },
+  {
+   "id": "tt1442464",
+   "type": "series",
+   "name": "Taká obyčajná rodinka",
+   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
+   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "21 min"
   },
   {
    "id": "tt0417299",
@@ -224,6 +224,24 @@
    "runtime": "7 min"
   },
   {
+   "id": "tt0165598",
+   "type": "series",
+   "name": "Tie roky sedemdesiate",
+   "poster": "https://images.justwatch.com/poster/177937538/s332/tie-roky-sedemdesiate.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/126442202/s1920/tie-roky-sedemdesiate.jpg",
+   "description": "Príbehy šestice stredoškolských teenagerov a ich rodičov v americkom fiktívnom meste Point Place v štáte Wisconsin počas rokov 1976-1979. Partička šiestich kamarátov – Eric, Donna, Fez, Jackie, Michael, Steven – sa schádzajú u Erica v pivnici a tam debatujú o živote a o všetkom, čo ich trápi. Teenageri nemusia riešiť nič zložité, väčšinou sa bavia o tom, ako dostať babu, kto s kým chodí, avšak keď si páni dajú aj nejakú tú trávu, tak prídu na rad dokonca aj ťažké úvahy o zmysle sveta i života.",
+   "releaseInfo": "1998",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt3718778",
    "type": "series",
    "name": "Za stenou záhrady",
@@ -245,24 +263,6 @@
     "Sci-Fi"
    ],
    "runtime": "11 min"
-  },
-  {
-   "id": "tt0165598",
-   "type": "series",
-   "name": "Tie roky sedemdesiate",
-   "poster": "https://images.justwatch.com/poster/177937538/s332/tie-roky-sedemdesiate.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/126442202/s1920/tie-roky-sedemdesiate.jpg",
-   "description": "Príbehy šestice stredoškolských teenagerov a ich rodičov v americkom fiktívnom meste Point Place v štáte Wisconsin počas rokov 1976-1979. Partička šiestich kamarátov – Eric, Donna, Fez, Jackie, Michael, Steven – sa schádzajú u Erica v pivnici a tam debatujú o živote a o všetkom, čo ich trápi. Teenageri nemusia riešiť nič zložité, väčšinou sa bavia o tom, ako dostať babu, kto s kým chodí, avšak keď si páni dajú aj nejakú tú trávu, tak prídu na rad dokonca aj ťažké úvahy o zmysle sveta i života.",
-   "releaseInfo": "1998",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "22 min"
   }
  ]
 }

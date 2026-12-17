@@ -128,23 +128,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "Úrad legiend",
-   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
-   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt6468322",
    "type": "series",
    "name": "Dom z papiera",
@@ -162,6 +145,23 @@
     "Európsky"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt4063800",
+   "type": "series",
+   "name": "Úrad legiend",
+   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
+   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt1606375",

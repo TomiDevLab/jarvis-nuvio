@@ -166,6 +166,23 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt4063800",
+   "type": "series",
+   "name": "Büro der Legenden",
+   "poster": "https://images.justwatch.com/poster/344868669/s332/Buero-der-Legenden.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/283583705/s1920/Buero-der-Legenden.jpg",
+   "description": "Guillaume Debailly, der für den französischen Geheimdienst unter dem falschen Namen „Malotru“ verdeckt ermittelt, kehrt nach einem sechsjährigen Einsatz aus Syrien zurück in seine Heimat. Dort muss er nicht nur seine Undercover-Identität vergessen, sondern auch noch mit dem Verschwinden eines Kollegen in Algerien zurechtkommen und eine junge Nachwuchsermittlerin ausbilden.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt0455275",
    "type": "series",
    "name": "Prison Break",
@@ -185,18 +202,36 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt4063800",
+   "id": "tt0387764",
    "type": "series",
-   "name": "Büro der Legenden",
-   "poster": "https://images.justwatch.com/poster/344868669/s332/Buero-der-Legenden.jpg",
+   "name": "Peep Show",
+   "poster": "https://images.justwatch.com/poster/302450992/s332/Peep-Show.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283583705/s1920/Buero-der-Legenden.jpg",
-   "description": "Guillaume Debailly, der für den französischen Geheimdienst unter dem falschen Namen „Malotru“ verdeckt ermittelt, kehrt nach einem sechsjährigen Einsatz aus Syrien zurück in seine Heimat. Dort muss er nicht nur seine Undercover-Identität vergessen, sondern auch noch mit dem Verschwinden eines Kollegen in Algerien zurechtkommen und eine junge Nachwuchsermittlerin ausbilden.",
-   "releaseInfo": "2015",
+   "background": "https://images.justwatch.com/backdrop/283877363/s1920/Peep-Show.jpg",
+   "description": "„Peep Show“ begleitet Mark Corrigan, der die meiste Zeit der Serie fest angestellt ist, und Jeremy „Jez“ Usborne, einen arbeitslosen Möchtegern-Musiker, durch ihre Zwanziger und Dreißiger.\n",
+   "releaseInfo": "2003",
    "imdbRating": 8.7,
    "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt0758790",
+   "type": "series",
+   "name": "Die Tudors",
+   "poster": "https://images.justwatch.com/poster/335318115/s332/Die-Tudors.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/247329115/s1920/Die-Tudors.jpg",
+   "description": "König Heinrich VIII. ist es gelungen, mithilfe von Intrigen und gnadenloser Härte die Macht an sich zu reißen. Er schreckt nicht davor zurück, über Leichen zu gehen oder resolute Machtkämpfe auszufechten. Damit baut er sich einen Hofstaat auf, der sich vor ihm fürchtet. Doch mit seinem Verhalten und seiner Rücksichtslosigkeit hat er sich viele Feinde inner- und außerhalb des Königreichs geschaffen, die alles daran setzen, um den Monarchen zu stürzen.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
     "Dráma",
-    "Thriller",
+    "Historický",
+    "Romantický",
+    "Vojnový",
     "Európsky"
    ],
    "runtime": "53 min"
@@ -220,57 +255,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt0387764",
+   "id": "tt2249364",
    "type": "series",
-   "name": "Peep Show",
-   "poster": "https://images.justwatch.com/poster/302450992/s332/Peep-Show.jpg",
+   "name": "Broadchurch",
+   "poster": "https://images.justwatch.com/poster/199494187/s332/Broadchurch.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283877363/s1920/Peep-Show.jpg",
-   "description": "„Peep Show“ begleitet Mark Corrigan, der die meiste Zeit der Serie fest angestellt ist, und Jeremy „Jez“ Usborne, einen arbeitslosen Möchtegern-Musiker, durch ihre Zwanziger und Dreißiger.\n",
-   "releaseInfo": "2003",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "25 min"
-  },
-  {
-   "id": "tt7349016",
-   "type": "series",
-   "name": "Die purpurnen Flüsse",
-   "poster": "https://images.justwatch.com/poster/111151699/s332/Die-purpurnen-Fluesse.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/107860876/s1920/Die-purpurnen-Fluesse.jpg",
-   "description": "Kommissar Niémans und seine Kollegin Camille Delauney werden immer dann an den Schauplatz eines Verbrechens beordert, wenn es sich um besonders bizarre Mordfälle handelt. Sie sollen den Behörden vor Ort mit Rat und Tat zur Seite stehen, doch die Pariser Ermittler arbeiten am liebsten zu zweit, übernachten gerne am Ort ihrer direkten Mordermittlung und nerven Zeugen, Tatverdächtige und ihre Kollegen in der Provinz mit hintersinnigen Fragen und unbequemen Wahrheiten.",
-   "releaseInfo": "2018",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/243853162/s1920/Broadchurch.jpg",
+   "description": "Broadchurch ist eine britische Krimiserie mit David Tennant als Detective Inspector Alec Hardy und Olivia Colman als Detective Sergeant Ellie Miller in den Hauptrollen. Als eines Tages der 11-jährige Danny Latimer unter mysteriösen Umständen tot an der Küste der gleichnamigen Stadt umgeben von Felsblöcken gefunden wird, wird das kleine verschlafene Broadchurch plötzlich Schauplatz eines großspurigen Polizeieinsatzes sowie eines nie dagewesenen Medienrummels.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.3,
    "genres": [
     "Krimi",
     "Dráma",
     "Thriller",
     "Európsky"
    ],
-   "runtime": "49 min"
-  },
-  {
-   "id": "tt0758790",
-   "type": "series",
-   "name": "Die Tudors",
-   "poster": "https://images.justwatch.com/poster/335318115/s332/Die-Tudors.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/247329115/s1920/Die-Tudors.jpg",
-   "description": "König Heinrich VIII. ist es gelungen, mithilfe von Intrigen und gnadenloser Härte die Macht an sich zu reißen. Er schreckt nicht davor zurück, über Leichen zu gehen oder resolute Machtkämpfe auszufechten. Damit baut er sich einen Hofstaat auf, der sich vor ihm fürchtet. Doch mit seinem Verhalten und seiner Rücksichtslosigkeit hat er sich viele Feinde inner- und außerhalb des Königreichs geschaffen, die alles daran setzen, um den Monarchen zu stürzen.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Romantický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "53 min"
+   "runtime": "48 min"
   }
  ]
 }

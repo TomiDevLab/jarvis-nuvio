@@ -89,6 +89,22 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
+   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt27995113",
    "type": "series",
    "name": "Black Doves",
@@ -104,22 +120,6 @@
     "Thriller"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
-   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt26598805",

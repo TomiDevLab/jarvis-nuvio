@@ -70,24 +70,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt37433759",
-   "type": "series",
-   "name": "Trinity",
-   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
-   "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
-   "releaseInfo": "2026",
-   "imdbRating": 5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Vojnový"
-   ],
-   "runtime": "37 min"
-  },
-  {
    "id": "tt7587890",
    "type": "series",
    "name": "The Rookie",
@@ -104,6 +86,24 @@
     "Dráma"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
+   "releaseInfo": "2026",
+   "imdbRating": 5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "37 min"
   },
   {
    "id": "tt32375763",
@@ -158,23 +158,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt27995113",
    "type": "series",
    "name": "Black Doves",
@@ -190,6 +173,23 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "54 min"
   },
   {
    "id": "tt16358384",
@@ -226,23 +226,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Wiedererwachen",
-   "poster": "https://images.justwatch.com/poster/356418646/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Dexter Morgan erwacht aus dem Koma und macht sich auf den Weg zu Harrison nach New York, um ihre Beziehung zu kitten. Doch als der Ermittler Angel Batista auftaucht und Fragen stellt, wird Dexter klar, dass seine Vergangenheit ihn schnell einholt.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "From",
@@ -260,6 +243,23 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Wiedererwachen",
+   "poster": "https://images.justwatch.com/poster/356418646/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Dexter Morgan erwacht aus dem Koma und macht sich auf den Weg zu Harrison nach New York, um ihre Beziehung zu kitten. Doch als der Ermittler Angel Batista auftaucht und Fragen stellt, wird Dexter klar, dass seine Vergangenheit ihn schnell einholt.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
   }
  ]
 }

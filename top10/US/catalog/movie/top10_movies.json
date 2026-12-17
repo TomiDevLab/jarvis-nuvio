@@ -52,21 +52,21 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt27165187",
+   "id": "tt35538033",
    "type": "movie",
-   "name": "The End of Oak Street",
-   "poster": "https://images.justwatch.com/poster/347475607/s332/flowervale-street.jpg",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
-   "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
    "releaseInfo": "2026",
-   "imdbRating": 6.1,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
-    "Thriller",
+    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "100 min"
+   "runtime": "94 min"
   },
   {
    "id": "tt7526136",
@@ -86,21 +86,21 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt35538033",
+   "id": "tt27165187",
    "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "name": "The End of Oak Street",
+   "poster": "https://images.justwatch.com/poster/347475607/s332/flowervale-street.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
+   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
+   "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 6.1,
    "genres": [
     "Akčný",
-    "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "94 min"
+   "runtime": "100 min"
   },
   {
    "id": "tt14173636",
@@ -114,8 +114,7 @@
    "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Dráma"
    ],
    "runtime": "107 min"
   },

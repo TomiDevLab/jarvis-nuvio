@@ -54,6 +54,24 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "102 min"
+  },
+  {
    "id": "tt26743210",
    "type": "movie",
    "name": "Drachenzähmen leicht gemacht",
@@ -71,24 +89,6 @@
     "Rodinný"
    ],
    "runtime": "125 min"
-  },
-  {
-   "id": "tt14413964",
-   "type": "movie",
-   "name": "Steps: Die Stiefschwestern",
-   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
-   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "102 min"
   },
   {
    "id": "tt0058536",
@@ -111,25 +111,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt32565993",
-   "type": "movie",
-   "name": "Glennkill: Ein Schafskrimi",
-   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
-   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
    "id": "tt28650488",
    "type": "movie",
    "name": "Der Super Mario Galaxy Film",
@@ -147,24 +128,6 @@
     "Sci-Fi"
    ],
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0338348",
-   "type": "movie",
-   "name": "Der Polarexpress",
-   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
-   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
-   "releaseInfo": "2004",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "100 min"
   },
   {
    "id": "tt4772188",
@@ -203,40 +166,60 @@
    "runtime": "26 min"
   },
   {
-   "id": "tt10499942",
+   "id": "tt32565993",
    "type": "movie",
-   "name": "Memorable (2019)",
-   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
+   "name": "Glennkill: Ein Schafskrimi",
+   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
-   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
+   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
+    "Akčný",
     "Animovaný",
-    "Dráma",
+    "Komédia",
     "Rodinný"
    ],
-   "runtime": "12 min"
+   "runtime": "109 min"
   },
   {
-   "id": "tt32890033",
+   "id": "tt36583977",
    "type": "movie",
-   "name": "Minions & Monster",
-   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
+   "name": "Die vergessene Insel",
+   "poster": "https://images.justwatch.com/poster/356409974/s332/die-vergessene-insel-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
-   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
+   "background": "https://images.justwatch.com/backdrop/354519202/s1920/die-vergessene-insel-2026.jpg",
+   "description": "Jo und Raissa sind seit Kindheitstagen beste Freundinnen, doch mit dem Ende ihrer Highschool-Zeit stehen grundlegende Veränderungen an, denn eine der Freundinnen möchte nach New York ziehen und dort studieren. So erleben sie eine letzte gemeinsame Nacht, in der sie plötzlich ein Portal entdecken, das sie auf die geheimnisvolle Insel Nakali bringt. Umgeben von magischen und faszinierenden Lebewesen droht der Verlust ihrer Erinnerungen an die gemeinsame Freundschaft. Ein Wettlauf beginnt, um möglichst wenig zu vergessen.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
+    "Rodinný",
+    "Hudobný"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
     "Rodinný"
    ],
-   "runtime": "90 min"
+   "runtime": "100 min"
   },
   {
    "id": "tt0107688",
@@ -256,23 +239,40 @@
    "runtime": "76 min"
   },
   {
-   "id": "tt4633694",
+   "id": "tt10499942",
    "type": "movie",
-   "name": "Spider-Man: A New Universe",
-   "poster": "https://images.justwatch.com/poster/345754047/s332/Spider-Man-A-New-Universe.jpg",
+   "name": "Memorable (2019)",
+   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/98185184/s1920/Spider-Man-A-New-Universe.jpg",
-   "description": "Miles Morales wurde von einer genetisch veränderten Spinne gebissen. Das macht ihn schnell zum neuen Spider-Man mit den bekannten Fähigkeiten. Aber Miles ist ein Teenager ohne Ahnung von der verantwortungsvollen Nutzung seiner eigenen Kräfte. Doch Hilfe naht, denn durch eine scheinbar zufällig auftretende Verkettung mehrerer Paralleluniversen trifft Miles auf Spider-Man aka Peter Parker und dieser unterweist ihn in den neuen Superkräften und überträgt ihm Verantwortung. Während beide einen Reifeprozess durchmachen, der eine als Schüler, der andere als Lehrer, treffen immer mehr Superhelden mit ähnlichen Kräften ein - ihre bösen Gegenspieler aber auch ...",
-   "releaseInfo": "2018",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
+   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Dráma",
+    "Rodinný"
    ],
-   "runtime": "117 min"
+   "runtime": "12 min"
+  },
+  {
+   "id": "tt0059026",
+   "type": "movie",
+   "name": "Die Peanuts – Fröhliche Weihnachten",
+   "poster": "https://images.justwatch.com/poster/176776575/s332/Die-Peanuts-Froehliche-Weihnachten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238994279/s1920/Die-Peanuts-Froehliche-Weihnachten.jpg",
+   "description": "Weihnachten wird immer materieller und der wahre Geist ist längst verloren gegangen, dieser Ansicht ist auch Charlie Brown. Um ihn aus dieser Talsohle zu retten, schlägt im Lucy vor das diesjährige Krippenspiel der Schule zu führen. Doch das klappt nicht so problemlos und er wird immer frustrierter. Schließlich versucht er die Stimmung mit einem kleinen, verkümmerten Weihnachtsbaum zu retten und gerade als er damit auf die Nase fällt, kommt die Erkenntnis...",
+   "releaseInfo": "1965",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Hudobný"
+   ],
+   "runtime": "25 min"
   }
  ]
 }

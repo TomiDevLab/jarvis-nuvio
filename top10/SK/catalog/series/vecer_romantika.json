@@ -52,22 +52,6 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt0898266",
-   "type": "series",
-   "name": "Teória veľkého tresku",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
-   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "20 min"
-  },
-  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -85,21 +69,20 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt33546863",
+   "id": "tt0898266",
    "type": "series",
-   "name": "Off Campus",
-   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
+   "name": "Teória veľkého tresku",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
-   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
+   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
    "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
+    "Komédia",
+    "Romantický"
    ],
-   "runtime": "52 min"
+   "runtime": "20 min"
   },
   {
    "id": "tt26933824",
@@ -119,20 +102,21 @@
    "runtime": "27 min"
   },
   {
-   "id": "tt27792190",
+   "id": "tt33546863",
    "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "name": "Off Campus",
+   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
+   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
    "genres": [
     "Dráma",
-    "Romantický"
+    "Romantický",
+    "Športový"
    ],
-   "runtime": "46 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt1567432",
@@ -153,6 +137,38 @@
     "Sci-Fi"
    ],
    "runtime": "42 min"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   },
   {
    "id": "tt19800324",
@@ -188,38 +204,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "40 min"
-  },
-  {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
-  },
-  {
    "id": "tt41939482",
    "type": "series",
    "name": "Sinui Guseul",
@@ -236,6 +220,22 @@
     "Romantický"
    ],
    "runtime": "72 min"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
   }
  ]
 }

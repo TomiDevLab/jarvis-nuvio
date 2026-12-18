@@ -4,8 +4,8 @@
     "repo": "OpenTubeX/OpenTubeX",
     "license": "AGPL-3.0",
     "moduleDir": null,
-    "commit": "0c2aa30d6a5433ef4a2cddb2269b8f9f96d3a329",
-    "latestRelease": "v0.38.7-beta"
+    "commit": "15b940e04d5722bb29b5dd8c13327a4cf5fb4fdb",
+    "latestRelease": "v0.39.0-beta"
   },
   "libretube": {
     "repo": "libre-tube/LibreTube",

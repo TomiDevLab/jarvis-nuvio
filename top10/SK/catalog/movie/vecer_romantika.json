@@ -49,7 +49,7 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt0319343",
@@ -136,25 +136,6 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt35298123",
-   "type": "movie",
-   "name": "Teenage Sex and Death at Camp Miasma",
-   "poster": "https://images.justwatch.com/poster/354821138/s332/teenage-sex-and-death-at-camp-miasma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440189/s1920/teenage-sex-and-death-at-camp-miasma.jpg",
-   "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "112 min"
-  },
-  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -172,20 +153,21 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0372782",
+   "id": "tt37853455",
    "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
+   "name": "Na jednu noc",
+   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
+   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
+   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
+   "releaseInfo": "2026",
    "imdbRating": 6,
    "genres": [
+    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt32588798",
@@ -205,21 +187,36 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt37853455",
+   "id": "tt0372782",
    "type": "movie",
-   "name": "Na jednu noc",
-   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
+   "name": "A Good Lawyer's Wife",
+   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
-   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
-   "releaseInfo": "2026",
+   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
+   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
+   "releaseInfo": "2003",
    "imdbRating": 6,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "102 min"
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow",
+   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
+   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
   },
   {
    "id": "tt1617661",

@@ -104,22 +104,6 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand",
-   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson and the Olympians",
@@ -139,19 +123,20 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt4406178",
+   "id": "tt31510819",
    "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.justwatch.com/poster/356995562/s332/the-gilded-age.jpg",
+   "name": "MobLand",
+   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356995571/s1920/the-gilded-age.jpg",
-   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-   "releaseInfo": "2022",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
    "genres": [
+    "Krimi",
     "Dráma"
    ],
-   "runtime": "55 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt2044056",
@@ -169,6 +154,21 @@
     "Európsky"
    ],
    "runtime": "62 min"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.justwatch.com/poster/356995562/s332/the-gilded-age.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356995571/s1920/the-gilded-age.jpg",
+   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "55 min"
   }
  ]
 }

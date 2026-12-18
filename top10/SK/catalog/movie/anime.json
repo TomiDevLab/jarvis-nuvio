@@ -25,11 +25,10 @@
    "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -78,6 +77,22 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt45117594",
+   "type": "movie",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
    "id": "tt32565993",
    "type": "movie",
    "name": "Ovce na stope",
@@ -94,44 +109,6 @@
     "Rodinný"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt0327597",
-   "type": "movie",
-   "name": "Koralína a svet za tajnými dverami",
-   "poster": "https://images.justwatch.com/poster/279313986/s332/koralina-a-svet-za-tajnymi-dverami.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/803378/s1920/koralina-a-svet-za-tajnymi-dverami.jpg",
-   "description": "Jedenásťročná Koralína Jonesová je zvedavé a neposedné dievča v začínajúcej puberte. O to bolestnejšie na ňu dolieha, že sa odsťahovala z mesta, plného života do barabizne kdesi v „pustoprázdne“, kde na ňu rodičia nemajú čas a jediným vrstovníkom je Wybie, chalan, z ktorého sa vykľula veľká otrava. Možnosť povyrazenia si nemožno očakávať ani od Koralíniných susedov, ktorými sú dve herečky vo výslužbe a bývalý ruský cirkusant pán Bobinsky. Koralína by sa asi čoskoro zhrýzla nudou, keby v jednej z miestností neobjavila tajné dvere. Za nimi čaká prekvapenie.Alternatívny svet, ktorý sa na prvý pohľad podobá tomu reálnemu, ale na druhý už úplne iný – lepší. Jej alternatívni rodičia sa jej venujú, alternatívny Wybie nie je ani trochu otravný a zo susedov sa stali najzábavnejší ľudia pod slnkom. Koralínu dokonca napadne, či by jej v tejto dokonalejšej verzii existencie nebolo lepšie. Nebolo, čo sa jej neustále snaží naznačovať hovoriaci kocúr. Keď ho konečne poslúchne, je už neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný"
-   ],
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Super Mario Galaktický film",
-   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
-   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
   },
   {
    "id": "tt0060345",
@@ -172,77 +149,43 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt45117594",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "The Buffalo Miracle",
-   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "name": "Super Mario Galaktický film",
+   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
-   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
+   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 6.2,
    "genres": [
-    "Animovaný",
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
-   "id": "tt3469046",
-   "type": "movie",
-   "name": "Ja, zloduch 3",
-   "poster": "https://images.justwatch.com/poster/292531025/s332/ja-zloduch-3.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/9641145/s1920/ja-zloduch-3.jpg",
-   "description": "Bývalý zloduch Gru má problém. Medzi prstami si nechal utiecť aktuálne najhľadanejšieho zlosyna na svete, a tak ho vyhodili z práce v Antizloduchovskej lige. Jeho Mimoni sú navyše čím ďalej nespokojnejší lebo ich pán už nie je zlý. A do toho všetkého sa Gru dozvie, že má dvojča, ktoré je mu na nerozoznanie podobné. Gruov brat Dru, je neuveriteľne priateľský a milý chlapík, ktorý si zo všetkého najviac praje, aby ho brat zasvätil do umenia zločinu. Jediný, kvôli komu by bol Gru ochotný prejsť aspoň dočasne na stranu zla, je jeho večný súper Balthazar Bratt. A keď si mu dovolí tento nedokonalý klon Michaela Jacksona siahnuť na rodinu, využije všetky zloduchovské skúsenosti k tomu, aby svojich blízkych zachránil.",
-   "releaseInfo": "2017",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
-    "Krimi",
+    "Fantasy",
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "90 min"
+   "runtime": "98 min"
   },
   {
-   "id": "tt0107688",
+   "id": "tt36583977",
    "type": "movie",
-   "name": "Predvianočná nočná mora",
-   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
+   "name": "Zabudnutý ostrov",
+   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
-   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
-  },
-  {
-   "id": "tt26443597",
-   "type": "movie",
-   "name": "Zootropolis 2",
-   "poster": "https://images.justwatch.com/poster/343089123/s332/zootopia-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341180063/s1920/zootopia-2.jpg",
-   "description": "Po vyriešení najväčšieho prípadu v histórii Zootropolis sa nováčikovia, policajti Judy Hopps a Nick Wilde, ocitnú na kľukatej stope veľkej záhady, keď dorazí Gary De'Snake a prevráti zvieraciu metropolu hore nohami. Aby Judy a Nick prípad vyriešili, musia sa v utajení vydať do nečakaných nových častí mesta, kde je ich rastúce partnerstvo preverené ako nikdy predtým.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
+   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Krimi",
+    "Fantasy",
     "Rodinný",
-    "Thriller"
+    "Hudobný"
    ],
-   "runtime": "108 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt9362722",
@@ -264,24 +207,80 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt36583977",
+   "id": "tt0064349",
    "type": "movie",
-   "name": "Zabudnutý ostrov",
-   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
+   "name": "Frosty the Snowman",
+   "poster": "https://images.justwatch.com/poster/31887184/s332/frosty-the-snowman.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
-   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/319948751/s1920/frosty-the-snowman.jpg",
+   "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
+   "releaseInfo": "1969",
+   "imdbRating": 7.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt3566834",
+   "type": "movie",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
-    "Rodinný",
-    "Hudobný"
+    "Rodinný"
    ],
-   "runtime": "109 min"
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0327597",
+   "type": "movie",
+   "name": "Koralína a svet za tajnými dverami",
+   "poster": "https://images.justwatch.com/poster/279313986/s332/koralina-a-svet-za-tajnymi-dverami.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/803378/s1920/koralina-a-svet-za-tajnymi-dverami.jpg",
+   "description": "Jedenásťročná Koralína Jonesová je zvedavé a neposedné dievča v začínajúcej puberte. O to bolestnejšie na ňu dolieha, že sa odsťahovala z mesta, plného života do barabizne kdesi v „pustoprázdne“, kde na ňu rodičia nemajú čas a jediným vrstovníkom je Wybie, chalan, z ktorého sa vykľula veľká otrava. Možnosť povyrazenia si nemožno očakávať ani od Koralíniných susedov, ktorými sú dve herečky vo výslužbe a bývalý ruský cirkusant pán Bobinsky. Koralína by sa asi čoskoro zhrýzla nudou, keby v jednej z miestností neobjavila tajné dvere. Za nimi čaká prekvapenie.Alternatívny svet, ktorý sa na prvý pohľad podobá tomu reálnemu, ale na druhý už úplne iný – lepší. Jej alternatívni rodičia sa jej venujú, alternatívny Wybie nie je ani trochu otravný a zo susedov sa stali najzábavnejší ľudia pod slnkom. Koralínu dokonca napadne, či by jej v tejto dokonalejšej verzii existencie nebolo lepšie. Nebolo, čo sa jej neustále snaží naznačovať hovoriaci kocúr. Keď ho konečne poslúchne, je už neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 7.8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-man: Paralelné svety",
+   "poster": "https://images.justwatch.com/poster/292697527/s332/spider-man-paralelne-svety.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/98185184/s1920/spider-man-paralelne-svety.jpg",
+   "description": "Nosiť modro-červenú masku nikdy nebolo nebezpečnejšie! Po tom, čo tínedžera Milesa Moralesa pohryzne rádioaktívny pavúk, musí sa naučiť, ako sa stať Spider-Manom. Pomôže mu v tom Peter Parker a ďalší pavúčí hrdinovia, ktorých diabolský Kingpin preniesol z iných dimenzií. Podarí sa im Kingpina zastaviť skôr, než Brooklyn zhltne čierna diera?",
+   "releaseInfo": "2018",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "117 min"
   }
  ]
 }

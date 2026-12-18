@@ -52,23 +52,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -84,6 +67,40 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
+   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt21285562",
@@ -104,21 +121,21 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt15239678",
+   "id": "tt12042730",
    "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
+   "name": "Der Astronaut – Project Hail Mary",
+   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
-   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
+   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
    "genres": [
     "Akčný",
-    "Dráma",
+    "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "167 min"
+   "runtime": "157 min"
   },
   {
    "id": "tt37287335",
@@ -136,23 +153,6 @@
     "Thriller"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Der Astronaut – Project Hail Mary",
-   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
-   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
   },
   {
    "id": "tt1951264",
@@ -225,22 +225,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -257,6 +241,23 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "107 min"
   }
  ]
 }

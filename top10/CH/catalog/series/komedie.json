@@ -156,6 +156,25 @@
    "runtime": "38 min"
   },
   {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt1439629",
    "type": "series",
    "name": " Community",
@@ -188,6 +207,43 @@
    "runtime": "21 min"
   },
   {
+   "id": "tt37063558",
+   "type": "series",
+   "name": "R.J. Decker",
+   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
+   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt2297757",
    "type": "series",
    "name": "Nathan for You",
@@ -202,59 +258,6 @@
     "Dokumentárny"
    ],
    "runtime": "24 min"
-  },
-  {
-   "id": "tt22091076",
-   "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt13406094",
-   "type": "series",
-   "name": "The White Lotus",
-   "poster": "https://images.justwatch.com/poster/301627692/s332/The-White-Lotus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326052622/s1920/The-White-Lotus.jpg",
-   "description": "Ein Urlaub im Paradies: die Hölle auf Erden. Bissige, sechsteilige Satire rund um ein hawaiianisches Luxusresort und seine exklusiven Gäste.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "62 min"
   }
  ]
 }

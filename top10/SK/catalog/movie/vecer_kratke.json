@@ -37,11 +37,10 @@
    "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -118,6 +117,23 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt0307987",
+   "type": "movie",
+   "name": "Santa je úchyl!",
+   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
+   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -153,24 +169,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt27681354",
-   "type": "movie",
-   "name": "Šedá zóna",
-   "poster": "https://images.justwatch.com/poster/346330435/s332/untitled-guy-ritchie-project.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335775898/s1920/untitled-guy-ritchie-project.jpg",
-   "description": "Akčný thriller kultového režiséra Guya Ritchieho sleduje tajnú elitnú jednotku, ktorá s mocou, vplyvom a informáciami narába rovnako suverénne ako s automatickými zbraňami či výbušninami. Keď bezohľadný despota ukradne majetok v hodnote miliardy dolárov, tím dostane úlohu získať ho späť – v misii, ktorá by pre kohokoľvek iného znamenala istú smrť. To, čo sa začína ako nemožná lúpež, sa rýchlo zmení na nekompromisnú hru plnú stratégie, klamstva a boja o prežitie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt3850590",
    "type": "movie",
    "name": "Krampus: Choď do Čerta",
@@ -186,6 +184,22 @@
     "Horor"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0388419",
+   "type": "movie",
+   "name": "Vianoce naruby",
+   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
+   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
+   "releaseInfo": "2004",
+   "imdbRating": 5.6,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "99 min"
   },
   {
    "id": "tt0073115",

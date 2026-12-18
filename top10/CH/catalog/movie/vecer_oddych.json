@@ -45,9 +45,27 @@
    "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma"
+    "Dráma",
+    "Romantický"
    ],
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
   },
   {
    "id": "tt7131622",
@@ -66,23 +84,6 @@
     "Thriller"
    ],
    "runtime": "162 min"
-  },
-  {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
   },
   {
    "id": "tt1756855",
@@ -118,7 +119,7 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt12003946",
@@ -155,24 +156,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt12299608",
-   "type": "movie",
-   "name": "Mickey 17",
-   "poster": "https://images.justwatch.com/poster/328851746/s332/mickey-17.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331825161/s1920/mickey-17.jpg",
-   "description": "Mickey Barnes, der unvermutete Held der Geschichte, befindet sich in einer außergewöhnlichen Situation, denn sein Arbeitgeber verlangt von ihm die ultimative Hingabe an den Job: Mickey verdient sich seinen Lebensunterhalt, indem er stirbt ...",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "137 min"
   },
   {
    "id": "tt28996126",
@@ -261,6 +244,22 @@
     "Romantický"
    ],
    "runtime": "110 min"
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche Verdächtigung wegen eines Banküberfalls stürzen sie in den schlimmsten Tag ihres Lebens.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
   }
  ]
 }

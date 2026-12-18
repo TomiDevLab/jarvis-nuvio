@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "Strefa gangsterów",
-   "poster": "https://images.justwatch.com/poster/331242985/s332/strefa-gangsterow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/strefa-gangsterow.jpg",
-   "description": "Dwie skłócone londyńskie rodziny przestępcze stają do walki na śmierć i życie, która może zakończyć się upadkiem imperiów i zrujnować życie wielu ludziom.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt18224594",
    "type": "series",
    "name": "Blade Runner 2099",
@@ -33,6 +17,22 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Strefa gangsterów",
+   "poster": "https://images.justwatch.com/poster/331242985/s332/strefa-gangsterow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/strefa-gangsterow.jpg",
+   "description": "Dwie skłócone londyńskie rodziny przestępcze stają do walki na śmierć i życie, która może zakończyć się upadkiem imperiów i zrujnować życie wielu ludziom.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt5622316",
@@ -85,6 +85,21 @@
    "runtime": "49 min"
   },
   {
+   "id": "tt38681839",
+   "type": "series",
+   "name": "Bunt",
+   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
+   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt26598805",
    "type": "series",
    "name": "Ukryte w ciemności",
@@ -100,21 +115,6 @@
     "Thriller"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt38681839",
-   "type": "series",
-   "name": "Bunt",
-   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
-   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt44079238",

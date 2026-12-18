@@ -242,27 +242,21 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt3718778",
+   "id": "tt0212671",
    "type": "series",
-   "name": "Za stenou záhrady",
-   "poster": "https://images.justwatch.com/poster/86693805/s332/over-the-garden-wall.jpg",
+   "name": "Malcolm in the Middle",
+   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321029763/s1920/over-the-garden-wall.jpg",
-   "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
+   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
+   "releaseInfo": "2000",
+   "imdbRating": 8.2,
    "genres": [
-    "Animovaný",
     "Komédia",
     "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Hudobný",
-    "Thriller",
-    "Sci-Fi"
+    "Rodinný"
    ],
-   "runtime": "11 min"
+   "runtime": "23 min"
   }
  ]
 }

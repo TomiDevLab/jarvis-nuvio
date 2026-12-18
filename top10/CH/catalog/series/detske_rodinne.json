@@ -35,7 +35,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "66 min"
+   "runtime": "65 min"
   },
   {
    "id": "tt1281973",
@@ -240,26 +240,6 @@
    "runtime": "14 min"
   },
   {
-   "id": "tt1305826",
-   "type": "series",
-   "name": "Adventure Time - Abenteuerzeit mit Finn und Jake",
-   "poster": "https://images.justwatch.com/poster/259490003/s332/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305591494/s1920/Adventure-Time-Abenteuerzeit-mit-Finn-und-Jake.jpg",
-   "description": "Der 14-jährige Finn, ein Junge mit einem merkwürdigen Hut, erlebt zusammen mit seinem besten Freund, dem magischen Hund Jake, schräge, teils surreale, aber stets spannende Abenteuer im Lande „Ooo“.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.7,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "12 min"
-  },
-  {
    "id": "tt2580046",
    "type": "series",
    "name": "Miraculous - Le storie di Ladybug e Chat Noir",
@@ -278,6 +258,22 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt44230388",
+   "type": "series",
+   "name": "Sunshine Girls",
+   "poster": "https://images.justwatch.com/poster/357733653/s332/sunshine-girls.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356509578/s1920/sunshine-girls.jpg",
+   "description": "Nach dem plötzlichen Umzug von New York nach Kalifornien landet die ehrgeizige Olivia an der Valley High. Influencerin Riley und Pferdefan Taylor mischen ihr erstes Jahr auf.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "15 min"
   }
  ]
 }

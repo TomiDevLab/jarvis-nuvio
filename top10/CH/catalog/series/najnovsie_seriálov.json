@@ -173,24 +173,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt23734948",
-   "type": "series",
-   "name": "The Pendragon Cycle: Rise of the Merlin",
-   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "64 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -209,6 +191,24 @@
    "runtime": "38 min"
   },
   {
+   "id": "tt23734948",
+   "type": "series",
+   "name": "The Pendragon Cycle: Rise of the Merlin",
+   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "64 min"
+  },
+  {
    "id": "tt37972251",
    "type": "series",
    "name": "War",
@@ -225,22 +225,23 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt35515227",
+   "id": "tt37063558",
    "type": "series",
-   "name": "CIA",
-   "poster": "https://images.justwatch.com/poster/355121805/s332/cia.jpg",
+   "name": "R.J. Decker",
+   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354518262/s1920/cia.jpg",
-   "description": "Im Büro der New Yorker CIA-Zweigstelle müssen zwei gegensätzliche Ermittler mit ihrem Team unterschiedliche Fälle aufklären und Kriminellen das Handwerk legen, die eine Gefahr für die USA darstellen. CIA-Agent Colin Glass eckt mit seinem losen Mundwerk gerne bei anderen Kollegen an und hält sich selten an die Regeln. Ihm gegenüber steht FBI-Agent Bill Goodman, der sich bei der Arbeit vornehmlich strikt an Vorschriften und das Gesetz hält. Schon bald müssen Glass und Goodman jedoch einsehen, dass sich ihre widersprüchlichen Persönlichkeiten als große Stärke bei ihrer gemeinsamen Arbeit herausstellen.",
+   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
+   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 7.1,
    "genres": [
     "Akčný",
+    "Komédia",
     "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "42 min"
+   "runtime": "43 min"
   }
  ]
 }

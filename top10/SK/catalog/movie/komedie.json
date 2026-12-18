@@ -35,22 +35,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -70,6 +54,22 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -85,7 +85,23 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt0457939",
@@ -105,20 +121,23 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt32213169",
    "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Rodinný"
+    "Dráma",
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "103 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt37593192",
@@ -135,42 +154,6 @@
     "Komédia"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt0319343",
@@ -191,6 +174,22 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt32093575",
    "type": "movie",
    "name": "Scary Movie",
@@ -207,23 +206,40 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt32213169",
+   "id": "tt0058536",
    "type": "movie",
-   "name": "Cesta mladého bojovníka",
-   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
-   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
    "genres": [
-    "Akčný",
+    "Animovaný",
     "Komédia",
     "Dráma",
-    "Rodinný",
-    "Thriller"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "106 min"
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt6611324",
+   "type": "movie",
+   "name": "Guarding Stars",
+   "poster": "https://images.justwatch.com/poster/355537153/s332/guarding-stars.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
+   "description": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "110 min"
   }
  ]
 }

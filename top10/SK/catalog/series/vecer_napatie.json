@@ -18,6 +18,23 @@
    "runtime": "59 min"
   },
   {
+   "id": "tt1196946",
+   "type": "series",
+   "name": "Mentalista",
+   "poster": "https://images.justwatch.com/poster/176049752/s332/mentalista.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8592169/s1920/mentalista.jpg",
+   "description": "Patrick Jane, nezávislý konzultant CBI, ma pozoruhodnú schopnosť riešiť zločiny, k čomu mu dopomáhajú jeho vynikajúce pozorovacie schopnosti. Jane je notoricky známy tým, že sa nespráva podľa protokolu, no napriek tomu je jeho rola v riešení prípadov vysoko oceňovaná jeho kolegami. Avšak agentka Teresa Lisbon odoláva zobrať Janea do svojho tímu; na jednej strane neochotne priznáva, že je užitočný, no na druhej strane jej nevyhovuje jeho teatrálnosť, narcizmus a pracovné prešľapy. Do tímu Lisbonovej patria aj agenti Kimball Cho, Wayne Rigsby a nováčik Grace Van Pelt, ktorí obdivujú jeho šarm a talent riešiť prípady napriek tomu, že ho považujú za stratený prípad.",
+   "releaseInfo": "2008",
+   "imdbRating": 8.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt0106179",
    "type": "series",
    "name": "Akty X",
@@ -36,23 +53,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt1196946",
-   "type": "series",
-   "name": "Mentalista",
-   "poster": "https://images.justwatch.com/poster/176049752/s332/mentalista.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8592169/s1920/mentalista.jpg",
-   "description": "Patrick Jane, nezávislý konzultant CBI, ma pozoruhodnú schopnosť riešiť zločiny, k čomu mu dopomáhajú jeho vynikajúce pozorovacie schopnosti. Jane je notoricky známy tým, že sa nespráva podľa protokolu, no napriek tomu je jeho rola v riešení prípadov vysoko oceňovaná jeho kolegami. Avšak agentka Teresa Lisbon odoláva zobrať Janea do svojho tímu; na jednej strane neochotne priznáva, že je užitočný, no na druhej strane jej nevyhovuje jeho teatrálnosť, narcizmus a pracovné prešľapy. Do tímu Lisbonovej patria aj agenti Kimball Cho, Wayne Rigsby a nováčik Grace Van Pelt, ktorí obdivujú jeho šarm a talent riešiť prípady napriek tomu, že ho považujú za stratený prípad.",
-   "releaseInfo": "2008",
-   "imdbRating": 8.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt5875444",
    "type": "series",
    "name": "Slow Horses",
@@ -65,6 +65,24 @@
    "genres": [
     "Krimi",
     "Dráma",
+    "Thriller"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "Walking Dead",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
     "Thriller"
    ],
    "runtime": "46 min"
@@ -87,6 +105,23 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
+   "description": "Príbeh sa sústredí na Cormoran Strikea, ktorý na vojenskej misii v Afganistane prišiel o kus pravej nohy a vrátil sa z vojny domov, aby si založil súkromnú detektívnu firmu prevádzkovanú v maličkej kancelárii v londýnskej Denmark Street. Hoci si z Afganistanu odniesol ťažké zranenie aj jazvy na duši, jeho mimoriadne schopnosti aj skúsenosti vyšetrovateľa vojenskej polície sa ukážu ako kľúčové pre vyriešenie zložitých prípadov, na ktoré je polícia krátka. V pátraní po stopách mu pomáha Robin Ellacottová, ktorá pre Strikea začne pracovať ako dočasná asistentka a vzápätí je pohltená jeho vyšetrovaním, rovnako ako detailami zo žiarivej, ale pochmúrnej minulosti detektíva.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt11041332",
@@ -155,23 +190,6 @@
     "Thriller"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Pochybné okolnosti",
-   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt11218290",

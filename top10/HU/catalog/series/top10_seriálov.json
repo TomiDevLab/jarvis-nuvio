@@ -138,23 +138,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt5622316",
-   "type": "series",
-   "name": "A kiválasztottak",
-   "poster": "https://images.justwatch.com/poster/334978929/s332/a-kivalasztottak.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/250255497/s1920/a-kivalasztottak.jpg",
-   "description": "A sorozat Jézus életéről szól, azoknak az embereknek a szemszögéből elbeszélve, akik találkoztak vele - egy karizmatikus fiatal halász, aki adósságba fulladt, egy nő, akit valódi démonok gyötörtek, egy fiatal vámszedő, akit gyűlölt a környezete, és egy vallási vezető, akit kétségek gyötörtek saját hitének hagyományaival kapcsolatban.",
-   "releaseInfo": "2019",
-   "imdbRating": 9.1,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -171,6 +154,23 @@
     "Vojnový"
    ],
    "runtime": "37 min"
+  },
+  {
+   "id": "tt5622316",
+   "type": "series",
+   "name": "A kiválasztottak",
+   "poster": "https://images.justwatch.com/poster/334978929/s332/a-kivalasztottak.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/250255497/s1920/a-kivalasztottak.jpg",
+   "description": "A sorozat Jézus életéről szól, azoknak az embereknek a szemszögéből elbeszélve, akik találkoztak vele - egy karizmatikus fiatal halász, aki adósságba fulladt, egy nő, akit valódi démonok gyötörtek, egy fiatal vámszedő, akit gyűlölt a környezete, és egy vallási vezető, akit kétségek gyötörtek saját hitének hagyományaival kapcsolatban.",
+   "releaseInfo": "2019",
+   "imdbRating": 9.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "57 min"
   }
  ]
 }

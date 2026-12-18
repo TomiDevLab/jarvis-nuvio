@@ -37,22 +37,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -71,22 +55,21 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt28996126",
+   "id": "tt14173636",
    "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Krimi",
-    "Thriller"
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "89 min"
+   "runtime": "107 min"
   },
   {
    "id": "tt16995302",
@@ -108,6 +91,24 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt28996126",
+   "type": "movie",
+   "name": "Nobody 2",
+   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
+   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "89 min"
+  },
+  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -125,23 +126,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt12003946",
-   "type": "movie",
-   "name": "Violent Night",
-   "poster": "https://images.justwatch.com/poster/303339794/s332/Violent-Night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302258335/s1920/Violent-Night.jpg",
-   "description": "Als ein Team von Söldnern an Heiligabend in das Anwesen einer wohlhabenden Familie einbricht und alle darin als Geiseln nimmt, ist das Team nicht auf einen Überraschungskämpfer vorbereitet: Der Weihnachtsmann ist auf dem Gelände und will zeigen, warum dieser Nick kein Heiliger ist.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Thriller"
-   ],
-   "runtime": "112 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Tatsächlich… Liebe",
@@ -157,6 +141,23 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt12003946",
+   "type": "movie",
+   "name": "Violent Night",
+   "poster": "https://images.justwatch.com/poster/303339794/s332/Violent-Night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/Violent-Night.jpg",
+   "description": "Als ein Team von Söldnern an Heiligabend in das Anwesen einer wohlhabenden Familie einbricht und alle darin als Geiseln nimmt, ist das Team nicht auf einen Überraschungskämpfer vorbereitet: Der Weihnachtsmann ist auf dem Gelände und will zeigen, warum dieser Nick kein Heiliger ist.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Thriller"
+   ],
+   "runtime": "112 min"
   },
   {
    "id": "tt0099785",
@@ -227,22 +228,20 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt12299608",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Mickey 17",
-   "poster": "https://images.justwatch.com/poster/328851746/s332/mickey-17.jpg",
+   "name": "Bad Day",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331825161/s1920/mickey-17.jpg",
-   "description": "Mickey Barnes, der unvermutete Held der Geschichte, befindet sich in einer außergewöhnlichen Situation, denn sein Arbeitgeber verlangt von ihm die ultimative Hingabe an den Job: Mickey verdient sich seinen Lebensunterhalt, indem er stirbt ...",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche Verdächtigung wegen eines Banküberfalls stürzen sie in den schlimmsten Tag ihres Lebens.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
-    "Komédia",
-    "Fantasy",
-    "Sci-Fi"
+    "Komédia"
    ],
-   "runtime": "137 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt33071426",
@@ -260,7 +259,7 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
   }
  ]
 }

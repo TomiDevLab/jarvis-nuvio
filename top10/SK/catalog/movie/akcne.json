@@ -66,7 +66,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt35538033",
@@ -86,21 +86,21 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt1483013",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
-    "Sci-Fi",
-    "Európsky"
+    "Dráma",
+    "Sci-Fi"
    ],
-   "runtime": "124 min"
+   "runtime": "155 min"
   },
   {
    "id": "tt16995302",
@@ -122,23 +122,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
-  },
-  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -157,6 +140,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt1483013",
+   "type": "movie",
+   "name": "Oblivion: Nevedomí",
+   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
+   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
+   "releaseInfo": "2013",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "124 min"
+  },
+  {
    "id": "tt10545296",
    "type": "movie",
    "name": "Hry o život: Balada o hadoch a vtáčatkách",
@@ -171,6 +171,25 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt37593192",
@@ -204,26 +223,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt15239678",

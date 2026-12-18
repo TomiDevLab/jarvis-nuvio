@@ -49,7 +49,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt35538033",
@@ -120,7 +120,7 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt38984184",
@@ -139,21 +139,23 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt11378946",
+   "id": "tt32213169",
    "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 6.4,
    "genres": [
+    "Akčný",
+    "Komédia",
     "Dráma",
-    "Historický",
-    "Hudobný"
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "127 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt37593192",
@@ -170,6 +172,24 @@
     "Komédia"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "Komárí pohár",
+   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Športový",
+    "Vojnový"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt31195136",
@@ -203,6 +223,23 @@
     "Dráma"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt11378946",
+   "type": "movie",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt32093575",

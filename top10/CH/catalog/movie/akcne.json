@@ -52,23 +52,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -84,6 +67,40 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
+   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt21285562",
@@ -102,23 +119,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
-   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
   },
   {
    "id": "tt12042730",
@@ -208,24 +208,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt28996126",
-   "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "89 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Geklaute Weihnachten",
@@ -243,6 +225,24 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt28996126",
+   "type": "movie",
+   "name": "Nobody 2",
+   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
+   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "89 min"
   },
   {
    "id": "tt35538033",

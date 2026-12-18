@@ -18,6 +18,22 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
+  },
+  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -51,6 +67,22 @@
    "runtime": "40 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt26933824",
    "type": "series",
    "name": "Nobody Wants This",
@@ -66,22 +98,6 @@
     "Romantický"
    ],
    "runtime": "27 min"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt0108778",
@@ -118,23 +134,6 @@
    "runtime": "72 min"
   },
   {
-   "id": "tt33546863",
-   "type": "series",
-   "name": "Off Campus",
-   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
-   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt1567432",
    "type": "series",
    "name": "Vlčie mláďa",
@@ -155,6 +154,23 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt33546863",
+   "type": "series",
+   "name": "Off Campus",
+   "poster": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342690327/s1920/off-campus.jpg",
+   "description": "Hannah Wellsová doučuje hokejového kapitána Garretta Grahama, aby si získala svoju lásku. Ich dohoda sa stane skutočným spojením, keď čelia svojej minulosti. Priatelia Logan, Dean, Tucker a Allie sa prelínajú so životom na vysokej škole a láskou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Športový"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt26743760",
    "type": "series",
    "name": "Kusuriya no hitorigoto",
@@ -171,22 +187,6 @@
     "Romantický"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
   },
   {
    "id": "tt0898266",
@@ -239,20 +239,24 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0413573",
+   "id": "tt2580046",
    "type": "series",
-   "name": "Klinika Grace",
-   "poster": "https://images.justwatch.com/poster/292440607/s332/klinika-grace.jpg",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/498862/s1920/klinika-grace.jpg",
-   "description": "Meredith Grey takmer ešte včera sedela v školskej lavici na Harvarde a teraz je doktorka. Prvý rok praxe býva najťažším a aj to si vravia jej včera spolužiaci a dnes kolegovia v nemocnici v Seattli. Ich úlohou je uzdravovať a zachraňovať. Lenže okrem svojej práce majú aj svoje životy, ktoré niekedy tiež potrebujú uzdraviť, či dokonca zachrániť. Títo čerství absolventi Harvardu sa sotva stihli zabývať vo svojom zamestnaní a už teraz poznajú tri podstatné mená, ktoré budú ich životom v nasledujúcich rokoch dominovať: operácie, vzťahy a komplikácie.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
    "genres": [
-    "Dráma",
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
     "Romantický"
    ],
-   "runtime": "47 min"
+   "runtime": "23 min"
   }
  ]
 }

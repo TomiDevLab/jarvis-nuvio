@@ -36,23 +36,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt1877830",
-   "type": "movie",
-   "name": "Der Batman",
-   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
-   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "177 min"
-  },
-  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Die Tribute von Panem - Catching Fire",
@@ -105,6 +88,24 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt7131622",
+   "type": "movie",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "162 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "Eiserne Wildnis – Heart of the Beast",
@@ -119,24 +120,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt12003946",
@@ -154,6 +138,23 @@
     "Thriller"
    ],
    "runtime": "112 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt32213169",

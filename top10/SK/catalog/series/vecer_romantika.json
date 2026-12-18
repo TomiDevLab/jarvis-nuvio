@@ -52,6 +52,22 @@
    "runtime": "30 min"
   },
   {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "Teória veľkého tresku",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
+   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "20 min"
+  },
+  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -67,22 +83,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt0898266",
-   "type": "series",
-   "name": "Teória veľkého tresku",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
-   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "20 min"
   },
   {
    "id": "tt26933824",
@@ -155,6 +155,22 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
+  },
+  {
    "id": "tt39943756",
    "type": "series",
    "name": "Campus Drivers",
@@ -188,20 +204,24 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0413573",
+   "id": "tt2580046",
    "type": "series",
-   "name": "Klinika Grace",
-   "poster": "https://images.justwatch.com/poster/292440607/s332/klinika-grace.jpg",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/498862/s1920/klinika-grace.jpg",
-   "description": "Meredith Grey takmer ešte včera sedela v školskej lavici na Harvarde a teraz je doktorka. Prvý rok praxe býva najťažším a aj to si vravia jej včera spolužiaci a dnes kolegovia v nemocnici v Seattli. Ich úlohou je uzdravovať a zachraňovať. Lenže okrem svojej práce majú aj svoje životy, ktoré niekedy tiež potrebujú uzdraviť, či dokonca zachrániť. Títo čerství absolventi Harvardu sa sotva stihli zabývať vo svojom zamestnaní a už teraz poznajú tri podstatné mená, ktoré budú ich životom v nasledujúcich rokoch dominovať: operácie, vzťahy a komplikácie.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
    "genres": [
-    "Dráma",
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
     "Romantický"
    ],
-   "runtime": "47 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt41939482",
@@ -220,22 +240,6 @@
     "Romantický"
    ],
    "runtime": "72 min"
-  },
-  {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
   }
  ]
 }

@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt0386676",
    "type": "series",
    "name": "Kancel",
@@ -70,23 +51,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt14452776",
    "type": "series",
    "name": "Medveď",
@@ -117,6 +81,23 @@
     "Dráma"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt33332385",
@@ -224,20 +205,37 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt47021035",
+   "id": "tt13366604",
    "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
-    "Dokumentárny"
+    "Romantický"
    ],
-   "runtime": "22 min"
+   "runtime": "31 min"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Má to švih",
+   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
+   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
   }
  ]
 }

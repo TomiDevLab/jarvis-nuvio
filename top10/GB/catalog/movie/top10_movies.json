@@ -35,23 +35,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
-   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt0319343",
    "type": "movie",
    "name": "Elf",
@@ -68,6 +51,23 @@
     "Romantický"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
+   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
   },
   {
    "id": "tt15239678",
@@ -154,20 +154,21 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt10545296",
+   "id": "tt12003946",
    "type": "movie",
-   "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
-   "poster": "https://images.justwatch.com/poster/307659151/s332/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+   "name": "Violent Night",
+   "poster": "https://images.justwatch.com/poster/301963598/s332/violent-night.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322397097/s1920/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
-   "description": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/violent-night.jpg",
+   "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
    "genres": [
     "Akčný",
-    "Sci-Fi"
+    "Komédia",
+    "Thriller"
    ],
-   "runtime": "157 min"
+   "runtime": "112 min"
   }
  ]
 }

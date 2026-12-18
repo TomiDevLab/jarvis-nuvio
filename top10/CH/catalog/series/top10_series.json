@@ -70,24 +70,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt7587890",
-   "type": "series",
-   "name": "The Rookie",
-   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
-   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
-   "releaseInfo": "2018",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -106,6 +88,24 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt7587890",
+   "type": "series",
+   "name": "The Rookie",
+   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
+   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "releaseInfo": "2018",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -117,6 +117,23 @@
    "imdbRating": 5.6,
    "genres": [
     "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
+  },
+  {
+   "id": "tt6905756",
+   "type": "series",
+   "name": "Der Pass",
+   "poster": "https://images.justwatch.com/poster/107140780/s332/Der-Pass.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/107158001/s1920/Der-Pass.jpg",
+   "description": "In den verschneiten Bergen, auf einem Grenzstein zwischen Deutschland und Österreich liegt eine seltsam inszenierte Leiche.\n\nBeide Länder schicken Ermittler: die junge Ellie Stocker aus Berchtesgaden und Gedeon Winter von der Kripo Salzburg. Stocker übernimmt hochmotiviert ihren ersten großen Fall, während Winter, ein desillusionierter Zyniker, die Ermittlungen am liebsten ganz auf seine deutsche Kollegin abschieben würde. Zwischenmenschliche Spannungen sind vorprogrammiert.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
     "Krimi",
     "Dráma",
     "Thriller"
@@ -139,23 +156,6 @@
     "Thriller"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt6905756",
-   "type": "series",
-   "name": "Der Pass",
-   "poster": "https://images.justwatch.com/poster/107140780/s332/Der-Pass.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/107158001/s1920/Der-Pass.jpg",
-   "description": "In den verschneiten Bergen, auf einem Grenzstein zwischen Deutschland und Österreich liegt eine seltsam inszenierte Leiche.\n\nBeide Länder schicken Ermittler: die junge Ellie Stocker aus Berchtesgaden und Gedeon Winter von der Kripo Salzburg. Stocker übernimmt hochmotiviert ihren ersten großen Fall, während Winter, ein desillusionierter Zyniker, die Ermittlungen am liebsten ganz auf seine deutsche Kollegin abschieben würde. Zwischenmenschliche Spannungen sind vorprogrammiert.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "51 min"
   },
   {
    "id": "tt27995113",

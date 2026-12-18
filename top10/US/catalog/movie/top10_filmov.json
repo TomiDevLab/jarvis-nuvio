@@ -83,7 +83,42 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
+   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Elf",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt27165187",
@@ -103,37 +138,22 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt14173636",
+   "id": "tt1756855",
    "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/348247945/s332/coyote-vs-acme.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
-   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/coyote-vs-acme.jpg",
+   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.2,
    "genres": [
+    "Animovaný",
     "Komédia",
-    "Dráma"
-   ],
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt37287335",
-   "type": "movie",
-   "name": "Obsession",
-   "poster": "https://images.justwatch.com/poster/346817191/s332/obsession-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
-   "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
     "Fantasy",
-    "Horor",
-    "Thriller"
+    "Rodinný"
    ],
-   "runtime": "109 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt8653518",
@@ -151,24 +171,6 @@
     "Športový"
    ],
    "runtime": "135 min"
-  },
-  {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/348247945/s332/coyote-vs-acme.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/coyote-vs-acme.jpg",
-   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
   }
  ]
 }

@@ -125,6 +125,23 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune-2020.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune-2020.jpg",
+   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
    "id": "tt5390504",
    "type": "movie",
    "name": "Detroit",
@@ -142,23 +159,6 @@
     "Európsky"
    ],
    "runtime": "143 min"
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.justwatch.com/poster/253886605/s332/Dune-2020.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/Dune-2020.jpg",
-   "description": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
   },
   {
    "id": "tt32357218",

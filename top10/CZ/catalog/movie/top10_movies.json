@@ -68,23 +68,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Spasitel",
-   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
-   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Vzhlížet ke hvězdám",
@@ -101,6 +84,23 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Spasitel",
+   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
+   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
   },
   {
    "id": "tt0099785",

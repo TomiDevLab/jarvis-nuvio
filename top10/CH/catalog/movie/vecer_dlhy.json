@@ -121,21 +121,22 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt1877830",
+   "id": "tt31378509",
    "type": "movie",
-   "name": "Der Batman",
-   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/355729018/s332/dune-part-three.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
-   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
    "genres": [
     "Akčný",
-    "Krimi",
-    "Thriller"
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "177 min"
+   "runtime": "151 min"
   },
   {
    "id": "tt0241527",
@@ -152,7 +153,7 @@
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "152 min"
+   "runtime": "159 min"
   },
   {
    "id": "tt1951264",

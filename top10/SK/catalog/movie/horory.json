@@ -117,23 +117,6 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms: Za stenou",
-   "poster": "https://images.justwatch.com/poster/346330432/s332/backrooms-za-stenou.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-za-stenou.jpg",
-   "description": "Zrazu sa ocitneš v Backrooms – v nekonečnom labyrinte kancelárskych miestností so žltými stenami, páchnucimi vlhkými kobercami a neutíchajúcim bzučaním neónových svetiel. Povedomé miesta a predmety, ktoré za hranicou reality nadobúdajú nové a desivé rozmery. Za každou stenou sa skrýva niečo oveľa horšie, ako si dokážeš predstaviť. Každý krok je neistý a každý zvuk môže byť posledný. Čím ďalej sa dostávaš, tým viac si uvedomuješ, že nie si sám. Toto nie je len miesto… je to nočná mora, z ktorej niet úniku.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt23289160",
    "type": "movie",
    "name": "Godzilla Minus One",
@@ -150,6 +133,23 @@
     "Sci-Fi"
    ],
    "runtime": "125 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms: Za stenou",
+   "poster": "https://images.justwatch.com/poster/346330432/s332/backrooms-za-stenou.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-za-stenou.jpg",
+   "description": "Zrazu sa ocitneš v Backrooms – v nekonečnom labyrinte kancelárskych miestností so žltými stenami, páchnucimi vlhkými kobercami a neutíchajúcim bzučaním neónových svetiel. Povedomé miesta a predmety, ktoré za hranicou reality nadobúdajú nové a desivé rozmery. Za každou stenou sa skrýva niečo oveľa horšie, ako si dokážeš predstaviť. Každý krok je neistý a každý zvuk môže byť posledný. Čím ďalej sa dostávaš, tým viac si uvedomuješ, že nie si sám. Toto nie je len miesto… je to nočná mora, z ktorej niet úniku.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt3850590",
@@ -169,23 +169,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt31193180",
-   "type": "movie",
-   "name": "Hriešnici",
-   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
-   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "137 min"
-  },
-  {
    "id": "tt2436386",
    "type": "movie",
    "name": "Projekt minulosť",
@@ -201,6 +184,23 @@
     "Sci-Fi"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt31193180",
+   "type": "movie",
+   "name": "Hriešnici",
+   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
+   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "137 min"
   },
   {
    "id": "tt0134847",

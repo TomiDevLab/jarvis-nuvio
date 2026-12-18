@@ -1,6 +1,25 @@
 {
  "metas": [
   {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph mit der roten Nase",
+   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
+   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt0099785",
    "type": "movie",
    "name": "Kevin - Allein zu Haus",
@@ -17,26 +36,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter und der Stein der Weisen",
@@ -51,24 +50,7 @@
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "152 min"
-  },
-  {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
+   "runtime": "159 min"
   },
   {
    "id": "tt26743210",
@@ -88,6 +70,40 @@
     "Rodinný"
    ],
    "runtime": "125 min"
+  },
+  {
+   "id": "tt4772188",
+   "type": "movie",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
   },
   {
    "id": "tt0097958",
@@ -160,116 +176,6 @@
     "Romantický"
    ],
    "runtime": "86 min"
-  },
-  {
-   "id": "tt14413964",
-   "type": "movie",
-   "name": "Steps: Die Stiefschwestern",
-   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
-   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt30825738",
-   "type": "movie",
-   "name": "The Mandalorian and Grogu",
-   "poster": "https://images.justwatch.com/poster/355225046/s332/the-mandalorian-and-grogu.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347453108/s1920/the-mandalorian-and-grogu.jpg",
-   "description": "Das böse Imperium ist gefallen, doch imperiale Kriegsherren sind weiterhin über die Galaxis verstreut. Die junge Neue Republik arbeitet daran, alles zu schützen, wofür die Rebellion gekämpft hat, und hat sich dazu die Hilfe des legendären mandalorianischen Kopfgeldjägers Din Djarin und seines jungen Lehrlings Grogu gesichert.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "132 min"
-  },
-  {
-   "id": "tt3850590",
-   "type": "movie",
-   "name": "Krampus",
-   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
-   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
-   "releaseInfo": "2015",
-   "imdbRating": 6.2,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Horor"
-   ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Der Super Mario Galaxy Film",
-   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
-   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "Geklaute Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
-   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "114 min"
   }
  ]
 }

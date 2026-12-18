@@ -18,23 +18,6 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -50,6 +33,40 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
+   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt21285562",
@@ -68,23 +85,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.justwatch.com/poster/335919365/s332/Dune-Part-Two.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/Dune-Part-Two.jpg",
-   "description": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
   },
   {
    "id": "tt32213169",
@@ -117,7 +117,8 @@
    "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma"
+    "Dráma",
+    "Romantický"
    ],
    "runtime": "107 min"
   },
@@ -174,21 +175,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1877830",
+   "id": "tt0071359",
    "type": "movie",
-   "name": "Der Batman",
-   "poster": "https://images.justwatch.com/poster/266282103/s332/The-Batman.jpg",
+   "name": "Unmoralische Geschichten",
+   "poster": "https://images.justwatch.com/poster/103596067/s332/Unmoralische-Geschichten.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/201892308/s1920/The-Batman.jpg",
-   "description": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher verkörperte er bald als Einziger die Rache der Bürger. Als ein Killer es mit einer Vielzahl an sadistischen Machenschaften auf die Elite Gothams abgesehen hat, führt eine Spur aus mysteriösen Hinweisen den weltbesten Detective in die Unterwelt, wo er auf Selina Kyle a.k.a. Catwoman, Oswald Cobblepot a.k.a. der Pinguin, Carmine Falcone und Edward Nashton a.k.a. der Riddler stößt. Mit der Zeit wird das wahre Ausmaß des verbrecherischen Plans klar und die Beweise deuten immer mehr auf einen Kriminellen im näheren Umfeld Batmans hin. Nun muss Batman neue Kontakte knüpfen, den Verbrecher entlarven und den Machtmissbrauch und die Korruption, die Gotham schon lange im Griff haben, gnadenlos niederschlagen.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/240463075/s1920/Unmoralische-Geschichten.jpg",
+   "description": "Unmoralische Geschichten ist in vier einzelne Kurzgeschichten über eine bestimmte tabuisierte sexuelle Praxis unterteilt, die in keinem direkten Zusammenhang zu einander stehen. Alle vier spielen in einem anderen Jahrhundert: La Mareé (1974), Thérèse Philosophe (1890), Erzsébet Báthory (1610) und Lucrezia Borgia (1498).",
+   "releaseInfo": "1974",
+   "imdbRating": 5.6,
    "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
+    "Dráma",
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "177 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt32261958",
@@ -206,23 +207,6 @@
     "Thriller"
    ],
    "runtime": "117 min"
-  },
-  {
-   "id": "tt0071359",
-   "type": "movie",
-   "name": "Unmoralische Geschichten",
-   "poster": "https://images.justwatch.com/poster/103596067/s332/Unmoralische-Geschichten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240463075/s1920/Unmoralische-Geschichten.jpg",
-   "description": "Unmoralische Geschichten ist in vier einzelne Kurzgeschichten über eine bestimmte tabuisierte sexuelle Praxis unterteilt, die in keinem direkten Zusammenhang zu einander stehen. Alle vier spielen in einem anderen Jahrhundert: La Mareé (1974), Thérèse Philosophe (1890), Erzsébet Báthory (1610) und Lucrezia Borgia (1498).",
-   "releaseInfo": "1974",
-   "imdbRating": 5.6,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt1856101",
@@ -259,6 +243,24 @@
     "Thriller"
    ],
    "runtime": "162 min"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/355729018/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "151 min"
   }
  ]
 }

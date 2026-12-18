@@ -49,7 +49,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt21285562",
@@ -70,23 +70,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt37287335",
-   "type": "movie",
-   "name": "Obsession – Du sollst mich lieben",
-   "poster": "https://images.justwatch.com/poster/346904016/s332/obsession-du-sollst-mich-lieben.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-du-sollst-mich-lieben.jpg",
-   "description": "Als der hoffnungslose Romantiker Bear einen magischen Gegenstand nutzt, damit sein Crush endlich Gefühle für ihn entwickelt, muss er feststellen, dass manche Wünsche einen finsteren, unheimlichen Tribut fordern.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Fantasy",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Der Astronaut – Project Hail Mary",
@@ -102,6 +85,23 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt37287335",
+   "type": "movie",
+   "name": "Obsession – Du sollst mich lieben",
+   "poster": "https://images.justwatch.com/poster/346904016/s332/obsession-du-sollst-mich-lieben.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-du-sollst-mich-lieben.jpg",
+   "description": "Als der hoffnungslose Romantiker Bear einen magischen Gegenstand nutzt, damit sein Crush endlich Gefühle für ihn entwickelt, muss er feststellen, dass manche Wünsche einen finsteren, unheimlichen Tribut fordern.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Fantasy",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "109 min"
   },
   {
    "id": "tt27165187",
@@ -140,22 +140,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -172,6 +156,23 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "107 min"
   },
   {
    "id": "tt16995302",
@@ -210,6 +211,23 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
+  },
+  {
    "id": "tt36413910",
    "type": "movie",
    "name": "The Mosquito Bowl",
@@ -226,23 +244,6 @@
     "Vojnový"
    ],
    "runtime": "127 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
   },
   {
    "id": "tt26657236",

@@ -105,23 +105,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Black Doves",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -137,6 +120,23 @@
     "Thriller"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Black Doves",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt5875444",
@@ -156,22 +156,21 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt7631058",
+   "id": "tt4276618",
    "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.justwatch.com/poster/260075695/s332/the-lord-of-the-rings.jpg",
+   "name": "Strike",
+   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/320045052/s1920/the-lord-of-the-rings.jpg",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
+   "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
+    "Krimi",
     "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "67 min"
+   "runtime": "60 min"
   }
  ]
 }

@@ -99,39 +99,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "22 min"
-  },
-  {
-   "id": "tt50986405",
-   "type": "series",
-   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
-   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Vojnový"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt39219780",
    "type": "series",
    "name": "Crime in Progress – Verbrechen in Echtzeit",
@@ -147,55 +114,6 @@
     "Reality"
    ],
    "runtime": "42 min"
-  },
-  {
-   "id": "tt8420184",
-   "type": "series",
-   "name": "The Last Dance",
-   "poster": "https://images.justwatch.com/poster/337323144/s332/The-Last-Dance.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177080914/s1920/The-Last-Dance.jpg",
-   "description": "Michael Jordan zählt unbestritten zu den größten Ikonen, die der Basketball je zu bieten hatte. Diese zehnteilige Dokumentation blickt zurück auf die legendäre Saison 1997/​98, als Michael Jordan gemeinsam mit seinen Chicago Bulls den sechsten NBA-Titel innerhalb von acht Jahren anstrebte. Dabei greift die Doku auch auf bislang unveröffentlichtes Videomaterial zurück, das einen neuen Blick hinter die Kulissen des erfolgreichsten Basketballteams der 90er ermöglicht.",
-   "releaseInfo": "2020",
-   "imdbRating": 9,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Športový"
-   ],
-   "runtime": "50 min"
-  },
-  {
-   "id": "tt3463426",
-   "type": "series",
-   "name": "Internet der Lügen",
-   "poster": "https://images.justwatch.com/poster/300547568/s332/internet-der-luegen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/270813710/s1920/internet-der-luegen.jpg",
-   "description": "Das Internet bietet unzählige Möglichkeiten, etwa um neue Leute kennenzulernen oder Arbeit zu finden. Aber auch Betrüger und andere Verbrecher suchen ihre Opfer übers Netz.",
-   "releaseInfo": "2014",
-   "imdbRating": 7.8,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt4803766",
-   "type": "series",
-   "name": "Alone - Überleben in der Wildnis",
-   "poster": "https://images.justwatch.com/poster/305953272/s332/Alone.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305953274/s1920/Alone.jpg",
-   "description": "Hardcore Überlebenskünstler landen in der Wildnis von Vancouver Island, ohne Kamerateams oder Produzenten – mit einer einzigen Mission, so lange wie möglich zu überleben.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.4,
-   "genres": [
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt50688819",
@@ -215,6 +133,88 @@
    "runtime": "30 min"
   },
   {
+   "id": "tt3463426",
+   "type": "series",
+   "name": "Internet der Lügen",
+   "poster": "https://images.justwatch.com/poster/300547568/s332/internet-der-luegen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/270813710/s1920/internet-der-luegen.jpg",
+   "description": "Das Internet bietet unzählige Möglichkeiten, etwa um neue Leute kennenzulernen oder Arbeit zu finden. Aber auch Betrüger und andere Verbrecher suchen ihre Opfer übers Netz.",
+   "releaseInfo": "2014",
+   "imdbRating": 7.8,
+   "genres": [
+    "Krimi",
+    "Dokumentárny"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt8420184",
+   "type": "series",
+   "name": "The Last Dance",
+   "poster": "https://images.justwatch.com/poster/337323144/s332/The-Last-Dance.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177080914/s1920/The-Last-Dance.jpg",
+   "description": "Michael Jordan zählt unbestritten zu den größten Ikonen, die der Basketball je zu bieten hatte. Diese zehnteilige Dokumentation blickt zurück auf die legendäre Saison 1997/​98, als Michael Jordan gemeinsam mit seinen Chicago Bulls den sechsten NBA-Titel innerhalb von acht Jahren anstrebte. Dabei greift die Doku auch auf bislang unveröffentlichtes Videomaterial zurück, das einen neuen Blick hinter die Kulissen des erfolgreichsten Basketballteams der 90er ermöglicht.",
+   "releaseInfo": "2020",
+   "imdbRating": 9,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Športový"
+   ],
+   "runtime": "50 min"
+  },
+  {
+   "id": "tt4803766",
+   "type": "series",
+   "name": "Alone - Überleben in der Wildnis",
+   "poster": "https://images.justwatch.com/poster/305953272/s332/Alone.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305953274/s1920/Alone.jpg",
+   "description": "Hardcore Überlebenskünstler landen in der Wildnis von Vancouver Island, ohne Kamerateams oder Produzenten – mit einer einzigen Mission, so lange wie möglich zu überleben.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.4,
+   "genres": [
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt16994878",
+   "type": "series",
+   "name": "7 vs. Wild",
+   "poster": "https://images.justwatch.com/poster/355183677/s332/7-vs-wild.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321579476/s1920/7-vs-wild.jpg",
+   "description": "Ausgesetzt in der Wildnis kämpfen sieben Kandidaten oder Teams sieben Tage ums Überleben. Jeder muss mit sieben vorher ausgewählten Gegenständen und der Kleidung am Körper auskommen. Wer nach sieben Tagen noch übrig ist und die meisten Punkte in den täglichen Challenges gesammelt hat, ist der Sieger. Keine Kamerateams, kein Kontakt zur Außenwelt, völlige Isolation.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "66 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt50940908",
    "type": "series",
    "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
@@ -232,19 +232,21 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt49013050",
+   "id": "tt50986405",
    "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
+   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
    "releaseInfo": "2026",
-   "imdbRating": 2.4,
+   "imdbRating": 7.6,
    "genres": [
-    "Dokumentárny"
+    "Dokumentárny",
+    "Historický",
+    "Vojnový"
    ],
-   "runtime": "36 min"
+   "runtime": "45 min"
   }
  ]
 }

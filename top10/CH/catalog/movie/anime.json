@@ -64,6 +64,7 @@
    "releaseInfo": "2026",
    "imdbRating": 6.7,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
@@ -101,7 +102,6 @@
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -109,25 +109,6 @@
     "Rodinný"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Der Super Mario Galaxy Film",
-   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
-   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
   },
   {
    "id": "tt4772188",
@@ -140,7 +121,6 @@
    "releaseInfo": "2024",
    "imdbRating": 7.8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Fantasy",
     "Rodinný"
@@ -164,6 +144,42 @@
     "Rodinný"
    ],
    "runtime": "26 min"
+  },
+  {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "Der Super Mario Galaxy Film",
+   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
+   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
   },
   {
    "id": "tt32565993",
@@ -204,6 +220,23 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt10499942",
+   "type": "movie",
+   "name": "Memorable (2019)",
+   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
+   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "12 min"
+  },
+  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Der Polarexpress",
@@ -222,57 +255,24 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0107688",
+   "id": "tt26443597",
    "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "name": "Zoomania 2",
+   "poster": "https://images.justwatch.com/poster/339034559/s332/zootopia-2.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/341180063/s1920/zootopia-2.jpg",
+   "description": "Judy Hopps und Nick Wilde stoßen auf die rätselhafte Spur eines geheimnisvollen Reptils, das in Zootopia auftaucht und die Metropole völlig auf den Kopf stellt: Gary De'Snake! Um den Fall zu lösen, müssen die beiden Undercover in völlig unbekannte Stadtteile vordringen – und dabei wird ihre wachsende Partnerschaft auf eine harte Probe stellt.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
    "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
-  },
-  {
-   "id": "tt10499942",
-   "type": "movie",
-   "name": "Memorable (2019)",
-   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
-   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "12 min"
-  },
-  {
-   "id": "tt0059026",
-   "type": "movie",
-   "name": "Die Peanuts – Fröhliche Weihnachten",
-   "poster": "https://images.justwatch.com/poster/176776575/s332/Die-Peanuts-Froehliche-Weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238994279/s1920/Die-Peanuts-Froehliche-Weihnachten.jpg",
-   "description": "Weihnachten wird immer materieller und der wahre Geist ist längst verloren gegangen, dieser Ansicht ist auch Charlie Brown. Um ihn aus dieser Talsohle zu retten, schlägt im Lucy vor das diesjährige Krippenspiel der Schule zu führen. Doch das klappt nicht so problemlos und er wird immer frustrierter. Schließlich versucht er die Stimmung mit einem kleinen, verkümmerten Weihnachtsbaum zu retten und gerade als er damit auf die Nase fällt, kommt die Erkenntnis...",
-   "releaseInfo": "1965",
-   "imdbRating": 8.3,
-   "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
-    "Dráma",
+    "Krimi",
     "Rodinný",
-    "Hudobný"
+    "Thriller"
    ],
-   "runtime": "25 min"
+   "runtime": "108 min"
   }
  ]
 }

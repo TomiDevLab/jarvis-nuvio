@@ -171,6 +171,24 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -190,24 +208,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
   },
   {
    "id": "tt12590266",
@@ -230,6 +230,22 @@
    "runtime": "28 min"
   },
   {
+   "id": "tt0182576",
+   "type": "series",
+   "name": "Griffinovci",
+   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
+   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt2560140",
    "type": "series",
    "name": "Útok na titána",
@@ -248,22 +264,6 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt0182576",
-   "type": "series",
-   "name": "Griffinovci",
-   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
-   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt12343534",

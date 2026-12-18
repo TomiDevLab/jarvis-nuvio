@@ -105,21 +105,6 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "Pozlátený vek",
-   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
-   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
-   "releaseInfo": "2022",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta von",
@@ -137,6 +122,21 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "Pozlátený vek",
+   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
+   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt32375763",
@@ -157,6 +157,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Kráľ Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt7631058",
    "type": "series",
    "name": "Pán prsteňov: Prstene moci",
@@ -175,23 +192,6 @@
    "runtime": "67 min"
   },
   {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Kráľ Tulsy",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
-   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
-  },
-  {
    "id": "tt27995113",
    "type": "series",
    "name": "Čierna holubica",
@@ -207,23 +207,6 @@
     "Thriller"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt0306414",
-   "type": "series",
-   "name": "The Wire - Špina Baltimoru",
-   "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
-   "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
-   "releaseInfo": "2002",
-   "imdbRating": 9.3,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "59 min"
   },
   {
    "id": "tt11041332",
@@ -257,6 +240,23 @@
     "Dokumentárny"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire - Špina Baltimoru",
+   "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
+   "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
+   "releaseInfo": "2002",
+   "imdbRating": 9.3,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "59 min"
   }
  ]
 }

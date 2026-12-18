@@ -49,7 +49,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt35538033",
@@ -69,22 +69,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt31514146",
-   "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
-   "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -102,6 +86,22 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
   },
   {
    "id": "tt37287335",
@@ -136,7 +136,7 @@
     "Dráma",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt38984184",
@@ -155,21 +155,23 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt11378946",
+   "id": "tt32213169",
    "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 6.4,
    "genres": [
+    "Akčný",
+    "Komédia",
     "Dráma",
-    "Historický",
-    "Hudobný"
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "127 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt37593192",
@@ -186,6 +188,24 @@
     "Komédia"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "Komárí pohár",
+   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Športový",
+    "Vojnový"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt31195136",
@@ -221,20 +241,21 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt32093575",
+   "id": "tt11378946",
    "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
    "releaseInfo": "2026",
-   "imdbRating": 4.8,
+   "imdbRating": 7.3,
    "genres": [
-    "Komédia",
-    "Horor"
+    "Dráma",
+    "Historický",
+    "Hudobný"
    ],
-   "runtime": "95 min"
+   "runtime": "127 min"
   }
  ]
 }

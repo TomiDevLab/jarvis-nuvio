@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt18225078",
-   "type": "movie",
-   "name": "The 90s Club",
-   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
-   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "85 min"
-  },
-  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -31,6 +16,21 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt18225078",
+   "type": "movie",
+   "name": "The 90s Club",
+   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
+   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "85 min"
   },
   {
    "id": "tt31195136",
@@ -50,26 +50,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt32093575",
    "type": "movie",
    "name": "Scary Movie",
@@ -84,6 +64,41 @@
     "Horor"
    ],
    "runtime": "95 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
   },
   {
    "id": "tt10218112",
@@ -101,20 +116,55 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0093748",
+   "id": "tt0307987",
    "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "name": "Santa je úchyl!",
+   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
+   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
    "genres": [
     "Komédia",
+    "Krimi",
     "Dráma"
    ],
    "runtime": "92 min"
+  },
+  {
+   "id": "tt2872732",
+   "type": "movie",
+   "name": "Lucy",
+   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
+   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
+   "releaseInfo": "2014",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt1800308",
+   "type": "movie",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma"
+   ],
+   "runtime": "77 min"
   },
   {
    "id": "tt2709692",
@@ -137,23 +187,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0059026",
    "type": "movie",
    "name": "Vianoce Charlieho Browna",
@@ -173,22 +206,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1800308",
-   "type": "movie",
-   "name": "Inside Lara Roxx",
-   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
-   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
-   "releaseInfo": "2011",
-   "imdbRating": 6.6,
-   "genres": [
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "77 min"
-  },
-  {
    "id": "tt1645170",
    "type": "movie",
    "name": "Diktátor",
@@ -202,23 +219,6 @@
     "Komédia"
    ],
    "runtime": "83 min"
-  },
-  {
-   "id": "tt10481868",
-   "type": "movie",
-   "name": "Čierne Vianoce",
-   "poster": "https://images.justwatch.com/poster/294113972/s332/cierne-vianoce.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338498287/s1920/cierne-vianoce.jpg",
-   "description": "Študentka Reily je po zľahka traumatickom zážitku zo stretnutia s opačným pohlavím vysadená na všetkých chlapov. Jej spolubývajúce na internáte ju v tom mohutne podporujú, veď od čoho iného sú tu kamarátky ? Všetky sa tešia, ako si užijú vianočné sviatky v prázdnom  vysokoškolskom internáte, z ktorého väčšina študentov odišla tráviť sviatky so svojimi rodinami. Dokonalú idylu plnú snehu a blikajúcich svetiel naruší séria textových správ, ktoré im začnú chodiť na mobily. Následne jedna z nich zmizne a ďalšiu zavraždí maskovaný útočník. Než si Reily a ostatné dievčatá uvedomia, že im všetkým ide o život, stratia akúkoľvek nádej na únik. Majú len dve možnosti – pasívne čakať, až si smrť príde aj pre ne, alebo sa postaviť na odpor. Kľúčová otázka znie, kto proti nim vlastne stojí, a či môžu veriť niektorému z kamarátov, ktorí im prišli na pomoc.",
-   "releaseInfo": "2019",
-   "imdbRating": 3.6,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "92 min"
   }
  ]
 }

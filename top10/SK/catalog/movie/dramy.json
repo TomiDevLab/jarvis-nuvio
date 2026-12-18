@@ -32,7 +32,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt0314331",
@@ -52,22 +52,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt31514146",
-   "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
-   "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -85,6 +69,22 @@
    "runtime": "155 min"
   },
   {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -99,6 +99,59 @@
     "Krimi",
     "Dráma",
     "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Cesta mladého bojovníka",
+   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
+   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "Komárí pohár",
+   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Športový",
+    "Vojnový"
+   ],
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
    ],
    "runtime": "106 min"
   },
@@ -120,33 +173,16 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
    "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -191,41 +227,21 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt36413910",
+   "id": "tt6611324",
    "type": "movie",
-   "name": "Komárí pohár",
-   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "name": "Guarding Stars",
+   "poster": "https://images.justwatch.com/poster/355537153/s332/guarding-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
-   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
+   "description": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
    "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "imdbRating": 6.1,
    "genres": [
-    "Dráma",
-    "Historický",
-    "Športový",
-    "Vojnový"
-   ],
-   "runtime": "127 min"
-  },
-  {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Cesta mladého bojovníka",
-   "poster": "https://images.justwatch.com/poster/356325702/s332/cesta-mladeho-bojovnika.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/cesta-mladeho-bojovnika.jpg",
-   "description": "Keď sa Jake, vojak Navy SEAL zraní, stane sa mentorom pre hanblivého synovca Marca. Jake využije zásady vojenského výcviku, aby Marca naučil, ako sa stať mladým bojovníkom, než nastúpi na strednú školu.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
     "Komédia",
     "Dráma",
-    "Rodinný",
-    "Thriller"
+    "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "110 min"
   },
   {
    "id": "tt0073115",
@@ -242,22 +258,6 @@
     "Európsky"
    ],
    "runtime": "97 min"
-  },
-  {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
   }
  ]
 }

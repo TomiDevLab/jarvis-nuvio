@@ -119,23 +119,6 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt32358390",
-   "type": "movie",
-   "name": "The Cycle - Die Wiederkehr",
-   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
-   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Krimi",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -153,21 +136,19 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt3986820",
+   "id": "tt32358390",
    "type": "movie",
-   "name": "The Endless",
-   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
+   "name": "The Cycle - Die Wiederkehr",
+   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
-   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
-   "releaseInfo": "2017",
-   "imdbRating": 6.5,
+   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
+   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
    "genres": [
-    "Dráma",
-    "Fantasy",
+    "Krimi",
     "Horor",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
    "runtime": "111 min"
   },
@@ -205,6 +186,25 @@
     "Thriller"
    ],
    "runtime": "110 min"
+  },
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
+   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
+   "releaseInfo": "2017",
+   "imdbRating": 6.5,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt36586020",

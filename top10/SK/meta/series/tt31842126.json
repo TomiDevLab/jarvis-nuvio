@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "id": "tt31842126",
+  "type": "series",
+  "name": "The Good Daughter",
+  "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+  "description": "Sisters Samantha and Charlotte Quinn have spent the last 28 years trying to piece together the lives that were fractured by a single night of violence.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.6,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt31842126:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Lawyer Charlie Quinn finds herself at a school during a shooting, which resurfaces traumatic memories; Charlie's father, representing the accused, tasks her with finding the shooter's mom; Charlie takes Rusty home, then gets a frantic call."
+   },
+   {
+    "id": "tt31842126:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Sam Quinn heeds her father's plea to come home because her sister needs her; after a tense reunion, Sam covers Kelly Wilson's arraignment, but their meeting is interrupted by a fire alarm, leaving the mobility-impaired Sam in danger."
+   },
+   {
+    "id": "tt31842126:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Drawn into Kelly Wilson's case, Sam goes to the holler to talk to Kelly's mom; in the past, Charlie and Sam fight in New York City and become estranged; Sam masterfully handles Kelly's arraignment; Kelly makes a surprising revelation to Sam."
+   },
+   {
+    "id": "tt31842126:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Charlie and Sam investigate Kelly's past but end up fighting when she probes into her personal life again; on her way out of town, Sam has a good visit with Rusty, but sorrow plagues the Quinn family once more."
+   },
+   {
+    "id": "tt31842126:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Charlie finally tells Sam what really happened in the woods; while at the farmhouse searching for the Gamma photo, Sam discovers shocking evidence related to Zach Culpepper; the ominous sound of a vehicle evokes traumatic memories."
+   },
+   {
+    "id": "tt31842126:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Huck shows up at the farmhouse, where, after a heated conflict, he makes a staggering revelation; Charlie, Sam and Ben figure out what really happened at the school and find resolution with each other, Rusty and Pikeville."
+   }
+  ]
+ }
+}

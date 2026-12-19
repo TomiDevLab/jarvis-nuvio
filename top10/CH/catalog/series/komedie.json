@@ -70,6 +70,23 @@
    "runtime": "44 min"
   },
   {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Carl Hiaasen's Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "47 min"
+  },
+  {
    "id": "tt10986410",
    "type": "series",
    "name": "Ted Lasso",
@@ -102,23 +119,6 @@
     "Športový"
    ],
    "runtime": "33 min"
-  },
-  {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Carl Hiaasen's Bad Monkey",
-   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt13210838",
@@ -156,6 +156,75 @@
    "runtime": "38 min"
   },
   {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt37063558",
+   "type": "series",
+   "name": "R.J. Decker",
+   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
+   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -188,76 +257,6 @@
     "Komédia"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "21 min"
-  },
-  {
-   "id": "tt37063558",
-   "type": "series",
-   "name": "R.J. Decker",
-   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
-   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt2861424",
-   "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
-   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
   }
  ]
 }

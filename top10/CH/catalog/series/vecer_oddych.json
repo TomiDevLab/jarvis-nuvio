@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt10986410",
    "type": "series",
    "name": "Ted Lasso",
@@ -37,22 +18,23 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt2861424",
+   "id": "tt0388629",
    "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
    "imdbRating": 9,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Sci-Fi"
+    "Dráma",
+    "Fantasy"
    ],
-   "runtime": "22 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt2297757",
@@ -83,21 +65,6 @@
    "genres": [
     "Komédia",
     "Dráma"
-   ],
-   "runtime": "22 min"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": " Community",
-   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
-   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia"
    ],
    "runtime": "22 min"
   },
@@ -153,6 +120,21 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": " Community",
+   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
+   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt8690918",
@@ -222,6 +204,23 @@
     "Dráma"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt31710249",

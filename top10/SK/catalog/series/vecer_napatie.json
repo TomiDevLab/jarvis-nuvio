@@ -70,24 +70,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt1520211",
-   "type": "series",
-   "name": "Walking Dead",
-   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
-   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.1,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta von",
@@ -190,6 +172,23 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Pochybné okolnosti",
+   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "47 min"
   },
   {
    "id": "tt11218290",

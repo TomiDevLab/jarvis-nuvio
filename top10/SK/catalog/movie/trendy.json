@@ -52,38 +52,21 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "94 min"
+   "runtime": "155 min"
   },
   {
    "id": "tt18225078",
@@ -118,21 +101,38 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt7526136",
    "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
    "genres": [
     "Akčný",
     "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "155 min"
+   "runtime": "94 min"
   },
   {
    "id": "tt16995302",
@@ -170,22 +170,6 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -204,38 +188,53 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt37287335",
+   "id": "tt0097958",
    "type": "movie",
-   "name": "Posadnutosť",
-   "poster": "https://images.justwatch.com/poster/346330443/s332/obsession-2026.jpg",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
-   "description": "Bear je obyčajný mladý chalan, ktorého láska ku kolegyni Nikki je rovnako intenzívna ako jeho plachosť a neschopnosť pozvať ju na rande. Zúfalí ľudia robia zúfalé veci, a tak si Bear v pochybnom starožitníctve kúpi pofidérnu hračku, ktorá mu podľa návodu môže splniť jedno želanie. A to akékoľvek. Mladík o tom svojom nemusí dlho premýšľať. Chce, aby ho Nikki milovala. Výsledok sa dostaví prakticky okamžite. Nikki je do Beara zamilovaná. Vášnivo a šialene. Až tak šialene, že je to nebezpečné a Bearovi to začne prekážať. Najskôr trošku a potom už poriadne. Čím viac mu to prekáža, tým chladnejšie sú jeho city voči Nikki. Ale Nikki je doňho stále blázon. A ako blázon sa pre všetku tú milostnú nerovnováhu začína aj správať. Mierne vydesený Bear by rád svoje želanie reklamoval, lenže majiteľ obchodu, v ktorom „nástroj na želania“ kúpil, mu veľmi nepomôže – respektíve mu dá radu, ktorú nechcel počuť. Kúzlo želania môže ukončiť iba smrť, najlepšie tá jeho.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
    "genres": [
-    "Fantasy",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt1483013",
-   "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Sci-Fi",
+    "Komédia",
     "Európsky"
    ],
-   "runtime": "124 min"
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
   },
   {
    "id": "tt33071426",

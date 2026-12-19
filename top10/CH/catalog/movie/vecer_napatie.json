@@ -36,6 +36,24 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "151 min"
+  },
+  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Die Tribute von Panem - Catching Fire",
@@ -123,23 +141,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt12003946",
-   "type": "movie",
-   "name": "Violent Night",
-   "poster": "https://images.justwatch.com/poster/303339794/s332/Violent-Night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302258335/s1920/Violent-Night.jpg",
-   "description": "Als ein Team von Söldnern an Heiligabend in das Anwesen einer wohlhabenden Familie einbricht und alle darin als Geiseln nimmt, ist das Team nicht auf einen Überraschungskämpfer vorbereitet: Der Weihnachtsmann ist auf dem Gelände und will zeigen, warum dieser Nick kein Heiliger ist.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Thriller"
-   ],
-   "runtime": "112 min"
-  },
-  {
    "id": "tt26657236",
    "type": "movie",
    "name": "Backrooms",
@@ -155,6 +156,23 @@
     "Sci-Fi"
    ],
    "runtime": "111 min"
+  },
+  {
+   "id": "tt12003946",
+   "type": "movie",
+   "name": "Violent Night",
+   "poster": "https://images.justwatch.com/poster/303339794/s332/Violent-Night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/Violent-Night.jpg",
+   "description": "Als ein Team von Söldnern an Heiligabend in das Anwesen einer wohlhabenden Familie einbricht und alle darin als Geiseln nimmt, ist das Team nicht auf einen Überraschungskämpfer vorbereitet: Der Weihnachtsmann ist auf dem Gelände und will zeigen, warum dieser Nick kein Heiliger ist.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Thriller"
+   ],
+   "runtime": "112 min"
   },
   {
    "id": "tt32213169",
@@ -227,22 +245,6 @@
     "Sci-Fi"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt32357218",
-   "type": "movie",
-   "name": "Shelter",
-   "poster": "https://images.justwatch.com/poster/343792951/s332/shelter-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343722667/s1920/shelter-2026.jpg",
-   "description": "Der ehemalige Elite-Agent Michael Mason lebt auf einer schottischen Insel in völliger Isolation. Als eines Tages ein schwerer Sturm aufzieht und ein Boot kentert, rettet er ein Mädchen vor dem Ertrinken. Für den Bootsführer kommt jede Hilfe zu spät. Kurzerhand nimmt Michael Jessie bei sich auf und löst damit eine Kette unvorhergesehener Ereignisse aus: Sein Versteck wird entdeckt und von einem brutalen Squad-Team überfallen. Michael sieht sich gezwungen, seinen Zufluchtsort zu verlassen und in jene Welt zurückzukehren, der er für immer entkommen wollte. Um die Teenagerin in Sicherheit zu bringen, muss er sich den Dämonen seiner Vergangenheit stellen …",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Thriller"
-   ],
-   "runtime": "107 min"
   },
   {
    "id": "tt32261958",

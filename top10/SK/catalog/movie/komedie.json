@@ -70,24 +70,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt33071426",
-   "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt0099785",
    "type": "movie",
    "name": "Sám doma",
@@ -121,6 +103,40 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Cesta mladého bojovníka",
@@ -138,22 +154,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt0319343",
@@ -190,22 +190,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt32093575",
-   "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.8,
-   "genres": [
-    "Komédia",
-    "Horor"
-   ],
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -223,6 +207,22 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt32093575",
+   "type": "movie",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.8,
+   "genres": [
+    "Komédia",
+    "Horor"
+   ],
+   "runtime": "95 min"
   },
   {
    "id": "tt6611324",

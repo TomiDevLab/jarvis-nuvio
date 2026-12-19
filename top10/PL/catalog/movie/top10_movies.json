@@ -50,7 +50,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "145 min"
+   "runtime": "150 min"
   },
   {
    "id": "tt7526136",
@@ -104,6 +104,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Diuna",
+   "poster": "https://images.justwatch.com/poster/306885835/s332/diuna-2021.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/diuna-2021.jpg",
+   "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
    "id": "tt36413910",
    "type": "movie",
    "name": "The Mosquito Bowl",
@@ -120,23 +137,6 @@
     "Vojnový"
    ],
    "runtime": "127 min"
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Diuna",
-   "poster": "https://images.justwatch.com/poster/306885835/s332/diuna-2021.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/diuna-2021.jpg",
-   "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
   },
   {
    "id": "tt37287335",

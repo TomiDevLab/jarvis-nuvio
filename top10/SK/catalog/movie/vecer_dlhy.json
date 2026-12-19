@@ -62,6 +62,7 @@
    "releaseInfo": "2010",
    "imdbRating": 8.2,
    "genres": [
+    "Krimi",
     "Thriller"
    ],
    "runtime": "138 min"
@@ -169,6 +170,22 @@
     "Sci-Fi"
    ],
    "runtime": "142 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
   },
   {
    "id": "tt0457939",

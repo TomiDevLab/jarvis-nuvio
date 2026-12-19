@@ -53,23 +53,21 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt26743210",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Drachenzähmen leicht gemacht",
-   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
-   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
+    "Animovaný",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "125 min"
+   "runtime": "76 min"
   },
   {
    "id": "tt4772188",
@@ -106,6 +104,25 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "125 min"
+  },
+  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Schöne Bescherung",
@@ -132,32 +149,13 @@
    "releaseInfo": "2026",
    "imdbRating": 7.2,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
     "Rodinný"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt3416532",
-   "type": "movie",
-   "name": "Sieben Minuten nach Mitternacht",
-   "poster": "https://images.justwatch.com/poster/147879516/s332/Sieben-Minuten-nach-Mitternacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337762948/s1920/Sieben-Minuten-nach-Mitternacht.jpg",
-   "description": "Der kleine Conor lebt bei seiner kranken Mutter Elizabeth und fühlt sich in der Schule alles andere als wohl – einige Kinder hänseln Conor, andere behandeln ihn wegen der Krankheit seiner Mama wie ein rohes Ei. Und auch zu Hause scheint sich alles nur noch weiter zu verschlimmern, vor allem wenn Conor bei seiner strengen Großmutter sein muss. Als wäre dies alles nicht schon aufwühlend genug, hat Conor obendrein immer wieder Alpträume, in denen er an den drohenden Tod seiner Mutter erinnert und die alte Eibe vor dem Fenster lebendig wird, sich plötzlich in ein knorriges Monster verwandelt. Das unheimliche Wesen zerstört die Umgebung – und erzählt Conor, worin der Unterschied besteht zwischen Realität und Märchen…",
-   "releaseInfo": "2016",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "108 min"
   },
   {
    "id": "tt5133572",

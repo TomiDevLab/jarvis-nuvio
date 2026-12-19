@@ -145,6 +145,24 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt2951788",
+   "type": "series",
+   "name": "Death Comes to Pemberley",
+   "poster": "https://images.justwatch.com/poster/354996020/s332/death-comes-to-pemberley.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/332253174/s1920/death-comes-to-pemberley.jpg",
+   "description": "A British television drama based on P. D. James' novel of the same name, a murder mystery sequel to Jane Austen's Pride and Prejudice. Six years after the union of Elizabeth Bennet and Mr. Darcy, Lydia Wickham barges into Pemberley screaming that her husband has been murdered.",
+   "releaseInfo": "2013",
+   "imdbRating": 7.1,
+   "genres": [
+    "Dráma",
+    "Thriller",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "60 min"
+  },
+  {
    "id": "tt0384766",
    "type": "series",
    "name": "Rím",
@@ -164,6 +182,22 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt4082744",
+   "type": "series",
+   "name": "Lovci pokladov",
+   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
+   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
+   "releaseInfo": "2014",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "29 min"
+  },
+  {
    "id": "tt6468322",
    "type": "series",
    "name": "Dom z papiera",
@@ -181,24 +215,6 @@
     "Európsky"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt2951788",
-   "type": "series",
-   "name": "Death Comes to Pemberley",
-   "poster": "https://images.justwatch.com/poster/354996020/s332/death-comes-to-pemberley.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/332253174/s1920/death-comes-to-pemberley.jpg",
-   "description": "A British television drama based on P. D. James' novel of the same name, a murder mystery sequel to Jane Austen's Pride and Prejudice. Six years after the union of Elizabeth Bennet and Mr. Darcy, Lydia Wickham barges into Pemberley screaming that her husband has been murdered.",
-   "releaseInfo": "2013",
-   "imdbRating": 7.1,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "60 min"
   },
   {
    "id": "tt1606375",
@@ -237,39 +253,21 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt4179452",
+   "id": "tt0096657",
    "type": "series",
-   "name": "Posledné kráľovstvo",
-   "poster": "https://images.justwatch.com/poster/267592574/s332/the-last-kingdom.jpg",
+   "name": "Mr. Bean",
+   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/9206595/s1920/the-last-kingdom.jpg",
-   "description": "V roku 872, keď veľa kráľovstiev na mieste dnešného Anglicka padlo do rúk Vikingov, veľké kráľovstvo Wessex zostalo samotné vo odpore pod velením kráľa Alfréda Veľkého. Uhtred, syn saského šľachtica, sa stane vďaka Vikingom sirotou a tí ho následne unesú a vychovajú medzi sebou. Donútený vybrať si medzi krajinou svojho pôvodu a ľuďmi, ktorí ho vychovali, jeho lojalita je večne testovaná.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "55 min"
-  },
-  {
-   "id": "tt4082744",
-   "type": "series",
-   "name": "Lovci pokladov",
-   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
-   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-   "releaseInfo": "2014",
+   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
+   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
+   "releaseInfo": "1990",
    "imdbRating": 8.6,
    "genres": [
     "Komédia",
+    "Rodinný",
     "Európsky"
    ],
-   "runtime": "29 min"
+   "runtime": "22 min"
   }
  ]
 }

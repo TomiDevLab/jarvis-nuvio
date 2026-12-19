@@ -123,21 +123,23 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0307987",
+   "id": "tt32565993",
    "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
+   "name": "Ovce na stope",
+   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
+   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
-    "Krimi",
-    "Dráma"
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "92 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt0338348",

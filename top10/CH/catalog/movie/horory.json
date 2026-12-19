@@ -69,6 +69,22 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt5040012",
+   "type": "movie",
+   "name": "Nosferatu - Der Untote",
+   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
+   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.1,
+   "genres": [
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "133 min"
+  },
+  {
    "id": "tt23289160",
    "type": "movie",
    "name": "Godzilla Minus One",
@@ -87,20 +103,21 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt5040012",
+   "id": "tt34890576",
    "type": "movie",
-   "name": "Nosferatu - Der Untote",
-   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
+   "name": "Clayface",
+   "poster": "https://images.justwatch.com/poster/356243373/s332/clayface.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
-   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/344565168/s1920/clayface.jpg",
+   "description": "Diese Hollywood-Horrorgeschichte handelt von einem B-Movie-Schauspieler, der sich eine Substanz injiziert, um relevant zu bleiben. Doch er muss feststellen, dass er dadurch sein Gesicht und seinen Körper beliebig verändern kann und zu einem wandelnden Klumpen Lehm wird.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
-    "Fantasy",
-    "Horor"
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "133 min"
+   "runtime": "108 min"
   },
   {
    "id": "tt16300962",
@@ -117,23 +134,6 @@
     "Thriller"
    ],
    "runtime": "99 min"
-  },
-  {
-   "id": "tt34890576",
-   "type": "movie",
-   "name": "Clayface",
-   "poster": "https://images.justwatch.com/poster/356243373/s332/clayface.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344565168/s1920/clayface.jpg",
-   "description": "Diese Hollywood-Horrorgeschichte handelt von einem B-Movie-Schauspieler, der sich eine Substanz injiziert, um relevant zu bleiben. Doch er muss feststellen, dass er dadurch sein Gesicht und seinen Körper beliebig verändern kann und zu einem wandelnden Klumpen Lehm wird.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "108 min"
   },
   {
    "id": "tt32358390",
@@ -188,25 +188,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt3986820",
-   "type": "movie",
-   "name": "The Endless",
-   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
-   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
-   "releaseInfo": "2017",
-   "imdbRating": 6.5,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt36586020",
    "type": "movie",
    "name": "Other Mommy",
@@ -228,7 +209,7 @@
    "name": "Eden Lake",
    "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313454190/s1920/Eden-Lake.jpg",
+   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
    "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
    "releaseInfo": "2008",
    "imdbRating": 6.7,
@@ -237,6 +218,25 @@
     "Thriller"
    ],
    "runtime": "91 min"
+  },
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
+   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
+   "releaseInfo": "2017",
+   "imdbRating": 6.5,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt8036976",
@@ -249,7 +249,6 @@
    "releaseInfo": "2026",
    "imdbRating": 6.7,
    "genres": [
-    "Komédia",
     "Horor",
     "Thriller"
    ],

@@ -17,23 +17,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt1483013",
-   "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "124 min"
-  },
-  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -51,6 +34,23 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt1483013",
+   "type": "movie",
+   "name": "Oblivion: Nevedomí",
+   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
+   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
+   "releaseInfo": "2013",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "124 min"
+  },
+  {
    "id": "tt0073115",
    "type": "movie",
    "name": "Príbeh dievčaťa O",
@@ -65,24 +65,6 @@
     "Európsky"
    ],
    "runtime": "97 min"
-  },
-  {
-   "id": "tt2872732",
-   "type": "movie",
-   "name": "Lucy",
-   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
-   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
-   "releaseInfo": "2014",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "90 min"
   },
   {
    "id": "tt2709692",
@@ -105,22 +87,39 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0018192",
+   "id": "tt2872732",
    "type": "movie",
-   "name": "Napoleon",
-   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
+   "name": "Lucy",
+   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
-   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
-   "releaseInfo": "1927",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
+   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
+   "releaseInfo": "2014",
+   "imdbRating": 6.4,
    "genres": [
-    "Dráma",
-    "Historický",
-    "Vojnový",
+    "Akčný",
+    "Thriller",
+    "Sci-Fi",
     "Európsky"
    ],
-   "runtime": "332 min"
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt1186367",
+   "type": "movie",
+   "name": "Nindža zabijak",
+   "poster": "https://images.justwatch.com/poster/259216524/s332/nindza-zabijak.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339008039/s1920/nindza-zabijak.jpg",
+   "description": "Raizo je jedným z najnebezpečnejších svetových zabijakov a ako dieťa unesený a vychovaný klanom Ozunu. V momente, keď je jeho priateľ popravený samotným klanom, Raizo utečie do neznáma. Neskôr sa však hľadajúci pomstu znovu objaví. Medzitým agentka Mika Coretti, vyšetrujúca platby vedúce k politickým vraždám, zistí ich spojitosť s klanom Ozunu. Neuposlúchne svojho nadriadeného Ryana Maslowa a nahliadne do utajených spisov agentúry aby zistila viac. Klan sa dozvie o vyšetrovaní ale pri pokuse o jej vraždu sa objaví Raizo a zachráni ju. Ukrytí v Európe musia obaja vymyslieť plán ako klan Ozunu zničiť.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "99 min"
   },
   {
    "id": "tt1951266",
@@ -141,40 +140,6 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt3166500",
-   "type": "movie",
-   "name": "Homesick",
-   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
-   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
-   "releaseInfo": "2015",
-   "imdbRating": 5.6,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt10886166",
-   "type": "movie",
-   "name": "365 dní",
-   "poster": "https://images.justwatch.com/poster/188677401/s332/365-dni.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330781237/s1920/365-dni.jpg",
-   "description": "Lauru Biel je úspešná hotelová manažérka, ktorej manžel ale sedí do noci pri počítači a jej nezostáva nič iné, než si vybrať ten správny vibrátor. Na dovolenke na Sicílii ju ale zbadá mladý gangster Massimo Torricelli, ktorému nedávno zastrelili otca (dosť krvavo a pred očami). Massimo sa do Laury zamiluje, unesie ju a oznámi ju, že ju bude 365 dní držať v luxusnej vile, kým sa do neho nezamiluje.",
-   "releaseInfo": "2020",
-   "imdbRating": 3.3,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "114 min"
-  },
-  {
    "id": "tt1067106",
    "type": "movie",
    "name": "Vianočná koleda",
@@ -193,6 +158,40 @@
     "Európsky"
    ],
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0018192",
+   "type": "movie",
+   "name": "Napoleon",
+   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
+   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
+   "releaseInfo": "1927",
+   "imdbRating": 8.2,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "332 min"
+  },
+  {
+   "id": "tt3166500",
+   "type": "movie",
+   "name": "Homesick",
+   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
+   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
+   "releaseInfo": "2015",
+   "imdbRating": 5.6,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt0085334",
@@ -232,21 +231,23 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt0211915",
+   "id": "tt0096061",
    "type": "movie",
-   "name": "Amélia z Montmartru",
-   "poster": "https://images.justwatch.com/poster/304085621/s332/amelia-z-montmartru.jpg",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309118014/s1920/amelia-z-montmartru.jpg",
-   "description": "Amélia žije v parížskej štvrti Montmartre, ktorá je svetom sama pre seba. Je čašníčkou v miestnom bistre, nakupuje u miestneho zeleninára, zdraví susedov ako v malom meste. V jej živote sa nikdy neudialo nič zvláštneho, až na matkinu kurióznu smrť, nad ktorou Améliin otec stále trúchli. Amélia by asi ostala zmierená so svojim osamelým údelom, keby jedného dňa neobjavila v svojom byte ukrytý poklad v podobe starej krabice s pamiatkami na detstvo bývalého nájomníka.",
-   "releaseInfo": "2001",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
    "genres": [
     "Komédia",
+    "Dráma",
+    "Fantasy",
     "Romantický",
     "Európsky"
    ],
-   "runtime": "122 min"
+   "runtime": "101 min"
   },
   {
    "id": "tt2194499",

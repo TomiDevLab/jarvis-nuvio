@@ -106,7 +106,8 @@
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Rodinný"
+    "Rodinný",
+    "Thriller"
    ],
    "runtime": "109 min"
   },
@@ -149,6 +150,27 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt28650488",
    "type": "movie",
    "name": "Super Mario Galaktický film",
@@ -159,6 +181,7 @@
    "releaseInfo": "2026",
    "imdbRating": 6.2,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
@@ -188,25 +211,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt9362722",
-   "type": "movie",
-   "name": "Spider-Man: Cez paralelné svety",
-   "poster": "https://images.justwatch.com/poster/322426648/s332/spider-man-cez-paralelne-svety.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/306891335/s1920/spider-man-cez-paralelne-svety.jpg",
-   "description": "Miles Morales sa vracia s ďalšou kapitolou oskarovej pavúčej ságy, Spider-Man: Cez paralelné svety. Po opätovnom stretnutí s Gwen Stacy je Spider-Man z priateľskej brooklynskej štvrte katapultovaný cez Multiverzum, kde sa stretáva s tímom Spider-ľudí, ktorých úlohou je ochrániť jeho existenciu. Keď sa však hrdinovia sporia, ako si poradiť s novou hrozbou, Miles sa ocitne v súboji s ostatnými Pavúkmi a musí prehodnotiť, čo znamená byť hrdinom, aby mohol zachrániť ľudí, ktorých miluje najviac.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "140 min"
-  },
-  {
    "id": "tt0064349",
    "type": "movie",
    "name": "Frosty the Snowman",
@@ -224,6 +228,25 @@
     "Rodinný"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt9362722",
+   "type": "movie",
+   "name": "Spider-Man: Cez paralelné svety",
+   "poster": "https://images.justwatch.com/poster/322426648/s332/spider-man-cez-paralelne-svety.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/306891335/s1920/spider-man-cez-paralelne-svety.jpg",
+   "description": "Miles Morales sa vracia s ďalšou kapitolou oskarovej pavúčej ságy, Spider-Man: Cez paralelné svety. Po opätovnom stretnutí s Gwen Stacy je Spider-Man z priateľskej brooklynskej štvrte katapultovaný cez Multiverzum, kde sa stretáva s tímom Spider-ľudí, ktorých úlohou je ochrániť jeho existenciu. Keď sa však hrdinovia sporia, ako si poradiť s novou hrozbou, Miles sa ocitne v súboji s ostatnými Pavúkmi a musí prehodnotiť, čo znamená byť hrdinom, aby mohol zachrániť ľudí, ktorých miluje najviac.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "140 min"
   },
   {
    "id": "tt3566834",
@@ -245,42 +268,21 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0327597",
+   "id": "tt0388473",
    "type": "movie",
-   "name": "Koralína a svet za tajnými dverami",
-   "poster": "https://images.justwatch.com/poster/279313986/s332/koralina-a-svet-za-tajnymi-dverami.jpg",
+   "name": "Tokyo Godfathers",
+   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/803378/s1920/koralina-a-svet-za-tajnymi-dverami.jpg",
-   "description": "Jedenásťročná Koralína Jonesová je zvedavé a neposedné dievča v začínajúcej puberte. O to bolestnejšie na ňu dolieha, že sa odsťahovala z mesta, plného života do barabizne kdesi v „pustoprázdne“, kde na ňu rodičia nemajú čas a jediným vrstovníkom je Wybie, chalan, z ktorého sa vykľula veľká otrava. Možnosť povyrazenia si nemožno očakávať ani od Koralíniných susedov, ktorými sú dve herečky vo výslužbe a bývalý ruský cirkusant pán Bobinsky. Koralína by sa asi čoskoro zhrýzla nudou, keby v jednej z miestností neobjavila tajné dvere. Za nimi čaká prekvapenie.Alternatívny svet, ktorý sa na prvý pohľad podobá tomu reálnemu, ale na druhý už úplne iný – lepší. Jej alternatívni rodičia sa jej venujú, alternatívny Wybie nie je ani trochu otravný a zo susedov sa stali najzábavnejší ľudia pod slnkom. Koralínu dokonca napadne, či by jej v tejto dokonalejšej verzii existencie nebolo lepšie. Nebolo, čo sa jej neustále snaží naznačovať hovoriaci kocúr. Keď ho konečne poslúchne, je už neskoro.",
-   "releaseInfo": "2009",
+   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
+   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+   "releaseInfo": "2003",
    "imdbRating": 7.8,
    "genres": [
     "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Rodinný"
+    "Komédia",
+    "Dráma"
    ],
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt4633694",
-   "type": "movie",
-   "name": "Spider-man: Paralelné svety",
-   "poster": "https://images.justwatch.com/poster/292697527/s332/spider-man-paralelne-svety.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/98185184/s1920/spider-man-paralelne-svety.jpg",
-   "description": "Nosiť modro-červenú masku nikdy nebolo nebezpečnejšie! Po tom, čo tínedžera Milesa Moralesa pohryzne rádioaktívny pavúk, musí sa naučiť, ako sa stať Spider-Manom. Pomôže mu v tom Peter Parker a ďalší pavúčí hrdinovia, ktorých diabolský Kingpin preniesol z iných dimenzií. Podarí sa im Kingpina zastaviť skôr, než Brooklyn zhltne čierna diera?",
-   "releaseInfo": "2018",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "117 min"
+   "runtime": "92 min"
   }
  ]
 }

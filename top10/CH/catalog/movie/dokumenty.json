@@ -80,7 +80,23 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0486576",
+   "id": "tt39453404",
+   "type": "movie",
+   "name": "Schumacher ’94 – Die Geburt einer Legende",
+   "poster": "https://images.justwatch.com/poster/355161511/s332/schumacher-94-die-geburt-einer-legende.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354130411/s1920/schumacher-94-die-geburt-einer-legende.jpg",
+   "description": "1994 wird Michael Schumacher zum ersten Mal Formel-1-Weltmeister. Doch zwischen seinem Auftakt-Sieg in Brasilien und dem Titelgewinn in Australien liegt eine der dramatischsten Saisons der Rennsport-Geschichte. Der erst 25-jährige Michael und seine Freundin und spätere Ehefrau Corinna erleben grandiose Siege, Manipulationsvorwürfe und einschneidende Ereignisse wie die tödlichen Unfälle von Ayrton Senna und Roland Ratzenberger. Mitten in der Saison drohen sie plötzlich alles zu verlieren. Gleichzeitig erfasst eine regelrechte „Schumi Mania“ Deutschland.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny",
+    "Športový"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt33398387",
    "type": "movie",
    "name": "Fantastic Four - Rise of the Silver Surfer",
    "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
@@ -98,40 +114,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt31723358",
-   "type": "movie",
-   "name": "Sag mir, was du willst",
-   "poster": "https://images.justwatch.com/poster/343976222/s332/pideme-lo-que-quieras.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322293658/s1920/pideme-lo-que-quieras.jpg",
-   "description": "Sie ist jung, ehrgeizig und hat ihr Leben fest im Griff – bis sie eines Tages mit einem charmanten Geschäftsmann im Aufzug steckenbleibt. Er ist nicht nur attraktiv und reich, sondern auch ihr neuer Vorgesetzter. Zwischen ihnen entfacht sofort ein unwiderstehliches Knistern. Was als sinnliches Abenteuer beginnt, führt sie schon bald in eine Welt, in der keine Grenzen zu existieren scheinen. Doch je tiefer sie in diese betörende Sphäre eintaucht, desto riskanter wird das Spiel. Die leidenschaftliche Beziehung droht schließlich nicht nur ihren Ruf zu ruinieren, sondern auch ihr bisher geordnetes Leben völlig aus der Bahn zu werfen.",
-   "releaseInfo": "2024",
-   "imdbRating": 4.1,
-   "genres": [
-    "Dokumentárny",
-    "Dráma",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "114 min"
-  },
-  {
-   "id": "tt39453404",
-   "type": "movie",
-   "name": "Schumacher ’94 – Die Geburt einer Legende",
-   "poster": "https://images.justwatch.com/poster/355161511/s332/schumacher-94-die-geburt-einer-legende.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354130411/s1920/schumacher-94-die-geburt-einer-legende.jpg",
-   "description": "1994 wird Michael Schumacher zum ersten Mal Formel-1-Weltmeister. Doch zwischen seinem Auftakt-Sieg in Brasilien und dem Titelgewinn in Australien liegt eine der dramatischsten Saisons der Rennsport-Geschichte. Der erst 25-jährige Michael und seine Freundin und spätere Ehefrau Corinna erleben grandiose Siege, Manipulationsvorwürfe und einschneidende Ereignisse wie die tödlichen Unfälle von Ayrton Senna und Roland Ratzenberger. Mitten in der Saison drohen sie plötzlich alles zu verlieren. Gleichzeitig erfasst eine regelrechte „Schumi Mania“ Deutschland.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dokumentárny",
-    "Športový"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt46060457",
    "type": "movie",
    "name": "The Swan: Behind the Mirror",
@@ -145,6 +127,36 @@
     "Dokumentárny"
    ],
    "runtime": "100 min"
+  },
+  {
+   "id": "tt43509005",
+   "type": "movie",
+   "name": "Was haben wir gelacht",
+   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
+   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt36957857",
+   "type": "movie",
+   "name": "Jean-Michel Basquiat",
+   "poster": "https://images.justwatch.com/poster/357132966/s332/jean-michel-basquiat.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344745083/s1920/jean-michel-basquiat.jpg",
+   "description": "„Mein Bruder war sehr herzlich, flexibel und sehr direkt.“ Künstler Jean-Michel Basquiats Familie und Freund*innen erinnern sich an den aufrichtigen Mann hinter der Legende.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.9,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "95 min"
   },
   {
    "id": "tt1152758",
@@ -164,21 +176,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt43509005",
-   "type": "movie",
-   "name": "Was haben wir gelacht",
-   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
-   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt5773986",
    "type": "movie",
    "name": "Studio 54 - Die legendärste Disco aller Zeiten",
@@ -196,36 +193,22 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt30843675",
+   "id": "tt31723358",
    "type": "movie",
-   "name": "DIG! XX",
-   "poster": "https://images.justwatch.com/poster/337549327/s332/dig-xx.jpg",
+   "name": "Sag mir, was du willst",
+   "poster": "https://images.justwatch.com/poster/343976222/s332/pideme-lo-que-quieras.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331825730/s1920/dig-xx.jpg",
-   "description": "Zwei Rockbands, The Dandy Warhols und The Brian Jonestown Massacre, begegnen Ruhm, Freundschaft und erbitterter Rivalität auf einer rauen Reise durch die Musikindustrie. Der Schnitt zum 20-jährigen Jubiläum bietet frisches Filmmaterial und neue Perspektiven.",
+   "background": "https://images.justwatch.com/backdrop/322293658/s1920/pideme-lo-que-quieras.jpg",
+   "description": "Sie ist jung, ehrgeizig und hat ihr Leben fest im Griff – bis sie eines Tages mit einem charmanten Geschäftsmann im Aufzug steckenbleibt. Er ist nicht nur attraktiv und reich, sondern auch ihr neuer Vorgesetzter. Zwischen ihnen entfacht sofort ein unwiderstehliches Knistern. Was als sinnliches Abenteuer beginnt, führt sie schon bald in eine Welt, in der keine Grenzen zu existieren scheinen. Doch je tiefer sie in diese betörende Sphäre eintaucht, desto riskanter wird das Spiel. Die leidenschaftliche Beziehung droht schließlich nicht nur ihren Ruf zu ruinieren, sondern auch ihr bisher geordnetes Leben völlig aus der Bahn zu werfen.",
    "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "146 min"
-  },
-  {
-   "id": "tt0067411",
-   "type": "movie",
-   "name": "McCabe & Mrs. Miller",
-   "poster": "https://images.justwatch.com/poster/341930105/s332/McCabe-und-Mrs-Miller.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8736396/s1920/McCabe-und-Mrs-Miller.jpg",
-   "description": "Eigentlich hätte Presbytarian Church immer ein langweiliges Nest bleiben können. Wenn nicht eines Tages Mc Cabe aufgetaucht wäre. Ein Glücksritter, dessen Geschäfte einen Strudel von Ereignissen hervorrufen. Denn sein erfolgreiches Bordell bringt Neider auf den Plan. Auch die Liebe zu der Hure Constance Miller kann ihm nicht mehr helfen. Denn Mc Cabe ist ein Dickkopf. Und Dickköpfe sieht man hier nicht gern. So beginnt eine harte, erbarmungslose Menschenjagd.",
-   "releaseInfo": "1971",
-   "imdbRating": 7.6,
+   "imdbRating": 4.1,
    "genres": [
     "Dokumentárny",
     "Dráma",
-    "Western"
+    "Thriller",
+    "Romantický"
    ],
-   "runtime": "120 min"
+   "runtime": "114 min"
   }
  ]
 }

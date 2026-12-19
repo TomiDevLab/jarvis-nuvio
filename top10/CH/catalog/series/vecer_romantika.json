@@ -17,23 +17,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt35495073",
-   "type": "series",
-   "name": " Heated Rivalry",
-   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
-   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
-   ],
-   "runtime": "49 min"
-  },
-  {
    "id": "tt1442437",
    "type": "series",
    "name": "Modern Family",
@@ -49,6 +32,23 @@
     "Romantický"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt35495073",
+   "type": "series",
+   "name": " Heated Rivalry",
+   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
+   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Športový"
+   ],
+   "runtime": "49 min"
   },
   {
    "id": "tt39201866",

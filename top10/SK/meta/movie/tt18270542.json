@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "id": "tt18270542",
+  "type": "movie",
+  "name": "Ray Gunn",
+  "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+  "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.6,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Komédia",
+   "Krimi",
+   "Rodinný",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "119 min"
+ }
+}

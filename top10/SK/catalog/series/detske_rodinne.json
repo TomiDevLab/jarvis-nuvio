@@ -20,23 +20,20 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt1695360",
+   "id": "tt5421602",
    "type": "series",
-   "name": "Legenda Korra",
-   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
+   "name": "Anna zo Zeleného domu",
+   "poster": "https://images.justwatch.com/poster/8171422/s332/anna-zo-zeleneho-domu.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
-   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
-   "releaseInfo": "2012",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/148762364/s1920/anna-zo-zeleneho-domu.jpg",
+   "description": "Matthew a Marilla sú osamelí súrodenci, ktorí nikdy nemali svoje rodiny. Bývajú v Zelenom dome, vo svojom rodinnom sídle na Ostrove princa Eduarda, v mestečku Avonlea.  Vzhľadom na to, že je farma veľká a zišla by sa im občas nejaká pomoc, rozhodnú sa, že si zo sirotinca zoberú chlapčeka. Keď sa Matthew vyberie vyzdvihnúť chlapca na železničnú stanicu, namiesto neho nájde rozkošné, utárané dievčatko s nezvyčajným zmyslom nadchnúť sa pre všetko. Aj napriek tomu, že Anna Shirleyová prišla do Zeleného domu omylom, okúzli svojou nekonečnou energiou a entuziazmom Marillu a Matthewa natoľko, že sa rozhodnú prijať ju za svoju.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.6,
    "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Dráma",
+    "Rodinný"
    ],
-   "runtime": "23 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt2580046",
@@ -102,20 +99,23 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt5421602",
+   "id": "tt1695360",
    "type": "series",
-   "name": "Anna zo Zeleného domu",
-   "poster": "https://images.justwatch.com/poster/8171422/s332/anna-zo-zeleneho-domu.jpg",
+   "name": "Legenda Korra",
+   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/148762364/s1920/anna-zo-zeleneho-domu.jpg",
-   "description": "Matthew a Marilla sú osamelí súrodenci, ktorí nikdy nemali svoje rodiny. Bývajú v Zelenom dome, vo svojom rodinnom sídle na Ostrove princa Eduarda, v mestečku Avonlea.  Vzhľadom na to, že je farma veľká a zišla by sa im občas nejaká pomoc, rozhodnú sa, že si zo sirotinca zoberú chlapčeka. Keď sa Matthew vyberie vyzdvihnúť chlapca na železničnú stanicu, namiesto neho nájde rozkošné, utárané dievčatko s nezvyčajným zmyslom nadchnúť sa pre všetko. Aj napriek tomu, že Anna Shirleyová prišla do Zeleného domu omylom, okúzli svojou nekonečnou energiou a entuziazmom Marillu a Matthewa natoľko, že sa rozhodnú prijať ju za svoju.",
-   "releaseInfo": "2017",
-   "imdbRating": 8.6,
+   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
+   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
+   "releaseInfo": "2012",
+   "imdbRating": 8.3,
    "genres": [
-    "Dráma",
-    "Rodinný"
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "46 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt0206512",
@@ -207,6 +207,23 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt1094229",
+   "type": "series",
+   "name": "Heartland",
+   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
+   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt7678620",
    "type": "series",
    "name": "Bluey",
@@ -240,23 +257,6 @@
     "Romantický"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt0212671",
-   "type": "series",
-   "name": "Malcolm in the Middle",
-   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
-   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
-   "releaseInfo": "2000",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "23 min"
   }
  ]
 }

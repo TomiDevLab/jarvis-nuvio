@@ -52,38 +52,21 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "94 min"
+   "runtime": "155 min"
   },
   {
    "id": "tt18225078",
@@ -118,21 +101,38 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt7526136",
    "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
    "genres": [
     "Akčný",
     "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "155 min"
+   "runtime": "94 min"
   },
   {
    "id": "tt16995302",

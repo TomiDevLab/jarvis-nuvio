@@ -24,7 +24,7 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/avengers-the-kang-dynasty.jpg",
    "description": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7,
    "genres": [
     "Akčný",
     "Thriller",
@@ -81,7 +81,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "145 min"
+   "runtime": "150 min"
   },
   {
    "id": "tt35538033",
@@ -119,22 +119,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt28498219",
-   "type": "movie",
-   "name": "Matchbox",
-   "poster": "https://images.justwatch.com/poster/354573347/s332/matchbox.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355394177/s1920/matchbox.jpg",
-   "description": "Amikor a volt gyermekkori barátok újra találkoznak, váratlanul éles fordulattal egy veszélyes nemzetközi összeesküvésbe csöppennek, és meg kell menteniük a világot.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "127 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "A vadon szíve",
@@ -152,21 +136,39 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt32261958",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "Verity",
-   "poster": "https://images.justwatch.com/poster/345873745/s332/verity.jpg",
+   "name": "Zsákos",
+   "poster": "https://images.justwatch.com/poster/356486780/s332/zsakos.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322187680/s1920/verity.jpg",
-   "description": "Lowen Ashleigh író megélhetési nehézégekkel szembesül, ezért igent mond egy állásajánlatra, amely élete nagy lehetőségének bizonyul. Jeremy Crawford - a bestsellerszerző Verity Crawford férje - felbéreli őt, ugyanis felesége egy rejtélyes baleset következtében félbehagyta műveit. A férj Ashleigh-re bízná a befejezést, ám ahogy az író megérkezik a birtokra és munkához lát, egy félkész kéziratot talál, melyből kiderül egy családi titok. Ashleigh feladata rájönni, hogy Verity írásai a fantázia szüleményei, vagy baljós előrejelzések.",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/zsakos.jpg",
+   "description": "Amikor egy bosszút forraló manó ellopja a Mikulás híres piros zsákját, hirtelen veszélybe kerül a karácsony. Vészesen közeleg az év legfontosabb éjszakája, ezért a Mikulás felbérel egy tolvajt a virgácslistáról, aki gyorsan összeverbuvál egy simlis alakokból álló bandát. A manók és a rénszarvasok segítségével életük legfurcsább rablására készülnek.",
    "releaseInfo": "2026",
-   "imdbRating": 6,
+   "imdbRating": 5.6,
    "genres": [
+    "Akčný",
+    "Komédia",
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "117 min"
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt28498219",
+   "type": "movie",
+   "name": "Matchbox",
+   "poster": "https://images.justwatch.com/poster/354573347/s332/matchbox.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355394177/s1920/matchbox.jpg",
+   "description": "Amikor a volt gyermekkori barátok újra találkoznak, váratlanul éles fordulattal egy veszélyes nemzetközi összeesküvésbe csöppennek, és meg kell menteniük a világot.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "127 min"
   }
  ]
 }

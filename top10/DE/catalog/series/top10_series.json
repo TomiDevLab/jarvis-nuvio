@@ -124,22 +124,23 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt7587890",
+   "id": "tt0348913",
    "type": "series",
-   "name": "The Rookie",
-   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
+   "name": "Dead Like Me - So gut wie tot",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/Dead-Like-Me.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
-   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
-   "releaseInfo": "2018",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/Dead-Like-Me.jpg",
+   "description": "Nach dem ihr Stammlokal abgebrannt ist, bekommen Georgia und ihre Kollegen einen neuen Boss. Dieser nimmt es mit den Seelensammler-Regeln nicht so genau, was sich bald auf das Team abfärbt. Während ihre Freunde zum Opfer ihrer Wünsche für Geld, Erfolg und Ruhm werden, bricht Georgia eine andere Regel. Sie enthüllt ihre wahre Identität ihrer jüngeren Schwester.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.1,
    "genres": [
-    "Akčný",
     "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "43 min"
+   "runtime": "45 min"
   },
   {
    "id": "tt33043892",
@@ -159,21 +160,21 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt8014982",
+   "id": "tt16358384",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "name": "Tulsa King",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
+   "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Akčný",
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "55 min"
+   "runtime": "40 min"
   }
  ]
 }

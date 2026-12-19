@@ -117,23 +117,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -169,6 +152,44 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "Grinch",
+   "poster": "https://images.justwatch.com/poster/105876650/s332/grinch-2018.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/51155658/s1920/grinch-2018.jpg",
+   "description": "Grinch je večne namosúrený zelený chlpáč, ktorému celkom vyhovuje samotárstvo v jaskyni, kde sa necháva obskakovať svojím psom Maxom. Do civilizácie vychádza len v tých najnutnejších prípadoch, napríklad keď jeho chladnička a komora začnú zívať prázdnotou. Háčik je v tom, že v mestečku, kam za nákupmi vyráža, žijú samí nechutne pozitívni obyvatelia, ktorí sú tím nadšenejší a dychtivejší, čím viac sa blíži Štedrý deň. Keď sa potom ešte dopočuje, že tohtoročné vianočné sviatky by mali byť trikrát opulentnejšie ako po iné roky, rozhodne sa to celé zaraziť a vianočnú atmosféru ľuďom ukradnúť doslova z pred nosa. Ale aj ten, kto počíta doslova so všetkým, sa môže raz prepočítať. V mestečku žije dievčatko Cindy, ktorá sa rozhodla nastražiť na Santu pascu, len aby ho mohla poprosiť o nejaký výnimočný darček pre upracovanú mamičku. Prvé stretnutie Grincha a Cindy bude trošku bolieť, ale obom veľmi nečakane zmení život.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.4,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt27681354",
+   "type": "movie",
+   "name": "Šedá zóna",
+   "poster": "https://images.justwatch.com/poster/346330435/s332/untitled-guy-ritchie-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335775898/s1920/untitled-guy-ritchie-project.jpg",
+   "description": "Akčný thriller kultového režiséra Guya Ritchieho sleduje tajnú elitnú jednotku, ktorá s mocou, vplyvom a informáciami narába rovnako suverénne ako s automatickými zbraňami či výbušninami. Keď bezohľadný despota ukradne majetok v hodnote miliardy dolárov, tím dostane úlohu získať ho späť – v misii, ktorá by pre kohokoľvek iného znamenala istú smrť. To, čo sa začína ako nemožná lúpež, sa rýchlo zmení na nekompromisnú hru plnú stratégie, klamstva a boja o prežitie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt3850590",
    "type": "movie",
    "name": "Krampus: Choď do Čerta",
@@ -184,22 +205,6 @@
     "Horor"
    ],
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0388419",
-   "type": "movie",
-   "name": "Vianoce naruby",
-   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
-   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
-   "releaseInfo": "2004",
-   "imdbRating": 5.6,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "99 min"
   },
   {
    "id": "tt0073115",

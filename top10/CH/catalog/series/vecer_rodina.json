@@ -78,26 +78,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0063950",
-   "type": "series",
-   "name": "Scooby Doo, wo bist du?",
-   "poster": "https://images.justwatch.com/poster/253146654/s332/Scooby-Doo-wo-bist-du.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354989387/s1920/Scooby-Doo-wo-bist-du.jpg",
-   "description": "Vier amerikanische Teenager reisen mit ihrem Wohnmobil, der ‚Mystery Machine‘, quer durch die Vereinigten Staaten. Dabei erleben sie zusamen mit dem Hund Scooby-Doo Abenteuer mit Geistern und Gaunern. Scooby-Doo hat zwar schon vor seinem eigenen Schatten Angst, aber mit der Aussicht auf einen leckeren ‚Scooby-Snack‘ steht er mit seinen Freunden tapfer die umheimlichsten Situationen durch.",
-   "releaseInfo": "1969",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt0285335",
    "type": "series",
    "name": "Das große Rennen",
@@ -129,6 +109,26 @@
     "Rodinný"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt0063950",
+   "type": "series",
+   "name": "Scooby Doo, wo bist du?",
+   "poster": "https://images.justwatch.com/poster/253146654/s332/Scooby-Doo-wo-bist-du.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354989387/s1920/Scooby-Doo-wo-bist-du.jpg",
+   "description": "Vier amerikanische Teenager reisen mit ihrem Wohnmobil, der ‚Mystery Machine‘, quer durch die Vereinigten Staaten. Dabei erleben sie zusamen mit dem Hund Scooby-Doo Abenteuer mit Geistern und Gaunern. Scooby-Doo hat zwar schon vor seinem eigenen Schatten Angst, aber mit der Aussicht auf einen leckeren ‚Scooby-Snack‘ steht er mit seinen Freunden tapfer die umheimlichsten Situationen durch.",
+   "releaseInfo": "1969",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt23640964",

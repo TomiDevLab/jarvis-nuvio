@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt18224594",
    "type": "series",
    "name": "Blade Runner 2099",
@@ -34,6 +17,23 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt26598805",
@@ -138,36 +138,22 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt39943756",
+   "id": "tt27497448",
    "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "name": "Rytier siedmich kráľovstiev",
+   "poster": "https://images.justwatch.com/poster/341168756/s332/the-hedge-knight.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "background": "https://images.justwatch.com/backdrop/341168837/s1920/the-hedge-knight.jpg",
+   "description": "Storočie pred udalosťami Hry o tróny sa Westerosom potulovali dvaja nepravdepodobní hrdinovia: mladý, naivný, ale odvážny rytier Sir Duncan Vysoký a jeho drobný panoš Egg. Dej sa odohráva v dobe, keď rod Targaryenov stále drží Železný trón a posledný drak ešte nevymizol z pamäti živých, takže na týchto neuveriteľných a neporovnateľných priateľov čakajú veľké osudy, mocní nepriatelia a nebezpečné činy.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 8.6,
    "genres": [
+    "Akčný",
     "Dráma",
-    "Romantický"
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "40 min"
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
-   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
+   "runtime": "35 min"
   },
   {
    "id": "tt33332385",
@@ -188,21 +174,36 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt31842126",
+   "id": "tt40197357",
    "type": "series",
-   "name": "The Good Daughter",
-   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
-   "description": "Sisters Samantha and Charlotte Quinn have spent the last 28 years trying to piece together the lives that were fractured by a single night of violence.",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
+   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
    "releaseInfo": "2026",
-   "imdbRating": 7.6,
+   "imdbRating": 8.2,
    "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
+    "Komédia",
+    "Dráma"
    ],
-   "runtime": "51 min"
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   }
  ]
 }

@@ -73,23 +73,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Black Doves",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "Eine Spionin, die sich als Frau eines Politikers ausgibt, erfährt vom Mord an ihrem Geliebten und sucht nun mit einem befreundeten Auftragsmörder nach der Wahrheit – und Rache.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -105,6 +88,23 @@
     "Sci-Fi"
    ],
    "runtime": "54 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Black Doves",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "Eine Spionin, die sich als Frau eines Politikers ausgibt, erfährt vom Mord an ihrem Geliebten und sucht nun mit einem befreundeten Auftragsmörder nach der Wahrheit – und Rache.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt16358384",
@@ -140,24 +140,6 @@
     "Thriller"
    ],
    "runtime": "48 min"
-  },
-  {
-   "id": "tt2531336",
-   "type": "series",
-   "name": "Lupin",
-   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
-   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt5622316",
@@ -215,6 +197,24 @@
    "runtime": "63 min"
   },
   {
+   "id": "tt2531336",
+   "type": "series",
+   "name": "Lupin",
+   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
+   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt2375692",
    "type": "series",
    "name": "Black Sails",
@@ -231,6 +231,23 @@
    "runtime": "56 min"
   },
   {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
+   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
+  },
+  {
    "id": "tt31938062",
    "type": "series",
    "name": " The Pitt",
@@ -244,23 +261,6 @@
     "Dráma"
    ],
    "runtime": "48 min"
-  },
-  {
-   "id": "tt13875494",
-   "type": "series",
-   "name": "Tracker",
-   "poster": "https://images.justwatch.com/poster/347285258/s332/tracker.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/311327471/s1920/tracker.jpg",
-   "description": "Colter Shaw reist in seinem Old-School-Wohnmobil durch das Land, um der Polizei und Privatleuten bei der Aufklärung von Verbrechen und der Suche nach vermissten Personen zu helfen, bis sein neuester Fall alles verändert.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "41 min"
   }
  ]
 }

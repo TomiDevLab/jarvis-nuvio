@@ -15,7 +15,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "145 min"
+   "runtime": "150 min"
   },
   {
    "id": "tt33764258",
@@ -33,23 +33,6 @@
     "Fantasy"
    ],
    "runtime": "173 min"
-  },
-  {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Die Tribute von Panem - The Hunger Games",
-   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
   },
   {
    "id": "tt16995302",
@@ -71,6 +54,23 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Die Tribute von Panem - The Hunger Games",
+   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
    "id": "tt45368240",
    "type": "movie",
    "name": "You Can See Everything",
@@ -86,6 +86,24 @@
     "Dokumentárny"
    ],
    "runtime": "175 min"
+  },
+  {
+   "id": "tt21285562",
+   "type": "movie",
+   "name": "Das Ende der Sterne",
+   "poster": "https://images.justwatch.com/poster/356318520/s332/the-dog-stars.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
+   "description": "Nachdem die Weltbevölkerung von einer Pandemie heimgesucht wurde, lebt ein Mann ein einsames Dasein in einem Flugzeughangar in Colorado, zusammen mit seinem Hund und einem mürrischen Schützen, mit dem er sich angefreundet hat. Als er mit seiner alten Cessna fliegt, empfängt er eine mysteriöse Funkübertragung, die ihn dazu veranlasst, nach der Herkunft des Signals zu suchen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
   },
   {
    "id": "tt0101452",
@@ -105,24 +123,6 @@
     "Sci-Fi"
    ],
    "runtime": "93 min"
-  },
-  {
-   "id": "tt21285562",
-   "type": "movie",
-   "name": "Das Ende der Sterne",
-   "poster": "https://images.justwatch.com/poster/356318520/s332/the-dog-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
-   "description": "Nachdem die Weltbevölkerung von einer Pandemie heimgesucht wurde, lebt ein Mann ein einsames Dasein in einem Flugzeughangar in Colorado, zusammen mit seinem Hund und einem mürrischen Schützen, mit dem er sich angefreundet hat. Als er mit seiner alten Cessna fliegt, empfängt er eine mysteriöse Funkübertragung, die ihn dazu veranlasst, nach der Herkunft des Signals zu suchen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
   },
   {
    "id": "tt1160419",
@@ -161,20 +161,21 @@
    "runtime": "143 min"
   },
   {
-   "id": "tt32357218",
+   "id": "tt0107616",
    "type": "movie",
-   "name": "Shelter",
-   "poster": "https://images.justwatch.com/poster/343792951/s332/shelter-2026.jpg",
+   "name": "Viel Lärm um nichts",
+   "poster": "https://images.justwatch.com/poster/249368399/s332/Viel-Laerm-um-nichts.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343722667/s1920/shelter-2026.jpg",
-   "description": "Der ehemalige Elite-Agent Michael Mason lebt auf einer schottischen Insel in völliger Isolation. Als eines Tages ein schwerer Sturm aufzieht und ein Boot kentert, rettet er ein Mädchen vor dem Ertrinken. Für den Bootsführer kommt jede Hilfe zu spät. Kurzerhand nimmt Michael Jessie bei sich auf und löst damit eine Kette unvorhergesehener Ereignisse aus: Sein Versteck wird entdeckt und von einem brutalen Squad-Team überfallen. Michael sieht sich gezwungen, seinen Zufluchtsort zu verlassen und in jene Welt zurückzukehren, der er für immer entkommen wollte. Um die Teenagerin in Sicherheit zu bringen, muss er sich den Dämonen seiner Vergangenheit stellen …",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
+   "background": "https://images.justwatch.com/backdrop/322738817/s1920/Viel-Laerm-um-nichts.jpg",
+   "description": "Edelmann Benedikt, ein Getreuer Don Pedros, und Beatrice, die Nichte des Fürsten Leonato, verbergen ihre Zuneigung hinter dem Austausch von Bosheiten. Liebe auf den ersten Blick hingegen verbindet Hero, die Tochter Leonatos, dem Gastgeber der Truppe Don Pedros mit dem Grafen Claudio. Während man am Hof des Fürsten Beatrice und Benedikt miteinander zu verkuppeln sucht, treibt Juan, der Halbbruder Don Pedros ein böses Spiel, um dem Feldherrn zu schaden und die Liebe von Hero und Claudio zu hintertreiben.",
+   "releaseInfo": "1993",
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
-    "Thriller"
+    "Komédia",
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "107 min"
+   "runtime": "111 min"
   }
  ]
 }

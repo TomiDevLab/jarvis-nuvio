@@ -38,22 +38,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park ",
-   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
-   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
-   "releaseInfo": "1997",
-   "imdbRating": 8.7,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -72,6 +56,22 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park ",
+   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
+   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
+   "releaseInfo": "1997",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt0112159",
@@ -165,24 +165,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -221,24 +203,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt39395275",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus",
-   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
-   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt39957390",
    "type": "series",
    "name": "Bass X Machina",
@@ -256,6 +220,42 @@
     "Western"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt39395275",
+   "type": "series",
+   "name": "Dragon Ball Super: Beerus",
+   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
+   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
   }
  ]
 }

@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt18225078",
+   "type": "movie",
+   "name": "The 90s Club",
+   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
+   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "85 min"
+  },
+  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -16,21 +31,6 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
-  },
-  {
-   "id": "tt18225078",
-   "type": "movie",
-   "name": "The 90s Club",
-   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
-   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "85 min"
   },
   {
    "id": "tt31195136",
@@ -50,22 +50,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt32093575",
-   "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.8,
-   "genres": [
-    "Komédia",
-    "Horor"
-   ],
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -83,6 +67,22 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt32093575",
+   "type": "movie",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.8,
+   "genres": [
+    "Komédia",
+    "Horor"
+   ],
+   "runtime": "95 min"
   },
   {
    "id": "tt0093748",
@@ -116,57 +116,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt2872732",
-   "type": "movie",
-   "name": "Lucy",
-   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
-   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
-   "releaseInfo": "2014",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "90 min"
-  },
-  {
-   "id": "tt1800308",
-   "type": "movie",
-   "name": "Inside Lara Roxx",
-   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
-   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
-   "releaseInfo": "2011",
-   "imdbRating": 6.6,
-   "genres": [
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "77 min"
-  },
-  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -185,6 +134,24 @@
     "Európsky"
    ],
    "runtime": "85 min"
+  },
+  {
+   "id": "tt2872732",
+   "type": "movie",
+   "name": "Lucy",
+   "poster": "https://images.justwatch.com/poster/294668829/s332/lucy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/182158050/s1920/lucy.jpg",
+   "description": "Lucy je obyčajná, trochu jednoduchšia blondína, ktorú jej priateľ zapletie do obchodu s drogami. Má doručiť kufrík drogovému bossovi Jangovi. Jeho muži Lucy omráčia a balíček s drogou, ktorú má prepašovať do Európy, jej zašijú do brucha. Jeden z Jangových strážcov Lucy udrie, balíček v jej těle sa poškodí a droga sa začne vstrebávať. Lucy je naraz oveľa silnejšia, rýchlejšie uvažuje a získava nadľudské schopnosti. Môže za to tá záhadná substancia, ktorá výrazne zvýšila využitie jej mozgovej kapacity. Lucy si uvedomí, že táto droga by v nesprávnych rukách mohla spôsobiť katastrofu. Spojí sa preto s vedcom Samuelom Normanom, najväčším odborníkom na ľudský mozog, ktorého výskum by mohol byť kľúčom k jej záchrane. V pätách má však Janga a jeho zabijakov, ktorí o drogu nechcú prísť...",
+   "releaseInfo": "2014",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "90 min"
   },
   {
    "id": "tt0059026",
@@ -206,6 +173,22 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt1800308",
+   "type": "movie",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma"
+   ],
+   "runtime": "77 min"
+  },
+  {
    "id": "tt1645170",
    "type": "movie",
    "name": "Diktátor",
@@ -219,6 +202,22 @@
     "Komédia"
    ],
    "runtime": "83 min"
+  },
+  {
+   "id": "tt45117594",
+   "type": "movie",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
   }
  ]
 }

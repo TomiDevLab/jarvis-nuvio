@@ -53,23 +53,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
-   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Dune: Part Two",
@@ -87,6 +70,23 @@
    "runtime": "167 min"
   },
   {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
+   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
+  },
+  {
    "id": "tt0095953",
    "type": "movie",
    "name": "Rain Man",
@@ -99,7 +99,7 @@
    "genres": [
     "Dráma"
    ],
-   "runtime": "134 min"
+   "runtime": "133 min"
   },
   {
    "id": "tt0103074",
@@ -151,7 +151,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "145 min"
+   "runtime": "150 min"
   },
   {
    "id": "tt12003946",

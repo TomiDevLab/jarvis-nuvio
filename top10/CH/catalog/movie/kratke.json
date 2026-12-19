@@ -72,6 +72,24 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt5133572",
+   "type": "movie",
+   "name": "Eine Königin zu Weihnachten",
+   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
+   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "86 min"
+  },
+  {
    "id": "tt31195136",
    "type": "movie",
    "name": "Normal",
@@ -124,30 +142,12 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt5133572",
-   "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "86 min"
-  },
-  {
    "id": "tt1020530",
    "type": "movie",
    "name": "Eden Lake",
    "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313454190/s1920/Eden-Lake.jpg",
+   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
    "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
    "releaseInfo": "2008",
    "imdbRating": 6.7,
@@ -192,21 +192,21 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt12358104",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Zwei",
-   "poster": "https://images.justwatch.com/poster/257237048/s332/Two.jpg",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256520044/s1920/Two.jpg",
-   "description": "Sara (Marina Gatell) und David (Pablo Derqui) sind zwei völlig Fremde, die nackt und am Unterleib zusammengenäht in einem Raum aufwachen. Obwohl ihr erster Impuls darin besteht, sich zu trennen, ist dies nicht möglich. Also beschließen sie, den Raum zu erkunden, um nach einer Art Verbindung zwischen ihnen zu suchen, die erklären kann, warum ihr Entführer gerade sie für ein solch makabres Experiment ausgewählt hat. Die Antworten sind nicht leicht zu finden, aber sie entdecken bald, dass sie aufgezeichnet werden. Sie haben keine andere Wahl, als zusammenzuarbeiten, um die einfachsten Aufgaben zu erledigen, wie sich im Raum zu bewegen, Wasser zu trinken oder zu urinieren, während sie verzweifelt nach einem Weg suchen, sich zu befreien.",
-   "releaseInfo": "2021",
-   "imdbRating": 4.3,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "71 min"
+   "runtime": "76 min"
   },
   {
    "id": "tt0060345",
@@ -227,6 +227,22 @@
    "runtime": "26 min"
   },
   {
+   "id": "tt2866360",
+   "type": "movie",
+   "name": "Coherence",
+   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
+   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
+   "releaseInfo": "2014",
+   "imdbRating": 7.1,
+   "genres": [
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "89 min"
+  },
+  {
    "id": "tt0307987",
    "type": "movie",
    "name": "Bad Santa: Extended Version",
@@ -242,22 +258,6 @@
     "Dráma"
    ],
    "runtime": "92 min"
-  },
-  {
-   "id": "tt2866360",
-   "type": "movie",
-   "name": "Coherence",
-   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
-   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
-   "releaseInfo": "2014",
-   "imdbRating": 7.1,
-   "genres": [
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "89 min"
   }
  ]
 }

@@ -85,19 +85,21 @@
    "runtime": "28 min"
   },
   {
-   "id": "tt23552982",
+   "id": "tt50688819",
    "type": "series",
-   "name": "U.S. Navy SEALs",
-   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
+   "name": "OOBAH: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
-   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
-   "releaseInfo": "1996",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
    "genres": [
-    "Dokumentárny"
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
    ],
-   "runtime": "50 min"
+   "runtime": "30 min"
   },
   {
    "id": "tt15715850",
@@ -134,21 +136,19 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt50688819",
+   "id": "tt23552982",
    "type": "series",
-   "name": "OOBAH: Scams for a Better Tomorrow",
-   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
+   "name": "U.S. Navy SEALs",
+   "poster": "https://images.justwatch.com/poster/320436442/s332/u-s-navy-seals.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
-   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/356273467/s1920/u-s-navy-seals.jpg",
+   "description": "A revealing 4-part series about the elite group of American warriors called Navy SEALs. Filmed over 6 years, the collection includes, In Harm's Way, Hellweek, Direct Action!, and The Silent Option, which won an Emmy Award.",
+   "releaseInfo": "1996",
+   "imdbRating": 8.1,
    "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Reality"
+    "Dokumentárny"
    ],
-   "runtime": "30 min"
+   "runtime": "50 min"
   },
   {
    "id": "tt10802170",
@@ -167,21 +167,6 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
-  },
-  {
    "id": "tt3455408",
    "type": "series",
    "name": "The Curse of Oak Island",
@@ -198,6 +183,21 @@
     "Reality"
    ],
    "runtime": "44 min"
+  },
+  {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
   },
   {
    "id": "tt35435624",

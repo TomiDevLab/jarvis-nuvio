@@ -54,6 +54,23 @@
    "runtime": "58 min"
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt1520211",
    "type": "series",
    "name": "Walking Dead",
@@ -70,23 +87,6 @@
     "Thriller"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt33332385",
@@ -124,25 +124,6 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt0460681",
-   "type": "series",
-   "name": "Hrozba z temnoty",
-   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
-   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
-   "releaseInfo": "2005",
-   "imdbRating": 8.4,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt39980704",
    "type": "series",
    "name": "YAGA",
@@ -160,6 +141,25 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
+  },
+  {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Hrozba z temnoty",
+   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
+   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
+   "releaseInfo": "2005",
+   "imdbRating": 8.4,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
   },
   {
    "id": "tt13210788",
@@ -232,39 +232,40 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt1844624",
+   "id": "tt0052520",
    "type": "series",
-   "name": "American Horror Story",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
+   "name": "Zóna súmraku",
+   "poster": "https://images.justwatch.com/poster/79970590/s332/zona-sumraku.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
-   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/310086042/s1920/zona-sumraku.jpg",
+   "description": "Séria nesúvisiacich príbehov obsahujúcich drámu, psychologický thriller, fantáziu, sci-fi, napätie alebo hrôzu, často končiac strašidelným alebo neočakávaným zvratom.",
+   "releaseInfo": "1959",
+   "imdbRating": 9,
    "genres": [
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt3581920",
-   "type": "series",
-   "name": "Posledný z nás",
-   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
-   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
     "Dráma",
+    "Fantasy",
     "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "57 min"
+   "runtime": "28 min"
+  },
+  {
+   "id": "tt36303968",
+   "type": "series",
+   "name": "Furious",
+   "poster": "https://images.justwatch.com/poster/348297009/s332/posadnutost.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346726358/s1920/posadnutost.jpg",
+   "description": "Agentka FBI Alice Blacková pátra po záhadnej a vypočítavej sériovej vražedkyni. Obe kráčajú vlastnými cestami k spravodlivosti a ako sa ich životy začínajú prepletať, hranica medzi dobrom a zlom sa začína rozmazávať.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "52 min"
   }
  ]
 }

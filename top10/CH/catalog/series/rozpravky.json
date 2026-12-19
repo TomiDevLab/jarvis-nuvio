@@ -39,24 +39,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt2861424",
-   "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt13918446",
    "type": "series",
    "name": "Harry Potter and the Philosopher's Stone",
@@ -75,18 +57,20 @@
    "runtime": "65 min"
   },
   {
-   "id": "tt0121955",
+   "id": "tt2861424",
    "type": "series",
-   "name": "South Park ",
-   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
-   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
-   "releaseInfo": "1997",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
    "genres": [
+    "Akčný",
     "Animovaný",
-    "Komédia"
+    "Komédia",
+    "Sci-Fi"
    ],
    "runtime": "22 min"
   },
@@ -109,6 +93,22 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park ",
+   "poster": "https://images.justwatch.com/poster/355121746/s332/South-Park.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336317970/s1920/South-Park.jpg",
+   "description": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart. Neben den vier Hauptcharakteren wird die Stadt von einer Reihe von zusätzlichen Charakteren bevölkert.",
+   "releaseInfo": "1997",
+   "imdbRating": 8.7,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt0112159",
@@ -199,6 +199,25 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt13443470",
+   "type": "series",
+   "name": "Wednesday",
+   "poster": "https://images.justwatch.com/poster/324989960/s332/Wednesday.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301994024/s1920/Wednesday.jpg",
+   "description": "Clever, sarkastisch und fast eiskalt will Wednesday Addams eine Mordserie aufklären. Dabei findet sie an der Nevermore Academy jedoch nicht nur Freunde.",
+   "releaseInfo": "2022",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Fantasy",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt1086761",
    "type": "series",
    "name": "Keeping Up with the Kardashians",
@@ -232,24 +251,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
   }
  ]
 }

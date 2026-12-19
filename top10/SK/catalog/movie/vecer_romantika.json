@@ -87,6 +87,25 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
+  },
+  {
    "id": "tt0212338",
    "type": "movie",
    "name": "Foter je lotor",
@@ -153,40 +172,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt37853455",
-   "type": "movie",
-   "name": "Na jednu noc",
-   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
-   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Magická posadnutosť 2",
-   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
-   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0372782",
    "type": "movie",
    "name": "A Good Lawyer's Wife",
@@ -217,6 +202,23 @@
     "Romantický"
    ],
    "runtime": "110 min"
+  },
+  {
+   "id": "tt32588798",
+   "type": "movie",
+   "name": "Magická posadnutosť 2",
+   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
+   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "130 min"
   },
   {
    "id": "tt1617661",

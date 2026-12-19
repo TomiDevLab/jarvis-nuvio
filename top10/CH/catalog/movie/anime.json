@@ -11,6 +11,7 @@
    "releaseInfo": "2026",
    "imdbRating": 7.2,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
@@ -36,24 +37,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt5311514",
-   "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt14413964",
    "type": "movie",
    "name": "Steps: Die Stiefschwestern",
@@ -71,6 +54,24 @@
     "Rodinný"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt26743210",
@@ -128,6 +129,43 @@
    "runtime": "85 min"
   },
   {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "Der Super Mario Galaxy Film",
+   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
+   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "98 min"
+  },
+  {
    "id": "tt0060345",
    "type": "movie",
    "name": "Die gestohlenen Weihnachtsgeschenke",
@@ -146,42 +184,6 @@
    "runtime": "26 min"
   },
   {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Der Super Mario Galaxy Film",
-   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
-   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
-  },
-  {
    "id": "tt32565993",
    "type": "movie",
    "name": "Glennkill: Ein Schafskrimi",
@@ -195,9 +197,31 @@
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Rodinný"
+    "Rodinný",
+    "Thriller"
    ],
    "runtime": "109 min"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
   },
   {
    "id": "tt36583977",
@@ -253,26 +277,6 @@
     "Rodinný"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt26443597",
-   "type": "movie",
-   "name": "Zoomania 2",
-   "poster": "https://images.justwatch.com/poster/339034559/s332/zootopia-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341180063/s1920/zootopia-2.jpg",
-   "description": "Judy Hopps und Nick Wilde stoßen auf die rätselhafte Spur eines geheimnisvollen Reptils, das in Zootopia auftaucht und die Metropole völlig auf den Kopf stellt: Gary De'Snake! Um den Fall zu lösen, müssen die beiden Undercover in völlig unbekannte Stadtteile vordringen – und dabei wird ihre wachsende Partnerschaft auf eine harte Probe stellt.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "108 min"
   }
  ]
 }

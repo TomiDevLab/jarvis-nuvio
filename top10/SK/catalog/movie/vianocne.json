@@ -20,22 +20,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -52,6 +36,22 @@
     "Rodinný"
    ],
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt0099785",
@@ -124,39 +124,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0388419",
-   "type": "movie",
-   "name": "Vianoce naruby",
-   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
-   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
-   "releaseInfo": "2004",
-   "imdbRating": 5.6,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "99 min"
-  },
-  {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Santa je úchyl!",
-   "poster": "https://images.justwatch.com/poster/308911132/s332/santa-je-uchyl.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/santa-je-uchyl.jpg",
-   "description": "Vianočná komédia Terryho Zwigoffa Bad Santa - je príbehom dvoch trestancov, ktorí obchádzajú nákupné centrá v preoblečení za Santu a jeho elfa. Jedinou motiváciou tejto dvojice je prepadnúť všetky obchody po ceste. Tento plán sa však skomplikuje, keď stretnú osemročného chlapca, ktorý sa im pokúša vysvetliť pravý zmysel Vianoc.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0170016",
    "type": "movie",
    "name": "Ako Grinch ukradol Vianoce",
@@ -192,6 +159,22 @@
     "Európsky"
    ],
    "runtime": "85 min"
+  },
+  {
+   "id": "tt0388419",
+   "type": "movie",
+   "name": "Vianoce naruby",
+   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
+   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
+   "releaseInfo": "2004",
+   "imdbRating": 5.6,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "99 min"
   },
   {
    "id": "tt0059026",

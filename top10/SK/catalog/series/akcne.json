@@ -38,6 +38,23 @@
    "runtime": "41 min"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Kráľ Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -54,23 +71,6 @@
     "Thriller"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Kráľ Tulsy",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
-   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt7631058",
@@ -194,6 +194,24 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt27497448",
+   "type": "series",
+   "name": "Rytier siedmich kráľovstiev",
+   "poster": "https://images.justwatch.com/poster/341168756/s332/the-hedge-knight.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341168837/s1920/the-hedge-knight.jpg",
+   "description": "Storočie pred udalosťami Hry o tróny sa Westerosom potulovali dvaja nepravdepodobní hrdinovia: mladý, naivný, ale odvážny rytier Sir Duncan Vysoký a jeho drobný panoš Egg. Dej sa odohráva v dobe, keď rod Targaryenov stále drží Železný trón a posledný drak ešte nevymizol z pamäti živých, takže na týchto neuveriteľných a neporovnateľných priateľov čakajú veľké osudy, mocní nepriatelia a nebezpečné činy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "35 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -210,24 +228,6 @@
     "Thriller"
    ],
    "runtime": "38 min"
-  },
-  {
-   "id": "tt0944947",
-   "type": "series",
-   "name": "Hra o tróny",
-   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
-   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
-   "releaseInfo": "2011",
-   "imdbRating": 9.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "58 min"
   },
   {
    "id": "tt1190634",
@@ -248,23 +248,22 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt0388629",
+   "id": "tt0944947",
    "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "name": "Hra o tróny",
+   "poster": "https://images.justwatch.com/poster/292065548/s332/hra-o-trony.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/10043150/s1920/hra-o-trony.jpg",
+   "description": "Kontinent, kde roky trvajú desiatky rokov a zimy sa môžu pretiahnuť na celý ľudský život, začínajú sužovať nepokoje. Všetkých Sedem kráľovstiev v Západozemí – Pletichársky juh, divoké východné krajiny aj ľadový sever ohraničený starobylým Múrom, ktorý chráni kráľovstvá pred prenikaním temnoty – je zmietaných bojom dvoch mocných rodov na život a na smrť o nadvládu nad celou ríšou. Krajinou otriasa zrada, náruživosť, intrigy a nadprirodzené sily. Krvavý boj o Železný trón, post najvyššieho vládcu Siedmich kráľovstiev, bude mať nepredvídateľné a ďalekosiahle dôsledky...",
+   "releaseInfo": "2011",
+   "imdbRating": 9.2,
    "genres": [
     "Akčný",
-    "Animovaný",
-    "Komédia",
     "Dráma",
-    "Fantasy"
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "23 min"
+   "runtime": "58 min"
   }
  ]
 }

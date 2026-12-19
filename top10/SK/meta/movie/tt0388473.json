@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "id": "tt0388473",
+  "type": "movie",
+  "name": "Tokyo Godfathers",
+  "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
+  "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+  "releaseInfo": "2003",
+  "imdbRating": 7.8,
+  "genres": [
+   "Animovaný",
+   "Komédia",
+   "Dráma"
+  ],
+  "runtime": "92 min"
+ }
+}

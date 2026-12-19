@@ -52,6 +52,23 @@
    "runtime": "157 min"
   },
   {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -84,23 +101,6 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/292310240/s332/duna-2021.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "V galaktickom Impériu zúria mocenské boje, ktorých cieľom je ovládnutie púštnej planéty Arrakis (prezývanej Duna). Tento nehostinný svet je zdrojom vzácneho korenia – melanže, ktoré rozširuje psychické schopnosti a umožňuje medzihviezdne cestovanie.  Arrakis bol dlho pod nadvládou krutého rodu Harkonnenovcov na čele s barónom Vladimirom Harkonnenom. Teraz však Arrakis z rozhodnutia Imperátora pripadne rodu Atreidesov na čele s vojvodom Letom a jeho synom Paulom. Netušia však, že na Arrakise ich čaká smrteľné nebezpečenstvo, a to nielen od obrovských piesočných červov. Budú sa musieť vysporiadať nielen so zradou a sprisahaním, ale aj s nedôverčivými domorodými obyvateľmi planéty – Fremenmi, schopnými trvalo prežiť vo vprahnutej pustatine. Začne sa ukazovať, že práve Paul by mohol byť ich dlhoočakávaným spasiteľom…",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "155 min"
   },
   {
    "id": "tt16995302",
@@ -140,6 +140,38 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "Hry o život: Balada o hadoch a vtáčatkách",
+   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322397097/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
+  },
+  {
    "id": "tt1483013",
    "type": "movie",
    "name": "Oblivion: Nevedomí",
@@ -157,20 +189,39 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt10545296",
+   "id": "tt31195136",
    "type": "movie",
-   "name": "Hry o život: Balada o hadoch a vtáčatkách",
-   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322397097/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
    "genres": [
     "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt23289160",
+   "type": "movie",
+   "name": "Godzilla Minus One",
+   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
+   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
+   "releaseInfo": "2023",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt32213169",
@@ -192,39 +243,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Duna: Časť druhá",
@@ -240,24 +258,6 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
-  },
-  {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
-   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
   }
  ]
 }

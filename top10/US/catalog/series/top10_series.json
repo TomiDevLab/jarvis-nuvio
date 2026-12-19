@@ -72,6 +72,25 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://images.justwatch.com/poster/309999240/s332/percy-jackson-and-the-olympians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
+   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
    "id": "tt36843594",
    "type": "series",
    "name": "DIG",
@@ -104,23 +123,21 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt12324366",
+   "id": "tt2044056",
    "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://images.justwatch.com/poster/309999240/s332/percy-jackson-and-the-olympians.jpg",
+   "name": "The Story of Film: An Odyssey",
+   "poster": "https://images.justwatch.com/poster/244251441/s332/the-story-of-film-an-odyssey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
-   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/348785293/s1920/the-story-of-film-an-odyssey.jpg",
+   "description": "A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Dokumentárny",
+    "Historický",
+    "Európsky"
    ],
-   "runtime": "41 min"
+   "runtime": "62 min"
   },
   {
    "id": "tt31510819",
@@ -137,23 +154,6 @@
     "Dráma"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt2044056",
-   "type": "series",
-   "name": "The Story of Film: An Odyssey",
-   "poster": "https://images.justwatch.com/poster/244251441/s332/the-story-of-film-an-odyssey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348785293/s1920/the-story-of-film-an-odyssey.jpg",
-   "description": "A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
-   "releaseInfo": "2011",
-   "imdbRating": 8.4,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Európsky"
-   ],
-   "runtime": "62 min"
   },
   {
    "id": "tt4406178",

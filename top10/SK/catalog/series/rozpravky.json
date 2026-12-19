@@ -57,25 +57,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "Legenda Korra",
-   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
-   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
-   "releaseInfo": "2012",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt2861424",
    "type": "series",
    "name": "Rick a Morty",
@@ -114,6 +95,38 @@
    "runtime": "49 min"
   },
   {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anna zo Zeleného domu",
+   "poster": "https://images.justwatch.com/poster/8171422/s332/anna-zo-zeleneho-domu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/148762364/s1920/anna-zo-zeleneho-domu.jpg",
+   "description": "Matthew a Marilla sú osamelí súrodenci, ktorí nikdy nemali svoje rodiny. Bývajú v Zelenom dome, vo svojom rodinnom sídle na Ostrove princa Eduarda, v mestečku Avonlea.  Vzhľadom na to, že je farma veľká a zišla by sa im občas nejaká pomoc, rozhodnú sa, že si zo sirotinca zoberú chlapčeka. Keď sa Matthew vyberie vyzdvihnúť chlapca na železničnú stanicu, namiesto neho nájde rozkošné, utárané dievčatko s nezvyčajným zmyslom nadchnúť sa pre všetko. Aj napriek tomu, že Anna Shirleyová prišla do Zeleného domu omylom, okúzli svojou nekonečnou energiou a entuziazmom Marillu a Matthewa natoľko, že sa rozhodnú prijať ju za svoju.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.6,
+   "genres": [
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Simpsonovci",
+   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
+   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "27 min"
+  },
+  {
    "id": "tt2580046",
    "type": "series",
    "name": "Čarovná lienka a čierny kocúr",
@@ -132,22 +145,6 @@
     "Romantický"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Simpsonovci",
-   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
-   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
   },
   {
    "id": "tt43613803",
@@ -190,24 +187,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt12637874",
-   "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -229,38 +208,21 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt12590266",
+   "id": "tt1695360",
    "type": "series",
-   "name": "Cyberpunk: Edgerunners",
-   "poster": "https://images.justwatch.com/poster/354197319/s332/cyberpunk-edgerunners.jpg",
+   "name": "Legenda Korra",
+   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356340736/s1920/cyberpunk-edgerunners.jpg",
-   "description": "V dystopickom svete prešpikovanom korupciou a plnom kybernetických implantátov sa nadaný, no bezohľadný chlapec z ulice snaží stať žoldnierom a odpadlíkom v jednom a žiť na hrane.",
-   "releaseInfo": "2022",
+   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
+   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
+   "releaseInfo": "2012",
    "imdbRating": 8.3,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
+    "Fantasy",
+    "Rodinný",
     "Sci-Fi"
-   ],
-   "runtime": "28 min"
-  },
-  {
-   "id": "tt0182576",
-   "type": "series",
-   "name": "Griffinovci",
-   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
-   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.1,
-   "genres": [
-    "Animovaný",
-    "Komédia"
    ],
    "runtime": "23 min"
   },
@@ -283,6 +245,40 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt0182576",
+   "type": "series",
+   "name": "Griffinovci",
+   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
+   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "23 min"
   }
  ]
 }

@@ -34,6 +34,21 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt10802170",
    "type": "series",
    "name": "The Rehearsal",
@@ -48,21 +63,6 @@
     "Dokumentárny"
    ],
    "runtime": "35 min"
-  },
-  {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
   },
   {
    "id": "tt33004920",
@@ -116,23 +116,6 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt50688819",
-   "type": "series",
-   "name": "Oobah: Scams for a Better Tomorrow",
-   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
-   "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "30 min"
-  },
-  {
    "id": "tt3463426",
    "type": "series",
    "name": "Internet der Lügen",
@@ -182,37 +165,53 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt16994878",
+   "id": "tt50688819",
    "type": "series",
-   "name": "7 vs. Wild",
-   "poster": "https://images.justwatch.com/poster/355183677/s332/7-vs-wild.jpg",
+   "name": "Oobah: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321579476/s1920/7-vs-wild.jpg",
-   "description": "Ausgesetzt in der Wildnis kämpfen sieben Kandidaten oder Teams sieben Tage ums Überleben. Jeder muss mit sieben vorher ausgewählten Gegenständen und der Kleidung am Körper auskommen. Wer nach sieben Tagen noch übrig ist und die meisten Punkte in den täglichen Challenges gesammelt hat, ist der Sieger. Keine Kamerateams, kein Kontakt zur Außenwelt, völlige Isolation.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
+    "Komédia",
     "Dokumentárny",
     "Reality"
    ],
-   "runtime": "66 min"
+   "runtime": "30 min"
   },
   {
-   "id": "tt47021035",
+   "id": "tt49013050",
    "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 2.4,
    "genres": [
-    "Komédia",
     "Dokumentárny"
    ],
-   "runtime": "22 min"
+   "runtime": "36 min"
+  },
+  {
+   "id": "tt50986405",
+   "type": "series",
+   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
+   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Vojnový"
+   ],
+   "runtime": "45 min"
   },
   {
    "id": "tt50940908",
@@ -232,21 +231,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt50986405",
+   "id": "tt0386950",
    "type": "series",
-   "name": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
+   "name": "Mayday - Alarm im Cockpit",
+   "poster": "https://images.justwatch.com/poster/252681123/s332/Air-Disasters.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
-   "description": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/240596828/s1920/Air-Disasters.jpg",
+   "description": "Mayday stellt in jeder Folge den Flug nach, wobei die Folgen jeweils am Flughafen beginnen. Die Innenaufnahmen werden mit Schauspielern gedreht, die Außenansichten sind Animationen. Der ganze Flug wird mit Unglück und Folgen realitätsnah dargestellt. Wenn möglich, werden auch Interviews mit Augenzeugen oder Passagieren in die Handlung eingebettet. Nachdem der Flug und das Unglück dargestellt wurden, werden die Untersuchungen nachgestellt. Am Ende wird ein kurzes Fazit gezogen.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.8,
    "genres": [
+    "Krimi",
     "Dokumentárny",
-    "Historický",
-    "Vojnový"
+    "Dráma",
+    "Historický"
    ],
-   "runtime": "45 min"
+   "runtime": "50 min"
   }
  ]
 }

@@ -53,20 +53,20 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt39943756",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "name": "Maxton Hall: Svět mezi námi",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Loïs nastupuje na Belrose spolu se svou životní láskou Maxem. Lane, autor Campus Drivers, nejpopulárnější aplikace na univerzitě, je známý svým nevázaným životem. Jejich cesty se nikdy neměly zkřížit, jenže některá setkání vše mění a znovu otevírají staré rány. A když se nečekaně objeví láska, nic už není jisté.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "Ruby se stane svědkem bulvární události na soukromé škole Maxton Hall. Arogantní dědic milionáře, James Beaufort, musí rychle vyřešit, jak charismatickou, inteligentní studentku umlčet. Jejich hádka zároveň zažehne i jiskru.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
     "Dráma",
     "Romantický"
    ],
-   "runtime": "40 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt33043892",
@@ -105,20 +105,20 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt27792190",
+   "id": "tt39943756",
    "type": "series",
-   "name": "Maxton Hall: Svět mezi námi",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "Ruby se stane svědkem bulvární události na soukromé škole Maxton Hall. Arogantní dědic milionáře, James Beaufort, musí rychle vyřešit, jak charismatickou, inteligentní studentku umlčet. Jejich hádka zároveň zažehne i jiskru.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Loïs nastupuje na Belrose spolu se svou životní láskou Maxem. Lane, autor Campus Drivers, nejpopulárnější aplikace na univerzitě, je známý svým nevázaným životem. Jejich cesty se nikdy neměly zkřížit, jenže některá setkání vše mění a znovu otevírají staré rány. A když se nečekaně objeví láska, nic už není jisté.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
    "genres": [
     "Dráma",
     "Romantický"
    ],
-   "runtime": "46 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt8014982",
@@ -157,20 +157,21 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt0426761",
+   "id": "tt16358384",
    "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
+   "name": "Král Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
    "genres": [
     "Akčný",
-    "Dokumentárny"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "47 min"
+   "runtime": "40 min"
   }
  ]
 }

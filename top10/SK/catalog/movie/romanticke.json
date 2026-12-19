@@ -18,6 +18,23 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -34,23 +51,6 @@
     "Romantický"
    ],
    "runtime": "105 min"
-  },
-  {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
   },
   {
    "id": "tt0319343",
@@ -88,23 +88,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0120791",
-   "type": "movie",
-   "name": "Magická posadnutosť",
-   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
-   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
-   "releaseInfo": "1998",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "104 min"
-  },
-  {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
@@ -137,6 +120,23 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0120791",
+   "type": "movie",
+   "name": "Magická posadnutosť",
+   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
+   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
+   "releaseInfo": "1998",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "104 min"
+  },
+  {
    "id": "tt0212338",
    "type": "movie",
    "name": "Foter je lotor",
@@ -148,6 +148,43 @@
    "imdbRating": 7,
    "genres": [
     "Komédia",
+    "Romantický"
+   ],
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt1617661",
+   "type": "movie",
+   "name": "Jupiter na vzostupe",
+   "poster": "https://images.justwatch.com/poster/293940796/s332/jupiter-na-vzostupe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8718210/s1920/jupiter-na-vzostupe.jpg",
+   "description": "Keď sa pod nočnou oblohou narodila Jupiter Jones, znamenia napovedali, že je predurčená k veľkým činom. Teraz je už Jupiter dospelá, sníva o hviezdach, ale prebúdza sa do chladnej reality upratovačky toaliet a nekonečného radu neúspechov. Až keď na Zem dorazí Caine, geneticky upravený armádny lovec, ktorého úlohou je Jupiter sledovať, začne si uvedomovať naplnenie svojho osudu. Jej genetická výbava ju predurčuje na dedičnú nasledovníčku kráľovnej vesmíru. Toto neobvyklé nasledovníctvo by však mohlo ovplyvniť rovnováhu vo vesmíre.",
+   "releaseInfo": "2015",
+   "imdbRating": 5.3,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "125 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
     "Romantický"
    ],
    "runtime": "108 min"
@@ -169,6 +206,22 @@
    "runtime": "115 min"
   },
   {
+   "id": "tt0372782",
+   "type": "movie",
+   "name": "A Good Lawyer's Wife",
+   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
+   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
+   "releaseInfo": "2003",
+   "imdbRating": 6,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt32588798",
    "type": "movie",
    "name": "Magická posadnutosť 2",
@@ -184,57 +237,6 @@
     "Romantický"
    ],
    "runtime": "130 min"
-  },
-  {
-   "id": "tt1617661",
-   "type": "movie",
-   "name": "Jupiter na vzostupe",
-   "poster": "https://images.justwatch.com/poster/293940796/s332/jupiter-na-vzostupe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8718210/s1920/jupiter-na-vzostupe.jpg",
-   "description": "Keď sa pod nočnou oblohou narodila Jupiter Jones, znamenia napovedali, že je predurčená k veľkým činom. Teraz je už Jupiter dospelá, sníva o hviezdach, ale prebúdza sa do chladnej reality upratovačky toaliet a nekonečného radu neúspechov. Až keď na Zem dorazí Caine, geneticky upravený armádny lovec, ktorého úlohou je Jupiter sledovať, začne si uvedomovať naplnenie svojho osudu. Jej genetická výbava ju predurčuje na dedičnú nasledovníčku kráľovnej vesmíru. Toto neobvyklé nasledovníctvo by však mohlo ovplyvniť rovnováhu vo vesmíre.",
-   "releaseInfo": "2015",
-   "imdbRating": 5.3,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt37853455",
-   "type": "movie",
-   "name": "Na jednu noc",
-   "poster": "https://images.justwatch.com/poster/354530504/s332/one-night-only-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348526997/s1920/one-night-only-2026.jpg",
-   "description": "Dvaja po láske túžiaci cudzinci do seba narazia počas jedinej noci v roku, kedy je slobodným ľuďom dovolené mať sex.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0372782",
-   "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "106 min"
   }
  ]
 }

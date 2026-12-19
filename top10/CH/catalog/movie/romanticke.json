@@ -103,22 +103,23 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt5311514",
+   "id": "tt33296751",
    "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "name": "The Piano Tuner",
+   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
+   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
    "genres": [
-    "Animovaný",
+    "Krimi",
     "Dráma",
-    "Fantasy",
+    "Hudobný",
+    "Thriller",
     "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "108 min"
   },
   {
    "id": "tt33071426",
@@ -176,23 +177,40 @@
    "runtime": "116 min"
   },
   {
-   "id": "tt33296751",
+   "id": "tt5311514",
    "type": "movie",
-   "name": "The Piano Tuner",
-   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
-   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
    "genres": [
-    "Krimi",
+    "Animovaný",
     "Dráma",
-    "Hudobný",
-    "Thriller",
+    "Fantasy",
     "Romantický"
    ],
-   "runtime": "108 min"
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt5133572",
+   "type": "movie",
+   "name": "Eine Königin zu Weihnachten",
+   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
+   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "86 min"
   },
   {
    "id": "tt0457939",
@@ -223,43 +241,27 @@
    "imdbRating": 5.6,
    "genres": [
     "Komédia",
+    "Fantasy",
     "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "107 min"
   },
   {
-   "id": "tt5133572",
+   "id": "tt32588798",
    "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "name": "Practical Magic 2 – Zauberhafte Schwestern",
+   "poster": "https://images.justwatch.com/poster/355416855/s332/practical-magic-2-zauberhafte-schwestern.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "86 min"
-  },
-  {
-   "id": "tt39313557",
-   "type": "movie",
-   "name": "Nur bis Weihnachten",
-   "poster": "https://images.justwatch.com/poster/358585015/s332/the-christmas-switch-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357209855/s1920/the-christmas-switch-2026.jpg",
-   "description": "Eine ambitionierte Großstädterin sucht nach Abwechslung, tauscht an Weihnachten mit ihrer häuslichen Schwester das Leben – und stolpert mitten in ein neues Chaos.",
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/practical-magic-2-zauberhafte-schwestern.jpg",
+   "description": "Eine Hexenfamilie aus mehreren Generationen, die jahrhundertelang dazu verdammt war, lieblos zu sein, versucht, den Zauber zu brechen, indem sie sich dunklen Geheimnissen stellt und füreinander Opfer bringt.",
    "releaseInfo": "2026",
-   "imdbRating": 5.4,
+   "imdbRating": 5.9,
    "genres": [
     "Komédia",
+    "Fantasy",
     "Romantický"
    ],
-   "runtime": "103 min"
+   "runtime": "130 min"
   }
  ]
 }

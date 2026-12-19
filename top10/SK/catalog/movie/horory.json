@@ -35,21 +35,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt38984184",
    "type": "movie",
    "name": "418",
@@ -64,6 +49,40 @@
     "Thriller"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt1130884",
+   "type": "movie",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
+   "genres": [
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt23289160",
+   "type": "movie",
+   "name": "Godzilla Minus One",
+   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
+   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
+   "releaseInfo": "2023",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "125 min"
   },
   {
    "id": "tt32093575",
@@ -117,41 +136,6 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms: Za stenou",
-   "poster": "https://images.justwatch.com/poster/346330432/s332/backrooms-za-stenou.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-za-stenou.jpg",
-   "description": "Zrazu sa ocitneš v Backrooms – v nekonečnom labyrinte kancelárskych miestností so žltými stenami, páchnucimi vlhkými kobercami a neutíchajúcim bzučaním neónových svetiel. Povedomé miesta a predmety, ktoré za hranicou reality nadobúdajú nové a desivé rozmery. Za každou stenou sa skrýva niečo oveľa horšie, ako si dokážeš predstaviť. Každý krok je neistý a každý zvuk môže byť posledný. Čím ďalej sa dostávaš, tým viac si uvedomuješ, že nie si sám. Toto nie je len miesto… je to nočná mora, z ktorej niet úniku.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt3850590",
    "type": "movie",
    "name": "Krampus: Choď do Čerta",
@@ -203,6 +187,23 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms: Za stenou",
+   "poster": "https://images.justwatch.com/poster/346330432/s332/backrooms-za-stenou.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-za-stenou.jpg",
+   "description": "Zrazu sa ocitneš v Backrooms – v nekonečnom labyrinte kancelárskych miestností so žltými stenami, páchnucimi vlhkými kobercami a neutíchajúcim bzučaním neónových svetiel. Povedomé miesta a predmety, ktoré za hranicou reality nadobúdajú nové a desivé rozmery. Za každou stenou sa skrýva niečo oveľa horšie, ako si dokážeš predstaviť. Každý krok je neistý a každý zvuk môže byť posledný. Čím ďalej sa dostávaš, tým viac si uvedomuješ, že nie si sám. Toto nie je len miesto… je to nočná mora, z ktorej niet úniku.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
+  },
+  {
    "id": "tt0134847",
    "type": "movie",
    "name": "Čiernočierna tma",
@@ -219,23 +220,6 @@
     "Sci-Fi"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt17526714",
-   "type": "movie",
-   "name": "Substancia",
-   "poster": "https://images.justwatch.com/poster/322759591/s332/the-substance.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327004144/s1920/the-substance.jpg",
-   "description": "Starnúca hviezda televíznych obrazoviek Elisabeth Sparkle dostáva možnosť vyskúšať zázračnú substanciu, vďaka ktorej môže byť mladšia, krajšia a dokonalejšia. Má to ale jeden háčik, musí sa deliť o čas. Jeden týždeň pre ňu, jeden pre jej nové ja, Sue. Každých sedem dní. Dokonalá rovnováha. Jednoduché, nie? Ak všetko dodržíte, čo by sa mohlo stať?",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "141 min"
   },
   {
    "id": "tt35298123",
@@ -255,6 +239,23 @@
     "Romantický"
    ],
    "runtime": "112 min"
+  },
+  {
+   "id": "tt17526714",
+   "type": "movie",
+   "name": "Substancia",
+   "poster": "https://images.justwatch.com/poster/322759591/s332/the-substance.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327004144/s1920/the-substance.jpg",
+   "description": "Starnúca hviezda televíznych obrazoviek Elisabeth Sparkle dostáva možnosť vyskúšať zázračnú substanciu, vďaka ktorej môže byť mladšia, krajšia a dokonalejšia. Má to ale jeden háčik, musí sa deliť o čas. Jeden týždeň pre ňu, jeden pre jej nové ja, Sue. Každých sedem dní. Dokonalá rovnováha. Jednoduché, nie? Ak všetko dodržíte, čo by sa mohlo stať?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "141 min"
   }
  ]
 }

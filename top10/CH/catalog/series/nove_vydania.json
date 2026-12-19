@@ -70,6 +70,23 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
+   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "47 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -86,23 +103,6 @@
     "Thriller"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
-   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt23112594",
@@ -218,6 +218,23 @@
     "Dráma"
    ],
    "runtime": "48 min"
+  },
+  {
+   "id": "tt31614143",
+   "type": "series",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
+   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt31842126",

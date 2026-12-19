@@ -65,7 +65,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "145 min"
+   "runtime": "150 min"
   },
   {
    "id": "tt21285562",
@@ -103,22 +103,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -136,21 +120,20 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1392170",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Hunger Games",
-   "poster": "https://images.justwatch.com/poster/335161995/s332/hunger-games.jpg",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hunger-games.jpg",
-   "description": "V troskách bývalé Severní Ameriky se rozkládá země Panem s nablýskaným hlavním městem Kapitolem a dvanácti okolními kraji. Kapitol jim vládne krutou a tvrdou rukou. Poslušnost si udržuje kláním Hunger games – zvrácenou televizní reality show, ve které každoročně jedna dívka a jeden chlapec z každého kraje nedobrovolně bojují o život. Šestnáctiletá Katniss chce zachránit svou sestru, která byla vylosována a nabídne svou účast dobrovolně. Do hry o přežití se přidávají i lidskost a láska… Dokáže přežít v divočině, když se všichni snaží o to, aby nespatřila další úsvit?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
+    "Komédia",
+    "Rodinný"
    ],
-   "runtime": "142 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt0314331",
@@ -168,6 +151,23 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hunger Games",
+   "poster": "https://images.justwatch.com/poster/335161995/s332/hunger-games.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hunger-games.jpg",
+   "description": "V troskách bývalé Severní Ameriky se rozkládá země Panem s nablýskaným hlavním městem Kapitolem a dvanácti okolními kraji. Kapitol jim vládne krutou a tvrdou rukou. Poslušnost si udržuje kláním Hunger games – zvrácenou televizní reality show, ve které každoročně jedna dívka a jeden chlapec z každého kraje nedobrovolně bojují o život. Šestnáctiletá Katniss chce zachránit svou sestru, která byla vylosována a nabídne svou účast dobrovolně. Do hry o přežití se přidávají i lidskost a láska… Dokáže přežít v divočině, když se všichni snaží o to, aby nespatřila další úsvit?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
   }
  ]
 }

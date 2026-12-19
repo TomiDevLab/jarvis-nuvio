@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0306414",
-   "type": "series",
-   "name": "The Wire - Špina Baltimoru",
-   "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
-   "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
-   "releaseInfo": "2002",
-   "imdbRating": 9.3,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "59 min"
-  },
-  {
    "id": "tt31510819",
    "type": "series",
    "name": "Krajina gangov",

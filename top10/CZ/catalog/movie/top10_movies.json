@@ -4,7 +4,7 @@
    "id": "tt18225078",
    "type": "movie",
    "name": "The 90s Club",
-   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
+   "poster": "https://images.justwatch.com/poster/359544722/s332/the-90s-club.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
    "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
@@ -68,22 +68,21 @@
    "runtime": "150 min"
   },
   {
-   "id": "tt21285562",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "Vzhlížet ke hvězdám",
-   "poster": "https://images.justwatch.com/poster/350696066/s332/the-dog-stars.jpg",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/311357532/s332/duna-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
-   "description": "Ve strhujícím epickém thrilleru, který se odehrává ve světě, kde přežití je instinkt, ale lidskost je volbou, vypráví Ridley Scott příběh Higa, mladého pilota, který si společně s vojenským survivalistou Bangleyem vybudoval efektivní, ale izolovanou usedlost v brutálním postapokalyptickém světě. Teprve záhadný rádiový signál podnítí Higa k výpravě do neznáma, kde hledá naději v jejichž existenci stále věří.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Dráma",
-    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "119 min"
+   "runtime": "155 min"
   },
   {
    "id": "tt12042730",
@@ -103,21 +102,22 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt21285562",
    "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/311357532/s332/duna-2021.jpg",
+   "name": "Vzhlížet ke hvězdám",
+   "poster": "https://images.justwatch.com/poster/350696066/s332/the-dog-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
+   "description": "Ve strhujícím epickém thrilleru, který se odehrává ve světě, kde přežití je instinkt, ale lidskost je volbou, vypráví Ridley Scott příběh Higa, mladého pilota, který si společně s vojenským survivalistou Bangleyem vybudoval efektivní, ale izolovanou usedlost v brutálním postapokalyptickém světě. Teprve záhadný rádiový signál podnítí Higa k výpravě do neznáma, kde hledá naději v jejichž existenci stále věří.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
    "genres": [
     "Akčný",
     "Dráma",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "155 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt0099785",

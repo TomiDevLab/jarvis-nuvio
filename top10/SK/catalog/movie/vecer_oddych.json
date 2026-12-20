@@ -86,6 +86,27 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -137,22 +158,21 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0319343",
+   "id": "tt12003946",
    "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "name": "Šialená noc",
+   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
+   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "97 min"
+   "runtime": "112 min"
   },
   {
    "id": "tt32213169",
@@ -172,23 +192,6 @@
     "Thriller"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/355537153/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
   },
   {
    "id": "tt16995302",

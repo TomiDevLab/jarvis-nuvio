@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand: Familie bis aufs Blut",
-   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt18224594",
    "type": "series",
    "name": "Blade Runner 2099",
@@ -33,6 +17,22 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand: Familie bis aufs Blut",
+   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt8014982",
@@ -60,7 +60,7 @@
    "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
    "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
    "releaseInfo": "2026",
-   "imdbRating": 5,
+   "imdbRating": 5.1,
    "genres": [
     "Krimi",
     "Dráma",
@@ -155,23 +155,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -188,36 +171,21 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt31710249",
+   "id": "tt36786185",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
-    "Komédia",
+    "Krimi",
     "Dráma",
-    "Športový"
+    "Romantický"
    ],
-   "runtime": "33 min"
-  },
-  {
-   "id": "tt31938062",
-   "type": "series",
-   "name": " The Pitt",
-   "poster": "https://images.justwatch.com/poster/341619842/s332/the-pitt.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322035531/s1920/the-pitt.jpg",
-   "description": "Die Mitarbeiter der Notaufnahme des Trauma Medical Centers in Pittsburgh arbeiten rund um die Uhr, um in der überfüllten und unterfinanzierten Abteilung Leben zu retten.\r\n",
-   "releaseInfo": "2025",
-   "imdbRating": 8.9,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "48 min"
+   "runtime": "56 min"
   },
   {
    "id": "tt31614143",
@@ -237,6 +205,23 @@
    "runtime": "55 min"
   },
   {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
+   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
+  },
+  {
    "id": "tt31842126",
    "type": "series",
    "name": "The Good Daughter",
@@ -252,6 +237,24 @@
     "Thriller"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
   }
  ]
 }

@@ -53,21 +53,21 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt0107688",
+   "id": "tt0314331",
    "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
    "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
+    "Komédia",
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "76 min"
+   "runtime": "135 min"
   },
   {
    "id": "tt4772188",
@@ -85,23 +85,6 @@
     "Rodinný"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
   },
   {
    "id": "tt26743210",
@@ -156,6 +139,27 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
   },
   {
    "id": "tt5133572",

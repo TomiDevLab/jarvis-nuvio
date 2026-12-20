@@ -38,6 +38,43 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt45117594",
+   "type": "movie",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -77,20 +114,42 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt45117594",
+   "id": "tt1067106",
    "type": "movie",
-   "name": "The Buffalo Miracle",
-   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
-   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
    "genres": [
     "Animovaný",
-    "Dokumentárny"
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
    ],
-   "runtime": "36 min"
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0060345",
+   "type": "movie",
+   "name": "How the Grinch Stole Christmas!",
+   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
+   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "26 min"
   },
   {
    "id": "tt32565993",
@@ -112,83 +171,60 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt0268380",
    "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "name": "Doba ľadová",
+   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
+   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
+   "releaseInfo": "2002",
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt3566834",
+   "type": "movie",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
+   "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "26 min"
+   "runtime": "101 min"
   },
   {
-   "id": "tt1067106",
+   "id": "tt0064349",
    "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "name": "Frosty the Snowman",
+   "poster": "https://images.justwatch.com/poster/31887184/s332/frosty-the-snowman.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/319948751/s1920/frosty-the-snowman.jpg",
+   "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
+   "releaseInfo": "1969",
+   "imdbRating": 7.3,
    "genres": [
     "Animovaný",
     "Komédia",
     "Dráma",
     "Fantasy",
-    "Rodinný",
-    "Európsky"
+    "Rodinný"
    ],
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Super Mario Galaktický film",
-   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
-   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
+   "runtime": "25 min"
   },
   {
    "id": "tt36583977",
@@ -211,23 +247,24 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0064349",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "Frosty the Snowman",
-   "poster": "https://images.justwatch.com/poster/31887184/s332/frosty-the-snowman.jpg",
+   "name": "Super Mario Galaktický film",
+   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319948751/s1920/frosty-the-snowman.jpg",
-   "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
-   "releaseInfo": "1969",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
+   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
-    "Dráma",
     "Fantasy",
-    "Rodinný"
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "25 min"
+   "runtime": "98 min"
   },
   {
    "id": "tt9362722",
@@ -247,42 +284,6 @@
     "Sci-Fi"
    ],
    "runtime": "140 min"
-  },
-  {
-   "id": "tt3566834",
-   "type": "movie",
-   "name": "Minecraft vo Filme",
-   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
-   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
-   "releaseInfo": "2025",
-   "imdbRating": 5.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0388473",
-   "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
-   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
   }
  ]
 }

@@ -121,23 +121,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "The Gentlemen",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
-   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -156,21 +139,38 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt22091076",
+   "id": "tt13210838",
    "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "name": "The Gentlemen",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
+   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
    "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Krimi",
     "Dráma"
    ],
-   "runtime": "43 min"
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt17543592",
+   "type": "series",
+   "name": "Will Trent",
+   "poster": "https://images.justwatch.com/poster/331347971/s332/will-trent.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339862146/s1920/will-trent.jpg",
+   "description": "Will Trent, Special Agent des Georgia Bureau of Investigation (GBI), wurde unmittelbar nach seiner Geburt ausgesetzt und ist unter harten Umständen in Atlantas überfordertem Pflegesystem großgeworden. Jetzt ist Will Trent fest entschlossen, seine einzigartigen Fähigkeiten einzusetzen, um dafür zu sorgen, dass niemand so wie er im Stich gelassen wird – und er hat die höchste Aufklärungsrate im GBI.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "42 min"
   },
   {
    "id": "tt1442437",
@@ -225,6 +225,23 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -242,21 +259,6 @@
     "Fantasy"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": " Community",
-   "poster": "https://images.justwatch.com/poster/340530143/s332/Community.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305557662/s1920/Community.jpg",
-   "description": "Nachdem Jeff Winger seine Anwaltszulassung verloren hat, da sein Abschluss gefälscht war, ist er gezwungen, sein Diplom nachzuholen. Deshalb besucht er ein Community College in Greendale, Colorado. Die Serie legt den Fokus auf eine Lerngruppe, die er dort gründet, um Britta Perry, auf die er ein Auge geworfen hat, näher zu kommen. Zunächst widerwillig, schließt Jeff bald Freundschaft mit den Mitgliedern der Gruppe, die bald zu einer Gemeinschaft (englisch Community) zusammenwächst.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia"
-   ],
-   "runtime": "22 min"
   }
  ]
 }

@@ -52,22 +52,6 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt0898266",
-   "type": "series",
-   "name": "Teória veľkého tresku",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
-   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "20 min"
-  },
-  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -83,6 +67,22 @@
     "Romantický"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "Teória veľkého tresku",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
+   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "20 min"
   },
   {
    "id": "tt26933824",
@@ -117,6 +117,22 @@
     "Športový"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt0330251",
+   "type": "series",
+   "name": "Láska je láska",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
+   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt1567432",
@@ -155,22 +171,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt0330251",
-   "type": "series",
-   "name": "Láska je láska",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
-   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt13366604",
    "type": "series",
    "name": "Čisto platonicky",
@@ -185,22 +185,6 @@
     "Romantický"
    ],
    "runtime": "31 min"
-  },
-  {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt19800324",
@@ -218,6 +202,22 @@
     "Romantický"
    ],
    "runtime": "60 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   },
   {
    "id": "tt41939482",

@@ -74,6 +74,22 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt1086761",
+   "type": "series",
+   "name": "Keeping Up with the Kardashians",
+   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
+   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
+   "releaseInfo": "2007",
+   "imdbRating": 2.9,
+   "genres": [
+    "Rodinný",
+    "Reality"
+   ],
+   "runtime": "39 min"
+  },
+  {
    "id": "tt13443470",
    "type": "series",
    "name": "Wednesday",
@@ -93,20 +109,37 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt1086761",
+   "id": "tt36634761",
    "type": "series",
-   "name": "Keeping Up with the Kardashians",
-   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/354789546/s332/unaccustomed-earth.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
-   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
-   "releaseInfo": "2007",
-   "imdbRating": 2.9,
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 6,
    "genres": [
+    "Dráma",
     "Rodinný",
-    "Reality"
+    "Romantický"
    ],
-   "runtime": "39 min"
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt1442464",
+   "type": "series",
+   "name": "The Middle",
+   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
+   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "21 min"
   },
   {
    "id": "tt23640964",
@@ -130,39 +163,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "The Middle",
-   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
-   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
-  },
-  {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Fremde Erde",
-   "poster": "https://images.justwatch.com/poster/354789546/s332/unaccustomed-earth.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -183,6 +183,26 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Miraculous - Le storie di Ladybug e Chat Noir",
+   "poster": "https://images.justwatch.com/poster/38148053/s332/Miraculous-Geschichten-von-Ladybug-und-Cat-Noir.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/Miraculous-Geschichten-von-Ladybug-und-Cat-Noir.jpg",
+   "description": "Marinette und Adrien sind zwei Schüler – fast – wie andere auch. Bei der kleinsten Bedrohung von Paris werden sie zu Ladybug und Cat Noir. Ihre Mission: Die Akumas des mysteriösen Hawk Moth fangen, der die Pariser in Super-Bösewichte verwandelt. Obwohl die beiden Helden ein Team bilden, wissen sie wenig voneinander: Marinette weiß nicht, dass sich hinter Cat Noir Adrien verbirgt, der Junge, in den sie heimlich verliebt ist; und Adrien, dessen Herzen für Ladybug schlägt, ignoriert, dass sich hinter dem Kostüm der Superheldin das nette und zerstreute Mädchen aus seiner Klasse verbirgt",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt0285335",
@@ -219,26 +239,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Miraculous - Le storie di Ladybug e Chat Noir",
-   "poster": "https://images.justwatch.com/poster/38148053/s332/Miraculous-Geschichten-von-Ladybug-und-Cat-Noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/Miraculous-Geschichten-von-Ladybug-und-Cat-Noir.jpg",
-   "description": "Marinette und Adrien sind zwei Schüler – fast – wie andere auch. Bei der kleinsten Bedrohung von Paris werden sie zu Ladybug und Cat Noir. Ihre Mission: Die Akumas des mysteriösen Hawk Moth fangen, der die Pariser in Super-Bösewichte verwandelt. Obwohl die beiden Helden ein Team bilden, wissen sie wenig voneinander: Marinette weiß nicht, dass sich hinter Cat Noir Adrien verbirgt, der Junge, in den sie heimlich verliebt ist; und Adrien, dessen Herzen für Ladybug schlägt, ignoriert, dass sich hinter dem Kostüm der Superheldin das nette und zerstreute Mädchen aus seiner Klasse verbirgt",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt0063950",

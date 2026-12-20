@@ -52,40 +52,6 @@
    "runtime": "150 min"
   },
   {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
-   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0319343",
    "type": "movie",
    "name": "Elf",
@@ -104,21 +70,21 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt35538033",
    "type": "movie",
-   "name": "Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/346361087/s332/heart-of-the-beast.jpg",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/heart-of-the-beast.jpg",
-   "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
-    "Dráma",
-    "Thriller"
+    "Horor",
+    "Sci-Fi"
    ],
-   "runtime": "105 min"
+   "runtime": "94 min"
   },
   {
    "id": "tt1756855",
@@ -156,21 +122,55 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt8653518",
+   "id": "tt14173636",
    "type": "movie",
-   "name": "Waves",
-   "poster": "https://images.justwatch.com/poster/151251817/s332/waves-2019.jpg",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/153537650/s1920/waves-2019.jpg",
-   "description": "Traces the journey of a suburban family - led by a well-intentioned but domineering father - as they navigate love, forgiveness, and coming together in the aftermath of a loss.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
+   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
+    "Komédia",
     "Dráma",
-    "Romantický",
-    "Športový"
+    "Romantický"
    ],
-   "runtime": "135 min"
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.justwatch.com/poster/249473713/s332/dune-2021.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/dune-2021.jpg",
+   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "155 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/346361087/s332/heart-of-the-beast.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/heart-of-the-beast.jpg",
+   "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
   }
  ]
 }

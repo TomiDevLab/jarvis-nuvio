@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -37,6 +18,25 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt16995302",
@@ -75,6 +75,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Kevin - Allein zu Haus",
+   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
+   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter und der Stein der Weisen",
@@ -109,20 +125,38 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt5311514",
    "type": "movie",
-   "name": "Kevin - Allein zu Haus",
-   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
-   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
    "genres": [
     "Komédia",
-    "Rodinný"
+    "Európsky"
    ],
-   "runtime": "103 min"
+   "runtime": "97 min"
   },
   {
    "id": "tt14413964",
@@ -144,22 +178,23 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt5311514",
+   "id": "tt0058536",
    "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "name": "Rudolph mit der roten Nase",
+   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
+   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
    "genres": [
     "Animovaný",
+    "Komédia",
     "Dráma",
     "Fantasy",
-    "Romantický"
+    "Rodinný"
    ],
-   "runtime": "106 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt5133572",
@@ -178,22 +213,6 @@
     "Romantický"
    ],
    "runtime": "86 min"
-  },
-  {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt26743210",
@@ -215,23 +234,25 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "52 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt3850590",
@@ -249,23 +270,6 @@
     "Horor"
    ],
    "runtime": "98 min"
-  },
-  {
-   "id": "tt4772188",
-   "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "85 min"
   }
  ]
 }

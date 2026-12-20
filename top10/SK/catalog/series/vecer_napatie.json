@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0306414",
-   "type": "series",
-   "name": "The Wire - Špina Baltimoru",
-   "poster": "https://images.justwatch.com/poster/176159366/s332/the-wire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/251079873/s1920/the-wire.jpg",
-   "description": "Policajti, drogoví díleri, feťáci, manipulujúce aj zmanipulované médiá, korupcia, politika, byrokracia... V Baltimore nájdete kopu vecí, ktoré nie sú správne a mnohokrát ani zákonné. A presne okolo tohoto sa točí celý seriál s ústredným príbehom policajtov, ktorí bojujú proti kriminálnikom z nielen drogového podsvetia.",
-   "releaseInfo": "2002",
-   "imdbRating": 9.3,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "59 min"
-  },
-  {
    "id": "tt1196946",
    "type": "series",
    "name": "Mentalista",
@@ -70,23 +53,22 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt9813792",
+   "id": "tt1520211",
    "type": "series",
-   "name": "Cesta von",
-   "poster": "https://images.justwatch.com/poster/304461287/s332/from.jpg",
+   "name": "Walking Dead",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344518677/s1920/from.jpg",
-   "description": "Seriál odhaľuje tajomstvá desivého mesta, ktoré uväzní každého, kto doň vstúpi. Zúfalí obyvatelia sa snažia viesť aspoň zdanlivo normálny život a hľadajú cestu von. Musia však čeliť hrozbám okolitého lesa vrátane desivých príšer, ktoré sa objavujú po západe slnka.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
    "genres": [
+    "Akčný",
     "Dráma",
-    "Fantasy",
     "Horor",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt4276618",
@@ -104,6 +86,25 @@
     "Thriller"
    ],
    "runtime": "60 min"
+  },
+  {
+   "id": "tt9813792",
+   "type": "series",
+   "name": "Cesta von",
+   "poster": "https://images.justwatch.com/poster/304461287/s332/from.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344518677/s1920/from.jpg",
+   "description": "Seriál odhaľuje tajomstvá desivého mesta, ktoré uväzní každého, kto doň vstúpi. Zúfalí obyvatelia sa snažia viesť aspoň zdanlivo normálny život a hľadajú cestu von. Musia však čeliť hrozbám okolitého lesa vrátane desivých príšer, ktoré sa objavujú po západe slnka.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt11041332",

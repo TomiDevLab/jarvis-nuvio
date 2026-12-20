@@ -99,25 +99,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "Legenda Korra",
-   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
-   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
-   "releaseInfo": "2012",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -136,15 +117,15 @@
    "runtime": "18 min"
   },
   {
-   "id": "tt35854736",
+   "id": "tt1695360",
    "type": "series",
-   "name": "Avatar: Seven Havens",
-   "poster": "https://images.justwatch.com/poster/348584130/s332/avatar-seven-havens.jpg",
+   "name": "Legenda Korra",
+   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-seven-havens.jpg",
-   "description": "Keď Pavi zistí, že je novou Avatar, musí aj so svojím dávno strateným dvojčaťom zistiť pravdu o ich pôvode a zachrániť ľudstvo pred kolapsom, pričom ich prenasledujú ľudia i duchovia.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
+   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
+   "releaseInfo": "2012",
+   "imdbRating": 8.3,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -153,39 +134,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "The Amazing Race",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
-   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt0417299",
@@ -207,38 +155,56 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt1094229",
+   "id": "tt35854736",
    "type": "series",
-   "name": "Heartland",
-   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
+   "name": "Avatar: Seven Havens",
+   "poster": "https://images.justwatch.com/poster/348584130/s332/avatar-seven-havens.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
-   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-seven-havens.jpg",
+   "description": "Keď Pavi zistí, že je novou Avatar, musí aj so svojím dávno strateným dvojčaťom zistiť pravdu o ich pôvode a zachrániť ľudstvo pred kolapsom, pričom ich prenasledujú ľudia i duchovia.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
    "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "44 min"
+   "runtime": "23 min"
   },
   {
-   "id": "tt7678620",
+   "id": "tt1442464",
    "type": "series",
-   "name": "Bluey",
-   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
+   "name": "Taká obyčajná rodinka",
+   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
-   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
-   "releaseInfo": "2018",
-   "imdbRating": 9.2,
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
+   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
    "genres": [
-    "Animovaný",
     "Komédia",
     "Rodinný"
    ],
-   "runtime": "7 min"
+   "runtime": "21 min"
+  },
+  {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "The Amazing Race",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
+   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt0165598",
@@ -257,6 +223,40 @@
     "Romantický"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt0212671",
+   "type": "series",
+   "name": "Malcolm in the Middle",
+   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
+   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
+   "releaseInfo": "2000",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt1094229",
+   "type": "series",
+   "name": "Heartland",
+   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
+   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "44 min"
   }
  ]
 }

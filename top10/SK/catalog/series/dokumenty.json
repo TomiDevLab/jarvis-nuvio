@@ -69,22 +69,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt13530014",
-   "type": "series",
-   "name": "Signs of a Psychopath",
-   "poster": "https://images.justwatch.com/poster/204095638/s332/signs-of-a-psychopath.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/306917241/s1920/signs-of-a-psychopath.jpg",
-   "description": "Psychopati sa snažia vydávať za normálnych ľudí, ale odhaľujú sa prostredníctvom vlastných slov, poznávacích znamení a často aj zločinných činov.",
-   "releaseInfo": "2020",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "28 min"
-  },
-  {
    "id": "tt50688819",
    "type": "series",
    "name": "OOBAH: Scams for a Better Tomorrow",
@@ -102,21 +86,20 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt15715850",
+   "id": "tt13530014",
    "type": "series",
-   "name": "The Greatest",
-   "poster": "https://images.justwatch.com/poster/318907080/s332/the-greatest.jpg",
+   "name": "Signs of a Psychopath",
+   "poster": "https://images.justwatch.com/poster/204095638/s332/signs-of-a-psychopath.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356313828/s1920/the-greatest.jpg",
-   "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/306917241/s1920/signs-of-a-psychopath.jpg",
+   "description": "Psychopati sa snažia vydávať za normálnych ľudí, ale odhaľujú sa prostredníctvom vlastných slov, poznávacích znamení a často aj zločinných činov.",
+   "releaseInfo": "2020",
+   "imdbRating": 7.5,
    "genres": [
-    "Dokumentárny",
-    "Dráma",
-    "Športový"
+    "Krimi",
+    "Dokumentárny"
    ],
-   "runtime": "51 min"
+   "runtime": "28 min"
   },
   {
    "id": "tt33745056",
@@ -134,6 +117,23 @@
     "Dráma"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt15715850",
+   "type": "series",
+   "name": "The Greatest",
+   "poster": "https://images.justwatch.com/poster/318907080/s332/the-greatest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356313828/s1920/the-greatest.jpg",
+   "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt23552982",
@@ -167,6 +167,21 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt3455408",
    "type": "series",
    "name": "The Curse of Oak Island",
@@ -183,21 +198,6 @@
     "Reality"
    ],
    "runtime": "44 min"
-  },
-  {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
   },
   {
    "id": "tt35435624",

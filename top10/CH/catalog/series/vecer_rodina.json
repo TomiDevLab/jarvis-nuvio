@@ -78,23 +78,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "Das große Rennen",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
-   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt1442464",
    "type": "series",
    "name": "The Middle",
@@ -129,6 +112,23 @@
     "Sci-Fi"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "Das große Rennen",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
+   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt23640964",

@@ -150,6 +150,25 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt0455275",
+   "type": "series",
+   "name": "Prison Break",
+   "poster": "https://images.justwatch.com/poster/26738125/s332/Prison-Break.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304501678/s1920/Prison-Break.jpg",
+   "description": "Michael Scofield ist ein erfolgreicher Ingenieur, doch er ist verzweifelt. Sein Bruder Lincoln Burrows wurde eines schrecklichen Mordes schuldig gesprochen und sitzt nun in der Todeszelle des Fox River Staatsgefängnisses. Trotz der erdrückenden Beweislage gegen Lincoln ist Michael von der Unschuld seines Bruders fest überzeugt. Michael sieht keinen anderen Ausweg mehr und entschließt sich zu einem waghalsigen Ausbruchsversuch. Notgedrungen überfällt Michael also eine Bank und wird kurzerhand in dasselbe Gefängnis gesteckt, in dem sein Bruder sitzt. Zusammen wollen die beiden nun Ausbrechen und die Unschuld von Lincoln beweisen. Pikanterweise verdient sich Michael mit dem Bau von Gefängnissen seinen Lebensunterhalt, was dazu führt, dass er die gesamten Pläne des Fox River besitzt..",
+   "releaseInfo": "2005",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt2960144",
    "type": "series",
    "name": "Badhotellet",
@@ -166,23 +185,6 @@
     "Európsky"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "Büro der Legenden",
-   "poster": "https://images.justwatch.com/poster/344868669/s332/Buero-der-Legenden.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283583705/s1920/Buero-der-Legenden.jpg",
-   "description": "Guillaume Debailly, der für den französischen Geheimdienst unter dem falschen Namen „Malotru“ verdeckt ermittelt, kehrt nach einem sechsjährigen Einsatz aus Syrien zurück in seine Heimat. Dort muss er nicht nur seine Undercover-Identität vergessen, sondern auch noch mit dem Verschwinden eines Kollegen in Algerien zurechtkommen und eine junge Nachwuchsermittlerin ausbilden.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt5687612",
@@ -202,23 +204,39 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0455275",
+   "id": "tt4063800",
    "type": "series",
-   "name": "Prison Break",
-   "poster": "https://images.justwatch.com/poster/26738125/s332/Prison-Break.jpg",
+   "name": "Büro der Legenden",
+   "poster": "https://images.justwatch.com/poster/344868669/s332/Buero-der-Legenden.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304501678/s1920/Prison-Break.jpg",
-   "description": "Michael Scofield ist ein erfolgreicher Ingenieur, doch er ist verzweifelt. Sein Bruder Lincoln Burrows wurde eines schrecklichen Mordes schuldig gesprochen und sitzt nun in der Todeszelle des Fox River Staatsgefängnisses. Trotz der erdrückenden Beweislage gegen Lincoln ist Michael von der Unschuld seines Bruders fest überzeugt. Michael sieht keinen anderen Ausweg mehr und entschließt sich zu einem waghalsigen Ausbruchsversuch. Notgedrungen überfällt Michael also eine Bank und wird kurzerhand in dasselbe Gefängnis gesteckt, in dem sein Bruder sitzt. Zusammen wollen die beiden nun Ausbrechen und die Unschuld von Lincoln beweisen. Pikanterweise verdient sich Michael mit dem Bau von Gefängnissen seinen Lebensunterhalt, was dazu führt, dass er die gesamten Pläne des Fox River besitzt..",
-   "releaseInfo": "2005",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/283583705/s1920/Buero-der-Legenden.jpg",
+   "description": "Guillaume Debailly, der für den französischen Geheimdienst unter dem falschen Namen „Malotru“ verdeckt ermittelt, kehrt nach einem sechsjährigen Einsatz aus Syrien zurück in seine Heimat. Dort muss er nicht nur seine Undercover-Identität vergessen, sondern auch noch mit dem Verschwinden eines Kollegen in Algerien zurechtkommen und eine junge Nachwuchsermittlerin ausbilden.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.7,
    "genres": [
-    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt7349016",
+   "type": "series",
+   "name": "Die purpurnen Flüsse",
+   "poster": "https://images.justwatch.com/poster/111151699/s332/Die-purpurnen-Fluesse.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/107860876/s1920/Die-purpurnen-Fluesse.jpg",
+   "description": "Kommissar Niémans und seine Kollegin Camille Delauney werden immer dann an den Schauplatz eines Verbrechens beordert, wenn es sich um besonders bizarre Mordfälle handelt. Sie sollen den Behörden vor Ort mit Rat und Tat zur Seite stehen, doch die Pariser Ermittler arbeiten am liebsten zu zweit, übernachten gerne am Ort ihrer direkten Mordermittlung und nerven Zeugen, Tatverdächtige und ihre Kollegen in der Provinz mit hintersinnigen Fragen und unbequemen Wahrheiten.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.9,
+   "genres": [
     "Krimi",
     "Dráma",
     "Thriller",
     "Európsky"
    ],
-   "runtime": "44 min"
+   "runtime": "49 min"
   },
   {
    "id": "tt0387764",
@@ -253,25 +271,6 @@
     "Európsky"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt0758790",
-   "type": "series",
-   "name": "Die Tudors",
-   "poster": "https://images.justwatch.com/poster/335318115/s332/Die-Tudors.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/247329115/s1920/Die-Tudors.jpg",
-   "description": "König Heinrich VIII. ist es gelungen, mithilfe von Intrigen und gnadenloser Härte die Macht an sich zu reißen. Er schreckt nicht davor zurück, über Leichen zu gehen oder resolute Machtkämpfe auszufechten. Damit baut er sich einen Hofstaat auf, der sich vor ihm fürchtet. Doch mit seinem Verhalten und seiner Rücksichtslosigkeit hat er sich viele Feinde inner- und außerhalb des Königreichs geschaffen, die alles daran setzen, um den Monarchen zu stürzen.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Romantický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "53 min"
   }
  ]
 }

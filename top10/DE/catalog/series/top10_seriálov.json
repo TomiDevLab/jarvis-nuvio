@@ -19,6 +19,23 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt0213327",
+   "type": "series",
+   "name": "Andromeda",
+   "poster": "https://images.justwatch.com/poster/244252880/s332/Andromeda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/47037556/s1920/Andromeda.jpg",
+   "description": "In der Science-Fiction-Serie Andromeda befindet sich Dylan Hunt nach seiner Befreiung aus dem Schwarzen Loch mit seinem Team auf dem Raumschiff Andromeda, das er regelmäßig vor Angriffen schützen muss. Gleichzeitig versucht er mit seiner Crew, das Commonwealth wieder aufzubauen, dort den Frieden herzustellen und die Galaxien wieder zu vereinen. Dabei wird auch die Andromeda-Crew von anderen Sternen angegriffen und muss sich um ihre Sicherheit bemühen sowie anderen Mannschaften zur Seite stehen. Auch in ihren eigenen Reihen können sie sich der Loyalität der einzelnen Crew-Mitglieder nicht immer sicher sein.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt7631058",
    "type": "series",
    "name": "Der Herr der Ringe: Die Ringe der Macht",
@@ -35,23 +52,6 @@
     "Sci-Fi"
    ],
    "runtime": "67 min"
-  },
-  {
-   "id": "tt0213327",
-   "type": "series",
-   "name": "Andromeda",
-   "poster": "https://images.justwatch.com/poster/244252880/s332/Andromeda.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/47037556/s1920/Andromeda.jpg",
-   "description": "In der Science-Fiction-Serie Andromeda befindet sich Dylan Hunt nach seiner Befreiung aus dem Schwarzen Loch mit seinem Team auf dem Raumschiff Andromeda, das er regelmäßig vor Angriffen schützen muss. Gleichzeitig versucht er mit seiner Crew, das Commonwealth wieder aufzubauen, dort den Frieden herzustellen und die Galaxien wieder zu vereinen. Dabei wird auch die Andromeda-Crew von anderen Sternen angegriffen und muss sich um ihre Sicherheit bemühen sowie anderen Mannschaften zur Seite stehen. Auch in ihren eigenen Reihen können sie sich der Loyalität der einzelnen Crew-Mitglieder nicht immer sicher sein.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
   },
   {
    "id": "tt31510819",
@@ -97,7 +97,7 @@
    "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
    "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
    "releaseInfo": "2026",
-   "imdbRating": 5,
+   "imdbRating": 5.1,
    "genres": [
     "Krimi",
     "Dráma",
@@ -105,23 +105,6 @@
     "Vojnový"
    ],
    "runtime": "37 min"
-  },
-  {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
-   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt0348913",
@@ -143,21 +126,21 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt33043892",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Dexter: Wiedererwachen",
-   "poster": "https://images.justwatch.com/poster/356418646/s332/dexter-resurrection.jpg",
+   "name": "Nocturne",
+   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Dexter Morgan erwacht aus dem Koma und macht sich auf den Weg zu Harrison nach New York, um ihre Beziehung zu kitten. Doch als der Ermittler Angel Batista auftaucht und Fragen stellt, wird Dexter klar, dass seine Vergangenheit ihn schnell einholt.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
+   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
     "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "54 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt16358384",
@@ -175,6 +158,23 @@
     "Dráma"
    ],
    "runtime": "40 min"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Wiedererwachen",
+   "poster": "https://images.justwatch.com/poster/356418646/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Dexter Morgan erwacht aus dem Koma und macht sich auf den Weg zu Harrison nach New York, um ihre Beziehung zu kitten. Doch als der Ermittler Angel Batista auftaucht und Fragen stellt, wird Dexter klar, dass seine Vergangenheit ihn schnell einholt.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
   }
  ]
 }

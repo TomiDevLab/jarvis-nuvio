@@ -35,23 +35,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Posledná šanca",
-   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
-   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -67,6 +50,23 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Posledná šanca",
+   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
+   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
   },
   {
    "id": "tt7526136",
@@ -156,22 +156,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt10545296",
-   "type": "movie",
-   "name": "Hry o život: Balada o hadoch a vtáčatkách",
-   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322397097/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt1483013",
    "type": "movie",
    "name": "Oblivion: Nevedomí",
@@ -189,6 +173,22 @@
    "runtime": "124 min"
   },
   {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "Hry o život: Balada o hadoch a vtáčatkách",
+   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322397097/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
+  },
+  {
    "id": "tt31195136",
    "type": "movie",
    "name": "Normal",
@@ -204,24 +204,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
   },
   {
    "id": "tt32213169",
@@ -258,6 +240,24 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
+  },
+  {
+   "id": "tt23289160",
+   "type": "movie",
+   "name": "Godzilla Minus One",
+   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
+   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
+   "releaseInfo": "2023",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "125 min"
   }
  ]
 }

@@ -44,7 +44,7 @@
    "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
    "description": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
    "releaseInfo": "2026",
-   "imdbRating": 5,
+   "imdbRating": 5.1,
    "genres": [
     "Krimi",
     "Dráma",
@@ -106,6 +106,22 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
+   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt36786185",
    "type": "series",
    "name": "The Altruists",
@@ -121,22 +137,6 @@
     "Romantický"
    ],
    "runtime": "56 min"
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/345988611/s332/scrubs.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs.jpg",
-   "description": "J.D. und Turk operieren zum ersten Mal seit langer Zeit wieder gemeinsam: Die Medizin hat sich verändert, die Assistenzärzte haben sich verändert, aber ihre Bromance hat die Zeit überdauert. Alte und neue Charaktere navigieren mit Lachen, Herz und einigen Überraschungen durch die Gewässer des Sacred Heart.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt31614143",
@@ -191,22 +191,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt37972251",
-   "type": "series",
-   "name": "War",
-   "poster": "https://images.justwatch.com/poster/354890779/s332/war.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347995039/s1920/war.jpg",
-   "description": "Zwei der renommiertesten rivalisierenden Kanzleien Londons – Cathcarts und Taylor & Byrne – stehen sich in der Scheidungsklage des Jahrhunderts gegenüber: Tech-Gigant Morgan Henderson und seine getrennt lebende Frau, die internationale Filmstar Carla Duval. Beide Seiten sind sich sicher, dass sie gewinnen werden. Doch als sich der Fall zuspitzt und Loyalitäten bröckeln, steht der Ruf aller Beteiligten auf dem Spiel, und jeder kämpft um den Sieg.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "49 min"
-  },
-  {
    "id": "tt23734948",
    "type": "series",
    "name": "The Pendragon Cycle: Rise of the Merlin",
@@ -225,23 +209,38 @@
    "runtime": "64 min"
   },
   {
-   "id": "tt37063558",
+   "id": "tt13918446",
    "type": "series",
-   "name": "R.J. Decker",
-   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
-   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
+   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "65 min"
+  },
+  {
+   "id": "tt37972251",
+   "type": "series",
+   "name": "War",
+   "poster": "https://images.justwatch.com/poster/354890779/s332/war.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347995039/s1920/war.jpg",
+   "description": "Zwei der renommiertesten rivalisierenden Kanzleien Londons – Cathcarts und Taylor & Byrne – stehen sich in der Scheidungsklage des Jahrhunderts gegenüber: Tech-Gigant Morgan Henderson und seine getrennt lebende Frau, die internationale Filmstar Carla Duval. Beide Seiten sind sich sicher, dass sie gewinnen werden. Doch als sich der Fall zuspitzt und Loyalitäten bröckeln, steht der Ruf aller Beteiligten auf dem Spiel, und jeder kämpft um den Sieg.",
    "releaseInfo": "2026",
    "imdbRating": 7.1,
    "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "43 min"
+   "runtime": "49 min"
   }
  ]
 }

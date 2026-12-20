@@ -105,6 +105,26 @@
    "runtime": "90 min"
   },
   {
+   "id": "tt1067106",
+   "type": "movie",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "96 min"
+  },
+  {
    "id": "tt1186367",
    "type": "movie",
    "name": "Nindža zabijak",
@@ -140,26 +160,6 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt1067106",
-   "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0018192",
    "type": "movie",
    "name": "Napoleon",
@@ -176,22 +176,6 @@
     "Európsky"
    ],
    "runtime": "332 min"
-  },
-  {
-   "id": "tt3166500",
-   "type": "movie",
-   "name": "Homesick",
-   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
-   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
-   "releaseInfo": "2015",
-   "imdbRating": 5.6,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "106 min"
   },
   {
    "id": "tt0085334",
@@ -212,23 +196,20 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0070832",
+   "id": "tt3166500",
    "type": "movie",
-   "name": "Tri oriešky pre Popolušku",
-   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "name": "Homesick",
+   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
-   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
+   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
+   "releaseInfo": "2015",
+   "imdbRating": 5.6,
    "genres": [
     "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
     "Európsky"
    ],
-   "runtime": "82 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt0096061",
@@ -250,24 +231,41 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt2194499",
+   "id": "tt0070832",
    "type": "movie",
-   "name": "Lásky čas",
-   "poster": "https://images.justwatch.com/poster/297588667/s332/lasky-cas.jpg",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/188571484/s1920/lasky-cas.jpg",
-   "description": "Tim práve dospel do veku, keď mu otec prezradí rodinné tajomstvo. Všetci muži v ich rodine totiž môžu tak trochu cestovať v čase. „Tak trochu“ v tomto prípade znamená, že sa môžu vracať len do minulosti, k udalostiam, ktoré oni sami prežili. Stačí nájsť tmavý kút, zavrieť oči, zovrieť päste a ste tam, kde ste si priali byť. Tim sa okamžite rozhodne využiť túto schopnosť na to najdôležitejšie, čo človek v jeho veku potrebuje. Teda na získanie dievčaťa, pokiaľ možno pekného, múdreho, dobrého a lačného po sexe. To Timovo sa volá Mary a ich vzťah je dokonalý, pretože všetky nedokonalosti Tim okamžite napraví. Ale ani s takouto schopnosťou nemôže život do nekonečna klamať, obzvlášť, keď je to podliak, ktorý vám pripravuje jeden neľahký problém za druhým. S každým návratom totiž prídete o všetko, čo ste do tej doby prežili. A to niekedy dosť zamrzí.",
-   "releaseInfo": "2013",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
+   "id": "tt0369436",
+   "type": "movie",
+   "name": "Vianoce na štvrtú",
+   "poster": "https://images.justwatch.com/poster/302211844/s332/vianoce-na-stvrtu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340458281/s1920/vianoce-na-stvrtu.jpg",
+   "description": "Každý rok na Vianoce šťastne slobodní Brad a Kat unikajú svojim rozvedeným rodičom a nepríjemným príbuzným, každý rok nasadajú do lietadla a mieria niekam ďaleko. Tento rok ale padla nepreniknuteľná hmla, letisko bolo uzavreté a nešťastnej dvojici nezostáva nič iné ako počas jedného hektického, bláznivého dňa osláviť štvoro rodinných Vianoc. Brad sa naučí, ako nainštalovať satelit, Kate sa v nafukovacom vianočnom hrade stretne s armádou skutočne neposlušných detí a obaja sa zapletú do uleteného vianočného predstavenia. Dokáže vzťah Brada a Kate prežiť štvoro Vianoc?",
+   "releaseInfo": "2008",
+   "imdbRating": 5.8,
    "genres": [
     "Komédia",
     "Dráma",
-    "Fantasy",
     "Romantický",
-    "Sci-Fi",
     "Európsky"
    ],
-   "runtime": "123 min"
+   "runtime": "88 min"
   }
  ]
 }

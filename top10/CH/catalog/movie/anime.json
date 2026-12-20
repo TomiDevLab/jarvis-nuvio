@@ -37,25 +37,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt14413964",
-   "type": "movie",
-   "name": "Steps: Die Stiefschwestern",
-   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
-   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt5311514",
    "type": "movie",
    "name": "Your Name.",
@@ -74,23 +55,23 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt26743210",
+   "id": "tt14413964",
    "type": "movie",
-   "name": "Drachenzähmen leicht gemacht",
-   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
-   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
    "genres": [
     "Akčný",
+    "Animovaný",
     "Komédia",
-    "Dráma",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "125 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt0058536",
@@ -112,6 +93,46 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "125 min"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt4772188",
    "type": "movie",
    "name": "Flow",
@@ -129,21 +150,22 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0107688",
+   "id": "tt0060345",
    "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "name": "Die gestohlenen Weihnachtsgeschenke",
+   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
    "genres": [
     "Animovaný",
+    "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "76 min"
+   "runtime": "26 min"
   },
   {
    "id": "tt28650488",
@@ -166,24 +188,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0060345",
-   "type": "movie",
-   "name": "Die gestohlenen Weihnachtsgeschenke",
-   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "26 min"
-  },
-  {
    "id": "tt32565993",
    "type": "movie",
    "name": "Glennkill: Ein Schafskrimi",
@@ -203,25 +207,39 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt18270542",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "119 min"
+   "runtime": "100 min"
   },
   {
    "id": "tt36583977",
@@ -259,24 +277,6 @@
     "Rodinný"
    ],
    "runtime": "12 min"
-  },
-  {
-   "id": "tt0338348",
-   "type": "movie",
-   "name": "Der Polarexpress",
-   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
-   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
-   "releaseInfo": "2004",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "100 min"
   }
  ]
 }

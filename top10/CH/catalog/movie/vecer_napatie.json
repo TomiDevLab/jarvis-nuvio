@@ -141,21 +141,21 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt26657236",
+   "id": "tt21357150",
    "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/358420472/s332/Avengers-The-Kang-Dynasty.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
+   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.9,
    "genres": [
-    "Horor",
+    "Akčný",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "111 min"
+   "runtime": "165 min"
   },
   {
    "id": "tt12003946",
@@ -173,6 +173,23 @@
     "Thriller"
    ],
    "runtime": "112 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt32213169",
@@ -245,23 +262,6 @@
     "Sci-Fi"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt32261958",
-   "type": "movie",
-   "name": "Verity – Dunkle Geheimnisse",
-   "poster": "https://images.justwatch.com/poster/356319186/s332/verity.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322187680/s1920/verity.jpg",
-   "description": "Die erfolglose Schriftstellerin Lowen Ashleigh zieht auf das abgelegene Anwesen der Crawfords, um dort als Ghostwriterin für Verity Crawford zu arbeiten. Nachdem Lowen auf scheinbar erschreckende autobiografische Aufzeichnungen von Verity stößt, ringt sie mit den verstörenden Geständnissen über Veritys Ehemann Jeremy und findet es schwer, Fiktion von Realität, Manipulation von Anziehung und Gelegenheit von Besessenheit zu unterscheiden.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "117 min"
   }
  ]
 }

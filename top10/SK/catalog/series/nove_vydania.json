@@ -87,24 +87,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt37433759",
-   "type": "series",
-   "name": "Trinity",
-   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
-   "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-   "releaseInfo": "2026",
-   "imdbRating": 5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Vojnový"
-   ],
-   "runtime": "37 min"
-  },
-  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -120,6 +102,24 @@
     "Sci-Fi"
    ],
    "runtime": "54 min"
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.1,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "37 min"
   },
   {
    "id": "tt36475261",
@@ -171,23 +171,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt27497448",
    "type": "series",
    "name": "Rytier siedmich kráľovstiev",
@@ -206,22 +189,38 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt23148340",
    "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
     "Dráma",
     "Horor",
     "Thriller"
    ],
-   "runtime": "38 min"
+   "runtime": "50 min"
+  },
+  {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
   }
  ]
 }

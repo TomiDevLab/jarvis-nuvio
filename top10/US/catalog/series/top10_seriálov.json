@@ -38,6 +38,25 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://images.justwatch.com/poster/309999240/s332/percy-jackson-and-the-olympians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
+   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
    "id": "tt8014982",
    "type": "series",
    "name": "The Body",
@@ -70,25 +89,6 @@
     "Thriller"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt12324366",
-   "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://images.justwatch.com/poster/309999240/s332/percy-jackson-and-the-olympians.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
-   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "41 min"
   },
   {
    "id": "tt36843594",

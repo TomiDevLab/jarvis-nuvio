@@ -103,23 +103,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "A test",
-   "poster": "https://images.justwatch.com/poster/356944725/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "Halloween éjjelén egy lányokból álló tánccsapat a katolikus bűntudat, szentségtelen vágyak és kísérteties látomások örvényébe kerül egy pokollá váló beavatási szertartáson.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt9288030",
    "type": "series",
    "name": "Reacher",
@@ -146,7 +129,7 @@
    "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
    "description": "Egy hősies tengerésztiszt új kapcsolata a védelmi miniszterrel olyan titkokra derít fényt, amelyek a minisztert egy globális fenyegetéshez köthetik.",
    "releaseInfo": "2026",
-   "imdbRating": 5,
+   "imdbRating": 5.1,
    "genres": [
     "Krimi",
     "Dráma",
@@ -156,21 +139,38 @@
    "runtime": "37 min"
   },
   {
-   "id": "tt5622316",
+   "id": "tt8014982",
    "type": "series",
-   "name": "A kiválasztottak",
-   "poster": "https://images.justwatch.com/poster/334978929/s332/a-kivalasztottak.jpg",
+   "name": "A test",
+   "poster": "https://images.justwatch.com/poster/356944725/s332/the-body.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/250255497/s1920/a-kivalasztottak.jpg",
-   "description": "A sorozat Jézus életéről szól, azoknak az embereknek a szemszögéből elbeszélve, akik találkoztak vele - egy karizmatikus fiatal halász, aki adósságba fulladt, egy nő, akit valódi démonok gyötörtek, egy fiatal vámszedő, akit gyűlölt a környezete, és egy vallási vezető, akit kétségek gyötörtek saját hitének hagyományaival kapcsolatban.",
-   "releaseInfo": "2019",
-   "imdbRating": 9.1,
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "Halloween éjjelén egy lányokból álló tánccsapat a katolikus bűntudat, szentségtelen vágyak és kísérteties látomások örvényébe kerül egy pokollá váló beavatási szertartáson.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
     "Dráma",
-    "Historický"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "57 min"
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Feltámadás",
+   "poster": "https://images.justwatch.com/poster/335837915/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "A történet három héttel azt követően veszi fel a fonalat, hogy Dextert lelőtte a fia, majd a kómából felébredve szembesül Harrison rejtélyes eltűnésével. Elhatározza, hogy New Yorkba utazik, hogy megtalálja őt, és jóvátegye a múltbéli hibáit. Eközben Angel Batista nyomozó gyanakodni kezd, ami ráébreszti Dextert arra, hogy régi élete ismét kísérteni kezdi. A soha nem alvó metropolisz sötét és veszélyekkel teli színtérré válik számukra, ahol mindketten kénytelenek szembenézni saját belső árnyaikkal.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
   }
  ]
 }

@@ -20,6 +20,22 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -37,22 +53,6 @@
     "Rodinný"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt0314331",
@@ -105,6 +105,27 @@
    "runtime": "159 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt0319343",
    "type": "movie",
    "name": "Vianočný škriatok",
@@ -123,25 +144,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt32565993",
-   "type": "movie",
-   "name": "Ovce na stope",
-   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
-   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -158,6 +160,26 @@
     "Rodinný"
    ],
    "runtime": "100 min"
+  },
+  {
+   "id": "tt1067106",
+   "type": "movie",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "96 min"
   },
   {
    "id": "tt32213169",
@@ -250,22 +272,6 @@
     "Rodinný"
    ],
    "runtime": "114 min"
-  },
-  {
-   "id": "tt0388419",
-   "type": "movie",
-   "name": "Vianoce naruby",
-   "poster": "https://images.justwatch.com/poster/310161896/s332/vianoce-naruby.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10104075/s1920/vianoce-naruby.jpg",
-   "description": "Luther Krank už má Vianoc naozaj plné zuby! Obzvlášť komercia spojená s týmito sviatkami lásky, pokoja a mieru mu ide zopár rokov neuveriteľne na nervy. No aby nezarmútil svoju dcéru Blair to zatiaľ nikdy nedával príliš najavo a vždy sa veľmi snažil, aby spolu s manželkou Norou pripravili naozaj dokonalé vianočné oslavy. No keď im Blair oznámi, že tohtoročné sviatky neplánuje tráviť doma, Luther to pochopí ako svoju veľkú šancu – rozhodnú sa s Norou Vianoce tento rok jednoducho odignorovať. Namiesto toho nekonečne veľa slnka a slanej vody na nezabudnuteľnej dovolenke v Karibiku! Ibaže Krankovcom sa napokon predsa len nepodarí uniknúť vianočnému šialenstvu, ako dúfali. Blair sa totiž náhle rozhodne inak, chce sa na sviatky vrátiť domov. Luther a Nora majú sotva 24 hodín na to, aby vyzdobili dom a všetko pripravili, čo sa však zdá, vzhľadom na okolnosti, absolútne nemožné. No ak sa im to náhodou podarí, bude to čosi ako ich osobný vianočný zázrak...",
-   "releaseInfo": "2004",
-   "imdbRating": 5.6,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "99 min"
   }
  ]
 }

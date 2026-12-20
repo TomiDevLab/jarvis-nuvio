@@ -120,22 +120,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "99 min"
-  },
-  {
    "id": "tt32358390",
    "type": "movie",
    "name": "The Cycle - Die Wiederkehr",
@@ -151,6 +135,22 @@
     "Thriller"
    ],
    "runtime": "111 min"
+  },
+  {
+   "id": "tt16300962",
+   "type": "movie",
+   "name": "When Evil Lurks",
+   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
+   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.9,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "99 min"
   },
   {
    "id": "tt4857264",
@@ -204,22 +204,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt1020530",
-   "type": "movie",
-   "name": "Eden Lake",
-   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
-   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
-   "releaseInfo": "2008",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt3986820",
    "type": "movie",
    "name": "The Endless",
@@ -239,20 +223,37 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt8036976",
+   "id": "tt1020530",
    "type": "movie",
-   "name": "Send Help",
-   "poster": "https://images.justwatch.com/poster/347285192/s332/send-help.jpg",
+   "name": "Eden Lake",
+   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/336857109/s1920/send-help.jpg",
-   "description": "Linda Liddle zählt zu den Angestellten, die im Unternehmen (nicht unbedingt freiwillig) unter dem Radar fliegt und deshalb kaum Beachtung findet. Ihr Alltag ändert sich jedoch von einem Moment auf den anderen, als sie gemeinsam mit ihrem Vorgesetzten Bradley Preston nach einem Flugzeugabsturz auf einer einsamen Insel strandet. Als einzige Überlebende stehen die beiden nun vor der Herausforderung, sich in dieser unwirtlichen Umgebung nicht nur zurechtzufinden, sondern den Überlebenskampf sicher für sich zu entscheiden. Früh treten die alten beruflichen Spannungen und unausgefochtene Konflikte an die Oberfläche, während die beiden gezwungen sind, zusammenzuarbeiten, um Nahrung, Schutz und einen Weg zur Rettung zu finden. Doch aus dem gemeinsamen Überlebenskampf entwickelt sich ein Spiel aus Kontrolle und Misstrauen, in dem keiner bereit ist, die Oberhand zu verlieren.",
-   "releaseInfo": "2026",
+   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
+   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
+   "releaseInfo": "2008",
    "imdbRating": 6.7,
    "genres": [
     "Horor",
     "Thriller"
    ],
-   "runtime": "113 min"
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus",
+   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
+   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
   }
  ]
 }

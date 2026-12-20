@@ -35,23 +35,6 @@
    "runtime": "167 min"
   },
   {
-   "id": "tt2056785",
-   "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://images.justwatch.com/poster/359040395/s332/wildwood.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
-   "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy"
-   ],
-   "runtime": "130 min"
-  },
-  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Der Astronaut – Project Hail Mary",
@@ -67,6 +50,23 @@
     "Sci-Fi"
    ],
    "runtime": "157 min"
+  },
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "poster": "https://images.justwatch.com/poster/359040395/s332/wildwood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345558444/s1920/wildwood.jpg",
+   "description": "Prues Abenteuer beginnen in den Wäldern außerhalb von Portland, als sie sich auf die Suche nach ihrem entführten Bruder macht.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy"
+   ],
+   "runtime": "130 min"
   },
   {
    "id": "tt1160419",
@@ -103,24 +103,6 @@
    "runtime": "150 min"
   },
   {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
-   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
-  },
-  {
    "id": "tt31378509",
    "type": "movie",
    "name": "Dune: Part Three",
@@ -137,6 +119,24 @@
     "Sci-Fi"
    ],
    "runtime": "151 min"
+  },
+  {
+   "id": "tt1856101",
+   "type": "movie",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
+   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "164 min"
   },
   {
    "id": "tt0241527",
@@ -225,22 +225,21 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt7131622",
+   "id": "tt21357150",
    "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/358420472/s332/Avengers-The-Kang-Dynasty.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
+   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.9,
    "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma",
-    "Thriller"
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "162 min"
+   "runtime": "165 min"
   }
  ]
 }

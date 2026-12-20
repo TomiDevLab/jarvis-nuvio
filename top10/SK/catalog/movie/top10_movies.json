@@ -35,23 +35,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Posledná šanca",
-   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
-   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -69,19 +52,21 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt18225078",
+   "id": "tt12042730",
    "type": "movie",
-   "name": "The 90s Club",
-   "poster": "https://images.justwatch.com/poster/320699021/s332/the-90s-club.jpg",
+   "name": "Posledná šanca",
+   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
-   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.2,
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
+   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
    "genres": [
-    "Dokumentárny"
+    "Akčný",
+    "Komédia",
+    "Sci-Fi"
    ],
-   "runtime": "85 min"
+   "runtime": "157 min"
   },
   {
    "id": "tt0314331",
@@ -99,6 +84,21 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt18225078",
+   "type": "movie",
+   "name": "The 90s Club",
+   "poster": "https://images.justwatch.com/poster/359544722/s332/the-90s-club.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
+   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "85 min"
   },
   {
    "id": "tt7526136",
@@ -135,23 +135,20 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt16995302",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Santove vrece darčekov",
-   "poster": "https://images.justwatch.com/poster/356486805/s332/the-man-with-the-bag.jpg",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/the-man-with-the-bag.jpg",
-   "description": "Keď Santove ikonické červené vrece ukradne ohrdnutá elfka plná zášti, Vianoce sú náhle v ohrození. Do najdôležitejšej noci v roku zostáva len málo času, a tak Santa naverbuje zlodeja zo svojho „zoznamu hriešnikov“. Ten dá rýchlo dohromady partiu zločinecky talentovaných outsiderov, ktorí sa s malou pomocou elfov a sobov pokúsia vykonať tú najnečakanejšiu lúpež svojho života.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Krimi",
-    "Fantasy",
     "Rodinný"
    ],
-   "runtime": "114 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt31514146",

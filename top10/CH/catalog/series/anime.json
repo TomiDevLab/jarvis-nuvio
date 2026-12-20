@@ -20,24 +20,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt2861424",
-   "type": "series",
-   "name": "Rick and Morty",
-   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
-   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
-   "releaseInfo": "2013",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -56,6 +38,24 @@
     "Sci-Fi"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://images.justwatch.com/poster/300655827/s332/Rick-and-Morty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348352508/s1920/Rick-and-Morty.jpg",
+   "description": "Der geniale aber versoffene Wissenschaftler Rick erlebt mit seinem pubertierenden Enkel Morty in Parallelwelten und anderen Dimensionen viele wilde Eskapaden.",
+   "releaseInfo": "2013",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt0121955",
@@ -182,6 +182,24 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt0397306",
+   "type": "series",
+   "name": "American Dad",
+   "poster": "https://images.justwatch.com/poster/270840333/s332/American-Dad.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342812584/s1920/American-Dad.jpg",
+   "description": "Stan Smith ist ein echter Vorzeigeamerikaner. Als Waffenexperte bei der CIA immer auf den Fall eines terroristischen Anschlags vorbereitet, würde er alles dafür tun, sein geliebtes Vaterland zu beschützen. Neben seiner Tätigkeit bei der CIA ist er vor allem eins: Familienmensch. Dem Anschein nach sind die Smiths also eine ganz normale Familie, wären da neben dem pubertierenden Sohn Steve und der ultra-liberalen Tochter Hayley nicht noch die Familienmitglieder Roger und Klaus. Roger, ein Alien, wurde von Stan einst aus der Area 51 vor dem sicheren Tod gerettet, und Klaus ist ein deutsch-sprechender Goldfisch – ein missglücktes Experiment aus den CIA-Labors.",
+   "releaseInfo": "2005",
+   "imdbRating": 7.4,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -238,24 +256,6 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt39395275",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus",
-   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
-   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
   }
  ]
 }

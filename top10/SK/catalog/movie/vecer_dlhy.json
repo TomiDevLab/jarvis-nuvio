@@ -18,23 +18,6 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Posledná šanca",
-   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
-   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Duna: Časť druhá",
@@ -52,20 +35,21 @@
    "runtime": "167 min"
   },
   {
-   "id": "tt1130884",
+   "id": "tt12042730",
    "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "name": "Posledná šanca",
+   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
+   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
+   "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Krimi",
-    "Thriller"
+    "Akčný",
+    "Komédia",
+    "Sci-Fi"
    ],
-   "runtime": "138 min"
+   "runtime": "157 min"
   },
   {
    "id": "tt1160419",
@@ -83,6 +67,22 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt1130884",
+   "type": "movie",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
+   "genres": [
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "138 min"
   },
   {
    "id": "tt1856101",
@@ -137,6 +137,23 @@
    "runtime": "159 min"
   },
   {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
    "id": "tt0181689",
    "type": "movie",
    "name": "Minority Report",
@@ -153,23 +170,6 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
-  },
-  {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
   },
   {
    "id": "tt37803364",

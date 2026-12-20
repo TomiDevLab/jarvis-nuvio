@@ -20,23 +20,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt7678620",
-   "type": "series",
-   "name": "Bluey",
-   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
-   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
-   "releaseInfo": "2018",
-   "imdbRating": 9.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "7 min"
-  },
-  {
    "id": "tt5421602",
    "type": "series",
    "name": "Anna zo Zeleného domu",
@@ -94,23 +77,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1094229",
-   "type": "series",
-   "name": "Heartland",
-   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
-   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -129,6 +95,40 @@
    "runtime": "18 min"
   },
   {
+   "id": "tt1094229",
+   "type": "series",
+   "name": "Heartland",
+   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
+   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "44 min"
+  },
+  {
+   "id": "tt0212671",
+   "type": "series",
+   "name": "Malcolm in the Middle",
+   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
+   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
+   "releaseInfo": "2000",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar: Seven Havens",
@@ -137,7 +137,7 @@
    "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-seven-havens.jpg",
    "description": "Keď Pavi zistí, že je novou Avatar, musí aj so svojím dávno strateným dvojčaťom zistiť pravdu o ich pôvode a zachrániť ľudstvo pred kolapsom, pričom ich prenasledujú ľudia i duchovia.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -164,23 +164,6 @@
     "Romantický"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "The Amazing Race",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
-   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
   },
   {
    "id": "tt23640964",
@@ -222,6 +205,23 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "The Amazing Race",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
+   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt1442464",

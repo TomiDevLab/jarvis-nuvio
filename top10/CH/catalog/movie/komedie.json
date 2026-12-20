@@ -18,25 +18,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -54,6 +35,25 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt14173636",
@@ -110,23 +110,6 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Tatsächlich… Liebe",
@@ -142,6 +125,22 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Kevin - Allein zu Haus",
+   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
+   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt12003946",
@@ -161,20 +160,21 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt6611324",
    "type": "movie",
-   "name": "Kevin - Allein zu Haus",
-   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "name": "Guarding Stars",
+   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
-   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
+   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
    "genres": [
     "Komédia",
-    "Rodinný"
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "103 min"
+   "runtime": "110 min"
   },
   {
    "id": "tt7131622",
@@ -227,24 +227,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt4357198",
-   "type": "movie",
-   "name": "How to Make a Killing: Todsicheres Erbe",
-   "poster": "https://images.justwatch.com/poster/346650440/s332/how-to-make-a-killing-todsicheres-erbe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338965566/s1920/how-to-make-a-killing-todsicheres-erbe.jpg",
-   "description": "Ein junger Mann schmiedet einen mörderischen Plan, um an das Vermögen seiner Familie zu gelangen.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt33071426",
    "type": "movie",
    "name": "The Drama",
@@ -259,6 +241,24 @@
     "Krimi",
     "Dráma",
     "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt4357198",
+   "type": "movie",
+   "name": "How to Make a Killing: Todsicheres Erbe",
+   "poster": "https://images.justwatch.com/poster/346650440/s332/how-to-make-a-killing-todsicheres-erbe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338965566/s1920/how-to-make-a-killing-todsicheres-erbe.jpg",
+   "description": "Ein junger Mann schmiedet einen mörderischen Plan, um an das Vermögen seiner Familie zu gelangen.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
    ],
    "runtime": "105 min"
   }

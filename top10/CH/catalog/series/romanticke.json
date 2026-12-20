@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "tt0330251",
+   "type": "series",
+   "name": "The L Word - Wenn Frauen Frauen lieben",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
+   "description": "Vier Jahre nachdem der Fernsehsender Showtime schwule Männer zum Dreh- und Angelpunkt seiner Serie \"Queer as Folk\" machte, war es Zeit für eine kleine Wende durch L Word. Dieses Drama, das sich mit einer stark verwurzelten Gruppe von Lesben in Los Angeles beschäftigt, war sowohl in Sachen Stil als auch Inhalt weit von seinem männlichen Arbeiterklasse-Gegenstück entfernt. Während die Männer von \"Queer as Folk\" ein tolles, wenn auch melodramatisches Leben in einer Mittelklasse-Gegend von Pittsburgh führten, waren die Frauen von L Word im sonnigen Kalifornien zuhause, mit all ihren beeindruckenden Häusern, erfolgreichen Jobs und sexy Klamotten. Jedoch orientierte sich L Word eher an den täglichen Dramen von Serien wie Die besten Jahre als an den Seifenoper-Schemata von \"Queer as Folk\", und das Resultat war überraschend emotional und effektiv – passend durchgestylt, aber nie übertrieben.",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt36786185",
    "type": "series",
    "name": "The Altruists",
@@ -37,22 +53,6 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt0330251",
-   "type": "series",
-   "name": "The L Word - Wenn Frauen Frauen lieben",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/The-L-Word-Wenn-Frauen-Frauen-lieben.jpg",
-   "description": "Vier Jahre nachdem der Fernsehsender Showtime schwule Männer zum Dreh- und Angelpunkt seiner Serie \"Queer as Folk\" machte, war es Zeit für eine kleine Wende durch L Word. Dieses Drama, das sich mit einer stark verwurzelten Gruppe von Lesben in Los Angeles beschäftigt, war sowohl in Sachen Stil als auch Inhalt weit von seinem männlichen Arbeiterklasse-Gegenstück entfernt. Während die Männer von \"Queer as Folk\" ein tolles, wenn auch melodramatisches Leben in einer Mittelklasse-Gegend von Pittsburgh führten, waren die Frauen von L Word im sonnigen Kalifornien zuhause, mit all ihren beeindruckenden Häusern, erfolgreichen Jobs und sexy Klamotten. Jedoch orientierte sich L Word eher an den täglichen Dramen von Serien wie Die besten Jahre als an den Seifenoper-Schemata von \"Queer as Folk\", und das Resultat war überraschend emotional und effektiv – passend durchgestylt, aber nie übertrieben.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt13720112",
    "type": "series",
    "name": "Die Kaiserin",
@@ -87,6 +87,23 @@
    "runtime": "21 min"
   },
   {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Stolz und Vorurteil",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt3006802",
    "type": "series",
    "name": "Outlander",
@@ -104,21 +121,20 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt36475261",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Stolz und Vorurteil",
-   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "name": "Maxton Hall – Die Welt zwischen uns",
+   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
-   "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
+   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "53 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt4955642",
@@ -156,22 +172,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – Die Welt zwischen uns",
-   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
-   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt0410975",
    "type": "series",
    "name": "Desperate Housewives",
@@ -206,6 +206,22 @@
    "runtime": "49 min"
   },
   {
+   "id": "tt0413573",
+   "type": "series",
+   "name": "Grey's Anatomy: Die jungen Ärzte",
+   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
+   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+   "releaseInfo": "2005",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "47 min"
+  },
+  {
    "id": "tt39201866",
    "type": "series",
    "name": "100 Days of Deception",
@@ -225,22 +241,6 @@
     "Reality"
    ],
    "runtime": "71 min"
-  },
-  {
-   "id": "tt0413573",
-   "type": "series",
-   "name": "Grey's Anatomy: Die jungen Ärzte",
-   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
-   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "47 min"
   },
   {
    "id": "tt0898266",

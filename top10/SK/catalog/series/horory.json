@@ -54,23 +54,6 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt1520211",
    "type": "series",
    "name": "Walking Dead",
@@ -89,6 +72,40 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "50 min"
+  },
+  {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -105,23 +122,6 @@
     "Thriller"
    ],
    "runtime": "38 min"
-  },
-  {
-   "id": "tt23148340",
-   "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "50 min"
   },
   {
    "id": "tt39980704",
@@ -143,41 +143,21 @@
    "runtime": "30 min"
   },
   {
-   "id": "tt0460681",
+   "id": "tt11540908",
    "type": "series",
-   "name": "Hrozba z temnoty",
-   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
-   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
-   "releaseInfo": "2005",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
    "genres": [
     "Dráma",
-    "Fantasy",
     "Horor",
-    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "45 min"
-  },
-  {
-   "id": "tt13210788",
-   "type": "series",
-   "name": "Monštrum - Príbeh Jeffreyho Dahmera",
-   "poster": "https://images.justwatch.com/poster/300811021/s332/monstrum-pribeh-jeffreyho-dahmera.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300811026/s1920/monstrum-pribeh-jeffreyho-dahmera.jpg",
-   "description": "Usvedčený zabiják Jeffrey Dahmer za viac ako desať rokov zavraždil sedemnásť mladých chlapcov a mužov. Ako to, že tak dlho dokázal unikať spravedlnosti?",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "54 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt35934755",
@@ -195,23 +175,6 @@
     "Thriller"
    ],
    "runtime": "40 min"
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt2708480",
@@ -232,15 +195,71 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt0052520",
+   "id": "tt2560140",
    "type": "series",
-   "name": "Zóna súmraku",
-   "poster": "https://images.justwatch.com/poster/79970590/s332/zona-sumraku.jpg",
+   "name": "Útok na titána",
+   "poster": "https://images.justwatch.com/poster/306747132/s332/utok-na-titana.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310086042/s1920/zona-sumraku.jpg",
-   "description": "Séria nesúvisiacich príbehov obsahujúcich drámu, psychologický thriller, fantáziu, sci-fi, napätie alebo hrôzu, často končiac strašidelným alebo neočakávaným zvratom.",
-   "releaseInfo": "1959",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/302212233/s1920/utok-na-titana.jpg",
+   "description": "Ľudia boli nútení bojovať s obrami, aby zachránili svoj kmeň. Keď bolo najhoršie, postavili niekoľko miest pod ochranou mohutných hradieb, ktoré obri nedokázali prekonať. Ľudia za hradbami si mohli na sto rokov vydýchnuť a žiť v relatívnom pokoji, ale odrezaní od vonkajšieho sveta. Mier však trval len do dňa, keď na jedno z týchto opevnených miest, Máriu, zaútočil nikdy predtým nevidený 60-metrový obor, ktorému sa podarilo prekonať obranu mesta. Hlavná postava príbehu, Aren Jaegar, a jeho adoptívna sestra Mikasa, pri útoku stratia matku a vydávajú sa na cestu do nehostinného sveta.",
+   "releaseInfo": "2013",
+   "imdbRating": 9.1,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "25 min"
+  },
+  {
+   "id": "tt13210788",
+   "type": "series",
+   "name": "Monštrum - Príbeh Jeffreyho Dahmera",
+   "poster": "https://images.justwatch.com/poster/300811021/s332/monstrum-pribeh-jeffreyho-dahmera.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300811026/s1920/monstrum-pribeh-jeffreyho-dahmera.jpg",
+   "description": "Usvedčený zabiják Jeffrey Dahmer za viac ako desať rokov zavraždil sedemnásť mladých chlapcov a mužov. Ako to, že tak dlho dokázal unikať spravedlnosti?",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "54 min"
+  },
+  {
+   "id": "tt1844624",
+   "type": "series",
+   "name": "American Horror Story",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
+   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Hrozba z temnoty",
+   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
+   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
+   "releaseInfo": "2005",
+   "imdbRating": 8.4,
    "genres": [
     "Dráma",
     "Fantasy",
@@ -248,24 +267,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "28 min"
-  },
-  {
-   "id": "tt36303968",
-   "type": "series",
-   "name": "Furious",
-   "poster": "https://images.justwatch.com/poster/348297009/s332/posadnutost.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346726358/s1920/posadnutost.jpg",
-   "description": "Agentka FBI Alice Blacková pátra po záhadnej a vypočítavej sériovej vražedkyni. Obe kráčajú vlastnými cestami k spravodlivosti a ako sa ich životy začínajú prepletať, hranica medzi dobrom a zlom sa začína rozmazávať.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "52 min"
+   "runtime": "45 min"
   }
  ]
 }

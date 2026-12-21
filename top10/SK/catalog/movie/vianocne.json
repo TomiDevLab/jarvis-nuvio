@@ -80,6 +80,7 @@
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -143,24 +144,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0319343",
-   "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0059026",
    "type": "movie",
    "name": "Vianoce Charlieho Browna",
@@ -180,24 +163,22 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1067106",
+   "id": "tt0319343",
    "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
    "genres": [
-    "Animovaný",
     "Komédia",
-    "Dráma",
     "Fantasy",
     "Rodinný",
-    "Európsky"
+    "Romantický"
    ],
-   "runtime": "96 min"
+   "runtime": "97 min"
   }
  ]
 }

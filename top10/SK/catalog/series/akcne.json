@@ -56,6 +56,23 @@
    "runtime": "67 min"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Kráľ Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -72,23 +89,6 @@
     "Thriller"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Kráľ Tulsy",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
-   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt27995113",
@@ -212,24 +212,6 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt1190634",
    "type": "series",
    "name": "The Boys",
@@ -248,22 +230,40 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt36849871",
+   "id": "tt33332385",
    "type": "series",
-   "name": "Marshals: Príbeh z Yellowstonu",
-   "poster": "https://images.justwatch.com/poster/340694966/s332/marshals.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342764561/s1920/marshals.jpg",
-   "description": "Ranč Yellowstone má za sebou, a tak sa Kayce Dutton stáva členom elitnej jednotky šerifov, kde využíva svoje zručnosti kovboja a člena Navy SEAL, aby presadzoval právo v Montane. Tu sa musí so svojimi parťákmi venovať rodine, plniť si povinnosti a platiť vysokú psychologickú daň za prácu v prvej línii v boji s násilím v tomto regióne.",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 6.2,
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt41939482",
+   "type": "series",
+   "name": "Sinui Guseul",
+   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
+   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
     "Akčný",
-    "Krimi",
     "Dráma",
-    "Western"
+    "Historický",
+    "Romantický"
    ],
-   "runtime": "43 min"
+   "runtime": "72 min"
   }
  ]
 }

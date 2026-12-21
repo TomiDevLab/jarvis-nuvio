@@ -19,25 +19,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -59,20 +40,24 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt45117594",
+   "id": "tt0058536",
    "type": "movie",
-   "name": "The Buffalo Miracle",
-   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
-   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
-    "Dokumentárny"
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "36 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt2709692",
@@ -171,22 +156,59 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0268380",
+   "id": "tt45117594",
    "type": "movie",
-   "name": "Doba ľadová",
-   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
-   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
-   "releaseInfo": "2002",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
+   "id": "tt3469046",
+   "type": "movie",
+   "name": "Ja, zloduch 3",
+   "poster": "https://images.justwatch.com/poster/292531025/s332/ja-zloduch-3.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/9641145/s1920/ja-zloduch-3.jpg",
+   "description": "Bývalý zloduch Gru má problém. Medzi prstami si nechal utiecť aktuálne najhľadanejšieho zlosyna na svete, a tak ho vyhodili z práce v Antizloduchovskej lige. Jeho Mimoni sú navyše čím ďalej nespokojnejší lebo ich pán už nie je zlý. A do toho všetkého sa Gru dozvie, že má dvojča, ktoré je mu na nerozoznanie podobné. Gruov brat Dru, je neuveriteľne priateľský a milý chlapík, ktorý si zo všetkého najviac praje, aby ho brat zasvätil do umenia zločinu. Jediný, kvôli komu by bol Gru ochotný prejsť aspoň dočasne na stranu zla, je jeho večný súper Balthazar Bratt. A keď si mu dovolí tento nedokonalý klon Michaela Jacksona siahnuť na rodinu, využije všetky zloduchovské skúsenosti k tomu, aby svojich blízkych zachránil.",
+   "releaseInfo": "2017",
+   "imdbRating": 6.3,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Rodinný"
+    "Krimi",
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "81 min"
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
+   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt3566834",
@@ -208,6 +230,24 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0268380",
+   "type": "movie",
+   "name": "Doba ľadová",
+   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
+   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
+   "releaseInfo": "2002",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "81 min"
+  },
+  {
    "id": "tt0064349",
    "type": "movie",
    "name": "Frosty the Snowman",
@@ -227,63 +267,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt36583977",
+   "id": "tt1430607",
    "type": "movie",
-   "name": "Zabudnutý ostrov",
-   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
+   "name": "Arthur zachráni Vianoce",
+   "poster": "https://images.justwatch.com/poster/302199902/s332/arthur-zachrani-vianoce.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
-   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/346563910/s1920/arthur-zachrani-vianoce.jpg",
+   "description": "Sú Vianoce a Santa Claus má opäť plné ruky práce, s pomocou armády škriatkov a svojho staršieho syna Steva musí počas jedinej noci doručiť darčeky deťom z celého sveta. Kým Steve skúsene velí celej operácii a koordinuje činnosť škriatkov, jeho mladší brat Arthur pokazí, čo sa dá. Systém doručovania darčekov však nie je neomylný, a tak hrozí, že jedno z detí zostane na Vianoce bez darčeka. Dobrosrdečný babrák Arthur zapriaha soby a sadá do dedových starých saní, aby do východu slnka doručil zabudnutý darček.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.1,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
+    "Dráma",
     "Fantasy",
-    "Rodinný",
-    "Hudobný"
+    "Rodinný"
    ],
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Super Mario Galaktický film",
-   "poster": "https://images.justwatch.com/poster/341984384/s332/super-mario-galakticky-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/super-mario-galakticky-film.jpg",
-   "description": "Keď fúzatí bratia v jednotke zachránili rozkošnú princeznú Peach pred zlým veľjašterom Bowserom, ktorého premenili na „malojaštera“ a neškodného domáceho maznáčika, mysleli si, že majú hotovo. Lenže videoherní fanúšikovia, ktorí svet Super Mario Bros. dobre poznajú, vedia, že sa v ňom vyskytuje pár ďalších jedincov schopných škodiť. Ako napríklad Bowser junior, ktorému osud ocka nie je vôbec ľahostajný. Okrem jeho záchrany by si rád s Luigim a Mariom vyrovnal účty, pretože z kráľa mocnej rasy Koopov si nikto žarty robiť nebude. Skrátka, obaja inštalatéri si budú musieť znovu navliecť montérky a začať makať. Divákov však čaká nekonečná zábava plná humoru a bláznivých nápadov, v ktorej sa objavia staré známe tváre, ale aj nové postavy, na ktoré sa v prvom diele nedostalo – napríklad Yoshi, asi najroztomilejší dinosaurus v dinosaurej histórii.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt9362722",
-   "type": "movie",
-   "name": "Spider-Man: Cez paralelné svety",
-   "poster": "https://images.justwatch.com/poster/322426648/s332/spider-man-cez-paralelne-svety.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/306891335/s1920/spider-man-cez-paralelne-svety.jpg",
-   "description": "Miles Morales sa vracia s ďalšou kapitolou oskarovej pavúčej ságy, Spider-Man: Cez paralelné svety. Po opätovnom stretnutí s Gwen Stacy je Spider-Man z priateľskej brooklynskej štvrte katapultovaný cez Multiverzum, kde sa stretáva s tímom Spider-ľudí, ktorých úlohou je ochrániť jeho existenciu. Keď sa však hrdinovia sporia, ako si poradiť s novou hrozbou, Miles sa ocitne v súboji s ostatnými Pavúkmi a musí prehodnotiť, čo znamená byť hrdinom, aby mohol zachrániť ľudí, ktorých miluje najviac.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "140 min"
+   "runtime": "97 min"
   }
  ]
 }

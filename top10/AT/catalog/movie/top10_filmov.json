@@ -15,7 +15,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "150 min"
+   "runtime": "145 min"
   },
   {
    "id": "tt16995302",
@@ -43,7 +43,7 @@
    "poster": "https://images.justwatch.com/poster/347235406/s332/die-odyssee.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/348440200/s1920/die-odyssee.jpg",
-   "description": "Folgt Odysseus, dem legendären griechischen König von Ithaka, auf seiner langen und gefährlichen Heimreise nach dem Trojanischen Krieg und schildert seine Begegnungen mit mythischen Wesen wie dem Zyklopen Polyphem, den Sirenen und der Hexengöttin Circe, während er versucht, wieder mit seiner Frau Penelope zusammenzukommen.",
+   "description": "Nach dem epischen Sieg im Trojanischen Krieg tritt König Odysseus von Ithaka die lange Heimreise zu seiner Familie an. Mit seinen treuen Soldaten segelt er über das tückische Mittelmeer, wo wilde Stürme und göttlicher Zorn auf die Gefährten warten. Unterwegs muss sich die Mannschaft tödlichen Fallen, gewaltigen Naturgewalten und unbarmherzigen Fabelwesen stellen. Nur mit List und Ausdauer kämpft der Herrscher um das Überleben seiner Männer und die Rückkehr nach Hause.",
    "releaseInfo": "2026",
    "imdbRating": 8.3,
    "genres": [
@@ -52,23 +52,6 @@
     "Fantasy"
    ],
    "runtime": "173 min"
-  },
-  {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Die Tribute von Panem - The Hunger Games",
-   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
   },
   {
    "id": "tt1160419",
@@ -86,6 +69,23 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Die Tribute von Panem - The Hunger Games",
+   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
   },
   {
    "id": "tt21285562",
@@ -133,27 +133,10 @@
    "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Akčný",
     "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt32357218",
-   "type": "movie",
-   "name": "Shelter",
-   "poster": "https://images.justwatch.com/poster/343792951/s332/shelter-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343722667/s1920/shelter-2026.jpg",
-   "description": "Der ehemalige Elite-Agent Michael Mason lebt auf einer schottischen Insel in völliger Isolation. Als eines Tages ein schwerer Sturm aufzieht und ein Boot kentert, rettet er ein Mädchen vor dem Ertrinken. Für den Bootsführer kommt jede Hilfe zu spät. Kurzerhand nimmt Michael Jessie bei sich auf und löst damit eine Kette unvorhergesehener Ereignisse aus: Sein Versteck wird entdeckt und von einem brutalen Squad-Team überfallen. Michael sieht sich gezwungen, seinen Zufluchtsort zu verlassen und in jene Welt zurückzukehren, der er für immer entkommen wollte. Um die Teenagerin in Sicherheit zu bringen, muss er sich den Dämonen seiner Vergangenheit stellen …",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Thriller"
-   ],
-   "runtime": "107 min"
+   "runtime": "156 min"
   },
   {
    "id": "tt37593192",
@@ -170,6 +153,23 @@
     "Komédia"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt31434639",
+   "type": "movie",
+   "name": "Warfare",
+   "poster": "https://images.justwatch.com/poster/334656141/s332/warfare.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324366702/s1920/warfare.jpg",
+   "description": "Ein Platoon junger Navy Seals soll das Haus einer irakischen Familie besetzen, um ein aufständisches Gebiet abzusichern. Zuerst läuft alles nach Plan. Sie halten die Bewohner in Schach und verteilen sich in dem zweistöckigen Gebäude, um die Umgebung zu beobachten. Als sie eine bewaffnete Gruppe Männer bemerken, ist es schon zu spät.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Vojnový"
+   ],
+   "runtime": "95 min"
   }
  ]
 }

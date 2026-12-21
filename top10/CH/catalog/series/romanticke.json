@@ -121,22 +121,6 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – Die Welt zwischen uns",
-   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
-   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt4955642",
    "type": "series",
    "name": "The Good Place",
@@ -156,20 +140,20 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0108778",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Friends",
-   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "name": "Maxton Hall – Die Welt zwischen uns",
+   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
-   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
+   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
+    "Dráma",
     "Romantický"
    ],
-   "runtime": "23 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt0410975",
@@ -206,20 +190,36 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt0413573",
+   "id": "tt0108778",
    "type": "series",
-   "name": "Grey's Anatomy: Die jungen Ärzte",
-   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
+   "name": "Friends",
+   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
-   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
+   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
    "genres": [
-    "Dráma",
+    "Komédia",
     "Romantický"
    ],
-   "runtime": "47 min"
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "The Big Bang Theory",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
+   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "20 min"
   },
   {
    "id": "tt39201866",
@@ -243,20 +243,20 @@
    "runtime": "71 min"
   },
   {
-   "id": "tt0898266",
+   "id": "tt0413573",
    "type": "series",
-   "name": "The Big Bang Theory",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
+   "name": "Grey's Anatomy: Die jungen Ärzte",
+   "poster": "https://images.justwatch.com/poster/252714303/s332/Greys-Anatomy.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
-   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/498862/s1920/Greys-Anatomy.jpg",
+   "description": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+   "releaseInfo": "2005",
+   "imdbRating": 7.6,
    "genres": [
-    "Komédia",
+    "Dráma",
     "Romantický"
    ],
-   "runtime": "20 min"
+   "runtime": "47 min"
   }
  ]
 }

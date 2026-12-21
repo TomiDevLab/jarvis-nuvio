@@ -11,11 +11,10 @@
    "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Akčný",
     "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "156 min"
   },
   {
    "id": "tt0099785",
@@ -44,6 +43,7 @@
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -194,6 +194,22 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Santove vrece darčekov",
@@ -211,22 +227,6 @@
     "Rodinný"
    ],
    "runtime": "114 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt32093575",

@@ -128,6 +128,23 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Die Serie „Crystal Lake“ handelt von der alleinerziehenden Mutter Pam Voorhees (Linda Cardellini). Einer Figur, die Horrorfans als rachsüchtige Killerin aus dem Slasher-Klassiker „Freitag, der 13.“, kennen. In der Serie hat die junge Frau auch fast ein Jahr nach dem Ertrinken ihres kränklichen Sohnes Jason (Callum Vinson) im örtlichen See noch schwer mit dem Verlust zu kämpfen. Als zwei Fremde bei ihr auftauchen und damit beginnen, in ihrer Vergangenheit zu wühlen, wird eine verstörende Kette von Ereignissen in Gang gesetzt. Die Bewohner von Crystal Lake stellen sich plötzlich die Frage: Wer ist Pam Voorhees?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "50 min"
+  },
+  {
    "id": "tt4574334",
    "type": "series",
    "name": "Stranger Things",
@@ -147,21 +164,21 @@
    "runtime": "64 min"
   },
   {
-   "id": "tt23148340",
+   "id": "tt10946316",
    "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Die Serie „Crystal Lake“ handelt von der alleinerziehenden Mutter Pam Voorhees (Linda Cardellini). Einer Figur, die Horrorfans als rachsüchtige Killerin aus dem Slasher-Klassiker „Freitag, der 13.“, kennen. In der Serie hat die junge Frau auch fast ein Jahr nach dem Ertrinken ihres kränklichen Sohnes Jason (Callum Vinson) im örtlichen See noch schwer mit dem Verlust zu kämpfen. Als zwei Fremde bei ihr auftauchen und damit beginnen, in ihrer Vergangenheit zu wühlen, wird eine verstörende Kette von Ereignissen in Gang gesetzt. Die Bewohner von Crystal Lake stellen sich plötzlich die Frage: Wer ist Pam Voorhees?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
    "genres": [
-    "Dráma",
     "Horor",
-    "Thriller"
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "50 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt3581920",
@@ -235,43 +252,29 @@
     "Krimi",
     "Fantasy",
     "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
    "runtime": "53 min"
   },
   {
-   "id": "tt10946316",
+   "id": "tt2632424",
    "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
+   "name": "The Originals",
+   "poster": "https://images.justwatch.com/poster/312160629/s332/The-Originals.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/177981189/s1920/The-Originals.jpg",
+   "description": "Eine machthungrige Vampirfamilie, die schon seit tausend Jahren besteht, möchte ihre einst erbaute Stadt wieder unter ihre Kontrolle bringen und alle bestrafen, die sich nicht ihrem Willen beugen.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.2,
    "genres": [
+    "Dráma",
+    "Fantasy",
     "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt15017118",
-   "type": "series",
-   "name": "Dark Winds - Der Wind des Bösen",
-   "poster": "https://images.justwatch.com/poster/348312779/s332/dark-winds.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/329128880/s1920/dark-winds.jpg",
-   "description": "Dark Winds führt Dich in die Weiten der Navajo-Nation. Die Serie verbindet klassisches Western-Flair mit einem tiefen Einblick in die indigene Kultur und greift immer wieder gesellschaftliche Konflikte auf. Die weiten Landschaften und die spirituellen Elemente des Navajo-Volkes verstärken die Atmosphäre und machen Dark Winds zu einem fesselnden Mix aus Krimi und Western.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.7,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "46 min"
+   "runtime": "43 min"
   }
  ]
 }

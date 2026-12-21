@@ -86,6 +86,40 @@
     "Horor"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0104431",
+   "type": "movie",
+   "name": "Kevin – Allein in New York",
+   "poster": "https://images.justwatch.com/poster/302245642/s332/Kevin-Allein-in-New-York.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327417986/s1920/Kevin-Allein-in-New-York.jpg",
+   "description": "Und wieder ist Weihnachten bei der Familie McCallister, wieder ist Ferienstimmung angesagt – diesmal soll’s ins sonnige Florida gehen. Aus den Erfahrungen des chaotischen letzten Jahres hat man gelernt; diesmal kann alles verlorengehen – wenn nur Kevin mit am Flughafen ist. Doch es kommt, wie es kommen muß: Die Familie sitzt in der Maschine nach Florida und Kevin gerät auf den Flieger in die Stadt mit der Statue. Das ist ein Heidenspaß für den liebenswerten frechen Bengel, denn New York ist eben immer noch DIE Stadt überhaupt. Eine schöne Bescherung für den kleinen Kevin – wenn da nicht die “nassen Banditen” wären, die ausgerechnet zur gleichen Zeit ihr unfreiwilliges Zuhause verlassen haben, um in der Stadt der Städte ihr neues, fieses Glück zu suchen. Und die beiden sind noch immer mächtig sauer auf den gewitzten Jungen aus Chicago.",
+   "releaseInfo": "1992",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Rodinný"
+   ],
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Der Grinch",
+   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
+   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
   }
  ]
 }

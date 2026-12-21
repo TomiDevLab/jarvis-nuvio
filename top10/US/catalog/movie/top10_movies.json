@@ -49,7 +49,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "150 min"
+   "runtime": "145 min"
   },
   {
    "id": "tt0319343",
@@ -68,23 +68,6 @@
     "Romantický"
    ],
    "runtime": "97 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
   },
   {
    "id": "tt1756855",
@@ -122,23 +105,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
-   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -156,21 +122,54 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt35538033",
    "type": "movie",
-   "name": "Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/346361087/s332/heart-of-the-beast.jpg",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/heart-of-the-beast.jpg",
-   "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
-    "Dráma",
-    "Thriller"
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "How the Grinch Stole Christmas",
+   "poster": "https://images.justwatch.com/poster/215523604/s332/how-the-grinch-stole-christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/how-the-grinch-stole-christmas.jpg",
+   "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
    ],
    "runtime": "105 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
+   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "107 min"
   }
  ]
 }

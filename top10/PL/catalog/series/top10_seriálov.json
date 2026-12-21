@@ -35,6 +35,21 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt38681839",
+   "type": "series",
+   "name": "Bunt",
+   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
+   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt5622316",
    "type": "series",
    "name": "The Chosen. Wybrani",
@@ -50,21 +65,6 @@
     "Historický"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt38681839",
-   "type": "series",
-   "name": "Bunt",
-   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
-   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt26598805",
@@ -117,20 +117,21 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt44079238",
+   "id": "tt33043892",
    "type": "series",
-   "name": "Prawo bestii",
-   "poster": "https://images.justwatch.com/poster/358364014/s332/prawo-bestii.jpg",
+   "name": "Dexter: Zmartwychwstanie",
+   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350283220/s1920/prawo-bestii.jpg",
-   "description": "Gdy po 25 latach sprawa seryjnego mordercy dzieci powraca jako nierozwiązany problem prawny i społeczny, dwie dawne przyjaciółki zostają zmuszone do konfrontacji z wyborami, które rozbiły ich przyjaźń i naznaczyły ich życie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
    "genres": [
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "50 min"
+   "runtime": "54 min"
   },
   {
    "id": "tt8014982",
@@ -150,21 +151,20 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt33043892",
+   "id": "tt44079238",
    "type": "series",
-   "name": "Dexter: Zmartwychwstanie",
-   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
+   "name": "Prawo bestii",
+   "poster": "https://images.justwatch.com/poster/358364014/s332/prawo-bestii.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/350283220/s1920/prawo-bestii.jpg",
+   "description": "Gdy po 25 latach sprawa seryjnego mordercy dzieci powraca jako nierozwiązany problem prawny i społeczny, dwie dawne przyjaciółki zostają zmuszone do konfrontacji z wyborami, które rozbiły ich przyjaźń i naznaczyły ich życie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
    "genres": [
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "54 min"
+   "runtime": "50 min"
   }
  ]
 }

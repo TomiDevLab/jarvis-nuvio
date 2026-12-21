@@ -90,6 +90,23 @@
    "runtime": "39 min"
   },
   {
+   "id": "tt36634761",
+   "type": "series",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt13443470",
    "type": "series",
    "name": "Wednesday",
@@ -104,26 +121,10 @@
     "Krimi",
     "Fantasy",
     "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Fremde Erde",
-   "poster": "https://images.justwatch.com/poster/354789546/s332/unaccustomed-earth.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt1442464",
@@ -140,27 +141,6 @@
     "Rodinný"
    ],
    "runtime": "21 min"
-  },
-  {
-   "id": "tt23640964",
-   "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
-   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt7441658",
@@ -183,6 +163,27 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt23640964",
+   "type": "series",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
+   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt2580046",
@@ -241,26 +242,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt0063950",
-   "type": "series",
-   "name": "Scooby Doo, wo bist du?",
-   "poster": "https://images.justwatch.com/poster/253146654/s332/Scooby-Doo-wo-bist-du.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354989387/s1920/Scooby-Doo-wo-bist-du.jpg",
-   "description": "Vier amerikanische Teenager reisen mit ihrem Wohnmobil, der ‚Mystery Machine‘, quer durch die Vereinigten Staaten. Dabei erleben sie zusamen mit dem Hund Scooby-Doo Abenteuer mit Geistern und Gaunern. Scooby-Doo hat zwar schon vor seinem eigenen Schatten Angst, aber mit der Aussicht auf einen leckeren ‚Scooby-Snack‘ steht er mit seinen Freunden tapfer die umheimlichsten Situationen durch.",
-   "releaseInfo": "1969",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt4087032",
    "type": "series",
    "name": "Good Mythical Morning",
@@ -275,6 +256,24 @@
     "Rodinný"
    ],
    "runtime": "14 min"
+  },
+  {
+   "id": "tt0206512",
+   "type": "series",
+   "name": "SpongeBob Schwammkopf",
+   "poster": "https://images.justwatch.com/poster/241307335/s332/SpongeBob-Schwammkopf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/332354465/s1920/SpongeBob-Schwammkopf.jpg",
+   "description": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "18 min"
   }
  ]
 }

@@ -35,23 +35,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nokturno",
@@ -67,6 +50,23 @@
     "Thriller"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt32375763",
@@ -206,21 +206,39 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt10946316",
+   "id": "tt33332385",
    "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
    "genres": [
+    "Komédia",
+    "Dráma",
     "Horor",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "52 min"
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt36786185",
+   "type": "series",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600966/s332/the-altruists.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "56 min"
   }
  ]
 }

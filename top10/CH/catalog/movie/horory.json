@@ -35,23 +35,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt31193180",
    "type": "movie",
    "name": "Blood & Sinners",
@@ -67,6 +50,23 @@
     "Thriller"
    ],
    "runtime": "137 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt5040012",
@@ -137,22 +137,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "99 min"
-  },
-  {
    "id": "tt4857264",
    "type": "movie",
    "name": "Der unsichtbare Gast",
@@ -204,39 +188,20 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt3986820",
+   "id": "tt32393988",
    "type": "movie",
-   "name": "The Endless",
-   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
+   "name": "Insidious: Out of the Further",
+   "poster": "https://images.justwatch.com/poster/355225010/s332/insidious-out-of-the-further.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
-   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
-   "releaseInfo": "2017",
-   "imdbRating": 6.5,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
-   "id": "tt1020530",
-   "type": "movie",
-   "name": "Eden Lake",
-   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
-   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
-   "releaseInfo": "2008",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/344313696/s1920/insidious-out-of-the-further.jpg",
+   "description": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
+   "releaseInfo": "2026",
+   "imdbRating": 6,
    "genres": [
     "Horor",
     "Thriller"
    ],
-   "runtime": "91 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt3850590",
@@ -254,6 +219,41 @@
     "Horor"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt16300962",
+   "type": "movie",
+   "name": "When Evil Lurks",
+   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
+   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.9,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
+   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
+   "releaseInfo": "2017",
+   "imdbRating": 6.5,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   }
  ]
 }

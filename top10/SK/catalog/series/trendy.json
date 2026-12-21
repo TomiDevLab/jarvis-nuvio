@@ -71,23 +71,6 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nokturno",
@@ -105,40 +88,21 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt7631058",
+   "id": "tt8014982",
    "type": "series",
-   "name": "Pán prsteňov: Prstene moci",
-   "poster": "https://images.justwatch.com/poster/341349534/s332/pan-prstenov-prstene-moci.jpg",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/320045052/s1920/pan-prstenov-prstene-moci.jpg",
-   "description": "Náš príbeh sa odohráva v Druhom veku Stredozeme, tisíce rokov pred udalosťami z filmových trilógií Hobit a Pán prsteňov, kedy známi aj noví hrdinovia čelia obávanému návratu zla do Stredozeme. Vraciame sa do čias, keď vznikali veľké mocnosti, kráľovstvá impozantne rástli a opäť dramaticky upadali, nečakaní hrdinovia museli dokázať svoju odvahu a nádej visela na vlásku, zatiaľ čo najmocnejší zloduch a najväčší nepriateľ slobody hrozil zahaliť celý svet temnotou.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "67 min"
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
-   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
-    "Krimi",
     "Dráma",
+    "Horor",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "55 min"
   },
   {
    "id": "tt9813792",
@@ -160,6 +124,24 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "Pán prsteňov: Prstene moci",
+   "poster": "https://images.justwatch.com/poster/341349534/s332/pan-prstenov-prstene-moci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/320045052/s1920/pan-prstenov-prstene-moci.jpg",
+   "description": "Náš príbeh sa odohráva v Druhom veku Stredozeme, tisíce rokov pred udalosťami z filmových trilógií Hobit a Pán prsteňov, kedy známi aj noví hrdinovia čelia obávanému návratu zla do Stredozeme. Vraciame sa do čias, keď vznikali veľké mocnosti, kráľovstvá impozantne rástli a opäť dramaticky upadali, nečakaní hrdinovia museli dokázať svoju odvahu a nádej visela na vlásku, zatiaľ čo najmocnejší zloduch a najväčší nepriateľ slobody hrozil zahaliť celý svet temnotou.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "67 min"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Kráľ Tulsy",
@@ -175,6 +157,24 @@
     "Dráma"
    ],
    "runtime": "40 min"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.justwatch.com/poster/349873010/s332/12-12-12.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
+   "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt4406178",
@@ -240,23 +240,6 @@
     "Dokumentárny"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
   }
  ]
 }

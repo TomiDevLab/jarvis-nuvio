@@ -28,28 +28,10 @@
    "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Akčný",
     "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
+   "runtime": "156 min"
   },
   {
    "id": "tt35538033",
@@ -67,6 +49,23 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "105 min"
   },
   {
    "id": "tt16995302",
@@ -88,20 +87,20 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt38984184",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
    "releaseInfo": "2026",
-   "imdbRating": 6.8,
+   "imdbRating": 5.7,
    "genres": [
-    "Horor",
-    "Thriller"
+    "Akčný",
+    "Komédia"
    ],
-   "runtime": "157 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt33071426",
@@ -122,6 +121,27 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt37287335",
    "type": "movie",
    "name": "Posadnutosť",
@@ -137,39 +157,6 @@
     "Thriller"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
   },
   {
    "id": "tt36413910",
@@ -188,6 +175,23 @@
     "Vojnový"
    ],
    "runtime": "127 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
   },
   {
    "id": "tt32213169",
@@ -209,6 +213,23 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt11378946",
+   "type": "movie",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "127 min"
+  },
+  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -224,23 +245,6 @@
     "Sci-Fi"
    ],
    "runtime": "108 min"
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "V mene iného",
-   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "126 min"
   }
  ]
 }

@@ -51,23 +51,6 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Zbrusu nový den",
-   "poster": "https://images.justwatch.com/poster/354583697/s332/untitled-spider-man-sequel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348616294/s1920/untitled-spider-man-sequel.jpg",
-   "description": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "150 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -85,6 +68,39 @@
    "runtime": "155 min"
   },
   {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Zbrusu nový den",
+   "poster": "https://images.justwatch.com/poster/354583697/s332/untitled-spider-man-sequel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348616294/s1920/untitled-spider-man-sequel.jpg",
+   "description": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Spasitel",
@@ -95,11 +111,10 @@
    "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Akčný",
     "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "156 min"
   },
   {
    "id": "tt21285562",
@@ -118,22 +133,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt0314331",

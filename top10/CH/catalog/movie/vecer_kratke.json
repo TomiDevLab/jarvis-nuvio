@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -71,22 +52,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "99 min"
-  },
-  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -105,6 +70,22 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt16300962",
+   "type": "movie",
+   "name": "When Evil Lurks",
+   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
+   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.9,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "99 min"
+  },
+  {
    "id": "tt28996126",
    "type": "movie",
    "name": "Nobody 2",
@@ -121,22 +102,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt1020530",
-   "type": "movie",
-   "name": "Eden Lake",
-   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
-   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
-   "releaseInfo": "2008",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "91 min"
   },
   {
    "id": "tt27165187",
@@ -188,6 +153,24 @@
     "Thriller"
    ],
    "runtime": "98 min"
+  },
+  {
+   "id": "tt27681354",
+   "type": "movie",
+   "name": "In the Grey",
+   "poster": "https://images.justwatch.com/poster/345564566/s332/untitled-guy-ritchie-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335775898/s1920/untitled-guy-ritchie-project.jpg",
+   "description": "Mit automatischen Waffen und Sprengstoff gehen sie genauso geschickt um wie mit Einfluss, Macht und Worten: Ein Team von Eliteagenten, das in globalen Grauzonen agiert, wird auf einen skrupellosen Despoten angesetzt, der eine Milliarde Dollar hinterzogen hat. Auf einer streng bewachten Privatinsel entwickelt sich die trickreiche Mission, das Geld zurückzuholen, zu einem strategischen Wettrennen, bei dem jedes Mittel recht ist..",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt3850590",
@@ -256,6 +239,22 @@
     "Thriller"
    ],
    "runtime": "93 min"
+  },
+  {
+   "id": "tt39219651",
+   "type": "movie",
+   "name": "12 Dates bis Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356938984/s332/12-dates-bis-weihnachten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356702396/s1920/12-dates-bis-weihnachten.jpg",
+   "description": "Christina Walker, eine erfolgreiche Ladenbesitzerin, die ihre Energie, auf Kosten ihres Liebeslebens, voll und ganz ihrer Karriere gewidmet hat, absolviert in den zwölf Wochen vor Weihnachten zwölf Dates, in der Hoffnung, den Richtigen zu finden.",
+   "releaseInfo": "2026",
+   "imdbRating": 5,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "96 min"
   }
  ]
 }

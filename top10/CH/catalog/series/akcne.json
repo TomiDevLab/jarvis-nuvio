@@ -142,25 +142,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt12324366",
-   "type": "series",
-   "name": "Percy Jackson: Die Serie",
-   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
-   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "41 min"
-  },
-  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -178,6 +159,25 @@
     "Sci-Fi"
    ],
    "runtime": "63 min"
+  },
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson: Die Serie",
+   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
+   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
   },
   {
    "id": "tt5622316",
@@ -213,23 +213,6 @@
    "runtime": "56 min"
   },
   {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
-   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "58 min"
-  },
-  {
    "id": "tt2531336",
    "type": "series",
    "name": "Lupin",
@@ -246,6 +229,23 @@
     "Thriller"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
+   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
   },
   {
    "id": "tt13875494",

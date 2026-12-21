@@ -87,6 +87,27 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Cesta mladého bojovníka",
@@ -116,6 +137,7 @@
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -123,27 +145,6 @@
     "Rodinný"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
   },
   {
    "id": "tt3850590",
@@ -163,6 +164,23 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter a Kameň mudrcov",
+   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
+   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "159 min"
+  },
+  {
    "id": "tt0170016",
    "type": "movie",
    "name": "Ako Grinch ukradol Vianoce",
@@ -180,21 +198,23 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0241527",
+   "id": "tt29283995",
    "type": "movie",
-   "name": "Harry Potter a Kameň mudrcov",
-   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
+   "name": "Sliepka",
+   "poster": "https://images.justwatch.com/poster/335749368/s332/sliepka.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
-   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
+   "description": "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet touching quest for motherhood mirrors the messy compromises and silent struggles of human lives.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.9,
    "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný"
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
    ],
-   "runtime": "159 min"
+   "runtime": "96 min"
   },
   {
    "id": "tt2709692",
@@ -217,24 +237,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0319343",
-   "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0059026",
    "type": "movie",
    "name": "Vianoce Charlieho Browna",
@@ -254,24 +256,22 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1067106",
+   "id": "tt0319343",
    "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "name": "Vianočný škriatok",
+   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
+   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
    "genres": [
-    "Animovaný",
     "Komédia",
-    "Dráma",
     "Fantasy",
     "Rodinný",
-    "Európsky"
+    "Romantický"
    ],
-   "runtime": "96 min"
+   "runtime": "97 min"
   }
  ]
 }

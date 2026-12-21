@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Warrior Kid",
@@ -37,6 +18,25 @@
     "Thriller"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt16995302",
@@ -108,6 +108,27 @@
    "runtime": "159 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359570103/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Schöne Bescherung",
@@ -143,43 +164,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt5133572",
-   "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "86 min"
-  },
-  {
    "id": "tt26743210",
    "type": "movie",
    "name": "Drachenzähmen leicht gemacht",
@@ -199,25 +183,22 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt18270542",
+   "id": "tt5133572",
    "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
+   "name": "Eine Königin zu Weihnachten",
+   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
+   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.9,
    "genres": [
-    "Akčný",
-    "Animovaný",
     "Komédia",
-    "Krimi",
+    "Dráma",
     "Rodinný",
-    "Thriller",
-    "Sci-Fi"
+    "Romantický"
    ],
-   "runtime": "119 min"
+   "runtime": "86 min"
   },
   {
    "id": "tt3850590",
@@ -254,22 +235,38 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt30825738",
+   "id": "tt0104431",
    "type": "movie",
-   "name": "The Mandalorian and Grogu",
-   "poster": "https://images.justwatch.com/poster/355225046/s332/the-mandalorian-and-grogu.jpg",
+   "name": "Kevin – Allein in New York",
+   "poster": "https://images.justwatch.com/poster/302245642/s332/Kevin-Allein-in-New-York.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347453108/s1920/the-mandalorian-and-grogu.jpg",
-   "description": "Das böse Imperium ist gefallen, doch imperiale Kriegsherren sind weiterhin über die Galaxis verstreut. Die junge Neue Republik arbeitet daran, alles zu schützen, wofür die Rebellion gekämpft hat, und hat sich dazu die Hilfe des legendären mandalorianischen Kopfgeldjägers Din Djarin und seines jungen Lehrlings Grogu gesichert.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/327417986/s1920/Kevin-Allein-in-New-York.jpg",
+   "description": "Und wieder ist Weihnachten bei der Familie McCallister, wieder ist Ferienstimmung angesagt – diesmal soll’s ins sonnige Florida gehen. Aus den Erfahrungen des chaotischen letzten Jahres hat man gelernt; diesmal kann alles verlorengehen – wenn nur Kevin mit am Flughafen ist. Doch es kommt, wie es kommen muß: Die Familie sitzt in der Maschine nach Florida und Kevin gerät auf den Flieger in die Stadt mit der Statue. Das ist ein Heidenspaß für den liebenswerten frechen Bengel, denn New York ist eben immer noch DIE Stadt überhaupt. Eine schöne Bescherung für den kleinen Kevin – wenn da nicht die “nassen Banditen” wären, die ausgerechnet zur gleichen Zeit ihr unfreiwilliges Zuhause verlassen haben, um in der Stadt der Städte ihr neues, fieses Glück zu suchen. Und die beiden sind noch immer mächtig sauer auf den gewitzten Jungen aus Chicago.",
+   "releaseInfo": "1992",
+   "imdbRating": 6.9,
    "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Komédia",
+    "Krimi",
+    "Rodinný"
    ],
-   "runtime": "132 min"
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Der Grinch",
+   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
+   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
   }
  ]
 }

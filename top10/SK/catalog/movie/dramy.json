@@ -103,6 +103,23 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
+  },
+  {
    "id": "tt36413910",
    "type": "movie",
    "name": "Komárí pohár",
@@ -119,6 +136,23 @@
     "Vojnový"
    ],
    "runtime": "127 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
   },
   {
    "id": "tt32213169",
@@ -140,21 +174,41 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt15239678",
+   "id": "tt11378946",
    "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "name": "Michael",
+   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
+    "Animovaný",
+    "Komédia",
     "Dráma",
-    "Sci-Fi"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "167 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt23289160",
@@ -175,91 +229,38 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt37803364",
    "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "V mene iného",
-   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
    "releaseInfo": "2026",
    "imdbRating": 7.5,
    "genres": [
-    "Krimi",
     "Dráma",
-    "Thriller"
+    "Romantický"
    ],
-   "runtime": "126 min"
+   "runtime": "164 min"
   },
   {
-   "id": "tt11378946",
+   "id": "tt2798920",
    "type": "movie",
-   "name": "Michael",
-   "poster": "https://images.justwatch.com/poster/344846166/s332/michael-2025-0.jpg",
+   "name": "Vyhladenie",
+   "poster": "https://images.justwatch.com/poster/240319429/s332/annihilation.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
-   "description": "Film odhaľuje život Michaela Jacksona, aký ste doteraz nepoznali – príbeh, ktorý siaha ďaleko za hranice jeho hudobných hitov. Sledujte jeho fascinujúcu cestu od momentu, kedy svet objavil jeho nevídaný talent v skupine Jackson Five, až po zrod vizionárskeho umelca. Vďaka unikátnemu pohľadu do jeho súkromia a zachyteniu najikonickejších momentov jeho ranej sólovej kariéry, spoznáte muža, ktorý prepísal dejiny popu. Tu sa začína jeho legenda.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/43122449/s1920/annihilation.jpg",
+   "description": "Na Zemi sa objavil nový, neznámy ekosystém. Na tajomné územie zvané Oblasť X sa vydáva v poradí už dvanásta vedecká expedícia, keďže tie predchádzajúce sa za záhadných okolností nikdy nevrátili. Tento tím však po príchode na miesto neobjaví len obrovskú topografickú anomáliu, ale aj formy života vymykajúce sa celkovému chápaniu.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.8,
    "genres": [
     "Dráma",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "127 min"
-  },
-  {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
-   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
+    "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "164 min"
+   "runtime": "115 min"
   }
  ]
 }

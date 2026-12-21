@@ -18,6 +18,24 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "150 min"
+  },
+  {
    "id": "tt1856101",
    "type": "movie",
    "name": "Blade Runner 2049",
@@ -34,24 +52,6 @@
     "Sci-Fi"
    ],
    "runtime": "164 min"
-  },
-  {
-   "id": "tt31378509",
-   "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
-   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "151 min"
   },
   {
    "id": "tt1951264",
@@ -144,10 +144,10 @@
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
-   "poster": "https://images.justwatch.com/poster/358420472/s332/Avengers-The-Kang-Dynasty.jpg",
+   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
-   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+   "description": "Diesmal will der mächtige Schurke Doctor Doom sich für den Verlust seiner Familie rächen, indem er das Multiversum zerstört und eine neue Welt erschafft. Dies ruft verschiedene Superhelden-Teams auf den Plan, darunter die Avengers, die Fantastic Four und die X-Men.",
    "releaseInfo": "2026",
    "imdbRating": 6.9,
    "genres": [
@@ -155,7 +155,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "165 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt12003946",

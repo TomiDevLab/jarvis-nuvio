@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "id": "tt43659288",
+  "type": "series",
+  "name": "Beyond Society",
+  "poster": "https://images.justwatch.com/poster/354942448/s332/beyond-society.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/354942449/s1920/beyond-society.jpg",
+  "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+  "releaseInfo": "2026",
+  "imdbRating": 7.4,
+  "genres": [
+   "Dokumentárny",
+   "Historický"
+  ],
+  "runtime": "53 min",
+  "videos": [
+   {
+    "id": "tt43659288:1:1",
+    "title": "Die, die zurückgekehrt sind",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach 72 Tagen in den Anden kehren die Überlebenden des Flugzeugabsturzes nach Hause zurück. 50 Jahre später reist die Filmcrew von „Die Schneegesellschaft“ zur Absturzstelle."
+   },
+   {
+    "id": "tt43659288:1:2",
+    "title": "Die, die nicht zurückgekehrt sind",
+    "season": 1,
+    "episode": 2,
+    "overview": "Die Familien der 29 Passagier*innen, die nicht überlebten, kämpfen mit ihrem schweren Verlust. Es ist eine Trauer, die über Jahrzehnte und Generationen hinweg spürbar bleibt."
+   },
+   {
+    "id": "tt43659288:1:3",
+    "title": "Die kleine Geschichte​",
+    "season": 1,
+    "episode": 3,
+    "overview": "Als unautorisierte Bücher populär werden, holen sich die Überlebenden mit dem Buch „Überleben“ und J.A. Bayonas Film „Die Schneegesellschaft“ ihre Geschichte zurück."
+   }
+  ]
+ }
+}

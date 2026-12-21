@@ -53,23 +53,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt8690918",
-   "type": "series",
-   "name": "Resident Alien",
-   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
-   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt15203646",
    "type": "series",
    "name": "Carl Hiaasen's Bad Monkey",
@@ -87,21 +70,21 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt10986410",
+   "id": "tt8690918",
    "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "name": "Resident Alien",
+   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma",
-    "Športový"
+    "Sci-Fi"
    ],
-   "runtime": "43 min"
+   "runtime": "44 min"
   },
   {
    "id": "tt31710249",
@@ -119,6 +102,23 @@
     "Športový"
    ],
    "runtime": "33 min"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt33332385",
@@ -139,23 +139,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "The Gentlemen",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
-   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt17543592",
    "type": "series",
    "name": "Will Trent",
@@ -173,37 +156,21 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt1442437",
+   "id": "tt13210838",
    "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "name": "The Gentlemen",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/The-Gentlemen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/The-Gentlemen.jpg",
+   "description": "Als der adlige Eddie das Familienanwesen erbt, stelle er fest, dass ein riesiges Marihuana-Imperium dazugehört – und die Betreiber sich nicht in die Suppe spucken lassen.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "21 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
-   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt37063558",
@@ -225,21 +192,37 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt22091076",
+   "id": "tt2297757",
    "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
    "genres": [
     "Komédia",
-    "Krimi",
-    "Dráma"
+    "Dokumentárny"
    ],
-   "runtime": "43 min"
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
   },
   {
    "id": "tt0388629",
@@ -259,6 +242,23 @@
     "Fantasy"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "41 min"
   }
  ]
 }

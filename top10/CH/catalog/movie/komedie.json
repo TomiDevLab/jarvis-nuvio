@@ -11,30 +11,10 @@
    "releaseInfo": "2026",
    "imdbRating": 8.2,
    "genres": [
-    "Akčný",
     "Komédia",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
+   "runtime": "156 min"
   },
   {
    "id": "tt32213169",
@@ -56,21 +36,23 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt14173636",
+   "id": "tt1756855",
    "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.2,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "107 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt16995302",
@@ -90,6 +72,22 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "107 min"
   },
   {
    "id": "tt28996126",
@@ -160,23 +158,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
    "id": "tt7131622",
    "type": "movie",
    "name": "Once Upon a Time In... Hollywood",
@@ -195,17 +176,18 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt39316936",
+   "id": "tt6611324",
    "type": "movie",
-   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
-   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
+   "name": "Guarding Stars",
+   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
+   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
+   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
    "releaseInfo": "2026",
-   "imdbRating": 5.7,
+   "imdbRating": 6.1,
    "genres": [
     "Komédia",
+    "Dráma",
     "Romantický"
    ],
    "runtime": "110 min"
@@ -227,9 +209,25 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
+   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
+   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
-   "name": "The Drama",
+   "name": "Das Drama – Noch mal auf Anfang",
    "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
@@ -245,22 +243,21 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt4357198",
+   "id": "tt28607951",
    "type": "movie",
-   "name": "How to Make a Killing: Todsicheres Erbe",
-   "poster": "https://images.justwatch.com/poster/346650440/s332/how-to-make-a-killing-todsicheres-erbe.jpg",
+   "name": "Anora",
+   "poster": "https://images.justwatch.com/poster/324493218/s332/anora.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338965566/s1920/how-to-make-a-killing-todsicheres-erbe.jpg",
-   "description": "Ein junger Mann schmiedet einen mörderischen Plan, um an das Vermögen seiner Familie zu gelangen.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/326396997/s1920/anora.jpg",
+   "description": "Die selbstbewusste Anora, eine junge Stripperin aus Brooklyn, erhält die Chance auf einen Ausstieg, als sie Ivan, den Sohn eines Oligarchen, kennenlernt und ihn kurze Zeit später spontan in Las Vegas heiratet. Als die Nachricht Russland erreicht, ist ihr Traum von einer besseren Zukunft jedoch in Gefahr: Ivans Eltern reisen nach New York, um die Ehe zu annullieren.\n\nRegisseur Sean Baker (The Florida Project) erzählt mit ANORA eine bewegende Geschichte voller Lebenslust und pointiertem Humor, die bei den 77. Filmfestspielen in Cannes die Goldene Palme als bester Film gewann.\n\nVon den schummrigen Sex-Clubs voll unerfüllter Träume bis zu den luxuriösen Appartements russischer Milliardäre: ANORA ist eine wilde Odyssee durch die Gegensätze der Gegenwart und kontrastreichen Genres, zwischen denen die Außenseiter des Lebens ihren persönlichen Silberstreif am Horizont entdecken.\n\nDie titelgebende Hauptrolle übernimmt Mikey Madison (Once Upon A Time in … Hollywood). Mark Eydelshteyn (The Land of Sasha), Yura Borisov (Abteil Nr. 6), Karren Karagulian (Red Rocket) und Vache Tovmasyan (Lost and Found in Armenia) komplettieren den Cast der preisgekrönten Tragikomödie.\n\nNeben Sean Baker zeichnen Alex Coco (Red Rocket) und Samantha Quan (Red Rocket) für die Produktion von ANORA verantwortlich. Als Ausführende Produzent*innen ergänzen Ken Meyer (Dog – Das Glück hat vier Pfoten), Clay Pecorin (Parachute), Glen Basner (Treasure – Familie ist ein fremdes Land), Alison Cohen (Promising Young Woman) und Milan Popelka (The Outfit – Verbrechen nach Maß) das Team.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Krimi",
     "Dráma",
-    "Thriller"
+    "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "139 min"
   }
  ]
 }

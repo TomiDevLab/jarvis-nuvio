@@ -37,6 +37,27 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359570103/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt5311514",
    "type": "movie",
    "name": "Your Name.",
@@ -74,25 +95,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt26743210",
    "type": "movie",
    "name": "Drachenzähmen leicht gemacht",
@@ -112,27 +114,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/359021083/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova (Scarlett Johansson) verwickelt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
-  },
-  {
    "id": "tt4772188",
    "type": "movie",
    "name": "Flow",
@@ -148,24 +129,6 @@
     "Rodinný"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0060345",
-   "type": "movie",
-   "name": "Die gestohlenen Weihnachtsgeschenke",
-   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "26 min"
   },
   {
    "id": "tt28650488",
@@ -207,6 +170,26 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph mit der roten Nase",
+   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
+   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt0107688",
    "type": "movie",
    "name": "Nightmare Before Christmas",
@@ -242,6 +225,43 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt10499942",
+   "type": "movie",
+   "name": "Memorable (2019)",
+   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
+   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "12 min"
+  },
+  {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.justwatch.com/poster/239819774/s332/Akira.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/142760080/s1920/Akira.jpg",
+   "description": "Tokio 1988. In einem Geheimlabor der Armee wird mit Kindern, die über PSI-Fähigkeiten verfügen, experimentiert. Doch die Tests geraten außer Kontrolle, die nur noch mit dem Abwurf einer Atombombe gestoppt werden können. 31 Jahre später. Eine Motorradgang, angeführt von Kaneda, durchstreift Neo-Tokio auf der Suche nach Action. Ungewollt gerät sie an ein Geheimnis, das die gesamte Menschheit bedroht.",
+   "releaseInfo": "1988",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "124 min"
+  },
+  {
    "id": "tt36583977",
    "type": "movie",
    "name": "Die vergessene Insel",
@@ -260,23 +280,6 @@
     "Hudobný"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt10499942",
-   "type": "movie",
-   "name": "Memorable (2019)",
-   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
-   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "12 min"
   }
  ]
 }

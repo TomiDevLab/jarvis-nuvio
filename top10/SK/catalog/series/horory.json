@@ -89,23 +89,6 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -122,6 +105,23 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/331844524/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt39980704",
@@ -160,23 +160,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt35934755",
-   "type": "series",
-   "name": "Below",
-   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
-   "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "40 min"
-  },
-  {
    "id": "tt2708480",
    "type": "series",
    "name": "The Terror",
@@ -193,6 +176,23 @@
     "Sci-Fi"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt35934755",
+   "type": "series",
+   "name": "Below",
+   "poster": "https://images.justwatch.com/poster/355537039/s332/below.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355537046/s1920/below.jpg",
+   "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "40 min"
   },
   {
    "id": "tt2560140",
@@ -215,22 +215,25 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt13210788",
+   "id": "tt10361016",
    "type": "series",
-   "name": "Monštrum - Príbeh Jeffreyho Dahmera",
-   "poster": "https://images.justwatch.com/poster/300811021/s332/monstrum-pribeh-jeffreyho-dahmera.jpg",
+   "name": "Penny Dreadful: Mesto anjelov",
+   "poster": "https://images.justwatch.com/poster/175851811/s332/penny-dreadful-mesto-anjelov.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300811026/s1920/monstrum-pribeh-jeffreyho-dahmera.jpg",
-   "description": "Usvedčený zabiják Jeffrey Dahmer za viac ako desať rokov zavraždil sedemnásť mladých chlapcov a mužov. Ako to, že tak dlho dokázal unikať spravedlnosti?",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/175851815/s1920/penny-dreadful-mesto-anjelov.jpg",
+   "description": "Voľné pokračovanie seriálu Penny Dreadful nás zavedie do Los Angeles, konkrétne do roku 1938. Tu nám budú predstavené silné mexicko-americké vplyvy, tradície a povesti spolu s nepokojmi medzi jednotlivými sociálnymi triedami a rasami. Hlavná pozornosť je upriamená boji medzi božstvom Santa Muerte a Diablom.",
+   "releaseInfo": "2020",
+   "imdbRating": 6.1,
    "genres": [
     "Krimi",
     "Dráma",
+    "Fantasy",
+    "Historický",
     "Horor",
-    "Thriller"
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "54 min"
+   "runtime": "57 min"
   },
   {
    "id": "tt1844624",
@@ -251,15 +254,15 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt0460681",
+   "id": "tt0052520",
    "type": "series",
-   "name": "Hrozba z temnoty",
-   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+   "name": "Zóna súmraku",
+   "poster": "https://images.justwatch.com/poster/79970590/s332/zona-sumraku.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
-   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
-   "releaseInfo": "2005",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/310086042/s1920/zona-sumraku.jpg",
+   "description": "Séria nesúvisiacich príbehov obsahujúcich drámu, psychologický thriller, fantáziu, sci-fi, napätie alebo hrôzu, často končiac strašidelným alebo neočakávaným zvratom.",
+   "releaseInfo": "1959",
+   "imdbRating": 9,
    "genres": [
     "Dráma",
     "Fantasy",
@@ -267,7 +270,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "45 min"
+   "runtime": "28 min"
   }
  ]
 }

@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "id": "tt4729430",
+  "type": "movie",
+  "name": "Klaus",
+  "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
+  "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
+  "releaseInfo": "2019",
+  "imdbRating": 8.2,
+  "genres": [
+   "Animovaný",
+   "Komédia",
+   "Fantasy",
+   "Rodinný",
+   "Európsky"
+  ],
+  "runtime": "97 min"
+ }
+}

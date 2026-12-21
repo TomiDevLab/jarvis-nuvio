@@ -32,6 +32,22 @@
    "runtime": "44 min"
   },
   {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Priatelia",
+   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
+   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt1190634",
    "type": "series",
    "name": "The Boys",
@@ -86,6 +102,22 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
+   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -102,22 +134,6 @@
     "Thriller"
    ],
    "runtime": "38 min"
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
-   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt11691774",
@@ -153,23 +169,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt26933824",
-   "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "27 min"
   },
   {
    "id": "tt15203646",

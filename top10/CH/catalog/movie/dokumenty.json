@@ -19,21 +19,6 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt2343713",
-   "type": "movie",
-   "name": "Sexy Baby",
-   "poster": "https://images.justwatch.com/poster/110481250/s332/sexy-baby.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345658268/s1920/sexy-baby.jpg",
-   "description": "Das digitale Zeitalter erschafft eine neue sexuelle Landschaft. Während unserer Recherche für den Film führten wir vertrauensvolle und offene Gespräche mit Jugendlichen in Schulklassen, Einkaufszentren, Nachtclubs, Studentenwohnheimen und veranstalteten sogar eine informelle Diskussionsrunde auf einer Hausparty. Dabei entdeckten wir folgende Trends bei Jugendlichen aus Kleinstädten und Metropolen: Schamhaare gelten als unattraktiv und \"ekelhaft\". Die meisten kennen jemanden, der Nacktfotos von sich per E-Mail oder SMS verschickt hat. Viele Jugendliche hatten ihren ersten Kontakt mit Sexualität, ob gewollt oder ungewollt, durch Hardcore-Pornos im Internet. Facebook bietet eine Plattform, auf der Jugendliche um \"Likes\" konkurrieren und sich ständig Gedanken darüber machen, welches Bild sie von sich präsentieren – vieles, was früher privat war, ist heute öffentlich. Und das ist nur die Spitze des Eisbergs.\r\n",
-   "releaseInfo": "2012",
-   "imdbRating": 6,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "83 min"
-  },
-  {
    "id": "tt34965515",
    "type": "movie",
    "name": "Ein Nobody gegen Putin",
@@ -47,6 +32,21 @@
     "Dokumentárny"
    ],
    "runtime": "90 min"
+  },
+  {
+   "id": "tt2343713",
+   "type": "movie",
+   "name": "Sexy Baby",
+   "poster": "https://images.justwatch.com/poster/110481250/s332/sexy-baby.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345658268/s1920/sexy-baby.jpg",
+   "description": "Das digitale Zeitalter erschafft eine neue sexuelle Landschaft. Während unserer Recherche für den Film führten wir vertrauensvolle und offene Gespräche mit Jugendlichen in Schulklassen, Einkaufszentren, Nachtclubs, Studentenwohnheimen und veranstalteten sogar eine informelle Diskussionsrunde auf einer Hausparty. Dabei entdeckten wir folgende Trends bei Jugendlichen aus Kleinstädten und Metropolen: Schamhaare gelten als unattraktiv und \"ekelhaft\". Die meisten kennen jemanden, der Nacktfotos von sich per E-Mail oder SMS verschickt hat. Viele Jugendliche hatten ihren ersten Kontakt mit Sexualität, ob gewollt oder ungewollt, durch Hardcore-Pornos im Internet. Facebook bietet eine Plattform, auf der Jugendliche um \"Likes\" konkurrieren und sich ständig Gedanken darüber machen, welches Bild sie von sich präsentieren – vieles, was früher privat war, ist heute öffentlich. Und das ist nur die Spitze des Eisbergs.\r\n",
+   "releaseInfo": "2012",
+   "imdbRating": 6,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "83 min"
   },
   {
    "id": "tt51547822",
@@ -114,22 +114,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt51547873",
-   "type": "movie",
-   "name": "A Deadly Affair: Der Fall Pamela Smart",
-   "poster": "https://images.justwatch.com/poster/359480663/s332/a-deadly-affair-the-pamela-smart-story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357562484/s1920/a-deadly-affair-the-pamela-smart-story.jpg",
-   "description": "1990 wurde Gregg Smart in seinem Haus in New Hampshire erschossen, wo er zusammen mit seiner Frau Pamela wohnte. Bereits wenige Monate später wurden Pamela und ihr jugendlicher Liebhaber Billy Flynn wegen Mordes angeklagt. Der Prozess faszinierte die Öffentlichkeit und machte Pamela zur meistgehassten Frau Amerikas.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "86 min"
-  },
-  {
    "id": "tt46060457",
    "type": "movie",
    "name": "The Swan: Behind the Mirror",
@@ -190,28 +174,43 @@
    "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
    "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 7.1,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "96 min"
   },
   {
-   "id": "tt1152758",
+   "id": "tt30843675",
    "type": "movie",
-   "name": "Dear Zachary: A Letter to a Son About His Father",
-   "poster": "https://images.justwatch.com/poster/301815531/s332/Dear-Zachary-A-Letter-to-a-Son-About-His-Father.jpg",
+   "name": "DIG! XX",
+   "poster": "https://images.justwatch.com/poster/337549327/s332/dig-xx.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334260732/s1920/Dear-Zachary-A-Letter-to-a-Son-About-His-Father.jpg",
-   "description": "Im Jahr 2001 wird Andrew Bagby, ein Assistenzarzt, kurz nach der Trennung von seiner Freundin ermordet. Als sie kurz darauf ihre Schwangerschaft bekannt gibt, beginnt einer von Andrews vielen engen Freunden, Kurt Kuenne, mit diesem Film – ein Geschenk für das Kind.\n",
-   "releaseInfo": "2008",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/331825730/s1920/dig-xx.jpg",
+   "description": "Zwei Rockbands, The Dandy Warhols und The Brian Jonestown Massacre, begegnen Ruhm, Freundschaft und erbitterter Rivalität auf einer rauen Reise durch die Musikindustrie. Der Schnitt zum 20-jährigen Jubiläum bietet frisches Filmmaterial und neue Perspektiven.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
    "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma"
+    "Dokumentárny"
    ],
-   "runtime": "94 min"
+   "runtime": "146 min"
+  },
+  {
+   "id": "tt0067411",
+   "type": "movie",
+   "name": "McCabe & Mrs. Miller",
+   "poster": "https://images.justwatch.com/poster/341930105/s332/McCabe-und-Mrs-Miller.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8736396/s1920/McCabe-und-Mrs-Miller.jpg",
+   "description": "Eigentlich hätte Presbytarian Church immer ein langweiliges Nest bleiben können. Wenn nicht eines Tages Mc Cabe aufgetaucht wäre. Ein Glücksritter, dessen Geschäfte einen Strudel von Ereignissen hervorrufen. Denn sein erfolgreiches Bordell bringt Neider auf den Plan. Auch die Liebe zu der Hure Constance Miller kann ihm nicht mehr helfen. Denn Mc Cabe ist ein Dickkopf. Und Dickköpfe sieht man hier nicht gern. So beginnt eine harte, erbarmungslose Menschenjagd.",
+   "releaseInfo": "1971",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Western"
+   ],
+   "runtime": "120 min"
   }
  ]
 }

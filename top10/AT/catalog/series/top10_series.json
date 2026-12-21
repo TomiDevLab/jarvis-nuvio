@@ -91,23 +91,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
-   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -123,6 +106,23 @@
     "Dráma"
    ],
    "runtime": "40 min"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
+   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "47 min"
   },
   {
    "id": "tt37433759",

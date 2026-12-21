@@ -102,7 +102,42 @@
     "Sci-Fi",
     "Európsky"
    ],
-   "runtime": "90 min"
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
+   "id": "tt0172493",
+   "type": "movie",
+   "name": "Narušenie",
+   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
+   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
+   "releaseInfo": "1999",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "127 min"
   },
   {
    "id": "tt1067106",
@@ -196,6 +231,25 @@
    "runtime": "93 min"
   },
   {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
+   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt3166500",
    "type": "movie",
    "name": "Homesick",
@@ -210,62 +264,6 @@
     "Európsky"
    ],
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0096061",
-   "type": "movie",
-   "name": "Strašidelné Vianoce",
-   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
-   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
-   "releaseInfo": "1988",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0070832",
-   "type": "movie",
-   "name": "Tri oriešky pre Popolušku",
-   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
-   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "82 min"
-  },
-  {
-   "id": "tt0369436",
-   "type": "movie",
-   "name": "Vianoce na štvrtú",
-   "poster": "https://images.justwatch.com/poster/302211844/s332/vianoce-na-stvrtu.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340458281/s1920/vianoce-na-stvrtu.jpg",
-   "description": "Každý rok na Vianoce šťastne slobodní Brad a Kat unikajú svojim rozvedeným rodičom a nepríjemným príbuzným, každý rok nasadajú do lietadla a mieria niekam ďaleko. Tento rok ale padla nepreniknuteľná hmla, letisko bolo uzavreté a nešťastnej dvojici nezostáva nič iné ako počas jedného hektického, bláznivého dňa osláviť štvoro rodinných Vianoc. Brad sa naučí, ako nainštalovať satelit, Kate sa v nafukovacom vianočnom hrade stretne s armádou skutočne neposlušných detí a obaja sa zapletú do uleteného vianočného predstavenia. Dokáže vzťah Brada a Kate prežiť štvoro Vianoc?",
-   "releaseInfo": "2008",
-   "imdbRating": 5.8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "88 min"
   }
  ]
 }

@@ -77,6 +77,24 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt2861424",
    "type": "series",
    "name": "Rick and Morty",
@@ -111,24 +129,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt0112159",
-   "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt43613803",
    "type": "series",
    "name": "Fool Night",
@@ -137,7 +137,7 @@
    "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
    "description": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Animovaný",
     "Dráma",
@@ -161,22 +161,6 @@
     "Reality"
    ],
    "runtime": "70 min"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Die Simpsons",
-   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
-   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
   },
   {
    "id": "tt4902964",
@@ -234,23 +218,37 @@
    "runtime": "39 min"
   },
   {
-   "id": "tt13443470",
+   "id": "tt36634761",
    "type": "series",
-   "name": "Wednesday",
-   "poster": "https://images.justwatch.com/poster/324989960/s332/Wednesday.jpg",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301994024/s1920/Wednesday.jpg",
-   "description": "Clever, sarkastisch und fast eiskalt will Wednesday Addams eine Mordserie aufklären. Dabei findet sie an der Nevermore Academy jedoch nicht nur Freunde.",
-   "releaseInfo": "2022",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
    "genres": [
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Horor",
-    "Sci-Fi"
+    "Dráma",
+    "Rodinný",
+    "Romantický"
    ],
-   "runtime": "53 min"
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Die Simpsons",
+   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
+   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "27 min"
   }
  ]
 }

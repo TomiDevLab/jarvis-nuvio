@@ -35,20 +35,21 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt13366604",
+   "id": "tt15203646",
    "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "name": "Pochybné okolnosti",
+   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Romantický"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "31 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt36475261",
@@ -64,6 +65,23 @@
     "Komédia",
     "Dráma",
     "Romantický"
+   ],
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
    ],
    "runtime": "53 min"
   },
@@ -85,38 +103,38 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt15203646",
+   "id": "tt13366604",
    "type": "series",
-   "name": "Pochybné okolnosti",
-   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
-    "Krimi",
-    "Dráma"
+    "Romantický"
    ],
-   "runtime": "47 min"
+   "runtime": "31 min"
   },
   {
-   "id": "tt13210838",
+   "id": "tt1190634",
    "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "name": "The Boys",
+   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
+   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.5,
    "genres": [
+    "Akčný",
     "Komédia",
     "Krimi",
-    "Dráma"
+    "Sci-Fi"
    ],
-   "runtime": "53 min"
+   "runtime": "62 min"
   },
   {
    "id": "tt0410975",
@@ -154,24 +172,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt1190634",
-   "type": "series",
-   "name": "The Boys",
-   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
-   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Sci-Fi"
-   ],
-   "runtime": "62 min"
-  },
-  {
    "id": "tt30422102",
    "type": "series",
    "name": "The Lost Tapes",
@@ -189,23 +189,6 @@
     "Reality"
    ],
    "runtime": "49 min"
-  },
-  {
-   "id": "tt26933824",
-   "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "27 min"
   },
   {
    "id": "tt40197357",
@@ -255,6 +238,22 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Priatelia",
+   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
+   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "23 min"
   }
  ]
 }

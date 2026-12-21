@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "id": "tt0094625",
+  "type": "movie",
+  "name": "Akira",
+  "poster": "https://images.justwatch.com/poster/239819774/s332/Akira.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/142760080/s1920/Akira.jpg",
+  "description": "Tokio 1988. In einem Geheimlabor der Armee wird mit Kindern, die über PSI-Fähigkeiten verfügen, experimentiert. Doch die Tests geraten außer Kontrolle, die nur noch mit dem Abwurf einer Atombombe gestoppt werden können. 31 Jahre später. Eine Motorradgang, angeführt von Kaneda, durchstreift Neo-Tokio auf der Suche nach Action. Ungewollt gerät sie an ein Geheimnis, das die gesamte Menschheit bedroht.",
+  "releaseInfo": "1988",
+  "imdbRating": 8,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Dráma",
+   "Fantasy",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "runtime": "124 min"
+ }
+}

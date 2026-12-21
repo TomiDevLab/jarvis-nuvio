@@ -89,23 +89,20 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt36586020",
    "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "name": "Other Mommy",
+   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
+   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.3,
    "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "52 min"
+   "runtime": "93 min"
   },
   {
    "id": "tt5133572",
@@ -126,22 +123,6 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt36586020",
-   "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "93 min"
-  },
-  {
    "id": "tt1020530",
    "type": "movie",
    "name": "Eden Lake",
@@ -154,23 +135,6 @@
    "genres": [
     "Horor",
     "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt0089907",
-   "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Sci-Fi"
    ],
    "runtime": "91 min"
   },
@@ -192,22 +156,38 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt0089907",
    "type": "movie",
-   "name": "Die gestohlenen Weihnachtsgeschenke",
-   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
    "genres": [
-    "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Horor",
+    "Sci-Fi"
    ],
-   "runtime": "26 min"
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt0307987",
+   "type": "movie",
+   "name": "Bad Santa: Extended Version",
+   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
+   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "92 min"
   },
   {
    "id": "tt2866360",
@@ -226,21 +206,41 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt0307987",
+   "id": "tt12358104",
    "type": "movie",
-   "name": "Bad Santa: Extended Version",
-   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
+   "name": "Zwei",
+   "poster": "https://images.justwatch.com/poster/257237048/s332/Two.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
-   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/256520044/s1920/Two.jpg",
+   "description": "Sara (Marina Gatell) und David (Pablo Derqui) sind zwei völlig Fremde, die nackt und am Unterleib zusammengenäht in einem Raum aufwachen. Obwohl ihr erster Impuls darin besteht, sich zu trennen, ist dies nicht möglich. Also beschließen sie, den Raum zu erkunden, um nach einer Art Verbindung zwischen ihnen zu suchen, die erklären kann, warum ihr Entführer gerade sie für ein solch makabres Experiment ausgewählt hat. Die Antworten sind nicht leicht zu finden, aber sie entdecken bald, dass sie aufgezeichnet werden. Sie haben keine andere Wahl, als zusammenzuarbeiten, um die einfachsten Aufgaben zu erledigen, wie sich im Raum zu bewegen, Wasser zu trinken oder zu urinieren, während sie verzweifelt nach einem Weg suchen, sich zu befreien.",
+   "releaseInfo": "2021",
+   "imdbRating": 4.3,
    "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
+    "Dráma",
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "92 min"
+   "runtime": "71 min"
+  },
+  {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph mit der roten Nase",
+   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
+   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
   }
  ]
 }

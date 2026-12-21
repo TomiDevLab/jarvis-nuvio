@@ -34,21 +34,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt52101992",
-   "type": "series",
-   "name": "TIMBERLAKE",
-   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
-   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "62 min"
-  },
-  {
    "id": "tt10802170",
    "type": "series",
    "name": "The Rehearsal",
@@ -65,21 +50,19 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt8420184",
+   "id": "tt52101992",
    "type": "series",
-   "name": "The Last Dance",
-   "poster": "https://images.justwatch.com/poster/337323144/s332/The-Last-Dance.jpg",
+   "name": "TIMBERLAKE",
+   "poster": "https://images.justwatch.com/poster/359267155/s332/timberlake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177080914/s1920/The-Last-Dance.jpg",
-   "description": "Michael Jordan zählt unbestritten zu den größten Ikonen, die der Basketball je zu bieten hatte. Diese zehnteilige Dokumentation blickt zurück auf die legendäre Saison 1997/​98, als Michael Jordan gemeinsam mit seinen Chicago Bulls den sechsten NBA-Titel innerhalb von acht Jahren anstrebte. Dabei greift die Doku auch auf bislang unveröffentlichtes Videomaterial zurück, das einen neuen Blick hinter die Kulissen des erfolgreichsten Basketballteams der 90er ermöglicht.",
-   "releaseInfo": "2020",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
+   "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.5,
    "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Športový"
+    "Dokumentárny"
    ],
-   "runtime": "50 min"
+   "runtime": "62 min"
   },
   {
    "id": "tt33294894",
@@ -99,6 +82,23 @@
    "runtime": "48 min"
   },
   {
+   "id": "tt50688819",
+   "type": "series",
+   "name": "Oobah: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "30 min"
+  },
+  {
    "id": "tt33004920",
    "type": "series",
    "name": "Der Fall Karen Read",
@@ -114,6 +114,23 @@
     "Dráma"
    ],
    "runtime": "48 min"
+  },
+  {
+   "id": "tt8420184",
+   "type": "series",
+   "name": "The Last Dance",
+   "poster": "https://images.justwatch.com/poster/337323144/s332/The-Last-Dance.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177080914/s1920/The-Last-Dance.jpg",
+   "description": "Michael Jordan zählt unbestritten zu den größten Ikonen, die der Basketball je zu bieten hatte. Diese zehnteilige Dokumentation blickt zurück auf die legendäre Saison 1997/​98, als Michael Jordan gemeinsam mit seinen Chicago Bulls den sechsten NBA-Titel innerhalb von acht Jahren anstrebte. Dabei greift die Doku auch auf bislang unveröffentlichtes Videomaterial zurück, das einen neuen Blick hinter die Kulissen des erfolgreichsten Basketballteams der 90er ermöglicht.",
+   "releaseInfo": "2020",
+   "imdbRating": 9,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Športový"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt39219780",
@@ -149,6 +166,21 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt49013050",
+   "type": "series",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "releaseInfo": "2026",
+   "imdbRating": 2.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
    "id": "tt4803766",
    "type": "series",
    "name": "Alone - Überleben in der Wildnis",
@@ -165,53 +197,20 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt49013050",
+   "id": "tt43659288",
    "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "name": "Beyond Society",
+   "poster": "https://images.justwatch.com/poster/354942448/s332/beyond-society.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "background": "https://images.justwatch.com/backdrop/354942449/s1920/beyond-society.jpg",
+   "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
    "releaseInfo": "2026",
-   "imdbRating": 2.4,
+   "imdbRating": 7.4,
    "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
-   "id": "tt50688819",
-   "type": "series",
-   "name": "Oobah: Scams for a Better Tomorrow",
-   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
-   "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
     "Dokumentárny",
-    "Reality"
+    "Historický"
    ],
-   "runtime": "30 min"
-  },
-  {
-   "id": "tt50940908",
-   "type": "series",
-   "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
-   "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "47 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt0386950",
@@ -232,20 +231,21 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt47021035",
+   "id": "tt50940908",
    "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
+   "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
+   "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 6.5,
    "genres": [
-    "Komédia",
-    "Dokumentárny"
+    "Krimi",
+    "Dokumentárny",
+    "Dráma"
    ],
-   "runtime": "22 min"
+   "runtime": "47 min"
   }
  ]
 }

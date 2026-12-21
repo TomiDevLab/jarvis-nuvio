@@ -36,26 +36,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -76,6 +56,26 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt23640964",
@@ -117,25 +117,6 @@
    "runtime": "18 min"
   },
   {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "Legenda Korra",
-   "poster": "https://images.justwatch.com/poster/306883717/s332/the-legend-of-korra.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176935624/s1920/the-legend-of-korra.jpg",
-   "description": "Avatar Korra, tvrdohlavá, rebelská, divoká mladá žena, ktorá neustále čelí výzvam a nerešpektuje tradície, je na ceste stať sa naplno Avatarom. V tomto príbehu sa Avatar snaží nájsť rovnováhu vo svojom vnútri.",
-   "releaseInfo": "2012",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt0417299",
    "type": "series",
    "name": "Avatar: Legenda o Aangovi",
@@ -174,6 +155,23 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt36634761",
+   "type": "series",
+   "name": "Unaccustomed Earth",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt1442464",
    "type": "series",
    "name": "Taká obyčajná rodinka",
@@ -207,6 +205,23 @@
    "runtime": "50 min"
   },
   {
+   "id": "tt0212671",
+   "type": "series",
+   "name": "Malcolm in the Middle",
+   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
+   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
+   "releaseInfo": "2000",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt0165598",
    "type": "series",
    "name": "Tie roky sedemdesiate",
@@ -223,23 +238,6 @@
     "Romantický"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt0212671",
-   "type": "series",
-   "name": "Malcolm in the Middle",
-   "poster": "https://images.justwatch.com/poster/304859945/s332/malcolm-in-the-middle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348924155/s1920/malcolm-in-the-middle.jpg",
-   "description": "Sága o chlapcovi - géniusovi a jeho nie až tak bystrej rodine. Jeho rodičia mu pôsobia - chtiac či nechtiac - hanbu a problémy. Dokážu mu pekne zavariť. Navyše, jeho traja strelení bratia mu taktiež nepomáhajú, práve naopak, lezú mu poriadne na nervy. Seriál ukazuje, ako si mladý tínedžer poradí, veľmi vtipne, s každým typom problémov - od \"lásky\" až po \"ako vysvetliť mame, že to bola nehoda\"...",
-   "releaseInfo": "2000",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt1094229",

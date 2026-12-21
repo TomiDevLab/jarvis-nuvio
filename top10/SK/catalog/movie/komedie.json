@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Posledná šanca",
-   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
-   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -33,6 +16,22 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Posledná šanca",
+   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
+   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
   },
   {
    "id": "tt0099785",
@@ -86,6 +85,22 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -121,20 +136,25 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt37593192",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026",
-   "imdbRating": 5.7,
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
-    "Komédia"
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "103 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt32213169",
@@ -166,6 +186,7 @@
    "releaseInfo": "1964",
    "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
@@ -173,22 +194,6 @@
     "Rodinný"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
   },
   {
    "id": "tt32093575",
@@ -207,6 +212,22 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt12003946",
    "type": "movie",
    "name": "Šialená noc",
@@ -222,27 +243,6 @@
     "Thriller"
    ],
    "runtime": "112 min"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
   }
  ]
 }

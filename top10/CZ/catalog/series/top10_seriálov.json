@@ -19,22 +19,6 @@
    "runtime": "67 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "Země gangů",
-   "poster": "https://images.justwatch.com/poster/355145288/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt18224594",
    "type": "series",
    "name": "Blade Runner 2099",
@@ -53,6 +37,22 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Země gangů",
+   "poster": "https://images.justwatch.com/poster/355145288/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt27792190",
    "type": "series",
    "name": "Maxton Hall: Svět mezi námi",
@@ -67,23 +67,6 @@
     "Romantický"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Vzkříšení",
-   "poster": "https://images.justwatch.com/poster/341610912/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt9813792",
@@ -105,6 +88,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Vzkříšení",
+   "poster": "https://images.justwatch.com/poster/341610912/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt8014982",
    "type": "series",
    "name": "Tělo",
@@ -120,6 +120,23 @@
     "Thriller"
    ],
    "runtime": "55 min"
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Král Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
   },
   {
    "id": "tt39943756",
@@ -155,23 +172,6 @@
     "Sci-Fi"
    ],
    "runtime": "41 min"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Král Tulsy",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
-   "description": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
   }
  ]
 }

@@ -19,23 +19,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -52,6 +35,23 @@
     "Vojnový"
    ],
    "runtime": "37 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt26598805",
@@ -153,7 +153,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "55 min"
+   "runtime": "56 min"
   },
   {
    "id": "tt31842126",
@@ -191,24 +191,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt23734948",
-   "type": "series",
-   "name": "The Pendragon Cycle: Rise of the Merlin",
-   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "64 min"
-  },
-  {
    "id": "tt13918446",
    "type": "series",
    "name": "Harry Potter and the Philosopher's Stone",
@@ -227,20 +209,41 @@
    "runtime": "65 min"
   },
   {
-   "id": "tt37972251",
+   "id": "tt37063558",
    "type": "series",
-   "name": "War",
-   "poster": "https://images.justwatch.com/poster/354890779/s332/war.jpg",
+   "name": "R.J. Decker",
+   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347995039/s1920/war.jpg",
-   "description": "Zwei der renommiertesten rivalisierenden Kanzleien Londons – Cathcarts und Taylor & Byrne – stehen sich in der Scheidungsklage des Jahrhunderts gegenüber: Tech-Gigant Morgan Henderson und seine getrennt lebende Frau, die internationale Filmstar Carla Duval. Beide Seiten sind sich sicher, dass sie gewinnen werden. Doch als sich der Fall zuspitzt und Loyalitäten bröckeln, steht der Ruf aller Beteiligten auf dem Spiel, und jeder kämpft um den Sieg.",
+   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
+   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
    "releaseInfo": "2026",
    "imdbRating": 7.1,
    "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "49 min"
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt23734948",
+   "type": "series",
+   "name": "The Pendragon Cycle: Rise of the Merlin",
+   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "64 min"
   }
  ]
 }

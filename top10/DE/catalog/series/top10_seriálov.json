@@ -160,21 +160,22 @@
    "runtime": "40 min"
   },
   {
-   "id": "tt33043892",
+   "id": "tt7587890",
    "type": "series",
-   "name": "Dexter: Wiedererwachen",
-   "poster": "https://images.justwatch.com/poster/356418646/s332/dexter-resurrection.jpg",
+   "name": "The Rookie",
+   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Dexter Morgan erwacht aus dem Koma und macht sich auf den Weg zu Harrison nach New York, um ihre Beziehung zu kitten. Doch als der Ermittler Angel Batista auftaucht und Fragen stellt, wird Dexter klar, dass seine Vergangenheit ihn schnell einholt.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
+   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "releaseInfo": "2018",
+   "imdbRating": 8,
    "genres": [
+    "Akčný",
+    "Komédia",
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "54 min"
+   "runtime": "43 min"
   }
  ]
 }

@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "id": "tt0170016",
+  "type": "movie",
+  "name": "How the Grinch Stole Christmas",
+  "poster": "https://images.justwatch.com/poster/215523604/s332/how-the-grinch-stole-christmas.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/8712210/s1920/how-the-grinch-stole-christmas.jpg",
+  "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+  "releaseInfo": "2000",
+  "imdbRating": 6.4,
+  "genres": [
+   "Komédia",
+   "Fantasy",
+   "Rodinný"
+  ],
+  "runtime": "105 min"
+ }
+}

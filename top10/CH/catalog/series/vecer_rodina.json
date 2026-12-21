@@ -53,9 +53,28 @@
     "Krimi",
     "Fantasy",
     "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt0206512",
+   "type": "series",
+   "name": "SpongeBob Schwammkopf",
+   "poster": "https://images.justwatch.com/poster/241307335/s332/SpongeBob-Schwammkopf.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/332354465/s1920/SpongeBob-Schwammkopf.jpg",
+   "description": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "18 min"
   },
   {
    "id": "tt4902964",
@@ -92,26 +111,6 @@
     "Rodinný"
    ],
    "runtime": "21 min"
-  },
-  {
-   "id": "tt0063950",
-   "type": "series",
-   "name": "Scooby Doo, wo bist du?",
-   "poster": "https://images.justwatch.com/poster/253146654/s332/Scooby-Doo-wo-bist-du.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354989387/s1920/Scooby-Doo-wo-bist-du.jpg",
-   "description": "Vier amerikanische Teenager reisen mit ihrem Wohnmobil, der ‚Mystery Machine‘, quer durch die Vereinigten Staaten. Dabei erleben sie zusamen mit dem Hund Scooby-Doo Abenteuer mit Geistern und Gaunern. Scooby-Doo hat zwar schon vor seinem eigenen Schatten Angst, aber mit der Aussicht auf einen leckeren ‚Scooby-Snack‘ steht er mit seinen Freunden tapfer die umheimlichsten Situationen durch.",
-   "releaseInfo": "1969",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt0285335",

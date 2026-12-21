@@ -61,7 +61,7 @@
    "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
    "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
     "Dokumentárny"
@@ -69,21 +69,21 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt50688819",
+   "id": "tt33745056",
    "type": "series",
-   "name": "OOBAH: Scams for a Better Tomorrow",
-   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
+   "name": "Je to Florida, človeče",
+   "poster": "https://images.justwatch.com/poster/321721051/s332/je-to-florida-clovece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
-   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/338681678/s1920/je-to-florida-clovece.jpg",
+   "description": "Tento komediálny seriál poukazuje na najzvláštnejšie príbehy zo slnečného štátu v podaní niektorých obľúbených hollywoodskych hercov.",
+   "releaseInfo": "2024",
+   "imdbRating": 6.4,
    "genres": [
     "Komédia",
     "Dokumentárny",
-    "Reality"
+    "Dráma"
    ],
-   "runtime": "30 min"
+   "runtime": "22 min"
   },
   {
    "id": "tt13530014",
@@ -102,40 +102,6 @@
    "runtime": "28 min"
   },
   {
-   "id": "tt33745056",
-   "type": "series",
-   "name": "Je to Florida, človeče",
-   "poster": "https://images.justwatch.com/poster/321721051/s332/je-to-florida-clovece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338681678/s1920/je-to-florida-clovece.jpg",
-   "description": "Tento komediálny seriál poukazuje na najzvláštnejšie príbehy zo slnečného štátu v podaní niektorých obľúbených hollywoodskych hercov.",
-   "releaseInfo": "2024",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "21 min"
-  },
-  {
-   "id": "tt15715850",
-   "type": "series",
-   "name": "The Greatest",
-   "poster": "https://images.justwatch.com/poster/318907080/s332/the-greatest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356313828/s1920/the-greatest.jpg",
-   "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dokumentárny",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "51 min"
-  },
-  {
    "id": "tt23552982",
    "type": "series",
    "name": "U.S. Navy SEALs",
@@ -149,6 +115,40 @@
     "Dokumentárny"
    ],
    "runtime": "50 min"
+  },
+  {
+   "id": "tt50688819",
+   "type": "series",
+   "name": "OOBAH: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "30 min"
+  },
+  {
+   "id": "tt15715850",
+   "type": "series",
+   "name": "The Greatest",
+   "poster": "https://images.justwatch.com/poster/318907080/s332/the-greatest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356313828/s1920/the-greatest.jpg",
+   "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt10802170",
@@ -175,11 +175,29 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
    "releaseInfo": "2026",
-   "imdbRating": 4.4,
+   "imdbRating": 4.5,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "62 min"
+  },
+  {
+   "id": "tt0386950",
+   "type": "series",
+   "name": "Letecké katastrofy",
+   "poster": "https://images.justwatch.com/poster/300629746/s332/letecke-katastrofy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/240596828/s1920/letecke-katastrofy.jpg",
+   "description": "Seriál sleduje stopy pozostalých, rodinných príslušníkov obetí nehôd a vyšetrovateľov leteckých nehôd pri skladaní dôkazov o ich príčinách. Každá epizóda seriálu poskytuje presvedčivý, hĺbkový pohľad na jeden z konkrétnych aspektov leteckej bezpečnosti, akými sú únosy lietadiel, nezvládnutá údržba a zrážky vo vzduchu. Popri týchto kľúčových témach sa tento nový seriál venuje aj najväčšiemu problému letectva posledných rokov – pilotom, ktorí sa učia zvládať zvýšenú automatizáciu.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.8,
+   "genres": [
+    "Krimi",
+    "Dokumentárny",
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt3455408",
@@ -215,23 +233,6 @@
     "Vojnový"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt10541088",
-   "type": "series",
-   "name": "Clarksonova farma",
-   "poster": "https://images.justwatch.com/poster/247276200/s332/clarksons-farm.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304788881/s1920/clarksons-farm.jpg",
-   "description": "Sledujte Jeremyho Clarksona počas toho, ako sa vydáva na svoje najnovšie dobrodružstvo - farmárčenie. Muž, ktorý pri niekoľkých príležitostiach tvrdil, že je alergický na akúkoľvek manuálnu prácu, sa rozhodne pustiť do tej najnáročnejšej práce, ktorá existuje. Čo by sa asi tak mohlo pokaziť?",
-   "releaseInfo": "2021",
-   "imdbRating": 9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "48 min"
   }
  ]
 }

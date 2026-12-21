@@ -19,23 +19,6 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Tatsächlich… Liebe",
@@ -124,7 +107,7 @@
   {
    "id": "tt33071426",
    "type": "movie",
-   "name": "The Drama",
+   "name": "Das Drama – Noch mal auf Anfang",
    "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
@@ -212,6 +195,23 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt34691287",
+   "type": "movie",
+   "name": "In a Holidaze",
+   "poster": "https://images.justwatch.com/poster/358547208/s332/in-a-holidaze.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355267159/s1920/in-a-holidaze.jpg",
+   "description": "Mae verbringt das letzte gemeinsame Weihnachtsfest ihrer frisch getrennten Eltern in einer Berghütte in Utah, bevor diese verkauft werden soll. Nach einem peinlichen Kuss mit Theo vor den Augen ihres heimlichen Schwarms Andrew gerät sie nach einem Unfall in eine Zeitschleife und erlebt denselben Urlaub immer wieder, bis sie herausfindet, was sie wirklich glücklich macht.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "107 min"
+  },
+  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -230,23 +230,6 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt34691287",
-   "type": "movie",
-   "name": "In a Holidaze",
-   "poster": "https://images.justwatch.com/poster/358547208/s332/in-a-holidaze.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355267159/s1920/in-a-holidaze.jpg",
-   "description": "Mae verbringt das letzte gemeinsame Weihnachtsfest ihrer frisch getrennten Eltern in einer Berghütte in Utah, bevor diese verkauft werden soll. Nach einem peinlichen Kuss mit Theo vor den Augen ihres heimlichen Schwarms Andrew gerät sie nach einem Unfall in eine Zeitschleife und erlebt denselben Urlaub immer wieder, bis sie herausfindet, was sie wirklich glücklich macht.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
    "id": "tt32588798",
    "type": "movie",
    "name": "Practical Magic 2 – Zauberhafte Schwestern",
@@ -262,6 +245,22 @@
     "Romantický"
    ],
    "runtime": "130 min"
+  },
+  {
+   "id": "tt39219651",
+   "type": "movie",
+   "name": "12 Dates bis Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356938984/s332/12-dates-bis-weihnachten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356702396/s1920/12-dates-bis-weihnachten.jpg",
+   "description": "Christina Walker, eine erfolgreiche Ladenbesitzerin, die ihre Energie, auf Kosten ihres Liebeslebens, voll und ganz ihrer Karriere gewidmet hat, absolviert in den zwölf Wochen vor Weihnachten zwölf Dates, in der Hoffnung, den Richtigen zu finden.",
+   "releaseInfo": "2026",
+   "imdbRating": 5,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "96 min"
   }
  ]
 }

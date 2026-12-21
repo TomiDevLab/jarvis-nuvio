@@ -101,23 +101,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
-   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt0985699",
    "type": "movie",
    "name": "Valkyrie",
@@ -137,6 +120,23 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.justwatch.com/poster/347473608/s332/the-odyssey-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/the-odyssey-2026.jpg",
+   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
+  },
+  {
    "id": "tt22084616",
    "type": "movie",
    "name": "Spider-Man: Brand New Day",
@@ -151,7 +151,7 @@
     "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "150 min"
+   "runtime": "145 min"
   },
   {
    "id": "tt12003946",

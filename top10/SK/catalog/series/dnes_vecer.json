@@ -65,23 +65,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Kráľ Tulsy",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
-   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta von",
@@ -101,21 +84,21 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt11041332",
+   "id": "tt16358384",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+   "name": "Kráľ Tulsy",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/tulsa-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
-   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/tulsa-king.jpg",
+   "description": "Newyorského mafiánskeho bossa Dwighta „Generála“ Manfrediho po 25 rokoch vo väzení jeho vlastný šéf bez dlhých ceremónií vyšle do exilu v Tulse v Oklahome, aby tam otvoril podnik. Dwight si uvedomuje, že sa pre vlastný gang asi stal príťažou, a preto si pomaly tvorí bandu z pochybných existencií. Tie mu pomáhajú založiť nové zločinecké impérium na mieste, ktoré mu je absolútne cudzie.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Akčný",
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "58 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt26598805",
@@ -133,6 +116,23 @@
     "Thriller"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
+   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
   },
   {
    "id": "tt8014982",

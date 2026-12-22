@@ -32,22 +32,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt0108778",
-   "type": "series",
-   "name": "Priatelia",
-   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
-   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt1190634",
    "type": "series",
    "name": "The Boys",
@@ -82,7 +66,7 @@
     "Hudobný",
     "Reality"
    ],
-   "runtime": "49 min"
+   "runtime": "50 min"
   },
   {
    "id": "tt13210838",
@@ -126,7 +110,7 @@
    "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
    "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma",
@@ -134,6 +118,25 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Mŕtvi ako ja",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/mrtvi-ako-ja.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/mrtvi-ako-ja.jpg",
+   "description": "Georgina dokončila štúdium a rodičia na ňu naliehajú, nech si konečne nájde perspektívne zamestnanie. Netuší však, že tým jej vlastne podpíšu rozsudok smrti, lebo ich dcéra umiera pri raňajkách po tom, čo ju zasiahne záchodová doska z vesmírnej stanice. Jej smrť však nie je celkom obyčajná, stane sa totiž \"smrtka\", to znamená, že musí sledovať iných a potom im pomáhať nájsť ich ďalšiu cestu. Zoznamuje sa so skupinou podobne vyvolených a hlavne so svojím šéfom. Musí ďalej žiť na zemi, ale v pozmenenej podobe. Vracia sa do svojho starého zamestnania, sleduje svoju smutne pôsobiacu rodinu a hlavne sa venuje svojmu \"vedľajšiemu\" zamestnaniu, pri ktorom sa hlavne v začiatkoch nevyvaruje niekedy aj dosť fatálnych chýb ...",
+   "releaseInfo": "2003",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
   },
   {
    "id": "tt11691774",

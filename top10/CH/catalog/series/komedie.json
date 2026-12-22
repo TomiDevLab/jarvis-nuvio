@@ -53,23 +53,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Carl Hiaasen's Bad Monkey",
-   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt8690918",
    "type": "series",
    "name": "Resident Alien",
@@ -87,21 +70,21 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt31710249",
+   "id": "tt15203646",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "name": "Carl Hiaasen's Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
-   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Športový"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "33 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt10986410",
@@ -121,24 +104,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt17543592",
    "type": "series",
    "name": "Will Trent",
@@ -154,6 +119,41 @@
     "Dráma"
    ],
    "runtime": "42 min"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.justwatch.com/poster/356919478/s332/stick.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/stick.jpg",
+   "description": "Pryce Cahill war auf dem besten Weg zur Golflegende, bis ein Zusammenbruch auf dem Platz seine Karriere jäh beendete. Nun ringt er mit seiner Vergangenheit. Am Rande des Scheiterns setzt er alles daran, das jugendliche Ausnahmetalent Santi zu coachen, um ihm zum Erfolg zu verhelfen und damit vielleicht auch sich selbst zu retten.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
   },
   {
    "id": "tt13210838",
@@ -192,6 +192,23 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "41 min"
+  },
+  {
    "id": "tt2297757",
    "type": "series",
    "name": "Nathan for You",
@@ -225,40 +242,21 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt0388629",
+   "id": "tt22091076",
    "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
-   "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.6,
    "genres": [
     "Komédia",
     "Krimi",
     "Dráma"
    ],
-   "runtime": "41 min"
+   "runtime": "43 min"
   }
  ]
 }

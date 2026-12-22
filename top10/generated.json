@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T13:18:55.905079+00:00",
+ "generated": "2026-12-22T12:52:07.929112+00:00",
  "source": "JustWatch popularTitles by country; not Netflix ranking; no CZ/SK dubbing/subtitles or 4K/HDR in source",
  "countries": {
   "SK": {
-   "movie/dnes_vecer": 10,
+   "movie/dnes_vecer": 11,
    "movie/vecer_oddych": 14,
-   "movie/vecer_napatie": 11,
+   "movie/vecer_napatie": 12,
    "movie/vecer_romantika": 15,
    "movie/vecer_rodina": 15,
    "movie/vecer_kratke": 14,
@@ -20,7 +20,7 @@
    "movie/horory": 15,
    "movie/romanticke": 15,
    "movie/dokumenty": 13,
-   "movie/ocenene": 8,
+   "movie/ocenene": 9,
    "movie/detske_rodinne": 15,
    "movie/anime": 15,
    "movie/medzinarodne": 15,
@@ -31,7 +31,7 @@
    "series/vecer_oddych": 14,
    "series/vecer_napatie": 12,
    "series/vecer_romantika": 13,
-   "series/vecer_rodina": 13,
+   "series/vecer_rodina": 14,
    "series/trendy": 14,
    "series/nove_vydania": 14,
    "series/top10_seriálov": 10,
@@ -43,10 +43,10 @@
    "series/romanticke": 15,
    "series/dokumenty": 14,
    "series/ocenene": 7,
-   "series/detske_rodinne": 14,
+   "series/detske_rodinne": 15,
    "series/anime": 15,
    "series/medzinarodne": 15,
-   "series/rozpravky": 14
+   "series/rozpravky": 15
   },
   "CZ": {
    "movie/top10_filmov": 10,
@@ -55,10 +55,10 @@
   "CH": {
    "movie/dnes_vecer": 11,
    "movie/vecer_oddych": 15,
-   "movie/vecer_napatie": 15,
+   "movie/vecer_napatie": 10,
    "movie/vecer_romantika": 15,
-   "movie/vecer_rodina": 10,
-   "movie/vecer_kratke": 15,
+   "movie/vecer_rodina": 11,
+   "movie/vecer_kratke": 14,
    "movie/vecer_dlhy": 14,
    "movie/trendy": 15,
    "movie/nove_vydania": 15,

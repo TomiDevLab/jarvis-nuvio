@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "id": "tt37433759",
+  "type": "series",
+  "name": "Trinity",
+  "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+  "description": "Bohaterska oficer marynarki wojennej wchodzi w nowe relacje z sekretarzem obrony i odkrywa sekrety, które wskazują na jego związek z globalnym zagrożeniem.",
+  "releaseInfo": "2026",
+  "imdbRating": 5.1,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller",
+   "Vojnový"
+  ],
+  "runtime": "37 min",
+  "videos": [
+   {
+    "id": "tt37433759:1:1",
+    "title": "Okręt najważniejszy",
+    "season": 1,
+    "episode": 1,
+    "overview": "Po kryzysie na atomowym okręcie podwodnym komandor Katherine Decker mierzy się z presją, aby zewrzeć szyki. Tymczasem sekretarz obrony Webb Preston poszukuje odpowiedzi."
+   },
+   {
+    "id": "tt37433759:1:2",
+    "title": "Podążaj za kodem",
+    "season": 1,
+    "episode": 2,
+    "overview": "Decker szuka odpowiedzi u kluczącego przyjaciela, Yorka, a Preston się do niej zbliża. Próba głębokościowa na USS Kansas wzbudza wątpliwości co do powrotu na morze."
+   },
+   {
+    "id": "tt37433759:1:3",
+    "title": "Reszta świata",
+    "season": 1,
+    "episode": 3,
+    "overview": "Dzięki wizycie w Annapolis Decker lepiej poznaje plany Prestona. Tuż przed wydaniem wstrząsającego rozkazu prezydenta pojawia się postać z kluczowymi informacjami."
+   },
+   {
+    "id": "tt37433759:1:4",
+    "title": "Nasz największy akt przemocy",
+    "season": 1,
+    "episode": 4,
+    "overview": "Po śmiertelnym natarciu na morzu Decker namawia Prestona, żeby użył swojego wynalazku do powstrzymania kolejnych ataków. Biały Dom dostrzega w nim jednak potencjał wojenny."
+   },
+   {
+    "id": "tt37433759:1:5",
+    "title": "Duch Święty",
+    "season": 1,
+    "episode": 5,
+    "overview": "Niedoszły atak nuklearny wywołuje panikę na całym świecie. Biały Dom wysyła Decker w pościg za Prestonem – i kluczowym elementem jego potężnej superbroni."
+   },
+   {
+    "id": "tt37433759:1:6",
+    "title": "Zapamiętaj te słowa",
+    "season": 1,
+    "episode": 6,
+    "overview": "Po wybuchu Decker i Preston mierzą się z różnymi momentami zwrotnymi w życiu: on traci dzieło swojego życia, a ona odkrywa niepokojącą rodzinną tajemnicę."
+   },
+   {
+    "id": "tt37433759:1:7",
+    "title": "Ważniejsze niż państwa",
+    "season": 1,
+    "episode": 7,
+    "overview": "Gdy okręt USS Kansas zostaje zaatakowany ze wszystkich stron, Decker, Preston i załoga walczą o przetrwanie. Tymczasem Trinity nie potrafi odróżnić pokoju od wojny."
+   }
+  ]
+ }
+}

@@ -24,30 +24,13 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/avengers-the-kang-dynasty.jpg",
    "description": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
    "releaseInfo": "2026",
-   "imdbRating": 6.9,
+   "imdbRating": 6.8,
    "genres": [
     "Akčný",
     "Thriller",
     "Sci-Fi"
    ],
    "runtime": "152 min"
-  },
-  {
-   "id": "tt29344974",
-   "type": "movie",
-   "name": "Hogyan tudnék élni nélküled?",
-   "poster": "https://images.justwatch.com/poster/341616019/s332/hogyan-tudnek-elni-nelkuled.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321994946/s1920/hogyan-tudnek-elni-nelkuled.jpg",
-   "description": "Mi köti össze a múltat a jelennel? Természetesen a szerelem és a zene. De csak ha nagyon jó. Lili korunk tipikus lánya: magányos és igyekszik bebeszélni magának, hogy így jó neki. De egyszer a szülei lakásában talál egy régi levélcsomagot, amit az anyja - úgy látszik - egyáltalán nem akart megmutatni neki. Ő persze nem sokat habozik, olvasni kezd és megelevenedik előtte a múlt… A kilencvenes évek elejének egy felejthetetlen nyara, amikor három jó barátnő a Balatonnál vakációzik és közülük csak Eszter akar hűséges maradni az otthon hagyott, karót nyelt pasijához. Általában mérnöki pontossággal követett terveit kissé összekuszálja, hogy megismerkedik egy sráccal, aki laza, vicces és van még egy nagyon jó tulajdonsága: egy zenekarban játszik és esténként a szigligeti strandon lép fel a haverjaival.",
-   "releaseInfo": "2024",
-   "imdbRating": 6.3,
-   "genres": [
-    "Komédia",
-    "Hudobný",
-    "Romantický"
-   ],
-   "runtime": "105 min"
   },
   {
    "id": "tt33764258",
@@ -65,6 +48,23 @@
     "Fantasy"
    ],
    "runtime": "173 min"
+  },
+  {
+   "id": "tt29344974",
+   "type": "movie",
+   "name": "Hogyan tudnék élni nélküled?",
+   "poster": "https://images.justwatch.com/poster/341616019/s332/hogyan-tudnek-elni-nelkuled.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321994946/s1920/hogyan-tudnek-elni-nelkuled.jpg",
+   "description": "Mi köti össze a múltat a jelennel? Természetesen a szerelem és a zene. De csak ha nagyon jó. Lili korunk tipikus lánya: magányos és igyekszik bebeszélni magának, hogy így jó neki. De egyszer a szülei lakásában talál egy régi levélcsomagot, amit az anyja - úgy látszik - egyáltalán nem akart megmutatni neki. Ő persze nem sokat habozik, olvasni kezd és megelevenedik előtte a múlt… A kilencvenes évek elejének egy felejthetetlen nyara, amikor három jó barátnő a Balatonnál vakációzik és közülük csak Eszter akar hűséges maradni az otthon hagyott, karót nyelt pasijához. Általában mérnöki pontossággal követett terveit kissé összekuszálja, hogy megismerkedik egy sráccal, aki laza, vicces és van még egy nagyon jó tulajdonsága: egy zenekarban játszik és esténként a szigligeti strandon lép fel a haverjaival.",
+   "releaseInfo": "2024",
+   "imdbRating": 6.3,
+   "genres": [
+    "Komédia",
+    "Hudobný",
+    "Romantický"
+   ],
+   "runtime": "105 min"
   },
   {
    "id": "tt22084616",
@@ -116,7 +116,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "119 min"
+   "runtime": "118 min"
   },
   {
    "id": "tt7526136",
@@ -133,7 +133,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt16995302",
@@ -155,21 +155,21 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt32261958",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "Verity",
-   "poster": "https://images.justwatch.com/poster/345873745/s332/verity.jpg",
+   "name": "Dűne",
+   "poster": "https://images.justwatch.com/poster/258352170/s332/dune-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322187680/s1920/verity.jpg",
-   "description": "Lowen Ashleigh író megélhetési nehézégekkel szembesül, ezért igent mond egy állásajánlatra, amely élete nagy lehetőségének bizonyul. Jeremy Crawford - a bestsellerszerző Verity Crawford férje - felbéreli őt, ugyanis felesége egy rejtélyes baleset következtében félbehagyta műveit. A férj Ashleigh-re bízná a befejezést, ám ahogy az író megérkezik a birtokra és munkához lát, egy félkész kéziratot talál, melyből kiderül egy családi titok. Ashleigh feladata rájönni, hogy Verity írásai a fantázia szüleményei, vagy baljós előrejelzések.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/dune-2021.jpg",
+   "description": "A távoli jövőben, a bolygóközi királyságok korában járunk. A királyságok az Arrakis bolygó feletti uralomért harcolnak, de a naprendszereken átívelő cselszövések, háborúk és politikai manőverek közepette van egy ember, aki talán békét hozhat az univerzumnak. De ehhez harcolnia kell.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
-    "Krimi",
+    "Akčný",
     "Dráma",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "117 min"
+   "runtime": "155 min"
   }
  ]
 }

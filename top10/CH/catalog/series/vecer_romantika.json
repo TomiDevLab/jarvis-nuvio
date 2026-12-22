@@ -127,21 +127,20 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt13720112",
+   "id": "tt0898266",
    "type": "series",
-   "name": "Die Kaiserin",
-   "poster": "https://images.justwatch.com/poster/300770560/s332/Die-Kaiserin.jpg",
+   "name": "The Big Bang Theory",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322629393/s1920/Die-Kaiserin.jpg",
-   "description": "Als sich die rebellische Elisabeth in Kaiser Franz Joseph verliebt und überraschend seine Frau wird, gerät sie in eine Welt der Intrigen und Spannungen am Wiener Hof.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
+   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
    "genres": [
-    "Dráma",
-    "Historický",
+    "Komédia",
     "Romantický"
    ],
-   "runtime": "57 min"
+   "runtime": "20 min"
   },
   {
    "id": "tt0330251",
@@ -160,20 +159,21 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0898266",
+   "id": "tt13720112",
    "type": "series",
-   "name": "The Big Bang Theory",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/The-Big-Bang-Theory.jpg",
+   "name": "Die Kaiserin",
+   "poster": "https://images.justwatch.com/poster/300770560/s332/Die-Kaiserin.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/The-Big-Bang-Theory.jpg",
-   "description": "Leonard und Sheldon sind brillante Physiker, die meist zusammen mit ihren Kumpels Howard und Rajesh in ihrem gemeinsamen Apartment abhängen und - natürlich nach einem festgelegten Plan - ihre Videogames pflegen. Einzig und allein Penny, die neue Nachbarin, schafft es hin und wieder, für Abwechslung zu sorgen. Sie hat zwar keine Ahnung von Physik, doch kennt sie die Welt da draußen - etwas, was den Physikern vollkommen fremd zu sein scheint...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/322629393/s1920/Die-Kaiserin.jpg",
+   "description": "Als sich die rebellische Elisabeth in Kaiser Franz Joseph verliebt und überraschend seine Frau wird, gerät sie in eine Welt der Intrigen und Spannungen am Wiener Hof.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.8,
    "genres": [
-    "Komédia",
+    "Dráma",
+    "Historický",
     "Romantický"
    ],
-   "runtime": "20 min"
+   "runtime": "57 min"
   },
   {
    "id": "tt0410975",

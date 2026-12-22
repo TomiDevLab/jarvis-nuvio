@@ -70,23 +70,6 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt4276618",
-   "type": "series",
-   "name": "Strike",
-   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
-   "description": "Príbeh sa sústredí na Cormoran Strikea, ktorý na vojenskej misii v Afganistane prišiel o kus pravej nohy a vrátil sa z vojny domov, aby si založil súkromnú detektívnu firmu prevádzkovanú v maličkej kancelárii v londýnskej Denmark Street. Hoci si z Afganistanu odniesol ťažké zranenie aj jazvy na duši, jeho mimoriadne schopnosti aj skúsenosti vyšetrovateľa vojenskej polície sa ukážu ako kľúčové pre vyriešenie zložitých prípadov, na ktoré je polícia krátka. V pátraní po stopách mu pomáha Robin Ellacottová, ktorá pre Strikea začne pracovať ako dočasná asistentka a vzápätí je pohltená jeho vyšetrovaním, rovnako ako detailami zo žiarivej, ale pochmúrnej minulosti detektíva.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta von",
@@ -106,6 +89,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
+   "description": "Príbeh sa sústredí na Cormoran Strikea, ktorý na vojenskej misii v Afganistane prišiel o kus pravej nohy a vrátil sa z vojny domov, aby si založil súkromnú detektívnu firmu prevádzkovanú v maličkej kancelárii v londýnskej Denmark Street. Hoci si z Afganistanu odniesol ťažké zranenie aj jazvy na duši, jeho mimoriadne schopnosti aj skúsenosti vyšetrovateľa vojenskej polície sa ukážu ako kľúčové pre vyriešenie zložitých prípadov, na ktoré je polícia krátka. V pátraní po stopách mu pomáha Robin Ellacottová, ktorá pre Strikea začne pracovať ako dočasná asistentka a vzápätí je pohltená jeho vyšetrovaním, rovnako ako detailami zo žiarivej, ale pochmúrnej minulosti detektíva.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "60 min"
+  },
+  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -114,7 +114,7 @@
    "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
    "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
    "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "imdbRating": 7.6,
    "genres": [
     "Dráma",
     "Horor",

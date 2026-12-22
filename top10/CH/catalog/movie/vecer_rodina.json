@@ -31,24 +31,7 @@
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "159 min"
-  },
-  {
-   "id": "tt4772188",
-   "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "85 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt0314331",
@@ -141,6 +124,43 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "Glennkill: Ein Schafskrimi",
+   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
+   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Buddy – Der Weihnachtself",
+   "poster": "https://images.justwatch.com/poster/100292767/s332/Buddy-Der-Weihnachtself.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/Buddy-Der-Weihnachtself.jpg",
+   "description": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so groß wie sein Ersatzvater; und damit Buddy kein Außenseiter-Dasein unter den Elfen fristen muss, schickt man auf die Erde, wo er nach seiner wahren Familie suchen soll. Kein leichtes Unterfangen, schließlich kennt sich Buddy im Großstadtdschungel ganz und gar nicht aus, was zu jeder Menge Turbulenzen führt.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt5133572",

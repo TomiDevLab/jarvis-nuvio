@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt36303968",
+  "type": "series",
+  "name": "Furious",
+  "poster": "https://images.justwatch.com/poster/348297009/s332/furious.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/346726358/s1920/furious.jpg",
+  "description": "FBI-Agentin Alice Black (Emmy Rossum) nimmt die Verfolgung der rätselhaften und kalkulierenden Serienmörderin Catherine (Lola Petticrew) auf. Während beide Frauen ihre eigenen Vorstellungen von Gerechtigkeit verfolgen, geraten ihre Wege immer stärker miteinander in Verbindung. Es entwickelt sich ein gefährliches Katz-und-Maus-Spiel. Doch mit jeder neuen Erkenntnis verschwimmen die Grenzen zwischen Gut und Böse, denn beide Frauen verbindet mehr, als ihnen zunächst bewusst ist..",
+  "releaseInfo": "2026",
+  "imdbRating": 7.8,
+  "genres": [
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "52 min",
+  "videos": [
+   {
+    "id": "tt36303968:1:1",
+    "title": "Die Gorgone",
+    "season": 1,
+    "episode": 1,
+    "overview": "Alice untersucht einen verdächtigen Fall von Überdosis, Catherine plant ihren nächsten Zug."
+   },
+   {
+    "id": "tt36303968:1:2",
+    "title": "Mein Leben stand still - Gewehr ist geladen",
+    "season": 1,
+    "episode": 2,
+    "overview": "Alice versteift sich auf den Fall und verfällt in alte Muster. Catherine stellt ihre Falle."
+   },
+   {
+    "id": "tt36303968:1:3",
+    "title": "Erinnerungsverzerrung",
+    "season": 1,
+    "episode": 3,
+    "overview": "Als weitere Leichen gefunden werden, nimmt der Fall an Fahrt auf. Alice steht sowohl beruflich als auch privat unter Druck, da sie mit ihrem Ex zusammenarbeiten muss. Catherine findet derweil Trost an einem vertrauten Ort."
+   },
+   {
+    "id": "tt36303968:1:4",
+    "title": "Wolkenbruch",
+    "season": 1,
+    "episode": 4,
+    "overview": "Alice und Danny verfolgen eine Spur außerhalb der Stadt. Catherine nimmt eine neue Identität an."
+   },
+   {
+    "id": "tt36303968:1:5",
+    "title": "Wähle einen Sticker",
+    "season": 1,
+    "episode": 5,
+    "overview": "Alice und Catherine greifen zu extremen Mitteln, um zu bekommen, was sie wollen."
+   },
+   {
+    "id": "tt36303968:1:6",
+    "title": "Tote schweigen nicht",
+    "season": 1,
+    "episode": 6,
+    "overview": "Alice hat eine Stunde, um Catherines Vertrauen zu gewinnen."
+   },
+   {
+    "id": "tt36303968:1:7",
+    "title": "An manchen Tagen ist es schwer",
+    "season": 1,
+    "episode": 7,
+    "overview": "Alice verliert die Kontrolle, als Danny entscheidet, was er mit vertraulichen Informationen tun soll"
+   },
+   {
+    "id": "tt36303968:1:8",
+    "title": "Hart Island",
+    "season": 1,
+    "episode": 8,
+    "overview": "Alice und Catherine treffen aufeinander."
+   }
+  ]
+ }
+}

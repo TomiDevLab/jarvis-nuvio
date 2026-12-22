@@ -1,23 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
+   "id": "tt10986410",
    "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
    "genres": [
-    "Akčný",
-    "Animovaný",
     "Komédia",
     "Dráma",
-    "Fantasy"
+    "Športový"
    ],
-   "runtime": "23 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt2297757",
@@ -36,23 +34,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -67,23 +48,6 @@
     "Dráma"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt7587890",
@@ -102,6 +66,23 @@
     "Dráma"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
   },
   {
    "id": "tt11691774",
@@ -139,24 +120,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt13210838",
    "type": "series",
    "name": "The Gentlemen",
@@ -172,6 +135,24 @@
     "Dráma"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
   },
   {
    "id": "tt17543592",
@@ -206,6 +187,23 @@
     "Dráma"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
+   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt31710249",

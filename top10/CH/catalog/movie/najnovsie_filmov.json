@@ -50,7 +50,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "119 min"
+   "runtime": "118 min"
   },
   {
    "id": "tt7526136",
@@ -67,7 +67,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt12042730",
@@ -84,6 +84,25 @@
     "Sci-Fi"
    ],
    "runtime": "156 min"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt37287335",
@@ -122,42 +141,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt27165187",
-   "type": "movie",
-   "name": "The End of Oak Street",
-   "poster": "https://images.justwatch.com/poster/355424069/s332/flowervale-street.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
-   "description": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "100 min"
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Geklaute Weihnachten",
@@ -177,6 +160,23 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt27165187",
+   "type": "movie",
+   "name": "The End of Oak Street",
+   "poster": "https://images.justwatch.com/poster/355424069/s332/flowervale-street.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
+   "description": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "100 min"
+  },
+  {
    "id": "tt14173636",
    "type": "movie",
    "name": "The Invite",
@@ -185,7 +185,7 @@
    "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
    "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
     "Dráma"
@@ -201,7 +201,7 @@
    "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
    "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.9,
+   "imdbRating": 7.8,
    "genres": [
     "Akčný",
     "Dráma",
@@ -246,21 +246,21 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt26657236",
+   "id": "tt21357150",
    "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
+   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.8,
    "genres": [
-    "Horor",
+    "Akčný",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "111 min"
+   "runtime": "152 min"
   }
  ]
 }

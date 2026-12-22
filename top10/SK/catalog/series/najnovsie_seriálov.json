@@ -71,23 +71,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -106,21 +89,21 @@
    "runtime": "37 min"
   },
   {
-   "id": "tt36475261",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
-   "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
    "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "imdbRating": 7.6,
    "genres": [
-    "Komédia",
+    "Akčný",
     "Dráma",
-    "Romantický"
+    "Sci-Fi"
    ],
-   "runtime": "53 min"
+   "runtime": "54 min"
   },
   {
    "id": "tt21097264",
@@ -136,6 +119,23 @@
     "Dráma"
    ],
    "runtime": "59 min"
+  },
+  {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt27497448",
@@ -173,24 +173,6 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt36786185",
    "type": "series",
    "name": "The Altruists",
@@ -208,6 +190,24 @@
    "runtime": "56 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt41939482",
    "type": "series",
    "name": "Sinui Guseul",
@@ -216,7 +216,7 @@
    "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7.2,
    "genres": [
     "Akčný",
     "Dráma",

@@ -17,25 +17,6 @@
    "runtime": "156 min"
   },
   {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -53,6 +34,25 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt16995302",
@@ -82,7 +82,7 @@
    "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
    "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
     "Dráma"
@@ -176,6 +176,22 @@
    "runtime": "162 min"
   },
   {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche Verdächtigung wegen eines Banküberfalls stürzen sie in den schlimmsten Tag ihres Lebens.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -191,22 +207,6 @@
     "Romantický"
    ],
    "runtime": "110 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche Verdächtigung wegen eines Banküberfalls stürzen sie in den schlimmsten Tag ihres Lebens.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt39316936",
@@ -225,39 +225,41 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt33071426",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "Das Drama – Noch mal auf Anfang",
-   "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/359570103/s332/ray-gunn.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
-   "description": "Emma und Charlie sind bereit, ihre Beziehung offiziell zu machen: Ihre Hochzeit steht kurz bevor. Sie feilen an ihren Gelübden, der Termin für ein Test-Fotoshooting steht, die D-Jane ist gebucht. Alles läuft nach Plan. Bei einem letzten Probeessen mit der angehenden Trauzeugin und ihrem Ehemann lassen sie sich auf ein verhängnisvolles Spiel ein: Alle vier sollen die schlimmste Sache offenbaren, die sie in ihrem bisherigen Leben verbrochen haben. Emmas Beichte schockiert die Anwesenden – und löst eine Kette chaotischer Ereignisse aus. Obwohl Charlie versucht, Verständnis für Emmas Geständnis aufzubringen, steht die Beziehung kurz vor der Trauung plötzlich vor dem Aus. Doch was ist Emmas grosses Geheimnis?",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
     "Krimi",
-    "Dráma",
-    "Romantický"
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "105 min"
+   "runtime": "119 min"
   },
   {
-   "id": "tt28607951",
+   "id": "tt0097958",
    "type": "movie",
-   "name": "Anora",
-   "poster": "https://images.justwatch.com/poster/324493218/s332/anora.jpg",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326396997/s1920/anora.jpg",
-   "description": "Die selbstbewusste Anora, eine junge Stripperin aus Brooklyn, erhält die Chance auf einen Ausstieg, als sie Ivan, den Sohn eines Oligarchen, kennenlernt und ihn kurze Zeit später spontan in Las Vegas heiratet. Als die Nachricht Russland erreicht, ist ihr Traum von einer besseren Zukunft jedoch in Gefahr: Ivans Eltern reisen nach New York, um die Ehe zu annullieren.\n\nRegisseur Sean Baker (The Florida Project) erzählt mit ANORA eine bewegende Geschichte voller Lebenslust und pointiertem Humor, die bei den 77. Filmfestspielen in Cannes die Goldene Palme als bester Film gewann.\n\nVon den schummrigen Sex-Clubs voll unerfüllter Träume bis zu den luxuriösen Appartements russischer Milliardäre: ANORA ist eine wilde Odyssee durch die Gegensätze der Gegenwart und kontrastreichen Genres, zwischen denen die Außenseiter des Lebens ihren persönlichen Silberstreif am Horizont entdecken.\n\nDie titelgebende Hauptrolle übernimmt Mikey Madison (Once Upon A Time in … Hollywood). Mark Eydelshteyn (The Land of Sasha), Yura Borisov (Abteil Nr. 6), Karren Karagulian (Red Rocket) und Vache Tovmasyan (Lost and Found in Armenia) komplettieren den Cast der preisgekrönten Tragikomödie.\n\nNeben Sean Baker zeichnen Alex Coco (Red Rocket) und Samantha Quan (Red Rocket) für die Produktion von ANORA verantwortlich. Als Ausführende Produzent*innen ergänzen Ken Meyer (Dog – Das Glück hat vier Pfoten), Clay Pecorin (Parachute), Glen Basner (Treasure – Familie ist ein fremdes Land), Alison Cohen (Promising Young Woman) und Milan Popelka (The Outfit – Verbrechen nach Maß) das Team.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Romantický"
+    "Európsky"
    ],
-   "runtime": "139 min"
+   "runtime": "97 min"
   }
  ]
 }

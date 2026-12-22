@@ -38,25 +38,6 @@
    "runtime": "65 min"
   },
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -77,22 +58,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0112159",
+   "id": "tt0388629",
    "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
    "genres": [
     "Akčný",
     "Animovaný",
+    "Komédia",
     "Dráma",
-    "Sci-Fi"
+    "Fantasy"
    ],
-   "runtime": "24 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt2861424",
@@ -111,6 +93,24 @@
     "Sci-Fi"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
   },
   {
    "id": "tt0121955",
@@ -163,6 +163,22 @@
    "runtime": "70 min"
   },
   {
+   "id": "tt1086761",
+   "type": "series",
+   "name": "Keeping Up with the Kardashians",
+   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
+   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
+   "releaseInfo": "2007",
+   "imdbRating": 2.9,
+   "genres": [
+    "Rodinný",
+    "Reality"
+   ],
+   "runtime": "39 min"
+  },
+  {
    "id": "tt4902964",
    "type": "series",
    "name": "Rapunzel - Die Serie",
@@ -202,20 +218,21 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt1086761",
+   "id": "tt0149460",
    "type": "series",
-   "name": "Keeping Up with the Kardashians",
-   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "name": "Futurama",
+   "poster": "https://images.justwatch.com/poster/311617909/s332/Futurama.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
-   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
-   "releaseInfo": "2007",
-   "imdbRating": 2.9,
+   "background": "https://images.justwatch.com/backdrop/335444251/s1920/Futurama.jpg",
+   "description": "Silvester 1999, Mitternacht: Der New Yorker Pizzabote Philip J. Fry wird - scheinbar versehentlich - in einen kryostatischen Tiefschlaf versetzt, aus dem er eintausend Jahre später an Silvester 2999 wieder erwacht. Bei Planet Express, einem interplanetaren Lieferdienst, der von seinem entfernten Nachfahren Professor Farnsworth geleitet wird, nimmt er eine Anstellung an. In seinen Mitarbeitern findet er Freunde. Zusammen erleben sie skurrile Abenteuer, die etwa durch Lieferaufträge zu entfernten Planeten oder Erfindungen des Professors ausgelöst werden.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.5,
    "genres": [
-    "Rodinný",
-    "Reality"
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
    ],
-   "runtime": "39 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt36634761",
@@ -226,29 +243,13 @@
    "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
    "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
    "releaseInfo": "2026",
-   "imdbRating": 5.9,
+   "imdbRating": 6,
    "genres": [
     "Dráma",
     "Rodinný",
     "Romantický"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Die Simpsons",
-   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
-   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
   }
  ]
 }

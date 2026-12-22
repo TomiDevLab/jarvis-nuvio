@@ -114,6 +114,22 @@
    "runtime": "36 min"
   },
   {
+   "id": "tt39018643",
+   "type": "movie",
+   "name": "Billie Eilish: Hit Me Hard & Soft -- The Tour",
+   "poster": "https://images.justwatch.com/poster/344310079/s332/billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347980637/s1920/billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d.jpg",
+   "description": "Osobný koncertný film zachytáva vypredané turné Billie Eilish Hit Me Hard and Soft.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Dokumentárny",
+    "Hudobný"
+   ],
+   "runtime": "114 min"
+  },
+  {
    "id": "tt39132432",
    "type": "movie",
    "name": "Seized",
@@ -127,21 +143,6 @@
     "Dokumentárny"
    ],
    "runtime": "94 min"
-  },
-  {
-   "id": "tt33399671",
-   "type": "movie",
-   "name": "Kashpirovsky. Under the Spell",
-   "poster": "https://images.justwatch.com/poster/359530625/s332/kashpirovsky-under-the-spell.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359530626/s1920/kashpirovsky-under-the-spell.jpg",
-   "description": "The film tells the remarkable story of Dr Anatoly Kashpirovsky, who, at the height of his career, claimed to anaesthetise three women remotely for major surgery through the sheer force of his persuasion. His televised healing séances, broadcast across the Soviet bloc, broke viewing records, reaching hundreds of millions of people. Loved by his followers and despised by his enemies, Kashpirovsky became an unlikely symbol of a world undergoing radical political transformation.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "82 min"
   },
   {
    "id": "tt38040871",

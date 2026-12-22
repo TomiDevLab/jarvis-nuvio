@@ -101,40 +101,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Spasitel",
-   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
-   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "156 min"
-  },
-  {
-   "id": "tt21285562",
-   "type": "movie",
-   "name": "Vzhlížet ke hvězdám",
-   "poster": "https://images.justwatch.com/poster/350696066/s332/the-dog-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
-   "description": "Ve strhujícím epickém thrilleru, který se odehrává ve světě, kde přežití je instinkt, ale lidskost je volbou, vypráví Ridley Scott příběh Higa, mladého pilota, který si společně s vojenským survivalistou Bangleyem vybudoval efektivní, ale izolovanou usedlost v brutálním postapokalyptickém světě. Teprve záhadný rádiový signál podnítí Higa k výpravě do neznáma, kde hledá naději v jejichž existenci stále věří.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -152,21 +118,55 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1392170",
+   "id": "tt21285562",
    "type": "movie",
-   "name": "Hunger Games",
-   "poster": "https://images.justwatch.com/poster/335161995/s332/hunger-games.jpg",
+   "name": "Vzhlížet ke hvězdám",
+   "poster": "https://images.justwatch.com/poster/350696066/s332/the-dog-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hunger-games.jpg",
-   "description": "V troskách bývalé Severní Ameriky se rozkládá země Panem s nablýskaným hlavním městem Kapitolem a dvanácti okolními kraji. Kapitol jim vládne krutou a tvrdou rukou. Poslušnost si udržuje kláním Hunger games – zvrácenou televizní reality show, ve které každoročně jedna dívka a jeden chlapec z každého kraje nedobrovolně bojují o život. Šestnáctiletá Katniss chce zachránit svou sestru, která byla vylosována a nabídne svou účast dobrovolně. Do hry o přežití se přidávají i lidskost a láska… Dokáže přežít v divočině, když se všichni snaží o to, aby nespatřila další úsvit?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/348665952/s1920/the-dog-stars.jpg",
+   "description": "Ve strhujícím epickém thrilleru, který se odehrává ve světě, kde přežití je instinkt, ale lidskost je volbou, vypráví Ridley Scott příběh Higa, mladého pilota, který si společně s vojenským survivalistou Bangleyem vybudoval efektivní, ale izolovanou usedlost v brutálním postapokalyptickém světě. Teprve záhadný rádiový signál podnítí Higa k výpravě do neznáma, kde hledá naději v jejichž existenci stále věří.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Spasitel",
+   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
+   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/359273541/s332/avengers-the-kang-dynasty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/avengers-the-kang-dynasty.jpg",
+   "description": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.8,
    "genres": [
     "Akčný",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "142 min"
+   "runtime": "152 min"
   }
  ]
 }

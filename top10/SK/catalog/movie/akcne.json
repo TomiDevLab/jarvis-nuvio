@@ -83,7 +83,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt16995302",
@@ -103,24 +103,6 @@
     "Rodinný"
    ],
    "runtime": "114 min"
-  },
-  {
-   "id": "tt0338348",
-   "type": "movie",
-   "name": "Polárny expres",
-   "poster": "https://images.justwatch.com/poster/302300568/s332/polarny-expres.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327528407/s1920/polarny-expres.jpg",
-   "description": "Je Štedrý večer, vonku plno snehu. Malý chlapec leží vo svojej posteli, ale nespí. Načúva, či nezačuje zvuk, ktorý ešte nikdy predtým nepočul, roľničky na Santových saniach. Zostáva päť minút do polnoci. Chlapec je náhle vyľakaný búrlivým hlukom. Utrie zahmlené okno a naskytne sa mu úžasný pohľad. Trblietavý čierny vlak s burácaním zastavuje pred ich domom, para z jeho motora syčí na nočnej oblohe posiatej miliónmi snehových vločiek. Chlapec vybehne von a stretne sa so sprievodcom vlaku, ktorý akoby čakal iba na neho. Tak začína zázračný vianočný príbeh o výlete do Zeme Santa Clausa na Severnom póle. Nastúpite do polárneho expresu tiež?",
-   "releaseInfo": "2004",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "100 min"
   },
   {
    "id": "tt37593192",
@@ -177,39 +159,6 @@
    "runtime": "167 min"
   },
   {
-   "id": "tt10545296",
-   "type": "movie",
-   "name": "Hry o život: Balada o hadoch a vtáčatkách",
-   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322397097/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Sci-Fi"
-   ],
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt1483013",
-   "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "124 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Cesta mladého bojovníka",
@@ -229,42 +178,89 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt1483013",
    "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "name": "Oblivion: Nevedomí",
+   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
+   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
+   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
+   "releaseInfo": "2013",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "Hry o život: Balada o hadoch a vtáčatkách",
+   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305251909/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
+   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
+   "releaseInfo": "2023",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Sci-Fi"
+   ],
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt15047880",
+   "type": "movie",
+   "name": "Deň odhalenia",
+   "poster": "https://images.justwatch.com/poster/345861508/s332/den-odhalenia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340235595/s1920/den-odhalenia.jpg",
+   "description": "Deň odhalenia má byť dňom, keď sa ľudstvo konečne dozvie pravdu. O čom? To zatiaľ tuší len zopár jedincov, medzi nimi aj dátový analytik Daniel, ktorý má byť tým, kto všetko zverejní. V ceste mu však stojí tím ľudí, ktorí sa nezastavia pred ničím.  Ich poslaním je tomuto úniku informácií zabrániť – za každú cenu. Majú na to celý rad dobrých aj zlých dôvodov. Medzi tie lepšie patrí fakt, že odhalenie pravdy by mohlo úplne rozvrátiť svetový poriadok a spôsobiť nenapraviteľné škody. Okrem Daniela sa do hľadáčika prenasledovateľov pod vedením Noaha Scanlona dostane aj Margaret, moderátorka počasia z malej lokálnej televízie. To, čo diváci pôvodne považovali za nervové zrútenie v priamom prenose, je však v skutočnosti… Nie, viac prezradiť nemôžeme. Deň odhalenia ešte nenastal.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "146 min"
+  },
+  {
+   "id": "tt1856101",
+   "type": "movie",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
+   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
+   "releaseInfo": "2017",
    "imdbRating": 8,
    "genres": [
     "Akčný",
-    "Animovaný",
-    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "125 min"
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt12003946",
+   "type": "movie",
+   "name": "Šialená noc",
+   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
+   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Thriller"
+   ],
+   "runtime": "112 min"
   }
  ]
 }

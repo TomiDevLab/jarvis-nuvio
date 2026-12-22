@@ -88,6 +88,24 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Buddy – Der Weihnachtself",
+   "poster": "https://images.justwatch.com/poster/100292767/s332/Buddy-Der-Weihnachtself.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/Buddy-Der-Weihnachtself.jpg",
+   "description": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so groß wie sein Ersatzvater; und damit Buddy kein Außenseiter-Dasein unter den Elfen fristen muss, schickt man auf die Erde, wo er nach seiner wahren Familie suchen soll. Kein leichtes Unterfangen, schließlich kennt sich Buddy im Großstadtdschungel ganz und gar nicht aus, was zu jeder Menge Turbulenzen führt.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0104431",
    "type": "movie",
    "name": "Kevin – Allein in New York",
@@ -103,23 +121,6 @@
     "Rodinný"
    ],
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Der Grinch",
-   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
-   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   }
  ]
 }

@@ -18,22 +18,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Posledná šanca",
-   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
-   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "156 min"
-  },
-  {
    "id": "tt0099785",
    "type": "movie",
    "name": "Sám doma",
@@ -48,6 +32,22 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Posledná šanca",
+   "poster": "https://images.justwatch.com/poster/332605829/s332/posledna-sanca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/posledna-sanca.jpg",
+   "description": "Ryland Grace je učiteľ biológie na základnej škole. Keď sa Ryland prebudí úplne sám na vesmírnej lodi, mnoho svetelných rokov od domova, bez akejkoľvek spomienky či tušenia, čo vo vesmíre robí, zdá sa, že horšie to už byť nemôže. No ako sa mu pamäť postupne vracia, odhaľuje pravdu o svojej misii: jeho úlohou je vyriešiť záhadu zomierajúcich hviezd - vrátane nášho Slnka. Aby zabránil vyhynutiu ľudstva, musí využiť všetky svoje vedecké poznatky, netradičné nápady... a aj pomoc nečakaného spojenca z hlbokého vesmíru.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
   },
   {
    "id": "tt16995302",
@@ -67,6 +67,23 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt0457939",
+   "type": "movie",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "136 min"
   },
   {
    "id": "tt0097958",
@@ -101,41 +118,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt33071426",
-   "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -157,6 +139,24 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Cesta mladého bojovníka",
@@ -176,26 +176,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt32093575",
    "type": "movie",
    "name": "Scary Movie",
@@ -204,7 +184,7 @@
    "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
    "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
    "releaseInfo": "2026",
-   "imdbRating": 4.8,
+   "imdbRating": 4.7,
    "genres": [
     "Komédia",
     "Horor"
@@ -243,6 +223,22 @@
     "Thriller"
    ],
    "runtime": "112 min"
+  },
+  {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow",
+   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
+   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
   }
  ]
 }

@@ -52,23 +52,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt31514146",
    "type": "movie",
    "name": "Prisahám, že za to nemôžem",
@@ -83,6 +66,57 @@
     "Historický"
    ],
    "runtime": "121 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
   },
   {
    "id": "tt33071426",
@@ -103,23 +137,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
-  },
-  {
    "id": "tt36413910",
    "type": "movie",
    "name": "Komárí pohár",
@@ -136,23 +153,6 @@
     "Vojnový"
    ],
    "runtime": "127 min"
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "V mene iného",
-   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "126 min"
   },
   {
    "id": "tt32213169",
@@ -191,44 +191,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
-  },
-  {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
@@ -261,6 +223,40 @@
     "Sci-Fi"
    ],
    "runtime": "115 min"
+  },
+  {
+   "id": "tt1856101",
+   "type": "movie",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
+   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "106 min"
   }
  ]
 }

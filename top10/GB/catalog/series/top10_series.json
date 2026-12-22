@@ -20,22 +20,6 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand",
-   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "FROM",
@@ -73,6 +57,22 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand",
+   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -106,22 +106,6 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
-   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt4276618",
    "type": "series",
    "name": "Strike",
@@ -137,6 +121,22 @@
     "Thriller"
    ],
    "runtime": "60 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
+   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
   },
   {
    "id": "tt27995113",

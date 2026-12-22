@@ -57,23 +57,6 @@
    "runtime": "41 min"
   },
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body-2026.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -123,6 +106,23 @@
    "runtime": "62 min"
   },
   {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body-2026.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -131,7 +131,7 @@
    "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
    "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
    "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "imdbRating": 7.6,
    "genres": [
     "Dráma",
     "Horor",
@@ -155,20 +155,22 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt31510819",
+   "id": "tt11691774",
    "type": "series",
-   "name": "MobLand",
-   "poster": "https://images.justwatch.com/poster/354739547/s332/mobland.jpg",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.justwatch.com/poster/358081280/s332/only-murders-in-the-building.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/335510971/s1920/only-murders-in-the-building.jpg",
+   "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
+    "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "46 min"
+   "runtime": "35 min"
   }
  ]
 }

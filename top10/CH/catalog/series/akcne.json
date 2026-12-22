@@ -180,6 +180,24 @@
    "runtime": "41 min"
   },
   {
+   "id": "tt2531336",
+   "type": "series",
+   "name": "Lupin",
+   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
+   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt5622316",
    "type": "series",
    "name": "The Chosen - Der Auserwählte",
@@ -213,41 +231,6 @@
    "runtime": "56 min"
   },
   {
-   "id": "tt2531336",
-   "type": "series",
-   "name": "Lupin",
-   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
-   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "46 min"
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/259067422/s332/Yellowjackets.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/Yellowjackets.jpg",
-   "description": "Auf einem Flug über der nördlichen, US-amerikanischen Wildnis stürzt ein Flugzeug mit einer Mädchen-Fußballmannschaft ab. Auf die (un-)glücklichen Überlebenden wartet ein Kampf um das Überleben in der Wildnis, den sie zuerst als Team angehen, das aber schnell in sich bekämpfende Grüppchen zerfällt. Die Erlebnisse werden ihr weiteres Leben bestimmen: Denn auch noch 25 Jahre nach dem Absturz und der Rückkehr in die „normale Gesellschaft“ müssen sie täglich mit den Auswirkungen ihrer damaligen Erlebnisse klar kommen.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "58 min"
-  },
-  {
    "id": "tt13875494",
    "type": "series",
    "name": "Tracker",
@@ -263,6 +246,24 @@
     "Dráma"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "65 min"
   }
  ]
 }

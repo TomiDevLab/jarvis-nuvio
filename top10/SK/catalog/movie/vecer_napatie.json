@@ -16,21 +16,20 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt37287335",
+   "id": "tt0095016",
    "type": "movie",
-   "name": "Posadnutosť",
-   "poster": "https://images.justwatch.com/poster/346330443/s332/obsession-2026.jpg",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
-   "description": "Bear je obyčajný mladý chalan, ktorého láska ku kolegyni Nikki je rovnako intenzívna ako jeho plachosť a neschopnosť pozvať ju na rande. Zúfalí ľudia robia zúfalé veci, a tak si Bear v pochybnom starožitníctve kúpi pofidérnu hračku, ktorá mu podľa návodu môže splniť jedno želanie. A to akékoľvek. Mladík o tom svojom nemusí dlho premýšľať. Chce, aby ho Nikki milovala. Výsledok sa dostaví prakticky okamžite. Nikki je do Beara zamilovaná. Vášnivo a šialene. Až tak šialene, že je to nebezpečné a Bearovi to začne prekážať. Najskôr trošku a potom už poriadne. Čím viac mu to prekáža, tým chladnejšie sú jeho city voči Nikki. Ale Nikki je doňho stále blázon. A ako blázon sa pre všetku tú milostnú nerovnováhu začína aj správať. Mierne vydesený Bear by rád svoje želanie reklamoval, lenže majiteľ obchodu, v ktorom „nástroj na želania“ kúpil, mu veľmi nepomôže – respektíve mu dá radu, ktorú nechcel počuť. Kúzlo želania môže ukončiť iba smrť, najlepšie tá jeho.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
    "genres": [
-    "Fantasy",
-    "Horor",
+    "Akčný",
     "Thriller"
    ],
-   "runtime": "109 min"
+   "runtime": "132 min"
   },
   {
    "id": "tt1856101",
@@ -49,6 +48,40 @@
     "Sci-Fi"
    ],
    "runtime": "164 min"
+  },
+  {
+   "id": "tt37287335",
+   "type": "movie",
+   "name": "Posadnutosť",
+   "poster": "https://images.justwatch.com/poster/346330443/s332/obsession-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-2026.jpg",
+   "description": "Bear je obyčajný mladý chalan, ktorého láska ku kolegyni Nikki je rovnako intenzívna ako jeho plachosť a neschopnosť pozvať ju na rande. Zúfalí ľudia robia zúfalé veci, a tak si Bear v pochybnom starožitníctve kúpi pofidérnu hračku, ktorá mu podľa návodu môže splniť jedno želanie. A to akékoľvek. Mladík o tom svojom nemusí dlho premýšľať. Chce, aby ho Nikki milovala. Výsledok sa dostaví prakticky okamžite. Nikki je do Beara zamilovaná. Vášnivo a šialene. Až tak šialene, že je to nebezpečné a Bearovi to začne prekážať. Najskôr trošku a potom už poriadne. Čím viac mu to prekáža, tým chladnejšie sú jeho city voči Nikki. Ale Nikki je doňho stále blázon. A ako blázon sa pre všetku tú milostnú nerovnováhu začína aj správať. Mierne vydesený Bear by rád svoje želanie reklamoval, lenže majiteľ obchodu, v ktorom „nástroj na želania“ kúpil, mu veľmi nepomôže – respektíve mu dá radu, ktorú nechcel počuť. Kúzlo želania môže ukončiť iba smrť, najlepšie tá jeho.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Fantasy",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
   },
   {
    "id": "tt18270542",
@@ -72,23 +105,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "V mene iného",
-   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "126 min"
-  },
-  {
    "id": "tt1392170",
    "type": "movie",
    "name": "Hry o život",
@@ -104,6 +120,24 @@
     "Sci-Fi"
    ],
    "runtime": "142 min"
+  },
+  {
+   "id": "tt0181689",
+   "type": "movie",
+   "name": "Minority Report",
+   "poster": "https://images.justwatch.com/poster/195351229/s332/minority-report.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324606453/s1920/minority-report.jpg",
+   "description": "Píše sa rok 2054. Washingtone DC je zbavený kriminality. Budúcnosť je svetlá. Vina je potrestaná skôr, než k zločinu vôbec dôjde. PreKrim, elitná jednotka Ministerstva spravodlivosti, dokáže vražde zabrániť vďaka trom jasnovidcom, psychotronickým osobnostiam, ktoré neomylne určia páchateľa. Je to najmodernejšia obrana proti zločinu, dokonalý systém. Veliteľ jednotky PreKrim John Andertona má dobrý dôvod pracovať na tejto vízii zo všetkých síl. Jeho motívom je ušetriť tisícky ľudí tragédie, akú sám prežil.",
+   "releaseInfo": "2002",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "145 min"
   },
   {
    "id": "tt34890576",
@@ -123,23 +157,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt6262770",
-   "type": "movie",
-   "name": "Tenzing",
-   "poster": "https://images.justwatch.com/poster/354677231/s332/tenzing.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356702528/s1920/tenzing.jpg",
-   "description": "Odhodlaný muž sa vydá na výpravu, kde ide o veľa – a dosiahne zdanlivo nemožné –, aby si splnil sen a stal sa prvým človekom na vrchole Mount Everest.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Thriller"
-   ],
-   "runtime": "125 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -154,7 +171,26 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt2798920",
@@ -173,22 +209,6 @@
     "Sci-Fi"
    ],
    "runtime": "115 min"
-  },
-  {
-   "id": "tt38984184",
-   "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "157 min"
   }
  ]
 }

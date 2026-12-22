@@ -123,23 +123,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
-   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt8014982",
    "type": "series",
    "name": "The Body",
@@ -157,19 +140,19 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt15203646",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Carl Hiaasen's Bad Monkey",
-   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
+   "name": "Nocturne",
+   "poster": "https://images.justwatch.com/poster/355257001/s332/lazarus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
-   "releaseInfo": "2024",
+   "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
+   "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
+   "releaseInfo": "2026",
    "imdbRating": 7.4,
    "genres": [
-    "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
    "runtime": "47 min"
   },
@@ -189,6 +172,23 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Carl Hiaasen's Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/359320624/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Ein zum Restaurantinspektor gewordener Detective in Südflorida gerät in eine Welt voller Gier und Korruption, als ein Tourist beim Angeln einen abgetrennten Arm findet. Und, ja, ein Affe ist mit von der Partie.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "47 min"
   },
   {
    "id": "tt31038430",

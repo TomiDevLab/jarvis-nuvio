@@ -19,22 +19,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt1632701",
-   "type": "series",
-   "name": "Kravaťáci",
-   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
-   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
-   "releaseInfo": "2011",
-   "imdbRating": 8.4,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt15203646",
    "type": "series",
    "name": "Pochybné okolnosti",
@@ -50,6 +34,22 @@
     "Dráma"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt1632701",
+   "type": "series",
+   "name": "Kravaťáci",
+   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "44 min"
   },
   {
    "id": "tt36475261",
@@ -137,6 +137,24 @@
    "runtime": "62 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt0410975",
    "type": "series",
    "name": "Zúfalé manželky",
@@ -152,24 +170,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
   },
   {
    "id": "tt30422102",
@@ -188,7 +188,26 @@
     "Hudobný",
     "Reality"
    ],
-   "runtime": "49 min"
+   "runtime": "50 min"
+  },
+  {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Mŕtvi ako ja",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/mrtvi-ako-ja.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/mrtvi-ako-ja.jpg",
+   "description": "Georgina dokončila štúdium a rodičia na ňu naliehajú, nech si konečne nájde perspektívne zamestnanie. Netuší však, že tým jej vlastne podpíšu rozsudok smrti, lebo ich dcéra umiera pri raňajkách po tom, čo ju zasiahne záchodová doska z vesmírnej stanice. Jej smrť však nie je celkom obyčajná, stane sa totiž \"smrtka\", to znamená, že musí sledovať iných a potom im pomáhať nájsť ich ďalšiu cestu. Zoznamuje sa so skupinou podobne vyvolených a hlavne so svojím šéfom. Musí ďalej žiť na zemi, ale v pozmenenej podobe. Vracia sa do svojho starého zamestnania, sleduje svoju smutne pôsobiacu rodinu a hlavne sa venuje svojmu \"vedľajšiemu\" zamestnaniu, pri ktorom sa hlavne v začiatkoch nevyvaruje niekedy aj dosť fatálnych chýb ...",
+   "releaseInfo": "2003",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
   },
   {
    "id": "tt40197357",
@@ -205,21 +224,6 @@
     "Dráma"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt0386676",
-   "type": "series",
-   "name": "Kancel",
-   "poster": "https://images.justwatch.com/poster/305242125/s332/kancel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/178104813/s1920/kancel.jpg",
-   "description": "Pod vedením komicky neschopného Michaela Scotta hrdlačia zamestnanci pobočky papierenskej spoločnosti Dunder Mifflin v Scrantone. Ich slabosti, šarvátky a kancelárske romániky sa odvíjajú pred očami večne prítomného štábu dokumentaristov.",
-   "releaseInfo": "2005",
-   "imdbRating": 9,
-   "genres": [
-    "Komédia"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt11691774",
@@ -240,20 +244,19 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt0108778",
+   "id": "tt0386676",
    "type": "series",
-   "name": "Priatelia",
-   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "name": "Kancel",
+   "poster": "https://images.justwatch.com/poster/305242125/s332/kancel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
-   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/178104813/s1920/kancel.jpg",
+   "description": "Pod vedením komicky neschopného Michaela Scotta hrdlačia zamestnanci pobočky papierenskej spoločnosti Dunder Mifflin v Scrantone. Ich slabosti, šarvátky a kancelárske romániky sa odvíjajú pred očami večne prítomného štábu dokumentaristov.",
+   "releaseInfo": "2005",
+   "imdbRating": 9,
    "genres": [
-    "Komédia",
-    "Romantický"
+    "Komédia"
    ],
-   "runtime": "23 min"
+   "runtime": "24 min"
   }
  ]
 }

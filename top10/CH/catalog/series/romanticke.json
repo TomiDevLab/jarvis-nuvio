@@ -17,23 +17,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
-  },
-  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -53,21 +36,21 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt13720112",
+   "id": "tt36786185",
    "type": "series",
-   "name": "Die Kaiserin",
-   "poster": "https://images.justwatch.com/poster/300770560/s332/Die-Kaiserin.jpg",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/322629393/s1920/Die-Kaiserin.jpg",
-   "description": "Als sich die rebellische Elisabeth in Kaiser Franz Joseph verliebt und überraschend seine Frau wird, gerät sie in eine Welt der Intrigen und Spannungen am Wiener Hof.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
+    "Krimi",
     "Dráma",
-    "Historický",
     "Romantický"
    ],
-   "runtime": "57 min"
+   "runtime": "56 min"
   },
   {
    "id": "tt1442437",
@@ -87,6 +70,23 @@
    "runtime": "21 min"
   },
   {
+   "id": "tt13720112",
+   "type": "series",
+   "name": "Die Kaiserin",
+   "poster": "https://images.justwatch.com/poster/300770560/s332/Die-Kaiserin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322629393/s1920/Die-Kaiserin.jpg",
+   "description": "Als sich die rebellische Elisabeth in Kaiser Franz Joseph verliebt und überraschend seine Frau wird, gerät sie in eine Welt der Intrigen und Spannungen am Wiener Hof.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Romantický"
+   ],
+   "runtime": "57 min"
+  },
+  {
    "id": "tt36475261",
    "type": "series",
    "name": "Stolz und Vorurteil",
@@ -102,23 +102,6 @@
     "Romantický"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt3006802",
-   "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
-   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
-   "releaseInfo": "2014",
-   "imdbRating": 8.3,
-   "genres": [
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "60 min"
   },
   {
    "id": "tt4955642",
@@ -156,6 +139,23 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt3006802",
+   "type": "series",
+   "name": "Outlander",
+   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+   "releaseInfo": "2014",
+   "imdbRating": 8.3,
+   "genres": [
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "60 min"
+  },
+  {
    "id": "tt0410975",
    "type": "series",
    "name": "Desperate Housewives",
@@ -171,23 +171,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt35495073",
-   "type": "series",
-   "name": " Heated Rivalry",
-   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
-   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
-   ],
-   "runtime": "49 min"
   },
   {
    "id": "tt0108778",
@@ -220,6 +203,23 @@
     "Romantický"
    ],
    "runtime": "20 min"
+  },
+  {
+   "id": "tt35495073",
+   "type": "series",
+   "name": " Heated Rivalry",
+   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
+   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Športový"
+   ],
+   "runtime": "49 min"
   },
   {
    "id": "tt39201866",

@@ -59,24 +59,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0206512",
-   "type": "series",
-   "name": "SpongeBob Schwammkopf",
-   "poster": "https://images.justwatch.com/poster/241307335/s332/SpongeBob-Schwammkopf.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/332354465/s1920/SpongeBob-Schwammkopf.jpg",
-   "description": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "18 min"
-  },
-  {
    "id": "tt4902964",
    "type": "series",
    "name": "Rapunzel - Die Serie",
@@ -111,6 +93,23 @@
     "Rodinný"
    ],
    "runtime": "21 min"
+  },
+  {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
   },
   {
    "id": "tt0285335",

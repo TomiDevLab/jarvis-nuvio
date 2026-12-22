@@ -67,7 +67,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "119 min"
+   "runtime": "118 min"
   },
   {
    "id": "tt7526136",
@@ -84,7 +84,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt32213169",
@@ -114,30 +114,12 @@
    "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
    "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
     "Dráma"
    ],
    "runtime": "107 min"
-  },
-  {
-   "id": "tt31378509",
-   "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
-   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "150 min"
   },
   {
    "id": "tt0314331",
@@ -155,6 +137,24 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "150 min"
   },
   {
    "id": "tt36413910",
@@ -211,6 +211,24 @@
    "runtime": "162 min"
   },
   {
+   "id": "tt32547691",
+   "type": "movie",
+   "name": "Pressure",
+   "poster": "https://images.justwatch.com/poster/358583479/s332/pressure-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346497327/s1920/pressure-2026.jpg",
+   "description": "England, Juni 1944: Unter dem Oberbefehl von US General Dwight D. Eisenhower (Brendan Fraser) steht die größte See-Invasion der Menschheitsgeschichte kurz bevor. Ob der Angriff der Alliierten in der Normandie gelingt, hängt jedoch von einer entscheidenden Bedingung ab – dem richtigen Wetter. In den letzten, entscheidenden 72 Stunden vor dem D Day muss der britische Chefmeteorologe Captain James Stagg (Andrew Scott) die folgenreichste Vorhersage seines Lebens treffen und gerät dabei in einen erbitterten Konflikt mit der alliierten Führung. Nur wenige Stunden bleiben, um den Moment zu finden, der über Erfolg oder Scheitern der Invasion – und damit den Ausgang des gesamten Krieges – entscheidet.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "101 min"
+  },
+  {
    "id": "tt6611324",
    "type": "movie",
    "name": "Guarding Stars",
@@ -243,24 +261,6 @@
     "Európsky"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt32547691",
-   "type": "movie",
-   "name": "Pressure",
-   "poster": "https://images.justwatch.com/poster/358583479/s332/pressure-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346497327/s1920/pressure-2026.jpg",
-   "description": "England, Juni 1944: Unter dem Oberbefehl von US General Dwight D. Eisenhower (Brendan Fraser) steht die größte See-Invasion der Menschheitsgeschichte kurz bevor. Ob der Angriff der Alliierten in der Normandie gelingt, hängt jedoch von einer entscheidenden Bedingung ab – dem richtigen Wetter. In den letzten, entscheidenden 72 Stunden vor dem D Day muss der britische Chefmeteorologe Captain James Stagg (Andrew Scott) die folgenreichste Vorhersage seines Lebens treffen und gerät dabei in einen erbitterten Konflikt mit der alliierten Führung. Nur wenige Stunden bleiben, um den Moment zu finden, der über Erfolg oder Scheitern der Invasion – und damit den Ausgang des gesamten Krieges – entscheidet.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Thriller",
-    "Vojnový"
-   ],
-   "runtime": "101 min"
   }
  ]
 }

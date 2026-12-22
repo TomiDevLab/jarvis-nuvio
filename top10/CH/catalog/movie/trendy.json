@@ -101,7 +101,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "119 min"
+   "runtime": "118 min"
   },
   {
    "id": "tt7526136",
@@ -118,7 +118,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt12042730",
@@ -135,6 +135,25 @@
     "Sci-Fi"
    ],
    "runtime": "156 min"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt37287335",
@@ -173,23 +192,23 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt1756855",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "name": "Geklaute Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
+   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 5.6,
    "genres": [
     "Akčný",
-    "Animovaný",
     "Komédia",
+    "Krimi",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "103 min"
+   "runtime": "114 min"
   },
   {
    "id": "tt27165187",
@@ -227,25 +246,6 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "Geklaute Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
-   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "114 min"
-  },
-  {
    "id": "tt14173636",
    "type": "movie",
    "name": "The Invite",
@@ -254,7 +254,7 @@
    "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
    "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
     "Dráma"

@@ -58,26 +58,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -99,6 +79,26 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -115,6 +115,41 @@
     "Rodinný"
    ],
    "runtime": "18 min"
+  },
+  {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Mladý Sheldon",
+   "poster": "https://images.justwatch.com/poster/292652351/s332/mlady-sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/mlady-sheldon.jpg",
+   "description": "Seriál je spin-off a prequel seriálu Teória veľkého tresku (The Big Bang Theory), zameriavajúci sa na detstvo otravného teoretického fyzika Dr. Sheldona Coopera. Máme tak možnosť sledovať Sheldona v čase, keď ako deväťročný chlapec navštevuje strednú školu vo východnom Texase, a vedľa neho aj jeho rodinu a spolužiakmi snažiacich sa s ním vyrovnať. Nie vždy je to pre nich však ľahké...",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
+  },
+  {
+   "id": "tt0165598",
+   "type": "series",
+   "name": "Tie roky sedemdesiate",
+   "poster": "https://images.justwatch.com/poster/177937538/s332/tie-roky-sedemdesiate.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/126442202/s1920/tie-roky-sedemdesiate.jpg",
+   "description": "Príbehy šestice stredoškolských teenagerov a ich rodičov v americkom fiktívnom meste Point Place v štáte Wisconsin počas rokov 1976-1979. Partička šiestich kamarátov – Eric, Donna, Fez, Jackie, Michael, Steven – sa schádzajú u Erica v pivnici a tam debatujú o živote a o všetkom, čo ich trápi. Teenageri nemusia riešiť nič zložité, väčšinou sa bavia o tom, ako dostať babu, kto s kým chodí, avšak keď si páni dajú aj nejakú tú trávu, tak prídu na rad dokonca aj ťažké úvahy o zmysle sveta i života.",
+   "releaseInfo": "1998",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "22 min"
   },
   {
    "id": "tt0417299",
@@ -163,46 +198,13 @@
    "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
    "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
    "releaseInfo": "2026",
-   "imdbRating": 5.9,
+   "imdbRating": 6,
    "genres": [
     "Dráma",
     "Rodinný",
     "Romantický"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
-  },
-  {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "The Amazing Race",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
-   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
   },
   {
    "id": "tt0212671",
@@ -222,22 +224,37 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0165598",
+   "id": "tt0285335",
    "type": "series",
-   "name": "Tie roky sedemdesiate",
-   "poster": "https://images.justwatch.com/poster/177937538/s332/tie-roky-sedemdesiate.jpg",
+   "name": "The Amazing Race",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/126442202/s1920/tie-roky-sedemdesiate.jpg",
-   "description": "Príbehy šestice stredoškolských teenagerov a ich rodičov v americkom fiktívnom meste Point Place v štáte Wisconsin počas rokov 1976-1979. Partička šiestich kamarátov – Eric, Donna, Fez, Jackie, Michael, Steven – sa schádzajú u Erica v pivnici a tam debatujú o živote a o všetkom, čo ich trápi. Teenageri nemusia riešiť nič zložité, väčšinou sa bavia o tom, ako dostať babu, kto s kým chodí, avšak keď si páni dajú aj nejakú tú trávu, tak prídu na rad dokonca aj ťažké úvahy o zmysle sveta i života.",
-   "releaseInfo": "1998",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
+   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
+  },
+  {
+   "id": "tt1442464",
+   "type": "series",
+   "name": "Taká obyčajná rodinka",
+   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
+   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
+    "Rodinný"
    ],
-   "runtime": "22 min"
+   "runtime": "21 min"
   },
   {
    "id": "tt1094229",

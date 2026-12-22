@@ -35,21 +35,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -67,6 +52,21 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt1130884",
+   "type": "movie",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
+   "genres": [
+    "Thriller"
+   ],
+   "runtime": "138 min"
+  },
+  {
    "id": "tt32093575",
    "type": "movie",
    "name": "Scary Movie",
@@ -75,30 +75,12 @@
    "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
    "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
    "releaseInfo": "2026",
-   "imdbRating": 4.8,
+   "imdbRating": 4.7,
    "genres": [
     "Komédia",
     "Horor"
    ],
    "runtime": "95 min"
-  },
-  {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
   },
   {
    "id": "tt2798920",
@@ -119,20 +101,22 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt38984184",
+   "id": "tt23289160",
    "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
+   "name": "Godzilla Minus One",
+   "poster": "https://images.justwatch.com/poster/313783206/s332/godzilla-minus-one.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
+   "description": "Príbeh filmu sa odohráva v období po druhej svetovej vojne, keď je Japonsko na dne svojich síl. Lenže z jadrového spadu Hirošimy a Nagasaki povstáva veľké monštrum menom Godzilla, ktorá zaútočí pár týždňov po skončení vojny a dostane Japonsko ešte do väčších problémov. Podarí sa zničeným ľuďom prežiť... nieto sa brániť?",
+   "releaseInfo": "2023",
+   "imdbRating": 7.6,
    "genres": [
+    "Akčný",
+    "Dráma",
     "Horor",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt3850590",
@@ -186,21 +170,20 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt31193180",
+   "id": "tt38984184",
    "type": "movie",
-   "name": "Hriešnici",
-   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
+   "name": "418",
+   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
-   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
+   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.8,
    "genres": [
-    "Akčný",
     "Horor",
     "Thriller"
    ],
-   "runtime": "137 min"
+   "runtime": "157 min"
   },
   {
    "id": "tt0134847",
@@ -221,6 +204,23 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt31193180",
+   "type": "movie",
+   "name": "Hriešnici",
+   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
+   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "137 min"
+  },
+  {
    "id": "tt0087363",
    "type": "movie",
    "name": "Gremlins",
@@ -235,7 +235,7 @@
     "Fantasy",
     "Horor"
    ],
-   "runtime": "105 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt0360486",

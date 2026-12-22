@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "id": "tt1430607",
+  "type": "movie",
+  "name": "Arthur Weihnachtsmann",
+  "poster": "https://images.justwatch.com/poster/285419277/s332/Arthur-Weihnachtsmann.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/346563910/s1920/Arthur-Weihnachtsmann.jpg",
+  "description": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
+  "releaseInfo": "2011",
+  "imdbRating": 7.1,
+  "genres": [
+   "Animovaný",
+   "Komédia",
+   "Dráma",
+   "Fantasy",
+   "Rodinný"
+  ],
+  "runtime": "97 min"
+ }
+}

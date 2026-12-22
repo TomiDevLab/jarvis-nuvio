@@ -150,23 +150,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
    "id": "tt0181689",
    "type": "movie",
    "name": "Minority Report",
@@ -183,6 +166,23 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
   },
   {
    "id": "tt0457939",

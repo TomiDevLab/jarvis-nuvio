@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -37,6 +18,25 @@
     "Rodinný"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt16995302",
@@ -105,7 +105,7 @@
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "159 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt18270542",
@@ -145,23 +145,22 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt14413964",
+   "id": "tt5133572",
    "type": "movie",
-   "name": "Steps: Die Stiefschwestern",
-   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
+   "name": "Eine Königin zu Weihnachten",
+   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
-   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
+   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.9,
    "genres": [
-    "Akčný",
-    "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Dráma",
+    "Rodinný",
+    "Romantický"
    ],
-   "runtime": "102 min"
+   "runtime": "86 min"
   },
   {
    "id": "tt26743210",
@@ -183,24 +182,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt5133572",
-   "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "86 min"
-  },
-  {
    "id": "tt3850590",
    "type": "movie",
    "name": "Krampus",
@@ -218,21 +199,60 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt4772188",
+   "id": "tt14413964",
    "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
    "genres": [
+    "Akčný",
     "Animovaný",
+    "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "85 min"
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Buddy – Der Weihnachtself",
+   "poster": "https://images.justwatch.com/poster/100292767/s332/Buddy-Der-Weihnachtself.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301534213/s1920/Buddy-Der-Weihnachtself.jpg",
+   "description": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so groß wie sein Ersatzvater; und damit Buddy kein Außenseiter-Dasein unter den Elfen fristen muss, schickt man auf die Erde, wo er nach seiner wahren Familie suchen soll. Kein leichtes Unterfangen, schließlich kennt sich Buddy im Großstadtdschungel ganz und gar nicht aus, was zu jeder Menge Turbulenzen führt.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "Glennkill: Ein Schafskrimi",
+   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
+   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "109 min"
   },
   {
    "id": "tt0104431",
@@ -250,23 +270,6 @@
     "Rodinný"
    ],
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Der Grinch",
-   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
-   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   }
  ]
 }

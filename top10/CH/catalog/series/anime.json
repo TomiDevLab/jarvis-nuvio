@@ -1,25 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt2560140",
    "type": "series",
    "name": "Attack on Titan",
@@ -40,22 +21,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0112159",
+   "id": "tt0388629",
    "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
    "genres": [
     "Akčný",
     "Animovaný",
+    "Komédia",
     "Dráma",
-    "Sci-Fi"
+    "Fantasy"
    ],
-   "runtime": "24 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt2861424",
@@ -74,6 +56,24 @@
     "Sci-Fi"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
   },
   {
    "id": "tt0121955",
@@ -149,22 +149,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Die Simpsons",
-   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
-   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -182,41 +166,42 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt12637874",
+   "id": "tt0397306",
    "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
+   "name": "American Dad",
+   "poster": "https://images.justwatch.com/poster/270840333/s332/American-Dad.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/342812584/s1920/American-Dad.jpg",
+   "description": "Stan Smith ist ein echter Vorzeigeamerikaner. Als Waffenexperte bei der CIA immer auf den Fall eines terroristischen Anschlags vorbereitet, würde er alles dafür tun, sein geliebtes Vaterland zu beschützen. Neben seiner Tätigkeit bei der CIA ist er vor allem eins: Familienmensch. Dem Anschein nach sind die Smiths also eine ganz normale Familie, wären da neben dem pubertierenden Sohn Steve und der ultra-liberalen Tochter Hayley nicht noch die Familienmitglieder Roger und Klaus. Roger, ein Alien, wurde von Stan einst aus der Area 51 vor dem sicheren Tod gerettet, und Klaus ist ein deutsch-sprechender Goldfisch – ein missglücktes Experiment aus den CIA-Labors.",
+   "releaseInfo": "2005",
+   "imdbRating": 7.4,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Dráma",
+    "Komédia",
+    "Fantasy",
     "Sci-Fi"
    ],
-   "runtime": "57 min"
+   "runtime": "22 min"
   },
   {
-   "id": "tt39957390",
+   "id": "tt28480255",
    "type": "series",
-   "name": "Bass X Machina",
-   "poster": "https://images.justwatch.com/poster/356919415/s332/bass-x-machina.jpg",
+   "name": "Ninja Kamui",
+   "poster": "https://images.justwatch.com/poster/315734285/s332/ninja-kamui.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343197760/s1920/bass-x-machina.jpg",
-   "description": "In einem Wilden Steampunk-Westen, in dem sich Gesetzlose, Maschinen und übernatürliche Mächte tummeln, wird ein Vater zum Richter und Henker, um seine Familie zu schützen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/312401869/s1920/ninja-kamui.jpg",
+   "description": "Einst gehörte Joe Higan zu einem renommierten Ninja-Clan. Doch dann ließ er dieses Leben hinter sich und tauchte in einer ländlichen Umgebung in Amerika unter. Allerdings holt ihn eines Tages seine Vergangenheit ein und er muss hilflos zusehen, wie seine Familie vor seinen Augen getötet wird. Auch er selber wird für tot gehalten und nutzt diese Tatsache aus, um im Geheimen Rachepläne zu schmieden. Als „Ninja Kamui“ macht er sich auf die Suche nach jenen, die sein Leben zerstört haben. Eine blutige Zukunft liegt vor ihm, in der er sich mit zahllosen Feinden auseinandersetzen muss, bevor er dem wahren Verräter gegenüber treten kann – seinem früheren Clan.",
+   "releaseInfo": "2024",
+   "imdbRating": 7,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Fantasy",
-    "Sci-Fi",
-    "Western"
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "35 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt39395275",
@@ -237,20 +222,38 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt0182576",
+   "id": "tt12637874",
    "type": "series",
-   "name": "Family Guy",
-   "poster": "https://images.justwatch.com/poster/311617433/s332/Family-Guy.jpg",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/346328595/s332/fallout.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343258112/s1920/Family-Guy.jpg",
-   "description": "Die Griffins sind eine nach außen hin \"völlig normale\" Mittelklasse-Familie: Peter, seine Frau Lois, die drei Kinder Chris, Meg und Stewie - und Brian, der Hund. Der Vierbeiner ist eindeutig das eloquenteste Mitglied des Griffin-Haushaltes und der einzige, der im täglichen Chaos einen klaren Kopf behält. Seine sarkastischen Bemerkungen sind trocken wie die Martinis, die er so gerne trinkt. Brian ist der erste, an den sich Peter in Krisen wendet und das passiert ziemlich oft...",
-   "releaseInfo": "1999",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Die Simpsons",
+   "poster": "https://images.justwatch.com/poster/311617547/s332/Die-Simpsons.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/Die-Simpsons.jpg",
+   "description": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
    "genres": [
     "Animovaný",
     "Komédia"
    ],
-   "runtime": "23 min"
+   "runtime": "27 min"
   }
  ]
 }

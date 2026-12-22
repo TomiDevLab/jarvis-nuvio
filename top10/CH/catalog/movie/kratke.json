@@ -54,6 +54,23 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt32338669",
+   "type": "movie",
+   "name": "Mutiny",
+   "poster": "https://images.justwatch.com/poster/353487673/s332/mutiny-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348772761/s1920/mutiny-2026.jpg",
+   "description": "Special-Forces-Soldat Cole Reed arbeitet inzwischen für den milliardenschweren Industriellen Taran. Als sein Auftraggeber direkt vor seinen Augen einem Mordanschlag zum Opfer fällt, gerät Cole selbst unter Verdacht und soll für das Verbrechen verantwortlich gemacht werden. Um seinen Namen reinzuwaschen und die Hintermänner zu finden, nimmt er die Verfolgung der Täter auf. Seine Spur führt ihn an Bord eines Frachtschiffs, wo er den Verantwortlichen immer näherkommt. Dort beginnt Cole einen kompromisslosen Ein-Mann-Feldzug gegen seine Gegner und stößt dabei auf Hinweise, die weit über den Mord an Taran hinausreichen. Schon bald wird deutlich, dass hinter den Ereignissen eine internationale Verschwörung steckt. Während sich die Lage auf hoher See immer weiter zuspitzt, muss Cole nicht nur gegen zahlreiche Gegner bestehen, sondern auch die Wahrheit ans Licht bringen, bevor die Drahtzieher ihre Pläne verwirklichen können.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "95 min"
+  },
+  {
    "id": "tt34382912",
    "type": "movie",
    "name": "The Gallerist",
@@ -70,39 +87,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/345668538/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Eigentlich sollte die vorübergehende Versetzung in die verschlafene Kleinstadt Normal für Sheriff Ulysses eine willkommene Auszeit von Eheproblemen und beruflichen Rückschlägen sein. Doch als ein misslungener Banküberfall die trügerische Ruhe der Stadt durcheinanderbringt, wird schnell klar, dass die Bewohner weit mehr zu verbergen haben, als zunächst angenommen. Ulysses merkt plötzlich: Diese Kleinstadt ist alles andere als \"normal\"...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt36586020",
-   "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "93 min"
   },
   {
    "id": "tt5133572",
@@ -123,6 +107,39 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
+   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.3,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "93 min"
+  },
+  {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/345668538/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Eigentlich sollte die vorübergehende Versetzung in die verschlafene Kleinstadt Normal für Sheriff Ulysses eine willkommene Auszeit von Eheproblemen und beruflichen Rückschlägen sein. Doch als ein misslungener Banküberfall die trügerische Ruhe der Stadt durcheinanderbringt, wird schnell klar, dass die Bewohner weit mehr zu verbergen haben, als zunächst angenommen. Ulysses merkt plötzlich: Diese Kleinstadt ist alles andere als \"normal\"...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
    "id": "tt1020530",
    "type": "movie",
    "name": "Eden Lake",
@@ -137,23 +154,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt4772188",
-   "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "85 min"
   },
   {
    "id": "tt0089907",
@@ -190,37 +190,21 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt2866360",
+   "id": "tt4772188",
    "type": "movie",
-   "name": "Coherence",
-   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
-   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
-   "releaseInfo": "2014",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
    "genres": [
-    "Thriller",
-    "Sci-Fi"
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt12358104",
-   "type": "movie",
-   "name": "Zwei",
-   "poster": "https://images.justwatch.com/poster/257237048/s332/Two.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256520044/s1920/Two.jpg",
-   "description": "Sara (Marina Gatell) und David (Pablo Derqui) sind zwei völlig Fremde, die nackt und am Unterleib zusammengenäht in einem Raum aufwachen. Obwohl ihr erster Impuls darin besteht, sich zu trennen, ist dies nicht möglich. Also beschließen sie, den Raum zu erkunden, um nach einer Art Verbindung zwischen ihnen zu suchen, die erklären kann, warum ihr Entführer gerade sie für ein solch makabres Experiment ausgewählt hat. Die Antworten sind nicht leicht zu finden, aber sie entdecken bald, dass sie aufgezeichnet werden. Sie haben keine andere Wahl, als zusammenzuarbeiten, um die einfachsten Aufgaben zu erledigen, wie sich im Raum zu bewegen, Wasser zu trinken oder zu urinieren, während sie verzweifelt nach einem Weg suchen, sich zu befreien.",
-   "releaseInfo": "2021",
-   "imdbRating": 4.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "71 min"
+   "runtime": "85 min"
   },
   {
    "id": "tt0058536",
@@ -241,6 +225,22 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt2866360",
+   "type": "movie",
+   "name": "Coherence",
+   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
+   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
+   "releaseInfo": "2014",
+   "imdbRating": 7.1,
+   "genres": [
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "89 min"
   }
  ]
 }

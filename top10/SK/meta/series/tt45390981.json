@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "id": "tt45390981",
+  "type": "series",
+  "name": "The Wargame",
+  "poster": "https://images.justwatch.com/poster/354926431/s332/the-wargame.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348061765/s1920/the-wargame.jpg",
+  "description": "Skupina vysokopostavených politikov, vojenských veliteľov a spravodajských expertov sa zapája do simulácie ruského útoku na britské územie.",
+  "releaseInfo": "2026",
+  "imdbRating": 6.4,
+  "genres": [
+   "Dokumentárny",
+   "Dráma",
+   "Vojnový"
+  ],
+  "runtime": "46 min",
+  "videos": [
+   {
+    "id": "tt45390981:1:1",
+    "title": "1. časť",
+    "season": 1,
+    "episode": 1,
+    "overview": "Britskí predstavitelia čelia zavraždeným pilotom, kybernetickým útokom a potopeniu ruskej špionážnej lode."
+   },
+   {
+    "id": "tt45390981:1:2",
+    "title": "2. časť",
+    "season": 1,
+    "episode": 2,
+    "overview": "Po potopení ruskej ponorky vyvolá deepfake rozkol medzi Britániou a USA."
+   },
+   {
+    "id": "tt45390981:1:3",
+    "title": "3. časť",
+    "season": 1,
+    "episode": 3,
+    "overview": "Keď ruské rakety zasiahnu Spojené kráľovstvo, vláda mobilizuje európskych spojencov."
+   },
+   {
+    "id": "tt45390981:1:4",
+    "title": "4. časť",
+    "season": 1,
+    "episode": 4,
+    "overview": "Po britskom útoku Rusko odpáli hypersonickú raketu; Govea čaká ťažké rozhodnutie."
+   },
+   {
+    "id": "tt45390981:1:5",
+    "title": "5. časť",
+    "season": 1,
+    "episode": 5,
+    "overview": "Cathy Newmanová sa naživo stretáva s účinkujúcimi a prináša exkluzívne reakcie aj zákulisné odhalenia."
+   }
+  ]
+ }
+}

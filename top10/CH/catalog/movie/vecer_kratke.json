@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt35538033",
    "type": "movie",
    "name": "Resident Evil",
@@ -16,22 +32,6 @@
     "Sci-Fi"
    ],
    "runtime": "94 min"
-  },
-  {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt7888964",
@@ -70,22 +70,6 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt16300962",
-   "type": "movie",
-   "name": "When Evil Lurks",
-   "poster": "https://images.justwatch.com/poster/326229820/s332/when-evil-lurks.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307553824/s1920/when-evil-lurks.jpg",
-   "description": "In der argentinischen Provinz ist Aberglaube tief verankert. Bei den Brüdern Pedro und Jimi führt er zu nackter Panik, als sie in ihrer unmittelbaren Nachbarschaft einen furchtbar entstellten Mann finden, der in seinem Bett bei lebendigem Leib verrottet. Er muss von einem Dämon besessen sein! Doch wie wird man das blutrünstige Wesen aus den Tiefen der Hölle los, wenn sieben strenge Regeln jede Intervention unmöglich machen und der bestellte Exorzist zerfetzt in den Büschen liegt? Ihr verzweifelter Versuch, das Böse abzuwenden, führt in die Katastrophe. Denn es kennt kein Erbarmen, mit nichts und niemandem.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.9,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "99 min"
-  },
-  {
    "id": "tt28996126",
    "type": "movie",
    "name": "Nobody 2",
@@ -121,23 +105,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/345668538/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Eigentlich sollte die vorübergehende Versetzung in die verschlafene Kleinstadt Normal für Sheriff Ulysses eine willkommene Auszeit von Eheproblemen und beruflichen Rückschlägen sein. Doch als ein misslungener Banküberfall die trügerische Ruhe der Stadt durcheinanderbringt, wird schnell klar, dass die Bewohner weit mehr zu verbergen haben, als zunächst angenommen. Ulysses merkt plötzlich: Diese Kleinstadt ist alles andere als \"normal\"...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt31349844",
    "type": "movie",
    "name": "Runner",
@@ -155,12 +122,29 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/345668538/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Eigentlich sollte die vorübergehende Versetzung in die verschlafene Kleinstadt Normal für Sheriff Ulysses eine willkommene Auszeit von Eheproblemen und beruflichen Rückschlägen sein. Doch als ein misslungener Banküberfall die trügerische Ruhe der Stadt durcheinanderbringt, wird schnell klar, dass die Bewohner weit mehr zu verbergen haben, als zunächst angenommen. Ulysses merkt plötzlich: Diese Kleinstadt ist alles andere als \"normal\"...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
+  },
+  {
    "id": "tt27681354",
    "type": "movie",
    "name": "In the Grey",
    "poster": "https://images.justwatch.com/poster/345564566/s332/untitled-guy-ritchie-project.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335775898/s1920/untitled-guy-ritchie-project.jpg",
+   "background": "https://images.justwatch.com/backdrop/357173933/s1920/untitled-guy-ritchie-project.jpg",
    "description": "Mit automatischen Waffen und Sprengstoff gehen sie genauso geschickt um wie mit Einfluss, Macht und Worten: Ein Team von Eliteagenten, das in globalen Grauzonen agiert, wird auf einen skrupellosen Despoten angesetzt, der eine Milliarde Dollar hinterzogen hat. Auf einer streng bewachten Privatinsel entwickelt sich die trickreiche Mission, das Geld zurückzuholen, zu einem strategischen Wettrennen, bei dem jedes Mittel recht ist..",
    "releaseInfo": "2026",
    "imdbRating": 6.3,
@@ -204,7 +188,7 @@
     "Krimi",
     "Thriller"
    ],
-   "runtime": "96 min"
+   "runtime": "95 min"
   },
   {
    "id": "tt34382912",

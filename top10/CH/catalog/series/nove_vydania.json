@@ -202,7 +202,25 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "56 min"
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "65 min"
   },
   {
    "id": "tt31710249",
@@ -222,23 +240,6 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt31842126",
-   "type": "series",
-   "name": "The Good Daughter",
-   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
-   "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "51 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -247,7 +248,7 @@
    "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
    "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma",

@@ -53,23 +53,21 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt33296751",
+   "id": "tt0047673",
    "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "name": "Biele Vianoce",
+   "poster": "https://images.justwatch.com/poster/8671419/s332/white-christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/8671407/s1920/white-christmas.jpg",
+   "description": "Dvojica úspešných tenoristov a spevákov sa romanticky zapletie s dvoma sestrami - speváčkami. A tak sa na Vianoce ocitnú vo Vermonte bez snehu a vyťahujú svojho veliteľa zo slepej uličky.",
+   "releaseInfo": "1954",
+   "imdbRating": 7.6,
    "genres": [
-    "Krimi",
-    "Dráma",
+    "Komédia",
     "Hudobný",
-    "Thriller",
     "Romantický"
    ],
-   "runtime": "108 min"
+   "runtime": "120 min"
   },
   {
    "id": "tt33071426",
@@ -106,6 +104,25 @@
     "Sci-Fi"
    ],
    "runtime": "146 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt0457939",
@@ -176,23 +193,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0120791",
-   "type": "movie",
-   "name": "Magická posadnutosť",
-   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
-   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
-   "releaseInfo": "1998",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "104 min"
-  },
-  {
    "id": "tt39316936",
    "type": "movie",
    "name": "Clashing Through the Snow",
@@ -226,6 +226,22 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0372782",
+   "type": "movie",
+   "name": "A Good Lawyer's Wife",
+   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
+   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
+   "releaseInfo": "2003",
+   "imdbRating": 6,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt1617661",
    "type": "movie",
    "name": "Jupiter na vzostupe",
@@ -241,23 +257,7 @@
     "Romantický",
     "Sci-Fi"
    ],
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt16578828",
-   "type": "movie",
-   "name": "Borders of Love",
-   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
-   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.4,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "95 min"
+   "runtime": "128 min"
   }
  ]
 }

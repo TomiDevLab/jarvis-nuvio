@@ -116,7 +116,7 @@
    "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
    "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
    "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "imdbRating": 7.6,
    "genres": [
     "Dráma",
     "Horor",
@@ -176,24 +176,6 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt1520211",
-   "type": "series",
-   "name": "Walking Dead",
-   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
-   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.1,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt27497448",
    "type": "series",
    "name": "Rytier siedmich kráľovstiev",
@@ -210,6 +192,24 @@
     "Sci-Fi"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "Walking Dead",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt1190634",
@@ -238,7 +238,7 @@
    "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
    "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma",
@@ -256,7 +256,7 @@
    "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7.2,
    "genres": [
     "Akčný",
     "Dráma",

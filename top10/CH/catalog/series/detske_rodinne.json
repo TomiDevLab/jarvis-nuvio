@@ -54,6 +54,22 @@
    "runtime": "70 min"
   },
   {
+   "id": "tt1086761",
+   "type": "series",
+   "name": "Keeping Up with the Kardashians",
+   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
+   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
+   "releaseInfo": "2007",
+   "imdbRating": 2.9,
+   "genres": [
+    "Rodinný",
+    "Reality"
+   ],
+   "runtime": "39 min"
+  },
+  {
    "id": "tt4902964",
    "type": "series",
    "name": "Rapunzel - Die Serie",
@@ -74,22 +90,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1086761",
-   "type": "series",
-   "name": "Keeping Up with the Kardashians",
-   "poster": "https://images.justwatch.com/poster/243647342/s332/Keeping-Up-with-the-Kardashians.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123086700/s1920/Keeping-Up-with-the-Kardashians.jpg",
-   "description": "Keeping Up with the Kardashians ist eine Reality-Soap um eine Familie: Im Mittelpunkt stehen die Schwestern Kim Kardashian, Khloé Kardashian und Kourtney Kardashian. Daneben erscheinen auch ihr Bruder Rob Kardashian, ihre Mutter Kris Jenner, ihre Stiefmutter Caitlyn Jenner, ihre Halbgeschwister Kendall und Kylie Jenner, Kourtneys Freund Scott Disick, mit dem sie zwei Söhne und eine Tochter hat, sowie Khloés Ehemann Lamar Odom (bis 2013) und Kims Ehemann Kanye West, mit dem sie zwei Töchter und einen Sohn hat.",
-   "releaseInfo": "2007",
-   "imdbRating": 2.9,
-   "genres": [
-    "Rodinný",
-    "Reality"
-   ],
-   "runtime": "39 min"
-  },
-  {
    "id": "tt36634761",
    "type": "series",
    "name": "Fremde Erde",
@@ -98,13 +98,29 @@
    "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
    "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
    "releaseInfo": "2026",
-   "imdbRating": 5.9,
+   "imdbRating": 6,
    "genres": [
     "Dráma",
     "Rodinný",
     "Romantický"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt1442464",
+   "type": "series",
+   "name": "The Middle",
+   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
+   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
+   "releaseInfo": "2009",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "21 min"
   },
   {
    "id": "tt13443470",
@@ -125,22 +141,6 @@
     "Sci-Fi"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "The Middle",
-   "poster": "https://images.justwatch.com/poster/245159370/s332/The-Middle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/The-Middle.jpg",
-   "description": "Im Mittelpunkt der Serie steht die mittelständische Familie Heck, die in der fiktiven Stadt Orson in Indiana lebt. Die Handlung wird aus Sicht der Mutter Frankie Heck erzählt. Zentrale Themen der Serie sind finanzielle Nöte, Schwierigkeiten in Schule, Beruf und später auf dem College, allerlei soziale und familiäre Verpflichtungen sowie der Alltag der fünfköpfigen Familie.",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt7441658",
@@ -186,6 +186,23 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
+  },
+  {
    "id": "tt2580046",
    "type": "series",
    "name": "Miraculous - Le storie di Ladybug e Chat Noir",
@@ -204,23 +221,6 @@
     "Romantický"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "Das große Rennen",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
-   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
   },
   {
    "id": "tt0414766",
@@ -242,6 +242,23 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "Das große Rennen",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
+   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
+  },
+  {
    "id": "tt4087032",
    "type": "series",
    "name": "Good Mythical Morning",
@@ -256,24 +273,6 @@
     "Rodinný"
    ],
    "runtime": "14 min"
-  },
-  {
-   "id": "tt0206512",
-   "type": "series",
-   "name": "SpongeBob Schwammkopf",
-   "poster": "https://images.justwatch.com/poster/241307335/s332/SpongeBob-Schwammkopf.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/332354465/s1920/SpongeBob-Schwammkopf.jpg",
-   "description": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "18 min"
   }
  ]
 }

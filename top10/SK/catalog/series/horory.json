@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "Cesta von",
@@ -37,6 +20,23 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
+  },
+  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -45,7 +45,7 @@
    "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
    "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
    "releaseInfo": "2021",
-   "imdbRating": 7.7,
+   "imdbRating": 7.6,
    "genres": [
     "Dráma",
     "Horor",
@@ -97,7 +97,7 @@
    "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
    "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma",
@@ -124,6 +124,42 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Hrozba z temnoty",
+   "poster": "https://images.justwatch.com/poster/292056628/s332/hrozba-z-temnoty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309274854/s1920/hrozba-z-temnoty.jpg",
+   "description": "Dean a Sam sú bratia, ktorí v mladosti prišli za nejasných okolností o svoju matku. Od tej doby ich otec naháňa po zemi všetky možné i nemožné démoni a prízraky, do čoho sa snaží zapojiť aj svojich dvoch synov. Lenže mladší Sam, ktorý si už smrť matky moc nepamätá, nechce tuto činnosť robiť a tak odchádza z domu študovať. Po rokoch sa u neho doma objaví jeho brat s tým, že ich otec pravdepodobne na jednom zo svojich \"lovov\" zmizol. Dean a Sam sa teda vydávajú po jeho stopách, v čom im pomáha otcov denník, ktorý objavili na jednej policajnej stanici v mestečku, kde tiež vyčíňal démon. Boj začína !",
+   "releaseInfo": "2005",
+   "imdbRating": 8.4,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
+  },
+  {
    "id": "tt39980704",
    "type": "series",
    "name": "YAGA",
@@ -141,23 +177,6 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt2708480",
@@ -195,26 +214,6 @@
    "runtime": "40 min"
   },
   {
-   "id": "tt2560140",
-   "type": "series",
-   "name": "Útok na titána",
-   "poster": "https://images.justwatch.com/poster/306747132/s332/utok-na-titana.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302212233/s1920/utok-na-titana.jpg",
-   "description": "Ľudia boli nútení bojovať s obrami, aby zachránili svoj kmeň. Keď bolo najhoršie, postavili niekoľko miest pod ochranou mohutných hradieb, ktoré obri nedokázali prekonať. Ľudia za hradbami si mohli na sto rokov vydýchnuť a žiť v relatívnom pokoji, ale odrezaní od vonkajšieho sveta. Mier však trval len do dňa, keď na jedno z týchto opevnených miest, Máriu, zaútočil nikdy predtým nevidený 60-metrový obor, ktorému sa podarilo prekonať obranu mesta. Hlavná postava príbehu, Aren Jaegar, a jeho adoptívna sestra Mikasa, pri útoku stratia matku a vydávajú sa na cestu do nehostinného sveta.",
-   "releaseInfo": "2013",
-   "imdbRating": 9.1,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "25 min"
-  },
-  {
    "id": "tt10361016",
    "type": "series",
    "name": "Penny Dreadful: Mesto anjelov",
@@ -236,24 +235,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
-   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt0052520",
    "type": "series",
    "name": "Zóna súmraku",
@@ -271,6 +252,24 @@
     "Sci-Fi"
    ],
    "runtime": "28 min"
+  },
+  {
+   "id": "tt1844624",
+   "type": "series",
+   "name": "American Horror Story",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
+   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
   }
  ]
 }

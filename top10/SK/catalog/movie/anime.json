@@ -11,7 +11,6 @@
    "releaseInfo": "2004",
    "imdbRating": 6.6,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Fantasy",
     "Rodinný"
@@ -38,26 +37,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0058536",
-   "type": "movie",
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
-   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "52 min"
   },
   {
    "id": "tt2709692",
@@ -99,24 +78,24 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1067106",
+   "id": "tt0058536",
    "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340357072/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
    "genres": [
+    "Akčný",
     "Animovaný",
     "Komédia",
     "Dráma",
     "Fantasy",
-    "Rodinný",
-    "Európsky"
+    "Rodinný"
    ],
-   "runtime": "96 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt0060345",
@@ -135,6 +114,26 @@
     "Rodinný"
    ],
    "runtime": "26 min"
+  },
+  {
+   "id": "tt1067106",
+   "type": "movie",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "96 min"
   },
   {
    "id": "tt32565993",
@@ -172,24 +171,43 @@
    "runtime": "36 min"
   },
   {
-   "id": "tt3469046",
+   "id": "tt1430607",
    "type": "movie",
-   "name": "Ja, zloduch 3",
-   "poster": "https://images.justwatch.com/poster/292531025/s332/ja-zloduch-3.jpg",
+   "name": "Arthur zachráni Vianoce",
+   "poster": "https://images.justwatch.com/poster/302199902/s332/arthur-zachrani-vianoce.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/9641145/s1920/ja-zloduch-3.jpg",
-   "description": "Bývalý zloduch Gru má problém. Medzi prstami si nechal utiecť aktuálne najhľadanejšieho zlosyna na svete, a tak ho vyhodili z práce v Antizloduchovskej lige. Jeho Mimoni sú navyše čím ďalej nespokojnejší lebo ich pán už nie je zlý. A do toho všetkého sa Gru dozvie, že má dvojča, ktoré je mu na nerozoznanie podobné. Gruov brat Dru, je neuveriteľne priateľský a milý chlapík, ktorý si zo všetkého najviac praje, aby ho brat zasvätil do umenia zločinu. Jediný, kvôli komu by bol Gru ochotný prejsť aspoň dočasne na stranu zla, je jeho večný súper Balthazar Bratt. A keď si mu dovolí tento nedokonalý klon Michaela Jacksona siahnuť na rodinu, využije všetky zloduchovské skúsenosti k tomu, aby svojich blízkych zachránil.",
-   "releaseInfo": "2017",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/346563910/s1920/arthur-zachrani-vianoce.jpg",
+   "description": "Sú Vianoce a Santa Claus má opäť plné ruky práce, s pomocou armády škriatkov a svojho staršieho syna Steva musí počas jedinej noci doručiť darčeky deťom z celého sveta. Kým Steve skúsene velí celej operácii a koordinuje činnosť škriatkov, jeho mladší brat Arthur pokazí, čo sa dá. Systém doručovania darčekov však nie je neomylný, a tak hrozí, že jedno z detí zostane na Vianoce bez darčeka. Dobrosrdečný babrák Arthur zapriaha soby a sadá do dedových starých saní, aby do východu slnka doručil zabudnutý darček.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.1,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt36583977",
+   "type": "movie",
+   "name": "Zabudnutý ostrov",
+   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
+   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Krimi",
+    "Fantasy",
     "Rodinný",
-    "Sci-Fi"
+    "Hudobný"
    ],
-   "runtime": "90 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt4729430",
@@ -211,43 +229,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt3566834",
-   "type": "movie",
-   "name": "Minecraft vo Filme",
-   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
-   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
-   "releaseInfo": "2025",
-   "imdbRating": 5.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0268380",
-   "type": "movie",
-   "name": "Doba ľadová",
-   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
-   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
-   "releaseInfo": "2002",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "81 min"
-  },
-  {
    "id": "tt0064349",
    "type": "movie",
    "name": "Frosty the Snowman",
@@ -267,23 +248,39 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt1430607",
+   "id": "tt0388473",
    "type": "movie",
-   "name": "Arthur zachráni Vianoce",
-   "poster": "https://images.justwatch.com/poster/302199902/s332/arthur-zachrani-vianoce.jpg",
+   "name": "Tokyo Godfathers",
+   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346563910/s1920/arthur-zachrani-vianoce.jpg",
-   "description": "Sú Vianoce a Santa Claus má opäť plné ruky práce, s pomocou armády škriatkov a svojho staršieho syna Steva musí počas jedinej noci doručiť darčeky deťom z celého sveta. Kým Steve skúsene velí celej operácii a koordinuje činnosť škriatkov, jeho mladší brat Arthur pokazí, čo sa dá. Systém doručovania darčekov však nie je neomylný, a tak hrozí, že jedno z detí zostane na Vianoce bez darčeka. Dobrosrdečný babrák Arthur zapriaha soby a sadá do dedových starých saní, aby do východu slnka doručil zabudnutý darček.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
+   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.8,
    "genres": [
     "Animovaný",
     "Komédia",
-    "Dráma",
-    "Fantasy",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0268380",
+   "type": "movie",
+   "name": "Doba ľadová",
+   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
+   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
+   "releaseInfo": "2002",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
     "Rodinný"
    ],
-   "runtime": "97 min"
+   "runtime": "81 min"
   }
  ]
 }

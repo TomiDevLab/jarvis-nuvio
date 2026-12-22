@@ -65,21 +65,21 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt33294894",
+   "id": "tt39219780",
    "type": "series",
-   "name": "Startaufstellung",
-   "poster": "https://images.justwatch.com/poster/321657083/s332/startaufstellung.jpg",
+   "name": "Crime in Progress – Verbrechen in Echtzeit",
+   "poster": "https://images.justwatch.com/poster/340405510/s332/crime-in-progress-verbrechen-in-echtzeit.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321657084/s1920/startaufstellung.jpg",
-   "description": "Diese fesselnde Sportserie begleitet Jimmy Butler, Anthony Edwards, LeBron James, Domantas Sabonis und Jayson Tatum durch die NBA-Saison 2023/24.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
+   "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.9,
    "genres": [
+    "Krimi",
     "Dokumentárny",
-    "Športový",
     "Reality"
    ],
-   "runtime": "48 min"
+   "runtime": "42 min"
   },
   {
    "id": "tt50688819",
@@ -97,6 +97,23 @@
     "Reality"
    ],
    "runtime": "30 min"
+  },
+  {
+   "id": "tt33294894",
+   "type": "series",
+   "name": "Startaufstellung",
+   "poster": "https://images.justwatch.com/poster/321657083/s332/startaufstellung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321657084/s1920/startaufstellung.jpg",
+   "description": "Diese fesselnde Sportserie begleitet Jimmy Butler, Anthony Edwards, LeBron James, Domantas Sabonis und Jayson Tatum durch die NBA-Saison 2023/24.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "48 min"
   },
   {
    "id": "tt33004920",
@@ -133,23 +150,6 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt39219780",
-   "type": "series",
-   "name": "Crime in Progress – Verbrechen in Echtzeit",
-   "poster": "https://images.justwatch.com/poster/340405510/s332/crime-in-progress-verbrechen-in-echtzeit.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
-   "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.9,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "42 min"
-  },
-  {
    "id": "tt3463426",
    "type": "series",
    "name": "Internet der Lügen",
@@ -164,21 +164,6 @@
     "Dokumentárny"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt49013050",
-   "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
-   "releaseInfo": "2026",
-   "imdbRating": 2.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
   },
   {
    "id": "tt4803766",
@@ -197,6 +182,37 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt49013050",
+   "type": "series",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "releaseInfo": "2026",
+   "imdbRating": 2.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt43659288",
    "type": "series",
    "name": "Beyond Society",
@@ -205,7 +221,7 @@
    "background": "https://images.justwatch.com/backdrop/354942449/s1920/beyond-society.jpg",
    "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.2,
    "genres": [
     "Dokumentárny",
     "Historický"
@@ -229,23 +245,6 @@
     "Historický"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt50940908",
-   "type": "series",
-   "name": "Der Jigsaw Killer: Das Puzzle eines Mordes",
-   "poster": "https://images.justwatch.com/poster/356944528/s332/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944529/s1920/der-jigsaw-killer-das-puzzle-eines-mordes.jpg",
-   "description": "In einem Wald bei Manchester wird ein zerstückelter Torso entdeckt. Ohne Zeugen oder Tatwaffe beginnen die Ermittler bei null. Dann werden an weiteren Orten der Stadt weitere Leichenteile gefunden und der Fall nimmt eine dramatische Wendung.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "47 min"
   }
  ]
 }

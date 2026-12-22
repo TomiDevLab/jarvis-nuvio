@@ -35,23 +35,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -69,6 +52,39 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
+  },
+  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Posledná šanca",
@@ -83,6 +99,37 @@
     "Sci-Fi"
    ],
    "runtime": "156 min"
+  },
+  {
+   "id": "tt18225078",
+   "type": "movie",
+   "name": "The 90s Club",
+   "poster": "https://images.justwatch.com/poster/359544722/s332/the-90s-club.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
+   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
   },
   {
    "id": "tt35538033",
@@ -102,21 +149,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt18225078",
-   "type": "movie",
-   "name": "The 90s Club",
-   "poster": "https://images.justwatch.com/poster/359544722/s332/the-90s-club.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324139241/s1920/the-90s-club.jpg",
-   "description": "A charming documentary film that showcases the vibrant wisdom and life lessons from a dozen diverse individuals between 90- and 99-years-old.  “The 90s Club” hands the mic to people in their nineties to prove that empathizing with the well-aged is not just socially responsible, but hearing their voices can be inspiring, enriching, funny, and compelling. Over the course of this documentary, we meet and speak with a dozen individuals, who talk unflinchingly about death and loss, but also about love and connection, about accomplishment and meaning. Through the touching, humorous, and reflective stories and insights of the \"cast\" of \"The 90s Club\", we can all gain some perspective for our own lives as we grow older.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "85 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -131,39 +163,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/301104736/s332/sam-doma.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že sme doma niečo zabudli,\" povie pani Kate McCallisterová manželovi Petrovi na palube lietadla smerujúceho cez Atlantik do Paríža, keď sa na vianočnú dovolenku balili v obrovskom strese a nervozite. To ešte netuší, že to, čo doma zabudli, je najmladší člen ich početnej rodiny, Kevin. Kevin vôbec nepodľahne panike, práve naopak. Konečne môže robiť všetko to, čo inak nesmie. Jazdiť po koberci na kolieskových korčuliach, prejedať sa zmrzlinou, pozerať sa na neprístupné filmy. Chlapčenská radosť z neočakávanej slobody sa veľmi rýchlo zmení na príjemné vzrušenie - Kevin musí brániť dom svojich rodičov proti dvom nepríjemným votrelcom - zlodejom Harrymu Limeovi a Marvovi Merchantsovi, ktorý sa rozhodli dom McCallisterovcov vylúpiť.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt31514146",
-   "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
-   "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt16995302",
@@ -185,22 +185,21 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0338348",
+   "id": "tt0457939",
    "type": "movie",
-   "name": "Polárny expres",
-   "poster": "https://images.justwatch.com/poster/302300568/s332/polarny-expres.jpg",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327528407/s1920/polarny-expres.jpg",
-   "description": "Je Štedrý večer, vonku plno snehu. Malý chlapec leží vo svojej posteli, ale nespí. Načúva, či nezačuje zvuk, ktorý ešte nikdy predtým nepočul, roľničky na Santových saniach. Zostáva päť minút do polnoci. Chlapec je náhle vyľakaný búrlivým hlukom. Utrie zahmlené okno a naskytne sa mu úžasný pohľad. Trblietavý čierny vlak s burácaním zastavuje pred ich domom, para z jeho motora syčí na nočnej oblohe posiatej miliónmi snehových vločiek. Chlapec vybehne von a stretne sa so sprievodcom vlaku, ktorý akoby čakal iba na neho. Tak začína zázračný vianočný príbeh o výlete do Zeme Santa Clausa na Severnom póle. Nastúpite do polárneho expresu tiež?",
-   "releaseInfo": "2004",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
    "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
+    "Komédia",
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "100 min"
+   "runtime": "136 min"
   },
   {
    "id": "tt0097958",
@@ -219,6 +218,23 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
+  },
+  {
    "id": "tt37593192",
    "type": "movie",
    "name": "Zlý deň",
@@ -233,23 +249,6 @@
     "Komédia"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
   }
  ]
 }

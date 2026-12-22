@@ -149,64 +149,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt2580046",
-   "type": "series",
-   "name": "Čarovná lienka a čierny kocúr",
-   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
-   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt2560140",
-   "type": "series",
-   "name": "Útok na titána",
-   "poster": "https://images.justwatch.com/poster/306747132/s332/utok-na-titana.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302212233/s1920/utok-na-titana.jpg",
-   "description": "Ľudia boli nútení bojovať s obrami, aby zachránili svoj kmeň. Keď bolo najhoršie, postavili niekoľko miest pod ochranou mohutných hradieb, ktoré obri nedokázali prekonať. Ľudia za hradbami si mohli na sto rokov vydýchnuť a žiť v relatívnom pokoji, ale odrezaní od vonkajšieho sveta. Mier však trval len do dňa, keď na jedno z týchto opevnených miest, Máriu, zaútočil nikdy predtým nevidený 60-metrový obor, ktorému sa podarilo prekonať obranu mesta. Hlavná postava príbehu, Aren Jaegar, a jeho adoptívna sestra Mikasa, pri útoku stratia matku a vydávajú sa na cestu do nehostinného sveta.",
-   "releaseInfo": "2013",
-   "imdbRating": 9.1,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "25 min"
-  },
-  {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "26 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -228,20 +170,42 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0182576",
+   "id": "tt2580046",
    "type": "series",
-   "name": "Griffinovci",
-   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+   "name": "Čarovná lienka a čierny kocúr",
+   "poster": "https://images.justwatch.com/poster/293766428/s332/miraculous-tales-of-ladybug-and-cat-noir.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
-   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/327291414/s1920/miraculous-tales-of-ladybug-and-cat-noir.jpg",
+   "description": "Žiaci základnej školy Marinette a Adrien boli vybraní, aby zachránili Paríž! Ich misiou je lov zlých stvorení - Akumov - ktorá vedia každého zmeniť na zloducha. Zachránia Paríž a stanú sa superhrdinami. Z Marinette je Lienka a z Adriena Čierny kocúr.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
     "Animovaný",
-    "Komédia"
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
   },
   {
    "id": "tt0121955",
@@ -258,6 +222,60 @@
     "Komédia"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt0182576",
+   "type": "series",
+   "name": "Griffinovci",
+   "poster": "https://images.justwatch.com/poster/242592844/s332/griffinovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/343258112/s1920/griffinovci.jpg",
+   "description": "Seriál sa zameriava na disfunkčnú rodinu Griffinovcov, ktorú tvoria manželia Peter a Lois, ich tri deti Meg, Chris a Stewie, a ich hovoriaci pes Brian.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.1,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt12637874",
+   "type": "series",
+   "name": "Fallout",
+   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
+   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt12590266",
+   "type": "series",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.justwatch.com/poster/354197319/s332/cyberpunk-edgerunners.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356340736/s1920/cyberpunk-edgerunners.jpg",
+   "description": "V dystopickom svete prešpikovanom korupciou a plnom kybernetických implantátov sa nadaný, no bezohľadný chlapec z ulice snaží stať žoldnierom a odpadlíkom v jednom a žiť na hrane.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "28 min"
   }
  ]
 }

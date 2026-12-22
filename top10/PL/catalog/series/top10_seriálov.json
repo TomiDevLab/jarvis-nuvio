@@ -117,23 +117,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Zmartwychwstanie",
-   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt8014982",
    "type": "series",
    "name": "Ciało",
@@ -151,20 +134,39 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt44079238",
+   "id": "tt33043892",
    "type": "series",
-   "name": "Prawo bestii",
-   "poster": "https://images.justwatch.com/poster/358364014/s332/prawo-bestii.jpg",
+   "name": "Dexter: Zmartwychwstanie",
+   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350283220/s1920/prawo-bestii.jpg",
-   "description": "Gdy po 25 latach sprawa seryjnego mordercy dzieci powraca jako nierozwiązany problem prawny i społeczny, dwie dawne przyjaciółki zostają zmuszone do konfrontacji z wyborami, które rozbiły ich przyjaźń i naznaczyły ich życie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
    "genres": [
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "50 min"
+   "runtime": "54 min"
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "Bohaterska oficer marynarki wojennej wchodzi w nowe relacje z sekretarzem obrony i odkrywa sekrety, które wskazują na jego związek z globalnym zagrożeniem.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.1,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "37 min"
   }
  ]
 }

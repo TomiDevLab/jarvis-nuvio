@@ -1,0 +1,1008 @@
+{
+ "meta": {
+  "id": "tt6226232",
+  "type": "series",
+  "name": "Mladý Sheldon",
+  "poster": "https://images.justwatch.com/poster/292652351/s332/mlady-sheldon.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/256844807/s1920/mlady-sheldon.jpg",
+  "description": "Seriál je spin-off a prequel seriálu Teória veľkého tresku (The Big Bang Theory), zameriavajúci sa na detstvo otravného teoretického fyzika Dr. Sheldona Coopera. Máme tak možnosť sledovať Sheldona v čase, keď ako deväťročný chlapec navštevuje strednú školu vo východnom Texase, a vedľa neho aj jeho rodinu a spolužiakmi snažiacich sa s ním vyrovnať. Nie vždy je to pre nich však ľahké...",
+  "releaseInfo": "2017",
+  "imdbRating": 7.8,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Rodinný"
+  ],
+  "runtime": "19 min",
+  "videos": [
+   {
+    "id": "tt6226232:1:1",
+    "title": "Epizóda 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Pre mladého Sheldona Coopera nie je ľahké vyrastať vo východnom Texase. Byť géniom generácie, ktorý vyniká v pokročilej matematike i vede..."
+   },
+   {
+    "id": "tt6226232:1:2",
+    "title": "Epizóda 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Sheldon vie, že jeho matke urobí radosť, keď si v škole nájde kamaráta, a tak si požičia knihu, ktorá mu má pomôcť nájsť priateľov."
+   },
+   {
+    "id": "tt6226232:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "George dostane infarkt a je prevezený do nemocnice, takže na deti príde dohliadnuť babča Connie."
+   },
+   {
+    "id": "tt6226232:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Potom, čo sa Sheldon skoro udusí párkom z raňajok, začne bojovať so svojou novou fóbiou – strachom z jedla."
+   },
+   {
+    "id": "tt6226232:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Sheldon se potýká s nově nabytou popularitou poté, co využil statistiky k pomoci fotbalovému týmu."
+   },
+   {
+    "id": "tt6226232:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Sheldon se rozhodne přenést jednu ze svých teorií na papír, ale k provedení všech výpočtů bude potřebovat víc než jen skvělý mozek..."
+   },
+   {
+    "id": "tt6226232:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Děti přemýšlejí, jak vyřešit rodinný spor, když babča odmítne dát Georgovi svůj recept na uzený hovězí bůček."
+   },
+   {
+    "id": "tt6226232:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "George vezme Georgieho a Sheldona na výlet, během kterého uvidí start rakety. Mary, Missy a babča si mezitím užívají volný den po svém."
+   },
+   {
+    "id": "tt6226232:1:9",
+    "title": "Epizóda 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "Sheldon musí doučovat svého bratra Georgieho, aby dostal dobrou známku z testu."
+   },
+   {
+    "id": "tt6226232:1:10",
+    "title": "Epizóda 10",
+    "season": 1,
+    "episode": 10,
+    "overview": "Když se Sheldon přestěhuje do Dallasu, aby mohl chodit do školy pro nadané děti, rodina se s jeho nepřítomností těžko vyrovnává."
+   },
+   {
+    "id": "tt6226232:1:11",
+    "title": "Epizóda 11",
+    "season": 1,
+    "episode": 11,
+    "overview": "Mary znepokojí, že Sheldon začal hrát s Tamem a Billym společenskou hru plnou draků a démonů, a tak ho začne posílat do nedělní školy náboženství."
+   },
+   {
+    "id": "tt6226232:1:12",
+    "title": "Epizóda 12",
+    "season": 1,
+    "episode": 12,
+    "overview": "Sheldon požádá o počítač a nevědomky vyvolá hádku mezi Mary a Georgem kvůli rodinným financím."
+   },
+   {
+    "id": "tt6226232:1:13",
+    "title": "Epizóda 13",
+    "season": 1,
+    "episode": 13,
+    "overview": "Sheldon je v triede, keď učiteľka začne kýchať. Kvôli svojej fóbii z baktérií musí utiecť, aby neochorel. Rodičia sú pozvaní do školy."
+   },
+   {
+    "id": "tt6226232:1:14",
+    "title": "Epizóda 14",
+    "season": 1,
+    "episode": 14,
+    "overview": "Mary přijme práci sekretářky v kostele a zároveň se stane manželskou poradkyní pastora Jeffa. Sheldon a Missy tak stráví první odpoledne sami doma."
+   },
+   {
+    "id": "tt6226232:1:15",
+    "title": "Epizóda 15",
+    "season": 1,
+    "episode": 15,
+    "overview": "Sheldon a Tam se spřátelí se starším studentem ze školy. Nový přítel je chce vzít do kina, ale Sheldonově matce se to nelíbí."
+   },
+   {
+    "id": "tt6226232:1:16",
+    "title": "Epizóda 16",
+    "season": 1,
+    "episode": 16,
+    "overview": "Sheldon je zdrvený, pretože prehral vedeckú súťaž, a prisahá, že ukončí svoju vedeckú kariéru."
+   },
+   {
+    "id": "tt6226232:1:17",
+    "title": "Epizóda 17",
+    "season": 1,
+    "episode": 17,
+    "overview": "Sheldona začnou ve škole šikanovat a Mary s Georgem se dohadují, jak situaci řešit."
+   },
+   {
+    "id": "tt6226232:1:18",
+    "title": "Epizóda 18",
+    "season": 1,
+    "episode": 18,
+    "overview": "Když mu Mary zakáže číst komiksy, Sheldon se rozhodne, že je načase přestat žít pod rodičovským dohledem."
+   },
+   {
+    "id": "tt6226232:1:19",
+    "title": "Epizóda 19",
+    "season": 1,
+    "episode": 19,
+    "overview": "Medfordská stredná škola už nemá Sheldonovi po intelektuálnej stránke čo ponúknuť, a tak začne chodiť na hodiny k profesorovi Sturgisovi."
+   },
+   {
+    "id": "tt6226232:1:20",
+    "title": "Epizóda 20",
+    "season": 1,
+    "episode": 20,
+    "overview": "Mezi Cooperovými a Sparksovými vzroste napětí, když si sousedi pořídí psa, který začne terorizovat Sheldona."
+   },
+   {
+    "id": "tt6226232:1:21",
+    "title": "Epizóda 21",
+    "season": 1,
+    "episode": 21,
+    "overview": "Sheldon má plné ruce práce s napravováním vztahu babči a doktora Sturgise. Mary a George se snaží sblížit s Missy a Georgiem."
+   },
+   {
+    "id": "tt6226232:1:22",
+    "title": "Epizóda 22",
+    "season": 1,
+    "episode": 22,
+    "overview": "Babča neví, zda je lepší zůstat s profesorem Sturgisem, nebo se vrátit ke svému bývalému příteli. Sheldon ji nutí, aby si stanovila základní pravidla."
+   },
+   {
+    "id": "tt6226232:2:1",
+    "title": "Epizóda 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "Sheldon zničí chladničku, pretože z nej vychádzal nepríjemný prenikavý zvuk. Aby mohol zaplatiť novú, musí rozvážať noviny, čo nie je ľahké."
+   },
+   {
+    "id": "tt6226232:2:2",
+    "title": "Epizóda 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "Do triedy profesora Sturgisa príde malé dievča Paige, ktoré je múdrejšie ako Sheldon, čo je neprijateľné."
+   },
+   {
+    "id": "tt6226232:2:3",
+    "title": "Epizóda 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "Mary se dozví o smrti šestnáctileté dívky z kostela a začne pochybovat o své víře v Boha. V Sheldonovi najde nečekaného spojence."
+   },
+   {
+    "id": "tt6226232:2:4",
+    "title": "Epizóda 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "George požádá Sheldona, aby před Mary neprozrazoval tajemství. Sheldon je nucen schovat se v Tamově domě a strávit tam noc."
+   },
+   {
+    "id": "tt6226232:2:5",
+    "title": "Epizóda 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "Profesor Sturgis odporučí Sheldonovi a Missy, aby sa zúčastnili univerzitného výskumu dvojčiat."
+   },
+   {
+    "id": "tt6226232:2:6",
+    "title": "Epizóda 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "Mary sa nepohodne s Sheldonovým učiteľom kvôli halloweenskym plánom na získanie peňazí pre kostol."
+   },
+   {
+    "id": "tt6226232:2:7",
+    "title": "Epizóda 7",
+    "season": 2,
+    "episode": 7,
+    "overview": "Sheldon sa vo vedeckom múzeu dostane do problémov s Paige. George je nútený hrať sa na terapeuta rozhádaných rodičov."
+   },
+   {
+    "id": "tt6226232:2:8",
+    "title": "Epizóda 8",
+    "season": 2,
+    "episode": 8,
+    "overview": "Babča a Sheldon sa stanú závislými na videohrách. Babča dokonca vezme Sheldona zo školy, pretože mu sľúbila, že bez neho hrať nebude."
+   },
+   {
+    "id": "tt6226232:2:9",
+    "title": "Epizóda 9",
+    "season": 2,
+    "episode": 9,
+    "overview": "George se začne s Mary hádat, protože mu nabídli práci v Oklahomě, ale ona se do Oklahomy stěhovat nechce."
+   },
+   {
+    "id": "tt6226232:2:10",
+    "title": "Epizóda 10",
+    "season": 2,
+    "episode": 10,
+    "overview": "Sheldon zistí, že ľudia, čo si nedokázali dostatočne užiť detstvo, sa stávajú spoločenskými outsidermi, a tak sa rozhodne skúsiť sa správať ako dieťa."
+   },
+   {
+    "id": "tt6226232:2:11",
+    "title": "Epizóda 11",
+    "season": 2,
+    "episode": 11,
+    "overview": "Georgie začal chodit do kostela jen proto, aby mohl trávit více času s Veronikou, kterou má rád. Sheldon mezitím experimentuje na Missy."
+   },
+   {
+    "id": "tt6226232:2:12",
+    "title": "Epizóda 12",
+    "season": 2,
+    "episode": 12,
+    "overview": "Keď musí Sheldon stráviť nejaký čas v nemocnici, stane sa najhorším pacientom na svete. Missy si vyskúša, aký by bol jej život, keby nemala dvojča."
+   },
+   {
+    "id": "tt6226232:2:13",
+    "title": "Epizóda 13",
+    "season": 2,
+    "episode": 13,
+    "overview": "Sheldon sa snaží postaviť jadrový reaktor. Na univerzite sa koná večierok, kam profesora Sturgisa sprevádza jeho babička."
+   },
+   {
+    "id": "tt6226232:2:14",
+    "title": "Epizóda 14",
+    "season": 2,
+    "episode": 14,
+    "overview": "Sheldon využije svoje nové priateľstvo so školským bitkárom, aby Georgieho potrápil. Missy ukradne babičke rúž."
+   },
+   {
+    "id": "tt6226232:2:15",
+    "title": "Epizóda 15",
+    "season": 2,
+    "episode": 15,
+    "overview": "Keď mu dá profesor Sturgis z testu z fyziky známku iba 95%, Sheldon s tým nesúhlasí."
+   },
+   {
+    "id": "tt6226232:2:16",
+    "title": "Epizóda 16",
+    "season": 2,
+    "episode": 16,
+    "overview": "Sheldonov štrajk proti uzavretiu jeho obľúbeného obchodu s chlebom sa vymkne kontrole, keď začne nevhodne hovoriť o Texase."
+   },
+   {
+    "id": "tt6226232:2:17",
+    "title": "Epizóda 17",
+    "season": 2,
+    "episode": 17,
+    "overview": "Inšpirovaný svojim vzorom - Albertom Einsteinom sa Sheldon pokúša naučiť hrať na husle. Mary si myslí, že je tehotná."
+   },
+   {
+    "id": "tt6226232:2:18",
+    "title": "Epizóda 18",
+    "season": 2,
+    "episode": 18,
+    "overview": "Sheldon sa na víkend presťahuje k profesorovi Sturgisovi, aby si vyskúšal, aký bude jeho život, keď pôjde na vysokú školu."
+   },
+   {
+    "id": "tt6226232:2:19",
+    "title": "Epizóda 19",
+    "season": 2,
+    "episode": 19,
+    "overview": "Sheldon sa rozhodne kandidovať na predsedu triedy, pretože by bol radšej, keby školské peniaze šli na vzdelanie, a nie na futbal."
+   },
+   {
+    "id": "tt6226232:2:20",
+    "title": "Epizóda 20",
+    "season": 2,
+    "episode": 20,
+    "overview": "Georgie je nadšený, když se Veronika na pár dní nastěhuje do jejich domu. Babča a profesor Sturgis slaví první výročí."
+   },
+   {
+    "id": "tt6226232:2:21",
+    "title": "Epizóda 21",
+    "season": 2,
+    "episode": 21,
+    "overview": "Manželia Cooperovci pomáhajú pastorovi Jeffovi s manželskou krízou. Mary vezme Sheldona so sebou do práce."
+   },
+   {
+    "id": "tt6226232:2:22",
+    "title": "Epizóda 22",
+    "season": 2,
+    "episode": 22,
+    "overview": "Sheldon pozve celú školu na večierok, kde si vypočujú vyhlásenie Nobelovej ceny. Babička sa dozvedá viac o minulosti profesora Sturgisa."
+   },
+   {
+    "id": "tt6226232:3:1",
+    "title": "Epizóda 1",
+    "season": 3,
+    "episode": 1,
+    "overview": "Potom, čo si dr. Sturgis prejde nervový zrútením, prepadnú Mary obavy, že sa Sheldon uberá podobným smerom."
+   },
+   {
+    "id": "tt6226232:3:2",
+    "title": "Epizóda 2",
+    "season": 3,
+    "episode": 2,
+    "overview": "Pretože už Sheldon nedochádza na hodiny dr. Sturgisa, musí si nájsť iný spôsob, ako sa aj naďalej akademicky vzdelávať."
+   },
+   {
+    "id": "tt6226232:3:3",
+    "title": "Epizóda 3",
+    "season": 3,
+    "episode": 3,
+    "overview": "Sheldon sa rozhodne vziať veci do vlastných rúk po tom, čo ho babča odmietne odviezť na prednášku dr. Linklettera."
+   },
+   {
+    "id": "tt6226232:3:4",
+    "title": "Epizóda 4",
+    "season": 3,
+    "episode": 4,
+    "overview": "Sheldon je nútený dať si pauzu od vedy po tom, čo sa z jeho posadnutosti Pánom prsteňov stane škodlivý návyk."
+   },
+   {
+    "id": "tt6226232:3:5",
+    "title": "Epizóda 5",
+    "season": 3,
+    "episode": 5,
+    "overview": "Dr. Sturgis sa po prepustení z psychiatrickej liečebne nečakane rozíde s babčou."
+   },
+   {
+    "id": "tt6226232:3:6",
+    "title": "Epizóda 6",
+    "season": 3,
+    "episode": 6,
+    "overview": "Kým cirkevný karneval prinúti Missy skúsiť šťastie v basebalovom tíme, babča sa trápi po rozchode s dr. Sturgisom."
+   },
+   {
+    "id": "tt6226232:3:7",
+    "title": "Epizóda 7",
+    "season": 3,
+    "episode": 7,
+    "overview": "Sheldon vyvolá rozruch na internete a Missy sa postaví chlapcom z basebalového tímu. Babča trpí, keď začne George tráviť čas s jej novým priateľom."
+   },
+   {
+    "id": "tt6226232:3:8",
+    "title": "Epizóda 8",
+    "season": 3,
+    "episode": 8,
+    "overview": "Univerzita urobí Georgeovi lukratívnu pracovnú ponuku v nádeji, že tak získa Sheldona. Georgie medzitým začne pracovať pre nového priateľa babky."
+   },
+   {
+    "id": "tt6226232:3:9",
+    "title": "Epizóda 9",
+    "season": 3,
+    "episode": 9,
+    "overview": "Keď Sheldon nedostane pozvánku na Billyho narodeninovú oslavu, Mary sa rozhodne vziať veci do vlastných rúk a zatiahne do nich pastora Jeffa."
+   },
+   {
+    "id": "tt6226232:3:10",
+    "title": "Epizóda 10",
+    "season": 3,
+    "episode": 10,
+    "overview": "Sheldon predstiera, že je chorý, aby sa v škole vyhol plaveckej skúške, a dr. Sturgis špehuje babčinho nového priateľa."
+   },
+   {
+    "id": "tt6226232:3:11",
+    "title": "Epizóda 11",
+    "season": 3,
+    "episode": 11,
+    "overview": "George a babča sa musia postarať o domácnosť Cooperovcov, zatiaľ čo Mary plánuje pastorovi Jeffovi svadbu."
+   },
+   {
+    "id": "tt6226232:3:12",
+    "title": "Epizóda 12",
+    "season": 3,
+    "episode": 12,
+    "overview": "Sheldon sa učí počúvať, keď sa zdrvená Paige vyrovnáva s rozvodom rodičov prostredníctvom krádeží v obchode."
+   },
+   {
+    "id": "tt6226232:3:13",
+    "title": "Epizóda 13",
+    "season": 3,
+    "episode": 13,
+    "overview": "George a Georgie idú táboriť s babčou a jej novým priateľom Dalom, ale všetko sa skomplikuje po tom, čo sa na scéne objaví Dr. Sturgis."
+   },
+   {
+    "id": "tt6226232:3:14",
+    "title": "Epizóda 14",
+    "season": 3,
+    "episode": 14,
+    "overview": "Sheldon a Georgie sa chopia príležitosti zárobku, ktorá spočíva v ťažení platiny z cestného štrku."
+   },
+   {
+    "id": "tt6226232:3:15",
+    "title": "Epizóda 15",
+    "season": 3,
+    "episode": 15,
+    "overview": "Kým sa babča stretne s bývalou manželkou Dalea, Sheldon je nútený pracovať na skupinovom projekte so zdráhavou skupinkou vysokoškolákov."
+   },
+   {
+    "id": "tt6226232:3:16",
+    "title": "Epizóda 16",
+    "season": 3,
+    "episode": 16,
+    "overview": "Sheldon prvýkrát navštevuje California Institute of Technology. Georgie zúri, keď zistí, že matka odpočúva jeho hovor s priateľkou."
+   },
+   {
+    "id": "tt6226232:3:17",
+    "title": "Epizóda 17",
+    "season": 3,
+    "episode": 17,
+    "overview": "Dr. Sturgis zúri, keď ho Sheldon obviní z plagiátorstva. Mary sa pokúša nájsť tú správnu \"dievčenskú trofej\" pre Missy."
+   },
+   {
+    "id": "tt6226232:3:18",
+    "title": "Epizóda 18",
+    "season": 3,
+    "episode": 18,
+    "overview": "George starší omylom dostane školskú knihovníčku, slečnu Hutchinsovú, do nemocnice, a tak sa o ňu Cooperovci budú musieť starať."
+   },
+   {
+    "id": "tt6226232:3:19",
+    "title": "Epizóda 19",
+    "season": 3,
+    "episode": 19,
+    "overview": "Keď Sheldon zistí, že susedný dom je na predaj, rozhodne sa vybrať si dokonalých susedov sám."
+   },
+   {
+    "id": "tt6226232:3:20",
+    "title": "Epizóda 20",
+    "season": 3,
+    "episode": 20,
+    "overview": "Sheldon pri návšteve zubára, ktorý mu má vytrhnúť stoličku, urobí vedecký objav. Dale a babča idú do kasína."
+   },
+   {
+    "id": "tt6226232:3:21",
+    "title": "Epizóda 21",
+    "season": 3,
+    "episode": 21,
+    "overview": "Sheldon zistí, že Mary pred ním tají niečo o jeho budúcnosti. Babča zúri, keď sa dozvie, že Dale vyhodil Georgieho."
+   },
+   {
+    "id": "tt6226232:4:1",
+    "title": "Epizóda 1",
+    "season": 4,
+    "episode": 1,
+    "overview": "Sheldon sa po maturite nervovo zrúti, keď si uvedomí, že možno ešte nie je na vysokú školu pripravený. Dale sa snaží zmieriť s babčou."
+   },
+   {
+    "id": "tt6226232:4:2",
+    "title": "Epizóda 2",
+    "season": 4,
+    "episode": 2,
+    "overview": "Sheldon získa vysnívanú brigádu v miestnom železničnom múzeu. George a Missy sa zblížia."
+   },
+   {
+    "id": "tt6226232:4:3",
+    "title": "Epizóda 3",
+    "season": 4,
+    "episode": 3,
+    "overview": "Sheldon už je len krôčik od vysokej školy, a preto je odhodlaný jazdiť na bicykli bez pomocných koliesok."
+   },
+   {
+    "id": "tt6226232:4:4",
+    "title": "Epizóda 4",
+    "season": 4,
+    "episode": 4,
+    "overview": "Sheldon a Paige sa ocitnú v konflikte potom, čo ich matky donútia navštevovať prázdninovú školu. George sa rozzúri, keď zistí, čo si Georgie kúpil."
+   },
+   {
+    "id": "tt6226232:4:5",
+    "title": "Epizóda 5",
+    "season": 4,
+    "episode": 5,
+    "overview": "Dale a babča sa snažia vyriešiť svoje problémy, keď sa so Sheldonom a Missy hrajú. Mary a George idú na výlet s trénerom Wilkinsom a jeho ženou."
+   },
+   {
+    "id": "tt6226232:4:6",
+    "title": "Epizóda 6",
+    "season": 4,
+    "episode": 6,
+    "overview": "Kým zoznamovanie na vysokej škole neprebieha podľa Sheldonových predstáv, Mary je omylom považovaná za univerzitnú študentku a pozvaná na večierok."
+   },
+   {
+    "id": "tt6226232:4:7",
+    "title": "Epizóda 7",
+    "season": 4,
+    "episode": 7,
+    "overview": "Sheldonov prvý deň na univerzite prekazí jeho nová učiteľka filozofie, profesorka Ericsonová."
+   },
+   {
+    "id": "tt6226232:4:8",
+    "title": "Epizóda 8",
+    "season": 4,
+    "episode": 8,
+    "overview": "Babča vezme veci do vlastných rúk, keď Sheldonova učiteľka filozofie, profesorka Ericsonová, Sheldona vyvedie z miery."
+   },
+   {
+    "id": "tt6226232:4:9",
+    "title": "Epizóda 9",
+    "season": 4,
+    "episode": 9,
+    "overview": "Sheldon a George má večeru s rektorkou Hagemeyerovou a sponzorom univerzity. Georgie dá Missy bratskú radu."
+   },
+   {
+    "id": "tt6226232:4:10",
+    "title": "Epizóda 10",
+    "season": 4,
+    "episode": 10,
+    "overview": "Sheldon sa prihlási do výberového konania na laboratórneho asistenta pre doktora Linklettera."
+   },
+   {
+    "id": "tt6226232:4:11",
+    "title": "Epizóda 11",
+    "season": 4,
+    "episode": 11,
+    "overview": "Dr. Linkletter donúti Sheldona, aby sa spriatelil s ostatnými študentmi v škole. Georgie dostane pager."
+   },
+   {
+    "id": "tt6226232:4:12",
+    "title": "Epizóda 12",
+    "season": 4,
+    "episode": 12,
+    "overview": "Sheldon, Dr. Linkletter a babča budú spolupracovať na vedeckom experimente. Mary začne žiarliť, keď spolu pastor Jeff a Brenda začnú tráviť veľa času."
+   },
+   {
+    "id": "tt6226232:4:13",
+    "title": "Epizóda 13",
+    "season": 4,
+    "episode": 13,
+    "overview": "Sheldon odmietne ísť autom po tom, čo sa s babča priplietla k nehode. Missy potom ich traumu využije v škole."
+   },
+   {
+    "id": "tt6226232:4:14",
+    "title": "Epizóda 14",
+    "season": 4,
+    "episode": 14,
+    "overview": "Keď finančný úrad obviní Sheldona, že urobil chybu, rozhodne sa mu Sheldon za každú cenu ukázať, že sa mýli."
+   },
+   {
+    "id": "tt6226232:4:15",
+    "title": "Epizóda 15",
+    "season": 4,
+    "episode": 15,
+    "overview": "Sheldon rieši morálnu dilemu, keď mu je ponúknutá nelegálna kópia počítačovej hry, ktorú si nemôže dovoliť."
+   },
+   {
+    "id": "tt6226232:4:16",
+    "title": "Epizóda 16",
+    "season": 4,
+    "episode": 16,
+    "overview": "Sheldon sa opäť stretáva s Paige, ktorá zvažuje, že sa prihlási na East Texas Tech. Mary hľadá radu u June, keď chce urobiť zmenu."
+   },
+   {
+    "id": "tt6226232:4:17",
+    "title": "Epizóda 17",
+    "season": 4,
+    "episode": 17,
+    "overview": "Keď príde doktor Sturgis na večeru, Cooperovci diskutujú o možnostiach existencie čiernych dier a alternatívnych vesmírov."
+   },
+   {
+    "id": "tt6226232:4:18",
+    "title": "Epizóda 18",
+    "season": 4,
+    "episode": 18,
+    "overview": "V záverečnej časti štvrtej série spustí zlomené srdce Missy sériu udalostí, ktoré privedú rodinu Cooperovcov na pokraj síl."
+   },
+   {
+    "id": "tt6226232:5:1",
+    "title": "Epizóda 1",
+    "season": 5,
+    "episode": 1,
+    "overview": "Sheldon a Missy utečou z domova a Mary se dozví nepříjemnou zprávu o svém manželovi Georgovi."
+   },
+   {
+    "id": "tt6226232:5:2",
+    "title": "Epizóda 2",
+    "season": 5,
+    "episode": 2,
+    "overview": "Sheldon privíta Missy vo svete ateizmu a prinúti ju spochybniť Bibliu. Babča je odhodlaná pristihnúť Georgea staršieho pri klamstve."
+   },
+   {
+    "id": "tt6226232:5:3",
+    "title": "Epizóda 3",
+    "season": 5,
+    "episode": 3,
+    "overview": "Sheldon se snaží přesvědčit doktora Sturgise, aby se vrátil na univerzitu. Georgie naštve celou rodinu, když učiní důležité rozhodnutí."
+   },
+   {
+    "id": "tt6226232:5:4",
+    "title": "Epizóda 4",
+    "season": 5,
+    "episode": 4,
+    "overview": "Babča otevírá tajnou hernu a Sheldon, Missy a Georgie si zvykají na nové bydlení."
+   },
+   {
+    "id": "tt6226232:5:5",
+    "title": "Epizóda 5",
+    "season": 5,
+    "episode": 5,
+    "overview": "Mary je preč a George radí Missy v milostnom živote. Sheldon a doktor Linkletter sa snažia vyriešiť rovnicu."
+   },
+   {
+    "id": "tt6226232:5:6",
+    "title": "Epizóda 6",
+    "season": 5,
+    "episode": 6,
+    "overview": "Missy pokládá nepříjemné otázky o sexu v kostele a babča a Georgie se společně pustí do podnikání."
+   },
+   {
+    "id": "tt6226232:5:7",
+    "title": "Epizóda 7",
+    "season": 5,
+    "episode": 7,
+    "overview": "Sheldon začína svoj komplikovaný vzťah k inžinierstvu, keď absolvuje svoj prvý kurz u profesora Bouchera."
+   },
+   {
+    "id": "tt6226232:5:8",
+    "title": "Epizóda 8",
+    "season": 5,
+    "episode": 8,
+    "overview": "Sheldon bojuje so záhadným šéfom riaditeľa Hagemeyera kvôli univerzitným požiadavkám v oblasti vedy."
+   },
+   {
+    "id": "tt6226232:5:9",
+    "title": "Epizóda 9",
+    "season": 5,
+    "episode": 9,
+    "overview": "Zatiaľ čo sa George starší hrá na údržbára v dome Brendy Sparksovej, Sheldon dostane vedeckú horúčku a musí sa naučiť nemyslieť."
+   },
+   {
+    "id": "tt6226232:5:10",
+    "title": "Epizóda 10",
+    "season": 5,
+    "episode": 10,
+    "overview": "Sheldon dostane izbu na internáte len pre seba, ktorá sa čoskoro stane obľúbeným miestom na akademickej pôde."
+   },
+   {
+    "id": "tt6226232:5:11",
+    "title": "Epizóda 11",
+    "season": 5,
+    "episode": 11,
+    "overview": "Sheldon si zahraje na špiona, když musí s teenagery strávit noc v kostele, a Georgiemu se líbí starší žena jménem Mandy."
+   },
+   {
+    "id": "tt6226232:5:12",
+    "title": "Epizóda 12",
+    "season": 5,
+    "episode": 12,
+    "overview": "Sheldon jede na svůj první komiksový festival a Mary se pokouší prodávat kosmetiku."
+   },
+   {
+    "id": "tt6226232:5:13",
+    "title": "Epizóda 13",
+    "season": 5,
+    "episode": 13,
+    "overview": "Sheldon se spřátelí se svými sousedy na studentské koleji. George starší se dozvídá, že je jeho práce v ohrožení."
+   },
+   {
+    "id": "tt6226232:5:14",
+    "title": "Epizóda 14",
+    "season": 5,
+    "episode": 14,
+    "overview": "Když do laboratoře nastoupí nová vědkyně - doktorka Leeová - Sheldon se ocitne na vedlejší koleji. Mary mezitím dostane los."
+   },
+   {
+    "id": "tt6226232:5:15",
+    "title": "Epizóda 15",
+    "season": 5,
+    "episode": 15,
+    "overview": "Sheldon se připojí k doktoru Linkletterovi a doktoru Sturgisovi na vědeckém výletě, který je zavede do pustiny. Georgie nadále lže o svém věku."
+   },
+   {
+    "id": "tt6226232:5:16",
+    "title": "Epizóda 16",
+    "season": 5,
+    "episode": 16,
+    "overview": "Herňa, ktorú prevádzkuje babča, má úspech a ona tak náhle príde ku kufru plnému nelegálnych peňazí. Missy začne podnikať."
+   },
+   {
+    "id": "tt6226232:5:17",
+    "title": "Epizóda 17",
+    "season": 5,
+    "episode": 17,
+    "overview": "V stej časti Sheldon dostane zvláštnu žiadosť od starej kamarátky Paige. George a Mary prechádzajú rozchodom babči a Dalea a Georgia sa zverí Mandy."
+   },
+   {
+    "id": "tt6226232:5:18",
+    "title": "Epizóda 18",
+    "season": 5,
+    "episode": 18,
+    "overview": "Sheldon sa spamätáva zo smrti jedného zo svojich hrdinov, Georgia zápasí s veľkým tajomstvom a Missy chce byť opatrovateľkou."
+   },
+   {
+    "id": "tt6226232:5:19",
+    "title": "Epizóda 19",
+    "season": 5,
+    "episode": 19,
+    "overview": "George a Mary trvajú na tom, že sa zoznámia so ženou, s ktorou sa Georgia stretáva. Sheldon a Missy tušia, že sa v ich rodine niečo deje."
+   },
+   {
+    "id": "tt6226232:5:20",
+    "title": "Epizóda 20",
+    "season": 5,
+    "episode": 20,
+    "overview": "Sheldon a Missy zistia, že Georgie bude otcom. Musia ale sľúbiť, že to udržia v tajnosti."
+   },
+   {
+    "id": "tt6226232:5:21",
+    "title": "Epizóda 21",
+    "season": 5,
+    "episode": 21,
+    "overview": "Cooperovcom hrozí verejný lynč kvôli Georgieho nenarodenému dieťaťu. Sheldona rozptyľuje rodinná dráma a Missy sa zastane svojho brata."
+   },
+   {
+    "id": "tt6226232:5:22",
+    "title": "Epizóda 22",
+    "season": 5,
+    "episode": 22,
+    "overview": "Zatiaľ čo sa Sheldon snaží vyrovnať s nástupom puberty, obaja jeho rodičia si hľadajú novú prácu."
+   },
+   {
+    "id": "tt6226232:6:1",
+    "title": "Epizóda 1",
+    "season": 6,
+    "episode": 1,
+    "overview": "George starší prepustí babču a Georgieho z väzenia. Sheldon a Missy sa stretnú s Mandy a Mary sa v kostole necíti vítaná."
+   },
+   {
+    "id": "tt6226232:6:2",
+    "title": "Epizóda 2",
+    "season": 6,
+    "episode": 2,
+    "overview": "Sheldon a Missy chcú posilniť rodinné financie a Mary sa snažia presadiť mimo cirkev."
+   },
+   {
+    "id": "tt6226232:6:3",
+    "title": "Epizóda 3",
+    "season": 6,
+    "episode": 3,
+    "overview": "Sheldon si musí vybrať stranu v etickej dileme. Mary sa pokúša o písanie. Mandy potrebuje nové bývanie."
+   },
+   {
+    "id": "tt6226232:6:4",
+    "title": "Epizóda 4",
+    "season": 6,
+    "episode": 4,
+    "overview": "Sheldon pri doučovaní Billyho urobí desivý matematický objav. Mary žiarli na vzťah Missy s Mandy a babčou."
+   },
+   {
+    "id": "tt6226232:6:5",
+    "title": "Epizóda 5",
+    "season": 6,
+    "episode": 5,
+    "overview": "Sheldon sa stáva recepčným na internáte. Babča a Dale uzatvárajú pochybnú obchodnú dohodu. Mary a George starší znova zapália iskru vo vzťahu."
+   },
+   {
+    "id": "tt6226232:6:6",
+    "title": "Epizóda 6",
+    "season": 6,
+    "episode": 6,
+    "overview": "George senior má pomôcť s futbalovým tímom, Mandy odhalí tajnú dohodu Georgieho a babči."
+   },
+   {
+    "id": "tt6226232:6:7",
+    "title": "Epizóda 7",
+    "season": 6,
+    "episode": 7,
+    "overview": "Sheldonovo pátranie po komikse vedie k zásadnému objavu. Georgie sa prvýkrát stretne s Mandyinými rodičmi Jimom a Audrey."
+   },
+   {
+    "id": "tt6226232:6:8",
+    "title": "Epizóda 8",
+    "season": 6,
+    "episode": 8,
+    "overview": "Sheldon sa po svojom vynáleze databázy dostane do sporu s univerzitou. Cirkev sa pýta na babkinu videopožičovňu."
+   },
+   {
+    "id": "tt6226232:6:9",
+    "title": "Epizóda 9",
+    "season": 6,
+    "episode": 9,
+    "overview": "Sheldon uvažuje, že zanechá štúdium na vysokej škole a sústredí sa na budovanie svojej databázy."
+   },
+   {
+    "id": "tt6226232:6:10",
+    "title": "Epizóda 10",
+    "season": 6,
+    "episode": 10,
+    "overview": "Mary sa snaží nájsť si nových priateľov, ale nie je to pre ňu ľahké. Mandy núti Georgieho, aby chodil s inou ženou."
+   },
+   {
+    "id": "tt6226232:6:11",
+    "title": "Epizóda 11",
+    "season": 6,
+    "episode": 11,
+    "overview": "Sheldon sa dozvie, že univerzita sa rozhodla vytvoriť databázu bez neho. Mary sa stará o Mandy."
+   },
+   {
+    "id": "tt6226232:6:12",
+    "title": "Epizóda 12",
+    "season": 6,
+    "episode": 12,
+    "overview": "Mary sa poháda s Mandyinou matkou, zatiaľ čo Sheldon sa snaží nadviazať nový vzťah."
+   },
+   {
+    "id": "tt6226232:6:13",
+    "title": "Epizóda 13",
+    "season": 6,
+    "episode": 13,
+    "overview": "Paige zatiahne Sheldona na párty bratstva a Missy je prichytená pri lži."
+   },
+   {
+    "id": "tt6226232:6:14",
+    "title": "Epizóda 14",
+    "season": 6,
+    "episode": 14,
+    "overview": "Keď Mandy začne rodiť, manželia Cooperovci sú ťažko zohnateľní. Sheldon je nadšený, že sa mu podarilo sprevádzkovať databázu."
+   },
+   {
+    "id": "tt6226232:6:15",
+    "title": "Epizóda 15",
+    "season": 6,
+    "episode": 15,
+    "overview": "Sheldon čelí kolapsu databázy. Georgie a Mandy sa ako noví rodičia snažia nájsť správnu cestu. Missy sa cíti opustená."
+   },
+   {
+    "id": "tt6226232:6:16",
+    "title": "Epizóda 16",
+    "season": 6,
+    "episode": 16,
+    "overview": "Missy ukradne otcovo auto a vydá sa na výlet s kamarátkou Paige."
+   },
+   {
+    "id": "tt6226232:6:17",
+    "title": "Epizóda 17",
+    "season": 6,
+    "episode": 17,
+    "overview": "Georgie ide na narodeninovú oslavu a Mary konfrontuje Brendu o jej vzťahu s Georgom. Aj Sheldon sa zaujíma o Missyin obľúbený televízny program."
+   },
+   {
+    "id": "tt6226232:6:18",
+    "title": "Epizóda 18",
+    "season": 6,
+    "episode": 18,
+    "overview": "Sheldon chce hľadať život na iných planétach a Mandy odpovie na Georgieho žiadosť o ruku. Missy je rozpoltená medzi svojimi dvoma priateľmi."
+   },
+   {
+    "id": "tt6226232:6:19",
+    "title": "Epizóda 19",
+    "season": 6,
+    "episode": 19,
+    "overview": "Mandy dostane zaujímavú pracovnú príležitosť a Sheldon sa obáva, že je pozadu. Georgie vezme svoju dcéru do práce."
+   },
+   {
+    "id": "tt6226232:6:20",
+    "title": "Epizóda 20",
+    "season": 6,
+    "episode": 20,
+    "overview": "Sheldon chce študovať v zahraničí a Missy si nájde nového priateľa."
+   },
+   {
+    "id": "tt6226232:6:21",
+    "title": "Epizóda 21",
+    "season": 6,
+    "episode": 21,
+    "overview": "Mandy prekvapí Georgie kúpeľným víkendom a Sheldon plánuje stráviť leto v Nemecku."
+   },
+   {
+    "id": "tt6226232:6:22",
+    "title": "Epizóda 22",
+    "season": 6,
+    "episode": 22,
+    "overview": "Sheldon a Mary cestujú do Nemecka, zatiaľ čo zvyšok rodiny Cooperovcov čelí tornádu, ktoré mieri priamo na Medford."
+   },
+   {
+    "id": "tt6226232:7:1",
+    "title": "Epizóda 1",
+    "season": 7,
+    "episode": 1,
+    "overview": "Správa o tornáde sa dostane k Sheldonovi a Mary v Nemecku."
+   },
+   {
+    "id": "tt6226232:7:2",
+    "title": "Epizóda 2",
+    "season": 7,
+    "episode": 2,
+    "overview": "Sheldon si uvedomí, že je najslabším žiakom v triede."
+   },
+   {
+    "id": "tt6226232:7:3",
+    "title": "Epizóda 3",
+    "season": 7,
+    "episode": 3,
+    "overview": "Zoznámte sa so Sheldonom Cooperom v detstve, keď sa vydáva na svoju neľahkú a nádejnú cestu k mužovi, ktorým sa stane."
+   },
+   {
+    "id": "tt6226232:7:4",
+    "title": "Epizóda 4",
+    "season": 7,
+    "episode": 4,
+    "overview": "Zoznámte sa so Sheldonom Cooperom v detstve, keď sa vydáva na svoju neľahkú a nádejnú cestu k mužovi, ktorým sa stane."
+   },
+   {
+    "id": "tt6226232:7:5",
+    "title": "Epizóda 5",
+    "season": 7,
+    "episode": 5,
+    "overview": "Zoznámte sa so Sheldonom Cooperom v detstve, keď sa vydáva na svoju neľahkú a nádejnú cestu k mužovi, ktorým sa stane."
+   },
+   {
+    "id": "tt6226232:7:6",
+    "title": "Epizóda 6",
+    "season": 7,
+    "episode": 6,
+    "overview": "Zoznámte sa so Sheldonom Cooperom v detstve, keď sa vydáva na svoju neľahkú a nádejnú cestu k mužovi, ktorým sa stane."
+   },
+   {
+    "id": "tt6226232:7:7",
+    "title": "Epizóda 7",
+    "season": 7,
+    "episode": 7,
+    "overview": "Zoznámte sa so Sheldonom Cooperom v detstve, keď sa vydáva na svoju neľahkú a nádejnú cestu k mužovi, ktorým sa stane."
+   },
+   {
+    "id": "tt6226232:7:8",
+    "title": "Epizóda 8",
+    "season": 7,
+    "episode": 8,
+    "overview": "Sheldon sa učí byť právnikom svojej starej mamy, keď je umiestnená do domáceho väzenia. Cooperovci čelia havarijnému stavu s vodovodom."
+   },
+   {
+    "id": "tt6226232:7:9",
+    "title": "Epizóda 9",
+    "season": 7,
+    "episode": 9,
+    "overview": "Sheldonova publikovaná práca vedie k šialenému náboru na postgraduálne štúdium a Georgie sa snaží pred dcérou hovoriť slušnejšie."
+   },
+   {
+    "id": "tt6226232:7:10",
+    "title": "Epizóda 10",
+    "season": 7,
+    "episode": 10,
+    "overview": "Meemaw dostane prísnu probačnú úradníčku (Octavia Spencerová) a Georgie si nechá poradiť s manželstvom od svojho svokra."
+   },
+   {
+    "id": "tt6226232:7:11",
+    "title": "Epizóda 11",
+    "season": 7,
+    "episode": 11,
+    "overview": "George starší sa obáva, že Mary chce ďalšie dieťa. Medzitým Doktori Linkletter a Sturgis chodia k Sheldonovi na doučovanie vedy."
+   },
+   {
+    "id": "tt6226232:7:12",
+    "title": "Epizóda 12",
+    "season": 7,
+    "episode": 12,
+    "overview": "George starší dostane zaujímavú pracovnú ponuku a Sheldon sa pripravuje na sťahovanie do Kalifornie."
+   },
+   {
+    "id": "tt6226232:7:13",
+    "title": "Epizóda 13",
+    "season": 7,
+    "episode": 13,
+    "overview": "Seriál Mladý Sheldon ide po sedemročnom období do finále s dvoma časťami, ktoré si musíte pozrieť."
+   },
+   {
+    "id": "tt6226232:7:14",
+    "title": "Epizóda 14",
+    "season": 7,
+    "episode": 14,
+    "overview": "Seriál Mladý Sheldon ide po sedemročnom období do finále s dvoma časťami, ktoré si musíte pozrieť."
+   }
+  ]
+ }
+}

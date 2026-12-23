@@ -35,40 +35,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -84,6 +50,23 @@
     "Thriller"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
   },
   {
    "id": "tt16995302",
@@ -103,6 +86,23 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
   },
   {
    "id": "tt37593192",
@@ -142,6 +142,22 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Thriller"
+   ],
+   "runtime": "132 min"
+  },
+  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Duna: Časť druhá",
@@ -178,21 +194,21 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt1483013",
+   "id": "tt12003946",
    "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "name": "Šialená noc",
+   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
+   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
    "genres": [
     "Akčný",
-    "Sci-Fi",
-    "Európsky"
+    "Komédia",
+    "Thriller"
    ],
-   "runtime": "124 min"
+   "runtime": "112 min"
   },
   {
    "id": "tt10545296",
@@ -211,6 +227,23 @@
    "runtime": "157 min"
   },
   {
+   "id": "tt1483013",
+   "type": "movie",
+   "name": "Oblivion: Nevedomí",
+   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
+   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
+   "releaseInfo": "2013",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "124 min"
+  },
+  {
    "id": "tt15047880",
    "type": "movie",
    "name": "Deň odhalenia",
@@ -226,41 +259,6 @@
     "Sci-Fi"
    ],
    "runtime": "146 min"
-  },
-  {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/24702418/s332/blade-runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/blade-runner-2049.jpg",
-   "description": "Blade Runner 2049 sa odohráva tridsať rokov po prvom filme. Na scénu prichádza nový blade runner menom K, aby odhalil tajomstvo, ktoré môže uvrhnúť zvyšky spoločnosti do chaosu. Jeho pátranie ho privedie až k bývalému blade runnerovi, ktorý bol tridsať rokov nezvestný…",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
-  },
-  {
-   "id": "tt12003946",
-   "type": "movie",
-   "name": "Šialená noc",
-   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
-   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Thriller"
-   ],
-   "runtime": "112 min"
   }
  ]
 }

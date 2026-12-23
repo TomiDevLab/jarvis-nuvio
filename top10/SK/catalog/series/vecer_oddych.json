@@ -32,24 +32,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt1190634",
-   "type": "series",
-   "name": "The Boys",
-   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
-   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Sci-Fi"
-   ],
-   "runtime": "62 min"
-  },
-  {
    "id": "tt30422102",
    "type": "series",
    "name": "The Lost Tapes",
@@ -69,6 +51,24 @@
    "runtime": "50 min"
   },
   {
+   "id": "tt1190634",
+   "type": "series",
+   "name": "The Boys",
+   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
+   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Sci-Fi"
+   ],
+   "runtime": "62 min"
+  },
+  {
    "id": "tt13210838",
    "type": "series",
    "name": "Gentlemani",
@@ -84,22 +84,6 @@
     "Dráma"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
-   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt33332385",
@@ -139,22 +123,37 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt11691774",
+   "id": "tt40197357",
    "type": "series",
-   "name": "Iba vraždy v budove",
-   "poster": "https://images.justwatch.com/poster/320275175/s332/iba-vrazdy-v-budove.jpg",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335510971/s1920/iba-vrazdy-v-budove.jpg",
-   "description": "Traja newyorskí obyvatelia, ktorí sa vzájomne nepoznajú, zdieľajú jeden obľúbený koníček, a to ten, že sú posadnutí riešením skutočných prípadov. Ani jeden z nich však netuší, že sa sami čoskoro ocitnú uprostred jedného...",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
+   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Pochybné okolnosti",
+   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "35 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt0410975",
@@ -174,21 +173,21 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt15203646",
+   "id": "tt31710249",
    "type": "series",
-   "name": "Pochybné okolnosti",
-   "poster": "https://images.justwatch.com/poster/338524760/s332/bad-monkey.jpg",
+   "name": "Má to švih",
+   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
-   "description": "Bývalý detektív, ktorý sa teraz živí ako hygienik pre reštaurácie na južnej Floride je zatiahnutý do sveta chamtivosti a korupcie po tom, čo turista na rybačke nájde odseknutú ruku. A áno, je tu aj opica.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
+   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
-    "Krimi",
-    "Dráma"
+    "Dráma",
+    "Športový"
    ],
-   "runtime": "47 min"
+   "runtime": "33 min"
   },
   {
    "id": "tt11218290",
@@ -209,23 +208,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Má to švih",
-   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
-   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "33 min"
-  },
-  {
    "id": "tt13366604",
    "type": "series",
    "name": "Čisto platonicky",
@@ -240,6 +222,23 @@
     "Romantický"
    ],
    "runtime": "31 min"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "41 min"
   }
  ]
 }

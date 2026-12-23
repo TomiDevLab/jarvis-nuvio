@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt0095016",
    "type": "movie",
    "name": "Smrtonosná pasca",
@@ -172,6 +157,23 @@
     "Thriller"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt6262770",
+   "type": "movie",
+   "name": "Tenzing",
+   "poster": "https://images.justwatch.com/poster/354677231/s332/tenzing.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356702528/s1920/tenzing.jpg",
+   "description": "Odhodlaný muž sa vydá na výpravu, kde ide o veľa – a dosiahne zdanlivo nemožné –, aby si splnil sen a stal sa prvým človekom na vrchole Mount Everest.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Thriller"
+   ],
+   "runtime": "125 min"
   },
   {
    "id": "tt33296751",

@@ -67,7 +67,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "118 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt7526136",
@@ -193,24 +193,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt7131622",
-   "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "162 min"
-  },
-  {
    "id": "tt32547691",
    "type": "movie",
    "name": "Pressure",
@@ -229,21 +211,22 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt6611324",
+   "id": "tt7131622",
    "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
    "genres": [
     "Komédia",
+    "Dokumentárny",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "110 min"
+   "runtime": "162 min"
   },
   {
    "id": "tt0071359",
@@ -261,6 +244,23 @@
     "Európsky"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "Im Namen der Anderen",
+   "poster": "https://images.justwatch.com/poster/359186133/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "An Heiligabend betritt ein Mann eine Polizeiwache und legt ein Geständnis ab, doch sein Geständnis steht schon bald im Zusammenhang mit einem größeren, mysteriösen Komplott und einem früheren, unlösbaren Mordfall.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
   }
  ]
 }

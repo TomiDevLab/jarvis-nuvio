@@ -156,20 +156,20 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt14173636",
+   "id": "tt0097958",
    "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/346669746/s332/the-invite-2026.jpg",
+   "name": "National Lampoon's Christmas Vacation",
+   "poster": "https://images.justwatch.com/poster/271349733/s332/national-lampoons-christmas-vacation.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-2026.jpg",
-   "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/national-lampoons-christmas-vacation.jpg",
+   "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
    "genres": [
     "Komédia",
-    "Dráma"
+    "Európsky"
    ],
-   "runtime": "107 min"
+   "runtime": "97 min"
   }
  ]
 }

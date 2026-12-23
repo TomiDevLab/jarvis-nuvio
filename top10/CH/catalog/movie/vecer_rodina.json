@@ -163,6 +163,24 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt0113497",
+   "type": "movie",
+   "name": "Jumanji",
+   "poster": "https://images.justwatch.com/poster/346229167/s332/Jumanji.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8655652/s1920/Jumanji.jpg",
+   "description": "Jumanji ist das geheimnisvolle, uralte Spiel, aus dem der unberechenbare Geist des Dschungels ausbricht, um die Welt zu beherrschen. Alle, die dieses Spiel je gespielt haben, kennen nur zu gut seine Gefahren. So auch Alan Parrish, der bereits als kleiner Junge in die gefährliche Welt von Jumanji entführt wurde. Jetzt, 26 Jahre später, werfen Sarah, Judy und Peter die Würfel - und können Alan befreien. Doch das ist erst der Anfang! Ob sie wollen oder nicht, Jumanji geht weiter: die vier müssen sich gegen wilde Horden von Löwen, Affen, Elefanten, Nashörnern, fleischfressenden Schlingpflanzen, Riesenspinnen, Monsunregen und Erdbeben wehren. Nur so können sie die Kräfte von Jumanji bezwingen. Bis zum nächsten Spiel.",
+   "releaseInfo": "1995",
+   "imdbRating": 7.1,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "104 min"
+  },
+  {
    "id": "tt5133572",
    "type": "movie",
    "name": "Eine Königin zu Weihnachten",
@@ -179,23 +197,6 @@
     "Romantický"
    ],
    "runtime": "86 min"
-  },
-  {
-   "id": "tt0104431",
-   "type": "movie",
-   "name": "Kevin – Allein in New York",
-   "poster": "https://images.justwatch.com/poster/302245642/s332/Kevin-Allein-in-New-York.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327417986/s1920/Kevin-Allein-in-New-York.jpg",
-   "description": "Und wieder ist Weihnachten bei der Familie McCallister, wieder ist Ferienstimmung angesagt – diesmal soll’s ins sonnige Florida gehen. Aus den Erfahrungen des chaotischen letzten Jahres hat man gelernt; diesmal kann alles verlorengehen – wenn nur Kevin mit am Flughafen ist. Doch es kommt, wie es kommen muß: Die Familie sitzt in der Maschine nach Florida und Kevin gerät auf den Flieger in die Stadt mit der Statue. Das ist ein Heidenspaß für den liebenswerten frechen Bengel, denn New York ist eben immer noch DIE Stadt überhaupt. Eine schöne Bescherung für den kleinen Kevin – wenn da nicht die “nassen Banditen” wären, die ausgerechnet zur gleichen Zeit ihr unfreiwilliges Zuhause verlassen haben, um in der Stadt der Städte ihr neues, fieses Glück zu suchen. Und die beiden sind noch immer mächtig sauer auf den gewitzten Jungen aus Chicago.",
-   "releaseInfo": "1992",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Rodinný"
-   ],
-   "runtime": "120 min"
   }
  ]
 }

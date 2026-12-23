@@ -98,6 +98,22 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt45117594",
+   "type": "movie",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
    "id": "tt0060345",
    "type": "movie",
    "name": "How the Grinch Stole Christmas!",
@@ -155,22 +171,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt45117594",
-   "type": "movie",
-   "name": "The Buffalo Miracle",
-   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
-   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
-   "genres": [
-    "Animovaný",
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
    "id": "tt1430607",
    "type": "movie",
    "name": "Arthur zachráni Vianoce",
@@ -188,6 +188,23 @@
     "Rodinný"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt0388473",
+   "type": "movie",
+   "name": "Tokyo Godfathers",
+   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
+   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
   },
   {
    "id": "tt36583977",
@@ -248,39 +265,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0388473",
+   "id": "tt3566834",
    "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
-   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt0268380",
-   "type": "movie",
-   "name": "Doba ľadová",
-   "poster": "https://images.justwatch.com/poster/302618112/s332/doba-ladova.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309015045/s1920/doba-ladova.jpg",
-   "description": "Bolo, nebolo. Nie tak dávno, sotva pred 20-tisíc rokmi, v prehistorickom svete, keď mrzne až praští, začína sa príbeh o mi-mi-migrácii. Ako sa dá poznať, že ide o Dobu ľadovú a nie trebárs o Mrazivé časy alebo Veľký chlad? No, tak sa na našich hrdinov pozrite. Tváre majú vyložene ľadové. A s tým presunom je naháňačka, najmä keď zvierací tím - mamut Mannny, tiger Diego a leňochod Sid - nájdu ľudské mláďa, milučkého človiečika a rozhodnú sa, že drobčeka vrátia rodičom. Počas dobrodružnej cesty majú zvieratá kopu starostí ako sa uživiť.",
-   "releaseInfo": "2002",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
+    "Fantasy",
     "Rodinný"
    ],
-   "runtime": "81 min"
+   "runtime": "101 min"
   }
  ]
 }

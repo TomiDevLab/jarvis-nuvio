@@ -25,7 +25,7 @@
    "name": "Harry Potter and the Philosopher's Stone",
    "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
    "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
    "releaseInfo": "2026",
    "genres": [
@@ -35,7 +35,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "65 min"
+   "runtime": "70 min"
   },
   {
    "id": "tt2560140",
@@ -95,24 +95,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt0112159",
-   "type": "series",
-   "name": "Neon Genesis Evangelion",
-   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
-   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
-   "releaseInfo": "1995",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt0121955",
    "type": "series",
    "name": "South Park ",
@@ -145,6 +127,24 @@
     "Sci-Fi"
    ],
    "runtime": "26 min"
+  },
+  {
+   "id": "tt0112159",
+   "type": "series",
+   "name": "Neon Genesis Evangelion",
+   "poster": "https://images.justwatch.com/poster/112066193/s332/Neon-Genesis-Evangelion.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/307136760/s1920/Neon-Genesis-Evangelion.jpg",
+   "description": "Die Serie handelt vom Kampf gegen „Engel“ genannte Kreaturen unbekannter Herkunft, die die Menschheit angreifen. Ihnen werden von Jugendlichen gesteuerte Kampfmaschinen entgegengesetzt, die Evangelions. Mit fortschreitender Handlung werden zunehmend auch die psychischen Probleme der Charaktere thematisiert. Der Anime ist in die Genres Science-Fiction, Action und Mecha einzuordnen und enthält verschiedene Elemente aus Philosophie und Psychologie.",
+   "releaseInfo": "1995",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
   },
   {
    "id": "tt1281973",
@@ -199,23 +199,21 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt2098220",
+   "id": "tt36634761",
    "type": "series",
-   "name": "Hunter x Hunter",
-   "poster": "https://images.justwatch.com/poster/350189679/s332/Hunter-x-Hunter.jpg",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249913495/s1920/Hunter-x-Hunter.jpg",
-   "description": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen Weggefährten Kurapika, Leorio und Killua erlebt Gon eine abenteuerliche Geschichte, deren Ausmaß er sich bei der Hunter-Prüfung noch nicht einmal vorstellen kann...",
-   "releaseInfo": "2011",
-   "imdbRating": 9,
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 6,
    "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Sci-Fi"
+    "Dráma",
+    "Rodinný",
+    "Romantický"
    ],
-   "runtime": "23 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt0149460",
@@ -235,21 +233,23 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt36634761",
+   "id": "tt2098220",
    "type": "series",
-   "name": "Fremde Erde",
-   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "name": "Hunter x Hunter",
+   "poster": "https://images.justwatch.com/poster/350189679/s332/Hunter-x-Hunter.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
+   "background": "https://images.justwatch.com/backdrop/249913495/s1920/Hunter-x-Hunter.jpg",
+   "description": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen Weggefährten Kurapika, Leorio und Killua erlebt Gon eine abenteuerliche Geschichte, deren Ausmaß er sich bei der Hunter-Prüfung noch nicht einmal vorstellen kann...",
+   "releaseInfo": "2011",
+   "imdbRating": 9,
    "genres": [
-    "Dráma",
-    "Rodinný",
-    "Romantický"
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "46 min"
+   "runtime": "23 min"
   }
  ]
 }

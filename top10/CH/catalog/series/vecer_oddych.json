@@ -50,6 +50,23 @@
    "runtime": "22 min"
   },
   {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "21 min"
+  },
+  {
    "id": "tt7587890",
    "type": "series",
    "name": "The Rookie",
@@ -66,23 +83,6 @@
     "Dráma"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt11691774",
@@ -155,6 +155,24 @@
    "runtime": "38 min"
   },
   {
+   "id": "tt27846061",
+   "type": "series",
+   "name": "Ludwig",
+   "poster": "https://images.justwatch.com/poster/335067612/s332/ludwig.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348760910/s1920/ludwig.jpg",
+   "description": "Als John 'Ludwig' Taylors identischer Zwillingsbruder James spurlos verschwindet, übernimmt John dessen Identität, um seinen Aufenthaltsort zu ermitteln. John hat nie geheiratet, nie eine Familie gegründet und ist selten über seine eigene Haustür hinausgegangen. Ohne Computer, Mobiltelefon oder sogar einen Fernseher lebt er in ruhiger Zurückgezogenheit und entwirft unter dem Pseudonym 'Ludwig' Rätsel für seinen Lebensunterhalt. Doch in die Fußstapfen seines Zwillings zu treten, ist eine Sache – wenn dieser Zwilling jedoch ein erfolgreicher DCI ist, der das geschäftige Major-Crimes-Team in Cambridge leitet, sind die Einsätze viel höher. John mag ein Meister aller kryptischen Dinge sein, aber kann er das größte Rätsel seines Lebens lösen?",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "57 min"
+  },
+  {
    "id": "tt17543592",
    "type": "series",
    "name": "Will Trent",
@@ -189,23 +207,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt22091076",
-   "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt31710249",
    "type": "series",
    "name": "Stick",
@@ -231,7 +232,7 @@
    "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
    "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
     "Krimi",

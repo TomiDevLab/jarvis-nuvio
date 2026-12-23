@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt4087032",
-   "type": "series",
-   "name": "Good Mythical Morning",
-   "poster": "https://images.justwatch.com/poster/16121302/s332/Good-Mythical-Morning.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354928368/s1920/Good-Mythical-Morning.jpg",
-   "description": "Die beiden Internet-Entertainer Rhett & Link treiben es bunt und liefern von Montag bis Freitag täglich eine Dosis lockere Unterhaltung mit ihren aberwitzigen Aktionen.\n",
-   "releaseInfo": "2012",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "14 min"
-  },
-  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -95,23 +79,6 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt6226232",
-   "type": "series",
-   "name": "Young Sheldon",
-   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
-   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "19 min"
-  },
-  {
    "id": "tt0285335",
    "type": "series",
    "name": "Das große Rennen",
@@ -148,6 +115,23 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
   },
   {
    "id": "tt2580046",

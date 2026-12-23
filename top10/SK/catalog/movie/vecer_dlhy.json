@@ -68,21 +68,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt0095016",
    "type": "movie",
    "name": "Smrtonosná pasca",
@@ -97,6 +82,21 @@
     "Thriller"
    ],
    "runtime": "132 min"
+  },
+  {
+   "id": "tt1130884",
+   "type": "movie",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
+   "genres": [
+    "Thriller"
+   ],
+   "runtime": "138 min"
   },
   {
    "id": "tt1856101",
@@ -134,20 +134,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt37803364",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "name": "Harry Potter a Kameň mudrcov",
+   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
+   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
    "genres": [
-    "Dráma",
-    "Romantický"
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "164 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt0181689",
@@ -166,6 +167,22 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
   },
   {
    "id": "tt1392170",
@@ -200,22 +217,6 @@
     "Európsky"
    ],
    "runtime": "136 min"
-  },
-  {
-   "id": "tt38984184",
-   "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "157 min"
   }
  ]
 }

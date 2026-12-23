@@ -1,20 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt0108778",
+   "id": "tt35495073",
    "type": "series",
-   "name": "Friends",
-   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "name": " Heated Rivalry",
+   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
-   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
+   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.7,
    "genres": [
-    "Komédia",
-    "Romantický"
+    "Dráma",
+    "Romantický",
+    "Športový"
    ],
-   "runtime": "23 min"
+   "runtime": "49 min"
   },
   {
    "id": "tt1442437",
@@ -34,21 +35,20 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt35495073",
+   "id": "tt0108778",
    "type": "series",
-   "name": " Heated Rivalry",
-   "poster": "https://images.justwatch.com/poster/340425325/s332/heated-rivalry.jpg",
+   "name": "Friends",
+   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338976604/s1920/heated-rivalry.jpg",
-   "description": "Heated Rivalry zeigt die geheime, leidenschaftliche Beziehung zweier Eishockey-Rivalen, die zwischen Konkurrenz, Eifersucht und Karriereambitionen hin- und hergerissen sind.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
+   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
    "genres": [
-    "Dráma",
-    "Romantický",
-    "Športový"
+    "Komédia",
+    "Romantický"
    ],
-   "runtime": "49 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt39201866",
@@ -91,23 +91,6 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt3006802",
-   "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
-   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
-   "releaseInfo": "2014",
-   "imdbRating": 8.3,
-   "genres": [
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt4955642",
    "type": "series",
    "name": "The Good Place",
@@ -125,6 +108,23 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt3006802",
+   "type": "series",
+   "name": "Outlander",
+   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+   "releaseInfo": "2014",
+   "imdbRating": 8.3,
+   "genres": [
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt0898266",

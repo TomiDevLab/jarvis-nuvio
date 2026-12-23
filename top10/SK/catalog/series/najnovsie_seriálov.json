@@ -68,7 +68,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt37433759",
@@ -89,6 +89,21 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
+   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
+   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "59 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -104,21 +119,6 @@
     "Sci-Fi"
    ],
    "runtime": "54 min"
-  },
-  {
-   "id": "tt21097264",
-   "type": "series",
-   "name": "East of Eden",
-   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
-   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "59 min"
   },
   {
    "id": "tt36475261",
@@ -156,21 +156,39 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt23148340",
+   "id": "tt33332385",
    "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 8,
    "genres": [
+    "Komédia",
     "Dráma",
     "Horor",
     "Thriller"
    ],
-   "runtime": "50 min"
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "41 min"
   },
   {
    "id": "tt36786185",
@@ -190,40 +208,38 @@
    "runtime": "56 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt23148340",
    "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
    "releaseInfo": "2026",
-   "imdbRating": 8,
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
     "Dráma",
     "Horor",
     "Thriller"
    ],
-   "runtime": "38 min"
+   "runtime": "50 min"
   },
   {
-   "id": "tt41939482",
+   "id": "tt36303968",
    "type": "series",
-   "name": "Sinui Guseul",
-   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
+   "name": "Furious",
+   "poster": "https://images.justwatch.com/poster/348297009/s332/posadnutost.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
-   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
+   "background": "https://images.justwatch.com/backdrop/346726358/s1920/posadnutost.jpg",
+   "description": "Agentka FBI Alice Blacková pátra po záhadnej a vypočítavej sériovej vražedkyni. Obe kráčajú vlastnými cestami k spravodlivosti a ako sa ich životy začínajú prepletať, hranica medzi dobrom a zlom sa začína rozmazávať.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
+    "Krimi",
     "Dráma",
-    "Historický",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "72 min"
+   "runtime": "52 min"
   }
  ]
 }

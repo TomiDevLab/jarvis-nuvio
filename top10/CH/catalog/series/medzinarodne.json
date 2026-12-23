@@ -20,25 +20,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt2548418",
-   "type": "series",
-   "name": "Jonathan Strange & Mr Norrell",
-   "poster": "https://images.justwatch.com/poster/355712488/s332/Jonathan-Strange-und-Mr-Norrell.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/323958314/s1920/Jonathan-Strange-und-Mr-Norrell.jpg",
-   "description": "Die Serienadaption von Susanna Clarkes Roman vereint Geschichte mit Fantasy. Zur Zeit des Napoleonischen Krieges glaubt fast niemand in England mehr an Magie, bis sich Mr. Norrell eines Tages als magiebegabtes Individuum zu Erkennen gibt. Kurz darauf wird Jonathan Strange zu seinem Schüler und gemeinsam sind sie England im Krieg gegen Frankreich behilflich. Dem Lehrling gelüstet es jedoch bald nach gefährlicheren Formen der Magie.",
-   "releaseInfo": "2015",
-   "imdbRating": 8,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt2044056",
    "type": "series",
    "name": "The Story of Film - Die Geschichte des Kinos",
@@ -56,23 +37,23 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt1883092",
+   "id": "tt2548418",
    "type": "series",
-   "name": "Unsere Mütter, unsere Väter",
-   "poster": "https://images.justwatch.com/poster/309694061/s332/Unsere-Muetter-unsere-Vaeter.jpg",
+   "name": "Jonathan Strange & Mr Norrell",
+   "poster": "https://images.justwatch.com/poster/355712488/s332/Jonathan-Strange-und-Mr-Norrell.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/320456913/s1920/Unsere-Muetter-unsere-Vaeter.jpg",
-   "description": "Juni 1941, Tage vor dem Überfall auf die Sowjetunion: In Berlin treffen sich fünf Jugendfreunde, um Abschied zu nehmen: Wilhelm überzeugter Soldat der Wehrmacht, Friedhelm sein weniger überzeugter Bruder, die lebenslustige Greta die Nazis für Spießer hält und davon träumt, ein UFA-Star zu werden, die ernste Charlotte, die fest an den Nationalsozialismus glaubt und sich zur Krankenschwester ausbilden lässt, um Volk und Führer zu dienen, und schließlich der Jude Viktor der verzweifelt seine Eltern zu überzeugen versucht, Deutschland endlich zu verlassen.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/323958314/s1920/Jonathan-Strange-und-Mr-Norrell.jpg",
+   "description": "Die Serienadaption von Susanna Clarkes Roman vereint Geschichte mit Fantasy. Zur Zeit des Napoleonischen Krieges glaubt fast niemand in England mehr an Magie, bis sich Mr. Norrell eines Tages als magiebegabtes Individuum zu Erkennen gibt. Kurz darauf wird Jonathan Strange zu seinem Schüler und gemeinsam sind sie England im Krieg gegen Frankreich behilflich. Dem Lehrling gelüstet es jedoch bald nach gefährlicheren Formen der Magie.",
+   "releaseInfo": "2015",
+   "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Dráma",
-    "Historický",
+    "Fantasy",
+    "Sci-Fi",
     "Vojnový",
     "Európsky"
    ],
-   "runtime": "92 min"
+   "runtime": "60 min"
   },
   {
    "id": "tt6468322",
@@ -113,6 +94,25 @@
    "runtime": "45 min"
   },
   {
+   "id": "tt1883092",
+   "type": "series",
+   "name": "Unsere Mütter, unsere Väter",
+   "poster": "https://images.justwatch.com/poster/309694061/s332/Unsere-Muetter-unsere-Vaeter.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/320456913/s1920/Unsere-Muetter-unsere-Vaeter.jpg",
+   "description": "Juni 1941, Tage vor dem Überfall auf die Sowjetunion: In Berlin treffen sich fünf Jugendfreunde, um Abschied zu nehmen: Wilhelm überzeugter Soldat der Wehrmacht, Friedhelm sein weniger überzeugter Bruder, die lebenslustige Greta die Nazis für Spießer hält und davon träumt, ein UFA-Star zu werden, die ernste Charlotte, die fest an den Nationalsozialismus glaubt und sich zur Krankenschwester ausbilden lässt, um Volk und Führer zu dienen, und schließlich der Jude Viktor der verzweifelt seine Eltern zu überzeugen versucht, Deutschland endlich zu verlassen.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt0455275",
    "type": "series",
    "name": "Prison Break",
@@ -150,43 +150,6 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt7349016",
-   "type": "series",
-   "name": "Die purpurnen Flüsse",
-   "poster": "https://images.justwatch.com/poster/111151699/s332/Die-purpurnen-Fluesse.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/107860876/s1920/Die-purpurnen-Fluesse.jpg",
-   "description": "Kommissar Niémans und seine Kollegin Camille Delauney werden immer dann an den Schauplatz eines Verbrechens beordert, wenn es sich um besonders bizarre Mordfälle handelt. Sie sollen den Behörden vor Ort mit Rat und Tat zur Seite stehen, doch die Pariser Ermittler arbeiten am liebsten zu zweit, übernachten gerne am Ort ihrer direkten Mordermittlung und nerven Zeugen, Tatverdächtige und ihre Kollegen in der Provinz mit hintersinnigen Fragen und unbequemen Wahrheiten.",
-   "releaseInfo": "2018",
-   "imdbRating": 6.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "49 min"
-  },
-  {
-   "id": "tt2177461",
-   "type": "series",
-   "name": "A Discovery of Witches",
-   "poster": "https://images.justwatch.com/poster/259327319/s332/A-Discovery-of-Witches.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239918457/s1920/A-Discovery-of-Witches.jpg",
-   "description": "Die junge Oxford-Studentin Diana Bishop ist eine direkte Nachfahrin jener Hexen, die bei den berühmt-berüchtigten Hexenprozessen von Salem im 17. Jahrhundert getötet wurden. Als Diana bei ihren Studien an der renommierten Oxford-Universität in Kontakt mit einem verzauberten Manuskript kommt, erforscht sie erstmals ihre eigenen magischen Fähigkeiten.",
-   "releaseInfo": "2018",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt2960144",
    "type": "series",
    "name": "Badhotellet",
@@ -222,6 +185,25 @@
    "runtime": "53 min"
   },
   {
+   "id": "tt2177461",
+   "type": "series",
+   "name": "A Discovery of Witches",
+   "poster": "https://images.justwatch.com/poster/259327319/s332/A-Discovery-of-Witches.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239918457/s1920/A-Discovery-of-Witches.jpg",
+   "description": "Die junge Oxford-Studentin Diana Bishop ist eine direkte Nachfahrin jener Hexen, die bei den berühmt-berüchtigten Hexenprozessen von Salem im 17. Jahrhundert getötet wurden. Als Diana bei ihren Studien an der renommierten Oxford-Universität in Kontakt mit einem verzauberten Manuskript kommt, erforscht sie erstmals ihre eigenen magischen Fähigkeiten.",
+   "releaseInfo": "2018",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt0387764",
    "type": "series",
    "name": "Peep Show",
@@ -236,6 +218,24 @@
     "Európsky"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt7349016",
+   "type": "series",
+   "name": "Die purpurnen Flüsse",
+   "poster": "https://images.justwatch.com/poster/111151699/s332/Die-purpurnen-Fluesse.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/107860876/s1920/Die-purpurnen-Fluesse.jpg",
+   "description": "Kommissar Niémans und seine Kollegin Camille Delauney werden immer dann an den Schauplatz eines Verbrechens beordert, wenn es sich um besonders bizarre Mordfälle handelt. Sie sollen den Behörden vor Ort mit Rat und Tat zur Seite stehen, doch die Pariser Ermittler arbeiten am liebsten zu zweit, übernachten gerne am Ort ihrer direkten Mordermittlung und nerven Zeugen, Tatverdächtige und ihre Kollegen in der Provinz mit hintersinnigen Fragen und unbequemen Wahrheiten.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "49 min"
   },
   {
    "id": "tt5687612",

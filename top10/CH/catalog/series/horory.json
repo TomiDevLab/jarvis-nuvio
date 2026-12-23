@@ -128,6 +128,23 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt4574334",
    "type": "series",
    "name": "Stranger Things",
@@ -145,23 +162,6 @@
     "Sci-Fi"
    ],
    "runtime": "64 min"
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt23148340",
@@ -201,6 +201,24 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt1844624",
+   "type": "series",
+   "name": "American Horror Story - Die dunkle Seite in dir",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
+   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
+  },
+  {
    "id": "tt3581920",
    "type": "series",
    "name": "The Last of Us",
@@ -218,24 +236,6 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story - Die dunkle Seite in dir",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
-   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
   },
   {
    "id": "tt36303968",

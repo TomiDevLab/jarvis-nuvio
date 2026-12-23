@@ -1,0 +1,442 @@
+{
+ "meta": {
+  "id": "tt11691774",
+  "type": "series",
+  "name": "Only Murders in the Building",
+  "poster": "https://images.justwatch.com/poster/358081280/s332/only-murders-in-the-building.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/335510971/s1920/only-murders-in-the-building.jpg",
+  "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
+  "releaseInfo": "2021",
+  "imdbRating": 8,
+  "genres": [
+   "Komédia",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "35 min",
+  "videos": [
+   {
+    "id": "tt11691774:1:1",
+    "title": "True Crime",
+    "season": 1,
+    "episode": 1,
+    "overview": "Upper West Side neighbors Charles, Oliver & Mabel bond over a shared love of true crime. When a fellow resident dies in their building, the trio determine to solve the mystery and record an accompanying podcast."
+   },
+   {
+    "id": "tt11691774:1:2",
+    "title": "Who Is Tim Kono?",
+    "season": 1,
+    "episode": 2,
+    "overview": "The group begins researching the victim. Meanwhile, Mabel’s secretive past starts to be unraveled."
+   },
+   {
+    "id": "tt11691774:1:3",
+    "title": "How Well Do You Know Your Neighbors?",
+    "season": 1,
+    "episode": 3,
+    "overview": "Oliver employs his theater director skills to analyze the case. Charles & Mabel question an obsessive cat lover."
+   },
+   {
+    "id": "tt11691774:1:4",
+    "title": "The Sting",
+    "season": 1,
+    "episode": 4,
+    "overview": "Believing the murderer might be a famous resident whom is difficult to access, the group seeks advice from a renowned podcasting host."
+   },
+   {
+    "id": "tt11691774:1:5",
+    "title": "Twist",
+    "season": 1,
+    "episode": 5,
+    "overview": "Mabel slips away on a solo mission tracking the victim's final days. Suspicious, Charles & Oliver follow her."
+   },
+   {
+    "id": "tt11691774:1:6",
+    "title": "To Protect and Serve",
+    "season": 1,
+    "episode": 6,
+    "overview": "Mabel brings her new friends (and an old one) to her childhood home to meet her mother. Meanwhile, Detective Williams starts to have her own doubts about the case as she prepares for motherhood."
+   },
+   {
+    "id": "tt11691774:1:7",
+    "title": "The Boy from 6B",
+    "season": 1,
+    "episode": 7,
+    "overview": "With the investigation scratching at a web of old crimes originating inside the building, a mysterious young man turns the tables to spy on Charles, Oliver & Mabel."
+   },
+   {
+    "id": "tt11691774:1:8",
+    "title": "Fan Fiction",
+    "season": 1,
+    "episode": 8,
+    "overview": "Hitting a dead end, the group calls for reinforcements in the form of their podcast’s Superfans."
+   },
+   {
+    "id": "tt11691774:1:9",
+    "title": "Double Time",
+    "season": 1,
+    "episode": 9,
+    "overview": "With the residents growing upset at the building’s negative publicity, the trio faces a revolt. Charles is visited by an old colleague who sheds light on his past."
+   },
+   {
+    "id": "tt11691774:1:10",
+    "title": "Open and Shut",
+    "season": 1,
+    "episode": 10,
+    "overview": "In the season finale, the trio races toward a resolution while their own lives are put in danger."
+   },
+   {
+    "id": "tt11691774:2:1",
+    "title": "Persons of Interest",
+    "season": 2,
+    "episode": 1,
+    "overview": "Welcome home, Arconiacs!  Minutes after Season 1’s finale, Charles, Oliver and Mabel are now implicated in the murder of Board President, Bunny Folger.  They must choose whether to lay low or risk their safety by catching the killer themselves."
+   },
+   {
+    "id": "tt11691774:2:2",
+    "title": "Framed",
+    "season": 2,
+    "episode": 2,
+    "overview": "A memorial for Bunny provides an opportunity for our trio to question their neighbors, while they also try to get rid of a very implicating piece of evidence.  One of Bunny’s relatives makes an appearance and if you thought Bunny was a force, get ready..."
+   },
+   {
+    "id": "tt11691774:2:3",
+    "title": "The Last Day of Bunny Folger",
+    "season": 2,
+    "episode": 3,
+    "overview": "A foul-mouthed parrot becomes a critical window into Bunny Folger’s last day on Earth.  Some of the individuals with whom Bunny crossed paths will surprise both you and our trio... Along the way, a reveal deepens our trio's need to solve Bunny's case."
+   },
+   {
+    "id": "tt11691774:2:4",
+    "title": "Here's Looking at You",
+    "season": 2,
+    "episode": 4,
+    "overview": "Charles, Oliver and Mabel welcome an unexpected young visitor who reveals hidden secrets about the inner workings of the Arconia.  We also discover Charles once recorded a hit single that was huge in Germany."
+   },
+   {
+    "id": "tt11691774:2:5",
+    "title": "The Tell",
+    "season": 2,
+    "episode": 5,
+    "overview": "Mabel hosts a party for an electric art crowd which also serves a double purpose for smoking on a liar in the trios’s midst."
+   },
+   {
+    "id": "tt11691774:2:6",
+    "title": "Performance Review",
+    "season": 2,
+    "episode": 6,
+    "overview": "Charles, Oliver and Mabel collide with their podcasting mentor-turned-competitor, Cinda Canning.  Subsequently, a key clue requires the trio to orchestrate a classic stakeout — Brazzos-style.  New York has never been more glittering."
+   },
+   {
+    "id": "tt11691774:2:7",
+    "title": "Flipping the Pieces",
+    "season": 2,
+    "episode": 7,
+    "overview": "Mabel’s incident on the subway leads her to gain help from an unlikely ally.  Their journey takes them to a legendary amusement park which turns out to be full of terror — while amusements and evidence reside back in the Arconia with Charles and Oliver."
+   },
+   {
+    "id": "tt11691774:2:8",
+    "title": "Hello, Darkness",
+    "season": 2,
+    "episode": 8,
+    "overview": "A blackout throws the city into chaos.  As the trio races to save a loved one from the killer, other Arconia residents begin to explore unexpected connections in the midst of darkness — all enhanced by Gut Milk and a yodel or two."
+   },
+   {
+    "id": "tt11691774:2:9",
+    "title": "Sparring Partners",
+    "season": 2,
+    "episode": 9,
+    "overview": "Closing in on the killer, Mabel takes her investigative talents into the ring.  Oliver and Charles duke it out over a birdcage only to end up confronting their deepest paternal struggles."
+   },
+   {
+    "id": "tt11691774:2:10",
+    "title": "I Know Who Did It",
+    "season": 2,
+    "episode": 10,
+    "overview": "One question remains: Who did it??? Oh, who are we kidding -- there's a few more questions raised, too."
+   },
+   {
+    "id": "tt11691774:3:1",
+    "title": "The Show Must...",
+    "season": 3,
+    "episode": 1,
+    "overview": "Curtain up on Season 3! And Leading Man down! After Ben Glenroy's collapse on stage, Charles, Oliver & Mabel piece together the show’s first days with a suspicious cast & crew to determine if foul play was involved. Spoiler alert..."
+   },
+   {
+    "id": "tt11691774:3:2",
+    "title": "The Beat Goes On",
+    "season": 3,
+    "episode": 2,
+    "overview": "Mabel, Oliver & Charles attend Ben’s lavish memorial full of fans and those with more dubious motives. As the actor's sudden death is mourned, Oliver works to revive his shaky Broadway show."
+   },
+   {
+    "id": "tt11691774:3:3",
+    "title": "Grab Your Hankies",
+    "season": 3,
+    "episode": 3,
+    "overview": "Oliver races to bring new life to his show as Mabel’s investigation into the actual murder collides with a surprising ally. Charles bonds with the cast, and Loretta proves her voice is invaluable."
+   },
+   {
+    "id": "tt11691774:3:4",
+    "title": "The White Room",
+    "season": 3,
+    "episode": 4,
+    "overview": "Charles’s stage fright reaches unimaginable heights, involving a break from reality and multiple baby dolls. Mabel is confronted by a mysterious individual from her past with a pivotal proposal."
+   },
+   {
+    "id": "tt11691774:3:5",
+    "title": "Ah, Love!",
+    "season": 3,
+    "episode": 5,
+    "overview": "Date night! New York proves itself both a jewel box and a fish tank of romance as Charles, Mabel & Oliver take their relationships to the next stage. And dating can reveal many hidden secrets, too..."
+   },
+   {
+    "id": "tt11691774:3:6",
+    "title": "Ghost Light",
+    "season": 3,
+    "episode": 6,
+    "overview": "All roads lead the trio back to the Goosebury Theater during a nerve-rattling thunderstorm. With Howard as their jittery guide, they track a legendary ghost who’s haunted the theater for generations. Boo."
+   },
+   {
+    "id": "tt11691774:3:7",
+    "title": "CoBro",
+    "season": 3,
+    "episode": 7,
+    "overview": "Charles finds an unexpected source for a major clue. A Broadway icon comes knocking at Oliver’s door. And Mabel forms an alternate trio to pursue a lead that sheds light on Ben’s bro and CoBro history."
+   },
+   {
+    "id": "tt11691774:3:8",
+    "title": "Sitzprobe",
+    "season": 3,
+    "episode": 8,
+    "overview": "On the day of the show’s most critical rehearsal, the pressure mounts. A familiar official returns to upend the case, Loretta’s complex past threatens to upend all else and Charles must finally sing his number without losing his marbles."
+   },
+   {
+    "id": "tt11691774:3:9",
+    "title": "Thirty",
+    "season": 3,
+    "episode": 9,
+    "overview": "The trio have amassed a plethora (oh yes, a plethora) of clues, suspects & theories but find no concrete answers about Ben’s murder. They devise a peculiar method of throwing themselves into the actual case to recreate the final moments of Ben’s life."
+   },
+   {
+    "id": "tt11691774:3:10",
+    "title": "Opening Night",
+    "season": 3,
+    "episode": 10,
+    "overview": "Curtain call on Season 3! Charles, Mabel & Oliver race to entrap the killer on Opening Night. As the musical thrills its Broadway audience, the trio brave further twists & turns from behind, above and all around the stage."
+   },
+   {
+    "id": "tt11691774:4:1",
+    "title": "Once Upon a Time in the West",
+    "season": 4,
+    "episode": 1,
+    "overview": "Charles, Oliver & Mabel are whisked to Los Angeles where a legendary film studio intends to adapt their podcast. However, Hollywood's glitz is overshadowed by a stunning clue about Charles' stunt double & friend Sazz Pataki."
+   },
+   {
+    "id": "tt11691774:4:2",
+    "title": "Gates of Heaven",
+    "season": 4,
+    "episode": 2,
+    "overview": "Mabel & Oliver begin investigating Arconia's West Tower and get trapped inside an ominous game. Meanwhile, Charles is visited by two individuals from his complex past."
+   },
+   {
+    "id": "tt11691774:4:3",
+    "title": "Two for the Road",
+    "season": 4,
+    "episode": 3,
+    "overview": "Charles, Oliver & Mabel begrudgingly pair off with new investigators... actors Eugene Levy, Zach Galifianakis & Eva Longoria."
+   },
+   {
+    "id": "tt11691774:4:4",
+    "title": "The Stunt Man",
+    "season": 4,
+    "episode": 4,
+    "overview": "Charles, Oliver & Mabel delve into the particular universe of stunt people. They encounter a suspect with an incredibly... familiar... face."
+   },
+   {
+    "id": "tt11691774:4:5",
+    "title": "Adaptation",
+    "season": 4,
+    "episode": 5,
+    "overview": "The trio face off against a collection of individuals who deceive, manipulate, and threaten as second nature - a Hollywood cast & crew."
+   },
+   {
+    "id": "tt11691774:4:6",
+    "title": "Blow-Up",
+    "season": 4,
+    "episode": 6,
+    "overview": "A documentary film is made by The Brothers Sisters."
+   },
+   {
+    "id": "tt11691774:4:7",
+    "title": "Valley of the Dolls",
+    "season": 4,
+    "episode": 7,
+    "overview": "Terrified by a threat inside the Arconia, the trio race out of the city. A member of Charles' family provides refuge and yet, this safe house proves to be anything but."
+   },
+   {
+    "id": "tt11691774:4:8",
+    "title": "Lifeboat",
+    "season": 4,
+    "episode": 8,
+    "overview": "Charles, Oliver & Mabel combine forces with the film actors in an epic showdown against the Westies. You can't handle the truth."
+   },
+   {
+    "id": "tt11691774:4:9",
+    "title": "Escape from Planet Klongo",
+    "season": 4,
+    "episode": 9,
+    "overview": "Seeking a critical clue, Charles, Oliver & Mabel must infiltrate a film set to get the real \"background\" on why Sazz was killed."
+   },
+   {
+    "id": "tt11691774:4:10",
+    "title": "My Best Friend's Wedding",
+    "season": 4,
+    "episode": 10,
+    "overview": "The final answers to our season are revealed - but not before the trio faces mortal danger and an Arconia wedding."
+   },
+   {
+    "id": "tt11691774:5:1",
+    "title": "Nail in the Coffin",
+    "season": 5,
+    "episode": 1,
+    "overview": "While investigating Lester’s mysterious \"accidental\" death, the clues lure Charles, Oliver, and Mabel out of Manhattan — and straight into some dangerous new \"old\" territory."
+   },
+   {
+    "id": "tt11691774:5:2",
+    "title": "After You",
+    "season": 5,
+    "episode": 2,
+    "overview": "A look back at Lester's early days at the Arconia reveals how a young dreamer became a steadfast doorman — sacrificing his future to protect the residents from the building’s secrets."
+   },
+   {
+    "id": "tt11691774:5:3",
+    "title": "Rigor",
+    "season": 5,
+    "episode": 3,
+    "overview": "The trio stumbles upon a crucial piece of evidence... and promptly compromises it. With time running out, they scramble to solve the mystery before the police close in on them."
+   },
+   {
+    "id": "tt11691774:5:4",
+    "title": "Dirty Birds",
+    "season": 5,
+    "episode": 4,
+    "overview": "Snooping goes sideways when three billionaire suspects catch the trio and invite themselves over for an evening at Oliver’s."
+   },
+   {
+    "id": "tt11691774:5:5",
+    "title": "Tongue Tied",
+    "season": 5,
+    "episode": 5,
+    "overview": "Thwarted in their investigative podcast plans, Mabel and Oliver look for help from the Arconia support staff — as Charles dines with another suspect and gets caught up in “catching” more than he bargained for."
+   },
+   {
+    "id": "tt11691774:5:6",
+    "title": " Flatbrush",
+    "season": 5,
+    "episode": 6,
+    "overview": "The investigation takes Oliver and Loretta back to the streets of his childhood, where buried memories surface and secrets about Lester and Nicky’s widows emerge. Mabel and Charles follow leads after a break-in."
+   },
+   {
+    "id": "tt11691774:5:7",
+    "title": "Silver Alert",
+    "season": 5,
+    "episode": 7,
+    "overview": "The mayor warns the trio about the billionaires, sending them to investigate further at a villainous lair upstate — as Oliver boots it in an attempted escape."
+   },
+   {
+    "id": "tt11691774:5:8",
+    "title": "Cuckoo Chicks",
+    "season": 5,
+    "episode": 8,
+    "overview": "Mabel gathers a ragtag group to crash an exclusive ladies night."
+   },
+   {
+    "id": "tt11691774:5:9",
+    "title": "LESTR",
+    "season": 5,
+    "episode": 9,
+    "overview": "Told through the lens of one annoying robot who may hold the keys to more secrets than anyone realized — the Arconia throws one last party as the residents discover that a killer may still be in their building."
+   },
+   {
+    "id": "tt11691774:5:10",
+    "title": "The House Always Wins",
+    "season": 5,
+    "episode": 10,
+    "overview": "With the clock ticking, the trio doubles down to bring \"new\" and \"old\" forces together to bring down a killer — ending in one explosive showdown and the reveals they've been chasing all season."
+   },
+   {
+    "id": "tt11691774:6:1",
+    "title": "The Changing of the Guard",
+    "season": 6,
+    "episode": 1,
+    "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed – London – the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building…"
+   },
+   {
+    "id": "tt11691774:6:2",
+    "title": "The Girl with the Curls",
+    "season": 6,
+    "episode": 2,
+    "overview": "After a disturbing discovery and a disastrous prison visit, the trio dig deeper into Cinda Canning's final investigation. As clues pull them from the tabloids to a royal estate, the trio begin to question everything they thought they knew about the case… and realize they may not be the only ones searching for answers."
+   },
+   {
+    "id": "tt11691774:6:3",
+    "title": "The Hothouse Flower",
+    "season": 6,
+    "episode": 3,
+    "overview": "The trio trace a mysterious gift to the infamous House of Haxton. As they descend into London's distinctive world of fashion, they encounter a legendary British designer and a fresh trail of clues that suggest two murder cases may be more connected than they first believed."
+   },
+   {
+    "id": "tt11691774:6:4",
+    "title": "Doubles",
+    "season": 6,
+    "episode": 4,
+    "overview": "With Gemma's trial underway, Charles, Oliver, and Mabel race to uncover evidence that could free her. Their investigation draws them closer to an elite tennis star, where unlikely partnerships, public personas, and carefully choreographed relationships make it harder than ever to separate truth from performance on the grass courts."
+   },
+   {
+    "id": "tt11691774:6:5",
+    "title": "Forced Perspective",
+    "season": 6,
+    "episode": 5,
+    "overview": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder – but only at a steep price. Forced to think outside the box, Charles, Oliver, and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story… depending on the angle it's taken from."
+   },
+   {
+    "id": "tt11691774:6:6",
+    "title": "London Bridges",
+    "season": 6,
+    "episode": 6,
+    "overview": "As the pressure mounts around the investigation, the trio split up to pursue separate leads across London. Old grudges, complicated relationships, and long-held misconceptions come to the surface, forcing Charles, Oliver, and Mabel to go head-to-head – literally! – with family, foe, and a frightening new suspect."
+   },
+   {
+    "id": "tt11691774:6:7",
+    "title": "The Country House",
+    "season": 6,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt11691774:6:8",
+    "title": "Common as Muck",
+    "season": 6,
+    "episode": 8,
+    "overview": ""
+   },
+   {
+    "id": "tt11691774:6:9",
+    "title": "McKenzie Friends",
+    "season": 6,
+    "episode": 9,
+    "overview": ""
+   },
+   {
+    "id": "tt11691774:6:10",
+    "title": "A Knight to Remember",
+    "season": 6,
+    "episode": 10,
+    "overview": ""
+   }
+  ]
+ }
+}

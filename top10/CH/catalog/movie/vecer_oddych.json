@@ -68,6 +68,22 @@
    "runtime": "162 min"
   },
   {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "107 min"
+  },
+  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -85,22 +101,6 @@
     "Rodinný"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "107 min"
   },
   {
    "id": "tt18270542",
@@ -124,20 +124,22 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt0097958",
+   "id": "tt33071426",
    "type": "movie",
-   "name": "Schöne Bescherung",
-   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "name": "The Drama",
+   "poster": "https://images.justwatch.com/poster/346919906/s332/the-drama.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
-   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
+   "description": "Emma und Charlie sind bereit, ihre Beziehung offiziell zu machen: Ihre Hochzeit steht kurz bevor. Sie feilen an ihren Gelübden, der Termin für ein Test-Fotoshooting steht, die D-Jane ist gebucht. Alles läuft nach Plan. Bei einem letzten Probeessen mit der angehenden Trauzeugin und ihrem Ehemann lassen sie sich auf ein verhängnisvolles Spiel ein: Alle vier sollen die schlimmste Sache offenbaren, die sie in ihrem bisherigen Leben verbrochen haben. Emmas Beichte schockiert die Anwesenden – und löst eine Kette chaotischer Ereignisse aus. Obwohl Charlie versucht, Verständnis für Emmas Geständnis aufzubringen, steht die Beziehung kurz vor der Trauung plötzlich vor dem Aus. Doch was ist Emmas grosses Geheimnis?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
     "Komédia",
-    "Európsky"
+    "Krimi",
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "97 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt12003946",

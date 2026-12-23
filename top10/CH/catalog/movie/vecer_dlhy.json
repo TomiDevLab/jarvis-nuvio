@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "Die Odyssee",
-   "poster": "https://images.justwatch.com/poster/347235406/s332/die-odyssee.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/die-odyssee.jpg",
-   "description": "Nach dem epischen Sieg im Trojanischen Krieg tritt König Odysseus von Ithaka die lange Heimreise zu seiner Familie an. Mit seinen treuen Soldaten segelt er über das tückische Mittelmeer, wo wilde Stürme und göttlicher Zorn auf die Gefährten warten. Unterwegs muss sich die Mannschaft tödlichen Fallen, gewaltigen Naturgewalten und unbarmherzigen Fabelwesen stellen. Nur mit List und Ausdauer kämpft der Herrscher um das Überleben seiner Männer und die Rückkehr nach Hause.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Dune: Part Two",
@@ -33,6 +16,23 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "Die Odyssee",
+   "poster": "https://images.justwatch.com/poster/347235406/s332/die-odyssee.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/die-odyssee.jpg",
+   "description": "Nach dem epischen Sieg im Trojanischen Krieg tritt König Odysseus von Ithaka die lange Heimreise zu seiner Familie an. Mit seinen treuen Soldaten segelt er über das tückische Mittelmeer, wo wilde Stürme und göttlicher Zorn auf die Gefährten warten. Unterwegs muss sich die Mannschaft tödlichen Fallen, gewaltigen Naturgewalten und unbarmherzigen Fabelwesen stellen. Nur mit List und Ausdauer kämpft der Herrscher um das Überleben seiner Männer und die Rückkehr nach Hause.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
   },
   {
    "id": "tt2056785",
@@ -138,6 +138,23 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter und der Stein der Weisen",
+   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "152 min"
+  },
+  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Die Tribute von Panem - Catching Fire",
@@ -154,23 +171,6 @@
     "Sci-Fi"
    ],
    "runtime": "146 min"
-  },
-  {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter und der Stein der Weisen",
-   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "152 min"
   },
   {
    "id": "tt0314331",
@@ -222,23 +222,6 @@
     "Thriller"
    ],
    "runtime": "137 min"
-  },
-  {
-   "id": "tt21357150",
-   "type": "movie",
-   "name": "Avengers: Doomsday",
-   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
-   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "152 min"
   }
  ]
 }

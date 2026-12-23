@@ -87,23 +87,6 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt17543592",
    "type": "series",
    "name": "Will Trent",
@@ -119,6 +102,23 @@
     "Dráma"
    ],
    "runtime": "42 min"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt31710249",
@@ -200,29 +200,13 @@
    "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
    "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
     "Krimi",
     "Dráma"
    ],
    "runtime": "41 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
-   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt1442437",
@@ -242,21 +226,38 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt22091076",
+   "id": "tt27846061",
    "type": "series",
-   "name": "High Potential",
-   "poster": "https://images.justwatch.com/poster/320265698/s332/high-potential.jpg",
+   "name": "Ludwig",
+   "poster": "https://images.justwatch.com/poster/335067612/s332/ludwig.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/337872730/s1920/high-potential.jpg",
-   "description": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+   "background": "https://images.justwatch.com/backdrop/348760910/s1920/ludwig.jpg",
+   "description": "Als John 'Ludwig' Taylors identischer Zwillingsbruder James spurlos verschwindet, übernimmt John dessen Identität, um seinen Aufenthaltsort zu ermitteln. John hat nie geheiratet, nie eine Familie gegründet und ist selten über seine eigene Haustür hinausgegangen. Ohne Computer, Mobiltelefon oder sogar einen Fernseher lebt er in ruhiger Zurückgezogenheit und entwirft unter dem Pseudonym 'Ludwig' Rätsel für seinen Lebensunterhalt. Doch in die Fußstapfen seines Zwillings zu treten, ist eine Sache – wenn dieser Zwilling jedoch ein erfolgreicher DCI ist, der das geschäftige Major-Crimes-Team in Cambridge leitet, sind die Einsätze viel höher. John mag ein Meister aller kryptischen Dinge sein, aber kann er das größte Rätsel seines Lebens lösen?",
    "releaseInfo": "2024",
-   "imdbRating": 7.6,
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "43 min"
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
+   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
   }
  ]
 }

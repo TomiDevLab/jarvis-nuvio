@@ -84,7 +84,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt37433759",
@@ -105,6 +105,21 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
+   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
+   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "59 min"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -120,21 +135,6 @@
     "Sci-Fi"
    ],
    "runtime": "54 min"
-  },
-  {
-   "id": "tt21097264",
-   "type": "series",
-   "name": "East of Eden",
-   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
-   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "59 min"
   },
   {
    "id": "tt36475261",
@@ -189,21 +189,22 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt23148340",
+   "id": "tt33332385",
    "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 8,
    "genres": [
+    "Komédia",
     "Dráma",
     "Horor",
     "Thriller"
    ],
-   "runtime": "50 min"
+   "runtime": "38 min"
   },
   {
    "id": "tt31038430",
@@ -222,21 +223,21 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt36786185",
+   "id": "tt37196475",
    "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600966/s332/the-altruists.jpg",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 7.2,
    "genres": [
+    "Komédia",
     "Krimi",
-    "Dráma",
-    "Romantický"
+    "Dráma"
    ],
-   "runtime": "56 min"
+   "runtime": "41 min"
   }
  ]
 }

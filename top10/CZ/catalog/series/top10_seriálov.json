@@ -139,39 +139,38 @@
    "runtime": "40 min"
   },
   {
-   "id": "tt39943756",
+   "id": "tt0426761",
    "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "name": "Navy SEALS - BUDS Class 234",
+   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Loïs nastupuje na Belrose spolu se svou životní láskou Maxem. Lane, autor Campus Drivers, nejpopulárnější aplikace na univerzitě, je známý svým nevázaným životem. Jejich cesty se nikdy neměly zkřížit, jenže některá setkání vše mění a znovu otevírají staré rány. A když se nečekaně objeví láska, nic už není jisté.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "releaseInfo": "2000",
+   "imdbRating": 8.4,
    "genres": [
-    "Dráma",
-    "Romantický"
+    "Akčný",
+    "Dokumentárny"
    ],
-   "runtime": "40 min"
+   "runtime": "47 min"
   },
   {
-   "id": "tt12324366",
+   "id": "tt1520211",
    "type": "series",
-   "name": "Percy Jackson a Olympané",
-   "poster": "https://images.justwatch.com/poster/310326216/s332/percy-jackson-and-the-olympians.jpg",
+   "name": "Živí mrtví",
+   "poster": "https://images.justwatch.com/poster/304828767/s332/zivi-mrtvi.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/percy-jackson-and-the-olympians.jpg",
-   "description": "Percy Jackson se vydává na nebezpečnou výpravu. Na své cestě napříč Amerikou musí přemoct netvory a přechytračit bohy, aby přinesl zpět Diův blesk a zabránil vypuknutí války. S pomocí svých druhů Annabeth a Grovera se Percy při svém putování přiblíží odpovědím na palčivé otázky: jak zapadnout do světa, kde se cítí nesvůj, a zjistit, kým je mu souzeno se stát.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/zivi-mrtvi.jpg",
+   "description": "Příběh o následcích apokalypsy, která změnila lidi na zombie a sleduje příběh skupinky lidí, kteří přežili a cestují napříč USA a snaží se najít si nový domov, bez hord zombie. Skupinu vede Rick Grimes, který byl ve starém světě policejním důstojníkem. Čím více je jejich situace bezútěšnější, tím víc jejich vůle přežít nutí dělat skoro cokoliv, aby zůstali naživu.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
    "genres": [
     "Akčný",
     "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "41 min"
+   "runtime": "46 min"
   }
  ]
 }

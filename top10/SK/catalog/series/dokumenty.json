@@ -175,29 +175,11 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
    "releaseInfo": "2026",
-   "imdbRating": 4.5,
+   "imdbRating": 4.6,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "62 min"
-  },
-  {
-   "id": "tt3455408",
-   "type": "series",
-   "name": "The Curse of Oak Island",
-   "poster": "https://images.justwatch.com/poster/350741912/s332/the-curse-of-oak-island.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253628078/s1920/the-curse-of-oak-island.jpg",
-   "description": "Kúsok pri pobreží Nového Škótska leží malý ostrovček zahalený tajomstvom. Na začiatku 18. storočia si tam ľudia v noci všimli zvláštnych svetiel a človek, ktorý bol vyslaný, aby to preskúmal, zmizol. Potom ale na ostrov doplávali dve deti, ktoré tu našli čudnú prepadlinu. Tento objav začal pátranie, ktoré trvá až do dnešných dní a zúčastnili sa ho aj takí, ako Franklin D. Roosevelt alebo John Wayne. Čo sa skrýva pod povrchom ostrova Oak? Je to pirátsky poklad alebo horda Vikingov? Starodávna pevnosť Fort Knox alebo stratený biblický poklad ako je Archa zmluvy? Nikto nevie a každý, kto sa to snažil zistiť, narazil na nečakané problémy - nástražné výbušniny. Niekto si dal veľkú prácu skryť to, čo tam je, pretože akonáhle začnete kopať, dieru zaplaví morská voda z umelo vytvorených podzemných kanálov.",
-   "releaseInfo": "2014",
-   "imdbRating": 6.8,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Thriller",
-    "Reality"
-   ],
-   "runtime": "44 min"
   },
   {
    "id": "tt0386950",
@@ -218,21 +200,38 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt45390981",
+   "id": "tt35435624",
    "type": "series",
-   "name": "The Wargame",
-   "poster": "https://images.justwatch.com/poster/354926431/s332/the-wargame.jpg",
+   "name": "Surviving Black Hawk Down",
+   "poster": "https://images.justwatch.com/poster/326074367/s332/surviving-black-hawk-down.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348061765/s1920/the-wargame.jpg",
-   "description": "Skupina vysokopostavených politikov, vojenských veliteľov a spravodajských expertov sa zapája do simulácie ruského útoku na britské územie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/324138245/s1920/surviving-black-hawk-down.jpg",
+   "description": "Documents the real 1993 Battle of Mogadishu through firsthand accounts from U.S. soldiers and Somali civilians, detailing the mission to capture warlord Aidid and the downing of two helicopters.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.4,
    "genres": [
     "Dokumentárny",
-    "Dráma",
+    "Historický",
     "Vojnový"
    ],
-   "runtime": "46 min"
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt10541088",
+   "type": "series",
+   "name": "Clarksonova farma",
+   "poster": "https://images.justwatch.com/poster/247276200/s332/clarksons-farm.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304788881/s1920/clarksons-farm.jpg",
+   "description": "Sledujte Jeremyho Clarksona počas toho, ako sa vydáva na svoje najnovšie dobrodružstvo - farmárčenie. Muž, ktorý pri niekoľkých príležitostiach tvrdil, že je alergický na akúkoľvek manuálnu prácu, sa rozhodne pustiť do tej najnáročnejšej práce, ktorá existuje. Čo by sa asi tak mohlo pokaziť?",
+   "releaseInfo": "2021",
+   "imdbRating": 9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "48 min"
   }
  ]
 }

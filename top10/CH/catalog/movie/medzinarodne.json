@@ -155,6 +155,23 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt4024814",
+   "type": "movie",
+   "name": "Fucking Berlin",
+   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
+   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
+   "releaseInfo": "2016",
+   "imdbRating": 5.2,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "94 min"
+  },
+  {
    "id": "tt1748179",
    "type": "movie",
    "name": "Red Lights",
@@ -211,24 +228,6 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt0381061",
-   "type": "movie",
-   "name": "James Bond 007 - Casino Royale",
-   "poster": "https://images.justwatch.com/poster/39421213/s332/James-Bond-007-Casino-Royale.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344704101/s1920/James-Bond-007-Casino-Royale.jpg",
-   "description": "Sein erster Auftrag, nachdem er die Lizenz zum Töten erhalten hat, führt den MI6-Agenten James Bond nach Madagaskar, wo er auf den Terroristen Mollaka angesetzt wird. Zwar verläuft nicht alles nach Plan, doch als Bond auf eigene Faust weiter ermittelt, kommt er auf die Spur von Le Chiffre, dem Bankier einer weltweit operierenden Terror-Organisation. Dieser plant, das Vermögen seiner Organisation durch ein illegales Pokerspiel im „Casino Royale“ in Montenegro um ein Vielfaches zu erhöhen, wofür natürlich auch ein hoher Einsatz nötig ist. Der MI6 sieht daher die Chance, die Terroristen in den finanziellen Ruin zu treiben und beauftragt James Bond, die Pläne von Le Chiffre zunichte zu machen.",
-   "releaseInfo": "2006",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "144 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Drei Haselnüsse für Aschenbrödel",
@@ -248,21 +247,22 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt2402927",
+   "id": "tt0381061",
    "type": "movie",
-   "name": "Carol",
-   "poster": "https://images.justwatch.com/poster/818601/s332/Carol.jpg",
+   "name": "James Bond 007 - Casino Royale",
+   "poster": "https://images.justwatch.com/poster/39421213/s332/James-Bond-007-Casino-Royale.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340590540/s1920/Carol.jpg",
-   "description": "Therese träumt von einem Job als Setdesignerin beim Theater, doch stattdessen ist sie mit Richard zusammen, den sie eigentlich gar nicht liebt. So schlägt sie sich durchs New York der 1950er Jahre und versucht, sich mit einem Job in einem Kaufhaus über Wasser zu halten. Eines Tages trifft sie Carol, die Therese sogleich ihre Adresse gibt, damit ihre Einkäufe dorthin geliefert werden können. Aus einem Impuls heraus schickt Therese Carol eine Karte zu Weihnachten, auf die sie wider Erwarten eine Antwort erhält. Verbunden durch das Gefühl der Einsamkeit, beginnen die beiden Frauen immer mehr Zeit miteinander zu verbringen. Dabei entwickelt Therese starke Gefühle für Carol – sehr zum Missfallen von Carols Mann Harge. Dieser droht, seiner Frau das Sorgerecht für die gemeinsame Tochter zu entziehen. Alles, was er dazu braucht, sind handfeste Beweise für die geheime Liebschaft der Frauen. Harge zieht alle Register und engagiert einen Privatdetektiv, den er auf Therese und Carol ansetzt.",
-   "releaseInfo": "2015",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/344704101/s1920/James-Bond-007-Casino-Royale.jpg",
+   "description": "Sein erster Auftrag, nachdem er die Lizenz zum Töten erhalten hat, führt den MI6-Agenten James Bond nach Madagaskar, wo er auf den Terroristen Mollaka angesetzt wird. Zwar verläuft nicht alles nach Plan, doch als Bond auf eigene Faust weiter ermittelt, kommt er auf die Spur von Le Chiffre, dem Bankier einer weltweit operierenden Terror-Organisation. Dieser plant, das Vermögen seiner Organisation durch ein illegales Pokerspiel im „Casino Royale“ in Montenegro um ein Vielfaches zu erhöhen, wofür natürlich auch ein hoher Einsatz nötig ist. Der MI6 sieht daher die Chance, die Terroristen in den finanziellen Ruin zu treiben und beauftragt James Bond, die Pläne von Le Chiffre zunichte zu machen.",
+   "releaseInfo": "2006",
+   "imdbRating": 8,
    "genres": [
-    "Dráma",
-    "Romantický",
+    "Akčný",
+    "Krimi",
+    "Thriller",
     "Európsky"
    ],
-   "runtime": "118 min"
+   "runtime": "144 min"
   }
  ]
 }

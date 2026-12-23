@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "id": "tt27846061",
+  "type": "series",
+  "name": "Ludwig",
+  "poster": "https://images.justwatch.com/poster/335067612/s332/ludwig.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/348760910/s1920/ludwig.jpg",
+  "description": "Als John 'Ludwig' Taylors identischer Zwillingsbruder James spurlos verschwindet, übernimmt John dessen Identität, um seinen Aufenthaltsort zu ermitteln. John hat nie geheiratet, nie eine Familie gegründet und ist selten über seine eigene Haustür hinausgegangen. Ohne Computer, Mobiltelefon oder sogar einen Fernseher lebt er in ruhiger Zurückgezogenheit und entwirft unter dem Pseudonym 'Ludwig' Rätsel für seinen Lebensunterhalt. Doch in die Fußstapfen seines Zwillings zu treten, ist eine Sache – wenn dieser Zwilling jedoch ein erfolgreicher DCI ist, der das geschäftige Major-Crimes-Team in Cambridge leitet, sind die Einsätze viel höher. John mag ein Meister aller kryptischen Dinge sein, aber kann er das größte Rätsel seines Lebens lösen?",
+  "releaseInfo": "2024",
+  "imdbRating": 8.1,
+  "genres": [
+   "Komédia",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "57 min",
+  "videos": [
+   {
+    "id": "tt27846061:1:1",
+    "title": "Ein Hilferuf aus Cambridge",
+    "season": 1,
+    "episode": 1,
+    "overview": "Das einsame Leben eines Rätselerfinders gerät durcheinander, als sein Zwillingsbruder verschwindet."
+   },
+   {
+    "id": "tt27846061:1:2",
+    "title": "Wo steckt Peter Williams?",
+    "season": 1,
+    "episode": 2,
+    "overview": "Während eines Teambuilding-Seminars verschwindet ein Mann"
+   },
+   {
+    "id": "tt27846061:1:3",
+    "title": "Stadtführung mit Todesfolge",
+    "season": 1,
+    "episode": 3,
+    "overview": "Ein Mord in einer Kirche"
+   },
+   {
+    "id": "tt27846061:1:4",
+    "title": "Das Baustellen-Rückwärts-Schachmatt",
+    "season": 1,
+    "episode": 4,
+    "overview": "Sturz von einem Baugerüst"
+   },
+   {
+    "id": "tt27846061:1:5",
+    "title": "Mord von Geisterhand",
+    "season": 1,
+    "episode": 5,
+    "overview": "Der Schuldirektor liegt tot in einem verschlossenen Raum"
+   },
+   {
+    "id": "tt27846061:1:6",
+    "title": "Lucy, das blutige Messer und eine Leiche",
+    "season": 1,
+    "episode": 6,
+    "overview": "John muss die Unschuld von Lucy beweisen"
+   },
+   {
+    "id": "tt27846061:2:1",
+    "title": "Episode 1",
+    "season": 2,
+    "episode": 1,
+    "overview": "An unusual double confession at the theatre sees John take centre stage, where he must prove who didn’t commit the crime."
+   },
+   {
+    "id": "tt27846061:2:2",
+    "title": "Episode 2",
+    "season": 2,
+    "episode": 2,
+    "overview": "When a ceilidh is cut short by an unwelcome guest, John is left in a spin. Ironically, a murder witnessed by an entire wedding party proves to be quite the puzzle."
+   },
+   {
+    "id": "tt27846061:2:3",
+    "title": "Episode 3",
+    "season": 2,
+    "episode": 3,
+    "overview": "Trying to gather intel for Lucy’s interview, John gets sidetracked by the murder of an influencer in the heart of Cambridge. The Taylors soon spot a sinister pattern in their theory."
+   },
+   {
+    "id": "tt27846061:2:4",
+    "title": "Episode 4",
+    "season": 2,
+    "episode": 4,
+    "overview": "John is snookered by Cambridge’s latest murder, and an unexpected phone call tests his patience even further. A daunting afternoon awaits Lucy. Will she crumble under pressure?"
+   },
+   {
+    "id": "tt27846061:2:5",
+    "title": "Episode 5",
+    "season": 2,
+    "episode": 5,
+    "overview": "When a sushi bar turns into a crime scene, an unlikely witness helps John in both of his investigations. Russell takes matters into his own hands."
+   },
+   {
+    "id": "tt27846061:2:6",
+    "title": "Episode 6",
+    "season": 2,
+    "episode": 6,
+    "overview": "With a death that strikes close to home, all avenues point to one suspect. Has Kemper made a wrong move, and will Ludwig ensure that justice is served?"
+   }
+  ]
+ }
+}

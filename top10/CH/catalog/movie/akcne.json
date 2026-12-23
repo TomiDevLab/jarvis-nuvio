@@ -52,23 +52,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Die Tribute von Panem - The Hunger Games",
-   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
    "id": "tt15239678",
    "type": "movie",
    "name": "Dune: Part Two",
@@ -86,6 +69,23 @@
    "runtime": "167 min"
   },
   {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Die Tribute von Panem - The Hunger Games",
+   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Das Ende der Sterne",
@@ -101,7 +101,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "118 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt7526136",
@@ -195,24 +195,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt1951264",
-   "type": "movie",
-   "name": "Die Tribute von Panem - Catching Fire",
-   "poster": "https://images.justwatch.com/poster/177992998/s332/Die-Tribute-von-Panem-Catching-Fire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335344995/s1920/Die-Tribute-von-Panem-Catching-Fire.jpg",
-   "description": "Katniss Everdeen hat nach den Ereignissen des ersten Teils den Zorn von Präsident Snow auf sich gezogen. Um sie endgültig auszuschalten wird sie gemeinsam mit Peeta Mellark anlässlich der 75. Hungerspiele (auch Quarter Quell genannt) gezwungen, abermals gegeneinander anzutreten. Sie müssen dabei gegen andere ehemalige Gewinner der Hungerspiele um ihr Überleben kämpfen. Katniss weiß, dass diesmal nicht nur ihr Leben, sondern auch die Sicherheit ihrer Familie auf dem Spiel steht, denn eine erneute Blamage wird Präsident Snow nicht dulden. Auch außerhalb der Arena hat Katniss Aufbegehren gegen die blutigen Regeln dieses Turniers Wirkung gezeigt. Immer mehr Menschen verweigern sich den Befehlen der totalitären Regierung und erblicken in Katniss das Symbol ihres gemeinsamen Widerstandes. Der Keim der Revolution ist gesät und Katniss’ Mocking Jay ist ihr gemeinsames Erkennungszeichen.",
-   "releaseInfo": "2013",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "146 min"
-  },
-  {
    "id": "tt28996126",
    "type": "movie",
    "name": "Nobody 2",
@@ -231,20 +213,22 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt10545296",
+   "id": "tt1951264",
    "type": "movie",
-   "name": "Die Tribute von Panem - The Ballad of Songbirds and Snakes",
-   "poster": "https://images.justwatch.com/poster/310035179/s332/The-Hunger-Games-The-Ballad-of-Songbirds-and-Snakes.jpg",
+   "name": "Die Tribute von Panem - Catching Fire",
+   "poster": "https://images.justwatch.com/poster/177992998/s332/Die-Tribute-von-Panem-Catching-Fire.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305251909/s1920/The-Hunger-Games-The-Ballad-of-Songbirds-and-Snakes.jpg",
-   "description": "Jahre bevor er der tyrannische Präsident von Panem werden würde, ist der 18-jährige Coriolanus Snow die letzte Hoffnung für seine verblassende Abstammung, eine einst stolze Familie, die in einem Nachkriegskapitol in Ungnade gefallen ist. Da die 10. jährlichen Hungerspiele immer näher rücken, ist der junge Snow alarmiert, als er als Mentor für Lucy Gray Baird eingesetzt wird, die Mädchenehrung aus dem verarmten Distrikt 12. Aber nachdem Lucy Gray die ganze Aufmerksamkeit von Panem auf sich gezogen hat, indem sie während der Erntezeremonie trotzig singt, glaubt Snow, dass er in der Lage sein könnte, die Chancen zu ihren Gunsten zu wenden. Snow und Lucy vereinen ihren Instinkt für Selbstdarstellung und ihr neu entdecktes politisches Geschick. Ihr Überlebensrennen gegen die Zeit beginnt, um letztendlich zu enthüllen, wer ein Singvogel und wer eine Schlange ist.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/335344995/s1920/Die-Tribute-von-Panem-Catching-Fire.jpg",
+   "description": "Katniss Everdeen hat nach den Ereignissen des ersten Teils den Zorn von Präsident Snow auf sich gezogen. Um sie endgültig auszuschalten wird sie gemeinsam mit Peeta Mellark anlässlich der 75. Hungerspiele (auch Quarter Quell genannt) gezwungen, abermals gegeneinander anzutreten. Sie müssen dabei gegen andere ehemalige Gewinner der Hungerspiele um ihr Überleben kämpfen. Katniss weiß, dass diesmal nicht nur ihr Leben, sondern auch die Sicherheit ihrer Familie auf dem Spiel steht, denn eine erneute Blamage wird Präsident Snow nicht dulden. Auch außerhalb der Arena hat Katniss Aufbegehren gegen die blutigen Regeln dieses Turniers Wirkung gezeigt. Immer mehr Menschen verweigern sich den Befehlen der totalitären Regierung und erblicken in Katniss das Symbol ihres gemeinsamen Widerstandes. Der Keim der Revolution ist gesät und Katniss’ Mocking Jay ist ihr gemeinsames Erkennungszeichen.",
+   "releaseInfo": "2013",
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
+    "Thriller",
+    "Romantický",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "146 min"
   },
   {
    "id": "tt31378509",
@@ -263,6 +247,23 @@
     "Sci-Fi"
    ],
    "runtime": "150 min"
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
+   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "152 min"
   }
  ]
 }

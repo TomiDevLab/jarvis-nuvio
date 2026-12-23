@@ -17,21 +17,38 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt37022512",
+   "id": "tt26743760",
    "type": "series",
-   "name": "The Other Bennet Sister",
-   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "name": "Kusuriya no hitorigoto",
+   "poster": "https://images.justwatch.com/poster/353462385/s332/the-apothecary-diaries.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
-   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/330893103/s1920/the-apothecary-diaries.jpg",
+   "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.6,
    "genres": [
-    "Komédia",
+    "Animovaný",
+    "Dráma",
+    "Historický",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt0330251",
+   "type": "series",
+   "name": "Láska je láska",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
+   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
+   "genres": [
     "Dráma",
     "Romantický"
    ],
-   "runtime": "30 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt0898266",
@@ -67,22 +84,6 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt0330251",
-   "type": "series",
-   "name": "Láska je láska",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
-   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt33546863",
    "type": "series",
    "name": "Off Campus",
@@ -100,6 +101,24 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt39443954",
+   "type": "series",
+   "name": "The Grim Lover",
+   "poster": "https://images.justwatch.com/poster/358337942/s332/the-grim-lover.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358337946/s1920/the-grim-lover.jpg",
+   "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "59 min"
+  },
+  {
    "id": "tt26933824",
    "type": "series",
    "name": "Nobody Wants This",
@@ -115,6 +134,22 @@
     "Romantický"
    ],
    "runtime": "27 min"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt1567432",
@@ -137,40 +172,6 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
-   "id": "tt39443954",
-   "type": "series",
-   "name": "The Grim Lover",
-   "poster": "https://images.justwatch.com/poster/358337942/s332/the-grim-lover.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358337946/s1920/the-grim-lover.jpg",
-   "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "68 min"
-  },
-  {
    "id": "tt13366604",
    "type": "series",
    "name": "Čisto platonicky",
@@ -185,6 +186,22 @@
     "Romantický"
    ],
    "runtime": "31 min"
+  },
+  {
+   "id": "tt39943756",
+   "type": "series",
+   "name": "Campus Drivers",
+   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
+   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "40 min"
   },
   {
    "id": "tt41939482",
@@ -203,22 +220,6 @@
     "Romantický"
    ],
    "runtime": "72 min"
-  },
-  {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "40 min"
   }
  ]
 }

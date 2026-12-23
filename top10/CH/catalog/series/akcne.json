@@ -70,7 +70,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt16358384",
@@ -142,6 +142,25 @@
    "runtime": "48 min"
   },
   {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson: Die Serie",
+   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
+   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "41 min"
+  },
+  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -161,15 +180,14 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt12324366",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Percy Jackson: Die Serie",
-   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
-   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
    "genres": [
     "Akčný",
     "Dráma",
@@ -177,7 +195,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "41 min"
+   "runtime": "70 min"
   },
   {
    "id": "tt2531336",
@@ -231,39 +249,22 @@
    "runtime": "56 min"
   },
   {
-   "id": "tt13875494",
+   "id": "tt0944947",
    "type": "series",
-   "name": "Tracker",
-   "poster": "https://images.justwatch.com/poster/347285258/s332/tracker.jpg",
+   "name": "Game of Thrones",
+   "poster": "https://images.justwatch.com/poster/178560851/s332/Game-of-Thrones.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/311327471/s1920/tracker.jpg",
-   "description": "Colter Shaw reist in seinem Old-School-Wohnmobil durch das Land, um der Polizei und Privatleuten bei der Aufklärung von Verbrechen und der Suche nach vermissten Personen zu helfen, bis sein neuester Fall alles verändert.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "41 min"
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
-   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "releaseInfo": "2026",
+   "background": "https://images.justwatch.com/backdrop/10043150/s1920/Game-of-Thrones.jpg",
+   "description": "Die Handlung ist in einer fiktiven Welt angesiedelt und spielt auf den Kontinenten Westeros, den Sieben Königreichen sowie im Gebiet der \"Mauer\" und jenseits davon im Norden und Essos. In dieser Welt ist die Länge der Sommer und Winter unvorhersehbar und variabel; eine Jahreszeit kann Jahre oder sogar Jahrzehnte dauern. Der Handlungsort auf dem Kontinent Westeros in den Sieben Königreichen ähnelt dabei stark dem mittelalterlichen Europa. Die Geschichte spielt am Ende eines langen Sommers und wird in drei Handlungssträngen weitgehend parallel erzählt. In den Sieben Königreichen bauen sich zwischen den mächtigsten Adelshäusern des Reiches Spannungen auf, die schließlich zum offenen Thronkampf führen. Gleichzeitig droht der Wintereinbruch und es zeichnet sich eine Gefahr durch eine fremde Rasse im hohen Norden von Westeros ab.",
+   "releaseInfo": "2011",
+   "imdbRating": 9.2,
    "genres": [
     "Akčný",
     "Dráma",
     "Fantasy",
-    "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "65 min"
+   "runtime": "58 min"
   }
  ]
 }

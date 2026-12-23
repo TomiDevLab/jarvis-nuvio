@@ -58,6 +58,23 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
+   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
+   "releaseInfo": "1990",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -74,23 +91,6 @@
     "Rodinný"
    ],
    "runtime": "18 min"
-  },
-  {
-   "id": "tt1094229",
-   "type": "series",
-   "name": "Heartland",
-   "poster": "https://images.justwatch.com/poster/320936279/s332/heartland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308834578/s1920/heartland.jpg",
-   "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times.",
-   "releaseInfo": "2007",
-   "imdbRating": 8.4,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "44 min"
   },
   {
    "id": "tt0165598",
@@ -185,23 +185,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "The Amazing Race",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
-   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt2580046",
    "type": "series",
    "name": "Čarovná lienka a čierny kocúr",
@@ -220,6 +203,23 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt0285335",
+   "type": "series",
+   "name": "The Amazing Race",
+   "poster": "https://images.justwatch.com/poster/327082458/s332/the-amazing-race.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/123541476/s1920/the-amazing-race.jpg",
+   "description": "Multiple teams race around the globe for $1,000,000 to 'amazing' locations.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.8,
+   "genres": [
+    "Rodinný",
+    "Športový",
+    "Reality"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt1442464",

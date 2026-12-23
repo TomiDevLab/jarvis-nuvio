@@ -35,23 +35,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt31193180",
-   "type": "movie",
-   "name": "Blood & Sinners",
-   "poster": "https://images.justwatch.com/poster/331456487/s332/sinners.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/sinners.jpg",
-   "description": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "137 min"
-  },
-  {
    "id": "tt26657236",
    "type": "movie",
    "name": "Backrooms",
@@ -67,6 +50,23 @@
     "Sci-Fi"
    ],
    "runtime": "111 min"
+  },
+  {
+   "id": "tt31193180",
+   "type": "movie",
+   "name": "Blood & Sinners",
+   "poster": "https://images.justwatch.com/poster/331456487/s332/sinners.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330106035/s1920/sinners.jpg",
+   "description": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "137 min"
   },
   {
    "id": "tt5040012",
@@ -138,23 +138,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt32358390",
-   "type": "movie",
-   "name": "The Cycle - Die Wiederkehr",
-   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
-   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Krimi",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt9619824",
    "type": "movie",
    "name": "Final Destination 6: Bloodlines",
@@ -170,6 +153,23 @@
     "Thriller"
    ],
    "runtime": "110 min"
+  },
+  {
+   "id": "tt32358390",
+   "type": "movie",
+   "name": "The Cycle - Die Wiederkehr",
+   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
+   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Krimi",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt36586020",
@@ -221,25 +221,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt3986820",
-   "type": "movie",
-   "name": "The Endless",
-   "poster": "https://images.justwatch.com/poster/304841538/s332/The-Endless.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331804375/s1920/The-Endless.jpg",
-   "description": "Justin Smith und seinem jüngeren Bruder Aaron ist es vor mittlerweile 10 Jahren gelungen, einem religiösen Kult zu entkommen, in dem sie ursprünglich aufgewachsen sind. Eines Tages finden sie aber plötzlich ein Videoband in ihrer Post, das ihre Vergangenheit schlagartig zurückholt. Prompt machen sie sich auf den Weg in ihre alte Heimat im südkalifornischen Hinterland. Dort angekommen werden sie überraschend herzlich empfangen. Doch schon wenig später werden die Zeichen eindeutiger, dass an dem Ort einiges nicht stimmt. Die Zeit scheint an dem Ort spurlos vorübergegangen zu sein, denn keiner ist gealtert und die Natur macht auf seltsame Weise auf sich aufmerksam. Langsam kommen die beiden Brüder dem Grund auf die Spur, doch was sie dann erwartet, hätten selbst sie niemals für möglich gehalten…",
-   "releaseInfo": "2017",
-   "imdbRating": 6.5,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt15791034",
    "type": "movie",
    "name": "Barbarian",
@@ -254,6 +235,23 @@
     "Thriller"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt8036976",
+   "type": "movie",
+   "name": "Send Help",
+   "poster": "https://images.justwatch.com/poster/347285192/s332/send-help.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/336857109/s1920/send-help.jpg",
+   "description": "Linda Liddle zählt zu den Angestellten, die im Unternehmen (nicht unbedingt freiwillig) unter dem Radar fliegt und deshalb kaum Beachtung findet. Ihr Alltag ändert sich jedoch von einem Moment auf den anderen, als sie gemeinsam mit ihrem Vorgesetzten Bradley Preston nach einem Flugzeugabsturz auf einer einsamen Insel strandet. Als einzige Überlebende stehen die beiden nun vor der Herausforderung, sich in dieser unwirtlichen Umgebung nicht nur zurechtzufinden, sondern den Überlebenskampf sicher für sich zu entscheiden. Früh treten die alten beruflichen Spannungen und unausgefochtene Konflikte an die Oberfläche, während die beiden gezwungen sind, zusammenzuarbeiten, um Nahrung, Schutz und einen Weg zur Rettung zu finden. Doch aus dem gemeinsamen Überlebenskampf entwickelt sich ein Spiel aus Kontrolle und Misstrauen, in dem keiner bereit ist, die Oberhand zu verlieren.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "113 min"
   }
  ]
 }

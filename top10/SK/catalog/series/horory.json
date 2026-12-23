@@ -72,6 +72,24 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt23148340",
    "type": "series",
    "name": "Crystal Lake",
@@ -89,22 +107,21 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt36303968",
    "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "name": "Furious",
+   "poster": "https://images.justwatch.com/poster/348297009/s332/posadnutost.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "background": "https://images.justwatch.com/backdrop/346726358/s1920/posadnutost.jpg",
+   "description": "Agentka FBI Alice Blacková pátra po záhadnej a vypočítavej sériovej vražedkyni. Obe kráčajú vlastnými cestami k spravodlivosti a ako sa ich životy začínajú prepletať, hranica medzi dobrom a zlom sa začína rozmazávať.",
    "releaseInfo": "2026",
-   "imdbRating": 8,
+   "imdbRating": 7.8,
    "genres": [
-    "Komédia",
+    "Krimi",
     "Dráma",
-    "Horor",
     "Thriller"
    ],
-   "runtime": "38 min"
+   "runtime": "52 min"
   },
   {
    "id": "tt10946316",
@@ -124,23 +141,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt0460681",
    "type": "series",
    "name": "Hrozba z temnoty",
@@ -158,6 +158,42 @@
     "Sci-Fi"
    ],
    "runtime": "45 min"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt3581920",
+   "type": "series",
+   "name": "Posledný z nás",
+   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
+   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
   },
   {
    "id": "tt39980704",
@@ -233,43 +269,6 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt0052520",
-   "type": "series",
-   "name": "Zóna súmraku",
-   "poster": "https://images.justwatch.com/poster/79970590/s332/zona-sumraku.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310086042/s1920/zona-sumraku.jpg",
-   "description": "Séria nesúvisiacich príbehov obsahujúcich drámu, psychologický thriller, fantáziu, sci-fi, napätie alebo hrôzu, často končiac strašidelným alebo neočakávaným zvratom.",
-   "releaseInfo": "1959",
-   "imdbRating": 9,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "28 min"
-  },
-  {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/american-horror-story.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/american-horror-story.jpg",
-   "description": "Rozmanité hrôzostrašné príbehy nás zavedú na doteraz nepoznané, tajomné či zakázané miesta a predstavia nám svojich výnimočných hrdinov. Navštívime strašidelný dom, ústav pre duševne chorých ale aj školu pre čarodejnice a iné desivé miesta.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
   }
  ]
 }

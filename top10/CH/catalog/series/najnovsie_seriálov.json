@@ -86,7 +86,7 @@
     "Dráma",
     "Thriller"
    ],
-   "runtime": "51 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt23112594",
@@ -122,23 +122,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
-  },
-  {
    "id": "tt31614143",
    "type": "series",
    "name": "The Murder of JonBenét Ramsey",
@@ -161,7 +144,7 @@
    "name": "Harry Potter and the Philosopher's Stone",
    "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
    "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
    "releaseInfo": "2026",
    "genres": [
@@ -171,7 +154,24 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "65 min"
+   "runtime": "70 min"
+  },
+  {
+   "id": "tt36786185",
+   "type": "series",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "56 min"
   },
   {
    "id": "tt33332385",
@@ -228,22 +228,21 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt23734948",
+   "id": "tt37196475",
    "type": "series",
-   "name": "The Pendragon Cycle: Rise of the Merlin",
-   "poster": "https://images.justwatch.com/poster/339887859/s332/the-pendragon-cycle-rise-of-the-merlin.jpg",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341368623/s1920/the-pendragon-cycle-rise-of-the-merlin.jpg",
-   "description": "Eine Nacherzählung der Artuslegende, die im römisch besetzten Britannien spielt, wo barbarische Invasoren drohen, die Insel zu erobern.",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 7.2,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Komédia",
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "64 min"
+   "runtime": "41 min"
   }
  ]
 }

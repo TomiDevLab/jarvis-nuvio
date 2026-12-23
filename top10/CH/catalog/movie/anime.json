@@ -58,6 +58,25 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "102 min"
+  },
+  {
    "id": "tt5311514",
    "type": "movie",
    "name": "Your Name.",
@@ -95,25 +114,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt14413964",
-   "type": "movie",
-   "name": "Steps: Die Stiefschwestern",
-   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
-   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt32565993",
    "type": "movie",
    "name": "Glennkill: Ein Schafskrimi",
@@ -131,26 +131,6 @@
     "Thriller"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt28650488",
-   "type": "movie",
-   "name": "Der Super Mario Galaxy Film",
-   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
-   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "98 min"
   },
   {
    "id": "tt4772188",
@@ -190,21 +170,24 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt0107688",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "name": "Der Super Mario Galaxy Film",
+   "poster": "https://images.justwatch.com/poster/343260410/s332/der-super-mario-galaxy-film.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/343768398/s1920/der-super-mario-galaxy-film.jpg",
+   "description": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.2,
    "genres": [
+    "Akčný",
     "Animovaný",
+    "Komédia",
     "Fantasy",
-    "Rodinný"
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "76 min"
+   "runtime": "98 min"
   },
   {
    "id": "tt0338348",
@@ -224,6 +207,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
    "id": "tt10499942",
    "type": "movie",
    "name": "Memorable (2019)",
@@ -239,25 +239,6 @@
     "Rodinný"
    ],
    "runtime": "12 min"
-  },
-  {
-   "id": "tt1430607",
-   "type": "movie",
-   "name": "Arthur Weihnachtsmann",
-   "poster": "https://images.justwatch.com/poster/285419277/s332/Arthur-Weihnachtsmann.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346563910/s1920/Arthur-Weihnachtsmann.jpg",
-   "description": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.1,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt0094625",
@@ -278,6 +259,25 @@
     "Sci-Fi"
    ],
    "runtime": "125 min"
+  },
+  {
+   "id": "tt1430607",
+   "type": "movie",
+   "name": "Arthur Weihnachtsmann",
+   "poster": "https://images.justwatch.com/poster/285419277/s332/Arthur-Weihnachtsmann.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346563910/s1920/Arthur-Weihnachtsmann.jpg",
+   "description": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.1,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "97 min"
   }
  ]
 }

@@ -156,6 +156,23 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt4024814",
+   "type": "movie",
+   "name": "Fucking Berlin",
+   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
+   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
+   "releaseInfo": "2016",
+   "imdbRating": 5.2,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0089907",
    "type": "movie",
    "name": "Verdammt, die Zombies kommen",
@@ -225,22 +242,6 @@
     "Rodinný"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt2866360",
-   "type": "movie",
-   "name": "Coherence",
-   "poster": "https://images.justwatch.com/poster/138269604/s332/Coherence.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333173698/s1920/Coherence.jpg",
-   "description": "Eines Abends, nachdem ein ungewöhnlich hell leuchtender Komet an der Erde vorbeigeflogen ist, sitzen acht Freunde gemeinsam beim Dinner. Schon bald kreisen die Gespräche um das außergewöhnliche Naturschauspiel, als plötzlich der Strom ausfällt. Schlagartig kippt die gemütliche Stimmung in unruhige Besorgnis und die Partygesellschaft bemerkt, dass auch alle anderen Nachbarhäuser dunkel sind – bis auf ein einziges Gebäude, das hell erleuchtet ist. Die Gruppe begibt sich daraufhin auf die Straße und nähert sich dem Anwesen. Schon auf dem Weg dahin ereignen sich unerklärliche Vorkommnisse. In dem Haus entdecken die Freunde schließlich eine mysteriöse Metallbox – und immer mehr scheinen ihre Wahrnehmung und ihr Bewusstsein gestört zu werden und ihre Realität aus den Fugen zu geraten…",
-   "releaseInfo": "2014",
-   "imdbRating": 7.1,
-   "genres": [
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "89 min"
   }
  ]
 }

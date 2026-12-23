@@ -53,41 +53,6 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt0047673",
-   "type": "movie",
-   "name": "Biele Vianoce",
-   "poster": "https://images.justwatch.com/poster/8671419/s332/white-christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8671407/s1920/white-christmas.jpg",
-   "description": "Dvojica úspešných tenoristov a spevákov sa romanticky zapletie s dvoma sestrami - speváčkami. A tak sa na Vianoce ocitnú vo Vermonte bez snehu a vyťahujú svojho veliteľa zo slepej uličky.",
-   "releaseInfo": "1954",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Hudobný",
-    "Romantický"
-   ],
-   "runtime": "120 min"
-  },
-  {
-   "id": "tt33071426",
-   "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Hry o život: Skúška ohňom",
@@ -125,6 +90,24 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -142,22 +125,39 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0319343",
+   "id": "tt24950660",
    "type": "movie",
-   "name": "Vianočný škriatok",
-   "poster": "https://images.justwatch.com/poster/301531135/s332/elf.jpg",
+   "name": "Navždy s tebou?",
+   "poster": "https://images.justwatch.com/poster/333789777/s332/navzdy-s-tebou.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301534213/s1920/elf.jpg",
-   "description": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/333789670/s1920/navzdy-s-tebou.jpg",
+   "description": "V posmrtnom živote, kde majú duše jeden týždeň na to, aby sa rozhodli, kde strávia večnosť, Joan čelí nemožnej voľbe medzi mužom, s ktorým strávila svoj život, a svojou prvou láskou, ktorá zomrela mladá a čakala na jej príchod desaťročia.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.9,
    "genres": [
     "Komédia",
+    "Dráma",
     "Fantasy",
-    "Rodinný",
     "Romantický"
    ],
-   "runtime": "97 min"
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0114924",
+   "type": "movie",
+   "name": "Kým si spal",
+   "poster": "https://images.justwatch.com/poster/302008709/s332/kym-si-spal.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/10979620/s1920/kym-si-spal.jpg",
+   "description": "Nenápadná Lucy pracuje na stanici metra - má byt, mačku, tajnú životnú lásku a nulovú šancu, že ju niekedy osloví. Až jedného dňa je muž jej snov zrazený pri náhodnom incidente na koľaje, Lucy nezaváha, zachráni mu život av nemocničnom zmätku je na základe náhodnej poznámky označená za jeho snúbenicu. Zatiaľ čo zachránený \"snúbenec\" je v kóme, zvyká si Lucy na život v novej rodine, ktorá ju prijala ako budúcu nevestu. Lenže tento sen v bdelom stave môže trvať len do chvíle, kým sa Peter preberie z bezvedomia. To prebudenie je sprevádzané istými rozpakmi, pretože si na túto snúbenicu práve nemôže spomenúť a situáciu začína výrazne komplikovať aj jeho brat Jack, ktorý v Lucy začína stále neodbytnejšie vidieť viac, než svoju budúcu Príbuznú. Je isté, že svadba nakoniec bude, ale do poslednej chvíle nie je jasné, kto si koho vo finále odvedie k oltáru... Romantická komédia o tom, že pravá láska prichádza v pravý čas - a život dopadne vždy trochu inak, než si to predstavujeme .",
+   "releaseInfo": "1995",
+   "imdbRating": 6.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt0290002",
@@ -174,39 +174,6 @@
     "Romantický"
    ],
    "runtime": "115 min"
-  },
-  {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/355537153/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow",
-   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
-   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "110 min"
   },
   {
    "id": "tt32588798",
@@ -242,6 +209,22 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow",
+   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
+   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
+  },
+  {
    "id": "tt1617661",
    "type": "movie",
    "name": "Jupiter na vzostupe",
@@ -258,6 +241,22 @@
     "Sci-Fi"
    ],
    "runtime": "128 min"
+  },
+  {
+   "id": "tt16578828",
+   "type": "movie",
+   "name": "Borders of Love",
+   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
+   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
+   "releaseInfo": "2022",
+   "imdbRating": 5.4,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "95 min"
   }
  ]
 }

@@ -52,22 +52,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt31514146",
-   "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
-   "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
-  },
-  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -83,6 +67,22 @@
     "Thriller"
    ],
    "runtime": "102 min"
+  },
+  {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
   },
   {
    "id": "tt38973703",
@@ -102,21 +102,22 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt15239678",
+   "id": "tt36413910",
    "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "name": "Komárí pohár",
+   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
+   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
    "genres": [
-    "Akčný",
     "Dráma",
-    "Sci-Fi"
+    "Historický",
+    "Športový",
+    "Vojnový"
    ],
-   "runtime": "167 min"
+   "runtime": "127 min"
   },
   {
    "id": "tt33071426",
@@ -137,22 +138,21 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt36413910",
+   "id": "tt15239678",
    "type": "movie",
-   "name": "Komárí pohár",
-   "poster": "https://images.justwatch.com/poster/354524787/s332/the-mosquito-bowl.jpg",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350243370/s1920/the-mosquito-bowl.jpg",
-   "description": "Po japonskom útoku na Pearl Harbor odložia štyri najväčšie americké univerzitné hviezdy amerického futbalu (John McLaughry, Bob Bauman, Tony Butkovich a Dave Schreiner) svoju športovú slávu bokom a narukujú k námornej pechote (mariňákom). V ich radoch objavia silu bratstva a na vlastnej koži spoznajú, akú krutú daň si vyberá vojna. Predtým, než sa zapoja do brutálnej invázie na Okinawu, odohrajú na ostrove Guadalcanal po boku ďalších špičkových hráčov legendárny futbalový zápas – stretnutie, ktoré sa pre mnohých z nich stane posledným v živote.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
    "genres": [
+    "Akčný",
     "Dráma",
-    "Historický",
-    "Športový",
-    "Vojnový"
+    "Sci-Fi"
    ],
-   "runtime": "127 min"
+   "runtime": "167 min"
   },
   {
    "id": "tt32213169",
@@ -174,6 +174,22 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
+  },
+  {
    "id": "tt11378946",
    "type": "movie",
    "name": "Michael",
@@ -189,22 +205,6 @@
     "Hudobný"
    ],
    "runtime": "127 min"
-  },
-  {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
   },
   {
    "id": "tt2798920",
@@ -243,20 +243,23 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt33095251",
+   "id": "tt33296751",
    "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
    "releaseInfo": "2026",
    "imdbRating": 7.2,
    "genres": [
-    "Komédia",
-    "Dráma"
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
    ],
-   "runtime": "106 min"
+   "runtime": "108 min"
   }
  ]
 }

@@ -25,7 +25,7 @@
    "name": "Harry Potter and the Philosopher's Stone",
    "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/316848032/s1920/untitled-harry-potter-series.jpg",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
    "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
    "releaseInfo": "2026",
    "genres": [
@@ -35,7 +35,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "65 min"
+   "runtime": "70 min"
   },
   {
    "id": "tt1281973",
@@ -143,28 +143,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.justwatch.com/poster/289760864/s332/Black-Clover.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321485094/s1920/Black-Clover.jpg",
-   "description": "In einer Welt, die von Magie regiert wird, werden Asta und Yuno am selben Tag verwahrlost vor einer Kirche aufgefunden. Während Yuno unglaubliche magische Kräfte besitzt, ist Asta der einzige in dieser Welt ohne solche Macht. Im Alter von 15 Jahren erhalten beide ein Grimoire, das die Magie seines Nutzers bedeutend verstärkt. Astas Grimoire ist dabei ein seltenes mit Anti-Magie, welches die...",
-   "releaseInfo": "2017",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -186,21 +164,26 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt6226232",
+   "id": "tt7441658",
    "type": "series",
-   "name": "Young Sheldon",
-   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "name": "Black Clover",
+   "poster": "https://images.justwatch.com/poster/289760864/s332/Black-Clover.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
-   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "background": "https://images.justwatch.com/backdrop/321485094/s1920/Black-Clover.jpg",
+   "description": "In einer Welt, die von Magie regiert wird, werden Asta und Yuno am selben Tag verwahrlost vor einer Kirche aufgefunden. Während Yuno unglaubliche magische Kräfte besitzt, ist Asta der einzige in dieser Welt ohne solche Macht. Im Alter von 15 Jahren erhalten beide ein Grimoire, das die Magie seines Nutzers bedeutend verstärkt. Astas Grimoire ist dabei ein seltenes mit Anti-Magie, welches die...",
    "releaseInfo": "2017",
-   "imdbRating": 7.8,
+   "imdbRating": 8.3,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
     "Dráma",
-    "Rodinný"
+    "Fantasy",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "19 min"
+   "runtime": "24 min"
   },
   {
    "id": "tt2580046",
@@ -259,20 +242,21 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt4087032",
+   "id": "tt6226232",
    "type": "series",
-   "name": "Good Mythical Morning",
-   "poster": "https://images.justwatch.com/poster/16121302/s332/Good-Mythical-Morning.jpg",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354928368/s1920/Good-Mythical-Morning.jpg",
-   "description": "Die beiden Internet-Entertainer Rhett & Link treiben es bunt und liefern von Montag bis Freitag täglich eine Dosis lockere Unterhaltung mit ihren aberwitzigen Aktionen.\n",
-   "releaseInfo": "2012",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
    "genres": [
     "Komédia",
+    "Dráma",
     "Rodinný"
    ],
-   "runtime": "14 min"
+   "runtime": "19 min"
   }
  ]
 }

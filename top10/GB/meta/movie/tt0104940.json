@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "id": "tt0104940",
+  "type": "movie",
+  "name": "The Muppet Christmas Carol",
+  "poster": "https://images.justwatch.com/poster/240241908/s332/the-muppet-christmas-carol.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/358114315/s1920/the-muppet-christmas-carol.jpg",
+  "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+  "releaseInfo": "1992",
+  "imdbRating": 7.8,
+  "genres": [
+   "Komédia",
+   "Dráma",
+   "Fantasy",
+   "Rodinný",
+   "Hudobný"
+  ],
+  "runtime": "86 min"
+ }
+}

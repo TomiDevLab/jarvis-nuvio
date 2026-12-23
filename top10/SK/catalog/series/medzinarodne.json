@@ -55,21 +55,23 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt5687612",
+   "id": "tt0455275",
    "type": "series",
-   "name": "Potvora",
-   "poster": "https://images.justwatch.com/poster/354796170/s332/fleabag.jpg",
+   "name": "Prison Break: Útek z väzenia",
+   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300654692/s1920/fleabag.jpg",
-   "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
+   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
+   "releaseInfo": "2005",
+   "imdbRating": 8.3,
    "genres": [
-    "Komédia",
+    "Akčný",
+    "Krimi",
     "Dráma",
+    "Thriller",
     "Európsky"
    ],
-   "runtime": "25 min"
+   "runtime": "44 min"
   },
   {
    "id": "tt1475582",
@@ -90,23 +92,21 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt0455275",
+   "id": "tt5687612",
    "type": "series",
-   "name": "Prison Break: Útek z väzenia",
-   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
+   "name": "Potvora",
+   "poster": "https://images.justwatch.com/poster/354796170/s332/fleabag.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
-   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
-   "releaseInfo": "2005",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/300654692/s1920/fleabag.jpg",
+   "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
+   "releaseInfo": "2016",
+   "imdbRating": 8.7,
    "genres": [
-    "Akčný",
-    "Krimi",
+    "Komédia",
     "Dráma",
-    "Thriller",
     "Európsky"
    ],
-   "runtime": "44 min"
+   "runtime": "25 min"
   },
   {
    "id": "tt2306299",
@@ -234,23 +234,6 @@
    "runtime": "29 min"
   },
   {
-   "id": "tt0096657",
-   "type": "series",
-   "name": "Mr. Bean",
-   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
-   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
-   "releaseInfo": "1990",
-   "imdbRating": 8.6,
-   "genres": [
-    "Komédia",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt0758790",
    "type": "series",
    "name": "Tudorovci",
@@ -268,6 +251,23 @@
     "Európsky"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
+   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
+   "releaseInfo": "1990",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "22 min"
   }
  ]
 }

@@ -64,39 +64,6 @@
    "runtime": "83 min"
   },
   {
-   "id": "tt12361974",
-   "type": "movie",
-   "name": "Zack Snyders Justice League",
-   "poster": "https://images.justwatch.com/poster/358171759/s332/Zack-Snyders-Justice-League.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/296454823/s1920/Zack-Snyders-Justice-League.jpg",
-   "description": "Batman und Wonder Woman stellen ein Team aus Superhelden zusammen, um die Erde vor der apokalyptischen Bedrohung durch einen mächtigen Superschurken zu retten.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "242 min"
-  },
-  {
-   "id": "tt43509005",
-   "type": "movie",
-   "name": "Was haben wir gelacht",
-   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
-   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt5618318",
    "type": "movie",
    "name": "Fiddlin'",
@@ -111,6 +78,21 @@
     "Hudobný"
    ],
    "runtime": "92 min"
+  },
+  {
+   "id": "tt43509005",
+   "type": "movie",
+   "name": "Was haben wir gelacht",
+   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
+   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "96 min"
   },
   {
    "id": "tt39453404",
@@ -129,7 +111,25 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt1869414",
+   "id": "tt12361974",
+   "type": "movie",
+   "name": "Zack Snyders Justice League",
+   "poster": "https://images.justwatch.com/poster/358171759/s332/Zack-Snyders-Justice-League.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/296454823/s1920/Zack-Snyders-Justice-League.jpg",
+   "description": "Batman und Wonder Woman stellen ein Team aus Superhelden zusammen, um die Erde vor der apokalyptischen Bedrohung durch einen mächtigen Superschurken zu retten.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Dokumentárny",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "242 min"
+  },
+  {
+   "id": "tt0486576",
    "type": "movie",
    "name": "Fantastic Four - Rise of the Silver Surfer",
    "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
@@ -168,7 +168,7 @@
    "poster": "https://images.justwatch.com/poster/347888402/s332/scene.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/356216949/s1920/scene.jpg",
-   "description": "Eigentlich wollte ein hochdekorierter Ermittler seinen Dienst quittieren. Doch als ein alter Fall neu aufgerollt wird, stellt er kurzerhand ein unorthodoxes Team zusammen.",
+   "description": "Neue Morde mit bekannter Handschrift führen einen Polizisten zu einem alten Fall zurück – laut Onmanorama ein „verspielter Krimi-Spaß, getragen von Suriyas Charme“.",
    "releaseInfo": "2026",
    "imdbRating": 7.8,
    "genres": [

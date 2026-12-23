@@ -1,0 +1,533 @@
+{
+ "meta": {
+  "id": "tt0944947",
+  "type": "series",
+  "name": "Game of Thrones",
+  "poster": "https://images.justwatch.com/poster/178560851/s332/Game-of-Thrones.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/10043150/s1920/Game-of-Thrones.jpg",
+  "description": "Die Handlung ist in einer fiktiven Welt angesiedelt und spielt auf den Kontinenten Westeros, den Sieben Königreichen sowie im Gebiet der \"Mauer\" und jenseits davon im Norden und Essos. In dieser Welt ist die Länge der Sommer und Winter unvorhersehbar und variabel; eine Jahreszeit kann Jahre oder sogar Jahrzehnte dauern. Der Handlungsort auf dem Kontinent Westeros in den Sieben Königreichen ähnelt dabei stark dem mittelalterlichen Europa. Die Geschichte spielt am Ende eines langen Sommers und wird in drei Handlungssträngen weitgehend parallel erzählt. In den Sieben Königreichen bauen sich zwischen den mächtigsten Adelshäusern des Reiches Spannungen auf, die schließlich zum offenen Thronkampf führen. Gleichzeitig droht der Wintereinbruch und es zeichnet sich eine Gefahr durch eine fremde Rasse im hohen Norden von Westeros ab.",
+  "releaseInfo": "2011",
+  "imdbRating": 9.2,
+  "genres": [
+   "Akčný",
+   "Dráma",
+   "Fantasy",
+   "Sci-Fi"
+  ],
+  "runtime": "58 min",
+  "videos": [
+   {
+    "id": "tt0944947:1:1",
+    "title": "Der Winter naht",
+    "season": 1,
+    "episode": 1,
+    "overview": "Jon Arryn, die Hand des Königs, ist tot. König Robert Baratheon plant, seinen ältesten Freund, Eddard Stark, zu bitten, Jons Platz einzunehmen. Auf der anderen Seite des Meeres plant Viserys Targaryen, seine Schwester mit einem nomadischen Kriegsherrn im Austausch für eine Armee zu verheiraten."
+   },
+   {
+    "id": "tt0944947:1:2",
+    "title": "Der Königsweg",
+    "season": 1,
+    "episode": 2,
+    "overview": "Während sich Bran von seinem Sturz erholt, bringt Ned nur seine Töchter nach Kings Landing. Jon Snow geht mit seinem Onkel Benjen zur Mauer. Tyrion schließt sich ihnen an."
+   },
+   {
+    "id": "tt0944947:1:3",
+    "title": "Lord Schnee",
+    "season": 1,
+    "episode": 3,
+    "overview": "Lord Stark und seine Töchter kommen in King's Landing an, um die Intrigen des Königreichs des Königs zu entdecken."
+   },
+   {
+    "id": "tt0944947:1:4",
+    "title": "Krüppel, Bastarde und Zerbrochenes",
+    "season": 1,
+    "episode": 4,
+    "overview": "Eddard untersucht Jon Arryns Mord. Jon freundet sich mit Samwell Tarly an, einem Feigling, der zur Nachtwache gekommen ist."
+   },
+   {
+    "id": "tt0944947:1:5",
+    "title": "Der Wolf und der Löwe",
+    "season": 1,
+    "episode": 5,
+    "overview": "Catelyn hat Tyrion gefangen genommen und plant, ihn zu ihrer Schwester Lysa Arryn in The Vale zu bringen, um wegen seiner angeblichen Verbrechen gegen Bran vor Gericht zu stehen. Robert plant, Daenerys töten zu lassen, aber Eddard weigert sich, ein Teil davon zu sein und gibt auf."
+   },
+   {
+    "id": "tt0944947:1:6",
+    "title": "Eine goldene Krone",
+    "season": 1,
+    "episode": 6,
+    "overview": "Während er sich von seinem Kampf mit Jamie erholt, ist Eddard gezwungen, das Königreich zu regieren, während Robert auf die Jagd geht. Tyrion fordert einen Prozess im Kampf um seine Freiheit. Viserys verliert die Geduld mit Drogo."
+   },
+   {
+    "id": "tt0944947:1:7",
+    "title": "Gewinn oder stirb",
+    "season": 1,
+    "episode": 7,
+    "overview": "Robert wurde auf der Jagd verletzt und liegt im Sterben. Jon und die anderen legen schließlich ihr Gelübde bei der Nachtwache ab. Ein Mann, der von Robert geschickt wurde, wird gefangen genommen, weil er versucht hat, Daenerys zu vergiften. Wütend schwört Drogo, die Sieben Königslande anzugreifen."
+   },
+   {
+    "id": "tt0944947:1:8",
+    "title": "Das spitze Ende",
+    "season": 1,
+    "episode": 8,
+    "overview": "Eddard und seine Männer werden von den Lannisters verraten und gefangen genommen. Als Robb von sich hören lässt, plant er, in den Krieg zu ziehen, um sie zu retten. Die Weißen Wanderer greifen die Mauer an. Tyrion kehrt mit neuen Freunden zu seinem Vater zurück."
+   },
+   {
+    "id": "tt0944947:1:9",
+    "title": "Baelor",
+    "season": 1,
+    "episode": 9,
+    "overview": "Robb zieht in den Krieg gegen die Lennisters. Jon hat Mühe zu entscheiden, ob sein Platz bei Robb oder der Nachtwache ist. Drogo ist an einer neuen Kampfwunde erkrankt. Daenerys will ihn unbedingt retten."
+   },
+   {
+    "id": "tt0944947:1:10",
+    "title": "Feuer und Blut",
+    "season": 1,
+    "episode": 10,
+    "overview": "Das Reich zerfällt als Robb Stark zum neuen Herrscher des Nordens ausgerufen wird. Auch jenseits des Meeres deutet sich die Entstehung einer neuen Macht an."
+   },
+   {
+    "id": "tt0944947:2:1",
+    "title": "Der Norden vergisst nicht",
+    "season": 2,
+    "episode": 1,
+    "overview": "Während Robb Stark und seine nördliche Armee den Krieg gegen die Lannisters fortsetzen, kommt Tyrion in King's Landing an, um Joffrey zu beraten und die Exzesse des jungen Königs zu mildern. Auf der Insel Dragonstone plant Stannis Baratheon eine Invasion, um den Thron seines verstorbenen Bruders einzufordern, und verbündet sich mit dem feurigen Melisandre, einer seltsamen Priesterin eines fremden Gottes. Über das Meer wandern Daenerys, ihre drei jungen Drachen und der Khalasar durch die Rote Wüste auf der Suche nach Verbündeten oder Wasser."
+   },
+   {
+    "id": "tt0944947:2:2",
+    "title": "Die Nachtlande",
+    "season": 2,
+    "episode": 2,
+    "overview": "Nach einer blutigen Säuberung in der Hauptstadt zügelt Tyrion Cersei, weil er die Untertanen des Königs entfremdet hat. Auf der Straße nach Norden teilt Arya ein Geheimnis mit Gendry, einem Rekruten der Nachtwache. Da die Vorräte schwinden, kehrt einer von Danys Spähern mit Nachrichten über seine Position zurück. Nach neun Jahren als Stark-Station trifft sich Theon Greyjoy wieder mit seinem Vater Balon, der das alte Königreich der Eiseninseln wieder aufbauen will. Davos beauftragt Salladhor Saan, einen Piraten, mit Stannis und Melisandre für eine Marineinvasion in King's Landing zu arbeiten."
+   },
+   {
+    "id": "tt0944947:2:3",
+    "title": "Was tot ist, kann niemals sterben",
+    "season": 2,
+    "episode": 3,
+    "overview": "Im Red Keep schmiedet Tyrion drei Allianzen durch das Versprechen der Ehe. Catelyn kommt in die Stormlands, um ein eigenes Bündnis zu schmieden, aber König Renly, seine neue Frau Margaery und ihr Bruder Loras Tyrell haben andere Pläne. Auf Winterfell versucht Luwin, die Träume von Bran zu entschlüsseln."
+   },
+   {
+    "id": "tt0944947:2:4",
+    "title": "Der Garten der Knochen",
+    "season": 2,
+    "episode": 4,
+    "overview": "Joffrey bestraft Sansa für Robbs Siege, und Tyrion kämpft, um die Grausamkeit des Königs zu mildern. Catelyn bittet Stannis und Renly, sich gegen die Lannisters zu vereinen. Dany und ihr Khalasar erreichen die wohlhabende Stadt Qarth. Tyrion zwingt einen Verwandten, seine Augen und Ohren zu sein. Arya und Gendry werden nach Harrenhal gebracht, wo ihr Leben in den Händen von Ser Gregor Clegane liegt. Stannis befiehlt Davos, Melisandre in eine geheime Bucht zu schmuggeln."
+   },
+   {
+    "id": "tt0944947:2:5",
+    "title": "Der Geist von Harrenhal",
+    "season": 2,
+    "episode": 5,
+    "overview": "Die Baratheon-Rivalität endet und treibt Catelyn zur Flucht und Littlefinger zum Handeln. In King's Landing warnt Tyrions Quelle ihn vor Joffreys Verteidigungsplan - und vor einer mysteriösen Geheimwaffe. Theon segelt zur Stony Shore, um zu beweisen, dass er es wert ist, Ironborn genannt zu werden. In Harrenhal erhält Arya ein Versprechen von Jaqen H'ghar, einem der Gefangenen, die sie vor den Goldmänteln gerettet hat. Die Nachtwache kommt zur Faust der Ersten Menschen, einer alten Ringfort, wo sie hoffen, den Vormarsch der Wildnis aufzuhalten."
+   },
+   {
+    "id": "tt0944947:2:6",
+    "title": "Alte und neue Götter",
+    "season": 2,
+    "episode": 6,
+    "overview": "Theon vollendet seinen Meisterstück. In King's Landing schicken die Lannisters Myrcella zur Hochzeit. Arya kommt von Angesicht zu Angesicht mit einem überraschenden Besucher. Dany schwört, das zu nehmen, was ihr gehört. Robb und Catelyn erhalten wichtige Nachrichten. Qhorin gibt Jon die Chance, sich zu beweisen."
+   },
+   {
+    "id": "tt0944947:2:7",
+    "title": "Ein Mann ohne Ehre",
+    "season": 2,
+    "episode": 7,
+    "overview": "Jamie trifft einen entfernten Verwandten. Daenerys erhält eine Einladung in das Haus der Unsterblichen. Theon leitet einen Suchtrupp. Jon verliert sich in der Wildnis. Cersei berät Sansa."
+   },
+   {
+    "id": "tt0944947:2:8",
+    "title": "Der Prinz von Winterfell",
+    "season": 2,
+    "episode": 8,
+    "overview": "Theon empfängt einen Besucher. Arya fragt ihren dritten und letzten Tod von Jaqen. Während die Armee von Stannis ihr Ziel erreicht, wird Davos eine Belohnung angeboten. Verrat trifft Robb."
+   },
+   {
+    "id": "tt0944947:2:9",
+    "title": "Schwarzwasser",
+    "season": 2,
+    "episode": 9,
+    "overview": "Tyrion und die Lannisters kämpfen um ihr Leben, als Stannis' Flotte King's Landing angreift."
+   },
+   {
+    "id": "tt0944947:2:10",
+    "title": "Valar Morghulis",
+    "season": 2,
+    "episode": 10,
+    "overview": "Tyrion erwacht zu einer veränderten Situation. König Joffrey verteilt Belohnungen an seine Untertanen. Als Theon seine Männer zum Handeln anregt, bietet Luwin einige letzte Ratschläge. Brienne bringt Jaime zum Schweigen. Arya erhält ein Geschenk von Jaqen. Dany geht an einen fremden Ort. Jon beweist sich gegenüber Qhorin."
+   },
+   {
+    "id": "tt0944947:3:1",
+    "title": "Valar Dohaeris",
+    "season": 3,
+    "episode": 1,
+    "overview": "Jenseits der Mauer trifft Jon Schnee auf Mance Rayder, den König der Wildlinge. Seine Brüder der Nachtwache fliehen unterdessen in den Süden. In Königsmund fordert Tyrion Lannister unterdessen eine Belohnung für seinen Einsatz. Und Daenerys Targaryen beginnt von Esos aus ihre Reise nach Westeros."
+   },
+   {
+    "id": "tt0944947:3:2",
+    "title": "Dunkle Schwingen, Dunkle Worte",
+    "season": 3,
+    "episode": 2,
+    "overview": "Auf seinem gefährlichen Weg nach Süden setzt der gefangene Jaime Lannister alles daran seine Bewacherin Brienne von Tarth zu provozieren. Ayra begegnet der Bruderschaft ohne Banner. Und Sansa erzählt derweil Lady Olenna und Margaery, was sie wirklich vom grausamen König Joffrey hält."
+   },
+   {
+    "id": "tt0944947:3:3",
+    "title": "Der Weg der Züchtigung",
+    "season": 3,
+    "episode": 3,
+    "overview": "Tyrion Lannister, bekommt von seinem Vater Tywin, der neuen Hand des Königs, neue Verantwortung zugewiesen – und ist wenig begeistert. Jon Schnee wird unterdessen zum mächtigen Berg „Die Faust des ersten Menschen“ gebracht. Und Jaime Lannister macht einen doppelbödigen Deal mit ihren Kidnappern um Brienne von Tarth vor einer Vergewaltigung zu bewahren."
+   },
+   {
+    "id": "tt0944947:3:4",
+    "title": "Und jetzt ist seine Wache zu Ende",
+    "season": 3,
+    "episode": 4,
+    "overview": "Lord Varys gibt Tyrion Lannister Einblick in die Dämonen seiner Vergangenheit. Der Hunger treibt die Nachtwache an ihre Grenzen. Arya wird unterdessen zum Kommandeur der Bruderschaft ohne Banner gebracht. Und Daenerys Targaryen lässt sich auf einen gefährliches Handel ein, um eine Armee hinter sich zu versammeln."
+   },
+   {
+    "id": "tt0944947:3:5",
+    "title": "Vom Feuer geküsst",
+    "season": 3,
+    "episode": 5,
+    "overview": "Arya Stark ist Zeuge, wie die Bruderschaft ohne Banner über Sandor Clegane, genannt „Der Hund“, richtet. Ihr Halbbruder Jon Schnee muss sich unterdessen bei den Wildlingen beweisen. Und am Hof von Königsmund versuchen die Tyrells und die Lannisters mit strategischen Hochzeiten weitreichende Bündnisse zu knüpfen."
+   },
+   {
+    "id": "tt0944947:3:6",
+    "title": "Der Aufstieg",
+    "season": 3,
+    "episode": 6,
+    "overview": "Familienoberhaupt Tywin Lannister, Großvater des Königs, plant weitreichende strategische Allianzen für seinen Clan: Seine Kinder Cersei und Tyrion sollen das Bündnis mit den Tyrells mit einer Ehe besiegeln. Weder sie noch ihre zukünftigen Gatten sind begeistert. Robb Stark, König des Nordens, muss derweil den Preis abwägen, um sein Bündnis mit dem Hause Frey wiederherzustellen. Und Jon Schnee und seine geliebte Ygritte müssen sich einem gewaltigen Aufstieg stellen."
+   },
+   {
+    "id": "tt0944947:3:7",
+    "title": "Der Bär und die Jungfrau Hehr",
+    "season": 3,
+    "episode": 7,
+    "overview": "Daenerys Targaryen will mit ihrer Armee die 200.000 Sklaven von Yunkai befreien. Doch Yunkais Herrscher haben mächtige Freunde. Sansa Stark ist beunruhigt über ihre Aussichten: Sie soll den kleinwüchsigen Tyrion Lannister heiraten, um ihre Familien zu verbinden. Doch auch Tyrions Geliebte Shae ist davon nicht begeistert. Brienne von Tarth muss sich derweil in Harrenhal einem furchtbaren Gegner stellen."
+   },
+   {
+    "id": "tt0944947:3:8",
+    "title": "Die Zweitgeborenen",
+    "season": 3,
+    "episode": 8,
+    "overview": "Am Hof von Königsmund klingen die Hochzeitsglocken: Tyrion Lannister und Sansa Stark heiraten um das Bündnis ihrer Familien zu besiegeln und verbringen ihre erste Nacht miteinander. Daenerys Targaryen bereitet sich unterdessen auf ihren Krieg gegen Yunkai vor und trifft deren gefährlichen Heerführer Mero, bekannt als der „Bastard des Titanen“."
+   },
+   {
+    "id": "tt0944947:3:9",
+    "title": "Der Regen von Castamaer",
+    "season": 3,
+    "episode": 9,
+    "overview": "Robb trifft Walder Frey und Edmure seine Braut. Jon steht seine härteste Prüfung bevor. Bran entdeckt eine neue Gabe. Daario und Jorah besprechen, wie sie Yunkai erobern können. Haus Frey und Haus Tully schließen sich zusammen."
+   },
+   {
+    "id": "tt0944947:3:10",
+    "title": "Mhysa",
+    "season": 3,
+    "episode": 10,
+    "overview": "Joffrey fordert Tywin heraus. Bran erzählt eine Geistergeschichte. In Drachenstein findet sich Gnade an unerwartetem Ort. Dany wartet ab, ob sie Eroberin oder Befreierin ist."
+   },
+   {
+    "id": "tt0944947:4:1",
+    "title": "Zwei Schwerter",
+    "season": 4,
+    "episode": 1,
+    "overview": "Trotz der geschlagenen Schlachten, trotz der ermordeten Rivalen: Der Kampf um den eisernen Thron von Westeros ist noch nicht entschieden! Tyrion Lannister empfängt in Königsmund den ersten Gast für die königliche Hochzeit: den heißblütigen Prinz Oberyn Martell, der mit den Lannisters noch eine Rechnung offen hat. Jon Schnee muss sich unterdessen in der Schwarzen Festung für seinen Ausflug als Doppelagent zu den Wildlingen rechtfertigen. Und Daenerys Targaryen nähert sich im fernen Esos mit ihrer Armee der Stadt Meereen, der Mutter aller Sklavenstädte."
+   },
+   {
+    "id": "tt0944947:4:2",
+    "title": "Der Löwe und die Rose",
+    "season": 4,
+    "episode": 2,
+    "overview": "Tyrion Lannister hilft seinem Bruder Jaime, der seine Schwerthand verloren hat. König Joffrey, der junge Tyrann auf dem eisernen Thron, lädt mit seiner Verlobten Margaery Tyrell zu einem Frühstück. Auf Drachenstein verliert Stannis Baratheon derweil die Geduld mit Davos. Nördlich der Mauer hat Bran Stark unterdessen eine Vision, wohin der Weg führen soll."
+   },
+   {
+    "id": "tt0944947:4:3",
+    "title": "Sprengerin der Ketten",
+    "season": 4,
+    "episode": 3,
+    "overview": "Tyrion wägt seine Optionen ab. Tywin reicht Oberyn einen Ölzweig. Sam realisiert, dass die Schwarze Festung nicht mehr sicher ist; Jon schlägt einen riskanten Plan vor. Der Hund erteilt Arya eine Lektion. Dany wählt ihren Kämpfer aus."
+   },
+   {
+    "id": "tt0944947:4:4",
+    "title": "Eidwahrer",
+    "season": 4,
+    "episode": 4,
+    "overview": "Daenerys Targaryen gelingt es, die Sklavenstadt Meeren zu befreien. Jetzt muss sie sich entscheiden, welchen Preis die Herrscher für ihre Grausamkeiten bezahlen müssen. In Königsmund schmort derweil Tyrion Lannister als vermeintlicher Mörder seines Neffen Joffrey im Kerker. Kann und will sein Bruder Jamie ihm helfen? Auch nach Joffreys Tod schmieden Margaery Tyrell und ihre Großmutter Olenna Redwyne weiter an einer Allianz mit den Lannisters."
+   },
+   {
+    "id": "tt0944947:4:5",
+    "title": "Der Erste seines Namens",
+    "season": 4,
+    "episode": 5,
+    "overview": "Königinmutter Cersei und ihr Vater Tywin Lannister lassen Tommen, den jungen Bruder des ermordeten Joffrey, zum König zu krönen. Die Hauptstadt Königsmund und die Lannisters waren noch nie so verwundbar. Im fernen Esos entscheidet sich Daenerys Targaryen trotzdem, noch nicht anzugreifen. Erst will sie sich ihrer Verantwortung als neue Herrscherin über die befreite Sklavenbucht stellen."
+   },
+   {
+    "id": "tt0944947:4:6",
+    "title": "Die Gesetze von Göttern und Menschen",
+    "season": 4,
+    "episode": 6,
+    "overview": "Stannis Baratheon und Davos versuchen die Eiserne Bank von Bravos davon zu überzeugen, in sie zu investieren. Wäre das nicht der sicherste Weg, damit die Bank ihr Geld zurückbekommt? Asha Graufreud will derweil ihren Bruder Theon in einer Kommandoaktion befreien. Daenerys Targaryen muss lernen, dass es schwieriger ist zu regieren als zu erobern. Und in Königmund beginnt der Prozess gegen den vermeintlichen Königsmörder Tyrion Lannister."
+   },
+   {
+    "id": "tt0944947:4:7",
+    "title": "Die Spottdrossel",
+    "season": 4,
+    "episode": 7,
+    "overview": "Der vermeintliche Königsmörder Tyrion Lannister hat in einer glühenden Rede ein Duell gefordert, dass über sein weiteres Schicksal entscheiden soll. Doch wen hat die Königinmutter Cersei als Gegner ausgesucht? Und wer wird für Tyrion kämpfen? Am Ende erfährt er Unterstützung durch einen unerwarteten Verbündeten. Jon Schnees Warnungen über die Verwundbarkeit des Eiswalls treffen derweil auf taube Ohren. Und Sansa Stark erfährt Petyr Baelish wahre Motive für ihre Rettung."
+   },
+   {
+    "id": "tt0944947:4:8",
+    "title": "Der Berg und die Viper",
+    "season": 4,
+    "episode": 8,
+    "overview": "Ganz Königsmund erwartet das Duell zwischen Oberyn Martell und dem furchterregenden Gregor Clegane alias „Der Berg“, das das Schicksal des vermeintlichen Königsmörders Tyrion Lannister entscheiden soll. Unterdessen muss sich auch Petyr Baelish alias „Kleinfinger“ für seine Taten verantworten, als er sich auf der Eyrie neben Sansa Stark Fragen zum Tod von Lysa Arryn stellen muss."
+   },
+   {
+    "id": "tt0944947:4:9",
+    "title": "Die Wächter auf der Mauer",
+    "season": 4,
+    "episode": 9,
+    "overview": "Jon Schnee und die gesamte Nachtwache müssen mit der größten Bedrohung des Eiswalls aller Zeiten fertig werden."
+   },
+   {
+    "id": "tt0944947:4:10",
+    "title": "Die Kinder",
+    "season": 4,
+    "episode": 10,
+    "overview": "Jon Schnee wagt sich allein und unbewaffnet ins Gebiet der Wildlinge, um mit deren Anführer Mance Rayder zu verhandeln. In Königsmund weigert sich Cersei, eine arrangierte Ehe mit Loras Tyrell einzugehen, während ihr Bruder Tyrion auf seine Hinrichtung wartet und noch ein letztes Mal die Nähe zu seiner Ex-Geliebten Shae sucht. Daenerys muss unterdessen erkennen, dass ihre Drachen immer schwerer zu kontrollieren sind."
+   },
+   {
+    "id": "tt0944947:5:1",
+    "title": "Die Kriege, die da kommen",
+    "season": 5,
+    "episode": 1,
+    "overview": "Nach dem Mord an seinem Vater muss Tyrion fliehen, kann jedoch auf die Unterstützung eines wichtigen Strippenziehers am Hof von Königsmund bauen. Daenerys Targaryens Herrschaft über die Stadt Meereen wird auf eine harte Probe gestellt. Derweil versucht Jon Schnee zwischen der Nachtwache und Stannis Baratheon zu vermitteln – doch die Situation eskaliert."
+   },
+   {
+    "id": "tt0944947:5:2",
+    "title": "Das Haus von Schwarz und Weiß",
+    "season": 5,
+    "episode": 2,
+    "overview": "Arya erreicht die Stadt Braavos und sucht einen alten Freund auf. Pod und Brienne setzen ihre Suche nach Aryas Schwester Sansa fort. Cersei fürchtet um das Leben ihrer Tochter Myrcella im weit entfernten Dorne. Denn dort strebt Ellaria Sand nach Rache für den Mord an ihrem Geliebten Oberyn."
+   },
+   {
+    "id": "tt0944947:5:3",
+    "title": "Der Hohe Spatz",
+    "season": 5,
+    "episode": 3,
+    "overview": "In Königsmund genießt Margaery ihre neue Rolle als Ehefrau von Tommen Baratheon und Königin. Königinmutter Cersei Lannister muss um ihre Macht fürchten. Jon Schnee ist dagegen gezwungen, als neuer Lord-Kommandant der Nachtwache seine Autorität zu beweisen. Und Arya Stark muss alle Erinnerungen an ihre Vergangenheit und Familie aufgeben, um in der Gemeinschaft der „gesichtslosen Männer“ aufgenommen zu werden."
+   },
+   {
+    "id": "tt0944947:5:4",
+    "title": "Die Söhne der Harpyie",
+    "season": 5,
+    "episode": 4,
+    "overview": "Jaime Lannister und Bronn erreichen Dorne, aber ihre klandestine Mission ist nicht so geheim, wie sie gehofft hatten. Jorah Mormont hat inzwischen Tyrion Lannister gefangen genommen, um ihn seiner angebeteten Daenerys Targaryen zu übergeben, bei der er in Ungnade gefallen ist. Lord-Kommandant Jon Schnee wird derweil von Priesterin Melisandre in Versuchung geführt. Und Sansa Stark diskutiert ihre Zukunft mit Kleinfinger."
+   },
+   {
+    "id": "tt0944947:5:5",
+    "title": "Töte den Jungen",
+    "season": 5,
+    "episode": 5,
+    "overview": "Tyrion reist als Gefangener von Jorah weiter in Richtung der Stadt Meereen, wo Khaleesi nach einem Blutbad eine schwere Entscheidung treffen muss. Jon Snow wählt einen überraschenden Verbündeten, um die Mauer weiterhin sichern zu können. Sansas Hochzeit mit dem sadistischen Ramsay Bolton rückt näher, doch Brienne ist unterwegs, um sie vor der vermeintlichen Gefahr zu retten."
+   },
+   {
+    "id": "tt0944947:5:6",
+    "title": "Ungebeugt, Ungezähmt, Ungebrochen",
+    "season": 5,
+    "episode": 6,
+    "overview": "Die neue Königin Margaery Tyrell bekommt eine grauenhafte Überraschung. Lord-Kommandant Jon Schnee erfährt düstere Nachrichten. Winterfell bereitet sich derweil auf die Hochzeit von Sansa Stark und dem sadistischen Ramsay Bolton vor. Und Doran Martell, Fürst von Dorne, macht seinen Standpunkt klar."
+   },
+   {
+    "id": "tt0944947:5:7",
+    "title": "Das Geschenk",
+    "season": 5,
+    "episode": 7,
+    "overview": "Jon Schnee bricht zu einer umstrittenen Mission auf. Stannis Baratheon gerät auf seinem Feldzug gegen Süden derweil in Schwierigkeiten. In Winterfell bittet Sansa Stark nach ihrer Hochzeit verzweifelt Theon um Hilfe. In Königsmund darben Margaery Tyrell und ihr Bruder Loras wegen ihrer Sünden im Kerker. Und dann gerät selbst Königinmutter Cersei Lannister ins Visier des Hohen Spatz."
+   },
+   {
+    "id": "tt0944947:5:8",
+    "title": "Hartheim",
+    "season": 5,
+    "episode": 8,
+    "overview": "Tyrion Lannister steht endlich vor Daenerys Targaryen. Und muss ihr gleich einen schwierigen Ratschlag geben, was sie mit Verräter Jorah Mormont machen soll? Arya Stark steht derweil vor ihrer ersten großen Prüfung bei den gesichtslosen Männern. Ihre Schwester Sansa konfrontiert Theon Graufreud. Jon Schnee versucht in Hartheim die Wildlinge von einem Bündnis zu überzeugen. Und Königinmutter Cersei Lannister wird Opfer ihrer eigenen Intrige."
+   },
+   {
+    "id": "tt0944947:5:9",
+    "title": "Der Tanz der Drachen",
+    "season": 5,
+    "episode": 9,
+    "overview": "Jon Schnee kehrt zum Eiswall zurück. Arya Stark begegnet jemandem aus ihrer Vergangenheit. Mace Tyrell besucht die Eiserne Bank. Stannis Baratheon steht vor einer schwierigen Entscheidung. Und Daenerys Targaryen wohnt einem besonderen Wettkampf bei."
+   },
+   {
+    "id": "tt0944947:5:10",
+    "title": "Die Gnade der Mutter",
+    "season": 5,
+    "episode": 10,
+    "overview": "Stannis Baratheon marschiert. Daenerys Targaryen ist von Fremden umgeben. Die tief gefallene Königinmutter Cersei Lannister sucht Vergebung. Jon Schnee, Kommandant der Nachtwache, wird in Frage gestellt."
+   },
+   {
+    "id": "tt0944947:6:1",
+    "title": "Die Rote Frau",
+    "season": 6,
+    "episode": 1,
+    "overview": "In der Schwarzen Festung verteidigt Thorn seinen Verrat, während Edd und Davos sich selbst verteidigen müssen. Sansa und Theon versuchen, der Kälte und den Hunden zu entfliehen."
+   },
+   {
+    "id": "tt0944947:6:2",
+    "title": "Zuhause",
+    "season": 6,
+    "episode": 2,
+    "overview": "Roose Boltons Frau gebirt einen legitimen Sohn und Erben. Ramsay hat seine eigene Art die Machtverhältnisse wieder ins Gleichgewicht zu rücken. Arya Stark macht immer weitere Fortschritte bei ihrem Training und Bran erfährt in seinen Visionen mehr über die Vergangenheit seiner Familie. In der schwarzen Festung sptzen sich die Ereignisse zu. Alliser Thorne und seine Getreuen fordern die Herausgabe von Jons Leichnam. Bevor die Dinge ausarten kommen plötzlich die Wildlinge zur Hilfe. Melisandre führt ein Wiederbelebungsritual bei Jon durch. Ser Davos ist voller Hoffnung, Tormund bleibt skeptisch. Wird das Vorhaben gelingen?"
+   },
+   {
+    "id": "tt0944947:6:3",
+    "title": "Eidbrecher",
+    "season": 6,
+    "episode": 3,
+    "overview": "Daenerys wird mit ihrer Zukunft konfrontiert. Arya trainiert, um niemand zu werden."
+   },
+   {
+    "id": "tt0944947:6:4",
+    "title": "Das Buch des Fremden",
+    "season": 6,
+    "episode": 4,
+    "overview": "Theon hat den Weg zu Yara und den Eiseninseln geschafft und an der Mauer kommt es zu dem lang ersehnten Wiedersehen zwischen Jon und Sansa. Allerdings währt die Freude nicht lang, da kurz darauf ein Brief von Ramsay Bolton eintrifft. In Königsmund werden Pläne für die Befreiung von Margaery und Loras Tyrell geschmiedet. Jorah Mormont und Daario Naharis kommen Daenerys zur Hilfe, die hat jedoch bereits eigene Pläne für ihre Befreiiung ersonnen."
+   },
+   {
+    "id": "tt0944947:6:5",
+    "title": "Das Tor",
+    "season": 6,
+    "episode": 5,
+    "overview": "Arya bekommt ihre letzte Chance, sich zu beweisen. Bran erfährt die Herkunft der Weißen Wanderer. Jorah macht Daenerys ein Geständnis. Tyrion bemüht sich um einen ungewöhnlichen Verbündeten."
+   },
+   {
+    "id": "tt0944947:6:6",
+    "title": "Blut von meinem Blut",
+    "season": 6,
+    "episode": 6,
+    "overview": "Sam stellt Gilly und „seinen“ Sohn seiner Familie vor, was erwartungsgemäß alles andere als harmonisch abläuft. In Königsmund versucht Jaime Königin Margaery zu retten, wenn nötig mit Gewalt. Allerdings werden seine Pläne ausgerechnet von seinem eigenen Sohn und König Tommen durchkreuzt. Arya Stark versagt bei ihrer letzten Prüfung. Bran und Meera fliehen derweil immer noch vor den weißen Wanderern, als ihnen plötzlich ein mysteriöser Reiter zur Hilfe eilt. Ihr Retter ist allerdings kein Unbekannter …"
+   },
+   {
+    "id": "tt0944947:6:7",
+    "title": "Der Gebrochene",
+    "season": 6,
+    "episode": 7,
+    "overview": "Der hohe Spatz fasst ein neues Ziel ins Auge: Olenna Tyrell. Jaime tritt Brynden \"Schwarzfisch\" Tully gegenüber. Jon Schnee versucht eine Armee zu mobilisieren. Und ein Totgeglaubter taucht wieder auf."
+   },
+   {
+    "id": "tt0944947:6:8",
+    "title": "Niemand",
+    "season": 6,
+    "episode": 8,
+    "overview": "Sandor Clegane nimmt Rache. Cersei lehnt sich gegen den \"Hohen Spatz\" auf. Brienne von Tarth trifft Jamie Lannister vor der belagerten Festung Schnellwasser. Und Arya kämpft um ihr Leben."
+   },
+   {
+    "id": "tt0944947:6:9",
+    "title": "Die Schlacht der Bastarde",
+    "season": 6,
+    "episode": 9,
+    "overview": "Meereen steht unter Feuer! Doch Daenerys schlägt mit ihren Drachen und Dothraki zurück. Jon Schnee, Sansa und ihre zusammengewürfelten Gefolgsleute treffen auf die Überzahl von Ramsays Soldaten."
+   },
+   {
+    "id": "tt0944947:6:10",
+    "title": "Die Winde des Winters",
+    "season": 6,
+    "episode": 10,
+    "overview": "Tyrion berät Daenerys zu dem bevorstehenden Kampf. Jon und Sansa besprechen ihre Zukunft. In Königsmund beginnen Gerichtsverfahren."
+   },
+   {
+    "id": "tt0944947:7:1",
+    "title": "Drachenstein",
+    "season": 7,
+    "episode": 1,
+    "overview": "Arya bringt ihre Rache an den Freys zu Ende. Jon Schnee organisiert die Verteidigung des Nordens. Cersei ist von Feinden umgeben und sucht neue Verbündete. Und Daenerys erreicht ihre Heimat Drachenstein."
+   },
+   {
+    "id": "tt0944947:7:2",
+    "title": "Sturmtochter",
+    "season": 7,
+    "episode": 2,
+    "overview": "Daenerys trifft Melisandre und lädt Jon Schnee nach Drachenstein. Doch nicht nur seine Schwester Sansa warnt ihn vor einer Falle. Daenerys' wichtigster Berater Tyrion plant die Eroberung von Westeros."
+   },
+   {
+    "id": "tt0944947:7:3",
+    "title": "Die Gerechtigkeit der Königin",
+    "season": 7,
+    "episode": 3,
+    "overview": "Jon Schnee trifft Daenerys Targaryen. Euron Graufreud bringt seine Gefangenen zur Königin Cersei Lannister nach Königsmund. Und Daenerys Armee der Unbefleckten will Casterlystein erobern."
+   },
+   {
+    "id": "tt0944947:7:4",
+    "title": "Kriegsbeute",
+    "season": 7,
+    "episode": 4,
+    "overview": "Jamie will die Schulden der Lannisters mit der Kriegsbeute begleichen. Arya kehrt in ihre Heimat zurück. Jon Schnee findet das Drachenglas unter Drachenstein. Und Daenerys schlägt zurück."
+   },
+   {
+    "id": "tt0944947:7:5",
+    "title": "Ostwacht",
+    "season": 7,
+    "episode": 5,
+    "overview": "Daenerys stellt die überlebenden Lannister-Soldaten vor eine Entscheidung von Leben und Tod. Tyrion wagt sich zurück in die Höhle des Löwen. Cersei hat eine erfreuliche Nachricht für ihren Bruder Jaime."
+   },
+   {
+    "id": "tt0944947:7:6",
+    "title": "Jenseits der Mauer",
+    "season": 7,
+    "episode": 6,
+    "overview": "Jon Schnee steht jenseits der Mauer bald der ersten Bedrohung gegenüber. Auf Drachenstein sind sich Daenerys und Tyrion uneinig. In Winterfell wächst Aryas Misstrauen gegenüber Sansa."
+   },
+   {
+    "id": "tt0944947:7:7",
+    "title": "Der Drache und der Wolf",
+    "season": 7,
+    "episode": 7,
+    "overview": "Tyrion und Jon sind unterwegs nach Königsmund - mit einer wertvollen, lebendigen Fracht an Bord. Tyrion muss Cersei überzeugen, gemeinsam in die Schlacht gegen die Weißen Wanderer zu ziehen."
+   },
+   {
+    "id": "tt0944947:8:1",
+    "title": "Winterfell",
+    "season": 8,
+    "episode": 1,
+    "overview": "In Winterfell angekommen, kämpfen Jon und Daenerys darum, einen gespaltenen Norden zu vereinen."
+   },
+   {
+    "id": "tt0944947:8:2",
+    "title": "Ein Ritter der Sieben Königslande",
+    "season": 8,
+    "episode": 2,
+    "overview": "Jaime wird in Winterfell mit seiner Vergangenheit konfrontiert: Er sieht Bran wieder, den er einst aus dem Fenster gestoßen hat, und trifft Daenerys, deren Vater er ermordet hat. Tormund bringt indes die Nachricht vom Durchbruch der Untoten."
+   },
+   {
+    "id": "tt0944947:8:3",
+    "title": "Die Lange Nacht",
+    "season": 8,
+    "episode": 3,
+    "overview": "Der Nachtkönig und seine Armee sind in Winterfell eingetroffen und die große Schlacht beginnt."
+   },
+   {
+    "id": "tt0944947:8:4",
+    "title": "Die Letzten der Starks",
+    "season": 8,
+    "episode": 4,
+    "overview": "Während sich die Vorbereitungen für die finale Schlacht zuspitzen, werden noch einmal alte Familienbünde auf den Prüfstand gestellt."
+   },
+   {
+    "id": "tt0944947:8:5",
+    "title": "Die Glocken",
+    "season": 8,
+    "episode": 5,
+    "overview": "Die Schlacht um Westeros nimmt ihren Lauf."
+   },
+   {
+    "id": "tt0944947:8:6",
+    "title": "Der Eiserne Thron",
+    "season": 8,
+    "episode": 6,
+    "overview": "Nach dem verheerenden Angriff auf Königsmund muss sich Daenerys den Überlebenden stellen."
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "tt37196475",
+  "type": "series",
+  "name": "Frisco King",
+  "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+  "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
+  "releaseInfo": "2026",
+  "imdbRating": 7.2,
+  "genres": [
+   "Komédia",
+   "Krimi",
+   "Dráma"
+  ],
+  "runtime": "41 min",
+  "videos": [
+   {
+    "id": "tt37196475:1:1",
+    "title": "Život je potvora - a tá má poriadne ostré zuby",
+    "season": 1,
+    "episode": 1,
+    "overview": "Bez peňazí a na úteku sa Lee vracia do New Orleans a obracia sa na svojho bývalého parťáka Dwighta."
+   },
+   {
+    "id": "tt37196475:1:2",
+    "title": "Ak chceš niečo získať, musíš niečo obetovať",
+    "season": 1,
+    "episode": 2,
+    "overview": "Lee premení nenápadný rozvoz bielizne na začiatok veľkého impéria."
+   },
+   {
+    "id": "tt37196475:1:3",
+    "title": "Epizóda 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "While Teddy grows their delivery business, Lee spots untapped potential in Frisco. But as Dwight pushes for results, Lee realizes that staying ahead isn't easy in a town where everyone's got a hustle."
+   },
+   {
+    "id": "tt37196475:1:4",
+    "title": "Epizóda 4",
+    "season": 1,
+    "episode": 4,
+    "overview": ""
+   },
+   {
+    "id": "tt37196475:1:5",
+    "title": "Epizóda 5",
+    "season": 1,
+    "episode": 5,
+    "overview": ""
+   },
+   {
+    "id": "tt37196475:1:6",
+    "title": "Epizóda 6",
+    "season": 1,
+    "episode": 6,
+    "overview": ""
+   },
+   {
+    "id": "tt37196475:1:7",
+    "title": "Epizóda 7",
+    "season": 1,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt37196475:1:8",
+    "title": "Epizóda 8",
+    "season": 1,
+    "episode": 8,
+    "overview": ""
+   }
+  ]
+ }
+}

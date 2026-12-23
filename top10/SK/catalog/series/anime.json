@@ -20,6 +20,22 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "Simpsonovci",
+   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
+   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
+   "genres": [
+    "Animovaný",
+    "Komédia"
+   ],
+   "runtime": "27 min"
+  },
+  {
    "id": "tt2861424",
    "type": "series",
    "name": "Rick a Morty",
@@ -76,22 +92,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Simpsonovci",
-   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
-   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -114,25 +114,22 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt23640964",
+   "id": "tt43613803",
    "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/245378575/s332/pokemon.jpg",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/pokemon.jpg",
-   "description": "Desaťročný chlapec Ash sa snaží splniť si svoj sen a stať sa Pokémon majstrom. Jeho cesta však nie je ľahká.  Počas nej musí prekonať mnoho nebezpečenstiev. Cestu mu neuľahčujú ani Rakeťáci, ktorí využijú  každú príležitosť, aby mu ukradli jeho Pikachu. Pri súbojoch mu pomáhajú aj jeho verní priatelia Misty a Brok, ktorí ho sprevádzajú už od začiatku jeho putovania.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Rodinný",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "23 min"
+   "runtime": "26 min"
   },
   {
    "id": "tt2580046",
@@ -155,22 +152,25 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt43613803",
+   "id": "tt23640964",
    "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/245378575/s332/pokemon.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/pokemon.jpg",
+   "description": "Desaťročný chlapec Ash sa snaží splniť si svoj sen a stať sa Pokémon majstrom. Jeho cesta však nie je ľahká.  Počas nej musí prekonať mnoho nebezpečenstiev. Cestu mu neuľahčujú ani Rakeťáci, ktorí využijú  každú príležitosť, aby mu ukradli jeho Pikachu. Pri súbojoch mu pomáhajú aj jeho verní priatelia Misty a Brok, ktorí ho sprevádzajú už od začiatku jeho putovania.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
    "genres": [
+    "Akčný",
     "Animovaný",
+    "Komédia",
     "Dráma",
-    "Thriller",
+    "Fantasy",
+    "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "26 min"
+   "runtime": "23 min"
   },
   {
    "id": "tt0121955",
@@ -262,15 +262,15 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt39395275",
+   "id": "tt21209876",
    "type": "series",
-   "name": "Dragon Ball Super: Beerus",
-   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
+   "name": "Solo Leveling",
+   "poster": "https://images.justwatch.com/poster/310154566/s332/solo-leveling.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
-   "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/317053028/s1920/solo-leveling.jpg",
+   "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.5,
    "genres": [
     "Akčný",
     "Animovaný",

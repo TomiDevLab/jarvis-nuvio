@@ -84,21 +84,6 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt1856101",
    "type": "movie",
    "name": "Blade Runner 2049",
@@ -134,6 +119,25 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.justwatch.com/poster/356577653/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "141 min"
+  },
+  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter a Kameň mudrcov",
@@ -149,6 +153,22 @@
     "Rodinný"
    ],
    "runtime": "152 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
   },
   {
    "id": "tt0181689",
@@ -167,22 +187,6 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
-  },
-  {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
   },
   {
    "id": "tt1392170",

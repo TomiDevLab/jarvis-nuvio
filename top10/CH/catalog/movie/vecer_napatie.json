@@ -18,6 +18,24 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "150 min"
+  },
+  {
    "id": "tt1856101",
    "type": "movie",
    "name": "Blade Runner 2049",
@@ -36,22 +54,21 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt31378509",
+   "id": "tt1392170",
    "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "name": "Die Tribute von Panem - The Hunger Games",
+   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
-   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
    "genres": [
     "Akčný",
-    "Dráma",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "150 min"
+   "runtime": "142 min"
   },
   {
    "id": "tt1951264",
@@ -72,38 +89,22 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt1392170",
+   "id": "tt7131622",
    "type": "movie",
-   "name": "Die Tribute von Panem - The Hunger Games",
-   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
    "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
-   "id": "tt31193180",
-   "type": "movie",
-   "name": "Blood & Sinners",
-   "poster": "https://images.justwatch.com/poster/331456487/s332/sinners.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/sinners.jpg",
-   "description": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Horor",
+    "Komédia",
+    "Dokumentárny",
+    "Dráma",
     "Thriller"
    ],
-   "runtime": "137 min"
+   "runtime": "162 min"
   },
   {
    "id": "tt7526136",
@@ -194,23 +195,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt26657236",
-   "type": "movie",
-   "name": "Backrooms",
-   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
-   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "111 min"
-  },
-  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Das Ende der Sterne",
@@ -227,6 +211,23 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt26657236",
+   "type": "movie",
+   "name": "Backrooms",
+   "poster": "https://images.justwatch.com/poster/347350359/s332/backrooms-everything-must-go.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345862603/s1920/backrooms-everything-must-go.jpg",
+   "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "111 min"
   },
   {
    "id": "tt28996126",

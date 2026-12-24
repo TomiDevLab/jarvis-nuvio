@@ -140,56 +140,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt1020530",
-   "type": "movie",
-   "name": "Eden Lake",
-   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
-   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
-   "releaseInfo": "2008",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt4024814",
-   "type": "movie",
-   "name": "Fucking Berlin",
-   "poster": "https://images.justwatch.com/poster/11658791/s332/Fucking-Berlin.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/211945957/s1920/Fucking-Berlin.jpg",
-   "description": "Für Sonia bricht die vielleicht aufregendste Zeit ihres Lebens an, denn die 20-Jährige zieht für ein Mathematikstudium nach Berlin. Dort angekommen, beginnt sie schon bald, sich einen neuen Freundeskreis aufzubauen und dann verliebt sie sich auch noch in den liebenswürdigen, aber verantwortungslosen Ladja. Es gibt nur einen großen Haken: Das liebe Geld ist ein wenig knapp und deswegen beschließt Sonia eines Tages, aus finanzieller Not aber auch aus Neugier, den Weg in die Prostitution einzuschlagen.",
-   "releaseInfo": "2016",
-   "imdbRating": 5.2,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt0089907",
-   "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt0307987",
    "type": "movie",
    "name": "Bad Santa: Extended Version",
@@ -224,24 +174,73 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Komédia",
-    "Dráma",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "52 min"
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt0089907",
+   "type": "movie",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Drei Haselnüsse für Aschenbrödel",
+   "poster": "https://images.justwatch.com/poster/47248359/s332/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
+   "description": "Seit dem Tod ihres Vaters, lebt das hübsche und liebenswerte Aschenbrödel im Hause seiner raffgierigen und habsüchtigen Stiefmutter und führt hier das Leben einer einfachen Magd. Eine arbeitsreiche Woche folgt für das junge Mädchen deshalb der nächsten, bis sie eines Tages im Wald einen Prinzen trifft und sich Hals über Kopf in ihn verliebt. An ein Wiedersehen wäre für Aschenbrödel dabei natürlich eigentlich nicht zu denken, doch zum Glück ist sie im Besitz von drei magischen Haselnüssen.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
+   "id": "tt1020530",
+   "type": "movie",
+   "name": "Eden Lake",
+   "poster": "https://images.justwatch.com/poster/139856957/s332/Eden-Lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/182145154/s1920/Eden-Lake.jpg",
+   "description": "Das Mittelklassepaar Jenny und Steve fahren zum Zelten an den von dichtem Wald umgebenen Eden Lake. Dort kommt es zum Konflikt und Pöbeleien mit einer Jugendbande. Das junge Paar bemerkt bald darauf den Diebstahl der Autoschlüssel und Handys. Sie stellen die Bande zur Rede doch es kommt zu einem folgenschweren Handgemenge in dessen Verlauf Steve den Hund des Anführers Brett tötet. Brett ist derart aufgebracht, dass er die Bande auffordert Steve und Jenny zu verfolgen …",
+   "releaseInfo": "2008",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "91 min"
   }
  ]
 }

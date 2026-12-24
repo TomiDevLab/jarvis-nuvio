@@ -56,23 +56,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt0213327",
-   "type": "series",
-   "name": "Andromeda",
-   "poster": "https://images.justwatch.com/poster/244252880/s332/Andromeda.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/47037556/s1920/Andromeda.jpg",
-   "description": "In der Science-Fiction-Serie Andromeda befindet sich Dylan Hunt nach seiner Befreiung aus dem Schwarzen Loch mit seinem Team auf dem Raumschiff Andromeda, das er regelmäßig vor Angriffen schützen muss. Gleichzeitig versucht er mit seiner Crew, das Commonwealth wieder aufzubauen, dort den Frieden herzustellen und die Galaxien wieder zu vereinen. Dabei wird auch die Andromeda-Crew von anderen Sternen angegriffen und muss sich um ihre Sicherheit bemühen sowie anderen Mannschaften zur Seite stehen. Auch in ihren eigenen Reihen können sie sich der Loyalität der einzelnen Crew-Mitglieder nicht immer sicher sein.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt0348913",
    "type": "series",
    "name": "Dead Like Me - So gut wie tot",
@@ -90,6 +73,23 @@
     "Sci-Fi"
    ],
    "runtime": "45 min"
+  },
+  {
+   "id": "tt0213327",
+   "type": "series",
+   "name": "Andromeda",
+   "poster": "https://images.justwatch.com/poster/244252880/s332/Andromeda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/47037556/s1920/Andromeda.jpg",
+   "description": "In der Science-Fiction-Serie Andromeda befindet sich Dylan Hunt nach seiner Befreiung aus dem Schwarzen Loch mit seinem Team auf dem Raumschiff Andromeda, das er regelmäßig vor Angriffen schützen muss. Gleichzeitig versucht er mit seiner Crew, das Commonwealth wieder aufzubauen, dort den Frieden herzustellen und die Galaxien wieder zu vereinen. Dabei wird auch die Andromeda-Crew von anderen Sternen angegriffen und muss sich um ihre Sicherheit bemühen sowie anderen Mannschaften zur Seite stehen. Auch in ihren eigenen Reihen können sie sich der Loyalität der einzelnen Crew-Mitglieder nicht immer sicher sein.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt31510819",

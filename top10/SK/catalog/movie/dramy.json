@@ -102,6 +102,23 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Duna: Časť druhá",
+   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
+   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "167 min"
+  },
+  {
    "id": "tt36413910",
    "type": "movie",
    "name": "Komárí pohár",
@@ -138,23 +155,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Duna: Časť druhá",
-   "poster": "https://images.justwatch.com/poster/323467462/s332/duna-cast-druha.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310569186/s1920/duna-cast-druha.jpg",
-   "description": "V druhom pokračovaní epickej ságy sa Paul Atreides spojí s Chani a Fremenmi, aby sa pomstil sprisahancom, ktorí zničili jeho rodinu, a snaží sa zabrániť hroznej budúcnosti, ktorú môže predpovedať iba on.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "167 min"
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Cesta mladého bojovníka",
@@ -188,6 +188,25 @@
     "Romantický"
    ],
    "runtime": "164 min"
+  },
+  {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
   },
   {
    "id": "tt11378946",
@@ -241,25 +260,6 @@
     "Sci-Fi"
    ],
    "runtime": "164 min"
-  },
-  {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
   }
  ]
 }

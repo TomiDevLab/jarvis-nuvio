@@ -102,24 +102,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
-   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
-  },
-  {
    "id": "tt31378509",
    "type": "movie",
    "name": "Dune: Part Three",
@@ -138,6 +120,24 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt1856101",
+   "type": "movie",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
+   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "164 min"
+  },
+  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter und der Stein der Weisen",
@@ -153,6 +153,23 @@
     "Rodinný"
    ],
    "runtime": "152 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
   },
   {
    "id": "tt1951264",
@@ -173,21 +190,22 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt0314331",
+   "id": "tt7131622",
    "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
    "genres": [
     "Komédia",
+    "Dokumentárny",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "135 min"
+   "runtime": "162 min"
   },
   {
    "id": "tt1392170",
@@ -205,23 +223,6 @@
     "Sci-Fi"
    ],
    "runtime": "142 min"
-  },
-  {
-   "id": "tt31193180",
-   "type": "movie",
-   "name": "Blood & Sinners",
-   "poster": "https://images.justwatch.com/poster/331456487/s332/sinners.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/sinners.jpg",
-   "description": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "137 min"
   }
  ]
 }

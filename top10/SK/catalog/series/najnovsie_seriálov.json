@@ -121,6 +121,23 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt36475261",
    "type": "series",
    "name": "Pride and Prejudice",
@@ -172,40 +189,6 @@
     "Thriller"
    ],
    "runtime": "38 min"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
-   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "41 min"
-  },
-  {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600966/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
   },
   {
    "id": "tt23148340",

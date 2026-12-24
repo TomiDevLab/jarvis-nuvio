@@ -156,21 +156,23 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt37287335",
+   "id": "tt32213169",
    "type": "movie",
-   "name": "Obsession – Du sollst mich lieben",
-   "poster": "https://images.justwatch.com/poster/346904016/s332/obsession-du-sollst-mich-lieben.jpg",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345890808/s1920/obsession-du-sollst-mich-lieben.jpg",
-   "description": "Als der hoffnungslose Romantiker Bear einen magischen Gegenstand nutzt, damit sein Crush endlich Gefühle für ihn entwickelt, muss er feststellen, dass manche Wünsche einen finsteren, unheimlichen Tribut fordern.",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "imdbRating": 6.4,
    "genres": [
-    "Fantasy",
-    "Horor",
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
     "Thriller"
    ],
-   "runtime": "109 min"
+   "runtime": "106 min"
   }
  ]
 }

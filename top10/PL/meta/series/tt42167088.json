@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "id": "tt42167088",
+  "type": "series",
+  "name": "Genialna M.",
+  "poster": "https://images.justwatch.com/poster/357663783/s332/genialna-m.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/357663797/s1920/genialna-m.jpg",
+  "description": "Marta pracuje jako sprzątaczka w komisariacie w Bielsku-Białej. Pewnego wieczora, nie mogąc oprzeć się pokusie, zaczyna porządkować tablicę śledczą dotyczącą skomplikowanej sprawy, która utknęła w martwym punkcie. Ku zaskoczeniu funkcjonariuszy odkrywa poszlakę, która znacznie przybliża ich do schwytania sprawcy. Wkrótce okazuje się, że Marta ma nieprawdopodobnie wysoki iloraz inteligencji wynoszący 160. Mimo że ponadprzeciętny intelekt nie przynosi jej zbyt wielu korzyści w codziennym życiu, może okazać się potężną bronią w walce z przestępczością – dlatego bystra sprzątaczka zaczyna wspierać policję w rozwiązywaniu spraw kryminalnych.",
+  "releaseInfo": "2026",
+  "imdbRating": 4.9,
+  "genres": [
+   "Komédia",
+   "Krimi"
+  ],
+  "runtime": "44 min",
+  "videos": [
+   {
+    "id": "tt42167088:1:1",
+    "title": "Odcinek 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Marta dostrzega w aktach sprawy istotny szczegół, który przeoczyli śledczy."
+   },
+   {
+    "id": "tt42167088:1:2",
+    "title": "Odcinek 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Kiedy w hotelu zostaje znalezione ciało, Marta pomaga komisarzowi Krasowskiemu ze śledztwem."
+   },
+   {
+    "id": "tt42167088:1:3",
+    "title": "Odcinek 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Śmierć weterynarki budzi podejrzenia Marty, która postanawia zbadać przeszłość ofiary."
+   },
+   {
+    "id": "tt42167088:1:4",
+    "title": "Odcinek 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Podejrzliwa w związku ze śmiercią weterynarza, Marta zagłębia się w przeszłość ofiary."
+   },
+   {
+    "id": "tt42167088:1:5",
+    "title": "Odcinek 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Pomimo trudnego okresu Marta pomaga Adamowi w sprawie o usiłowanie morderstwa."
+   },
+   {
+    "id": "tt42167088:1:6",
+    "title": "Odcinek 6",
+    "season": 1,
+    "episode": 6,
+    "overview": ""
+   },
+   {
+    "id": "tt42167088:1:7",
+    "title": "Odcinek 7",
+    "season": 1,
+    "episode": 7,
+    "overview": ""
+   },
+   {
+    "id": "tt42167088:1:8",
+    "title": "Odcinek 8",
+    "season": 1,
+    "episode": 8,
+    "overview": ""
+   }
+  ]
+ }
+}

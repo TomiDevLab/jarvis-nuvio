@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0426761",
-   "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dokumentárny"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt2044056",
    "type": "series",
    "name": "The Story of Film: An Odyssey",
@@ -32,6 +16,22 @@
     "Európsky"
    ],
    "runtime": "62 min"
+  },
+  {
+   "id": "tt0426761",
+   "type": "series",
+   "name": "Navy SEALS - BUDS Class 234",
+   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "releaseInfo": "2000",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dokumentárny"
+   ],
+   "runtime": "47 min"
   },
   {
    "id": "tt30422102",
@@ -117,23 +117,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt50688819",
-   "type": "series",
-   "name": "OOBAH: Scams for a Better Tomorrow",
-   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
-   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "30 min"
-  },
-  {
    "id": "tt15715850",
    "type": "series",
    "name": "The Greatest",
@@ -167,6 +150,23 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt50688819",
+   "type": "series",
+   "name": "OOBAH: Scams for a Better Tomorrow",
+   "poster": "https://images.justwatch.com/poster/358399518/s332/oobah-scams-for-a-better-tomorrow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
+   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Reality"
+   ],
+   "runtime": "31 min"
+  },
+  {
    "id": "tt52101992",
    "type": "series",
    "name": "TIMBERLAKE",
@@ -175,11 +175,28 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
    "releaseInfo": "2026",
-   "imdbRating": 4.6,
+   "imdbRating": 4.8,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "62 min"
+  },
+  {
+   "id": "tt45390981",
+   "type": "series",
+   "name": "The Wargame",
+   "poster": "https://images.justwatch.com/poster/354926431/s332/the-wargame.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348061765/s1920/the-wargame.jpg",
+   "description": "Skupina vysokopostavených politikov, vojenských veliteľov a spravodajských expertov sa zapája do simulácie ruského útoku na britské územie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Vojnový"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt0386950",
@@ -215,23 +232,6 @@
     "Vojnový"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt10541088",
-   "type": "series",
-   "name": "Clarksonova farma",
-   "poster": "https://images.justwatch.com/poster/247276200/s332/clarksons-farm.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304788881/s1920/clarksons-farm.jpg",
-   "description": "Sledujte Jeremyho Clarksona počas toho, ako sa vydáva na svoje najnovšie dobrodružstvo - farmárčenie. Muž, ktorý pri niekoľkých príležitostiach tvrdil, že je alergický na akúkoľvek manuálnu prácu, sa rozhodne pustiť do tej najnáročnejšej práce, ktorá existuje. Čo by sa asi tak mohlo pokaziť?",
-   "releaseInfo": "2021",
-   "imdbRating": 9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Reality"
-   ],
-   "runtime": "48 min"
   }
  ]
 }

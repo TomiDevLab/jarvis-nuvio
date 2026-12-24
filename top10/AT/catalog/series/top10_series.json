@@ -91,6 +91,25 @@
    "runtime": "51 min"
   },
   {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Dead Like Me - So gut wie tot",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/So-gut-wie-tot-Dead-Like-Me-Der-Film.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/So-gut-wie-tot-Dead-Like-Me-Der-Film.jpg",
+   "description": "Nach dem ihr Stammlokal abgebrannt ist, bekommen Georgia und ihre Kollegen einen neuen Boss. Dieser nimmt es mit den Seelensammler-Regeln nicht so genau, was sich bald auf das Team abfärbt. Während ihre Freunde zum Opfer ihrer Wünsche für Geld, Erfolg und Ruhm werden, bricht Georgia eine andere Regel. Sie enthüllt ihre wahre Identität ihrer jüngeren Schwester.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -126,25 +145,6 @@
    "runtime": "37 min"
   },
   {
-   "id": "tt0348913",
-   "type": "series",
-   "name": "Dead Like Me - So gut wie tot",
-   "poster": "https://images.justwatch.com/poster/354587758/s332/So-gut-wie-tot-Dead-Like-Me-Der-Film.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238485155/s1920/So-gut-wie-tot-Dead-Like-Me-Der-Film.jpg",
-   "description": "Nach dem ihr Stammlokal abgebrannt ist, bekommen Georgia und ihre Kollegen einen neuen Boss. Dieser nimmt es mit den Seelensammler-Regeln nicht so genau, was sich bald auf das Team abfärbt. Während ihre Freunde zum Opfer ihrer Wünsche für Geld, Erfolg und Ruhm werden, bricht Georgia eine andere Regel. Sie enthüllt ihre wahre Identität ihrer jüngeren Schwester.",
-   "releaseInfo": "2003",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -162,21 +162,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt8014982",
+   "id": "tt7587890",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "name": "The Rookie",
+   "poster": "https://images.justwatch.com/poster/109005818/s332/The-Rookie.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/340740092/s1920/The-Rookie.jpg",
+   "description": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "releaseInfo": "2018",
+   "imdbRating": 8,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "55 min"
+   "runtime": "43 min"
   }
  ]
 }

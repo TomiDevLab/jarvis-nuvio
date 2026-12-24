@@ -33,22 +33,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt32093575",
-   "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
-   "releaseInfo": "2026",
-   "imdbRating": 4.7,
-   "genres": [
-    "Komédia",
-    "Horor"
-   ],
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -66,6 +50,22 @@
     "Európsky"
    ],
    "runtime": "82 min"
+  },
+  {
+   "id": "tt32093575",
+   "type": "movie",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.7,
+   "genres": [
+    "Komédia",
+    "Horor"
+   ],
+   "runtime": "95 min"
   },
   {
    "id": "tt2709692",
@@ -86,6 +86,25 @@
     "Európsky"
    ],
    "runtime": "85 min"
+  },
+  {
+   "id": "tt0059026",
+   "type": "movie",
+   "name": "Vianoce Charlieho Browna",
+   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
+   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
+   "releaseInfo": "1965",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Hudobný"
+   ],
+   "runtime": "25 min"
   },
   {
    "id": "tt0093748",
@@ -121,40 +140,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0059026",
-   "type": "movie",
-   "name": "Vianoce Charlieho Browna",
-   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
-   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
-   "releaseInfo": "1965",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Hudobný"
-   ],
-   "runtime": "25 min"
-  },
-  {
-   "id": "tt10218112",
-   "type": "movie",
-   "name": "Courageous Warriors Beauty from the Ashes",
-   "poster": "https://images.justwatch.com/poster/354526450/s332/courageous-warriors-beauty-from-the-ashes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324323740/s1920/courageous-warriors-beauty-from-the-ashes.jpg",
-   "description": "Courageous Warriors, Beauty from the Ashes documentary explores the obstacles that women face while battling breast cancer. It is the journey of extraordinary women, young and old, who took their life altering circumstances and recovery from breast cancer, a leap beyond medical diagnosis. They created new paths of wholeness through body, mind, and spirit. Now they offer those gifts to others.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.3,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -173,6 +158,22 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt1800308",
+   "type": "movie",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma"
+   ],
+   "runtime": "77 min"
   },
   {
    "id": "tt45117594",
@@ -209,38 +210,19 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt10218112",
    "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
+   "name": "Courageous Warriors Beauty from the Ashes",
+   "poster": "https://images.justwatch.com/poster/354526450/s332/courageous-warriors-beauty-from-the-ashes.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/324323740/s1920/courageous-warriors-beauty-from-the-ashes.jpg",
+   "description": "Courageous Warriors, Beauty from the Ashes documentary explores the obstacles that women face while battling breast cancer. It is the journey of extraordinary women, young and old, who took their life altering circumstances and recovery from breast cancer, a leap beyond medical diagnosis. They created new paths of wholeness through body, mind, and spirit. Now they offer those gifts to others.",
+   "releaseInfo": "2022",
+   "imdbRating": 9.3,
    "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Dokumentárny"
    ],
-   "runtime": "26 min"
-  },
-  {
-   "id": "tt1800308",
-   "type": "movie",
-   "name": "Inside Lara Roxx",
-   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
-   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
-   "releaseInfo": "2011",
-   "imdbRating": 6.6,
-   "genres": [
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "77 min"
+   "runtime": "91 min"
   }
  ]
 }

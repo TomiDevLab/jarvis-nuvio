@@ -124,6 +124,25 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt3581920",
+   "type": "series",
+   "name": "Posledný z nás",
+   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
+   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
    "id": "tt10946316",
    "type": "series",
    "name": "The Institute",
@@ -177,25 +196,6 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt3581920",
-   "type": "series",
-   "name": "Posledný z nás",
-   "poster": "https://images.justwatch.com/poster/301981211/s332/the-last-of-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302127018/s1920/the-last-of-us.jpg",
-   "description": "V roku 2003 zmenila parazitická hubová infekcia ľudí na násilné bytosti známe ako Infikovaní. O dvadsať rokov neskôr je preživší Joel najatý, aby prepašoval Ellie k rebelskej skupine Svetlušiek. To, čo malo byť rýchlou úlohou, sa mení na desivú cestu v seriáli, ktorý oživuje kultovú videohru.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt39980704",
    "type": "series",
    "name": "YAGA",
@@ -233,6 +233,25 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt0052520",
+   "type": "series",
+   "name": "Zóna súmraku",
+   "poster": "https://images.justwatch.com/poster/79970590/s332/zona-sumraku.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310086042/s1920/zona-sumraku.jpg",
+   "description": "Séria nesúvisiacich príbehov obsahujúcich drámu, psychologický thriller, fantáziu, sci-fi, napätie alebo hrôzu, často končiac strašidelným alebo neočakávaným zvratom.",
+   "releaseInfo": "1959",
+   "imdbRating": 9,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "28 min"
+  },
+  {
    "id": "tt35934755",
    "type": "series",
    "name": "Below",
@@ -248,27 +267,6 @@
     "Thriller"
    ],
    "runtime": "40 min"
-  },
-  {
-   "id": "tt10361016",
-   "type": "series",
-   "name": "Penny Dreadful: Mesto anjelov",
-   "poster": "https://images.justwatch.com/poster/175851811/s332/penny-dreadful-mesto-anjelov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/175851815/s1920/penny-dreadful-mesto-anjelov.jpg",
-   "description": "Voľné pokračovanie seriálu Penny Dreadful nás zavedie do Los Angeles, konkrétne do roku 1938. Tu nám budú predstavené silné mexicko-americké vplyvy, tradície a povesti spolu s nepokojmi medzi jednotlivými sociálnymi triedami a rasami. Hlavná pozornosť je upriamená boji medzi božstvom Santa Muerte a Diablom.",
-   "releaseInfo": "2020",
-   "imdbRating": 6.1,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Fantasy",
-    "Historický",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
   }
  ]
 }

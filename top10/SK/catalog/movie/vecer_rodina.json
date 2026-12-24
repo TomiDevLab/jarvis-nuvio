@@ -89,27 +89,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -146,23 +125,25 @@
    "runtime": "152 min"
   },
   {
-   "id": "tt29283995",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "Sliepka",
-   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
-   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026",
-   "imdbRating": 6.9,
+   "imdbRating": 7.4,
    "genres": [
+    "Akčný",
+    "Animovaný",
     "Komédia",
     "Krimi",
-    "Dráma",
     "Rodinný",
-    "Thriller"
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "97 min"
+   "runtime": "119 min"
   },
   {
    "id": "tt0338348",
@@ -180,6 +161,25 @@
     "Rodinný"
    ],
    "runtime": "100 min"
+  },
+  {
+   "id": "tt29283995",
+   "type": "movie",
+   "name": "Sliepka",
+   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
+   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt32213169",

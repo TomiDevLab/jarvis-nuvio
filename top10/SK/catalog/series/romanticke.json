@@ -67,39 +67,6 @@
    "runtime": "56 min"
   },
   {
-   "id": "tt0410975",
-   "type": "series",
-   "name": "Zúfalé manželky",
-   "poster": "https://images.justwatch.com/poster/242812769/s332/zufale-manzelky.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304427249/s1920/zufale-manzelky.jpg",
-   "description": "Mary Alice Young vyzerá tak šťastne. Nádherný dom na predmestí, spoľahlivý manžel, dieťa a mnoho ďalších vecí. Toto všetko sa rozhodla zanechať? Zdá sa, že áno, ale človek by tomu najradšej neveril. Lenže o pochybnostiach nemôže byť ani reči vo chvíli, keď táto žena ukončuje svoj na prvý pohľad šťastný život výstrelom revolvera. Lenže akokoľvek je to netradičný úvod, táto postava sa s divákmi rozhodne nelúči. Práve naopak. Bude to práve Mary Alice Young, ktorá nás bude sprevádzať po tomto malebnom predmestí a zoznámi nás nielen s jej rodinou, ale aj so susedmi a najmä s jej priateľkami. Iba vďaka jej teraz už nadprirodzenej schopnosti sa dostaneme do diskrétnych zákutí, ako sú spálne alebo toalety. A iba vďaka nej sa dozvieme veci, o ktorých nemajú tušenia ani tí, ktorých sa to najviac týka. Nazrime teda do životov jej piatich najlepších priateliek a spoznajme ich skutočné životy...",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt0108778",
    "type": "series",
    "name": "Priatelia",
@@ -114,22 +81,6 @@
     "Romantický"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt39943756",
-   "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt41939482",
@@ -150,21 +101,20 @@
    "runtime": "72 min"
   },
   {
-   "id": "tt26933824",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
    "releaseInfo": "2024",
-   "imdbRating": 7.7,
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "27 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt33546863",
@@ -182,24 +132,6 @@
     "Športový"
    ],
    "runtime": "52 min"
-  },
-  {
-   "id": "tt39443954",
-   "type": "series",
-   "name": "The Grim Lover",
-   "poster": "https://images.justwatch.com/poster/358337942/s332/the-grim-lover.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358337946/s1920/the-grim-lover.jpg",
-   "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "59 min"
   },
   {
    "id": "tt1567432",
@@ -222,6 +154,23 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt26933824",
+   "type": "series",
+   "name": "Nobody Wants This",
+   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
+   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "27 min"
+  },
+  {
    "id": "tt0898266",
    "type": "series",
    "name": "Teória veľkého tresku",
@@ -236,6 +185,24 @@
     "Romantický"
    ],
    "runtime": "20 min"
+  },
+  {
+   "id": "tt39443954",
+   "type": "series",
+   "name": "The Grim Lover",
+   "poster": "https://images.justwatch.com/poster/358337942/s332/the-grim-lover.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358337946/s1920/the-grim-lover.jpg",
+   "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "59 min"
   },
   {
    "id": "tt26743760",
@@ -254,6 +221,40 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt19800324",
+   "type": "series",
+   "name": "Sh**ting Stars",
+   "poster": "https://images.justwatch.com/poster/348307560/s332/sh-ting-stars.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348307563/s1920/sh-ting-stars.jpg",
+   "description": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "60 min"
+  },
+  {
+   "id": "tt0410975",
+   "type": "series",
+   "name": "Zúfalé manželky",
+   "poster": "https://images.justwatch.com/poster/242812769/s332/zufale-manzelky.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304427249/s1920/zufale-manzelky.jpg",
+   "description": "Mary Alice Young vyzerá tak šťastne. Nádherný dom na predmestí, spoľahlivý manžel, dieťa a mnoho ďalších vecí. Toto všetko sa rozhodla zanechať? Zdá sa, že áno, ale človek by tomu najradšej neveril. Lenže o pochybnostiach nemôže byť ani reči vo chvíli, keď táto žena ukončuje svoj na prvý pohľad šťastný život výstrelom revolvera. Lenže akokoľvek je to netradičný úvod, táto postava sa s divákmi rozhodne nelúči. Práve naopak. Bude to práve Mary Alice Young, ktorá nás bude sprevádzať po tomto malebnom predmestí a zoznámi nás nielen s jej rodinou, ale aj so susedmi a najmä s jej priateľkami. Iba vďaka jej teraz už nadprirodzenej schopnosti sa dostaneme do diskrétnych zákutí, ako sú spálne alebo toalety. A iba vďaka nej sa dozvieme veci, o ktorých nemajú tušenia ani tí, ktorých sa to najviac týka. Nazrime teda do životov jej piatich najlepších priateliek a spoznajme ich skutočné životy...",
+   "releaseInfo": "2004",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "43 min"
   }
  ]
 }

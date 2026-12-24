@@ -50,6 +50,25 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.justwatch.com/poster/358547364/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "141 min"
+  },
+  {
    "id": "tt7131622",
    "type": "movie",
    "name": "Once Upon a Time In... Hollywood",
@@ -111,7 +130,7 @@
    "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
    "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -194,23 +213,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
   },
   {
    "id": "tt16995302",

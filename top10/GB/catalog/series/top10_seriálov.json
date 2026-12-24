@@ -139,23 +139,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Black Doves",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -172,6 +155,23 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Black Doves",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
   }
  ]
 }

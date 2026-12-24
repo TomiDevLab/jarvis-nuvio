@@ -69,41 +69,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow",
-   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
-   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -123,6 +88,41 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow",
+   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
+   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
+  },
+  {
    "id": "tt1617661",
    "type": "movie",
    "name": "Jupiter na vzostupe",
@@ -139,22 +139,6 @@
     "Sci-Fi"
    ],
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0290002",
-   "type": "movie",
-   "name": "Jeho foter, to je lotor!",
-   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
-   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
-   "releaseInfo": "2004",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "115 min"
   },
   {
    "id": "tt32588798",
@@ -210,22 +194,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0372782",
-   "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt16578828",
    "type": "movie",
    "name": "Borders of Love",
@@ -242,21 +210,55 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0114924",
+   "id": "tt0372782",
    "type": "movie",
-   "name": "Kým si spal",
-   "poster": "https://images.justwatch.com/poster/302008709/s332/kym-si-spal.jpg",
+   "name": "A Good Lawyer's Wife",
+   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10979620/s1920/kym-si-spal.jpg",
-   "description": "Nenápadná Lucy pracuje na stanici metra - má byt, mačku, tajnú životnú lásku a nulovú šancu, že ju niekedy osloví. Až jedného dňa je muž jej snov zrazený pri náhodnom incidente na koľaje, Lucy nezaváha, zachráni mu život av nemocničnom zmätku je na základe náhodnej poznámky označená za jeho snúbenicu. Zatiaľ čo zachránený \"snúbenec\" je v kóme, zvyká si Lucy na život v novej rodine, ktorá ju prijala ako budúcu nevestu. Lenže tento sen v bdelom stave môže trvať len do chvíle, kým sa Peter preberie z bezvedomia. To prebudenie je sprevádzané istými rozpakmi, pretože si na túto snúbenicu práve nemôže spomenúť a situáciu začína výrazne komplikovať aj jeho brat Jack, ktorý v Lucy začína stále neodbytnejšie vidieť viac, než svoju budúcu Príbuznú. Je isté, že svadba nakoniec bude, ale do poslednej chvíle nie je jasné, kto si koho vo finále odvedie k oltáru... Romantická komédia o tom, že pravá láska prichádza v pravý čas - a život dopadne vždy trochu inak, než si to predstavujeme .",
-   "releaseInfo": "1995",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
+   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
+   "releaseInfo": "2003",
+   "imdbRating": 6,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "103 min"
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0096061",
+   "type": "movie",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0290002",
+   "type": "movie",
+   "name": "Jeho foter, to je lotor!",
+   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
+   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
+   "releaseInfo": "2004",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "115 min"
   }
  ]
 }

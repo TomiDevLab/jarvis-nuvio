@@ -56,6 +56,25 @@
    "runtime": "60 min"
   },
   {
+   "id": "tt0455275",
+   "type": "series",
+   "name": "Prison Break",
+   "poster": "https://images.justwatch.com/poster/26738125/s332/Prison-Break.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304501678/s1920/Prison-Break.jpg",
+   "description": "Michael Scofield ist ein erfolgreicher Ingenieur, doch er ist verzweifelt. Sein Bruder Lincoln Burrows wurde eines schrecklichen Mordes schuldig gesprochen und sitzt nun in der Todeszelle des Fox River Staatsgefängnisses. Trotz der erdrückenden Beweislage gegen Lincoln ist Michael von der Unschuld seines Bruders fest überzeugt. Michael sieht keinen anderen Ausweg mehr und entschließt sich zu einem waghalsigen Ausbruchsversuch. Notgedrungen überfällt Michael also eine Bank und wird kurzerhand in dasselbe Gefängnis gesteckt, in dem sein Bruder sitzt. Zusammen wollen die beiden nun Ausbrechen und die Unschuld von Lincoln beweisen. Pikanterweise verdient sich Michael mit dem Bau von Gefängnissen seinen Lebensunterhalt, was dazu führt, dass er die gesamten Pläne des Fox River besitzt..",
+   "releaseInfo": "2005",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "44 min"
+  },
+  {
    "id": "tt6468322",
    "type": "series",
    "name": "Haus des Geldes",
@@ -113,25 +132,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0455275",
-   "type": "series",
-   "name": "Prison Break",
-   "poster": "https://images.justwatch.com/poster/26738125/s332/Prison-Break.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304501678/s1920/Prison-Break.jpg",
-   "description": "Michael Scofield ist ein erfolgreicher Ingenieur, doch er ist verzweifelt. Sein Bruder Lincoln Burrows wurde eines schrecklichen Mordes schuldig gesprochen und sitzt nun in der Todeszelle des Fox River Staatsgefängnisses. Trotz der erdrückenden Beweislage gegen Lincoln ist Michael von der Unschuld seines Bruders fest überzeugt. Michael sieht keinen anderen Ausweg mehr und entschließt sich zu einem waghalsigen Ausbruchsversuch. Notgedrungen überfällt Michael also eine Bank und wird kurzerhand in dasselbe Gefängnis gesteckt, in dem sein Bruder sitzt. Zusammen wollen die beiden nun Ausbrechen und die Unschuld von Lincoln beweisen. Pikanterweise verdient sich Michael mit dem Bau von Gefängnissen seinen Lebensunterhalt, was dazu führt, dass er die gesamten Pläne des Fox River besitzt..",
-   "releaseInfo": "2005",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt1475582",
    "type": "series",
    "name": "Sherlock - Eine Legende kehrt zurück!",
@@ -168,6 +168,22 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt0387764",
+   "type": "series",
+   "name": "Peep Show",
+   "poster": "https://images.justwatch.com/poster/302450992/s332/Peep-Show.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/283877363/s1920/Peep-Show.jpg",
+   "description": "„Peep Show“ begleitet Mark Corrigan, der die meiste Zeit der Serie fest angestellt ist, und Jeremy „Jez“ Usborne, einen arbeitslosen Möchtegern-Musiker, durch ihre Zwanziger und Dreißiger.\n",
+   "releaseInfo": "2003",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "25 min"
+  },
+  {
    "id": "tt4063800",
    "type": "series",
    "name": "Büro der Legenden",
@@ -183,41 +199,6 @@
     "Európsky"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt2177461",
-   "type": "series",
-   "name": "A Discovery of Witches",
-   "poster": "https://images.justwatch.com/poster/259327319/s332/A-Discovery-of-Witches.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239918457/s1920/A-Discovery-of-Witches.jpg",
-   "description": "Die junge Oxford-Studentin Diana Bishop ist eine direkte Nachfahrin jener Hexen, die bei den berühmt-berüchtigten Hexenprozessen von Salem im 17. Jahrhundert getötet wurden. Als Diana bei ihren Studien an der renommierten Oxford-Universität in Kontakt mit einem verzauberten Manuskript kommt, erforscht sie erstmals ihre eigenen magischen Fähigkeiten.",
-   "releaseInfo": "2018",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "46 min"
-  },
-  {
-   "id": "tt0387764",
-   "type": "series",
-   "name": "Peep Show",
-   "poster": "https://images.justwatch.com/poster/302450992/s332/Peep-Show.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283877363/s1920/Peep-Show.jpg",
-   "description": "„Peep Show“ begleitet Mark Corrigan, der die meiste Zeit der Serie fest angestellt ist, und Jeremy „Jez“ Usborne, einen arbeitslosen Möchtegern-Musiker, durch ihre Zwanziger und Dreißiger.\n",
-   "releaseInfo": "2003",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "25 min"
   },
   {
    "id": "tt7349016",
@@ -271,6 +252,25 @@
     "Európsky"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt0758790",
+   "type": "series",
+   "name": "Die Tudors",
+   "poster": "https://images.justwatch.com/poster/335318115/s332/Die-Tudors.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/247329115/s1920/Die-Tudors.jpg",
+   "description": "König Heinrich VIII. ist es gelungen, mithilfe von Intrigen und gnadenloser Härte die Macht an sich zu reißen. Er schreckt nicht davor zurück, über Leichen zu gehen oder resolute Machtkämpfe auszufechten. Damit baut er sich einen Hofstaat auf, der sich vor ihm fürchtet. Doch mit seinem Verhalten und seiner Rücksichtslosigkeit hat er sich viele Feinde inner- und außerhalb des Königreichs geschaffen, die alles daran setzen, um den Monarchen zu stürzen.",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Romantický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "53 min"
   }
  ]
 }

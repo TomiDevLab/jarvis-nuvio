@@ -120,21 +120,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt1130884",
-   "type": "movie",
-   "name": "Prekliaty ostrov",
-   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
-   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.2,
-   "genres": [
-    "Thriller"
-   ],
-   "runtime": "138 min"
-  },
-  {
    "id": "tt2436386",
    "type": "movie",
    "name": "Projekt minulosť",
@@ -188,39 +173,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt38984184",
-   "type": "movie",
-   "name": "418",
-   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
-   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.8,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt31193180",
-   "type": "movie",
-   "name": "Hriešnici",
-   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
-   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "137 min"
-  },
-  {
    "id": "tt0087363",
    "type": "movie",
    "name": "Gremlins",
@@ -236,6 +188,22 @@
     "Horor"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt38984184",
+   "type": "movie",
+   "name": "418",
+   "poster": "https://images.justwatch.com/poster/354594106/s332/418.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356242544/s1920/418.jpg",
+   "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.8,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "157 min"
   },
   {
    "id": "tt0360486",
@@ -254,6 +222,38 @@
     "Thriller"
    ],
    "runtime": "121 min"
+  },
+  {
+   "id": "tt1130884",
+   "type": "movie",
+   "name": "Prekliaty ostrov",
+   "poster": "https://images.justwatch.com/poster/293540115/s332/prekliaty-ostrov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301998268/s1920/prekliaty-ostrov.jpg",
+   "description": "Je rok 1954 a USA, ktoré sa stále celkom nespamätali z 2. svetovej vojny, sú ovládané paranojou a protikomunistickou hystériou. Detektív Teddy Daniels a jeho kolega  Chuck prichádzajú na ostrov pátrať po šialenej vrahyni, ktorá zmizla zo svojej cely v psychiatrickej liečebni. Daniels je vojnový veterán, ktorý stále spomína na prežitú traumu a na dôvažok sa musí vyrovnať i so smrťou manželky. Ako skúsený detektív však rýchlo vycíti, že na ostrove nie je niečo v poriadku.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.2,
+   "genres": [
+    "Thriller"
+   ],
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt31193180",
+   "type": "movie",
+   "name": "Hriešnici",
+   "poster": "https://images.justwatch.com/poster/324598300/s332/untitled-ryan-coogler-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330106035/s1920/untitled-ryan-coogler-project.jpg",
+   "description": "Dvaja bratia sa vracajú do svojho rodného mesta, aby začali svoj život odznova. Tam sa ale stretnú so zlom, ktoré čaká, aby ich privítalo späť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "137 min"
   }
  ]
 }

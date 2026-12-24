@@ -195,42 +195,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt28996126",
-   "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt1951264",
-   "type": "movie",
-   "name": "Die Tribute von Panem - Catching Fire",
-   "poster": "https://images.justwatch.com/poster/177992998/s332/Die-Tribute-von-Panem-Catching-Fire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335344995/s1920/Die-Tribute-von-Panem-Catching-Fire.jpg",
-   "description": "Katniss Everdeen hat nach den Ereignissen des ersten Teils den Zorn von Präsident Snow auf sich gezogen. Um sie endgültig auszuschalten wird sie gemeinsam mit Peeta Mellark anlässlich der 75. Hungerspiele (auch Quarter Quell genannt) gezwungen, abermals gegeneinander anzutreten. Sie müssen dabei gegen andere ehemalige Gewinner der Hungerspiele um ihr Überleben kämpfen. Katniss weiß, dass diesmal nicht nur ihr Leben, sondern auch die Sicherheit ihrer Familie auf dem Spiel steht, denn eine erneute Blamage wird Präsident Snow nicht dulden. Auch außerhalb der Arena hat Katniss Aufbegehren gegen die blutigen Regeln dieses Turniers Wirkung gezeigt. Immer mehr Menschen verweigern sich den Befehlen der totalitären Regierung und erblicken in Katniss das Symbol ihres gemeinsamen Widerstandes. Der Keim der Revolution ist gesät und Katniss’ Mocking Jay ist ihr gemeinsames Erkennungszeichen.",
-   "releaseInfo": "2013",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "146 min"
-  },
-  {
    "id": "tt31378509",
    "type": "movie",
    "name": "Dune: Part Three",
@@ -249,6 +213,24 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt28996126",
+   "type": "movie",
+   "name": "Nobody 2",
+   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
+   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "89 min"
+  },
+  {
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
@@ -264,6 +246,23 @@
     "Sci-Fi"
    ],
    "runtime": "152 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
   }
  ]
 }

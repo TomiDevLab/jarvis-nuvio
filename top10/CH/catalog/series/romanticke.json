@@ -70,6 +70,22 @@
    "runtime": "21 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – Die Welt zwischen uns",
+   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
+   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt36475261",
    "type": "series",
    "name": "Stolz und Vorurteil",
@@ -87,22 +103,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – Die Welt zwischen uns",
-   "poster": "https://images.justwatch.com/poster/358543582/s332/maxton-hall-die-welt-zwischen-uns.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-die-welt-zwischen-uns.jpg",
-   "description": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt13720112",
    "type": "series",
    "name": "Die Kaiserin",
@@ -118,25 +118,6 @@
     "Romantický"
    ],
    "runtime": "57 min"
-  },
-  {
-   "id": "tt4955642",
-   "type": "series",
-   "name": "The Good Place",
-   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
-   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt35495073",
@@ -189,6 +170,41 @@
    "runtime": "20 min"
   },
   {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Friends",
+   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
+   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt4955642",
+   "type": "series",
+   "name": "The Good Place",
+   "poster": "https://images.justwatch.com/poster/150630553/s332/The-Good-Place.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/145431774/s1920/The-Good-Place.jpg",
+   "description": "Eleanor stellt fest, dass sie in ihrem irdischen Leben alles andere als nett war, kein \"guter Mensch\". Nun ist sie an den Folgen eines Verkehrsunfalls gestorben und in einem angenehmen \"Leben nach dem Tod\" gelandet, dem \"Good Place\". Fälschlich, denn jemand hat sie mit einer Namensvetterin verwechselt. Michael wird durch die Verkettung unwahrscheinlicher Zufälle zum Mentor von Eleanor auf ihrem Weg zum besseren Ich.",
+   "releaseInfo": "2016",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt3006802",
    "type": "series",
    "name": "Outlander",
@@ -204,22 +220,6 @@
     "Sci-Fi"
    ],
    "runtime": "60 min"
-  },
-  {
-   "id": "tt0108778",
-   "type": "series",
-   "name": "Friends",
-   "poster": "https://images.justwatch.com/poster/300603462/s332/Friends.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/Friends.jpg",
-   "description": "Ross, Rachel,  Monica,  Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben sich im Laufe der Zeit immer wieder auch amouröse Verbindungen in und außerhalb der Gruppe, die zu Konflikten, aber auch zu herrlich romantischen Momenten führen. ",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt0413573",
@@ -238,25 +238,21 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt39201866",
+   "id": "tt37022512",
    "type": "series",
-   "name": "100 Days of Deception",
-   "poster": "https://images.justwatch.com/poster/354995295/s332/100-days-of-deception.jpg",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356382154/s1920/100-days-of-deception.jpg",
-   "description": "Die historische Spionage-Serie 100 Days of Deception (2026) (auch bekannt als 100 Days of Lies) spielt im Gyeongseong der 1930er Jahre während der japanischen Kolonisation Koreas.\n\nIm Mittelpunkt steht Lee Ga-gyeong (Kim You-jung), die geschickteste Taschendiebin und Betrügerin der Stadt. Ihr einziger Traum ist es, genug Geld zu stehlen, um Korea zu verlassen. Für diesen Traum lässt sie sich auf einen gefährlichen Deal mit der Unabhängigkeitsbewegung ein: Sie soll für genau 100 Tage verdeckt als Dolmetscher-Anwärterin in der japanischen Kolonialregierung spionieren. Dort trifft sie auf den Elite-Dolmetscher Kim Tae-woong (Park Jin-young), der ein Netz aus Geheimnissen hütet. Zwischen Spionage, Lebensgefahr und politischen Intrigen geraten die beiden tief in den Strudel des koreanischen Freiheitskampfes.",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Die Serie folgt zunächst der Handlung von Stolz und Vorurteil aus der Sicht der Nebenfigur Mary Bennet. Sie wirkt neben ihren Schwestern eher unscheinbar und wenig ansprechend für Werber, ist Brillenträgerin und Bücherwurm. In das Leben der Bennets treten die Gentlemen Bingley und Darcy sowie Collins, ein Cousin des Vaters. Nachdem durch den Verlauf des Romans nach und nach alle Schwestern Marys verheiratet sind, bleibt Mary allein bei den Eltern zurück. Eine neue Handlung beginnt durch den Tod des Vaters, worauf Mary ein Angebot erhält, bei den Verwandten Gardiners in London als Gouvernante zu leben. Dort erlebt sie ihre Selbstfindung und ein eigenes Liebesabenteuer.",
    "releaseInfo": "2026",
-   "imdbRating": 8.7,
+   "imdbRating": 8.3,
    "genres": [
-    "Akčný",
-    "Krimi",
+    "Komédia",
     "Dráma",
-    "Historický",
-    "Thriller",
-    "Romantický",
-    "Reality"
+    "Romantický"
    ],
-   "runtime": "71 min"
+   "runtime": "30 min"
   }
  ]
 }

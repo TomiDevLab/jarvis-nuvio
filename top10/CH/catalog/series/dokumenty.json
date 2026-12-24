@@ -58,7 +58,7 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
    "releaseInfo": "2026",
-   "imdbRating": 4.6,
+   "imdbRating": 4.8,
    "genres": [
     "Dokumentárny"
    ],
@@ -73,7 +73,7 @@
    "background": "https://images.justwatch.com/backdrop/354632093/s1920/crime-in-progress-verbrechen-in-echtzeit.jpg",
    "description": "„Crime in Progress – Verbrechen in Echtzeit“ ermöglicht einen Blick aus erster Hand auf reale Polizeiermittlungen – mit echten Sekundenentscheidungen und dramatischen Konfrontationen. Jedes Verbrechen wird aus rohem, ungefiltertem Videomaterial wie beispielsweise Überwachungsaufnahmen und aus der Perspektive von Body-Cams geschildert.",
    "releaseInfo": "2026",
-   "imdbRating": 8.9,
+   "imdbRating": 8.8,
    "genres": [
     "Krimi",
     "Dokumentárny",
@@ -96,7 +96,7 @@
     "Dokumentárny",
     "Reality"
    ],
-   "runtime": "30 min"
+   "runtime": "31 min"
   },
   {
    "id": "tt33294894",
@@ -166,6 +166,21 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt49013050",
+   "type": "series",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "releaseInfo": "2026",
+   "imdbRating": 2.4,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
+  },
+  {
    "id": "tt4803766",
    "type": "series",
    "name": "Alone - Überleben in der Wildnis",
@@ -182,46 +197,15 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt49013050",
-   "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
-   "releaseInfo": "2026",
-   "imdbRating": 2.4,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
-   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt43659288",
    "type": "series",
-   "name": "Beyond Society",
-   "poster": "https://images.justwatch.com/poster/354942448/s332/beyond-society.jpg",
+   "name": "Jenseits der Gesellschaft",
+   "poster": "https://images.justwatch.com/poster/359713117/s332/beyond-society.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/354942449/s1920/beyond-society.jpg",
-   "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+   "description": "Der Flugzeugabsturz in den Anden 1972 war erst der Anfang. In dieser Doku enthüllen Überlebende und Angehörige der Opfer die nackte Wahrheit über das Drama nach der Rettung.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 7.1,
    "genres": [
     "Dokumentárny",
     "Historický"
@@ -245,6 +229,22 @@
     "Historický"
    ],
    "runtime": "50 min"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "poster": "https://images.justwatch.com/poster/357115086/s332/cunk-on-cinema.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355274142/s1920/cunk-on-cinema.jpg",
+   "description": "Philomena Cunk reist in dieser skurrilen Mockumentary-Serie durch die Filmgeschichte und bringt dabei so manche Filmexperten durcheinander.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "22 min"
   }
  ]
 }

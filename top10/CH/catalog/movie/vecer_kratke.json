@@ -123,6 +123,24 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt27681354",
+   "type": "movie",
+   "name": "In the Grey",
+   "poster": "https://images.justwatch.com/poster/345564566/s332/untitled-guy-ritchie-project.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357173933/s1920/untitled-guy-ritchie-project.jpg",
+   "description": "Mit automatischen Waffen und Sprengstoff gehen sie genauso geschickt um wie mit Einfluss, Macht und Worten: Ein Team von Eliteagenten, das in globalen Grauzonen agiert, wird auf einen skrupellosen Despoten angesetzt, der eine Milliarde Dollar hinterzogen hat. Auf einer streng bewachten Privatinsel entwickelt sich die trickreiche Mission, das Geld zurückzuholen, zu einem strategischen Wettrennen, bei dem jedes Mittel recht ist..",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt31349844",
    "type": "movie",
    "name": "Runner",
@@ -136,6 +154,23 @@
     "Akčný",
     "Komédia",
     "Thriller"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus",
+   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
+   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
    ],
    "runtime": "98 min"
   },
@@ -155,41 +190,6 @@
     "Thriller"
    ],
    "runtime": "91 min"
-  },
-  {
-   "id": "tt27681354",
-   "type": "movie",
-   "name": "In the Grey",
-   "poster": "https://images.justwatch.com/poster/345564566/s332/untitled-guy-ritchie-project.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173933/s1920/untitled-guy-ritchie-project.jpg",
-   "description": "Mit automatischen Waffen und Sprengstoff gehen sie genauso geschickt um wie mit Einfluss, Macht und Worten: Ein Team von Eliteagenten, das in globalen Grauzonen agiert, wird auf einen skrupellosen Despoten angesetzt, der eine Milliarde Dollar hinterzogen hat. Auf einer streng bewachten Privatinsel entwickelt sich die trickreiche Mission, das Geld zurückzuholen, zu einem strategischen Wettrennen, bei dem jedes Mittel recht ist..",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt3850590",
-   "type": "movie",
-   "name": "Krampus",
-   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
-   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
-   "releaseInfo": "2015",
-   "imdbRating": 6.2,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Horor"
-   ],
-   "runtime": "98 min"
   },
   {
    "id": "tt32338669",

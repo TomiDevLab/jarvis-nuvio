@@ -34,23 +34,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt1483013",
-   "type": "movie",
-   "name": "Oblivion: Nevedomí",
-   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
-   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
-   "releaseInfo": "2013",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Sci-Fi",
-    "Európsky"
-   ],
-   "runtime": "124 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -68,6 +51,39 @@
     "Európsky"
    ],
    "runtime": "82 min"
+  },
+  {
+   "id": "tt1483013",
+   "type": "movie",
+   "name": "Oblivion: Nevedomí",
+   "poster": "https://images.justwatch.com/poster/292268956/s332/oblivion-nevedomi.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324647493/s1920/oblivion-nevedomi.jpg",
+   "description": "Planéta Zem to má v roku 2073 spočítané. Drvivý útok mimozemskej civilizácie sa síce pred rokmi podarilo odraziť, ale prestala byť miestom pre život. Ľudia sa z nej odsťahovali a na jej povrchu zostalo len zopár technikov, ktorí z nej majú odčerpať zvyšné prírodné bohatstvo. Jedným z nich je aj Jack, ktorého vlastná zvedavosť privedie k šokujúcemu poznaniu. Jacka, ktorého na Zemi baví predovšetkým hľadanie artefaktov zanikajúcej ľudskej civilizácie, vyvedú z každodennej rutiny dve udalosti. Tou prvou je núdzové pristátie vesmírnej lodi, ktorej jediná členka posádky tvrdí, že ju s Jackom spája spoločná minulosť, bez toho, aby pre to existovalo racionálne vysvetlenie. Následne je Jack zajatý ilegálnou armádou operujúcou pod zemským povrchom, ktorej charizmatický vodca Beech toho o ňom viem viac, než on sám. Pod vplyvom týchto udalostí sa Jack rozhodne pozrieť na svet okolo seba inými očami a z toho, čo uvidí, mu nie je dvakrát dobre...",
+   "releaseInfo": "2013",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt0073115",
+   "type": "movie",
+   "name": "Príbeh dievčaťa O",
+   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
+   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
+   "releaseInfo": "1975",
+   "imdbRating": 5.3,
+   "genres": [
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt2709692",
@@ -88,22 +104,6 @@
     "Európsky"
    ],
    "runtime": "85 min"
-  },
-  {
-   "id": "tt0073115",
-   "type": "movie",
-   "name": "Príbeh dievčaťa O",
-   "poster": "https://images.justwatch.com/poster/241783127/s332/pribeh-dievcata-o.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/262089/s1920/pribeh-dievcata-o.jpg",
-   "description": "The beautiful O is taken by her boyfriend, Rene, to a bizarre retreat, where she is trained in bondage and sexual perversion...",
-   "releaseInfo": "1975",
-   "imdbRating": 5.3,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt2872732",
@@ -144,24 +144,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0085334",
-   "type": "movie",
-   "name": "Vianočný príbeh",
-   "poster": "https://images.justwatch.com/poster/302298009/s332/vianocny-pribeh.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342788078/s1920/vianocny-pribeh.jpg",
-   "description": "Blíži sa čas Vianoc a malý Ralph má veľký sen. Chcel by dostať pod stromček prekrásnu pušku Červeného jazdca, komiksového hrdinu, ktorú chodí obdivovať pred výklad obchodu. Ralph nevie, ako by mohol rodičov presvedčiť, aby mu pušku kúpili. Mama je zásadne proti, bojí sa, aby si puškou neublížil a považuje ju za veľmi nebezpečnú. Vianoce sa však nezadržateľne blížia, nuž Ralph nezaváha a rozhodne sa navštíviť aj samého Santa Clausa v obchodnom dome v nádeji, že vyhovie jeho žiadosti a splní mu sen o vytúženom darčeku. Podarí sa malému Ralphovi uspieť?",
-   "releaseInfo": "1983",
-   "imdbRating": 7.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "93 min"
-  },
-  {
    "id": "tt1186367",
    "type": "movie",
    "name": "Nindža zabijak",
@@ -197,6 +179,25 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt0096061",
+   "type": "movie",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "101 min"
+  },
+  {
    "id": "tt0018192",
    "type": "movie",
    "name": "Napoleon",
@@ -215,23 +216,20 @@
    "runtime": "332 min"
   },
   {
-   "id": "tt0096061",
+   "id": "tt0172493",
    "type": "movie",
-   "name": "Strašidelné Vianoce",
-   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "name": "Narušenie",
+   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
-   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
-   "releaseInfo": "1988",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
+   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
+   "releaseInfo": "1999",
+   "imdbRating": 7.3,
    "genres": [
-    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Romantický",
     "Európsky"
    ],
-   "runtime": "101 min"
+   "runtime": "127 min"
   },
   {
    "id": "tt4729430",
@@ -253,20 +251,20 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0172493",
+   "id": "tt3166500",
    "type": "movie",
-   "name": "Narušenie",
-   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
+   "name": "Homesick",
+   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
-   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
-   "releaseInfo": "1999",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
+   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
+   "releaseInfo": "2015",
+   "imdbRating": 5.6,
    "genres": [
     "Dráma",
     "Európsky"
    ],
-   "runtime": "127 min"
+   "runtime": "106 min"
   }
  ]
 }

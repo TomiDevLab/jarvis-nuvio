@@ -37,22 +37,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "Země gangů",
-   "poster": "https://images.justwatch.com/poster/355145288/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt27792190",
    "type": "series",
    "name": "Maxton Hall: Svět mezi námi",
@@ -65,6 +49,22 @@
    "genres": [
     "Dráma",
     "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Země gangů",
+   "poster": "https://images.justwatch.com/poster/355145288/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
    ],
    "runtime": "46 min"
   },
@@ -155,22 +155,19 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt1520211",
+   "id": "tt52221541",
    "type": "series",
-   "name": "Živí mrtví",
-   "poster": "https://images.justwatch.com/poster/304828767/s332/zivi-mrtvi.jpg",
+   "name": "My nejsme sekta",
+   "poster": "https://images.justwatch.com/poster/358357188/s332/my-nejsme-sekta.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/86305926/s1920/zivi-mrtvi.jpg",
-   "description": "Příběh o následcích apokalypsy, která změnila lidi na zombie a sleduje příběh skupinky lidí, kteří přežili a cestují napříč USA a snaží se najít si nový domov, bez hord zombie. Skupinu vede Rick Grimes, který byl ve starém světě policejním důstojníkem. Čím více je jejich situace bezútěšnější, tím víc jejich vůle přežít nutí dělat skoro cokoliv, aby zůstali naživu.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/346854893/s1920/my-nejsme-sekta.jpg",
+   "description": "Advokátka Denisa je přidělena k obhajobě mladé veterinářky Martiny obviněné z vraždy. Zdánlivě jednoznačný případ se však postupně proměňuje v mnohem složitější pátrání po pravdě.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "46 min"
+   "runtime": "63 min"
   }
  ]
 }

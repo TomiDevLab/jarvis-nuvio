@@ -53,23 +53,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt8690918",
-   "type": "series",
-   "name": "Resident Alien",
-   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
-   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "44 min"
-  },
-  {
    "id": "tt15203646",
    "type": "series",
    "name": "Carl Hiaasen's Bad Monkey",
@@ -85,6 +68,23 @@
     "Dráma"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt8690918",
+   "type": "series",
+   "name": "Resident Alien",
+   "poster": "https://images.justwatch.com/poster/331775273/s332/Resident-Alien.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/272394860/s1920/Resident-Alien.jpg",
+   "description": "Ein Außerirdischer schlüpft, nachdem er mit seinem Raumschiff auf der Erde eine Bruchlandung hingelegt hatte, in die Identität des Landarztes Dr. Harry Vanderspeigle aus Colorado. Während er auf Rettung wartet, wird er von der Regierung dazu überredet, für sie Kriminalfälle zu lösen und anderen Geheimnissen auf den Grund zu gehen. Gleichzeitig kämpft Harry mit dem moralischen Dilemma, das seine Mission auf Erden für ihn bereithält und mit der Frage, ob es Menschen tatsächlich wert sind, gerettet zu werden.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "44 min"
   },
   {
    "id": "tt17543592",
@@ -104,23 +104,6 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
-   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
-   "releaseInfo": "2020",
-   "imdbRating": 8.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt31710249",
    "type": "series",
    "name": "Stick",
@@ -136,6 +119,23 @@
     "Športový"
    ],
    "runtime": "33 min"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://images.justwatch.com/poster/331279712/s332/Ted-Lasso.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348176663/s1920/Ted-Lasso.jpg",
+   "description": "Ted Lasso ist ein US-Football-Coach, der plötzlich ohne jede Erfahrung einen englischen Fussballverein trainieren soll. Doch fehlendes Wissen gleicht er aus mit Optimismus, Entschlossenheit – und Keksen.",
+   "releaseInfo": "2020",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "43 min"
   },
   {
    "id": "tt33332385",
@@ -173,25 +173,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt37063558",
-   "type": "series",
-   "name": "R.J. Decker",
-   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
-   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -206,7 +187,7 @@
     "Krimi",
     "Dráma"
    ],
-   "runtime": "41 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt1442437",
@@ -226,22 +207,23 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt27846061",
+   "id": "tt37063558",
    "type": "series",
-   "name": "Ludwig",
-   "poster": "https://images.justwatch.com/poster/335067612/s332/ludwig.jpg",
+   "name": "R.J. Decker",
+   "poster": "https://images.justwatch.com/poster/341674039/s332/r-j-decker.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348760910/s1920/ludwig.jpg",
-   "description": "Als John 'Ludwig' Taylors identischer Zwillingsbruder James spurlos verschwindet, übernimmt John dessen Identität, um seinen Aufenthaltsort zu ermitteln. John hat nie geheiratet, nie eine Familie gegründet und ist selten über seine eigene Haustür hinausgegangen. Ohne Computer, Mobiltelefon oder sogar einen Fernseher lebt er in ruhiger Zurückgezogenheit und entwirft unter dem Pseudonym 'Ludwig' Rätsel für seinen Lebensunterhalt. Doch in die Fußstapfen seines Zwillings zu treten, ist eine Sache – wenn dieser Zwilling jedoch ein erfolgreicher DCI ist, der das geschäftige Major-Crimes-Team in Cambridge leitet, sind die Einsätze viel höher. John mag ein Meister aller kryptischen Dinge sein, aber kann er das größte Rätsel seines Lebens lösen?",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/342637954/s1920/r-j-decker.jpg",
+   "description": "Der ehemalige Strafgefangene und Fotograf RJ Decker wird Privatdetektiv in Südflorida und löst seltsame Fälle mit Hilfe seiner Ex-Freundin, einer Journalistin, deren Frau, einer Polizistin, und einer geheimnisvollen Frau aus seiner Vergangenheit, die ihm entweder helfen oder ihn ruinieren könnte.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
+    "Akčný",
     "Komédia",
     "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "57 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt2297757",
@@ -258,6 +240,24 @@
     "Dokumentárny"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt27846061",
+   "type": "series",
+   "name": "Ludwig",
+   "poster": "https://images.justwatch.com/poster/335067612/s332/ludwig.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348760910/s1920/ludwig.jpg",
+   "description": "Als John 'Ludwig' Taylors identischer Zwillingsbruder James spurlos verschwindet, übernimmt John dessen Identität, um seinen Aufenthaltsort zu ermitteln. John hat nie geheiratet, nie eine Familie gegründet und ist selten über seine eigene Haustür hinausgegangen. Ohne Computer, Mobiltelefon oder sogar einen Fernseher lebt er in ruhiger Zurückgezogenheit und entwirft unter dem Pseudonym 'Ludwig' Rätsel für seinen Lebensunterhalt. Doch in die Fußstapfen seines Zwillings zu treten, ist eine Sache – wenn dieser Zwilling jedoch ein erfolgreicher DCI ist, der das geschäftige Major-Crimes-Team in Cambridge leitet, sind die Einsätze viel höher. John mag ein Meister aller kryptischen Dinge sein, aber kann er das größte Rätsel seines Lebens lösen?",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "57 min"
   }
  ]
 }

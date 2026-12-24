@@ -69,6 +69,25 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.justwatch.com/poster/356577653/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "141 min"
+  },
+  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -77,7 +96,7 @@
    "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
    "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -88,23 +107,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
   },
   {
    "id": "tt0181689",
@@ -125,6 +127,23 @@
    "runtime": "145 min"
   },
   {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -140,23 +159,6 @@
     "Sci-Fi"
    ],
    "runtime": "108 min"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
   },
   {
    "id": "tt6262770",
@@ -176,23 +178,21 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt33296751",
+   "id": "tt7526136",
    "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 7,
    "genres": [
-    "Krimi",
+    "Akčný",
     "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "108 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt2798920",

@@ -37,23 +37,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "Die Odyssee",
-   "poster": "https://images.justwatch.com/poster/347235406/s332/die-odyssee.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/die-odyssee.jpg",
-   "description": "Nach dem epischen Sieg im Trojanischen Krieg tritt König Odysseus von Ithaka die lange Heimreise zu seiner Familie an. Mit seinen treuen Soldaten segelt er über das tückische Mittelmeer, wo wilde Stürme und göttlicher Zorn auf die Gefährten warten. Unterwegs muss sich die Mannschaft tödlichen Fallen, gewaltigen Naturgewalten und unbarmherzigen Fabelwesen stellen. Nur mit List und Ausdauer kämpft der Herrscher um das Überleben seiner Männer und die Rückkehr nach Hause.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -71,21 +54,21 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt1392170",
+   "id": "tt33764258",
    "type": "movie",
-   "name": "Die Tribute von Panem - The Hunger Games",
-   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "name": "Die Odyssee",
+   "poster": "https://images.justwatch.com/poster/347235406/s332/die-odyssee.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
-   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/die-odyssee.jpg",
+   "description": "Nach dem epischen Sieg im Trojanischen Krieg tritt König Odysseus von Ithaka die lange Heimreise zu seiner Familie an. Mit seinen treuen Soldaten segelt er über das tückische Mittelmeer, wo wilde Stürme und göttlicher Zorn auf die Gefährten warten. Unterwegs muss sich die Mannschaft tödlichen Fallen, gewaltigen Naturgewalten und unbarmherzigen Fabelwesen stellen. Nur mit List und Ausdauer kämpft der Herrscher um das Überleben seiner Männer und die Rückkehr nach Hause.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
    "genres": [
     "Akčný",
-    "Thriller",
-    "Sci-Fi"
+    "Dráma",
+    "Fantasy"
    ],
-   "runtime": "142 min"
+   "runtime": "173 min"
   },
   {
    "id": "tt15239678",
@@ -103,6 +86,23 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Die Tribute von Panem - The Hunger Games",
+   "poster": "https://images.justwatch.com/poster/178011393/s332/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/Die-Tribute-von-Panem-The-Hunger-Games.jpg",
+   "description": "Die Tribute von Panem bringt uns in eine ferne Zukunft. Die Vereinigten Staaten sind schon lange im Staub der Geschichte versunken. Das Volk leidet unter schrecklichen Hungersnöten, da Jahrhunderte von Kriegen und Naturkatstrophen nur Staub und Verzweiflung zurückgelassen haben. Um die Bevölkerung an die blutigen Folgen eines früheren Aufstandes zu erinnern, inszeniert die Regierung eine grausame Show: Jedes Jahr werden in jedem Distrikt ein Junge und ein Mädchen zwischen 13 und 18 Jahren ausgelost, welche als Tribute von Panem an den Hunger-Games teilnehmen müssen. Dort müssen die 24 Kandidaten mehrere Tage lang auf Leben und Tod gegeneinander kämpfen, bis es am Ende nur noch einen Überlebenden gibt. Um ihre Schwester aus ihrer Tributspflicht zu lösen, meldet sich die 16jährige Katniss freiwillig für die Hunger Games.",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
   },
   {
    "id": "tt21285562",
@@ -123,20 +123,20 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt12042730",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Der Astronaut – Project Hail Mary",
-   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
+   "name": "Kevin - Allein zu Haus",
+   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
-   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
+   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
     "Komédia",
-    "Sci-Fi"
+    "Rodinný"
    ],
-   "runtime": "156 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt37593192",
@@ -155,20 +155,20 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt12042730",
    "type": "movie",
-   "name": "Kevin - Allein zu Haus",
-   "poster": "https://images.justwatch.com/poster/302244613/s332/Kevin-Allein-zu-Haus.jpg",
+   "name": "Der Astronaut – Project Hail Mary",
+   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/Kevin-Allein-zu-Haus.jpg",
-   "description": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
+   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
    "genres": [
     "Komédia",
-    "Rodinný"
+    "Sci-Fi"
    ],
-   "runtime": "103 min"
+   "runtime": "156 min"
   }
  ]
 }

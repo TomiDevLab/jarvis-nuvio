@@ -53,6 +53,22 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall – A világ, ami elválaszt",
+   "poster": "https://images.justwatch.com/poster/338999348/s332/maxton-hall-the-world-between-us.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "Amikor Ruby véletlenül egy döbbenetes titokra derít fényt a Maxton Hall magániskolában, az arrogáns milliomos örökös, James Beaufort legnagyobb bánatára, a srác kénytelen felvenni a kesztyűt a gyors észjárású ösztöndíjas diákkal. Eltökéli, hogy elhallgattatja Rubyt. Szenvedélyes csatározásuk során váratlanul fellobban a szikra...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa királya",
@@ -68,22 +84,6 @@
     "Dráma"
    ],
    "runtime": "40 min"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – A világ, ami elválaszt",
-   "poster": "https://images.justwatch.com/poster/338999348/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "Amikor Ruby véletlenül egy döbbenetes titokra derít fényt a Maxton Hall magániskolában, az arrogáns milliomos örökös, James Beaufort legnagyobb bánatára, a srác kénytelen felvenni a kesztyűt a gyors észjárású ösztöndíjas diákkal. Eltökéli, hogy elhallgattatja Rubyt. Szenvedélyes csatározásuk során váratlanul fellobban a szikra...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt26598805",
@@ -121,6 +121,22 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt0426761",
+   "type": "series",
+   "name": "Navy SEALS - BUDS Class 234",
+   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "releaseInfo": "2000",
+   "imdbRating": 8.4,
+   "genres": [
+    "Akčný",
+    "Dokumentárny"
+   ],
+   "runtime": "47 min"
+  },
+  {
    "id": "tt9288030",
    "type": "series",
    "name": "Reacher",
@@ -154,23 +170,6 @@
     "Thriller"
    ],
    "runtime": "55 min"
-  },
-  {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Feltámadás",
-   "poster": "https://images.justwatch.com/poster/335837915/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "A történet három héttel azt követően veszi fel a fonalat, hogy Dextert lelőtte a fia, majd a kómából felébredve szembesül Harrison rejtélyes eltűnésével. Elhatározza, hogy New Yorkba utazik, hogy megtalálja őt, és jóvátegye a múltbéli hibáit. Eközben Angel Batista nyomozó gyanakodni kezd, ami ráébreszti Dextert arra, hogy régi élete ismét kísérteni kezdi. A soha nem alvó metropolisz sötét és veszélyekkel teli színtérré válik számukra, ahol mindketten kénytelenek szembenézni saját belső árnyaikkal.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
   }
  ]
 }

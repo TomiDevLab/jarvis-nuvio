@@ -55,23 +55,39 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0455275",
+   "id": "tt1474684",
    "type": "series",
-   "name": "Prison Break: Útek z väzenia",
-   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
+   "name": "Luther",
+   "poster": "https://images.justwatch.com/poster/102366090/s332/luther.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
-   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
-   "releaseInfo": "2005",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/101869014/s1920/luther.jpg",
+   "description": "Seriál sleduje osud rozvádzajúceho sa Johna Luthera, brilantného londýnskeho detektíva, ktorý sa nebojí používať neortodoxné metódy. Súčasne bojuje so svojimi vlastnými démonmi, ktorý naznačujú že by mohol byť rovnako zvrátený ako zločinci, ktorých má dostať za mreže.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.4,
    "genres": [
-    "Akčný",
     "Krimi",
     "Dráma",
     "Thriller",
     "Európsky"
    ],
-   "runtime": "44 min"
+   "runtime": "58 min"
+  },
+  {
+   "id": "tt4063800",
+   "type": "series",
+   "name": "Úrad legiend",
+   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
+   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
+   "releaseInfo": "2015",
+   "imdbRating": 8.7,
+   "genres": [
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt1475582",
@@ -109,25 +125,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt2306299",
-   "type": "series",
-   "name": "Vikingovia",
-   "poster": "https://images.justwatch.com/poster/239555577/s332/vikingovia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177959234/s1920/vikingovia.jpg",
-   "description": "Sága o rode Ragnara Lothbroka, najväčšieho hrdinu svojej doby, ktorý povstal, aby sa stal zjednotiteľom a prvým kráľom všetkých Vikingov. Príbeh jeho rodiny a bratov - spolubojovníkov sa začína na úsvite slávnej éry a vrcholí vo chvíli, keď sa Ragnarovi podarí zjednotiť všetky kmene krutých, násilných a barbarských Vikingov, aby sa stal ich kráľom. Ragnar nie je iba neohrozeným bojovníkom, ale zosobňuje aj severské tradície, ktoré spočívajú v úplnej oddanosti bohom. Podľa legendy totiž Ragnar nie je nikto iný, než priamy potomok Odina, vládcu všetkých bohov, boha vojny a všetkých bojovníkov.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt0384766",
    "type": "series",
    "name": "Rím",
@@ -147,6 +144,44 @@
    "runtime": "54 min"
   },
   {
+   "id": "tt0455275",
+   "type": "series",
+   "name": "Prison Break: Útek z väzenia",
+   "poster": "https://images.justwatch.com/poster/304501653/s332/prison-break-utek-z-vazenia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/304501678/s1920/prison-break-utek-z-vazenia.jpg",
+   "description": "Prečo Michael Scofield, mladý, vzdelaný, vysoko inteligentný a finančne zaistený muž, prepadne banku? Prečo pri súdnom pojednávaní pristúpi na všetky podmienky a bez odvolania prijíma päťročný trest vo väzení Fox River? Pretože v tomto vezení čaká na popravu jeho brat Lincoln Burrows. Michael verí v jeho nevinu a tak s dokonale premysleným plánom úteku prichádza, aby ho zachránil. Vo väzení sa však veci nestanú tak, ako si predstavoval a tak musí krom všadeprítomnosti bachárov venovať pozornosť aj zvedavému postoju niektorých spolu-väzňov, ktorí by radi utiekli taktiež.",
+   "releaseInfo": "2005",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "44 min"
+  },
+  {
+   "id": "tt2306299",
+   "type": "series",
+   "name": "Vikingovia",
+   "poster": "https://images.justwatch.com/poster/239555577/s332/vikingovia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177959234/s1920/vikingovia.jpg",
+   "description": "Sága o rode Ragnara Lothbroka, najväčšieho hrdinu svojej doby, ktorý povstal, aby sa stal zjednotiteľom a prvým kráľom všetkých Vikingov. Príbeh jeho rodiny a bratov - spolubojovníkov sa začína na úsvite slávnej éry a vrcholí vo chvíli, keď sa Ragnarovi podarí zjednotiť všetky kmene krutých, násilných a barbarských Vikingov, aby sa stal ich kráľom. Ragnar nie je iba neohrozeným bojovníkom, ale zosobňuje aj severské tradície, ktoré spočívajú v úplnej oddanosti bohom. Podľa legendy totiž Ragnar nie je nikto iný, než priamy potomok Odina, vládcu všetkých bohov, boha vojny a všetkých bojovníkov.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "45 min"
+  },
+  {
    "id": "tt2951788",
    "type": "series",
    "name": "Death Comes to Pemberley",
@@ -163,23 +198,6 @@
     "Európsky"
    ],
    "runtime": "60 min"
-  },
-  {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "Úrad legiend",
-   "poster": "https://images.justwatch.com/poster/243847505/s332/urad-legiend.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/283583705/s1920/urad-legiend.jpg",
-   "description": "Skupina tajných agentov francúzskej tajnej služby, známa ako „Bureau des légendes“, sa vydáva na dlhodobé misie.",
-   "releaseInfo": "2015",
-   "imdbRating": 8.7,
-   "genres": [
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt6468322",
@@ -232,25 +250,6 @@
     "Európsky"
    ],
    "runtime": "29 min"
-  },
-  {
-   "id": "tt0758790",
-   "type": "series",
-   "name": "Tudorovci",
-   "poster": "https://images.justwatch.com/poster/347850883/s332/tudorovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/247329115/s1920/tudorovci.jpg",
-   "description": "Rozvedená, popravená, zomrela, rozvedená, popravená, prežila. Taký je osud šiestich žien Henricha VIII., neblaho presláveného anglického kráľa (1491-1547), ktorý vládol svojej krajine štyridsať rokov a je považovaný za najkontroverznejšieho z jej panovníkov. Henrich VIII usadá na trón v devätnástich rokoch. Štátne záležitosti ho veľmi nezaujímajú, a preto ich radšej prenecháva mocnému kardinálovi Thomasovi Wolseyovi a venuje sa svojim \"dôležitejším\" záujmom. Je to veľmi zvláštna situácia pre tých, ktorí patria ku kráľovmu najbližšiemu okruhu a chcú si udržať panovníkovu priazeň. Henrich VIII. bol kráľ, ktorý hltal jedlo aj ženy s rovnakou nenásytnosťou s akou likvidoval tých, kto mu skrížili cestu. V histórii býva zobrazovaný ako tučný muž s bezohľadnými chúťkami, ako monštruózny sebec, ktorý odstránil akúkoľvek tradíciu, ak stála v ceste jeho ambíciám",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Romantický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt0096657",

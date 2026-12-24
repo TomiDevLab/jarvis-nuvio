@@ -35,6 +35,45 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt0058536",
+   "type": "movie",
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer-1964.jpg",
+   "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+   "releaseInfo": "1964",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "52 min"
+  },
+  {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Vianočné prázdniny",
@@ -68,25 +107,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0070832",
-   "type": "movie",
-   "name": "Tri oriešky pre Popolušku",
-   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
-   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "82 min"
-  },
-  {
    "id": "tt0093748",
    "type": "movie",
    "name": "Lietadlom, vlakom, autom...",
@@ -101,25 +121,6 @@
     "Dráma"
    ],
    "runtime": "92 min"
-  },
-  {
-   "id": "tt29283995",
-   "type": "movie",
-   "name": "Sliepka",
-   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
-   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt0338348",
@@ -176,23 +177,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt31195136",
-   "type": "movie",
-   "name": "Normal",
-   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
-   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "91 min"
-  },
-  {
    "id": "tt27681354",
    "type": "movie",
    "name": "Šedá zóna",
@@ -209,6 +193,23 @@
     "Thriller"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt31195136",
+   "type": "movie",
+   "name": "Normal",
+   "poster": "https://images.justwatch.com/poster/344392652/s332/normal-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "description": "Nenápadný dočasný šerif Ulysses, povolaný do zasneženého mesta Normal v Minnesote, odhaľuje medzinárodné zločinecké spiknutie, keď zasahuje voči páru, ktorý vykráda banky.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Thriller"
+   ],
+   "runtime": "91 min"
   },
   {
    "id": "tt0073115",

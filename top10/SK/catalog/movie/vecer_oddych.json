@@ -74,7 +74,7 @@
    "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
    "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -122,22 +122,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt33095251",
-   "type": "movie",
-   "name": "Tony",
-   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
-   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "106 min"
-  },
-  {
    "id": "tt12003946",
    "type": "movie",
    "name": "Šialená noc",
@@ -172,6 +156,23 @@
     "Thriller"
    ],
    "runtime": "106 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
   },
   {
    "id": "tt3850590",

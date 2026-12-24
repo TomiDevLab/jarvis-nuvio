@@ -51,21 +51,20 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Duna",
-   "poster": "https://images.justwatch.com/poster/311357532/s332/duna-2021.jpg",
+   "name": "Sám doma",
+   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
-   "description": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
+   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
+   "releaseInfo": "1990",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
+    "Komédia",
+    "Rodinný"
    ],
-   "runtime": "155 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt0314331",
@@ -85,20 +84,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0099785",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "Sám doma",
-   "poster": "https://images.justwatch.com/poster/112887319/s332/sam-doma.jpg",
+   "name": "Duna",
+   "poster": "https://images.justwatch.com/poster/311357532/s332/duna-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319970131/s1920/sam-doma.jpg",
-   "description": "\"Mám pocit, že jsme doma nechali něco důležitého,\" sdělí paní McCallisterová manželovi na palubě letadla směřujícího přes Atlantik do Paříže. To ještě netuší, že to co doma zapomněli je nejmladší člen jejich početné rodiny, Kevin. Kevin vůbec nepropadne panice, právě naopak. Konečně může dělat všechno to, co jinak nemůže. Jezdit po koberci na kolečkových bruslích, přejídat se zmrzlinou, dívat se na nepřístupné filmy. Jeho štěstí však netrvá dlouho. Objeví se totiž dva zlodějíčkové, kteří si na dům McCallisterových dělají zálusk. Ani tentokrát však Kevin neztratí rozvahu a pořádně s lupiči zacvičí. Promění totiž dům v hotovou smrtonosnou past. Přes veškerou volnost a zábavu s lupiči se mu však pomalu začíná stýskat.",
-   "releaseInfo": "1990",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/duna-2021.jpg",
+   "description": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
-    "Komédia",
-    "Rodinný"
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
    ],
-   "runtime": "103 min"
+   "runtime": "155 min"
   },
   {
    "id": "tt22084616",
@@ -118,22 +118,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Spasitel",
-   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
-   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "156 min"
-  },
-  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Vzhlížet ke hvězdám",
@@ -150,6 +134,22 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Spasitel",
+   "poster": "https://images.justwatch.com/poster/341810599/s332/spasitel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/spasitel.jpg",
+   "description": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
   },
   {
    "id": "tt21357150",

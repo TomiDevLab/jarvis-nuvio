@@ -18,23 +18,6 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
-   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
-   "releaseInfo": "2009",
-   "imdbRating": 8.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "21 min"
-  },
-  {
    "id": "tt0108778",
    "type": "series",
    "name": "Friends",
@@ -51,25 +34,21 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt39201866",
+   "id": "tt1442437",
    "type": "series",
-   "name": "100 Days of Deception",
-   "poster": "https://images.justwatch.com/poster/354995295/s332/100-days-of-deception.jpg",
+   "name": "Modern Family",
+   "poster": "https://images.justwatch.com/poster/150848985/s332/Modern-Family.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356382154/s1920/100-days-of-deception.jpg",
-   "description": "Die historische Spionage-Serie 100 Days of Deception (2026) (auch bekannt als 100 Days of Lies) spielt im Gyeongseong der 1930er Jahre während der japanischen Kolonisation Koreas.\n\nIm Mittelpunkt steht Lee Ga-gyeong (Kim You-jung), die geschickteste Taschendiebin und Betrügerin der Stadt. Ihr einziger Traum ist es, genug Geld zu stehlen, um Korea zu verlassen. Für diesen Traum lässt sie sich auf einen gefährlichen Deal mit der Unabhängigkeitsbewegung ein: Sie soll für genau 100 Tage verdeckt als Dolmetscher-Anwärterin in der japanischen Kolonialregierung spionieren. Dort trifft sie auf den Elite-Dolmetscher Kim Tae-woong (Park Jin-young), der ein Netz aus Geheimnissen hütet. Zwischen Spionage, Lebensgefahr und politischen Intrigen geraten die beiden tief in den Strudel des koreanischen Freiheitskampfes.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/304500738/s1920/Modern-Family.jpg",
+   "description": "Die mit Golden Globe und Emmy ausgezeichnete Sitcom begleitet Jay Pritchett und seine Patchwork-Familie in Los Angeles im Kampf gegen die Tücken des modernen Alltags.",
+   "releaseInfo": "2009",
+   "imdbRating": 8.5,
    "genres": [
-    "Akčný",
-    "Krimi",
+    "Komédia",
     "Dráma",
-    "Historický",
-    "Thriller",
-    "Romantický",
-    "Reality"
+    "Romantický"
    ],
-   "runtime": "71 min"
+   "runtime": "21 min"
   },
   {
    "id": "tt11198330",
@@ -91,6 +70,23 @@
    "runtime": "63 min"
   },
   {
+   "id": "tt3006802",
+   "type": "series",
+   "name": "Outlander",
+   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+   "releaseInfo": "2014",
+   "imdbRating": 8.3,
+   "genres": [
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "60 min"
+  },
+  {
    "id": "tt4955642",
    "type": "series",
    "name": "The Good Place",
@@ -110,21 +106,21 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt3006802",
+   "id": "tt37022512",
    "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
-   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
-   "releaseInfo": "2014",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Die Serie folgt zunächst der Handlung von Stolz und Vorurteil aus der Sicht der Nebenfigur Mary Bennet. Sie wirkt neben ihren Schwestern eher unscheinbar und wenig ansprechend für Werber, ist Brillenträgerin und Bücherwurm. In das Leben der Bennets treten die Gentlemen Bingley und Darcy sowie Collins, ein Cousin des Vaters. Nachdem durch den Verlauf des Romans nach und nach alle Schwestern Marys verheiratet sind, bleibt Mary allein bei den Eltern zurück. Eine neue Handlung beginnt durch den Tod des Vaters, worauf Mary ein Angebot erhält, bei den Verwandten Gardiners in London als Gouvernante zu leben. Dort erlebt sie ihre Selbstfindung und ein eigenes Liebesabenteuer.",
+   "releaseInfo": "2026",
    "imdbRating": 8.3,
    "genres": [
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
+    "Komédia",
+    "Dráma",
+    "Romantický"
    ],
-   "runtime": "60 min"
+   "runtime": "30 min"
   },
   {
    "id": "tt0898266",

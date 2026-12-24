@@ -18,22 +18,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -53,6 +37,22 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
+  },
+  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Hry o život: Skúška ohňom",
@@ -69,25 +69,6 @@
     "Sci-Fi"
    ],
    "runtime": "146 min"
-  },
-  {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
   },
   {
    "id": "tt33071426",
@@ -125,6 +106,25 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
+  },
+  {
    "id": "tt24950660",
    "type": "movie",
    "name": "Navždy s tebou?",
@@ -143,21 +143,23 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0114924",
+   "id": "tt0096061",
    "type": "movie",
-   "name": "Kým si spal",
-   "poster": "https://images.justwatch.com/poster/302008709/s332/kym-si-spal.jpg",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10979620/s1920/kym-si-spal.jpg",
-   "description": "Nenápadná Lucy pracuje na stanici metra - má byt, mačku, tajnú životnú lásku a nulovú šancu, že ju niekedy osloví. Až jedného dňa je muž jej snov zrazený pri náhodnom incidente na koľaje, Lucy nezaváha, zachráni mu život av nemocničnom zmätku je na základe náhodnej poznámky označená za jeho snúbenicu. Zatiaľ čo zachránený \"snúbenec\" je v kóme, zvyká si Lucy na život v novej rodine, ktorá ju prijala ako budúcu nevestu. Lenže tento sen v bdelom stave môže trvať len do chvíle, kým sa Peter preberie z bezvedomia. To prebudenie je sprevádzané istými rozpakmi, pretože si na túto snúbenicu práve nemôže spomenúť a situáciu začína výrazne komplikovať aj jeho brat Jack, ktorý v Lucy začína stále neodbytnejšie vidieť viac, než svoju budúcu Príbuznú. Je isté, že svadba nakoniec bude, ale do poslednej chvíle nie je jasné, kto si koho vo finále odvedie k oltáru... Romantická komédia o tom, že pravá láska prichádza v pravý čas - a život dopadne vždy trochu inak, než si to predstavujeme .",
-   "releaseInfo": "1995",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
    "genres": [
     "Komédia",
     "Dráma",
-    "Romantický"
+    "Fantasy",
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "103 min"
+   "runtime": "101 min"
   },
   {
    "id": "tt0290002",

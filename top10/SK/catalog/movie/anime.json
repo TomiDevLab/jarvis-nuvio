@@ -1,6 +1,27 @@
 {
  "metas": [
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Krimi",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "119 min"
+  },
+  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -16,27 +37,6 @@
     "Rodinný"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "119 min"
   },
   {
    "id": "tt2709692",
@@ -114,24 +114,6 @@
    "runtime": "36 min"
   },
   {
-   "id": "tt0060345",
-   "type": "movie",
-   "name": "How the Grinch Stole Christmas!",
-   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
-   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "26 min"
-  },
-  {
    "id": "tt1067106",
    "type": "movie",
    "name": "Vianočná koleda",
@@ -150,25 +132,6 @@
     "Európsky"
    ],
    "runtime": "96 min"
-  },
-  {
-   "id": "tt32565993",
-   "type": "movie",
-   "name": "Ovce na stope",
-   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
-   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "109 min"
   },
   {
    "id": "tt1430607",
@@ -190,21 +153,60 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0388473",
+   "id": "tt0060345",
    "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.justwatch.com/poster/216026893/s332/tokyo-godfathers.jpg",
+   "name": "How the Grinch Stole Christmas!",
+   "poster": "https://images.justwatch.com/poster/35006170/s332/how-the-grinch-stole-christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331532481/s1920/tokyo-godfathers.jpg",
-   "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/how-the-grinch-stole-christmas.jpg",
+   "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
    "genres": [
     "Animovaný",
     "Komédia",
-    "Dráma"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "92 min"
+   "runtime": "26 min"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "Ovce na stope",
+   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
+   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0064349",
+   "type": "movie",
+   "name": "Frosty the Snowman",
+   "poster": "https://images.justwatch.com/poster/31887184/s332/frosty-the-snowman.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/319948751/s1920/frosty-the-snowman.jpg",
+   "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
+   "releaseInfo": "1969",
+   "imdbRating": 7.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "25 min"
   },
   {
    "id": "tt36583977",
@@ -246,25 +248,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0064349",
-   "type": "movie",
-   "name": "Frosty the Snowman",
-   "poster": "https://images.justwatch.com/poster/31887184/s332/frosty-the-snowman.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/319948751/s1920/frosty-the-snowman.jpg",
-   "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
-   "releaseInfo": "1969",
-   "imdbRating": 7.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "25 min"
-  },
-  {
    "id": "tt3566834",
    "type": "movie",
    "name": "Minecraft vo Filme",
@@ -282,6 +265,25 @@
     "Rodinný"
    ],
    "runtime": "101 min"
+  },
+  {
+   "id": "tt9362722",
+   "type": "movie",
+   "name": "Spider-Man: Cez paralelné svety",
+   "poster": "https://images.justwatch.com/poster/322426648/s332/spider-man-cez-paralelne-svety.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/306891335/s1920/spider-man-cez-paralelne-svety.jpg",
+   "description": "Miles Morales sa vracia s ďalšou kapitolou oskarovej pavúčej ságy, Spider-Man: Cez paralelné svety. Po opätovnom stretnutí s Gwen Stacy je Spider-Man z priateľskej brooklynskej štvrte katapultovaný cez Multiverzum, kde sa stretáva s tímom Spider-ľudí, ktorých úlohou je ochrániť jeho existenciu. Keď sa však hrdinovia sporia, ako si poradiť s novou hrozbou, Miles sa ocitne v súboji s ostatnými Pavúkmi a musí prehodnotiť, čo znamená byť hrdinom, aby mohol zachrániť ľudí, ktorých miluje najviac.",
+   "releaseInfo": "2023",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "140 min"
   }
  ]
 }

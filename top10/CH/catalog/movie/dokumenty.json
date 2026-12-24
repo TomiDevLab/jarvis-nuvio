@@ -80,21 +80,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt43509005",
-   "type": "movie",
-   "name": "Was haben wir gelacht",
-   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
-   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt39453404",
    "type": "movie",
    "name": "Schumacher ’94 – Die Geburt einer Legende",
@@ -109,6 +94,21 @@
     "Športový"
    ],
    "runtime": "105 min"
+  },
+  {
+   "id": "tt43509005",
+   "type": "movie",
+   "name": "Was haben wir gelacht",
+   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
+   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "96 min"
   },
   {
    "id": "tt12361974",
@@ -155,7 +155,7 @@
    "background": "https://images.justwatch.com/backdrop/355029918/s1920/the-swan-behind-the-mirror.jpg",
    "description": "2004, auf dem Höhepunkt des Reality-TVs: Ganz normalen Frauen wird die Chance versprochen, ihr Leben zu verändern und zu „Schwänen“ zu werden. Doch es folgen drei Monate voller Schönheitsoperationen, Isolation, zermürbender Workouts und ein Schönheitswettbewerb, dem sie nie zugestimmt hatten. Mehr als 20 Jahre später enthüllen die Frauen und die Macher der Show, was wirklich hinter dem Spiegel geschah.\n\nIn schonungslosen Interviews und mit nie dagewesenen Einblicken blickt „The Swan: Behind the Mirror“ hinter die Kulissen einer der umstrittensten Reality-Shows und auf das Leben der Frauen im Mittelpunkt. Die Frauen treffen sich wieder, um eine Erfahrung aufzuarbeiten, die sie erst aufbaute, dann zerbrach und schließlich zusammenführte. Eine Geschichte über Ruhm, Schönheit und die wilden Exzesse des Reality-TVs. „The Swan: Behind the Mirror“ ist die definitive Aufarbeitung eines kulturellen Phänomens, das man gesehen haben muss, um es zu glauben.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 6.2,
    "genres": [
     "Dokumentárny"
    ],
@@ -168,9 +168,9 @@
    "poster": "https://images.justwatch.com/poster/347888402/s332/scene.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/356216949/s1920/scene.jpg",
-   "description": "Neue Morde mit bekannter Handschrift führen einen Polizisten zu einem alten Fall zurück – laut Onmanorama ein „verspielter Krimi-Spaß, getragen von Suriyas Charme“.",
+   "description": "Ein brillanter, aber ausgebrannter Polizist macht eine schlagfertige junge Frau zu seiner Partnerin, um einen Serienmörder zu jagen, der perfekt in der Masse untertaucht.",
    "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "imdbRating": 7.7,
    "genres": [
     "Akčný",
     "Komédia",
@@ -199,21 +199,19 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt5773986",
+   "id": "tt13654780",
    "type": "movie",
-   "name": "Studio 54 - Die legendärste Disco aller Zeiten",
-   "poster": "https://images.justwatch.com/poster/100830927/s332/Studio-54-The-Documentary.jpg",
+   "name": "The Last Tourist",
+   "poster": "https://images.justwatch.com/poster/266784496/s332/the-last-tourist.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347840978/s1920/Studio-54-The-Documentary.jpg",
-   "description": "Ende der 1970er Jahre wurde ein Nachtclub zum Paradies für Hedonismus und Toleranz, Glitzer und Glamour. Noch heute gilt das STUDIO 54 als Symbol für eine Zeit voller wilder Partys, Drogen und Sex. Zum ersten Mal erzählt einer der beiden Gründer, wie der größte Nachtclub der Welt erschaffen wurde.",
-   "releaseInfo": "2018",
+   "background": "https://images.justwatch.com/backdrop/300683888/s1920/the-last-tourist.jpg",
+   "description": "Die Tourismusbranche steht am Scheideweg. Von karibischen Stränden bis hin zu abgelegenen Dörfern in Kenia enthüllen vergessene Stimmen die wahren Bedingungen und Konsequenzen einer der größten Industrien der Welt. Die Rolle des modernen Touristen steht auf dem Prüfstand.\r\n",
+   "releaseInfo": "2022",
    "imdbRating": 7,
    "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Hudobný"
+    "Dokumentárny"
    ],
-   "runtime": "98 min"
+   "runtime": "100 min"
   }
  ]
 }

@@ -35,22 +35,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt0330251",
-   "type": "series",
-   "name": "Láska je láska",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
-   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt0898266",
    "type": "series",
    "name": "Teória veľkého tresku",
@@ -67,21 +51,20 @@
    "runtime": "20 min"
   },
   {
-   "id": "tt0410975",
+   "id": "tt0330251",
    "type": "series",
-   "name": "Zúfalé manželky",
-   "poster": "https://images.justwatch.com/poster/242812769/s332/zufale-manzelky.jpg",
+   "name": "Láska je láska",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304427249/s1920/zufale-manzelky.jpg",
-   "description": "Mary Alice Young vyzerá tak šťastne. Nádherný dom na predmestí, spoľahlivý manžel, dieťa a mnoho ďalších vecí. Toto všetko sa rozhodla zanechať? Zdá sa, že áno, ale človek by tomu najradšej neveril. Lenže o pochybnostiach nemôže byť ani reči vo chvíli, keď táto žena ukončuje svoj na prvý pohľad šťastný život výstrelom revolvera. Lenže akokoľvek je to netradičný úvod, táto postava sa s divákmi rozhodne nelúči. Práve naopak. Bude to práve Mary Alice Young, ktorá nás bude sprevádzať po tomto malebnom predmestí a zoznámi nás nielen s jej rodinou, ale aj so susedmi a najmä s jej priateľkami. Iba vďaka jej teraz už nadprirodzenej schopnosti sa dostaneme do diskrétnych zákutí, ako sú spálne alebo toalety. A iba vďaka nej sa dozvieme veci, o ktorých nemajú tušenia ani tí, ktorých sa to najviac týka. Nazrime teda do životov jej piatich najlepších priateliek a spoznajme ich skutočné životy...",
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
+   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
    "releaseInfo": "2004",
    "imdbRating": 7.7,
    "genres": [
-    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "43 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt33546863",
@@ -99,6 +82,26 @@
     "Športový"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt1567432",
+   "type": "series",
+   "name": "Vlčie mláďa",
+   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
+   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Thriller",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "42 min"
   },
   {
    "id": "tt39443954",
@@ -152,24 +155,21 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt1567432",
+   "id": "tt0410975",
    "type": "series",
-   "name": "Vlčie mláďa",
-   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
+   "name": "Zúfalé manželky",
+   "poster": "https://images.justwatch.com/poster/242812769/s332/zufale-manzelky.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
-   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
-   "releaseInfo": "2011",
+   "background": "https://images.justwatch.com/backdrop/304427249/s1920/zufale-manzelky.jpg",
+   "description": "Mary Alice Young vyzerá tak šťastne. Nádherný dom na predmestí, spoľahlivý manžel, dieťa a mnoho ďalších vecí. Toto všetko sa rozhodla zanechať? Zdá sa, že áno, ale človek by tomu najradšej neveril. Lenže o pochybnostiach nemôže byť ani reči vo chvíli, keď táto žena ukončuje svoj na prvý pohľad šťastný život výstrelom revolvera. Lenže akokoľvek je to netradičný úvod, táto postava sa s divákmi rozhodne nelúči. Práve naopak. Bude to práve Mary Alice Young, ktorá nás bude sprevádzať po tomto malebnom predmestí a zoznámi nás nielen s jej rodinou, ale aj so susedmi a najmä s jej priateľkami. Iba vďaka jej teraz už nadprirodzenej schopnosti sa dostaneme do diskrétnych zákutí, ako sú spálne alebo toalety. A iba vďaka nej sa dozvieme veci, o ktorých nemajú tušenia ani tí, ktorých sa to najviac týka. Nazrime teda do životov jej piatich najlepších priateliek a spoznajme ich skutočné životy...",
+   "releaseInfo": "2004",
    "imdbRating": 7.7,
    "genres": [
-    "Akčný",
+    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
+    "Romantický"
    ],
-   "runtime": "42 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt13366604",
@@ -188,20 +188,21 @@
    "runtime": "31 min"
   },
   {
-   "id": "tt39943756",
+   "id": "tt19800324",
    "type": "series",
-   "name": "Campus Drivers",
-   "poster": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
+   "name": "Sh**ting Stars",
+   "poster": "https://images.justwatch.com/poster/348307560/s332/sh-ting-stars.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356740119/s1920/campus-drivers.jpg",
-   "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/348307563/s1920/sh-ting-stars.jpg",
+   "description": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.6,
    "genres": [
+    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "40 min"
+   "runtime": "60 min"
   },
   {
    "id": "tt41939482",

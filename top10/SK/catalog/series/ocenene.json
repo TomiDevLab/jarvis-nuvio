@@ -17,20 +17,21 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt0426761",
+   "id": "tt2044056",
    "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
+   "name": "The Story of Film: An Odyssey",
+   "poster": "https://images.justwatch.com/poster/244251441/s332/the-story-of-film-an-odyssey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
+   "background": "https://images.justwatch.com/backdrop/348785293/s1920/the-story-of-film-an-odyssey.jpg",
+   "description": "A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+   "releaseInfo": "2011",
    "imdbRating": 8.4,
    "genres": [
-    "Akčný",
-    "Dokumentárny"
+    "Dokumentárny",
+    "Historický",
+    "Európsky"
    ],
-   "runtime": "47 min"
+   "runtime": "62 min"
   },
   {
    "id": "tt1196946",
@@ -99,23 +100,6 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
-   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "58 min"
   }
  ]
 }

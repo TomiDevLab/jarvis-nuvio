@@ -23,6 +23,25 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt35854736",
+   "type": "series",
+   "name": "Avatar - Die sieben Häfen",
+   "poster": "https://images.justwatch.com/poster/355536978/s332/avatar-die-sieben-haefen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-die-sieben-haefen.jpg",
+   "description": "Ein junges Mädchen erfährt, dass sie der neue Avatar ist. Verfolgt von Menschen und Geistern macht sie sich mit ihrem Zwilling auf die Suche nach ihrer Herkunft - und nach einem Weg, die Menschheit vor einer weiteren Katastrophe zu retten.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.1,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt13443470",
    "type": "series",
    "name": "Wednesday",
@@ -79,23 +98,6 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt0285335",
-   "type": "series",
-   "name": "Das große Rennen",
-   "poster": "https://images.justwatch.com/poster/327082458/s332/The-Amazing-Race.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/123541476/s1920/The-Amazing-Race.jpg",
-   "description": "In diesem Reality-Wettbewerb treten mehrere Teams zu einer spannenden Reise um die Welt an. An atemberaubenden Orten müssen sie sich mental und körperlich anspruchsvollen Herausforderungen stellen. Erst nach Bewältigung der Aufgaben erfahren sie ihr nächstes Ziel. Die Teams, die am weitesten zurückliegen, scheiden nach und nach aus. Das erste Team, das das finale Ziel erreicht, gewinnt das Rennen und eine Million Dollar.\n",
-   "releaseInfo": "2001",
-   "imdbRating": 7.8,
-   "genres": [
-    "Rodinný",
-    "Športový",
-    "Reality"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt23640964",
    "type": "series",
    "name": "Pokémon",
@@ -117,23 +119,6 @@
    "runtime": "23 min"
   },
   {
-   "id": "tt6226232",
-   "type": "series",
-   "name": "Young Sheldon",
-   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
-   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "19 min"
-  },
-  {
    "id": "tt2580046",
    "type": "series",
    "name": "Miraculous - Le storie di Ladybug e Chat Noir",
@@ -152,6 +137,23 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt1122790",
+   "type": "series",
+   "name": "Pettersson und Findus",
+   "poster": "https://images.justwatch.com/poster/301002961/s332/Pettersson-und-Findus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/48970189/s1920/Pettersson-und-Findus.jpg",
+   "description": "Der alte Pettersson wohnt am Rande eines kleinen Dorfes irgendwo in Schweden. Zusammen mit seinem Kater Findus und seinen zehn weißen Hennen erlebt er immer wieder herrlich lustige und spannende Abenteuer. Die Geschichten handeln von Freundschaft, Reisen sowie dem verrückten und liebevollen Alltagsleben von Pettersson und Findus.",
+   "releaseInfo": "2000",
+   "imdbRating": 7.4,
+   "genres": [
+    "Animovaný",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "12 min"
   },
   {
    "id": "tt12324366",

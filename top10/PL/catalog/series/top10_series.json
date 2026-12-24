@@ -151,22 +151,20 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt37433759",
+   "id": "tt42167088",
    "type": "series",
-   "name": "Trinity",
-   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
+   "name": "Genialna M.",
+   "poster": "https://images.justwatch.com/poster/357663783/s332/genialna-m.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
-   "description": "Bohaterska oficer marynarki wojennej wchodzi w nowe relacje z sekretarzem obrony i odkrywa sekrety, które wskazują na jego związek z globalnym zagrożeniem.",
+   "background": "https://images.justwatch.com/backdrop/357663797/s1920/genialna-m.jpg",
+   "description": "Marta pracuje jako sprzątaczka w komisariacie w Bielsku-Białej. Pewnego wieczora, nie mogąc oprzeć się pokusie, zaczyna porządkować tablicę śledczą dotyczącą skomplikowanej sprawy, która utknęła w martwym punkcie. Ku zaskoczeniu funkcjonariuszy odkrywa poszlakę, która znacznie przybliża ich do schwytania sprawcy. Wkrótce okazuje się, że Marta ma nieprawdopodobnie wysoki iloraz inteligencji wynoszący 160. Mimo że ponadprzeciętny intelekt nie przynosi jej zbyt wielu korzyści w codziennym życiu, może okazać się potężną bronią w walce z przestępczością – dlatego bystra sprzątaczka zaczyna wspierać policję w rozwiązywaniu spraw kryminalnych.",
    "releaseInfo": "2026",
-   "imdbRating": 5.1,
+   "imdbRating": 4.9,
    "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Vojnový"
+    "Komédia",
+    "Krimi"
    ],
-   "runtime": "37 min"
+   "runtime": "44 min"
   }
  ]
 }

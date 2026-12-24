@@ -16,6 +16,22 @@
    "runtime": "24 min"
   },
   {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Priatelia",
+   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
+   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt1632701",
    "type": "series",
    "name": "Kravaťáci",
@@ -69,23 +85,6 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -102,6 +101,23 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt0348913",
@@ -156,21 +172,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt0410975",
+   "id": "tt11218290",
    "type": "series",
-   "name": "Zúfalé manželky",
-   "poster": "https://images.justwatch.com/poster/242812769/s332/zufale-manzelky.jpg",
+   "name": "Sweetpea",
+   "poster": "https://images.justwatch.com/poster/321537502/s332/sweetpea.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/304427249/s1920/zufale-manzelky.jpg",
-   "description": "Mary Alice Young vyzerá tak šťastne. Nádherný dom na predmestí, spoľahlivý manžel, dieťa a mnoho ďalších vecí. Toto všetko sa rozhodla zanechať? Zdá sa, že áno, ale človek by tomu najradšej neveril. Lenže o pochybnostiach nemôže byť ani reči vo chvíli, keď táto žena ukončuje svoj na prvý pohľad šťastný život výstrelom revolvera. Lenže akokoľvek je to netradičný úvod, táto postava sa s divákmi rozhodne nelúči. Práve naopak. Bude to práve Mary Alice Young, ktorá nás bude sprevádzať po tomto malebnom predmestí a zoznámi nás nielen s jej rodinou, ale aj so susedmi a najmä s jej priateľkami. Iba vďaka jej teraz už nadprirodzenej schopnosti sa dostaneme do diskrétnych zákutí, ako sú spálne alebo toalety. A iba vďaka nej sa dozvieme veci, o ktorých nemajú tušenia ani tí, ktorých sa to najviac týka. Nazrime teda do životov jej piatich najlepších priateliek a spoznajme ich skutočné životy...",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/321537519/s1920/sweetpea.jpg",
+   "description": "Rhiannon, tichá, nenápadná dievčina, sa vydá na opojnú cestu sebapoznávania so smrteľnými následkami.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
+    "Krimi",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "43 min"
+   "runtime": "45 min"
   },
   {
    "id": "tt31710249",
@@ -190,22 +207,21 @@
    "runtime": "33 min"
   },
   {
-   "id": "tt11218290",
+   "id": "tt37196475",
    "type": "series",
-   "name": "Sweetpea",
-   "poster": "https://images.justwatch.com/poster/321537502/s332/sweetpea.jpg",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321537519/s1920/sweetpea.jpg",
-   "description": "Rhiannon, tichá, nenápadná dievčina, sa vydá na opojnú cestu sebapoznávania so smrteľnými následkami.",
-   "releaseInfo": "2024",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
+   "releaseInfo": "2026",
    "imdbRating": 7.2,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "45 min"
+   "runtime": "40 min"
   },
   {
    "id": "tt13366604",
@@ -222,23 +238,6 @@
     "Romantický"
    ],
    "runtime": "31 min"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
-   "description": "Bývalý trestanec dáva dokopy skupinu svojráznych spoločníkov, aby vybudoval zločinecké impérium v bohatom texaskom meste Frisco.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "41 min"
   }
  ]
 }

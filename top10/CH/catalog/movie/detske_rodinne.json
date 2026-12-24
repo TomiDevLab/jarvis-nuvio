@@ -116,7 +116,7 @@
    "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
    "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -255,22 +255,21 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0113497",
+   "id": "tt0307987",
    "type": "movie",
-   "name": "Jumanji",
-   "poster": "https://images.justwatch.com/poster/346229167/s332/Jumanji.jpg",
+   "name": "Bad Santa: Extended Version",
+   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8655652/s1920/Jumanji.jpg",
-   "description": "Jumanji ist das geheimnisvolle, uralte Spiel, aus dem der unberechenbare Geist des Dschungels ausbricht, um die Welt zu beherrschen. Alle, die dieses Spiel je gespielt haben, kennen nur zu gut seine Gefahren. So auch Alan Parrish, der bereits als kleiner Junge in die gefährliche Welt von Jumanji entführt wurde. Jetzt, 26 Jahre später, werfen Sarah, Judy und Peter die Würfel - und können Alan befreien. Doch das ist erst der Anfang! Ob sie wollen oder nicht, Jumanji geht weiter: die vier müssen sich gegen wilde Horden von Löwen, Affen, Elefanten, Nashörnern, fleischfressenden Schlingpflanzen, Riesenspinnen, Monsunregen und Erdbeben wehren. Nur so können sie die Kräfte von Jumanji bezwingen. Bis zum nächsten Spiel.",
-   "releaseInfo": "1995",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
+   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "104 min"
+   "runtime": "92 min"
   }
  ]
 }

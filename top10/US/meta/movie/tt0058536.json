@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "id": "tt0058536",
+  "type": "movie",
+  "name": "Rudolph the Red-Nosed Reindeer",
+  "poster": "https://images.justwatch.com/poster/249948822/s332/rudolph-the-red-nosed-reindeer.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/92056552/s1920/rudolph-the-red-nosed-reindeer.jpg",
+  "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+  "releaseInfo": "1964",
+  "imdbRating": 8,
+  "genres": [
+   "Akčný",
+   "Animovaný",
+   "Komédia",
+   "Dráma",
+   "Fantasy",
+   "Rodinný"
+  ],
+  "runtime": "52 min"
+ }
+}

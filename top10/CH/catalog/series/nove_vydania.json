@@ -19,22 +19,6 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand: Familie bis aufs Blut",
-   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -51,6 +35,22 @@
     "Vojnový"
    ],
    "runtime": "37 min"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand: Familie bis aufs Blut",
+   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt8014982",
@@ -171,23 +171,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt31614143",
-   "type": "series",
-   "name": "The Murder of JonBenét Ramsey",
-   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
-   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt13918446",
    "type": "series",
    "name": "Harry Potter and the Philosopher's Stone",
@@ -206,21 +189,21 @@
    "runtime": "70 min"
   },
   {
-   "id": "tt36786185",
+   "id": "tt31614143",
    "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://images.justwatch.com/poster/359247135/s332/the-murder-of-jonbenet-ramsey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
+   "background": "https://images.justwatch.com/backdrop/359247137/s1920/the-murder-of-jonbenet-ramsey.jpg",
+   "description": "Patsy und John Ramsey trauern um ihre ermordete Tochter, während inmitten von Konflikten und Medienrummel fehlerhafte Ermittlungen ans Licht kommen.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 6.9,
    "genres": [
     "Krimi",
     "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "56 min"
+   "runtime": "55 min"
   },
   {
    "id": "tt31710249",
@@ -238,6 +221,23 @@
     "Športový"
    ],
    "runtime": "33 min"
+  },
+  {
+   "id": "tt31842126",
+   "type": "series",
+   "name": "The Good Daughter",
+   "poster": "https://images.justwatch.com/poster/357134154/s332/the-good-daughter.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357134159/s1920/the-good-daughter.jpg",
+   "description": "Ausgangspunkt der Handlung ist eine schreckliche Familientragödie: Die beiden Mädchen Charlotte und Samantha Quinn führen ein friedliches Leben in der beschaulichen Kleinstadt Pikeville, bis eines Nachts zwei maskierte Männer in das Haus der Familie eindringen und die Mutter töten. Der Gewaltausbruch zerstört die Existenz des Vaters, der ein berühmt-berüchtigter Anwalt ist.\n\n28 Jahre später ist Charlotte (Meghann Fahy) selbst eine erfolgreiche Juristin. Als sie Zeugin einer neuen Bluttat in Pikeville wird, holt ihre eigene Geschichte sie mit voller Wucht ein. Während der Fall immer drastischere Wendungen nimmt, muss sie sich ihren Dämonen stellen. Auch Samantha (Rose Byrne) bleibt von den Geschehnissen nicht unberührt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "51 min"
   },
   {
    "id": "tt33332385",

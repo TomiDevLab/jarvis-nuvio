@@ -159,21 +159,6 @@
    "runtime": "67 min"
   },
   {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "Pozlátený vek",
-   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
-   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
-   "releaseInfo": "2022",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -190,6 +175,21 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "Pozlátený vek",
+   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
+   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt27995113",
@@ -209,37 +209,57 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt11041332",
+   "id": "tt11218290",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+   "name": "Sweetpea",
+   "poster": "https://images.justwatch.com/poster/321537502/s332/sweetpea.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
-   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/321537519/s1920/sweetpea.jpg",
+   "description": "Rhiannon, tichá, nenápadná dievčina, sa vydá na opojnú cestu sebapoznávania so smrteľnými následkami.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
    "genres": [
+    "Komédia",
+    "Krimi",
     "Dráma",
-    "Horor",
     "Thriller"
    ],
-   "runtime": "58 min"
+   "runtime": "45 min"
   },
   {
-   "id": "tt0426761",
+   "id": "tt37433759",
    "type": "series",
-   "name": "Navy SEALS - BUDS Class 234",
-   "poster": "https://images.justwatch.com/poster/133419209/s332/navy-seals-buds-class-234.jpg",
+   "name": "Trinity",
+   "poster": "https://images.justwatch.com/poster/356696020/s332/trinity.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331319143/s1920/navy-seals-buds-class-234.jpg",
-   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
-   "releaseInfo": "2000",
+   "background": "https://images.justwatch.com/backdrop/358413460/s1920/trinity.jpg",
+   "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.1,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "37 min"
+  },
+  {
+   "id": "tt2044056",
+   "type": "series",
+   "name": "The Story of Film: An Odyssey",
+   "poster": "https://images.justwatch.com/poster/244251441/s332/the-story-of-film-an-odyssey.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348785293/s1920/the-story-of-film-an-odyssey.jpg",
+   "description": "A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+   "releaseInfo": "2011",
    "imdbRating": 8.4,
    "genres": [
-    "Akčný",
-    "Dokumentárny"
+    "Dokumentárny",
+    "Historický",
+    "Európsky"
    ],
-   "runtime": "47 min"
+   "runtime": "62 min"
   }
  ]
 }

@@ -55,6 +55,23 @@
    "runtime": "43 min"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
+   "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
+   "releaseInfo": "2022",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "40 min"
+  },
+  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -71,23 +88,6 @@
     "Thriller"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.justwatch.com/poster/337316136/s332/Tulsa-King.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301672808/s1920/Tulsa-King.jpg",
-   "description": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
-   "releaseInfo": "2022",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "40 min"
   },
   {
    "id": "tt27995113",
@@ -142,6 +142,24 @@
    "runtime": "48 min"
   },
   {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "70 min"
+  },
+  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson: Die Serie",
@@ -180,24 +198,6 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
-   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "70 min"
-  },
-  {
    "id": "tt2531336",
    "type": "series",
    "name": "Lupin",
@@ -216,37 +216,22 @@
    "runtime": "46 min"
   },
   {
-   "id": "tt5622316",
+   "id": "tt24053860",
    "type": "series",
-   "name": "The Chosen - Der Auserwählte",
-   "poster": "https://images.justwatch.com/poster/355654334/s332/the-chosen-der-auserwaehlte.jpg",
+   "name": "The Day of the Jackal",
+   "poster": "https://images.justwatch.com/poster/322756732/s332/the-day-of-the-jackal.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/250255497/s1920/the-chosen-der-auserwaehlte.jpg",
-   "description": "Jesus von Nazareth versammelt mit seinen Lehren und Wundern Jünger und Anhänger*innen aller Gesellschaftsschichten um sich. Doch die römischen Behörden werden allmählich nervös.",
-   "releaseInfo": "2019",
-   "imdbRating": 9.1,
+   "background": "https://images.justwatch.com/backdrop/322756746/s1920/the-day-of-the-jackal.jpg",
+   "description": "Der Schakal ist ein äußerst schwer zu fassender Ausnahmekiller. Der Einzelgänger verdient seinen Lebensunterhalt damit, gegen Bezahlung höchster Summen tödliche Aufträge auszuführen. Doch nach seinem letzten Mord trifft er auf eine ebenbürtige Gegnerin: eine hartnäckige britische Geheimdienstoffizierin. In einer atemlosen Katz-und-Maus-Jagd quer durch Europa spürt sie ihn auf und hinterlässt dabei eine Spur der Verwüstung.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
    "genres": [
     "Akčný",
+    "Krimi",
     "Dráma",
-    "Historický"
+    "Thriller"
    ],
-   "runtime": "57 min"
-  },
-  {
-   "id": "tt2375692",
-   "type": "series",
-   "name": "Black Sails",
-   "poster": "https://images.justwatch.com/poster/176075761/s332/Black-Sails.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/157569290/s1920/Black-Sails.jpg",
-   "description": "Die Inselbevölkerung ist nicht gerade rechtschaffend, doch New Providence ist das Zuhause des Piraten Captain Flint, der jeglichen Angreifern den Krieg erklärt.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Dráma"
-   ],
-   "runtime": "56 min"
+   "runtime": "51 min"
   },
   {
    "id": "tt0944947",
@@ -265,6 +250,23 @@
     "Sci-Fi"
    ],
    "runtime": "58 min"
+  },
+  {
+   "id": "tt13875494",
+   "type": "series",
+   "name": "Tracker",
+   "poster": "https://images.justwatch.com/poster/347285258/s332/tracker.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/311327471/s1920/tracker.jpg",
+   "description": "Colter Shaw reist in seinem Old-School-Wohnmobil durch das Land, um der Polizei und Privatleuten bei der Aufklärung von Verbrechen und der Suche nach vermissten Personen zu helfen, bis sein neuester Fall alles verändert.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "41 min"
   }
  ]
 }

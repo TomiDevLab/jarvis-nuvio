@@ -45,7 +45,7 @@
    "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
    "description": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
    "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -150,24 +150,21 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0058536",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Rudolph mit der roten Nase",
-   "poster": "https://images.justwatch.com/poster/345478638/s332/Rudolph-mit-der-roten-Nase.jpg",
+   "name": "Nightmare Before Christmas",
+   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/92056552/s1920/Rudolph-mit-der-roten-Nase.jpg",
-   "description": "Rentier Rudolph hat bei seinen Artgenossen einen schweren Stand, weil er eine knallrote Nase hat. Schließlich macht sich der arme Rudolph auf den Weg in eine bessere Welt. Begleitet wird er von anderen Kreaturen, die in ihren Gemeinschaften Außenseiter sind. Als sie schließlich einen Ort finden, an dem es von Ausgestoßenen wimmelt, entwickelt Rudolph den Willen, seine Situation und die der Anderen zu verbessern. Denn in Rudolph steckt mehr, als man auf den ersten Blick sieht. Auch Außenseiter haben besondere Fähigkeiten.",
-   "releaseInfo": "1964",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
+   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Komédia",
-    "Dráma",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "52 min"
+   "runtime": "76 min"
   },
   {
    "id": "tt28650488",
@@ -207,40 +204,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "Nightmare Before Christmas",
-   "poster": "https://images.justwatch.com/poster/301587786/s332/Nightmare-Before-Christmas.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/Nightmare-Before-Christmas.jpg",
-   "description": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs Neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten ...",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
-  },
-  {
-   "id": "tt10499942",
-   "type": "movie",
-   "name": "Memorable (2019)",
-   "poster": "https://images.justwatch.com/poster/167433198/s332/Memorable.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/168290892/s1920/Memorable.jpg",
-   "description": "Der Film handelt von der Beziehung zwischen Louis, einem Maler, der an Alzheimer erkrankt ist, und seiner Frau Michelle. Zunächst scheint Louis nur vergesslich zu sein, doch im Laufe des Films wird seine Demenz immer deutlicher. Der Zuschauer erlebt vieles aus Louis' Sicht. Gegenstände zerfließen und verändern ihre Form in seiner Hand. Wenn Louis anderen Personen begegnet, wie dem Arzt, erscheinen sie ihm fremd und monströs. Louis ist sich seines Zustands bewusst.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "12 min"
-  },
-  {
    "id": "tt0094625",
    "type": "movie",
    "name": "Akira",
@@ -278,6 +241,42 @@
     "Rodinný"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt32890033",
+   "type": "movie",
+   "name": "Minions & Monster",
+   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
+   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0060345",
+   "type": "movie",
+   "name": "Die gestohlenen Weihnachtsgeschenke",
+   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
+   "releaseInfo": "1966",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "26 min"
   }
  ]
 }

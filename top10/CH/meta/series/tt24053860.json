@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "id": "tt24053860",
+  "type": "series",
+  "name": "The Day of the Jackal",
+  "poster": "https://images.justwatch.com/poster/322756732/s332/the-day-of-the-jackal.jpg",
+  "posterShape": "poster",
+  "background": "https://images.justwatch.com/backdrop/322756746/s1920/the-day-of-the-jackal.jpg",
+  "description": "Der Schakal ist ein äußerst schwer zu fassender Ausnahmekiller. Der Einzelgänger verdient seinen Lebensunterhalt damit, gegen Bezahlung höchster Summen tödliche Aufträge auszuführen. Doch nach seinem letzten Mord trifft er auf eine ebenbürtige Gegnerin: eine hartnäckige britische Geheimdienstoffizierin. In einer atemlosen Katz-und-Maus-Jagd quer durch Europa spürt sie ihn auf und hinterlässt dabei eine Spur der Verwüstung.",
+  "releaseInfo": "2024",
+  "imdbRating": 8.1,
+  "genres": [
+   "Akčný",
+   "Krimi",
+   "Dráma",
+   "Thriller"
+  ],
+  "runtime": "51 min",
+  "videos": [
+   {
+    "id": "tt24053860:1:1",
+    "title": "Tödlicher Anschlag",
+    "season": 1,
+    "episode": 1,
+    "overview": "Nach einem Attentat auf einen deutschen Politiker schalten sich die europäischen Geheimdienste ein. Die MI6-Agentin Bianca setzt alles daran, den Auftragskiller \"der Schakal\" zu schnappen."
+   },
+   {
+    "id": "tt24053860:1:2",
+    "title": "Der Hinterhalt",
+    "season": 1,
+    "episode": 2,
+    "overview": "Bianca versucht, an den Waffenspezialisten Norman Stokes heranzukommen. Ohne Skrupel setzt sie dafür ihre Informantin Alison unter Druck. Der Schakal hat bereits einen neuen Auftrag."
+   },
+   {
+    "id": "tt24053860:1:3",
+    "title": "Die undichte Stelle",
+    "season": 1,
+    "episode": 3,
+    "overview": "Nach der gescheiterten Operation in Belarus steht fest, dass Norman Stokes gewarnt wurde. Doch von wem? Der Schakal kann das zunehmende Misstrauen seiner Frau Nuria nicht zerstreuen."
+   },
+   {
+    "id": "tt24053860:1:4",
+    "title": "Alte Bekannte",
+    "season": 1,
+    "episode": 4,
+    "overview": "Der Schakal trifft Nuria in Paris und versucht, ihr Vertrauen zurückzugewinnen. Norman Stokes Bruder Larry hat nun Bianca im Visier. Sie bekommt Unterstützung von ihrem alten Bekannten Vince."
+   },
+   {
+    "id": "tt24053860:1:5",
+    "title": "Unter Druck",
+    "season": 1,
+    "episode": 5,
+    "overview": "Vince und Bianca suchen in Budapest nach Normans Waffenschmiede. Kurz zuvor hat der Schakal dort ein spezielles Gewehr für das nächste Attentat anfertigen lassen."
+   },
+   {
+    "id": "tt24053860:1:6",
+    "title": "Ein gutes Menschengesicht",
+    "season": 1,
+    "episode": 6,
+    "overview": "Bianca und Vince sind dem Schakal in Ungarn dicht auf den Fersen - aber sie bekommen ihn nicht zu fassen. Sie werden nach Tallinn beordert, wo ein weiteres Attentat bevorstehen könnte."
+   },
+   {
+    "id": "tt24053860:1:7",
+    "title": "Zwei Schüsse",
+    "season": 1,
+    "episode": 7,
+    "overview": "Trotz Warnungen vor einem Attentat will der Unternehmer Ule Dag Charles die Software \"River\" in Talinn öffentlich präsentieren. Bianca und ihre Kollegen fertigen ein Phantombild an."
+   },
+   {
+    "id": "tt24053860:1:8",
+    "title": "Ein Mann wie ein Schakal",
+    "season": 1,
+    "episode": 8,
+    "overview": "Bianca erhält Einblick in eine geheime Akte. So erfährt sie die wahre Identität des Schakals - und wie er zum Auftragskiller wurde."
+   },
+   {
+    "id": "tt24053860:1:9",
+    "title": "Tag Null",
+    "season": 1,
+    "episode": 9,
+    "overview": "Bianca bittet ihren Mann, wieder nach Hause zu kommen. In Cádiz stellt Nuria den Schakal zur Rede. Unterdessen laufen die Vorbereitungen für den Start der „River“-Software."
+   },
+   {
+    "id": "tt24053860:1:10",
+    "title": "Mordbefehl für einen Mörder",
+    "season": 1,
+    "episode": 10,
+    "overview": "Während für Bianca offenbar ein neues Kapitel beginnt, ist der Schakal auf der Flucht vor der Polizei. Auf dem Weg nach Montenegro hat er einen Autounfall und wird eingeklemmt."
+   },
+   {
+    "id": "tt24053860:2:1",
+    "title": "Episode 1",
+    "season": 2,
+    "episode": 1,
+    "overview": ""
+   },
+   {
+    "id": "tt24053860:2:2",
+    "title": "Episode 2",
+    "season": 2,
+    "episode": 2,
+    "overview": ""
+   },
+   {
+    "id": "tt24053860:2:3",
+    "title": "Episode 3",
+    "season": 2,
+    "episode": 3,
+    "overview": ""
+   },
+   {
+    "id": "tt24053860:2:4",
+    "title": "Episode 4",
+    "season": 2,
+    "episode": 4,
+    "overview": ""
+   },
+   {
+    "id": "tt24053860:2:5",
+    "title": "Episode 5",
+    "season": 2,
+    "episode": 5,
+    "overview": ""
+   }
+  ]
+ }
+}

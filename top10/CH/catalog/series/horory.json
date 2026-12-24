@@ -92,6 +92,23 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
+   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "53 min"
+  },
+  {
    "id": "tt39980704",
    "type": "series",
    "name": "Yaga",
@@ -109,40 +126,6 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.justwatch.com/poster/356937332/s332/the-institute.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331733236/s1920/the-institute.jpg",
-   "description": "\"Das Institut\" erzählt die rätselhafte Geschichte einer Organisation, die Kinder mit übersinnlichen Fähigkeiten entführt und sie für streng geheime Missionen ausnutzt, deren Zweck angeblich die Rettung der Welt ist. Als Luke, ein Genie mit telekinetischen Fähigkeiten, entführt wird, will er sich und seine neuen Freunde befreien und vielleicht die ganze Organisation zu Fall bringen.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "53 min"
   },
   {
    "id": "tt4574334",
@@ -201,6 +184,23 @@
    "runtime": "42 min"
   },
   {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt1844624",
    "type": "series",
    "name": "American Horror Story - Die dunkle Seite in dir",
@@ -255,24 +255,23 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt13443470",
+   "id": "tt2632424",
    "type": "series",
-   "name": "Wednesday",
-   "poster": "https://images.justwatch.com/poster/324989960/s332/Wednesday.jpg",
+   "name": "The Originals",
+   "poster": "https://images.justwatch.com/poster/312160629/s332/The-Originals.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301994024/s1920/Wednesday.jpg",
-   "description": "Clever, sarkastisch und fast eiskalt will Wednesday Addams eine Mordserie aufklären. Dabei findet sie an der Nevermore Academy jedoch nicht nur Freunde.",
-   "releaseInfo": "2022",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/177981189/s1920/The-Originals.jpg",
+   "description": "Eine machthungrige Vampirfamilie, die schon seit tausend Jahren besteht, möchte ihre einst erbaute Stadt wieder unter ihre Kontrolle bringen und alle bestrafen, die sich nicht ihrem Willen beugen.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.2,
    "genres": [
-    "Komédia",
-    "Krimi",
+    "Dráma",
     "Fantasy",
     "Horor",
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "53 min"
+   "runtime": "43 min"
   }
  ]
 }

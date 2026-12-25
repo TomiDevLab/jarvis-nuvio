@@ -65,6 +65,22 @@
    "runtime": "156 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Thriller"
+   ],
+   "runtime": "132 min"
+  },
+  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",

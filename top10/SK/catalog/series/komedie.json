@@ -70,23 +70,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Má to švih",
-   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
-   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "33 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -105,53 +88,21 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt13366604",
+   "id": "tt31710249",
    "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "name": "Má to švih",
+   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
+   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
-    "Romantický"
+    "Dráma",
+    "Športový"
    ],
-   "runtime": "31 min"
-  },
-  {
-   "id": "tt1632701",
-   "type": "series",
-   "name": "Kravaťáci",
-   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
-   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
-   "releaseInfo": "2011",
-   "imdbRating": 8.4,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "44 min"
-  },
-  {
-   "id": "tt13210838",
-   "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "53 min"
+   "runtime": "33 min"
   },
   {
    "id": "tt0348913",
@@ -171,6 +122,55 @@
     "Sci-Fi"
    ],
    "runtime": "45 min"
+  },
+  {
+   "id": "tt1632701",
+   "type": "series",
+   "name": "Kravaťáci",
+   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "44 min"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
+  },
+  {
+   "id": "tt13210838",
+   "type": "series",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt30422102",
@@ -210,22 +210,6 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
-   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "22 min"
-  },
-  {
    "id": "tt0386676",
    "type": "series",
    "name": "Kancel",
@@ -241,20 +225,38 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt0108778",
+   "id": "tt11691774",
    "type": "series",
-   "name": "Priatelia",
-   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "name": "Iba vraždy v budove",
+   "poster": "https://images.justwatch.com/poster/320275175/s332/iba-vrazdy-v-budove.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
-   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/335510971/s1920/iba-vrazdy-v-budove.jpg",
+   "description": "Traja newyorskí obyvatelia, ktorí sa vzájomne nepoznajú, zdieľajú jeden obľúbený koníček, a to ten, že sú posadnutí riešením skutočných prípadov. Ani jeden z nich však netuší, že sa sami čoskoro ocitnú uprostred jedného...",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Komédia",
-    "Romantický"
+    "Krimi",
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "23 min"
+   "runtime": "35 min"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/scrubs-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339566414/s1920/scrubs-2026.jpg",
+   "description": "JD a Turk si po dlhej dobe opäť spoločne oblečú plášte. Medicína sa zmenila, stážisti tiež, no ich nerozlučné priateľstvo v skúške časom obstálo. V chodbách nemocnice Sacred Heart sa prepletajú staré aj nové tváre, ktoré čaká smiech, dojímavé okamihy a aj prekvapenia.\n \nV polhodinovom revivale komediálneho seriálu sa vracajú Zach Braff ako John „JD“ Dorian, Donald Faison ako Christopher Turk a Sarah Chalke ako Elliot Reidová. Ako hostia sa objavia aj Judy Reyes v úlohe Carly a John C. McGinley ako Dr. Perry Cox.\n\nTvorca pôvodného seriálu Bill Lawrence (Doozer Productions) sa na pokračovaní podieľa ako výkonný producent spolu s Jeffom Ingoldom a Lizou Katzerovou (rovnako z Doozer Productions). Výkonnými producentmi sú aj hlavní predstavitelia Zach Braff, Donald Faison a Sarah Chalke, ako aj Aseem Batra (ktorý je zároveň showrunnerom) a Randall Winston. Seriál vznikol v produkcii 20th Television, ktorá je súčasťou Disney Television Studios.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "22 min"
   }
  ]
 }

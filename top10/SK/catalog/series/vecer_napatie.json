@@ -18,22 +18,20 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt0106179",
+   "id": "tt5875444",
    "type": "series",
-   "name": "Akty X",
-   "poster": "https://images.justwatch.com/poster/342097814/s332/akty-x.jpg",
+   "name": "Slow Horses",
+   "poster": "https://images.justwatch.com/poster/349310634/s332/slow-horses.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342097854/s1920/akty-x.jpg",
-   "description": "Agent Mulder a agentka Scullyová, ústredné postavy seriálu Akty X, sú agenti FBI, ktorí vyšetrujú prípady, s ktorými si nikto nevedel rady a nakoniec ich úradníci zavreli do zložky Aktov X - nevyriešitelných prípadov. Ale potom sa dostali do rúk tejto nerozlučnej dvojice. Nadšenca pre paranormálne javy, ktorý je presvedčený, že mu sestru uniesli mimozemšťania a agentky veriacej v boha, ktorá k nadprirodzenu pristupuje ťažko skepticky.",
-   "releaseInfo": "1993",
-   "imdbRating": 8.6,
+   "background": "https://images.justwatch.com/backdrop/272750278/s1920/slow-horses.jpg",
+   "description": "Táto dôvtipná špionážna dráma sleduje nefunkčný tím agentov MI5 a ich nepríjemného šéfa, známeho Jacksona Lamba, ktorí sa pohybujú v podfukoch špionážneho sveta, aby ochránili Anglicko pred zlovestnými silami.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.4,
    "genres": [
-    "Krimi",
     "Dráma",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "45 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt1520211",
@@ -73,23 +71,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt4276618",
-   "type": "series",
-   "name": "Strike",
-   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
-   "description": "Príbeh sa sústredí na Cormoran Strikea, ktorý na vojenskej misii v Afganistane prišiel o kus pravej nohy a vrátil sa z vojny domov, aby si založil súkromnú detektívnu firmu prevádzkovanú v maličkej kancelárii v londýnskej Denmark Street. Hoci si z Afganistanu odniesol ťažké zranenie aj jazvy na duši, jeho mimoriadne schopnosti aj skúsenosti vyšetrovateľa vojenskej polície sa ukážu ako kľúčové pre vyriešenie zložitých prípadov, na ktoré je polícia krátka. V pátraní po stopách mu pomáha Robin Ellacottová, ktorá pre Strikea začne pracovať ako dočasná asistentka a vzápätí je pohltená jeho vyšetrovaním, rovnako ako detailami zo žiarivej, ale pochmúrnej minulosti detektíva.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -106,6 +87,23 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
+   "description": "Príbeh sa sústredí na Cormoran Strikea, ktorý na vojenskej misii v Afganistane prišiel o kus pravej nohy a vrátil sa z vojny domov, aby si založil súkromnú detektívnu firmu prevádzkovanú v maličkej kancelárii v londýnskej Denmark Street. Hoci si z Afganistanu odniesol ťažké zranenie aj jazvy na duši, jeho mimoriadne schopnosti aj skúsenosti vyšetrovateľa vojenskej polície sa ukážu ako kľúčové pre vyriešenie zložitých prípadov, na ktoré je polícia krátka. V pátraní po stopách mu pomáha Robin Ellacottová, ktorá pre Strikea začne pracovať ako dočasná asistentka a vzápätí je pohltená jeho vyšetrovaním, rovnako ako detailami zo žiarivej, ale pochmúrnej minulosti detektíva.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt11041332",
@@ -133,7 +131,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
    "description": "Keď sa obeť známeho sériového vraha Jureka Waltera nečakane zjaví živá, detektív Jonah Lynn bojuje s časom, aby čo najskôr našiel poslednú nezvestnú osobu, zatiaľ čo jeho chránenkyňa Saga Bauerová ide do utajenia, aby získala odpovede priamo od vraha.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -159,23 +157,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt27995113",
-   "type": "series",
-   "name": "Čierna holubica",
-   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
-   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt15203646",
    "type": "series",
    "name": "Pochybné okolnosti",
@@ -191,6 +172,23 @@
     "Dráma"
    ],
    "runtime": "47 min"
+  },
+  {
+   "id": "tt27995113",
+   "type": "series",
+   "name": "Čierna holubica",
+   "poster": "https://images.justwatch.com/poster/323408766/s332/black-doves.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357114533/s1920/black-doves.jpg",
+   "description": "Keď sa špiónka vydávajúca sa za manželku politika dozvie, že jej milenec bol zavraždený, stará priateľka, ktorá je vrahyňou, sa k nej pridá na ceste za pravdou – a pomstou.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "53 min"
   },
   {
    "id": "tt11218290",

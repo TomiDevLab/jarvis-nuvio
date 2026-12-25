@@ -53,6 +53,22 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Der Astronaut – Project Hail Mary",
+   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
+   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "Eiserne Wildnis – Heart of the Beast",
@@ -68,22 +84,6 @@
     "Thriller"
    ],
    "runtime": "102 min"
-  },
-  {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Der Astronaut – Project Hail Mary",
-   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
-   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "156 min"
   },
   {
    "id": "tt1756855",
@@ -124,20 +124,23 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt14173636",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
+   "name": "Geklaute Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
-   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
+   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 5.6,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Dráma"
+    "Krimi",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "107 min"
+   "runtime": "114 min"
   },
   {
    "id": "tt37287335",
@@ -157,23 +160,20 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt16995302",
+   "id": "tt14173636",
    "type": "movie",
-   "name": "Geklaute Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
+   "name": "The Invite",
+   "poster": "https://images.justwatch.com/poster/347559364/s332/the-invite.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
-   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
+   "background": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite.jpg",
+   "description": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 7.3,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Rodinný"
+    "Dráma"
    ],
-   "runtime": "114 min"
+   "runtime": "107 min"
   },
   {
    "id": "tt27165187",
@@ -211,6 +211,23 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
+   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "152 min"
+  },
+  {
    "id": "tt28996126",
    "type": "movie",
    "name": "Nobody 2",
@@ -227,23 +244,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt21357150",
-   "type": "movie",
-   "name": "Avengers: Doomsday",
-   "poster": "https://images.justwatch.com/poster/359593619/s332/Avengers-The-Kang-Dynasty.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
-   "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "152 min"
   },
   {
    "id": "tt35538033",

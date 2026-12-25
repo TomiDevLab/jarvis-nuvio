@@ -99,40 +99,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "V srdci divočiny",
-   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
-   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
    "id": "tt31514146",
    "type": "movie",
    "name": "Prisahám, že za to nemôžem",
@@ -147,6 +113,23 @@
     "Historický"
    ],
    "runtime": "121 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
   },
   {
    "id": "tt16995302",
@@ -166,6 +149,23 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "V srdci divočiny",
+   "poster": "https://images.justwatch.com/poster/356917547/s332/v-srdci-divociny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/v-srdci-divociny.jpg",
+   "description": "Po hroznej leteckej havárii sa dôstojník špeciálnych jednotiek James Belmont a jeho bojový pes Odin ocitnú hlboko v aljašskej divočine. Spoločne sú nútení viesť brutálny boj o prežitie proti živlom.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "102 min"
   }
  ]
 }

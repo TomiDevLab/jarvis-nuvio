@@ -51,20 +51,21 @@
    "runtime": "20 min"
   },
   {
-   "id": "tt0330251",
+   "id": "tt37022512",
    "type": "series",
-   "name": "Láska je láska",
-   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
-   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
-   "releaseInfo": "2004",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
    "genres": [
+    "Komédia",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "53 min"
+   "runtime": "30 min"
   },
   {
    "id": "tt33546863",
@@ -84,24 +85,20 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt1567432",
+   "id": "tt0330251",
    "type": "series",
-   "name": "Vlčie mláďa",
-   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
+   "name": "Láska je láska",
+   "poster": "https://images.justwatch.com/poster/49071042/s332/laska-je-laska.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
-   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
-   "releaseInfo": "2011",
+   "background": "https://images.justwatch.com/backdrop/8597410/s1920/laska-je-laska.jpg",
+   "description": "Seriál popisuje skupinku lesbických žien a ich priateľov žijúcich v Los Angeles. Jenny je mladá talentovaná spisovateľka, ktorá sa po ukončení vysokej školy presťahuje so svojím priateľom Timom do Los Angeles. Tim a Jenny si v štvrti West Hollywood prenajmú dom susediaci s domom Bette a jej partnerky Tiny. Bette a Tina sú spolu už sedem rokov a stretnú ich vo chvíli, keď hľadajú darcu spermii, dúfajúc, že založenie rodiny im pomôže posunúť vzťah zo slepej uličky. Do blízkej skupinky priateľov Tiny a Betty patrí profesionálna lámačka srdcí Shane, vrcholová tenistka Dana, bisexuálna novinárka Alice a Bettina nevlastná sestra Kit, hudobníčka a vyliečená alkoholička.",
+   "releaseInfo": "2004",
    "imdbRating": 7.7,
    "genres": [
-    "Akčný",
     "Dráma",
-    "Fantasy",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
+    "Romantický"
    ],
-   "runtime": "42 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt39443954",
@@ -213,7 +210,7 @@
    "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
    "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "imdbRating": 7.1,
    "genres": [
     "Akčný",
     "Dráma",

@@ -52,22 +52,23 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt5133572",
+   "id": "tt0070832",
    "type": "movie",
-   "name": "Eine Königin zu Weihnachten",
-   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "name": "Drei Haselnüsse für Aschenbrödel",
+   "poster": "https://images.justwatch.com/poster/47248359/s332/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
-   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
-   "releaseInfo": "2015",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
+   "description": "Seit dem Tod ihres Vaters, lebt das hübsche und liebenswerte Aschenbrödel im Hause seiner raffgierigen und habsüchtigen Stiefmutter und führt hier das Leben einer einfachen Magd. Eine arbeitsreiche Woche folgt für das junge Mädchen deshalb der nächsten, bis sie eines Tages im Wald einen Prinzen trifft und sich Hals über Kopf in ihn verliebt. An ein Wiedersehen wäre für Aschenbrödel dabei natürlich eigentlich nicht zu denken, doch zum Glück ist sie im Besitz von drei magischen Haselnüssen.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
    "genres": [
-    "Komédia",
     "Dráma",
+    "Fantasy",
     "Rodinný",
-    "Romantický"
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "86 min"
+   "runtime": "82 min"
   },
   {
    "id": "tt0319343",
@@ -86,6 +87,24 @@
     "Romantický"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt5133572",
+   "type": "movie",
+   "name": "Eine Königin zu Weihnachten",
+   "poster": "https://images.justwatch.com/poster/180342496/s332/Crown-for-Christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/240343407/s1920/Crown-for-Christmas.jpg",
+   "description": "Eine Königin zu Weihnachten zu sein - davon kann Alli nur träumen, denn sie arbeitet eigentlich fast rund um die Uhr als Zimmermädchen in einem teuren New Yorker Hotel. Als sie dort gefeuert wird, tritt sie widerwillig einen Job als Kindermädchen eines jungen Mädchens an, dessen Familie in Europa in einem echten Schloss lebt.",
+   "releaseInfo": "2015",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "86 min"
   },
   {
    "id": "tt28996126",
@@ -158,23 +177,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt3850590",
-   "type": "movie",
-   "name": "Krampus",
-   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
-   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
-   "releaseInfo": "2015",
-   "imdbRating": 6.2,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Horor"
-   ],
-   "runtime": "98 min"
-  },
-  {
    "id": "tt31195136",
    "type": "movie",
    "name": "Normal",
@@ -190,6 +192,23 @@
     "Thriller"
    ],
    "runtime": "91 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus",
+   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
+   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
   },
   {
    "id": "tt32338669",
@@ -225,22 +244,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt36586020",
-   "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "93 min"
   },
   {
    "id": "tt39219651",

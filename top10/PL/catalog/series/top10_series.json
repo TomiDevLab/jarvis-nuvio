@@ -19,6 +19,21 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt38681839",
+   "type": "series",
+   "name": "Bunt",
+   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
+   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt31510819",
    "type": "series",
    "name": "Strefa gangsterów",
@@ -33,21 +48,6 @@
     "Dráma"
    ],
    "runtime": "46 min"
-  },
-  {
-   "id": "tt38681839",
-   "type": "series",
-   "name": "Bunt",
-   "poster": "https://images.justwatch.com/poster/357160280/s332/bunt-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355489569/s1920/bunt-2026.jpg",
-   "description": "Grudzień 1989 roku, Polska. Więźniowie czekają na amnestię, ale gdy tracą na nią nadzieję, nie zamierzają dłużej siedzieć cicho. Wybucha bunt, a walka o wolność szybko staje się walką o przetrwanie. Na czele osadzonych staje Reagan. Po drugiej stronie konfliktu jest jego dawny współwięzień, dziś polityk, Janek Chmielewski. Obaj próbują zapobiec masakrze, choć wspólna przeszłość wcale nie ułatwia im zadania.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt5622316",
@@ -75,7 +75,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
    "description": "Gdy jedna z ofiar seryjnego zabójcy Jurka Waltera niespodziewanie okazuje się żywa, detektyw Jonah Lynn rozpoczyzna wyścig z czasem, by odnaleźć drugą zaginioną osobę. Jego podopieczna Saga Bauer działa tymczasem pod przykrywką, by wyciągnąć informacje bezpośrednio od zabójcy.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -117,21 +117,20 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt8014982",
+   "id": "tt42167088",
    "type": "series",
-   "name": "Ciało",
-   "poster": "https://images.justwatch.com/poster/356945865/s332/the-body.jpg",
+   "name": "Genialna M.",
+   "poster": "https://images.justwatch.com/poster/357663783/s332/genialna-m.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "W noc Halloween, gdy rytuał inicjacji zamienia się w piekło, żeński zespół taneczny pogrąża się w katolickim poczuciu winy, grzesznych żądzach i upiornych wizjach.",
+   "background": "https://images.justwatch.com/backdrop/357663797/s1920/genialna-m.jpg",
+   "description": "Marta pracuje jako sprzątaczka w komisariacie w Bielsku-Białej. Pewnego wieczora, nie mogąc oprzeć się pokusie, zaczyna porządkować tablicę śledczą dotyczącą skomplikowanej sprawy, która utknęła w martwym punkcie. Ku zaskoczeniu funkcjonariuszy odkrywa poszlakę, która znacznie przybliża ich do schwytania sprawcy. Wkrótce okazuje się, że Marta ma nieprawdopodobnie wysoki iloraz inteligencji wynoszący 160. Mimo że ponadprzeciętny intelekt nie przynosi jej zbyt wielu korzyści w codziennym życiu, może okazać się potężną bronią w walce z przestępczością – dlatego bystra sprzątaczka zaczyna wspierać policję w rozwiązywaniu spraw kryminalnych.",
    "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "imdbRating": 4.9,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Komédia",
+    "Krimi"
    ],
-   "runtime": "55 min"
+   "runtime": "44 min"
   },
   {
    "id": "tt33043892",
@@ -151,20 +150,21 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt42167088",
+   "id": "tt8014982",
    "type": "series",
-   "name": "Genialna M.",
-   "poster": "https://images.justwatch.com/poster/357663783/s332/genialna-m.jpg",
+   "name": "Ciało",
+   "poster": "https://images.justwatch.com/poster/356945865/s332/the-body.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357663797/s1920/genialna-m.jpg",
-   "description": "Marta pracuje jako sprzątaczka w komisariacie w Bielsku-Białej. Pewnego wieczora, nie mogąc oprzeć się pokusie, zaczyna porządkować tablicę śledczą dotyczącą skomplikowanej sprawy, która utknęła w martwym punkcie. Ku zaskoczeniu funkcjonariuszy odkrywa poszlakę, która znacznie przybliża ich do schwytania sprawcy. Wkrótce okazuje się, że Marta ma nieprawdopodobnie wysoki iloraz inteligencji wynoszący 160. Mimo że ponadprzeciętny intelekt nie przynosi jej zbyt wielu korzyści w codziennym życiu, może okazać się potężną bronią w walce z przestępczością – dlatego bystra sprzątaczka zaczyna wspierać policję w rozwiązywaniu spraw kryminalnych.",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "W noc Halloween, gdy rytuał inicjacji zamienia się w piekło, żeński zespół taneczny pogrąża się w katolickim poczuciu winy, grzesznych żądzach i upiornych wizjach.",
    "releaseInfo": "2026",
-   "imdbRating": 4.9,
+   "imdbRating": 7.3,
    "genres": [
-    "Komédia",
-    "Krimi"
+    "Dráma",
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "44 min"
+   "runtime": "55 min"
   }
  ]
 }

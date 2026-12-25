@@ -84,23 +84,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "A Kaptár",
-   "poster": "https://images.justwatch.com/poster/356518481/s332/a-kaptar-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/a-kaptar-2026.jpg",
-   "description": "Bryan, az egészségügyi futár akaratlanul is a túlélésért küzd, miközben egy sorsdöntő, rémisztő éjszaka káoszba fullad körülötte.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
    "id": "tt21285562",
    "type": "movie",
    "name": "Kutya csillagkép",
@@ -117,6 +100,23 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "A Kaptár",
+   "poster": "https://images.justwatch.com/poster/356518481/s332/a-kaptar-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/a-kaptar-2026.jpg",
+   "description": "Bryan, az egészségügyi futár akaratlanul is a túlélésért küzd, miközben egy sorsdöntő, rémisztő éjszaka káoszba fullad körülötte.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
   },
   {
    "id": "tt16995302",
@@ -155,21 +155,21 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt1160419",
+   "id": "tt0314331",
    "type": "movie",
-   "name": "Dűne",
-   "poster": "https://images.justwatch.com/poster/258352170/s332/dune-2021.jpg",
+   "name": "Igazából szerelem",
+   "poster": "https://images.justwatch.com/poster/304801674/s332/igazabol-szerelem.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/176313583/s1920/dune-2021.jpg",
-   "description": "A távoli jövőben, a bolygóközi királyságok korában járunk. A királyságok az Arrakis bolygó feletti uralomért harcolnak, de a naprendszereken átívelő cselszövések, háborúk és politikai manőverek közepette van egy ember, aki talán békét hozhat az univerzumnak. De ehhez harcolnia kell.",
-   "releaseInfo": "2021",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/igazabol-szerelem.jpg",
+   "description": "A történet mozgatórugója a szerelem, legyen az első látásra, vagy éppen beteljesületlen, rangra, életkorra és családi állapotra való tekintet nélkül. Megérinti az agglegény miniszterelnököt, az anya nélkül maradt iskolásfiút, a korosodó, kiégett rocksztárt, és nem kerüli el a szerelmében csalódott, összetört szívű írót sem. Londoni életek és szerelmek találkoznak össze és bontakoznak ki. Szenteste romantikus, fergeteges és keserédes következményekkel, mindenki számára, aki elég szerencsés (vagy szerencsétlen) ahhoz, hogy a szerelem bűvöletébe essen.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
    "genres": [
-    "Akčný",
+    "Komédia",
     "Dráma",
-    "Sci-Fi"
+    "Romantický"
    ],
-   "runtime": "155 min"
+   "runtime": "135 min"
   }
  ]
 }

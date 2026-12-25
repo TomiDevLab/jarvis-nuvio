@@ -84,22 +84,6 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt13530014",
-   "type": "series",
-   "name": "Signs of a Psychopath",
-   "poster": "https://images.justwatch.com/poster/204095638/s332/signs-of-a-psychopath.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/306917241/s1920/signs-of-a-psychopath.jpg",
-   "description": "Psychopati sa snažia vydávať za normálnych ľudí, ale odhaľujú sa prostredníctvom vlastných slov, poznávacích znamení a často aj zločinných činov.",
-   "releaseInfo": "2020",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dokumentárny"
-   ],
-   "runtime": "28 min"
-  },
-  {
    "id": "tt33745056",
    "type": "series",
    "name": "Je to Florida, človeče",
@@ -115,6 +99,22 @@
     "Dráma"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt13530014",
+   "type": "series",
+   "name": "Signs of a Psychopath",
+   "poster": "https://images.justwatch.com/poster/204095638/s332/signs-of-a-psychopath.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/306917241/s1920/signs-of-a-psychopath.jpg",
+   "description": "Psychopati sa snažia vydávať za normálnych ľudí, ale odhaľujú sa prostredníctvom vlastných slov, poznávacích znamení a často aj zločinných činov.",
+   "releaseInfo": "2020",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dokumentárny"
+   ],
+   "runtime": "28 min"
   },
   {
    "id": "tt15715850",
@@ -175,28 +175,11 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Po 30 rokoch neprekonateľného úspechu a neustáleho drobnohľadu sa Justin Timberlake obzerá za svojím životom, vyrovnáva sa s dramatickými udalosťami, novinovými titulkami a cenou za to, že nikdy nespomalil.",
    "releaseInfo": "2026",
-   "imdbRating": 4.8,
+   "imdbRating": 5.3,
    "genres": [
     "Dokumentárny"
    ],
    "runtime": "62 min"
-  },
-  {
-   "id": "tt45390981",
-   "type": "series",
-   "name": "The Wargame",
-   "poster": "https://images.justwatch.com/poster/354926431/s332/the-wargame.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348061765/s1920/the-wargame.jpg",
-   "description": "Skupina vysokopostavených politikov, vojenských veliteľov a spravodajských expertov sa zapája do simulácie ruského útoku na britské územie.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Dokumentárny",
-    "Dráma",
-    "Vojnový"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt0386950",
@@ -217,21 +200,38 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt35435624",
+   "id": "tt50986405",
    "type": "series",
-   "name": "Surviving Black Hawk Down",
-   "poster": "https://images.justwatch.com/poster/326074367/s332/surviving-black-hawk-down.jpg",
+   "name": "World War II: Behind Enemy Lines",
+   "poster": "https://images.justwatch.com/poster/358376573/s332/world-war-ii-behind-enemy-lines.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324138245/s1920/surviving-black-hawk-down.jpg",
-   "description": "Documents the real 1993 Battle of Mogadishu through firsthand accounts from U.S. soldiers and Somali civilians, detailing the mission to capture warlord Aidid and the downing of two helicopters.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/357722745/s1920/world-war-ii-behind-enemy-lines.jpg",
+   "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
    "genres": [
     "Dokumentárny",
     "Historický",
     "Vojnový"
    ],
-   "runtime": "52 min"
+   "runtime": "45 min"
+  },
+  {
+   "id": "tt45390981",
+   "type": "series",
+   "name": "The Wargame",
+   "poster": "https://images.justwatch.com/poster/354926431/s332/the-wargame.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348061765/s1920/the-wargame.jpg",
+   "description": "Skupina vysokopostavených politikov, vojenských veliteľov a spravodajských expertov sa zapája do simulácie ruského útoku na britské územie.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Vojnový"
+   ],
+   "runtime": "46 min"
   }
  ]
 }

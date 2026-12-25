@@ -86,23 +86,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
-  },
-  {
    "id": "tt2709692",
    "type": "movie",
    "name": "Grinch",
@@ -123,23 +106,21 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0059026",
+   "id": "tt0170016",
    "type": "movie",
-   "name": "Vianoce Charlieho Browna",
-   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
-   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
-   "releaseInfo": "1965",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
    "genres": [
-    "Animovaný",
     "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Hudobný"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "25 min"
+   "runtime": "105 min"
   },
   {
    "id": "tt0058536",
@@ -160,6 +141,26 @@
     "Rodinný"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt1067106",
+   "type": "movie",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "96 min"
   }
  ]
 }

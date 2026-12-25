@@ -58,6 +58,24 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
    "id": "tt14413964",
    "type": "movie",
    "name": "Steps: Die Stiefschwestern",
@@ -75,24 +93,6 @@
     "Rodinný"
    ],
    "runtime": "102 min"
-  },
-  {
-   "id": "tt5311514",
-   "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
-   "genres": [
-    "Animovaný",
-    "Dráma",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "106 min"
   },
   {
    "id": "tt26743210",
@@ -114,6 +114,23 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
    "id": "tt32565993",
    "type": "movie",
    "name": "Glennkill: Ein Schafskrimi",
@@ -131,23 +148,6 @@
     "Thriller"
    ],
    "runtime": "109 min"
-  },
-  {
-   "id": "tt4772188",
-   "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "85 min"
   },
   {
    "id": "tt0107688",
@@ -187,21 +187,40 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0338348",
+   "id": "tt4772188",
    "type": "movie",
-   "name": "Der Polarexpress",
-   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
-   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
-   "releaseInfo": "2004",
-   "imdbRating": 6.6,
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
    "genres": [
     "Animovaný",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "100 min"
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt1430607",
+   "type": "movie",
+   "name": "Arthur Weihnachtsmann",
+   "poster": "https://images.justwatch.com/poster/285419277/s332/Arthur-Weihnachtsmann.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346563910/s1920/Arthur-Weihnachtsmann.jpg",
+   "description": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.1,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt0094625",
@@ -224,59 +243,42 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt1430607",
+   "id": "tt36583977",
    "type": "movie",
-   "name": "Arthur Weihnachtsmann",
-   "poster": "https://images.justwatch.com/poster/285419277/s332/Arthur-Weihnachtsmann.jpg",
+   "name": "Die vergessene Insel",
+   "poster": "https://images.justwatch.com/poster/356409974/s332/die-vergessene-insel-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346563910/s1920/Arthur-Weihnachtsmann.jpg",
-   "description": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.1,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt32890033",
-   "type": "movie",
-   "name": "Minions & Monster",
-   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
-   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
+   "background": "https://images.justwatch.com/backdrop/354519202/s1920/die-vergessene-insel-2026.jpg",
+   "description": "Jo und Raissa sind seit Kindheitstagen beste Freundinnen, doch mit dem Ende ihrer Highschool-Zeit stehen grundlegende Veränderungen an, denn eine der Freundinnen möchte nach New York ziehen und dort studieren. So erleben sie eine letzte gemeinsame Nacht, in der sie plötzlich ein Portal entdecken, das sie auf die geheimnisvolle Insel Nakali bringt. Umgeben von magischen und faszinierenden Lebewesen droht der Verlust ihrer Erinnerungen an die gemeinsame Freundschaft. Ein Wettlauf beginnt, um möglichst wenig zu vergessen.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 7.3,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Rodinný"
+    "Fantasy",
+    "Rodinný",
+    "Hudobný"
    ],
-   "runtime": "90 min"
+   "runtime": "109 min"
   },
   {
-   "id": "tt0060345",
+   "id": "tt0072424",
    "type": "movie",
-   "name": "Die gestohlenen Weihnachtsgeschenke",
-   "poster": "https://images.justwatch.com/poster/348026173/s332/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
+   "name": "The Year Without a Santa Claus",
+   "poster": "https://images.justwatch.com/poster/253102356/s332/The-Year-Without-a-Santa-Claus.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340280486/s1920/Die-gestohlenen-Weihnachtsgeschenke-und-das-sprechende-Staubkorn.jpg",
-   "description": "Jeder Wer in Wer-Stadt liebt das Weihnachtsfest sehr. Nur der Grinch, der nördlich von Wer-Stadt lebt, der nicht! Deshalb versucht er in diesem Jahr, den fröhlichen Bewohnern während des Schlafs das Weihnachtsfest zu rauben.",
-   "releaseInfo": "1966",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/11000975/s1920/The-Year-Without-a-Santa-Claus.jpg",
+   "description": "Der alte Weihnachtsmann fühlt sich von den Kindern der Welt vergessen und beschließt deshalb, seine Geschenketour ausfallen zu lassen und Urlaub zu machen. Frau Claus und zwei muntere kleine Elfen, Jingle und Jangle, machen sich auf den Weg, um herauszufinden, wohin die ganze Weihnachtsfreude verschwunden ist. Mit Hilfe eines magischen Schneefalls erwecken sie den Weihnachtsgeist in den Herzen der Kinder wieder zum Leben und bringen den Weihnachtsmann zurück in seinen Schlitten.\n",
+   "releaseInfo": "1974",
+   "imdbRating": 7.7,
    "genres": [
     "Animovaný",
     "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "26 min"
+   "runtime": "51 min"
   }
  ]
 }

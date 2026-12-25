@@ -1,6 +1,25 @@
 {
  "metas": [
   {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt10986410",
    "type": "series",
    "name": "Ted Lasso",
@@ -16,22 +35,6 @@
     "Športový"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/Nathan-For-You.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/Nathan-For-You.jpg",
-   "description": "Autor und Comedian Nathan Fielder nutzt sein erworbenes Diplom und seine überschaubare Lebenserfahrung, um echten Business Men in „Nathan for You“ gut gemeinte Ratschläge zu erteilen. Diese richten am Ende allerdings mehr Chaos an, als dass sie wirklich helfen. Mit seinen unorthodoxen Methoden sorgt er stets für urkomische Situationen und garantiert so manchen Lacher.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt40197357",
@@ -137,24 +140,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt27846061",
    "type": "series",
    "name": "Ludwig",
@@ -171,6 +156,24 @@
     "Thriller"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
   },
   {
    "id": "tt17543592",

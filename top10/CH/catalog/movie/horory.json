@@ -52,6 +52,22 @@
    "runtime": "111 min"
   },
   {
+   "id": "tt5040012",
+   "type": "movie",
+   "name": "Nosferatu - Der Untote",
+   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
+   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.1,
+   "genres": [
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "133 min"
+  },
+  {
    "id": "tt31193180",
    "type": "movie",
    "name": "Blood & Sinners",
@@ -69,22 +85,6 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt5040012",
-   "type": "movie",
-   "name": "Nosferatu - Der Untote",
-   "poster": "https://images.justwatch.com/poster/323464919/s332/nosferatu.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324373821/s1920/nosferatu.jpg",
-   "description": "Eine Geschichte über die Besessenheit zwischen einer gequälten jungen Frau und dem furchteinflößenden Vampir, der in sie vernarrt ist und unbeschreiblichen Schrecken hinterlässt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.1,
-   "genres": [
-    "Fantasy",
-    "Horor"
-   ],
-   "runtime": "133 min"
-  },
-  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -100,24 +100,6 @@
     "Sci-Fi"
    ],
    "runtime": "108 min"
-  },
-  {
-   "id": "tt23289160",
-   "type": "movie",
-   "name": "Godzilla Minus One",
-   "poster": "https://images.justwatch.com/poster/333251143/s332/godzilla-minus-one.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
-   "description": "Japan, 1945: Kurz nach dem Ende des Zweiten Weltkriegs täuscht der Kamikaze-Pilot Koichi Shishima technische Probleme bei seinem Flugzeug vor und landet auf der Insel Odo. Hier begegnet er zum ersten Mal der Riesenechse Godzilla, die die gesamte Insel dem Erdboden gleichmacht. Zwei Jahre später: Shishima ist inzwischen nach Tokio zurückgekehrt, wo er Frau und Kind hat. Zur gleichen Zeit machen Berichte die Runde, dass der durch Atomtests im Bikini-Atoll mutierte Godzilla mehrere US-Kriegsschiffe zerstört hat und sich bereits auf dem Weg nach Japan befindet. Godzilla sorgt nun dafür, dass das Land an einen neuen Tiefpunkt gelangt. Minus 1...",
-   "releaseInfo": "2023",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "125 min"
   },
   {
    "id": "tt4857264",
@@ -138,21 +120,22 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt32358390",
+   "id": "tt23289160",
    "type": "movie",
-   "name": "The Cycle - Die Wiederkehr",
-   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
+   "name": "Godzilla Minus One",
+   "poster": "https://images.justwatch.com/poster/333251143/s332/godzilla-minus-one.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
-   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/310007943/s1920/godzilla-minus-one.jpg",
+   "description": "Japan, 1945: Kurz nach dem Ende des Zweiten Weltkriegs täuscht der Kamikaze-Pilot Koichi Shishima technische Probleme bei seinem Flugzeug vor und landet auf der Insel Odo. Hier begegnet er zum ersten Mal der Riesenechse Godzilla, die die gesamte Insel dem Erdboden gleichmacht. Zwei Jahre später: Shishima ist inzwischen nach Tokio zurückgekehrt, wo er Frau und Kind hat. Zur gleichen Zeit machen Berichte die Runde, dass der durch Atomtests im Bikini-Atoll mutierte Godzilla mehrere US-Kriegsschiffe zerstört hat und sich bereits auf dem Weg nach Japan befindet. Godzilla sorgt nun dafür, dass das Land an einen neuen Tiefpunkt gelangt. Minus 1...",
+   "releaseInfo": "2023",
+   "imdbRating": 7.6,
    "genres": [
-    "Krimi",
+    "Akčný",
+    "Dráma",
     "Horor",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "111 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt9619824",
@@ -189,51 +172,19 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt36586020",
+   "id": "tt0087363",
    "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
+   "name": "Gremlins - Kleine Monster",
+   "poster": "https://images.justwatch.com/poster/249251031/s332/Gremlins-Kleine-Monster.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
-   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.3,
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "93 min"
-  },
-  {
-   "id": "tt8036976",
-   "type": "movie",
-   "name": "Send Help",
-   "poster": "https://images.justwatch.com/poster/347285192/s332/send-help.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/336857109/s1920/send-help.jpg",
-   "description": "Linda Liddle zählt zu den Angestellten, die im Unternehmen (nicht unbedingt freiwillig) unter dem Radar fliegt und deshalb kaum Beachtung findet. Ihr Alltag ändert sich jedoch von einem Moment auf den anderen, als sie gemeinsam mit ihrem Vorgesetzten Bradley Preston nach einem Flugzeugabsturz auf einer einsamen Insel strandet. Als einzige Überlebende stehen die beiden nun vor der Herausforderung, sich in dieser unwirtlichen Umgebung nicht nur zurechtzufinden, sondern den Überlebenskampf sicher für sich zu entscheiden. Früh treten die alten beruflichen Spannungen und unausgefochtene Konflikte an die Oberfläche, während die beiden gezwungen sind, zusammenzuarbeiten, um Nahrung, Schutz und einen Weg zur Rettung zu finden. Doch aus dem gemeinsamen Überlebenskampf entwickelt sich ein Spiel aus Kontrolle und Misstrauen, in dem keiner bereit ist, die Oberhand zu verlieren.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/248734646/s1920/Gremlins-Kleine-Monster.jpg",
+   "description": "Warnung: halte sie von Wasser fern – halte sie von Licht fern – aber das Wichtigste überhaupt: egal, wie sehr sie betteln: in keinem Fall dürfen sie nach Mitternacht gefüttert werden – niemals! Drei mysteriöse Warnungen, bevor Billy Pelzer sein neues kuscheliges Haustier in die Arme schließen kann. Doch er hätte besser auf die Warnungen gehört, denn aus dem possierlichen Weihnachtsgeschenk wird ein Albtraum für eine ganze Stadt. Ein kleines, drolliges Tier vermehrt sich in Sekundenschnelle und es entstehen grauenvolle und doch hochintelligente Monster.",
+   "releaseInfo": "1984",
+   "imdbRating": 7.3,
    "genres": [
     "Komédia",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "113 min"
-  },
-  {
-   "id": "tt32393988",
-   "type": "movie",
-   "name": "Insidious: Out of the Further",
-   "poster": "https://images.justwatch.com/poster/355225010/s332/insidious-out-of-the-further.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344313696/s1920/insidious-out-of-the-further.jpg",
-   "description": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
-   "releaseInfo": "2026",
-   "imdbRating": 6,
-   "genres": [
-    "Horor",
-    "Thriller"
+    "Fantasy",
+    "Horor"
    ],
    "runtime": "106 min"
   },
@@ -252,6 +203,58 @@
     "Thriller"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt35298123",
+   "type": "movie",
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "poster": "https://images.justwatch.com/poster/346688898/s332/teenage-sex-and-death-at-camp-miasma.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440189/s1920/teenage-sex-and-death-at-camp-miasma.jpg",
+   "description": "Nach Jahren liebloser Fortsetzungen und schwindender Fanbasis wird das Slasher-Franchise Camp Miasma einer ambitionierten jungen Regisseurin zur Wiederbelebung überlassen. Als sie den einstigen Star der Originalfilme besucht, eine mittlerweile zurückgezogen lebende Schauspielerin, die von Geheimnissen umgeben ist, geraten die beiden Frauen in eine blutgetränkte Welt voller Begehren, Angst und Wahnvorstellungen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt32358390",
+   "type": "movie",
+   "name": "The Cycle - Die Wiederkehr",
+   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
+   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Krimi",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.justwatch.com/poster/355141001/s332/other-mommy.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356407824/s1920/other-mommy.jpg",
+   "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.3,
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "93 min"
   }
  ]
 }

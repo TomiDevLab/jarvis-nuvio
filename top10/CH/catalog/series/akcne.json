@@ -80,7 +80,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Krimi",
@@ -105,6 +105,24 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "70 min"
   },
   {
    "id": "tt23112594",
@@ -142,43 +160,6 @@
    "runtime": "48 min"
   },
   {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
-   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "70 min"
-  },
-  {
-   "id": "tt12324366",
-   "type": "series",
-   "name": "Percy Jackson: Die Serie",
-   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
-   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
-   "releaseInfo": "2023",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "41 min"
-  },
-  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -198,22 +179,23 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt2531336",
+   "id": "tt12324366",
    "type": "series",
-   "name": "Lupin",
-   "poster": "https://images.justwatch.com/poster/308778262/s332/Lupin.jpg",
+   "name": "Percy Jackson: Die Serie",
+   "poster": "https://images.justwatch.com/poster/346660752/s332/Percy-Jackson-and-the-Olympians.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/246474298/s1920/Lupin.jpg",
-   "description": "Inspiriert von den Abenteuern Arsène Lupins beschließt der Meisterdieb Assane Diop, seinen Vater zu rächen, dem von einer reichen Familie großes Unrecht zugefügt wurde.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/357173542/s1920/Percy-Jackson-and-the-Olympians.jpg",
+   "description": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
+   "releaseInfo": "2023",
+   "imdbRating": 7,
    "genres": [
     "Akčný",
-    "Krimi",
     "Dráma",
-    "Thriller"
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
    ],
-   "runtime": "46 min"
+   "runtime": "41 min"
   },
   {
    "id": "tt24053860",
@@ -267,6 +249,23 @@
     "Dráma"
    ],
    "runtime": "41 min"
+  },
+  {
+   "id": "tt5622316",
+   "type": "series",
+   "name": "The Chosen - Der Auserwählte",
+   "poster": "https://images.justwatch.com/poster/355654334/s332/the-chosen-der-auserwaehlte.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/250255497/s1920/the-chosen-der-auserwaehlte.jpg",
+   "description": "Jesus von Nazareth versammelt mit seinen Lehren und Wundern Jünger und Anhänger*innen aller Gesellschaftsschichten um sich. Doch die römischen Behörden werden allmählich nervös.",
+   "releaseInfo": "2019",
+   "imdbRating": 9.1,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "57 min"
   }
  ]
 }

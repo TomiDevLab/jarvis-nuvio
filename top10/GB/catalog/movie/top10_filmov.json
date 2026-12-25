@@ -101,25 +101,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0985699",
-   "type": "movie",
-   "name": "Valkyrie",
-   "poster": "https://images.justwatch.com/poster/10981698/s332/valkyrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347658111/s1920/valkyrie.jpg",
-   "description": "Wounded in Africa during World War II, Nazi Col. Claus von Stauffenberg returns to his native Germany and joins the Resistance in a daring plan to create a shadow government and assassinate Adolf Hitler. When events unfold so that he becomes a central player, he finds himself tasked with both leading the coup and personally killing the Führer.",
-   "releaseInfo": "2008",
-   "imdbRating": 7.1,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Thriller",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "121 min"
-  },
-  {
    "id": "tt0104940",
    "type": "movie",
    "name": "The Muppet Christmas Carol",
@@ -139,6 +120,25 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt0985699",
+   "type": "movie",
+   "name": "Valkyrie",
+   "poster": "https://images.justwatch.com/poster/10981698/s332/valkyrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347658111/s1920/valkyrie.jpg",
+   "description": "Wounded in Africa during World War II, Nazi Col. Claus von Stauffenberg returns to his native Germany and joins the Resistance in a daring plan to create a shadow government and assassinate Adolf Hitler. When events unfold so that he becomes a central player, he finds himself tasked with both leading the coup and personally killing the Führer.",
+   "releaseInfo": "2008",
+   "imdbRating": 7.1,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Thriller",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "121 min"
+  },
+  {
    "id": "tt12003946",
    "type": "movie",
    "name": "Violent Night",
@@ -156,21 +156,20 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt22084616",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.justwatch.com/poster/347907260/s332/spider-man-brand-new-day.jpg",
+   "name": "Home Alone",
+   "poster": "https://images.justwatch.com/poster/263107555/s332/home-alone.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348616294/s1920/spider-man-brand-new-day.jpg",
-   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-   "releaseInfo": "2026",
+   "background": "https://images.justwatch.com/backdrop/319970131/s1920/home-alone.jpg",
+   "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+   "releaseInfo": "1990",
    "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Fantasy",
-    "Sci-Fi"
+    "Komédia",
+    "Rodinný"
    ],
-   "runtime": "145 min"
+   "runtime": "103 min"
   }
  ]
 }

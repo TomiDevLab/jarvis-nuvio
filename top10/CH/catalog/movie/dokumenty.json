@@ -111,57 +111,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt12361974",
-   "type": "movie",
-   "name": "Zack Snyders Justice League",
-   "poster": "https://images.justwatch.com/poster/358171759/s332/Zack-Snyders-Justice-League.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/296454823/s1920/Zack-Snyders-Justice-League.jpg",
-   "description": "Batman und Wonder Woman stellen ein Team aus Superhelden zusammen, um die Erde vor der apokalyptischen Bedrohung durch einen mächtigen Superschurken zu retten.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.9,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "242 min"
-  },
-  {
-   "id": "tt0486576",
-   "type": "movie",
-   "name": "Fantastic Four - Rise of the Silver Surfer",
-   "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321721956/s1920/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
-   "description": "Reed Richards und Susan Storm alias Mr. Fantastic und Invisible Woman wollen heiraten - wieder einmal. Dieses Mal stört der geheimnisvolle Silver Surfer die Zeremonie. Dort, wo er auftaucht, hinterlässt er Zerstörung, und zwar letztlich die ganzer Planeten. Um das aufzuhalten, müssen die Fantastic Four ausgerechnet mit ihrem ärgsten Feind, Dr. Doom, zusammenarbeiten. Doch der Surfer, der ohne sein Brett fast machtlos ist, entpuppt sich als gar nicht so böse, und Doom als gewohnt verräterisch.",
-   "releaseInfo": "2007",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Dokumentárny",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt46060457",
-   "type": "movie",
-   "name": "The Swan: Behind the Mirror",
-   "poster": "https://images.justwatch.com/poster/355029989/s332/the-swan-behind-the-mirror.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355029918/s1920/the-swan-behind-the-mirror.jpg",
-   "description": "2004, auf dem Höhepunkt des Reality-TVs: Ganz normalen Frauen wird die Chance versprochen, ihr Leben zu verändern und zu „Schwänen“ zu werden. Doch es folgen drei Monate voller Schönheitsoperationen, Isolation, zermürbender Workouts und ein Schönheitswettbewerb, dem sie nie zugestimmt hatten. Mehr als 20 Jahre später enthüllen die Frauen und die Macher der Show, was wirklich hinter dem Spiegel geschah.\n\nIn schonungslosen Interviews und mit nie dagewesenen Einblicken blickt „The Swan: Behind the Mirror“ hinter die Kulissen einer der umstrittensten Reality-Shows und auf das Leben der Frauen im Mittelpunkt. Die Frauen treffen sich wieder, um eine Erfahrung aufzuarbeiten, die sie erst aufbaute, dann zerbrach und schließlich zusammenführte. Eine Geschichte über Ruhm, Schönheit und die wilden Exzesse des Reality-TVs. „The Swan: Behind the Mirror“ ist die definitive Aufarbeitung eines kulturellen Phänomens, das man gesehen haben muss, um es zu glauben.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.2,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "100 min"
-  },
-  {
    "id": "tt38192494",
    "type": "movie",
    "name": "Scene",
@@ -182,6 +131,42 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt12361974",
+   "type": "movie",
+   "name": "Zack Snyders Justice League",
+   "poster": "https://images.justwatch.com/poster/358171759/s332/Zack-Snyders-Justice-League.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/296454823/s1920/Zack-Snyders-Justice-League.jpg",
+   "description": "Batman und Wonder Woman stellen ein Team aus Superhelden zusammen, um die Erde vor der apokalyptischen Bedrohung durch einen mächtigen Superschurken zu retten.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.9,
+   "genres": [
+    "Akčný",
+    "Dokumentárny",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "242 min"
+  },
+  {
+   "id": "tt1869414",
+   "type": "movie",
+   "name": "Fantastic Four - Rise of the Silver Surfer",
+   "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321721956/s1920/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
+   "description": "Reed Richards und Susan Storm alias Mr. Fantastic und Invisible Woman wollen heiraten - wieder einmal. Dieses Mal stört der geheimnisvolle Silver Surfer die Zeremonie. Dort, wo er auftaucht, hinterlässt er Zerstörung, und zwar letztlich die ganzer Planeten. Um das aufzuhalten, müssen die Fantastic Four ausgerechnet mit ihrem ärgsten Feind, Dr. Doom, zusammenarbeiten. Doch der Surfer, der ohne sein Brett fast machtlos ist, entpuppt sich als gar nicht so böse, und Doom als gewohnt verräterisch.",
+   "releaseInfo": "2007",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Dokumentárny",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt1152758",
    "type": "movie",
    "name": "Dear Zachary: A Letter to a Son About His Father",
@@ -199,19 +184,36 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt13654780",
+   "id": "tt5773986",
    "type": "movie",
-   "name": "The Last Tourist",
-   "poster": "https://images.justwatch.com/poster/266784496/s332/the-last-tourist.jpg",
+   "name": "Studio 54 - Die legendärste Disco aller Zeiten",
+   "poster": "https://images.justwatch.com/poster/100830927/s332/Studio-54-The-Documentary.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300683888/s1920/the-last-tourist.jpg",
-   "description": "Die Tourismusbranche steht am Scheideweg. Von karibischen Stränden bis hin zu abgelegenen Dörfern in Kenia enthüllen vergessene Stimmen die wahren Bedingungen und Konsequenzen einer der größten Industrien der Welt. Die Rolle des modernen Touristen steht auf dem Prüfstand.\r\n",
-   "releaseInfo": "2022",
+   "background": "https://images.justwatch.com/backdrop/347840978/s1920/Studio-54-The-Documentary.jpg",
+   "description": "Ende der 1970er Jahre wurde ein Nachtclub zum Paradies für Hedonismus und Toleranz, Glitzer und Glamour. Noch heute gilt das STUDIO 54 als Symbol für eine Zeit voller wilder Partys, Drogen und Sex. Zum ersten Mal erzählt einer der beiden Gründer, wie der größte Nachtclub der Welt erschaffen wurde.",
+   "releaseInfo": "2018",
    "imdbRating": 7,
+   "genres": [
+    "Dokumentárny",
+    "Historický",
+    "Hudobný"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt30843675",
+   "type": "movie",
+   "name": "DIG! XX",
+   "poster": "https://images.justwatch.com/poster/337549327/s332/dig-xx.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331825730/s1920/dig-xx.jpg",
+   "description": "Zwei Rockbands, The Dandy Warhols und The Brian Jonestown Massacre, begegnen Ruhm, Freundschaft und erbitterter Rivalität auf einer rauen Reise durch die Musikindustrie. Der Schnitt zum 20-jährigen Jubiläum bietet frisches Filmmaterial und neue Perspektiven.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
    "genres": [
     "Dokumentárny"
    ],
-   "runtime": "100 min"
+   "runtime": "146 min"
   }
  ]
 }

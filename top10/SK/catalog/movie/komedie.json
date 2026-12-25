@@ -139,22 +139,21 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt33071426",
+   "id": "tt12003946",
    "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "name": "Šialená noc",
+   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
+   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
+   "releaseInfo": "2022",
+   "imdbRating": 6.7,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Krimi",
-    "Dráma",
-    "Romantický"
+    "Thriller"
    ],
-   "runtime": "105 min"
+   "runtime": "112 min"
   },
   {
    "id": "tt32213169",
@@ -176,37 +175,57 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt12003946",
+   "id": "tt33071426",
    "type": "movie",
-   "name": "Šialená noc",
-   "poster": "https://images.justwatch.com/poster/315775210/s332/sialena-noc.jpg",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302258335/s1920/sialena-noc.jpg",
-   "description": "Tím elitných žoldnierov sa na Štedrý večer vláme do sídla bohatej rodiny a zajme všetkých ako rukojemníkov. Zloduchovia však nie sú pripravení na nečakaného bojovníka: na scéne je Santa Claus, ktorý je pripravený sa im postaviť.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.7,
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.justwatch.com/poster/356577653/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
    "genres": [
     "Akčný",
     "Komédia",
+    "Krimi",
+    "Dráma",
     "Thriller"
    ],
-   "runtime": "112 min"
+   "runtime": "141 min"
   },
   {
-   "id": "tt32093575",
+   "id": "tt33095251",
    "type": "movie",
-   "name": "Scary Movie",
-   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
+   "name": "Tony",
+   "poster": "https://images.justwatch.com/poster/344830147/s332/tony-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
-   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "background": "https://images.justwatch.com/backdrop/355339635/s1920/tony-2026.jpg",
+   "description": "19-ročný Anthony Bourdain cestuje do Provincetownu a ocitne sa v chaotickom svete reštauračnej kuchyne.",
    "releaseInfo": "2026",
-   "imdbRating": 4.7,
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
-    "Horor"
+    "Dráma"
    ],
-   "runtime": "95 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt3850590",
@@ -226,21 +245,20 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0170016",
+   "id": "tt32093575",
    "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "name": "Scary Movie",
+   "poster": "https://images.justwatch.com/poster/345890043/s332/scary-movie-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-2026.jpg",
+   "description": "Je to už neuveriteľných 26 rokov, odkedy nemilosrdný vrah Ghostface prvýkrát naháňal štvoricu tínedžerov, ktorí boli príliš mimo na to, aby sa dali jednoducho zlikvidovať. Prežili civilizačné choroby,  krízu stredného aj bližšie nešpecifikované pohromy a dnes sú späť, aby si podali všetko, čo v hororovom žánri za posledné roky vzniklo. Či už ide o duchárske historky, krvavé sekačky alebo ambiciózne remaky, nikto si nemôže byť istý. Po rokoch bizarných experimentov a návratov na plátno sú opäť tu, aby zbúrali všetky zábrany. Výsledkom je film, ktorý prekračuje všetky hranice a za svojho najväčšieho nepriateľa považuje korektný humor.",
+   "releaseInfo": "2026",
+   "imdbRating": 4.7,
    "genres": [
     "Komédia",
-    "Fantasy",
-    "Rodinný"
+    "Horor"
    ],
-   "runtime": "105 min"
+   "runtime": "95 min"
   }
  ]
 }

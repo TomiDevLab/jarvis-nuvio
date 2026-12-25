@@ -104,6 +104,22 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Der Astronaut – Project Hail Mary",
+   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
+   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.2,
+   "genres": [
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "156 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "Eiserne Wildnis – Heart of the Beast",
@@ -119,22 +135,6 @@
     "Thriller"
    ],
    "runtime": "102 min"
-  },
-  {
-   "id": "tt12042730",
-   "type": "movie",
-   "name": "Der Astronaut – Project Hail Mary",
-   "poster": "https://images.justwatch.com/poster/355132102/s332/der-astronaut-project-hail-mary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341930956/s1920/der-astronaut-project-hail-mary.jpg",
-   "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.2,
-   "genres": [
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "156 min"
   },
   {
    "id": "tt1756855",

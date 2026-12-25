@@ -106,21 +106,21 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0307987",
+   "id": "tt0170016",
    "type": "movie",
-   "name": "Bad Santa: Extended Version",
-   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
+   "name": "Der Grinch",
+   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
-   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
+   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
    "genres": [
     "Komédia",
-    "Krimi",
-    "Dráma"
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "92 min"
+   "runtime": "105 min"
   }
  ]
 }

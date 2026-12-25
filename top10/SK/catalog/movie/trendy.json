@@ -99,6 +99,58 @@
    "runtime": "85 min"
   },
   {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "Prisahám, že za to nemôžem",
+   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
+   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.3,
+   "genres": [
+    "Dráma",
+    "Historický"
+   ],
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "V mene iného",
+   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "Santove vrece darčekov",
+   "poster": "https://images.justwatch.com/poster/356486805/s332/the-man-with-the-bag.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/the-man-with-the-bag.jpg",
+   "description": "Keď Santove ikonické červené vrece ukradne ohrdnutá elfka plná zášti, Vianoce sú náhle v ohrození. Do najdôležitejšej noci v roku zostáva len málo času, a tak Santa naverbuje zlodeja zo svojho „zoznamu hriešnikov“. Ten dá rýchlo dohromady partiu zločinecky talentovaných outsiderov, ktorí sa s malou pomocou elfov a sobov pokúsia vykonať tú najnečakanejšiu lúpež svojho života.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "114 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -133,56 +185,21 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt31514146",
+   "id": "tt0457939",
    "type": "movie",
-   "name": "Prisahám, že za to nemôžem",
-   "poster": "https://images.justwatch.com/poster/346191336/s332/prisaham-ze-za-to-nemozem.jpg",
+   "name": "Prázdniny",
+   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347254904/s1920/prisaham-ze-za-to-nemozem.jpg",
-   "description": "Pätnásťročnému Johnovi sa navždy zmení život, keď mu náhly nástup Tourettovho syndrómu prinesie nekontrolovateľné hlasové a telesné tiky. Kvôli tomu sa dostáva do konfliktov a izolácie. Hanba mu bráni nadväzovať vzťahy, zatiaľ čo okolitý svet jeho ochorenie takmer nepozná a nerozumie mu.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
+   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
+   "releaseInfo": "2006",
+   "imdbRating": 7,
    "genres": [
-    "Dráma",
-    "Historický"
-   ],
-   "runtime": "121 min"
-  },
-  {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "Santove vrece darčekov",
-   "poster": "https://images.justwatch.com/poster/356486805/s332/the-man-with-the-bag.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/the-man-with-the-bag.jpg",
-   "description": "Keď Santove ikonické červené vrece ukradne ohrdnutá elfka plná zášti, Vianoce sú náhle v ohrození. Do najdôležitejšej noci v roku zostáva len málo času, a tak Santa naverbuje zlodeja zo svojho „zoznamu hriešnikov“. Ten dá rýchlo dohromady partiu zločinecky talentovaných outsiderov, ktorí sa s malou pomocou elfov a sobov pokúsia vykonať tú najnečakanejšiu lúpež svojho života.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
     "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Rodinný"
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "114 min"
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "V mene iného",
-   "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "Chlapík sa príde priznať na policajnú stanicu a čoskoro prezradí rafinované sprisahanie, ktoré odštartuje zvrátenú hru, čo súvisí s prapodivnou vraždou.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "126 min"
+   "runtime": "136 min"
   },
   {
    "id": "tt1392170",
@@ -202,23 +219,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt0457939",
-   "type": "movie",
-   "name": "Prázdniny",
-   "poster": "https://images.justwatch.com/poster/302256621/s332/prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239784129/s1920/prazdniny.jpg",
-   "description": "Amanda je rozkošná, ľahko sebecká obyvateľka luxusnej rezidencie v Los Angeles. Ani to však nezabránilo jej priateľovi, aby sa vyspal s inou. Iris je rovnako rozkošná, ale ľahko uzatvorená obyvateľka \"najmenšieho domu na svete\", ktorá sa zapozerala do čerstvo zasnúbeného šéfa. Dve ženy s rovnakým problémom sa rozhodnú pre radikálne riešenie- vymenia si na Vianoce domy. Lenže Amanda stretne Grahama, romanticky založeného brata Iris. Okolo Iris sa zase začne motať Amandin priateľ Miles, svojrázny hudobný skladateľ.",
-   "releaseInfo": "2006",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "136 min"
-  },
-  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Vianočné prázdniny",
@@ -235,25 +235,20 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt18270542",
+   "id": "tt0095016",
    "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.justwatch.com/poster/345465159/s332/ray-gunn.jpg",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354903074/s1920/ray-gunn.jpg",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
    "genres": [
     "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Krimi",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "119 min"
+   "runtime": "132 min"
   }
  ]
 }

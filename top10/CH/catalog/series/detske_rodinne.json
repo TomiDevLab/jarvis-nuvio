@@ -54,6 +54,23 @@
    "runtime": "70 min"
   },
   {
+   "id": "tt36634761",
+   "type": "series",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt1086761",
    "type": "series",
    "name": "Keeping Up with the Kardashians",
@@ -90,21 +107,26 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt36634761",
+   "id": "tt7441658",
    "type": "series",
-   "name": "Fremde Erde",
-   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "name": "Black Clover",
+   "poster": "https://images.justwatch.com/poster/289760864/s332/Black-Clover.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
+   "background": "https://images.justwatch.com/backdrop/321485094/s1920/Black-Clover.jpg",
+   "description": "In einer Welt, die von Magie regiert wird, werden Asta und Yuno am selben Tag verwahrlost vor einer Kirche aufgefunden. Während Yuno unglaubliche magische Kräfte besitzt, ist Asta der einzige in dieser Welt ohne solche Macht. Im Alter von 15 Jahren erhalten beide ein Grimoire, das die Magie seines Nutzers bedeutend verstärkt. Astas Grimoire ist dabei ein seltenes mit Anti-Magie, welches die...",
+   "releaseInfo": "2017",
+   "imdbRating": 8.3,
    "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
     "Dráma",
+    "Fantasy",
     "Rodinný",
-    "Romantický"
+    "Thriller",
+    "Sci-Fi"
    ],
-   "runtime": "46 min"
+   "runtime": "24 min"
   },
   {
    "id": "tt1442464",
@@ -143,27 +165,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt23640964",
-   "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
-   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar - Die sieben Häfen",
@@ -172,7 +173,7 @@
    "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-die-sieben-haefen.jpg",
    "description": "Ein junges Mädchen erfährt, dass sie der neue Avatar ist. Verfolgt von Menschen und Geistern macht sie sich mit ihrem Zwilling auf die Suche nach ihrer Herkunft - und nach einem Weg, die Menschheit vor einer weiteren Katastrophe zu retten.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -181,45 +182,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt1122790",
-   "type": "series",
-   "name": "Pettersson und Findus",
-   "poster": "https://images.justwatch.com/poster/301002961/s332/Pettersson-und-Findus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/48970189/s1920/Pettersson-und-Findus.jpg",
-   "description": "Der alte Pettersson wohnt am Rande eines kleinen Dorfes irgendwo in Schweden. Zusammen mit seinem Kater Findus und seinen zehn weißen Hennen erlebt er immer wieder herrlich lustige und spannende Abenteuer. Die Geschichten handeln von Freundschaft, Reisen sowie dem verrückten und liebevollen Alltagsleben von Pettersson und Findus.",
-   "releaseInfo": "2000",
-   "imdbRating": 7.4,
-   "genres": [
-    "Animovaný",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "12 min"
-  },
-  {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.justwatch.com/poster/289760864/s332/Black-Clover.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321485094/s1920/Black-Clover.jpg",
-   "description": "In einer Welt, die von Magie regiert wird, werden Asta und Yuno am selben Tag verwahrlost vor einer Kirche aufgefunden. Während Yuno unglaubliche magische Kräfte besitzt, ist Asta der einzige in dieser Welt ohne solche Macht. Im Alter von 15 Jahren erhalten beide ein Grimoire, das die Magie seines Nutzers bedeutend verstärkt. Astas Grimoire ist dabei ein seltenes mit Anti-Magie, welches die...",
-   "releaseInfo": "2017",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt2580046",
@@ -242,6 +204,23 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt1122790",
+   "type": "series",
+   "name": "Pettersson und Findus",
+   "poster": "https://images.justwatch.com/poster/301002961/s332/Pettersson-und-Findus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/48970189/s1920/Pettersson-und-Findus.jpg",
+   "description": "Der alte Pettersson wohnt am Rande eines kleinen Dorfes irgendwo in Schweden. Zusammen mit seinem Kater Findus und seinen zehn weißen Hennen erlebt er immer wieder herrlich lustige und spannende Abenteuer. Die Geschichten handeln von Freundschaft, Reisen sowie dem verrückten und liebevollen Alltagsleben von Pettersson und Findus.",
+   "releaseInfo": "2000",
+   "imdbRating": 7.4,
+   "genres": [
+    "Animovaný",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "12 min"
+  },
+  {
    "id": "tt0414766",
    "type": "series",
    "name": "Rebelde",
@@ -259,6 +238,23 @@
     "Romantický"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
   }
  ]
 }

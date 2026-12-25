@@ -70,23 +70,6 @@
    "runtime": "63 min"
   },
   {
-   "id": "tt3006802",
-   "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
-   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
-   "releaseInfo": "2014",
-   "imdbRating": 8.3,
-   "genres": [
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi"
-   ],
-   "runtime": "60 min"
-  },
-  {
    "id": "tt4955642",
    "type": "series",
    "name": "The Good Place",
@@ -104,6 +87,23 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt3006802",
+   "type": "series",
+   "name": "Outlander",
+   "poster": "https://images.justwatch.com/poster/217520934/s332/Outlander.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341724281/s1920/Outlander.jpg",
+   "description": "US-amerikanische Fantasy-Abenteuerserie nach der „Highland-Saga“ von Diana Gabaldons um die Krankenschwester Claire, die sich im Zweiten Weltkrieg um die verletzten Soldaten kümmert. Durch einen merkwürdigen Zufall wird sie in die Zeit vor 200 Jahren zurückversetzt, wo sie verfolgt und schließlich zwangsverheiratet wird …",
+   "releaseInfo": "2014",
+   "imdbRating": 8.3,
+   "genres": [
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt37022512",

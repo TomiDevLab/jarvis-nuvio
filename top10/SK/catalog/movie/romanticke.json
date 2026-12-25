@@ -35,6 +35,25 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -67,41 +86,6 @@
     "Romantický"
    ],
    "runtime": "164 min"
-  },
-  {
-   "id": "tt0070832",
-   "type": "movie",
-   "name": "Tri oriešky pre Popolušku",
-   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
-   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "82 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow",
-   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
-   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "110 min"
   },
   {
    "id": "tt33296751",
@@ -141,6 +125,22 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt39316936",
+   "type": "movie",
+   "name": "Clashing Through the Snow",
+   "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow.jpg",
+   "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "110 min"
+  },
+  {
    "id": "tt32588798",
    "type": "movie",
    "name": "Magická posadnutosť 2",
@@ -156,6 +156,73 @@
     "Romantický"
    ],
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0120791",
+   "type": "movie",
+   "name": "Magická posadnutosť",
+   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
+   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
+   "releaseInfo": "1998",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0290002",
+   "type": "movie",
+   "name": "Jeho foter, to je lotor!",
+   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
+   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
+   "releaseInfo": "2004",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt24950660",
+   "type": "movie",
+   "name": "Navždy s tebou?",
+   "poster": "https://images.justwatch.com/poster/333789777/s332/navzdy-s-tebou.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333789670/s1920/navzdy-s-tebou.jpg",
+   "description": "V posmrtnom živote, kde majú duše jeden týždeň na to, aby sa rozhodli, kde strávia večnosť, Joan čelí nemožnej voľbe medzi mužom, s ktorým strávila svoj život, a svojou prvou láskou, ktorá zomrela mladá a čakala na jej príchod desaťročia.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt0372782",
+   "type": "movie",
+   "name": "A Good Lawyer's Wife",
+   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
+   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
+   "releaseInfo": "2003",
+   "imdbRating": 6,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt1951264",
@@ -176,65 +243,15 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt24950660",
+   "id": "tt8623904",
    "type": "movie",
-   "name": "Navždy s tebou?",
-   "poster": "https://images.justwatch.com/poster/333789777/s332/navzdy-s-tebou.jpg",
+   "name": "Last Christmas",
+   "poster": "https://images.justwatch.com/poster/161006103/s332/last-christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333789670/s1920/navzdy-s-tebou.jpg",
-   "description": "V posmrtnom živote, kde majú duše jeden týždeň na to, aby sa rozhodli, kde strávia večnosť, Joan čelí nemožnej voľbe medzi mužom, s ktorým strávila svoj život, a svojou prvou láskou, ktorá zomrela mladá a čakala na jej príchod desaťročia.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "112 min"
-  },
-  {
-   "id": "tt16578828",
-   "type": "movie",
-   "name": "Borders of Love",
-   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
-   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.4,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "95 min"
-  },
-  {
-   "id": "tt0372782",
-   "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt0096061",
-   "type": "movie",
-   "name": "Strašidelné Vianoce",
-   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
-   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
-   "releaseInfo": "1988",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/300800714/s1920/last-christmas.jpg",
+   "description": "Kate síce vyzerá ako roztopašný čertík, v skutočnosti však priťahuje problémy všetkého druhu – nerozumie si s vlastnou rodinou, nevyzná sa sama v sebe, nevie si nájsť normálneho chlapa a navyše pracuje v obchode s vianočnými dekoráciami. Oblieka si škriatkovský kostým, cinká rolničkou a v hlave sa jej stále točí vianočný hit Georga Michaela Last Christmas. A hoci pred rokom pri komplikovanej operácií balansovala na hrane života a smrti, druhú šancu vôbec nevyužíva tak, ako by sa očakávalo. Okázalo na všetko kašle a vyberá si v živote vždy tú najjednoduchšiu cestu. Všetko sa ale zmení, keď spozná záhadného mladíka, ktorý sa jej stále častejšie pletie nielen do cesty, ale aj do života. A hoci Kate neplánuje nič meniť, pod vplyvom tohto chlapca a magických svetiel vianočného Londýna, sa aj jej predčasne zatvrdené srdce začne pomaličky roztápať.",
+   "releaseInfo": "2019",
+   "imdbRating": 6.5,
    "genres": [
     "Komédia",
     "Dráma",
@@ -242,23 +259,7 @@
     "Romantický",
     "Európsky"
    ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0290002",
-   "type": "movie",
-   "name": "Jeho foter, to je lotor!",
-   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
-   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
-   "releaseInfo": "2004",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "115 min"
+   "runtime": "103 min"
   }
  ]
 }

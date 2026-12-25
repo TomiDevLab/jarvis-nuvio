@@ -53,6 +53,26 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "Grinch",
+   "poster": "https://images.justwatch.com/poster/105876650/s332/grinch-2018.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/51155658/s1920/grinch-2018.jpg",
+   "description": "Grinch je večne namosúrený zelený chlpáč, ktorému celkom vyhovuje samotárstvo v jaskyni, kde sa necháva obskakovať svojím psom Maxom. Do civilizácie vychádza len v tých najnutnejších prípadoch, napríklad keď jeho chladnička a komora začnú zívať prázdnotou. Háčik je v tom, že v mestečku, kam za nákupmi vyráža, žijú samí nechutne pozitívni obyvatelia, ktorí sú tím nadšenejší a dychtivejší, čím viac sa blíži Štedrý deň. Keď sa potom ešte dopočuje, že tohtoročné vianočné sviatky by mali byť trikrát opulentnejšie ako po iné roky, rozhodne sa to celé zaraziť a vianočnú atmosféru ľuďom ukradnúť doslova z pred nosa. Ale aj ten, kto počíta doslova so všetkým, sa môže raz prepočítať. V mestečku žije dievčatko Cindy, ktorá sa rozhodla nastražiť na Santu pascu, len aby ho mohla poprosiť o nejaký výnimočný darček pre upracovanú mamičku. Prvé stretnutie Grincha a Cindy bude trošku bolieť, ale obom veľmi nečakane zmení život.",
+   "releaseInfo": "2018",
+   "imdbRating": 6.4,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "85 min"
+  },
+  {
    "id": "tt1483013",
    "type": "movie",
    "name": "Oblivion: Nevedomí",
@@ -86,15 +106,15 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt2709692",
+   "id": "tt1067106",
    "type": "movie",
-   "name": "Grinch",
-   "poster": "https://images.justwatch.com/poster/105876650/s332/grinch-2018.jpg",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/51155658/s1920/grinch-2018.jpg",
-   "description": "Grinch je večne namosúrený zelený chlpáč, ktorému celkom vyhovuje samotárstvo v jaskyni, kde sa necháva obskakovať svojím psom Maxom. Do civilizácie vychádza len v tých najnutnejších prípadoch, napríklad keď jeho chladnička a komora začnú zívať prázdnotou. Háčik je v tom, že v mestečku, kam za nákupmi vyráža, žijú samí nechutne pozitívni obyvatelia, ktorí sú tím nadšenejší a dychtivejší, čím viac sa blíži Štedrý deň. Keď sa potom ešte dopočuje, že tohtoročné vianočné sviatky by mali byť trikrát opulentnejšie ako po iné roky, rozhodne sa to celé zaraziť a vianočnú atmosféru ľuďom ukradnúť doslova z pred nosa. Ale aj ten, kto počíta doslova so všetkým, sa môže raz prepočítať. V mestečku žije dievčatko Cindy, ktorá sa rozhodla nastražiť na Santu pascu, len aby ho mohla poprosiť o nejaký výnimočný darček pre upracovanú mamičku. Prvé stretnutie Grincha a Cindy bude trošku bolieť, ale obom veľmi nečakane zmení život.",
-   "releaseInfo": "2018",
-   "imdbRating": 6.4,
+   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
    "genres": [
     "Animovaný",
     "Komédia",
@@ -103,7 +123,7 @@
     "Rodinný",
     "Európsky"
    ],
-   "runtime": "85 min"
+   "runtime": "96 min"
   },
   {
    "id": "tt2872732",
@@ -124,24 +144,22 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt1067106",
+   "id": "tt0018192",
    "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "name": "Napoleon",
+   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
+   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
+   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
+   "releaseInfo": "1927",
+   "imdbRating": 8.2,
    "genres": [
-    "Animovaný",
-    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Rodinný",
+    "Historický",
+    "Vojnový",
     "Európsky"
    ],
-   "runtime": "96 min"
+   "runtime": "332 min"
   },
   {
    "id": "tt1186367",
@@ -179,15 +197,15 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt0096061",
+   "id": "tt8623904",
    "type": "movie",
-   "name": "Strašidelné Vianoce",
-   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "name": "Last Christmas",
+   "poster": "https://images.justwatch.com/poster/161006103/s332/last-christmas.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
-   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
-   "releaseInfo": "1988",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/300800714/s1920/last-christmas.jpg",
+   "description": "Kate síce vyzerá ako roztopašný čertík, v skutočnosti však priťahuje problémy všetkého druhu – nerozumie si s vlastnou rodinou, nevyzná sa sama v sebe, nevie si nájsť normálneho chlapa a navyše pracuje v obchode s vianočnými dekoráciami. Oblieka si škriatkovský kostým, cinká rolničkou a v hlave sa jej stále točí vianočný hit Georga Michaela Last Christmas. A hoci pred rokom pri komplikovanej operácií balansovala na hrane života a smrti, druhú šancu vôbec nevyužíva tak, ako by sa očakávalo. Okázalo na všetko kašle a vyberá si v živote vždy tú najjednoduchšiu cestu. Všetko sa ale zmení, keď spozná záhadného mladíka, ktorý sa jej stále častejšie pletie nielen do cesty, ale aj do života. A hoci Kate neplánuje nič meniť, pod vplyvom tohto chlapca a magických svetiel vianočného Londýna, sa aj jej predčasne zatvrdené srdce začne pomaličky roztápať.",
+   "releaseInfo": "2019",
+   "imdbRating": 6.5,
    "genres": [
     "Komédia",
     "Dráma",
@@ -195,41 +213,7 @@
     "Romantický",
     "Európsky"
    ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0018192",
-   "type": "movie",
-   "name": "Napoleon",
-   "poster": "https://images.justwatch.com/poster/158690972/s332/napoleon-1927.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310555899/s1920/napoleon-1927.jpg",
-   "description": "A biopic of former Emperor of France, Napoleon Bonaparte, tracing the Corsican's career from his schooldays (where a snowball fight is staged like a military campaign) to his flight from Corsica, through the French Revolution (where a real storm is intercut with a political storm) and the Terror, culminating in his triumphant 1797 invasion of Italy.",
-   "releaseInfo": "1927",
-   "imdbRating": 8.2,
-   "genres": [
-    "Dráma",
-    "Historický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "332 min"
-  },
-  {
-   "id": "tt0172493",
-   "type": "movie",
-   "name": "Narušenie",
-   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
-   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
-   "releaseInfo": "1999",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "127 min"
+   "runtime": "103 min"
   },
   {
    "id": "tt4729430",
@@ -251,20 +235,39 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt3166500",
+   "id": "tt0172493",
    "type": "movie",
-   "name": "Homesick",
-   "poster": "https://images.justwatch.com/poster/314455279/s332/homesick.jpg",
+   "name": "Narušenie",
+   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/12353219/s1920/homesick.jpg",
-   "description": "When Charlotte, 27, meets her brother Henrik, 35, for the first time as an adult, it becomes an encounter without boundaries, between two people who don't know what a normal family is. How does sibling love manifest itself if you have never experienced it before? Homesick is an unusual family drama about seeking a family, and breaking every rule to be one.",
-   "releaseInfo": "2015",
-   "imdbRating": 5.6,
+   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
+   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
+   "releaseInfo": "1999",
+   "imdbRating": 7.3,
    "genres": [
     "Dráma",
     "Európsky"
    ],
-   "runtime": "106 min"
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0096061",
+   "type": "movie",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "101 min"
   }
  ]
 }

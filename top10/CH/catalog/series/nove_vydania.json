@@ -19,6 +19,22 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand: Familie bis aufs Blut",
+   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
@@ -35,22 +51,6 @@
     "Vojnový"
    ],
    "runtime": "37 min"
-  },
-  {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand: Familie bis aufs Blut",
-   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt8014982",
@@ -78,7 +78,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
    "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -95,7 +95,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Krimi",
@@ -122,21 +122,22 @@
    "runtime": "54 min"
   },
   {
-   "id": "tt23112594",
+   "id": "tt13918446",
    "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
    "releaseInfo": "2026",
-   "imdbRating": 7.6,
    "genres": [
     "Akčný",
     "Dráma",
+    "Fantasy",
+    "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "54 min"
+   "runtime": "70 min"
   },
   {
    "id": "tt31038430",
@@ -155,6 +156,23 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -169,24 +187,6 @@
     "Dráma"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
-   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "70 min"
   },
   {
    "id": "tt31614143",
@@ -240,22 +240,21 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt37196475",
    "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "name": "Frisco King",
+   "poster": "https://images.justwatch.com/poster/356301718/s332/frisco-king.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "background": "https://images.justwatch.com/backdrop/356366599/s1920/frisco-king.jpg",
+   "description": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf, um in Frisco, Texas, ein neues Leben – und ein neues Geschäft – zu beginnen.",
    "releaseInfo": "2026",
-   "imdbRating": 8,
+   "imdbRating": 7.2,
    "genres": [
     "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "38 min"
+   "runtime": "40 min"
   }
  ]
 }

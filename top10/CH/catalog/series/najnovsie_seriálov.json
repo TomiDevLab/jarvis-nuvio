@@ -62,7 +62,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
    "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -79,7 +79,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener Berufsverbrecher ein tödliches Katz-und-Maus-Spiel quer durch Europa.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Krimi",
@@ -87,6 +87,24 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
+   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "70 min"
   },
   {
    "id": "tt23112594",
@@ -120,24 +138,6 @@
     "Dráma"
    ],
    "runtime": "22 min"
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.justwatch.com/poster/305443454/s332/untitled-harry-potter-series.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356994907/s1920/untitled-harry-potter-series.jpg",
-   "description": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "70 min"
   },
   {
    "id": "tt31614143",
@@ -174,24 +174,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -207,23 +189,6 @@
     "Dráma"
    ],
    "runtime": "40 min"
-  },
-  {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600965/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "Jung, idealistisch, milliardenschwer: Sie wollten Gutes tun, weckten aber das Schlimmste ineinander. Eine toxische Liebesgeschichte nach einem wahren Betrug.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
   },
   {
    "id": "tt37063558",
@@ -243,6 +208,41 @@
     "Thriller"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Stolz und Vorurteil",
+   "poster": "https://images.justwatch.com/poster/357265023/s332/pride-and-prejudice.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/357265028/s1920/pride-and-prejudice.jpg",
+   "description": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "53 min"
   }
  ]
 }

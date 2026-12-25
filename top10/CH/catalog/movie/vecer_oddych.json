@@ -33,23 +33,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
-  },
-  {
    "id": "tt36408401",
    "type": "movie",
    "name": "The Further Mis-Adventures of Cliff Booth",
@@ -67,6 +50,23 @@
     "Thriller"
    ],
    "runtime": "141 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
   },
   {
    "id": "tt7131622",
@@ -101,6 +101,22 @@
     "Dráma"
    ],
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Schöne Bescherung",
+   "poster": "https://images.justwatch.com/poster/131595692/s332/Schoene-Bescherung.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/Schoene-Bescherung.jpg",
+   "description": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches Truthahnessen. Für diesen Tag hat Clark nur einen Herzenswunsch: Er möchte ein paar besinnliche Stunden verbringen. Das klingt nicht unbescheiden, ist aber angesichts der tolpatschigen Art, mit der er in der Vergangenheit stets für das perfekte Chaos sorgte, ziemlich optimistisch. Nicht nur deshalb sieht seine liebreizende Gattin Ellen dem “Fest der Liebe“ eher mit gedämpfter Vorfreude entgegen. Zu Recht, denn kaum hat Clark im Gewirr der Lichterketten den Durchblick verloren, steht sein abgebrannter Cousin Eddie samt Anhang vor der Tür. Spätestens jetzt kann man die stille Nacht getrost vergessen....",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt1756855",
@@ -159,111 +175,6 @@
     "Romantický"
    ],
    "runtime": "105 min"
-  },
-  {
-   "id": "tt12003946",
-   "type": "movie",
-   "name": "Violent Night",
-   "poster": "https://images.justwatch.com/poster/303339794/s332/Violent-Night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302258335/s1920/Violent-Night.jpg",
-   "description": "Als ein Team von Söldnern an Heiligabend in das Anwesen einer wohlhabenden Familie einbricht und alle darin als Geiseln nimmt, ist das Team nicht auf einen Überraschungskämpfer vorbereitet: Der Weihnachtsmann ist auf dem Gelände und will zeigen, warum dieser Nick kein Heiliger ist.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.7,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Thriller"
-   ],
-   "runtime": "112 min"
-  },
-  {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt28996126",
-   "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "Geklaute Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
-   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "114 min"
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche Verdächtigung wegen eines Banküberfalls stürzen sie in den schlimmsten Tag ihres Lebens.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Akčný",
-    "Komédia"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
-   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "110 min"
   }
  ]
 }

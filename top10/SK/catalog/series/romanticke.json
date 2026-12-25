@@ -50,73 +50,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt36786185",
-   "type": "series",
-   "name": "The Altruists",
-   "poster": "https://images.justwatch.com/poster/358600966/s332/the-altruists.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
-   "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.4,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "56 min"
-  },
-  {
-   "id": "tt0108778",
-   "type": "series",
-   "name": "Priatelia",
-   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
-   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
-   "releaseInfo": "1994",
-   "imdbRating": 8.8,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt41939482",
-   "type": "series",
-   "name": "Sinui Guseul",
-   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
-   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Romantický"
-   ],
-   "runtime": "72 min"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall – The World Between Us",
-   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
-   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-   "releaseInfo": "2024",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt33546863",
    "type": "series",
    "name": "Off Campus",
@@ -134,57 +67,55 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt1567432",
+   "id": "tt41939482",
    "type": "series",
-   "name": "Vlčie mláďa",
-   "poster": "https://images.justwatch.com/poster/306865715/s332/vlcie-mlada.jpg",
+   "name": "Sinui Guseul",
+   "poster": "https://images.justwatch.com/poster/359220895/s332/sacred-jewel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177971753/s1920/vlcie-mlada.jpg",
-   "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
+   "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
     "Akčný",
     "Dráma",
-    "Fantasy",
-    "Thriller",
-    "Romantický",
-    "Sci-Fi"
+    "Historický",
+    "Romantický"
    ],
-   "runtime": "42 min"
+   "runtime": "72 min"
   },
   {
-   "id": "tt26933824",
+   "id": "tt36786185",
    "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "name": "The Altruists",
+   "poster": "https://images.justwatch.com/poster/358600966/s332/the-altruists.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/348232295/s1920/the-altruists.jpg",
+   "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
    "genres": [
-    "Komédia",
+    "Krimi",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "27 min"
+   "runtime": "56 min"
   },
   {
-   "id": "tt0898266",
+   "id": "tt27792190",
    "type": "series",
-   "name": "Teória veľkého tresku",
-   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
+   "name": "Maxton Hall – The World Between Us",
+   "poster": "https://images.justwatch.com/poster/320121482/s332/maxton-hall-the-world-between-us.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
-   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
-   "releaseInfo": "2007",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/338534389/s1920/maxton-hall-the-world-between-us.jpg",
+   "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "releaseInfo": "2024",
+   "imdbRating": 7.5,
    "genres": [
-    "Komédia",
+    "Dráma",
     "Romantický"
    ],
-   "runtime": "20 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt39443954",
@@ -205,6 +136,39 @@
    "runtime": "59 min"
   },
   {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "Teória veľkého tresku",
+   "poster": "https://images.justwatch.com/poster/86201639/s332/teoria-velkeho-tresku.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/26647297/s1920/teoria-velkeho-tresku.jpg",
+   "description": "Leonard a Sheldon sú fyzici. Niekto by ich označil za šprtov, ale v dnešnej dobe je presnejšie označenie \"geek\". Žijú vo svojom vlastnom svete a reálny život im nič nehovorí. To sa zmení príchodom ich novej susedky, krásnej blondíny Penny, obyčajného dievčaťa, ktoré je pre svet Leonarda a Sheldona niečím nepoznaným...",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "20 min"
+  },
+  {
+   "id": "tt26933824",
+   "type": "series",
+   "name": "Nobody Wants This",
+   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
+   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "27 min"
+  },
+  {
    "id": "tt26743760",
    "type": "series",
    "name": "Kusuriya no hitorigoto",
@@ -218,6 +182,22 @@
     "Animovaný",
     "Dráma",
     "Historický",
+    "Romantický"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Priatelia",
+   "poster": "https://images.justwatch.com/poster/292521830/s332/priatelia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177294826/s1920/priatelia.jpg",
+   "description": "Ponorte sa do sŕdc a myslí šestice priateľov žijúcich v New Yorku, skúmajúcich úzkosti a absurdity skutočné dospelosti. Tento sofistikovaný kultový seriál ponúka veselý pohľad na randenie a prácu vo veľkomeste. Ako si Rachel, Monica, Phoebe, Joey, Chandler a Ross dobre uvedomujú, hľadanie šťastia často zdanlivo prináša oveľa viac otázok než odpovedí. Kým sa snažia dosiahnuť vlastného naplnenia, starajú sa jeden o druhého v tejto vzrušujúcej dobe, kedy je možné úplne všetko - kým máte priateľov.",
+   "releaseInfo": "1994",
+   "imdbRating": 8.8,
+   "genres": [
+    "Komédia",
     "Romantický"
    ],
    "runtime": "23 min"
@@ -255,6 +235,23 @@
     "Romantický"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
+   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "30 min"
   }
  ]
 }

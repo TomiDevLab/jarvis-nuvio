@@ -163,6 +163,40 @@
    "runtime": "70 min"
   },
   {
+   "id": "tt0149460",
+   "type": "series",
+   "name": "Futurama",
+   "poster": "https://images.justwatch.com/poster/311617909/s332/Futurama.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335444251/s1920/Futurama.jpg",
+   "description": "Silvester 1999, Mitternacht: Der New Yorker Pizzabote Philip J. Fry wird - scheinbar versehentlich - in einen kryostatischen Tiefschlaf versetzt, aus dem er eintausend Jahre später an Silvester 2999 wieder erwacht. Bei Planet Express, einem interplanetaren Lieferdienst, der von seinem entfernten Nachfahren Professor Farnsworth geleitet wird, nimmt er eine Anstellung an. In seinen Mitarbeitern findet er Freunde. Zusammen erleben sie skurrile Abenteuer, die etwa durch Lieferaufträge zu entfernten Planeten oder Erfindungen des Professors ausgelöst werden.",
+   "releaseInfo": "1999",
+   "imdbRating": 8.5,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt36634761",
+   "type": "series",
+   "name": "Fremde Erde",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt1086761",
    "type": "series",
    "name": "Keeping Up with the Kardashians",
@@ -197,40 +231,6 @@
     "Rodinný"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Fremde Erde",
-   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
-   "id": "tt0149460",
-   "type": "series",
-   "name": "Futurama",
-   "poster": "https://images.justwatch.com/poster/311617909/s332/Futurama.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335444251/s1920/Futurama.jpg",
-   "description": "Silvester 1999, Mitternacht: Der New Yorker Pizzabote Philip J. Fry wird - scheinbar versehentlich - in einen kryostatischen Tiefschlaf versetzt, aus dem er eintausend Jahre später an Silvester 2999 wieder erwacht. Bei Planet Express, einem interplanetaren Lieferdienst, der von seinem entfernten Nachfahren Professor Farnsworth geleitet wird, nimmt er eine Anstellung an. In seinen Mitarbeitern findet er Freunde. Zusammen erleben sie skurrile Abenteuer, die etwa durch Lieferaufträge zu entfernten Planeten oder Erfindungen des Professors ausgelöst werden.",
-   "releaseInfo": "1999",
-   "imdbRating": 8.5,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt39395275",

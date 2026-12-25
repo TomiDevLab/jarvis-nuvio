@@ -19,6 +19,25 @@
    "runtime": "57 min"
   },
   {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Dead Like Me - So gut wie tot",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/Dead-Like-Me.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/Dead-Like-Me.jpg",
+   "description": "Nach dem ihr Stammlokal abgebrannt ist, bekommen Georgia und ihre Kollegen einen neuen Boss. Dieser nimmt es mit den Seelensammler-Regeln nicht so genau, was sich bald auf das Team abfärbt. Während ihre Freunde zum Opfer ihrer Wünsche für Geld, Erfolg und Ruhm werden, bricht Georgia eine andere Regel. Sie enthüllt ihre wahre Identität ihrer jüngeren Schwester.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "45 min"
+  },
+  {
    "id": "tt7631058",
    "type": "series",
    "name": "Der Herr der Ringe: Die Ringe der Macht",
@@ -56,25 +75,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt0348913",
-   "type": "series",
-   "name": "Dead Like Me - So gut wie tot",
-   "poster": "https://images.justwatch.com/poster/354587758/s332/Dead-Like-Me.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238485155/s1920/Dead-Like-Me.jpg",
-   "description": "Nach dem ihr Stammlokal abgebrannt ist, bekommen Georgia und ihre Kollegen einen neuen Boss. Dieser nimmt es mit den Seelensammler-Regeln nicht so genau, was sich bald auf das Team abfärbt. Während ihre Freunde zum Opfer ihrer Wünsche für Geld, Erfolg und Ruhm werden, bricht Georgia eine andere Regel. Sie enthüllt ihre wahre Identität ihrer jüngeren Schwester.",
-   "releaseInfo": "2003",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt0213327",
    "type": "series",
    "name": "Andromeda",
@@ -90,22 +90,6 @@
     "Sci-Fi"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand: Familie bis aufs Blut",
-   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
-   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
   },
   {
    "id": "tt37433759",
@@ -126,6 +110,22 @@
    "runtime": "37 min"
   },
   {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand: Familie bis aufs Blut",
+   "poster": "https://images.justwatch.com/poster/331097126/s332/mobland.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/mobland.jpg",
+   "description": "Die Karten werden neu gemischt, als zwei verfeindete Verbrecherfamilien in einer Schlacht aneinandergeraten, die Imperien zu stürzen droht. Harry Da Souza, ein gewiefter Mann fürs Grobe, gerät ins Kreuzfeuer und stellt seine Loyalität unter Beweis.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -134,7 +134,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/lazarus.jpg",
    "description": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",

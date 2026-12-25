@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Láska nebeská",
-   "poster": "https://images.justwatch.com/poster/310221961/s332/laska-nebeska.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/laska-nebeska.jpg",
-   "description": "Príbeh, ktorý sa skladá z veľkého množstva nádherných milostných historiek – niekedy romantických, niekedy smutných, niekedy bláznivých. Ale žiadnej nechýba osobitý humor. Všade spôsobuje láska úplný chaos. Novozvolený premiér, ktorý nevie dať najavo to, čo cíti voči svojej novej asistentke Natalie. Jeho strašia sestra Karen zase pomaly prichádza na to, že jej manžel Harry flirtuje s pracovníčkou jeho kancelárie Miou...Jamie je zase spisovateľ, ktorý opustí svoju partnerku po tom, čo ju pristihol pri nevere a odcestuje\tdo Francúzska, kde chce napísať román, ale začne si tam s portugalsky hovoriacou slúžkou Aureliou. A to je len začiatok...",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0070832",
    "type": "movie",
    "name": "Tri oriešky pre Popolušku",
@@ -37,6 +20,23 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Láska nebeská",
+   "poster": "https://images.justwatch.com/poster/310221961/s332/laska-nebeska.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/laska-nebeska.jpg",
+   "description": "Príbeh, ktorý sa skladá z veľkého množstva nádherných milostných historiek – niekedy romantických, niekedy smutných, niekedy bláznivých. Ale žiadnej nechýba osobitý humor. Všade spôsobuje láska úplný chaos. Novozvolený premiér, ktorý nevie dať najavo to, čo cíti voči svojej novej asistentke Natalie. Jeho strašia sestra Karen zase pomaly prichádza na to, že jej manžel Harry flirtuje s pracovníčkou jeho kancelárie Miou...Jamie je zase spisovateľ, ktorý opustí svoju partnerku po tom, čo ju pristihol pri nevere a odcestuje\tdo Francúzska, kde chce napísať román, ale začne si tam s portugalsky hovoriacou slúžkou Aureliou. A to je len začiatok...",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
+  },
+  {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
@@ -51,6 +51,25 @@
     "Romantický"
    ],
    "runtime": "164 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt1951264",
@@ -106,25 +125,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
-  },
-  {
    "id": "tt24950660",
    "type": "movie",
    "name": "Navždy s tebou?",
@@ -140,26 +140,24 @@
     "Fantasy",
     "Romantický"
    ],
-   "runtime": "112 min"
+   "runtime": "114 min"
   },
   {
-   "id": "tt0096061",
+   "id": "tt0120791",
    "type": "movie",
-   "name": "Strašidelné Vianoce",
-   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "name": "Magická posadnutosť",
+   "poster": "https://images.justwatch.com/poster/341765774/s332/magicka-posadnutost.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
-   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
-   "releaseInfo": "1988",
-   "imdbRating": 6.9,
+   "background": "https://images.justwatch.com/backdrop/11005486/s1920/magicka-posadnutost.jpg",
+   "description": "Čarodejnica Maria má neustále problémy v láske, nedarí sa jej a preto sa rozhodne vysloviť zaklínadlo, ktoré jej zabráni zamilovať sa do ďalšieho muža. Neuvedomí si, že jej rozhodnutie ovplyvní nielen jej budúcnosť, ale aj budúcnosť ďalších generácií. Každý muž, do ktorého sa jedna zo žien rodu Owensových zamiluje, zomrie. A presne to sa stane aj otcovi Sally a Gillian. Ich matka zomrie následne na zlomené srdce. Sestry sú poslané k svojim tetám, ktoré ich vychovávajú. Sally sa ešte ako malé dievča rozhodne vysloviť kúzlo, aby sa nikdy nezamilovala. Jedného dňa, o pár rokov neskôr, keď kráča so svojou tetou po ulici, stretne sa s Michaelom, do ktorého sa hneď zaľúbi. Vezmú sa a majú spolu dve dcéry. Jej sestra Gillian v tom čase nájde zmysel života v nočnom hýrení. Párty sú to jediné, čo ju zaujíma. Spozná Jimmyho, ale ten začne byť po čase násilný.",
+   "releaseInfo": "1998",
+   "imdbRating": 6.4,
    "genres": [
     "Komédia",
-    "Dráma",
     "Fantasy",
-    "Romantický",
-    "Európsky"
+    "Romantický"
    ],
-   "runtime": "101 min"
+   "runtime": "104 min"
   },
   {
    "id": "tt0290002",
@@ -176,6 +174,25 @@
     "Romantický"
    ],
    "runtime": "115 min"
+  },
+  {
+   "id": "tt8623904",
+   "type": "movie",
+   "name": "Last Christmas",
+   "poster": "https://images.justwatch.com/poster/161006103/s332/last-christmas.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300800714/s1920/last-christmas.jpg",
+   "description": "Kate síce vyzerá ako roztopašný čertík, v skutočnosti však priťahuje problémy všetkého druhu – nerozumie si s vlastnou rodinou, nevyzná sa sama v sebe, nevie si nájsť normálneho chlapa a navyše pracuje v obchode s vianočnými dekoráciami. Oblieka si škriatkovský kostým, cinká rolničkou a v hlave sa jej stále točí vianočný hit Georga Michaela Last Christmas. A hoci pred rokom pri komplikovanej operácií balansovala na hrane života a smrti, druhú šancu vôbec nevyužíva tak, ako by sa očakávalo. Okázalo na všetko kašle a vyberá si v živote vždy tú najjednoduchšiu cestu. Všetko sa ale zmení, keď spozná záhadného mladíka, ktorý sa jej stále častejšie pletie nielen do cesty, ale aj do života. A hoci Kate neplánuje nič meniť, pod vplyvom tohto chlapca a magických svetiel vianočného Londýna, sa aj jej predčasne zatvrdené srdce začne pomaličky roztápať.",
+   "releaseInfo": "2019",
+   "imdbRating": 6.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt32588798",
@@ -243,22 +260,6 @@
     "Sci-Fi"
    ],
    "runtime": "128 min"
-  },
-  {
-   "id": "tt16578828",
-   "type": "movie",
-   "name": "Borders of Love",
-   "poster": "https://images.justwatch.com/poster/301862044/s332/borders-of-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334883821/s1920/borders-of-love.jpg",
-   "description": "Petr a Hana, partneri v živote aj práci, sa po rokoch otvoria zdieľaniu svojich nevypovedaných erotických fantázií. Čo začína ako nevinná konverzácia, postupne prechádza do experimentovania s nemonogamným pojatím vzťahu. Okúsenie sexuálnej slobody má však pre každého partnera inú príchuť. Režisér Tomasz Wiński sa vydáva vo svojom celovečernom debute do miest, ktoré sú pre veľa párov tabu. Hranice lásky neskúmajú iba rôzne podoby intimity, ale aj možnosti ich plastického zachytenia na plátne, pretože samotní protagonisti sa mimo iného navzájom natáčajú na mobil.",
-   "releaseInfo": "2022",
-   "imdbRating": 5.4,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "95 min"
   }
  ]
 }

@@ -81,7 +81,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Krimi",
@@ -142,21 +142,22 @@
    "runtime": "47 min"
   },
   {
-   "id": "tt23112594",
+   "id": "tt1520211",
    "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "name": "Walking Dead",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
+   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
+   "releaseInfo": "2010",
+   "imdbRating": 8.1,
    "genres": [
     "Akčný",
     "Dráma",
-    "Sci-Fi"
+    "Horor",
+    "Thriller"
    ],
-   "runtime": "54 min"
+   "runtime": "46 min"
   },
   {
    "id": "tt11041332",
@@ -176,22 +177,21 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt1520211",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Walking Dead",
-   "poster": "https://images.justwatch.com/poster/317780596/s332/walking-dead.jpg",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/86305926/s1920/walking-dead.jpg",
-   "description": "Hlavný hrdina šerif Rick Grimes, ktorý sa prebudí z kómy do post-apokalyptického sveta, kde dominujú mäsožravé zombie chce nájsť svoju manželku a syna. Pritom stretáva mnoho ďalších preživších.",
-   "releaseInfo": "2010",
-   "imdbRating": 8.1,
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
    "genres": [
     "Akčný",
     "Dráma",
-    "Horor",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "46 min"
+   "runtime": "54 min"
   },
   {
    "id": "tt27497448",
@@ -230,6 +230,23 @@
    "runtime": "38 min"
   },
   {
+   "id": "tt10466872",
+   "type": "series",
+   "name": "Duna: Proroctvo",
+   "poster": "https://images.justwatch.com/poster/322687886/s332/dune-the-sisterhood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322687958/s1920/dune-the-sisterhood.jpg",
+   "description": "Príbeh o vzniku tajomného sesterstva Bene Gesserit, ktoré ovplyvňovalo chod vesmíru už 10 000 rokov pred narodením Paula Atreida.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "65 min"
+  },
+  {
    "id": "tt1190634",
    "type": "series",
    "name": "The Boys",
@@ -246,22 +263,6 @@
     "Sci-Fi"
    ],
    "runtime": "62 min"
-  },
-  {
-   "id": "tt2261391",
-   "type": "series",
-   "name": "Chicagskí hasiči",
-   "poster": "https://images.justwatch.com/poster/355375742/s332/chicago-fire.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355375744/s1920/chicago-fire.jpg",
-   "description": "Chicago Fire nás zavedie na 51. hasičskú stanicu k elitnej požiarnej, záchranné a zdravotnícke jednotke. Ukazuje povolanie, ktoré je neuveriteľne nebezpečné, vyčerpávajúce a stresujúce, ale tiež naplňujúce a vzrušujúce. Žiadny stereotyp tu nenájdete. Hrdinovia z 51. smerujú do miest, odkiaľ ostatný utekajú. Napriek všetkým rozdielom, rozporom či osobným antipatiám sa v profesionálnom živote tento tím snaží čeliť situáciám spojeným so životom a smrťou ako rodina.",
-   "releaseInfo": "2012",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma"
-   ],
-   "runtime": "42 min"
   }
  ]
 }

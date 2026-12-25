@@ -37,23 +37,6 @@
    "runtime": "55 min"
   },
   {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
-   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
-   "releaseInfo": "2021",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "58 min"
-  },
-  {
    "id": "tt1520211",
    "type": "series",
    "name": "Walking Dead",
@@ -70,6 +53,23 @@
     "Thriller"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.justwatch.com/poster/326089463/s332/yellowjackets.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327086726/s1920/yellowjackets.jpg",
+   "description": "Keď lietadlo s najlepšími stredoškolskými futbalistkami havaruje v odľahlej kanadskej divočine, uchýlia sa k brutalite, aby prežili. O 25 rokov neskôr sa tí, ktorí prežili, snažia prispôsobiť novému životu, ale divočina v nich zostáva.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "58 min"
   },
   {
    "id": "tt33332385",
@@ -90,23 +90,6 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt23148340",
-   "type": "series",
-   "name": "Crystal Lake",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
-   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "50 min"
-  },
-  {
    "id": "tt36303968",
    "type": "series",
    "name": "Furious",
@@ -122,6 +105,23 @@
     "Thriller"
    ],
    "runtime": "52 min"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/crystal-lake.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350942357/s1920/crystal-lake.jpg",
+   "description": "Slobodná matka Pam Voorheesová sa nedokáže striasť žiaľu po tom, čo sa jej malý, chorľavý syn Jason tragicky utopil v mestskom jazere takmer pred rokom. Keď k Paminým dverám prídu dvaja cudzinci a budú sa pátrať po jej minulosti, spustí sa znepokojivý reťazec udalostí, ktoré obyvateľov Crystal Lake nútia pýtať sa: kto vlastne Pam Voorheesová je?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "50 min"
   },
   {
    "id": "tt3581920",
@@ -141,6 +141,25 @@
     "Sci-Fi"
    ],
    "runtime": "57 min"
+  },
+  {
+   "id": "tt39980704",
+   "type": "series",
+   "name": "YAGA",
+   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
+   "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "30 min"
   },
   {
    "id": "tt10946316",
@@ -179,42 +198,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
-   "id": "tt39980704",
-   "type": "series",
-   "name": "YAGA",
-   "poster": "https://images.justwatch.com/poster/355553600/s332/yaga.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355553602/s1920/yaga.jpg",
-   "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.3,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "30 min"
-  },
-  {
    "id": "tt2708480",
    "type": "series",
    "name": "The Terror",
@@ -250,6 +233,27 @@
     "Sci-Fi"
    ],
    "runtime": "28 min"
+  },
+  {
+   "id": "tt10361016",
+   "type": "series",
+   "name": "Penny Dreadful: Mesto anjelov",
+   "poster": "https://images.justwatch.com/poster/175851811/s332/penny-dreadful-mesto-anjelov.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/175851815/s1920/penny-dreadful-mesto-anjelov.jpg",
+   "description": "Voľné pokračovanie seriálu Penny Dreadful nás zavedie do Los Angeles, konkrétne do roku 1938. Tu nám budú predstavené silné mexicko-americké vplyvy, tradície a povesti spolu s nepokojmi medzi jednotlivými sociálnymi triedami a rasami. Hlavná pozornosť je upriamená boji medzi božstvom Santa Muerte a Diablom.",
+   "releaseInfo": "2020",
+   "imdbRating": 6.1,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Fantasy",
+    "Historický",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
   },
   {
    "id": "tt35934755",

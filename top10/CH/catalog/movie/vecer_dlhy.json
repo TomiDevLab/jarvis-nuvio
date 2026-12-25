@@ -120,39 +120,23 @@
    "runtime": "150 min"
   },
   {
-   "id": "tt1856101",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.justwatch.com/poster/358547364/s332/the-further-mis-adventures-of-cliff-booth.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
-   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
-  },
-  {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter und der Stein der Weisen",
-   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
-   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
-   "releaseInfo": "2001",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
+   "releaseInfo": "2026",
    "imdbRating": 7.7,
    "genres": [
     "Akčný",
-    "Fantasy",
-    "Rodinný"
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
    ],
-   "runtime": "152 min"
+   "runtime": "141 min"
   },
   {
    "id": "tt0314331",
@@ -170,6 +154,23 @@
     "Romantický"
    ],
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter und der Stein der Weisen",
+   "poster": "https://images.justwatch.com/poster/179357767/s332/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/Harry-Potter-und-der-Stein-der-Weisen.jpg",
+   "description": "Harry Potter erfährt an seinem 11. Geburtstag, dass seine verstorbenen Eltern mächtige Zauberer waren und auch er selbst magische Kräfte besitzt. Als er von Hogwarts, der Schule für Hexerei und Zauberei, aufgenommen wird, erlebt Harry das Abenteuer seines Lebens. Er lernt Quidditch, das hoch in der Luft gespielt wird, und auf dem Weg, sich einem schwarzen Magier zu stellen, der ihn vernichten will, muss Harry eine spannende Schachpartie mit lebenden Figuren überstehen…",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "152 min"
   },
   {
    "id": "tt1951264",

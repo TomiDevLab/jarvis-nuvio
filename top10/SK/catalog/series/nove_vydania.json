@@ -43,7 +43,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
    "description": "Keď sa obeť známeho sériového vraha Jureka Waltera nečakane zjaví živá, detektív Jonah Lynn bojuje s časom, aby čo najskôr našiel poslednú nezvestnú osobu, zatiaľ čo jeho chránenkyňa Saga Bauerová ide do utajenia, aby získala odpovede priamo od vraha.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -77,7 +77,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
    "releaseInfo": "2026",
-   "imdbRating": 5.6,
+   "imdbRating": 5.7,
    "genres": [
     "Akčný",
     "Krimi",
@@ -120,23 +120,6 @@
    "runtime": "59 min"
   },
   {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -171,21 +154,21 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt31710249",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Má to švih",
-   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
-   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
    "genres": [
-    "Komédia",
+    "Akčný",
     "Dráma",
-    "Športový"
+    "Sci-Fi"
    ],
-   "runtime": "33 min"
+   "runtime": "54 min"
   },
   {
    "id": "tt27497448",
@@ -222,6 +205,23 @@
     "Thriller"
    ],
    "runtime": "38 min"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Má to švih",
+   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
+   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Športový"
+   ],
+   "runtime": "33 min"
   }
  ]
 }

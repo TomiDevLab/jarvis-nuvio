@@ -107,6 +107,25 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Drei Haselnüsse für Aschenbrödel",
+   "poster": "https://images.justwatch.com/poster/47248359/s332/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
+   "description": "Seit dem Tod ihres Vaters, lebt das hübsche und liebenswerte Aschenbrödel im Hause seiner raffgierigen und habsüchtigen Stiefmutter und führt hier das Leben einer einfachen Magd. Eine arbeitsreiche Woche folgt für das junge Mädchen deshalb der nächsten, bis sie eines Tages im Wald einen Prinzen trifft und sich Hals über Kopf in ihn verliebt. An ein Wiedersehen wäre für Aschenbrödel dabei natürlich eigentlich nicht zu denken, doch zum Glück ist sie im Besitz von drei magischen Haselnüssen.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -124,25 +143,6 @@
     "Rodinný"
    ],
    "runtime": "103 min"
-  },
-  {
-   "id": "tt32565993",
-   "type": "movie",
-   "name": "Glennkill: Ein Schafskrimi",
-   "poster": "https://images.justwatch.com/poster/346646512/s332/glennkill-ein-schafskrimi.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/glennkill-ein-schafskrimi.jpg",
-   "description": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "109 min"
   },
   {
    "id": "tt0319343",
@@ -179,23 +179,6 @@
     "Romantický"
    ],
    "runtime": "86 min"
-  },
-  {
-   "id": "tt0307987",
-   "type": "movie",
-   "name": "Bad Santa: Extended Version",
-   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
-   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "92 min"
   }
  ]
 }

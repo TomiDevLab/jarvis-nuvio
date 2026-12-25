@@ -23,25 +23,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt35854736",
-   "type": "series",
-   "name": "Avatar - Die sieben Häfen",
-   "poster": "https://images.justwatch.com/poster/355536978/s332/avatar-die-sieben-haefen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-die-sieben-haefen.jpg",
-   "description": "Ein junges Mädchen erfährt, dass sie der neue Avatar ist. Verfolgt von Menschen und Geistern macht sie sich mit ihrem Zwilling auf die Suche nach ihrer Herkunft - und nach einem Weg, die Menschheit vor einer weiteren Katastrophe zu retten.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.1,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
-  },
-  {
    "id": "tt13443470",
    "type": "series",
    "name": "Wednesday",
@@ -60,6 +41,25 @@
     "Sci-Fi"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt35854736",
+   "type": "series",
+   "name": "Avatar - Die sieben Häfen",
+   "poster": "https://images.justwatch.com/poster/355536978/s332/avatar-die-sieben-haefen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-die-sieben-haefen.jpg",
+   "description": "Ein junges Mädchen erfährt, dass sie der neue Avatar ist. Verfolgt von Menschen und Geistern macht sie sich mit ihrem Zwilling auf die Suche nach ihrer Herkunft - und nach einem Weg, die Menschheit vor einer weiteren Katastrophe zu retten.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
   },
   {
    "id": "tt4902964",
@@ -98,25 +98,21 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt23640964",
+   "id": "tt6226232",
    "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/332750143/s332/Pokemon.jpg",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/Pokemon.jpg",
-   "description": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
    "genres": [
-    "Akčný",
-    "Animovaný",
     "Komédia",
     "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
+    "Rodinný"
    ],
-   "runtime": "23 min"
+   "runtime": "19 min"
   },
   {
    "id": "tt2580046",

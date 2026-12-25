@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "tt7678620",
+   "type": "series",
+   "name": "Bluey",
+   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
+   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
+   "releaseInfo": "2018",
+   "imdbRating": 9.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "7 min"
+  },
+  {
    "id": "tt0417299",
    "type": "series",
    "name": "Avatar: Legenda o Aangovi",
@@ -36,6 +53,23 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
+   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
+   "releaseInfo": "1990",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -56,23 +90,6 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
-  },
-  {
-   "id": "tt0096657",
-   "type": "series",
-   "name": "Mr. Bean",
-   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
-   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
-   "releaseInfo": "1990",
-   "imdbRating": 8.6,
-   "genres": [
-    "Komédia",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt0206512",
@@ -136,10 +153,31 @@
    "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-seven-havens.jpg",
    "description": "Keď Pavi zistí, že je novou Avatar, musí aj so svojím dávno strateným dvojčaťom zistiť pravdu o ich pôvode a zachrániť ľudstvo pred kolapsom, pričom ich prenasledujú ľudia i duchovia.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Animovaný",
+    "Fantasy",
+    "Rodinný",
+    "Sci-Fi"
+   ],
+   "runtime": "23 min"
+  },
+  {
+   "id": "tt23640964",
+   "type": "series",
+   "name": "Pokémon",
+   "poster": "https://images.justwatch.com/poster/245378575/s332/pokemon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/249398652/s1920/pokemon.jpg",
+   "description": "Desaťročný chlapec Ash sa snaží splniť si svoj sen a stať sa Pokémon majstrom. Jeho cesta však nie je ľahká.  Počas nej musí prekonať mnoho nebezpečenstiev. Cestu mu neuľahčujú ani Rakeťáci, ktorí využijú  každú príležitosť, aby mu ukradli jeho Pikachu. Pri súbojoch mu pomáhajú aj jeho verní priatelia Misty a Brok, ktorí ho sprevádzajú už od začiatku jeho putovania.",
+   "releaseInfo": "1997",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
     "Fantasy",
     "Rodinný",
     "Sci-Fi"
@@ -162,27 +200,6 @@
     "Rodinný"
    ],
    "runtime": "19 min"
-  },
-  {
-   "id": "tt23640964",
-   "type": "series",
-   "name": "Pokémon",
-   "poster": "https://images.justwatch.com/poster/245378575/s332/pokemon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/249398652/s1920/pokemon.jpg",
-   "description": "Desaťročný chlapec Ash sa snaží splniť si svoj sen a stať sa Pokémon majstrom. Jeho cesta však nie je ľahká.  Počas nej musí prekonať mnoho nebezpečenstiev. Cestu mu neuľahčujú ani Rakeťáci, ktorí využijú  každú príležitosť, aby mu ukradli jeho Pikachu. Pri súbojoch mu pomáhajú aj jeho verní priatelia Misty a Brok, ktorí ho sprevádzajú už od začiatku jeho putovania.",
-   "releaseInfo": "1997",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Sci-Fi"
-   ],
-   "runtime": "23 min"
   },
   {
    "id": "tt2580046",
@@ -220,22 +237,6 @@
     "Reality"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
   },
   {
    "id": "tt12324366",

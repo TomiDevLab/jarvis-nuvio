@@ -90,6 +90,25 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt0070832",
+   "type": "movie",
+   "name": "Tri oriešky pre Popolušku",
+   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
+   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
+   "releaseInfo": "1973",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "82 min"
+  },
+  {
    "id": "tt0338348",
    "type": "movie",
    "name": "Polárny expres",
@@ -126,25 +145,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0070832",
-   "type": "movie",
-   "name": "Tri oriešky pre Popolušku",
-   "poster": "https://images.justwatch.com/poster/294658437/s332/tri-oriesky-pre-popolusku-1973.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/tri-oriesky-pre-popolusku-1973.jpg",
-   "description": "Príbeh o sirote Popoluške, ktorú macocha po smrti otca vyhostila medzi služobníctvo a netúži po ničom inom, len aby jej dcéra Dora očarila mladému a krásnemu princovi. Popoluška však nemieni pasívne znášať svoj osud odstrkovaného dievčaťa. Milej a dobrej dievčine pomáhajú aj tri zázračné oriešky, v ktorých vždy nájde to, čo potrebuje: poľovnícke oblečenie, plesovú róbu i svadobné šaty. Aj keď si to jej nevlastná matka nepraje, vďaka Popoluškinej kamarátskej povahe a dobrosrdečnosti učaruje princovi ešte skôr, ako sa v zamaskovaní zjaví na tradičnom kráľovskom plese.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "82 min"
-  },
-  {
    "id": "tt3850590",
    "type": "movie",
    "name": "Krampus: Choď do Čerta",
@@ -160,23 +160,6 @@
     "Horor"
    ],
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Ako Grinch ukradol Vianoce",
-   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
-   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   },
   {
    "id": "tt2709692",
@@ -199,6 +182,42 @@
    "runtime": "85 min"
   },
   {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Ako Grinch ukradol Vianoce",
+   "poster": "https://images.justwatch.com/poster/323085397/s332/grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/grinch.jpg",
+   "description": "Grinch prišiel na svet rovnako, ako všetci Kdovíkovia z mestečka Kdosice. Jednej chladnej noci pristál vo svojom košíku na prahu dvoch dobromyselných sestier, Rúže a Kláry. Ujali sa ho s láskou, hoci už od prvej chvíle tušili, že sa od ostatných kdosických detí líši. V ôsmich rokoch Grinchovi narástli fúzy a chlpy, naviac zelenkasté, a jeho vrstovníci ho sprevádzali výsmechom snáď na každom kroku. Vtedy, v predvianočnom čase, opustil domov a na všetkých zanevrel. Odmietol oslavovať Vianoce, ktoré sú pre obyvateľov Kdosíc takmer posvätné, a usadil sa v jaskyni, vysoko nad mestom. Od tej doby je už roky pre všetkých Kdovíkov nočnou morou. Naháňa im hrôzu a aj výčitky svedomia. Ulice mestečka už zase žijú predvianočným ruchom, ktorý násobia prípravy na oslavu jubilejnej Kdoslavy. Vtedy sa odvážna Cindy Lou rozhodne osobne pozvať Grincha aj s jeho psom Maxom, aby sa stal smiechmajstrom a zmieril sa s Kdovíkmi.",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt29283995",
+   "type": "movie",
+   "name": "Sliepka",
+   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
+   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter a Kameň mudrcov",
@@ -214,25 +233,6 @@
     "Rodinný"
    ],
    "runtime": "152 min"
-  },
-  {
-   "id": "tt0059026",
-   "type": "movie",
-   "name": "Vianoce Charlieho Browna",
-   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
-   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
-   "releaseInfo": "1965",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Hudobný"
-   ],
-   "runtime": "25 min"
   },
   {
    "id": "tt0058536",
@@ -255,23 +255,20 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt29283995",
+   "id": "tt45117594",
    "type": "movie",
-   "name": "Sliepka",
-   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
-   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
    "releaseInfo": "2026",
-   "imdbRating": 6.9,
+   "imdbRating": 7.7,
    "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
+    "Animovaný",
+    "Dokumentárny"
    ],
-   "runtime": "97 min"
+   "runtime": "36 min"
   }
  ]
 }

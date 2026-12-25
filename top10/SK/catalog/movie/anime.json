@@ -59,25 +59,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0059026",
-   "type": "movie",
-   "name": "Vianoce Charlieho Browna",
-   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
-   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
-   "releaseInfo": "1965",
-   "imdbRating": 8.3,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Hudobný"
-   ],
-   "runtime": "25 min"
-  },
-  {
    "id": "tt0058536",
    "type": "movie",
    "name": "Rudolph the Red-Nosed Reindeer",
@@ -132,6 +113,25 @@
     "Európsky"
    ],
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0059026",
+   "type": "movie",
+   "name": "Vianoce Charlieho Browna",
+   "poster": "https://images.justwatch.com/poster/176776575/s332/vianoce-charlieho-browna.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/238994279/s1920/vianoce-charlieho-browna.jpg",
+   "description": "Charlie Brown je smutný z komercializácie Vianoc. Stane sa však režisérom sviatočnej divadelnej hry svojich priateľov. Dokáže prekonať, že kamaráti chcú radšej tancovať, ako hrať? Nájde perfektný stromček? A objaví skutočný zmysel Vianoc?",
+   "releaseInfo": "1965",
+   "imdbRating": 8.3,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Hudobný"
+   ],
+   "runtime": "25 min"
   },
   {
    "id": "tt1430607",
@@ -209,24 +209,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt36583977",
+   "id": "tt3566834",
    "type": "movie",
-   "name": "Zabudnutý ostrov",
-   "poster": "https://images.justwatch.com/poster/354519189/s332/zabudnuty-ostrov-2026.jpg",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354519202/s1920/zabudnuty-ostrov-2026.jpg",
-   "description": "Počas oslavy svojej poslednej spoločnej noci narazia maturantky a najlepšie kamarátky Jo a Raissa na tajomný portál, ktorý ich prenesie na fantastický ostrov Nakali. Keď zistia, že spomienky na celé ich priateľstvo sú cenou za návrat domov, Jo a Raissa musia rýchlo nájsť spôsob, ako opustiť ostrov skôr, ako na seba navždy zabudnú.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
     "Fantasy",
-    "Rodinný",
-    "Hudobný"
+    "Rodinný"
    ],
-   "runtime": "109 min"
+   "runtime": "101 min"
   },
   {
    "id": "tt4729430",
@@ -248,42 +247,40 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt3566834",
+   "id": "tt0107688",
    "type": "movie",
-   "name": "Minecraft vo Filme",
-   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "name": "Predvianočná nočná mora",
+   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
-   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
-   "releaseInfo": "2025",
-   "imdbRating": 5.5,
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
+   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Komédia",
     "Fantasy",
     "Rodinný"
    ],
-   "runtime": "101 min"
+   "runtime": "76 min"
   },
   {
-   "id": "tt9362722",
+   "id": "tt0126029",
    "type": "movie",
-   "name": "Spider-Man: Cez paralelné svety",
-   "poster": "https://images.justwatch.com/poster/322426648/s332/spider-man-cez-paralelne-svety.jpg",
+   "name": "Shrek",
+   "poster": "https://images.justwatch.com/poster/65667949/s332/shrek.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/306891335/s1920/spider-man-cez-paralelne-svety.jpg",
-   "description": "Miles Morales sa vracia s ďalšou kapitolou oskarovej pavúčej ságy, Spider-Man: Cez paralelné svety. Po opätovnom stretnutí s Gwen Stacy je Spider-Man z priateľskej brooklynskej štvrte katapultovaný cez Multiverzum, kde sa stretáva s tímom Spider-ľudí, ktorých úlohou je ochrániť jeho existenciu. Keď sa však hrdinovia sporia, ako si poradiť s novou hrozbou, Miles sa ocitne v súboji s ostatnými Pavúkmi a musí prehodnotiť, čo znamená byť hrdinom, aby mohol zachrániť ľudí, ktorých miluje najviac.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/244901894/s1920/shrek.jpg",
+   "description": "Kde bolo, tam bolo, v jednom ďalekom močiari žil zelený obor menom Shrek, ktorého drahocenná samota je náhle otrasená inváziou otravných rozprávkových postavičiek. V jeho jedle sú myši, v jeho posteli veľký zlý vlk, v dome a v jeho okolí tri prasiatka. Jedného dňa sú obyvatelia močiara vyhostení zo svojho kráľovstva zlým lordom Farquaadom. Shrek je odhodlaný zachrániť ich spoločný domov. S Farquaadom uzavrie dohodu a vydá sa zachrániť z pazúrov zlého draka krásnu princeznú Fionu. Na svojej výprave je sprevádzaný vtipkujúcim somárom, ktorý by pre Shreka urobil čokoľvek. Somár je skvelý spoločník. Má iba jednu chybu - niekedy je strašne \"ukecaný\".",
+   "releaseInfo": "2001",
+   "imdbRating": 7.9,
    "genres": [
-    "Akčný",
     "Animovaný",
+    "Komédia",
     "Fantasy",
     "Rodinný",
-    "Sci-Fi"
+    "Romantický"
    ],
-   "runtime": "140 min"
+   "runtime": "90 min"
   }
  ]
 }

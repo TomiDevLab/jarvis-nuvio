@@ -73,6 +73,25 @@
    "runtime": "58 min"
   },
   {
+   "id": "tt2306299",
+   "type": "series",
+   "name": "Vikingovia",
+   "poster": "https://images.justwatch.com/poster/239555577/s332/vikingovia.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177959234/s1920/vikingovia.jpg",
+   "description": "Sága o rode Ragnara Lothbroka, najväčšieho hrdinu svojej doby, ktorý povstal, aby sa stal zjednotiteľom a prvým kráľom všetkých Vikingov. Príbeh jeho rodiny a bratov - spolubojovníkov sa začína na úsvite slávnej éry a vrcholí vo chvíli, keď sa Ragnarovi podarí zjednotiť všetky kmene krutých, násilných a barbarských Vikingov, aby sa stal ich kráľom. Ragnar nie je iba neohrozeným bojovníkom, ale zosobňuje aj severské tradície, ktoré spočívajú v úplnej oddanosti bohom. Podľa legendy totiž Ragnar nie je nikto iný, než priamy potomok Odina, vládcu všetkých bohov, boha vojny a všetkých bojovníkov.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.5,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Historický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "45 min"
+  },
+  {
    "id": "tt4063800",
    "type": "series",
    "name": "Úrad legiend",
@@ -125,25 +144,6 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rím",
-   "poster": "https://images.justwatch.com/poster/178042538/s332/rim.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/39420917/s1920/rim.jpg",
-   "description": "Rok 52 pred Kristom. Štyristo rokov po založení republiky je Rím najmocnejším mestom sveta. Kozmopolitná metropola s miliónom obyvateľov tvorí srdce obrovského impéria. Republika založená na princípoch zdieľanej moci a neľútostnej individuálnej súťaživosti nikdy nedovolí jedinému mužovi získať absolútnu moc.",
-   "releaseInfo": "2005",
-   "imdbRating": 8.7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Romantický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt0455275",
    "type": "series",
    "name": "Prison Break: Útek z väzenia",
@@ -163,25 +163,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt2306299",
-   "type": "series",
-   "name": "Vikingovia",
-   "poster": "https://images.justwatch.com/poster/239555577/s332/vikingovia.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177959234/s1920/vikingovia.jpg",
-   "description": "Sága o rode Ragnara Lothbroka, najväčšieho hrdinu svojej doby, ktorý povstal, aby sa stal zjednotiteľom a prvým kráľom všetkých Vikingov. Príbeh jeho rodiny a bratov - spolubojovníkov sa začína na úsvite slávnej éry a vrcholí vo chvíli, keď sa Ragnarovi podarí zjednotiť všetky kmene krutých, násilných a barbarských Vikingov, aby sa stal ich kráľom. Ragnar nie je iba neohrozeným bojovníkom, ale zosobňuje aj severské tradície, ktoré spočívajú v úplnej oddanosti bohom. Podľa legendy totiž Ragnar nie je nikto iný, než priamy potomok Odina, vládcu všetkých bohov, boha vojny a všetkých bojovníkov.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Historický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "45 min"
-  },
-  {
    "id": "tt2951788",
    "type": "series",
    "name": "Death Comes to Pemberley",
@@ -198,6 +179,25 @@
     "Európsky"
    ],
    "runtime": "60 min"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rím",
+   "poster": "https://images.justwatch.com/poster/178042538/s332/rim.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/39420917/s1920/rim.jpg",
+   "description": "Rok 52 pred Kristom. Štyristo rokov po založení republiky je Rím najmocnejším mestom sveta. Kozmopolitná metropola s miliónom obyvateľov tvorí srdce obrovského impéria. Republika založená na princípoch zdieľanej moci a neľútostnej individuálnej súťaživosti nikdy nedovolí jedinému mužovi získať absolútnu moc.",
+   "releaseInfo": "2005",
+   "imdbRating": 8.7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Romantický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "54 min"
   },
   {
    "id": "tt6468322",
@@ -236,22 +236,6 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt4082744",
-   "type": "series",
-   "name": "Lovci pokladov",
-   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
-   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.6,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "29 min"
-  },
-  {
    "id": "tt0096657",
    "type": "series",
    "name": "Mr. Bean",
@@ -267,6 +251,22 @@
     "Európsky"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt4082744",
+   "type": "series",
+   "name": "Lovci pokladov",
+   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
+   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
+   "releaseInfo": "2014",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "29 min"
   }
  ]
 }

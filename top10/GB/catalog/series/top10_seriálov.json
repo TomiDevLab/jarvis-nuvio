@@ -81,7 +81,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
    "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -115,28 +115,12 @@
    "background": "https://images.justwatch.com/backdrop/321480828/s1920/rivals.jpg",
    "description": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
    "releaseInfo": "2024",
-   "imdbRating": 7.9,
+   "imdbRating": 8,
    "genres": [
     "Komédia",
     "Dráma"
    ],
    "runtime": "54 min"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
-   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt11691774",
@@ -155,6 +139,22 @@
     "Thriller"
    ],
    "runtime": "35 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
+   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
   },
   {
    "id": "tt27995113",

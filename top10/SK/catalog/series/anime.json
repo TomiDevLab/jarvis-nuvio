@@ -205,6 +205,26 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt2560140",
+   "type": "series",
+   "name": "Útok na titána",
+   "poster": "https://images.justwatch.com/poster/306747132/s332/utok-na-titana.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/302212233/s1920/utok-na-titana.jpg",
+   "description": "Ľudia boli nútení bojovať s obrami, aby zachránili svoj kmeň. Keď bolo najhoršie, postavili niekoľko miest pod ochranou mohutných hradieb, ktoré obri nedokázali prekonať. Ľudia za hradbami si mohli na sto rokov vydýchnuť a žiť v relatívnom pokoji, ale odrezaní od vonkajšieho sveta. Mier však trval len do dňa, keď na jedno z týchto opevnených miest, Máriu, zaútočil nikdy predtým nevidený 60-metrový obor, ktorému sa podarilo prekonať obranu mesta. Hlavná postava príbehu, Aren Jaegar, a jeho adoptívna sestra Mikasa, pri útoku stratia matku a vydávajú sa na cestu do nehostinného sveta.",
+   "releaseInfo": "2013",
+   "imdbRating": 9.1,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "25 min"
+  },
+  {
    "id": "tt12637874",
    "type": "series",
    "name": "Fallout",
@@ -257,24 +277,6 @@
     "Animovaný",
     "Fantasy",
     "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
-   "id": "tt21209876",
-   "type": "series",
-   "name": "Solo Leveling",
-   "poster": "https://images.justwatch.com/poster/310154566/s332/solo-leveling.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/317053028/s1920/solo-leveling.jpg",
-   "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.5,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
     "Sci-Fi"
    ],
    "runtime": "24 min"

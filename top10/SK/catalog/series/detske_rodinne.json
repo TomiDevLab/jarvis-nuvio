@@ -99,6 +99,23 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt7678620",
+   "type": "series",
+   "name": "Bluey",
+   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
+   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
+   "releaseInfo": "2018",
+   "imdbRating": 9.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "7 min"
+  },
+  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob v šortkách",
@@ -117,6 +134,23 @@
    "runtime": "18 min"
   },
   {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
+   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
+   "releaseInfo": "1990",
+   "imdbRating": 8.6,
+   "genres": [
+    "Komédia",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "22 min"
+  },
+  {
    "id": "tt0165598",
    "type": "series",
    "name": "Tie roky sedemdesiate",
@@ -133,6 +167,23 @@
     "Romantický"
    ],
    "runtime": "22 min"
+  },
+  {
+   "id": "tt36634761",
+   "type": "series",
+   "name": "Unaccustomed Earth",
+   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
+   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.1,
+   "genres": [
+    "Dráma",
+    "Rodinný",
+    "Romantický"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt6226232",
@@ -171,23 +222,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Unaccustomed Earth",
-   "poster": "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355112865/s1920/unaccustomed-earth.jpg",
-   "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Dráma",
-    "Rodinný",
-    "Romantický"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt0212671",
    "type": "series",
    "name": "Malcolm in the Middle",
@@ -213,7 +247,7 @@
    "background": "https://images.justwatch.com/backdrop/332514302/s1920/avatar-seven-havens.jpg",
    "description": "Keď Pavi zistí, že je novou Avatar, musí aj so svojím dávno strateným dvojčaťom zistiť pravdu o ich pôvode a zachrániť ľudstvo pred kolapsom, pričom ich prenasledujú ľudia i duchovia.",
    "releaseInfo": "2026",
-   "imdbRating": 8.1,
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Animovaný",
@@ -222,23 +256,6 @@
     "Sci-Fi"
    ],
    "runtime": "23 min"
-  },
-  {
-   "id": "tt0096657",
-   "type": "series",
-   "name": "Mr. Bean",
-   "poster": "https://images.justwatch.com/poster/141564498/s332/mr-bean.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358543558/s1920/mr-bean.jpg",
-   "description": "Každý ho pozná. Obyčajný nenápadný chlapík stredného veku a zo strednej vrstvy. Jeho priatelia a rodina snáď ani neexistujú a akékoľvek nadviazanie nejakého vzťahu skončí katastrofou. Nemá rád ľudí, má rád len sám seba (snáď ešte svojho medvedíka). Večný smoliar, ktorý zažíva úplne obyčajné veci. Ale ku všetkému má svoj originálny a vtipný postoj. Snáď preto ho všetci milujú. To je Mr. Bean.",
-   "releaseInfo": "1990",
-   "imdbRating": 8.6,
-   "genres": [
-    "Komédia",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "22 min"
   },
   {
    "id": "tt0285335",
@@ -256,22 +273,6 @@
     "Reality"
    ],
    "runtime": "50 min"
-  },
-  {
-   "id": "tt1442464",
-   "type": "series",
-   "name": "Taká obyčajná rodinka",
-   "poster": "https://images.justwatch.com/poster/300671440/s332/taka-obycajna-rodinka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312186267/s1920/taka-obycajna-rodinka.jpg",
-   "description": "Heckovci sú pomerne normálna rodinka. Hlava rodiny, Frankie, pracuje ako predajkyňa áut v miestnom autosalóne, ale kariérne sa jej veľmi nedarí. Jej hlavnou životnou náplňou je držať celú rodinu v chode, čo je v jej prípade prakticky doslova nadľudská úloha. Jej manžel Mike je pohoďák, teda väčšinu práce zastáva ona. Najstarší syn Axl je rebel v puberte, ktorému je prospech úplne ukradnutý. Sue pokazí všetko čoho sa dotkne, ale napriek tomu neprichádza o elán a nadšenie zo života. A Brick, najmladší člen rodiny, žije vo svete kníh a priatelia sú pre neho science fiction...",
-   "releaseInfo": "2009",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Rodinný"
-   ],
-   "runtime": "21 min"
   }
  ]
 }

@@ -119,6 +119,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt14849194",
+   "type": "movie",
+   "name": "Zimné prázdniny",
+   "poster": "https://images.justwatch.com/poster/315872007/s332/the-holdovers.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/309896367/s1920/the-holdovers.jpg",
+   "description": "Profesor Hunham je človek, ktorého by za učiteľa nechcel žiadny normálny študent. Je to postarší, mrzutý samotár, ktorý sa skôr, ako v súčasnosti, lepšie orientuje v antickej literatúre a každým, kto nezdieľa jeho svetonázor hlboko pohŕda. Mladý Angus  je študent, ktorého by žiadny normálny profesor nechcel vo svojej triede. Magnet na problémy, rebel bez príčiny, ničiteľ a narušiteľ školských pravidiel. Títo dvaja zostanú počas vianočných prázdnin na univerzitnej pôde, pretože ani jeden z nich nemá kam ísť. Učiteľ je sám a študent nezapadá do prázdninových plánov svojich rodičov. “Svätú” trojicu dopĺňa školská kuchárka Mary, ktorá nie je vianočne naladená, pretože sa práve dozvedela, že jej syn zahynul vo vojne vo Vietname. Šanca na to, že si k sebe tieto tri osamelé duše nájdu cestu je takmer nulová. Ale zázraky sa dejú a niekedy stačí len trochu dobrej vôle, aby sme videli, že ľudia môžu byť v skutočnosti iní, ako sa na prvý pohľad zdajú.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.9,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "133 min"
+  },
+  {
    "id": "tt36408401",
    "type": "movie",
    "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
@@ -138,39 +154,6 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter a Kameň mudrcov",
-   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
-   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
-   "releaseInfo": "2001",
-   "imdbRating": 7.7,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "152 min"
-  },
-  {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
-  },
-  {
    "id": "tt0181689",
    "type": "movie",
    "name": "Minority Report",
@@ -187,6 +170,22 @@
     "Sci-Fi"
    ],
    "runtime": "145 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
   },
   {
    "id": "tt1392170",

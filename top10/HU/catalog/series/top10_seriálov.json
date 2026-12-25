@@ -19,22 +19,6 @@
    "runtime": "67 min"
   },
   {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "Gengsztervilág",
-   "poster": "https://images.justwatch.com/poster/331242983/s332/gengsztervilag.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/328945489/s1920/gengsztervilag.jpg",
-   "description": "A két ellenséges londoni maffiadinasztia, a Harrigan- és a Stevenson-család vérre menő, pusztító háborúba bocsátkozik, hogy eldöntsék, kié a végső hatalom. Harry Da Souza, a rafkós problémamegoldó ember, aki pont olyan veszélyes, mint amennyire jóképű és pontosan tudja, mit számít a hűség az ilyen összecsapásokban, két tűz közé kerül. Ahogy a két birodalom a végsőkig küzd az élet-halál harcban, - ahol már semmi sem szent - csak egyetlen dolog marad, amiben bízni lehet: a család, mindenek felett.",
-   "releaseInfo": "2025",
-   "imdbRating": 8.4,
-   "genres": [
-    "Krimi",
-    "Dráma"
-   ],
-   "runtime": "46 min"
-  },
-  {
    "id": "tt18224594",
    "type": "series",
    "name": "Szárnyas fejvadász 2099",
@@ -69,6 +53,22 @@
    "runtime": "46 min"
   },
   {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "Gengsztervilág",
+   "poster": "https://images.justwatch.com/poster/331242983/s332/gengsztervilag.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/328945489/s1920/gengsztervilag.jpg",
+   "description": "A két ellenséges londoni maffiadinasztia, a Harrigan- és a Stevenson-család vérre menő, pusztító háborúba bocsátkozik, hogy eldöntsék, kié a végső hatalom. Harry Da Souza, a rafkós problémamegoldó ember, aki pont olyan veszélyes, mint amennyire jóképű és pontosan tudja, mit számít a hűség az ilyen összecsapásokban, két tűz közé kerül. Ahogy a két birodalom a végsőkig küzd az élet-halál harcban, - ahol már semmi sem szent - csak egyetlen dolog marad, amiben bízni lehet: a család, mindenek felett.",
+   "releaseInfo": "2025",
+   "imdbRating": 8.4,
+   "genres": [
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "46 min"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa királya",
@@ -94,7 +94,7 @@
    "background": "https://images.justwatch.com/backdrop/347189906/s1920/nocturne.jpg",
    "description": "Amikor a hírhedt sorozatgyilkos, Jurek Walter egyik áldozata váratlanul élve bukkan fel, Jonah Lynn nyomozó az idővel versenyt futva próbálja megtalálni az utolsó, még eltűntként kezelt személyt, míg tanítványa, Saga Bauer beépül, hogy közvetlenül a gyilkostól szerezzen válaszokat.",
    "releaseInfo": "2026",
-   "imdbRating": 7.4,
+   "imdbRating": 7.3,
    "genres": [
     "Krimi",
     "Dráma",
@@ -137,6 +137,23 @@
    "runtime": "47 min"
   },
   {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Feltámadás",
+   "poster": "https://images.justwatch.com/poster/335837915/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "A történet három héttel azt követően veszi fel a fonalat, hogy Dextert lelőtte a fia, majd a kómából felébredve szembesül Harrison rejtélyes eltűnésével. Elhatározza, hogy New Yorkba utazik, hogy megtalálja őt, és jóvátegye a múltbéli hibáit. Eközben Angel Batista nyomozó gyanakodni kezd, ami ráébreszti Dextert arra, hogy régi élete ismét kísérteni kezdi. A soha nem alvó metropolisz sötét és veszélyekkel teli színtérré válik számukra, ahol mindketten kénytelenek szembenézni saját belső árnyaikkal.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
+  },
+  {
    "id": "tt9288030",
    "type": "series",
    "name": "Reacher",
@@ -153,23 +170,6 @@
     "Thriller"
    ],
    "runtime": "48 min"
-  },
-  {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "A test",
-   "poster": "https://images.justwatch.com/poster/356944725/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "Halloween éjjelén egy lányokból álló tánccsapat a katolikus bűntudat, szentségtelen vágyak és kísérteties látomások örvényébe kerül egy pokollá váló beavatási szertartáson.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
   }
  ]
 }

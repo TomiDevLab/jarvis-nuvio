@@ -37,24 +37,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt33332385",
-   "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "38 min"
-  },
-  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -92,6 +74,24 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "poster": "https://images.justwatch.com/poster/346339373/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
+  },
+  {
    "id": "tt10946316",
    "type": "series",
    "name": "The Institute",
@@ -126,25 +126,6 @@
     "Sci-Fi"
    ],
    "runtime": "30 min"
-  },
-  {
-   "id": "tt4574334",
-   "type": "series",
-   "name": "Stranger Things",
-   "poster": "https://images.justwatch.com/poster/301444843/s332/Stranger-Things.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/102141616/s1920/Stranger-Things.jpg",
-   "description": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "64 min"
   },
   {
    "id": "tt23148340",
@@ -184,23 +165,6 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "52 min"
-  },
-  {
    "id": "tt1844624",
    "type": "series",
    "name": "American Horror Story - Die dunkle Seite in dir",
@@ -217,6 +181,42 @@
     "Sci-Fi"
    ],
    "runtime": "43 min"
+  },
+  {
+   "id": "tt4574334",
+   "type": "series",
+   "name": "Stranger Things",
+   "poster": "https://images.justwatch.com/poster/301444843/s332/Stranger-Things.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/102141616/s1920/Stranger-Things.jpg",
+   "description": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
+   "releaseInfo": "2016",
+   "imdbRating": 8.6,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "64 min"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
   },
   {
    "id": "tt3581920",
@@ -238,21 +238,22 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt36303968",
+   "id": "tt2188671",
    "type": "series",
-   "name": "Furious",
-   "poster": "https://images.justwatch.com/poster/348297009/s332/furious.jpg",
+   "name": "Bates Motel",
+   "poster": "https://images.justwatch.com/poster/49104618/s332/Bates-Motel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346726358/s1920/furious.jpg",
-   "description": "FBI-Agentin Alice Black (Emmy Rossum) nimmt die Verfolgung der rätselhaften und kalkulierenden Serienmörderin Catherine (Lola Petticrew) auf. Während beide Frauen ihre eigenen Vorstellungen von Gerechtigkeit verfolgen, geraten ihre Wege immer stärker miteinander in Verbindung. Es entwickelt sich ein gefährliches Katz-und-Maus-Spiel. Doch mit jeder neuen Erkenntnis verschwimmen die Grenzen zwischen Gut und Böse, denn beide Frauen verbindet mehr, als ihnen zunächst bewusst ist..",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/178008580/s1920/Bates-Motel.jpg",
+   "description": "Nach dem Tod seines Vaters macht Norman Bates mit seiner Mutter ein Hotel auf, doch Normans labiler Geisteszustand bringt das Unternehmen auf düstere, brutale Abwege.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.1,
    "genres": [
     "Krimi",
     "Dráma",
+    "Horor",
     "Thriller"
    ],
-   "runtime": "52 min"
+   "runtime": "43 min"
   },
   {
    "id": "tt2632424",

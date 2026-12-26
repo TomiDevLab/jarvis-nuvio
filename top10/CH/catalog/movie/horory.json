@@ -120,6 +120,23 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt9619824",
+   "type": "movie",
+   "name": "Final Destination 6: Bloodlines",
+   "poster": "https://images.justwatch.com/poster/340519784/s332/final-destination-bloodlines.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/331041614/s1920/final-destination-bloodlines.jpg",
+   "description": "Immer wieder wird die Studentin Stefanie von einem schrecklichen Albtraum heimgesucht. Sie beschließt, in ihre Heimatstadt zurückzukehren. Dort hofft sie, die einzige Person zu finden, die den Teufelskreis durchbrechen und ihre gesamte Familie vor dem grausamen Tod bewahren kann, der sie alle unweigerlich erwartet …",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "110 min"
+  },
+  {
    "id": "tt23289160",
    "type": "movie",
    "name": "Godzilla Minus One",
@@ -136,23 +153,6 @@
     "Sci-Fi"
    ],
    "runtime": "125 min"
-  },
-  {
-   "id": "tt9619824",
-   "type": "movie",
-   "name": "Final Destination 6: Bloodlines",
-   "poster": "https://images.justwatch.com/poster/340519784/s332/final-destination-bloodlines.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331041614/s1920/final-destination-bloodlines.jpg",
-   "description": "Immer wieder wird die Studentin Stefanie von einem schrecklichen Albtraum heimgesucht. Sie beschließt, in ihre Heimatstadt zurückzukehren. Dort hofft sie, die einzige Person zu finden, die den Teufelskreis durchbrechen und ihre gesamte Familie vor dem grausamen Tod bewahren kann, der sie alle unweigerlich erwartet …",
-   "releaseInfo": "2025",
-   "imdbRating": 6.7,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "110 min"
   },
   {
    "id": "tt3850590",
@@ -224,21 +224,20 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt32358390",
+   "id": "tt32393988",
    "type": "movie",
-   "name": "The Cycle - Die Wiederkehr",
-   "poster": "https://images.justwatch.com/poster/358367652/s332/the-cycle-die-wiederkehr.jpg",
+   "name": "Insidious: Out of the Further",
+   "poster": "https://images.justwatch.com/poster/355225010/s332/insidious-out-of-the-further.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356306148/s1920/the-cycle-die-wiederkehr.jpg",
-   "description": "Als die sterblichen Überreste ihres Vaters nach 36 Jahren an einem grausamen Tatort entdeckt werden, wird eine Tochter mit einem lange verdrängten Kapitel ihrer Familiengeschichte konfrontiert. Jahrzehntelang galt er als vermisst, doch der überraschende Fund wirft mehr Fragen auf, als er beantwortet. Entschlossen, die Wahrheit über sein Verschwinden ans Licht zu bringen, beginnt sie, seine Vergangenheit zu erforschen.",
+   "background": "https://images.justwatch.com/backdrop/344313696/s1920/insidious-out-of-the-further.jpg",
+   "description": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
    "releaseInfo": "2026",
-   "imdbRating": 6.3,
+   "imdbRating": 6,
    "genres": [
-    "Krimi",
     "Horor",
     "Thriller"
    ],
-   "runtime": "111 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt36586020",

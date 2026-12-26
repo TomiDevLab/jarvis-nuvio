@@ -16,22 +16,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt45117594",
-   "type": "movie",
-   "name": "The Buffalo Miracle",
-   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
-   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.7,
-   "genres": [
-    "Animovaný",
-    "Dokumentárny"
-   ],
-   "runtime": "36 min"
-  },
-  {
    "id": "tt1800308",
    "type": "movie",
    "name": "Inside Lara Roxx",
@@ -46,6 +30,22 @@
     "Dráma"
    ],
    "runtime": "77 min"
+  },
+  {
+   "id": "tt45117594",
+   "type": "movie",
+   "name": "The Buffalo Miracle",
+   "poster": "https://images.justwatch.com/poster/358285116/s332/the-buffalo-miracle.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358104149/s1920/the-buffalo-miracle.jpg",
+   "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dokumentárny"
+   ],
+   "runtime": "36 min"
   },
   {
    "id": "tt10218112",
@@ -130,6 +130,24 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt7131622",
+   "type": "movie",
+   "name": "Vtedy v Hollywoode",
+   "poster": "https://images.justwatch.com/poster/293859633/s332/vtedy-v-hollywoode.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/vtedy-v-hollywoode.jpg",
+   "description": "V deviatom filme kultového režiséra Quentina Tarantina sa televízny herec a jeho dlhoročný kaskadér rozhodnú presadiť pri filme na konci zlatej éry Hollywoodu v roku 1969 v Los Angeles.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "162 min"
+  },
+  {
    "id": "tt39132432",
    "type": "movie",
    "name": "Seized",
@@ -153,7 +171,7 @@
    "background": "https://images.justwatch.com/backdrop/359530626/s1920/kashpirovsky-under-the-spell.jpg",
    "description": "The film tells the remarkable story of Dr Anatoly Kashpirovsky, who, at the height of his career, claimed to anaesthetise three women remotely for major surgery through the sheer force of his persuasion. His televised healing séances, broadcast across the Soviet bloc, broke viewing records, reaching hundreds of millions of people. Loved by his followers and despised by his enemies, Kashpirovsky became an unlikely symbol of a world undergoing radical political transformation.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 6.2,
    "genres": [
     "Dokumentárny"
    ],
@@ -176,37 +194,20 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt17526762",
+   "id": "tt5144072",
    "type": "movie",
-   "name": "Ako to bolo ďalej... Dokument",
-   "poster": "https://images.justwatch.com/poster/302768958/s332/and-just-like-that-the-documentary.jpg",
+   "name": "Dievča v rieke: Cena odpustenia",
+   "poster": "https://images.justwatch.com/poster/45231136/s332/a-girl-in-the-river-the-price-of-forgiveness.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/262434264/s1920/and-just-like-that-the-documentary.jpg",
-   "description": "Exkluzívny pohľad do zákulisia nakrúcania seriálu \"Ako to bolo ďalej...\", v ktorom sa vracia na scénu ikonický Sex v meste.",
-   "releaseInfo": "2022",
-   "imdbRating": 6.5,
+   "background": "https://images.justwatch.com/backdrop/54753039/s1920/a-girl-in-the-river-the-price-of-forgiveness.jpg",
+   "description": "Vyše tisíc žien ročne sa v Pakistane stane obeťou vraždy kvôli \"cti\". Oscarový dokument je príbehom Saby, ktorú sa v mene cti pokúsila zabiť rodina.",
+   "releaseInfo": "2015",
+   "imdbRating": 7.8,
    "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "73 min"
-  },
-  {
-   "id": "tt7131622",
-   "type": "movie",
-   "name": "Vtedy v Hollywoode",
-   "poster": "https://images.justwatch.com/poster/293859633/s332/vtedy-v-hollywoode.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/vtedy-v-hollywoode.jpg",
-   "description": "V deviatom filme kultového režiséra Quentina Tarantina sa televízny herec a jeho dlhoročný kaskadér rozhodnú presadiť pri filme na konci zlatej éry Hollywoodu v roku 1969 v Los Angeles.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
     "Dokumentárny",
-    "Dráma",
-    "Thriller"
+    "Dráma"
    ],
-   "runtime": "162 min"
+   "runtime": "40 min"
   }
  ]
 }

@@ -56,6 +56,25 @@
    "runtime": "60 min"
   },
   {
+   "id": "tt6468322",
+   "type": "series",
+   "name": "Haus des Geldes",
+   "poster": "https://images.justwatch.com/poster/91389409/s332/La-casa-de-papel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/54582889/s1920/La-casa-de-papel.jpg",
+   "description": "Um den größten Raubüberfall in der Geschichte durchzuziehen, rekrutiert ein mysteriöser Mann, der nur Professor genannt wird, eine Bande von acht Räubern, die eine einzige Eigenschaft teilen: Keiner von ihnen hat etwas zu verlieren. Fünf Monate in absoluter Abgeschiedenheit, in der sie jeden einzelnen Schritt durchgingen, jedes Detail, jede Wahrscheinlichkeit, gipfeln in elf Tagen in der Nationalen Münz- und Briefmarkenfabrik Spaniens. Sie sind umgeben von Hundertschaften bewaffneter Polizeikräfte und halten Dutzende von Geiseln in ihrer Macht, und jetzt heißt es herauszufinden, ob sie Selbstmord begangen haben oder ob ihr Plan aufgehen wird.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Krimi",
+    "Dráma",
+    "Thriller",
+    "Európsky"
+   ],
+   "runtime": "56 min"
+  },
+  {
    "id": "tt0455275",
    "type": "series",
    "name": "Prison Break",
@@ -73,25 +92,6 @@
     "Európsky"
    ],
    "runtime": "44 min"
-  },
-  {
-   "id": "tt6468322",
-   "type": "series",
-   "name": "Haus des Geldes",
-   "poster": "https://images.justwatch.com/poster/91389409/s332/La-casa-de-papel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/54582889/s1920/La-casa-de-papel.jpg",
-   "description": "Um den größten Raubüberfall in der Geschichte durchzuziehen, rekrutiert ein mysteriöser Mann, der nur Professor genannt wird, eine Bande von acht Räubern, die eine einzige Eigenschaft teilen: Keiner von ihnen hat etwas zu verlieren. Fünf Monate in absoluter Abgeschiedenheit, in der sie jeden einzelnen Schritt durchgingen, jedes Detail, jede Wahrscheinlichkeit, gipfeln in elf Tagen in der Nationalen Münz- und Briefmarkenfabrik Spaniens. Sie sind umgeben von Hundertschaften bewaffneter Polizeikräfte und halten Dutzende von Geiseln in ihrer Macht, und jetzt heißt es herauszufinden, ob sie Selbstmord begangen haben oder ob ihr Plan aufgehen wird.",
-   "releaseInfo": "2017",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "57 min"
   },
   {
    "id": "tt2306299",
@@ -167,24 +167,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt2960144",
-   "type": "series",
-   "name": "Badhotellet",
-   "poster": "https://images.justwatch.com/poster/324752161/s332/seaside-hotel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/4305268/s1920/seaside-hotel.jpg",
-   "description": "Das kleine, an der Nordsee gelegene Strandhotel Andersen öffnet seine Türen für die Sommersaison. Es kommen Gäste aus Kopenhagen und das Hotelpersonal arbeitet hart daran, die Besucher aus der Stadt zufriedenzustellen.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "47 min"
-  },
-  {
    "id": "tt7349016",
    "type": "series",
    "name": "Die purpurnen Flüsse",
@@ -203,21 +185,41 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt5687612",
+   "id": "tt2960144",
    "type": "series",
-   "name": "Fleabag",
-   "poster": "https://images.justwatch.com/poster/354796170/s332/Fleabag.jpg",
+   "name": "Badhotellet",
+   "poster": "https://images.justwatch.com/poster/324752161/s332/seaside-hotel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300654692/s1920/Fleabag.jpg",
-   "description": "Fleabag, eine leicht chaotische junge Frau, ist anders als andere Frauen in ihrem Alter. Sie schaut mit Vorliebe Pornos, schläft mit jedem Typen der ihr auch nur zu nahe kommt, lehnt jegliche Hilfe im Alltag ab und pumpt sich regelmäßig Geld, ohne es zurückzuzahlen. Mit all ihren fragwürdigen Eigenschaften stößt sie im modernen Großstadtdschungel von London jedoch des Öfteren an ihre Grenzen …",
-   "releaseInfo": "2016",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/4305268/s1920/seaside-hotel.jpg",
+   "description": "Das kleine, an der Nordsee gelegene Strandhotel Andersen öffnet seine Türen für die Sommersaison. Es kommen Gäste aus Kopenhagen und das Hotelpersonal arbeitet hart daran, die Besucher aus der Stadt zufriedenzustellen.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Dráma",
+    "Romantický",
     "Európsky"
    ],
-   "runtime": "25 min"
+   "runtime": "47 min"
+  },
+  {
+   "id": "tt2177461",
+   "type": "series",
+   "name": "A Discovery of Witches",
+   "poster": "https://images.justwatch.com/poster/259327319/s332/A-Discovery-of-Witches.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/239918457/s1920/A-Discovery-of-Witches.jpg",
+   "description": "Die junge Oxford-Studentin Diana Bishop ist eine direkte Nachfahrin jener Hexen, die bei den berühmt-berüchtigten Hexenprozessen von Salem im 17. Jahrhundert getötet wurden. Als Diana bei ihren Studien an der renommierten Oxford-Universität in Kontakt mit einem verzauberten Manuskript kommt, erforscht sie erstmals ihre eigenen magischen Fähigkeiten.",
+   "releaseInfo": "2018",
+   "imdbRating": 7.7,
+   "genres": [
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Sci-Fi",
+    "Európsky"
+   ],
+   "runtime": "46 min"
   },
   {
    "id": "tt2049116",
@@ -257,23 +259,21 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt2177461",
+   "id": "tt5687612",
    "type": "series",
-   "name": "A Discovery of Witches",
-   "poster": "https://images.justwatch.com/poster/259327319/s332/A-Discovery-of-Witches.jpg",
+   "name": "Fleabag",
+   "poster": "https://images.justwatch.com/poster/354796170/s332/Fleabag.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/239918457/s1920/A-Discovery-of-Witches.jpg",
-   "description": "Die junge Oxford-Studentin Diana Bishop ist eine direkte Nachfahrin jener Hexen, die bei den berühmt-berüchtigten Hexenprozessen von Salem im 17. Jahrhundert getötet wurden. Als Diana bei ihren Studien an der renommierten Oxford-Universität in Kontakt mit einem verzauberten Manuskript kommt, erforscht sie erstmals ihre eigenen magischen Fähigkeiten.",
-   "releaseInfo": "2018",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/300654692/s1920/Fleabag.jpg",
+   "description": "Fleabag, eine leicht chaotische junge Frau, ist anders als andere Frauen in ihrem Alter. Sie schaut mit Vorliebe Pornos, schläft mit jedem Typen der ihr auch nur zu nahe kommt, lehnt jegliche Hilfe im Alltag ab und pumpt sich regelmäßig Geld, ohne es zurückzuzahlen. Mit all ihren fragwürdigen Eigenschaften stößt sie im modernen Großstadtdschungel von London jedoch des Öfteren an ihre Grenzen …",
+   "releaseInfo": "2016",
+   "imdbRating": 8.7,
    "genres": [
+    "Komédia",
     "Dráma",
-    "Fantasy",
-    "Romantický",
-    "Sci-Fi",
     "Európsky"
    ],
-   "runtime": "46 min"
+   "runtime": "25 min"
   }
  ]
 }

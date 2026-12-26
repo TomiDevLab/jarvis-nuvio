@@ -34,23 +34,6 @@
    "runtime": "152 min"
   },
   {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Tatsächlich… Liebe",
-   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
-   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
-  },
-  {
    "id": "tt26743210",
    "type": "movie",
    "name": "Drachenzähmen leicht gemacht",
@@ -70,6 +53,23 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Tatsächlich… Liebe",
+   "poster": "https://images.justwatch.com/poster/188755192/s332/Tatsaechlich-Liebe.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/Tatsaechlich-Liebe.jpg",
+   "description": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein verstörter Schriftsteller findet erst in der Ferne sein Glück. Eine junge Werberin trifft in Beziehungsdingen immer die falschen Entscheidungen, während eine frischgebackene Ehefrau die Liebe des besten Freundes ihres Mannes entfacht und ein trauriger Witwer die Liebe erst (wieder) lernen muss.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0097958",
    "type": "movie",
    "name": "Schöne Bescherung",
@@ -84,6 +84,25 @@
     "Európsky"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
+   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "103 min"
   },
   {
    "id": "tt18270542",
@@ -105,44 +124,6 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0070832",
-   "type": "movie",
-   "name": "Drei Haselnüsse für Aschenbrödel",
-   "poster": "https://images.justwatch.com/poster/47248359/s332/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/13318362/s1920/Drei-Haselnuesse-fuer-Aschenbroedel.jpg",
-   "description": "Seit dem Tod ihres Vaters, lebt das hübsche und liebenswerte Aschenbrödel im Hause seiner raffgierigen und habsüchtigen Stiefmutter und führt hier das Leben einer einfachen Magd. Eine arbeitsreiche Woche folgt für das junge Mädchen deshalb der nächsten, bis sie eines Tages im Wald einen Prinzen trifft und sich Hals über Kopf in ihn verliebt. An ein Wiedersehen wäre für Aschenbrödel dabei natürlich eigentlich nicht zu denken, doch zum Glück ist sie im Besitz von drei magischen Haselnüssen.",
-   "releaseInfo": "1973",
-   "imdbRating": 7.6,
-   "genres": [
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "82 min"
-  },
-  {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.justwatch.com/poster/355091809/s332/Coyote-vs-Acme.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350612546/s1920/Coyote-vs-Acme.jpg",
-   "description": "Die Geschichte spielt im ACME-Lagerhaus, wo all die verrückten Produkte hergestellt werden, die von den Looney Tunes benutzt werden.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "103 min"
   },
   {
    "id": "tt0319343",
@@ -179,6 +160,114 @@
     "Romantický"
    ],
    "runtime": "86 min"
+  },
+  {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Steps: Die Stiefschwestern",
+   "poster": "https://images.justwatch.com/poster/357720529/s332/steps-die-stiefschwestern.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340758378/s1920/steps-die-stiefschwestern.jpg",
+   "description": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Der Grinch",
+   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
+   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt3850590",
+   "type": "movie",
+   "name": "Krampus",
+   "poster": "https://images.justwatch.com/poster/8642669/s332/Krampus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8642694/s1920/Krampus.jpg",
+   "description": "Für Max sind die Weihnachtsfeiertage wenig erfreulich: Die gesamte Verwandtschaft entert das Haus, alle streiten sich, und zu essen gibt es den unsäglichen Weihnachtsbraten seiner Mutter. Wie das Fest der Liebe fühlen sich diese unangenehmen Stunden für Max nicht an. Doch dann fällt der Strom aus und in der Dunkelheit lauert noch etwas viel Schrecklicheres als die lieben Verwandten: der Krampus. Er wird angelockt durch die mangelnde Festtagsstimmung in Max‘ Elternhaus und kommt nun, um alle Ungläubigen zu bestrafen. Im Schlepptau hat er die Horrorversionen sonst so friedlicher Weihnachtsikonen. Max und seine Familie müssen nun zusammenhalten, um die grausige Sagengestalt zu vertreiben, bevor die Monster-Variante des Weihnachtsmanns jemanden fressen kann…",
+   "releaseInfo": "2015",
+   "imdbRating": 6.2,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Horor"
+   ],
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "Geklaute Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
+   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "114 min"
   }
  ]
 }

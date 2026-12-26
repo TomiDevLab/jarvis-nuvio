@@ -54,6 +54,22 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "164 min"
+  },
+  {
    "id": "tt33071426",
    "type": "movie",
    "name": "Dráma",
@@ -70,22 +86,6 @@
     "Romantický"
    ],
    "runtime": "105 min"
-  },
-  {
-   "id": "tt37803364",
-   "type": "movie",
-   "name": "Possible Love",
-   "poster": "https://images.justwatch.com/poster/347600686/s332/possible-love.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347600688/s1920/possible-love.jpg",
-   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "164 min"
   },
   {
    "id": "tt33296751",
@@ -141,21 +141,23 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt32588798",
+   "id": "tt0089800",
    "type": "movie",
-   "name": "Magická posadnutosť 2",
-   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
+   "name": "Perinbaba",
+   "poster": "https://images.justwatch.com/poster/310235803/s332/perinbaba.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
-   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
+   "background": "https://images.justwatch.com/backdrop/309323758/s1920/perinbaba.jpg",
+   "description": "Na začiatku zachráni Perinbaba malého Jakubka z rúk smrti, pretože sa jej páči, že sa nezľakol ani samotnej Zubatej. Vezme ho k sebe, aby jej pomáhal natriasať veľkú perinu, ktorou robí na Zemi sneh. Napriek šibalstvám, ktoré chlapec spôsobí, má zázračná Perinbaba Jakuba rada a pomáha mu aj po tom, ako opustí jej sídlo a vydá sa medzi ľudí, kam ho ťahá láska ku krásnej Alžbetke. Lenže kým zaľúbenci vystroja svadbu, čaká na nich ešte nejedno trápenie so zlou macochou a jej dcérou Dorou, a so smrťou, ktorá si na Jakuba neprestala brúsiť zuby...",
+   "releaseInfo": "1985",
+   "imdbRating": 7.5,
    "genres": [
+    "Akčný",
     "Komédia",
     "Fantasy",
-    "Romantický"
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "130 min"
+   "runtime": "89 min"
   },
   {
    "id": "tt0120791",
@@ -175,6 +177,23 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt32588798",
+   "type": "movie",
+   "name": "Magická posadnutosť 2",
+   "poster": "https://images.justwatch.com/poster/354342569/s332/magicka-posadnutost-2.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346194587/s1920/magicka-posadnutost-2.jpg",
+   "description": "Sandra Bullock a Nicole Kidman v pokračovaní kultovej rodinnej klasiky. Ako sestry Owensové sa vracajú, aby čelili dosiaľ najväčšej výzve. Temná rodinná kliatba ohrozuje nielen ich partnerov, ale hrozí, že definitívne pretrhne ich pokrvné puto a zničí všetko, čo milujú.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.9,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Romantický"
+   ],
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0290002",
    "type": "movie",
    "name": "Jeho foter, to je lotor!",
@@ -189,40 +208,6 @@
     "Romantický"
    ],
    "runtime": "115 min"
-  },
-  {
-   "id": "tt24950660",
-   "type": "movie",
-   "name": "Navždy s tebou?",
-   "poster": "https://images.justwatch.com/poster/333789777/s332/navzdy-s-tebou.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333789670/s1920/navzdy-s-tebou.jpg",
-   "description": "V posmrtnom živote, kde majú duše jeden týždeň na to, aby sa rozhodli, kde strávia večnosť, Joan čelí nemožnej voľbe medzi mužom, s ktorým strávila svoj život, a svojou prvou láskou, ktorá zomrela mladá a čakala na jej príchod desaťročia.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "114 min"
-  },
-  {
-   "id": "tt0372782",
-   "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "106 min"
   },
   {
    "id": "tt1951264",
@@ -260,6 +245,25 @@
     "Európsky"
    ],
    "runtime": "103 min"
+  },
+  {
+   "id": "tt0096061",
+   "type": "movie",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
+   "imdbRating": 6.9,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "101 min"
   }
  ]
 }

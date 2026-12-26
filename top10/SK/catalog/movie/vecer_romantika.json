@@ -53,23 +53,23 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt33296751",
+   "id": "tt0089800",
    "type": "movie",
-   "name": "Tuner",
-   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
+   "name": "Perinbaba",
+   "poster": "https://images.justwatch.com/poster/310235803/s332/perinbaba.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
-   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/309323758/s1920/perinbaba.jpg",
+   "description": "Na začiatku zachráni Perinbaba malého Jakubka z rúk smrti, pretože sa jej páči, že sa nezľakol ani samotnej Zubatej. Vezme ho k sebe, aby jej pomáhal natriasať veľkú perinu, ktorou robí na Zemi sneh. Napriek šibalstvám, ktoré chlapec spôsobí, má zázračná Perinbaba Jakuba rada a pomáha mu aj po tom, ako opustí jej sídlo a vydá sa medzi ľudí, kam ho ťahá láska ku krásnej Alžbetke. Lenže kým zaľúbenci vystroja svadbu, čaká na nich ešte nejedno trápenie so zlou macochou a jej dcérou Dorou, a so smrťou, ktorá si na Jakuba neprestala brúsiť zuby...",
+   "releaseInfo": "1985",
+   "imdbRating": 7.5,
    "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
+    "Akčný",
+    "Komédia",
+    "Fantasy",
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "108 min"
+   "runtime": "89 min"
   },
   {
    "id": "tt1951264",
@@ -90,22 +90,23 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt33071426",
+   "id": "tt33296751",
    "type": "movie",
-   "name": "Dráma",
-   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
+   "name": "Tuner",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/tuner.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
-   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/tuner.jpg",
+   "description": "Talentovaný ladič klavírov Niki má mimoriadne citlivý sluch, vďaka ktorému dokáže „počuť“ mechanizmus trezorov a otvárať ich. V New Yorku pracuje po boku svojho mentora Harryho Horowitza a zbližuje sa so študentkou Ruthie. Keď sa dostane pod finančný tlak, jeho neobvyklý talent začnú využívať ľudia zo zločineckého prostredia. Niki sa tak postupne zaplieta do sveta, ktorý ohrozuje jeho vzťahy aj doterajší život.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7.2,
    "genres": [
-    "Komédia",
     "Krimi",
     "Dráma",
+    "Hudobný",
+    "Thriller",
     "Romantický"
    ],
-   "runtime": "105 min"
+   "runtime": "108 min"
   },
   {
    "id": "tt0457939",
@@ -125,22 +126,41 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt24950660",
+   "id": "tt33071426",
    "type": "movie",
-   "name": "Navždy s tebou?",
-   "poster": "https://images.justwatch.com/poster/333789777/s332/navzdy-s-tebou.jpg",
+   "name": "Dráma",
+   "poster": "https://images.justwatch.com/poster/344358426/s332/drama-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333789670/s1920/navzdy-s-tebou.jpg",
-   "description": "V posmrtnom živote, kde majú duše jeden týždeň na to, aby sa rozhodli, kde strávia večnosť, Joan čelí nemožnej voľbe medzi mužom, s ktorým strávila svoj život, a svojou prvou láskou, ktorá zomrela mladá a čakala na jej príchod desaťročia.",
-   "releaseInfo": "2025",
+   "background": "https://images.justwatch.com/backdrop/344049530/s1920/drama-2026.jpg",
+   "description": "Sú strašne zamilovaní a nemôžu sa dočkať dňa, kedy sa vezmú. Prípravy na svadbu vrcholia a oni sú šťastní ako nikdy predtým. A potom príde ten nešťastný večer, kedy sa začne rozoberať minulosť. Nasledujúce ráno je všetko úplne inak...  Zendaya a Robert Pattinson, charizmatická dvojica hereckých hviezd v romantickej komédii od štúdia A24 s netradičným názvom sľubuje skvelý divácky zážitok.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0096061",
+   "type": "movie",
+   "name": "Strašidelné Vianoce",
+   "poster": "https://images.justwatch.com/poster/57711426/s332/scrooged.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/308599456/s1920/scrooged.jpg",
+   "description": "Bezohľadný riaditeľ televíznej stanice stretne duchov minulých, súčasných a budúcich Vianoc.",
+   "releaseInfo": "1988",
    "imdbRating": 6.9,
    "genres": [
     "Komédia",
     "Dráma",
     "Fantasy",
-    "Romantický"
+    "Romantický",
+    "Európsky"
    ],
-   "runtime": "114 min"
+   "runtime": "101 min"
   },
   {
    "id": "tt0120791",
@@ -158,22 +178,6 @@
     "Romantický"
    ],
    "runtime": "104 min"
-  },
-  {
-   "id": "tt0290002",
-   "type": "movie",
-   "name": "Jeho foter, to je lotor!",
-   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
-   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
-   "releaseInfo": "2004",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "115 min"
   },
   {
    "id": "tt8623904",
@@ -195,6 +199,22 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0290002",
+   "type": "movie",
+   "name": "Jeho foter, to je lotor!",
+   "poster": "https://images.justwatch.com/poster/293933912/s332/jeho-foter-to-je-lotor.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300465389/s1920/jeho-foter-to-je-lotor.jpg",
+   "description": "Pam rozhodla predstaviť Grega svojmu otcovi, konzervatívnemu a akurátnemu Jackovi, bývalému agentovi CIA, ktorý si pre svoju dcéru predstavoval onakvejšieho nápadníka. Počas víkendovej návštevy sa totiž Gregovi, ktorý je doslova magnetom na všetky možné trapasy. Lenže budúci svokor, vôbec nemá záujem, aby sa do ich rodinného klanu Greg Yebal priženil. Z druhej strany chce vyhovieť svojej dcére, a preto prejaví záujem o zoznámenie sa s rodičmi budúceho zaťa. Cez víkend teda všetci nastúpia do luxusného Jackovho autokaru a odídu na ostrov k rodičom Grega, nekonvenčným bývalým hipíkom Berniemu a Rozalin. Obe rodiny strávia spolu 48 hodín, aby sa lepšie spoznali. Víkend sa začína celkom dobre, ale všetko ide hladko len do chvíle, kým Jack zistí, že Berniec je síce právnik, ale už dlho sa svojej profesii nevenuje.",
+   "releaseInfo": "2004",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "115 min"
+  },
+  {
    "id": "tt32588798",
    "type": "movie",
    "name": "Magická posadnutosť 2",
@@ -210,22 +230,6 @@
     "Romantický"
    ],
    "runtime": "130 min"
-  },
-  {
-   "id": "tt0372782",
-   "type": "movie",
-   "name": "A Good Lawyer's Wife",
-   "poster": "https://images.justwatch.com/poster/305938767/s332/a-good-lawyers-wife.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342172129/s1920/a-good-lawyers-wife.jpg",
-   "description": "A woman, married and with a child but becoming increasingly distant from her husband who is already cheating on her, reluctantly enters a secret relationship with her neighbor, a teenage boy.",
-   "releaseInfo": "2003",
-   "imdbRating": 6,
-   "genres": [
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "106 min"
   },
   {
    "id": "tt39316936",

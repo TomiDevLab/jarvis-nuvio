@@ -125,6 +125,23 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
    "id": "tt27165187",
    "type": "movie",
    "name": "The End of Oak Street",
@@ -244,22 +261,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt39219651",
-   "type": "movie",
-   "name": "12 Dates bis Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356938984/s332/12-dates-bis-weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356702396/s1920/12-dates-bis-weihnachten.jpg",
-   "description": "Christina Walker, eine erfolgreiche Ladenbesitzerin, die ihre Energie, auf Kosten ihres Liebeslebens, voll und ganz ihrer Karriere gewidmet hat, absolviert in den zwölf Wochen vor Weihnachten zwölf Dates, in der Hoffnung, den Richtigen zu finden.",
-   "releaseInfo": "2026",
-   "imdbRating": 5,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "96 min"
   }
  ]
 }

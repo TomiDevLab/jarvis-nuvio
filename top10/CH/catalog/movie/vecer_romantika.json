@@ -36,6 +36,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0414387",
+   "type": "movie",
+   "name": "Stolz und Vorurteil",
+   "poster": "https://images.justwatch.com/poster/173895586/s332/Stolz-und-Vorurteil.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322907335/s1920/Stolz-und-Vorurteil.jpg",
+   "description": "Im ländlichen England des frühen 19. Jahrhunderts warten die fünf wohlgeratenen Töchter der britischen Großbürgerfamilie Bennet darauf, dass ein respektabler Herr um ihre Hand anhält. So jedenfalls sind die Spekulationen von Mutter Bennet, die ihre Töchter ohne Rücksicht auf Verluste unter die Haube zu bringen gedenkt. Dabei hat sie jedoch nicht mit dem Eigensinn von Elizabeth, der Zweitältesten, gerechnet, die sich partout nicht für den wohlhabenden Mr. Darcy begeistern will.",
+   "releaseInfo": "2005",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "128 min"
+  },
+  {
    "id": "tt1951264",
    "type": "movie",
    "name": "Die Tribute von Panem - Catching Fire",
@@ -71,25 +87,6 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt33296751",
-   "type": "movie",
-   "name": "The Piano Tuner",
-   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
-   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Hudobný",
-    "Thriller",
-    "Romantický"
-   ],
-   "runtime": "108 min"
-  },
-  {
    "id": "tt3799694",
    "type": "movie",
    "name": "The Nice Guys",
@@ -108,6 +105,25 @@
     "Romantický"
    ],
    "runtime": "116 min"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "The Piano Tuner",
+   "poster": "https://images.justwatch.com/poster/345841134/s332/the-piano-tuner-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348780863/s1920/the-piano-tuner-2026.jpg",
+   "description": "Die überaus sensiblen Fähigkeiten eines hoch talentierten Klavierstimmers lassen ihn eine unerwartete Begabung zum Knacken von Tresoren entdecken – was sein Leben total auf den Kopf stellt. Mit seinem Spielfilmdebüt eröffnet uns Daniel Roher, der Oscar©-prämierte Regisseur von »Nawalny«, eine Welt voller ungeahnter Möglichkeiten in einem sehr speziellen Beruf und lässst uns das Talent des aufstrebenden Stars Leo Woodall entdecken, an der Seite seines Mentors – verkörpert von niemand Geringerem als Dustin Hoffman.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Hudobný",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "108 min"
   },
   {
    "id": "tt33071426",
@@ -161,106 +177,6 @@
     "Romantický"
    ],
    "runtime": "86 min"
-  },
-  {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "poster": "https://images.justwatch.com/poster/357372608/s332/guarding-stars.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355537019/s1920/guarding-stars.jpg",
-   "description": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.1,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt0071359",
-   "type": "movie",
-   "name": "Unmoralische Geschichten",
-   "poster": "https://images.justwatch.com/poster/103596067/s332/Unmoralische-Geschichten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240463075/s1920/Unmoralische-Geschichten.jpg",
-   "description": "Unmoralische Geschichten ist in vier einzelne Kurzgeschichten über eine bestimmte tabuisierte sexuelle Praxis unterteilt, die in keinem direkten Zusammenhang zu einander stehen. Alle vier spielen in einem anderen Jahrhundert: La Mareé (1974), Thérèse Philosophe (1890), Erzsébet Báthory (1610) und Lucrezia Borgia (1498).",
-   "releaseInfo": "1974",
-   "imdbRating": 5.6,
-   "genres": [
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt39316936",
-   "type": "movie",
-   "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
-   "poster": "https://images.justwatch.com/poster/356845970/s332/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358567341/s1920/clashing-through-the-snow-ein-weihnachts-roadtrip.jpg",
-   "description": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.7,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Practical Magic 2 - Zauberhafte Schwestern",
-   "poster": "https://images.justwatch.com/poster/355416855/s332/practical-magic-2-zauberhafte-schwestern.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346194587/s1920/practical-magic-2-zauberhafte-schwestern.jpg",
-   "description": "Eine Hexenfamilie aus mehreren Generationen, die jahrhundertelang dazu verdammt war, lieblos zu sein, versucht, den Zauber zu brechen, indem sie sich dunklen Geheimnissen stellt und füreinander Opfer bringt.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.9,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "130 min"
-  },
-  {
-   "id": "tt34691287",
-   "type": "movie",
-   "name": "In a Holidaze",
-   "poster": "https://images.justwatch.com/poster/358547208/s332/in-a-holidaze.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355267159/s1920/in-a-holidaze.jpg",
-   "description": "Mae verbringt das letzte gemeinsame Weihnachtsfest ihrer frisch getrennten Eltern in einer Berghütte in Utah, bevor diese verkauft werden soll. Nach einem peinlichen Kuss mit Theo vor den Augen ihres heimlichen Schwarms Andrew gerät sie nach einem Unfall in eine Zeitschleife und erlebt denselben Urlaub immer wieder, bis sie herausfindet, was sie wirklich glücklich macht.",
-   "releaseInfo": "2026",
-   "imdbRating": 5.6,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Romantický"
-   ],
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt39219651",
-   "type": "movie",
-   "name": "12 Dates bis Weihnachten",
-   "poster": "https://images.justwatch.com/poster/356938984/s332/12-dates-bis-weihnachten.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356702396/s1920/12-dates-bis-weihnachten.jpg",
-   "description": "Christina Walker, eine erfolgreiche Ladenbesitzerin, die ihre Energie, auf Kosten ihres Liebeslebens, voll und ganz ihrer Karriere gewidmet hat, absolviert in den zwölf Wochen vor Weihnachten zwölf Dates, in der Hoffnung, den Richtigen zu finden.",
-   "releaseInfo": "2026",
-   "imdbRating": 5,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "96 min"
   }
  ]
 }

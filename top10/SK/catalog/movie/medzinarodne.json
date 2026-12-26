@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "Vianočné prázdniny",
+   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
+   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
+   "releaseInfo": "1989",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0457939",
    "type": "movie",
    "name": "Prázdniny",
@@ -16,22 +32,6 @@
     "Európsky"
    ],
    "runtime": "136 min"
-  },
-  {
-   "id": "tt0097958",
-   "type": "movie",
-   "name": "Vianočné prázdniny",
-   "poster": "https://images.justwatch.com/poster/302051468/s332/vianocne-prazdniny.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/257961935/s1920/vianocne-prazdniny.jpg",
-   "description": "Clark Griswold chce zažiť Vianoce, po ktorých už dlho túži. Vyrúbať si vlastný stromček, zísť sa s celou rodinou pri stole. Ostatní z toho nie sú moc nadšení, ale pomáhajú. Vyrúbe asi päťmetrový strom, ktorý im následne zlikviduje časť domu. Dorazili aj babičky a dedkovia a všetci sa usilovne snažia vytvoriť šťastnú vianočnú atmosféru. Nič sa ale nedarí tak, ako si Clark predstavuje, malér stíha malér.",
-   "releaseInfo": "1989",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Európsky"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt0070832",
@@ -106,26 +106,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt1067106",
-   "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt2872732",
    "type": "movie",
    "name": "Lucy",
@@ -142,6 +122,42 @@
     "Európsky"
    ],
    "runtime": "89 min"
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
+   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0167331",
+   "type": "movie",
+   "name": "Cosy Dens",
+   "poster": "https://images.justwatch.com/poster/315992727/s332/pelisky.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344572403/s1920/pelisky.jpg",
+   "description": "Koniec 60-tych rokov, pražská štvrť staré Košíře. V jednej dvojposchodovej vile tu žijú dve rodiny – Šebkovci a Krausovci. Príjemný film zaľudnený osobitými postavami, s humorom o rodinách, rodičoch, deťoch, rodinných trapasoch, bolestiach a bremenách, ale aj o dobe, v ktorej sa neroztápali len umelohmotné lyžičky v káve...",
+   "releaseInfo": "1999",
+   "imdbRating": 8.1,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "121 min"
   },
   {
    "id": "tt0018192",
@@ -162,21 +178,23 @@
    "runtime": "332 min"
   },
   {
-   "id": "tt1186367",
+   "id": "tt0089800",
    "type": "movie",
-   "name": "Nindža zabijak",
-   "poster": "https://images.justwatch.com/poster/259216524/s332/nindza-zabijak.jpg",
+   "name": "Perinbaba",
+   "poster": "https://images.justwatch.com/poster/310235803/s332/perinbaba.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339008039/s1920/nindza-zabijak.jpg",
-   "description": "Raizo je jedným z najnebezpečnejších svetových zabijakov a ako dieťa unesený a vychovaný klanom Ozunu. V momente, keď je jeho priateľ popravený samotným klanom, Raizo utečie do neznáma. Neskôr sa však hľadajúci pomstu znovu objaví. Medzitým agentka Mika Coretti, vyšetrujúca platby vedúce k politickým vraždám, zistí ich spojitosť s klanom Ozunu. Neuposlúchne svojho nadriadeného Ryana Maslowa a nahliadne do utajených spisov agentúry aby zistila viac. Klan sa dozvie o vyšetrovaní ale pri pokuse o jej vraždu sa objaví Raizo a zachráni ju. Ukrytí v Európe musia obaja vymyslieť plán ako klan Ozunu zničiť.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.3,
+   "background": "https://images.justwatch.com/backdrop/309323758/s1920/perinbaba.jpg",
+   "description": "Na začiatku zachráni Perinbaba malého Jakubka z rúk smrti, pretože sa jej páči, že sa nezľakol ani samotnej Zubatej. Vezme ho k sebe, aby jej pomáhal natriasať veľkú perinu, ktorou robí na Zemi sneh. Napriek šibalstvám, ktoré chlapec spôsobí, má zázračná Perinbaba Jakuba rada a pomáha mu aj po tom, ako opustí jej sídlo a vydá sa medzi ľudí, kam ho ťahá láska ku krásnej Alžbetke. Lenže kým zaľúbenci vystroja svadbu, čaká na nich ešte nejedno trápenie so zlou macochou a jej dcérou Dorou, a so smrťou, ktorá si na Jakuba neprestala brúsiť zuby...",
+   "releaseInfo": "1985",
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
-    "Thriller",
+    "Komédia",
+    "Fantasy",
+    "Romantický",
     "Európsky"
    ],
-   "runtime": "99 min"
+   "runtime": "89 min"
   },
   {
    "id": "tt1951266",
@@ -216,41 +234,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt4729430",
-   "type": "movie",
-   "name": "Klaus",
-   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
-   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt0172493",
-   "type": "movie",
-   "name": "Narušenie",
-   "poster": "https://images.justwatch.com/poster/175559311/s332/girl-interrupted.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/10990207/s1920/girl-interrupted.jpg",
-   "description": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
-   "releaseInfo": "1999",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Európsky"
-   ],
-   "runtime": "127 min"
-  },
-  {
    "id": "tt0096061",
    "type": "movie",
    "name": "Strašidelné Vianoce",
@@ -268,6 +251,26 @@
     "Európsky"
    ],
    "runtime": "101 min"
+  },
+  {
+   "id": "tt1067106",
+   "type": "movie",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "96 min"
   }
  ]
 }

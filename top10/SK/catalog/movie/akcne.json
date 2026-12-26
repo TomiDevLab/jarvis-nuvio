@@ -54,6 +54,22 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Thriller"
+   ],
+   "runtime": "132 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -69,56 +85,6 @@
     "Thriller"
    ],
    "runtime": "102 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt1392170",
-   "type": "movie",
-   "name": "Hry o život",
-   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
-   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
-   "releaseInfo": "2012",
-   "imdbRating": 7.2,
-   "genres": [
-    "Akčný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "142 min"
-  },
-  {
-   "id": "tt0095016",
-   "type": "movie",
-   "name": "Smrtonosná pasca",
-   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
-   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
-   "releaseInfo": "1988",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Thriller"
-   ],
-   "runtime": "132 min"
   },
   {
    "id": "tt18270542",
@@ -142,20 +108,21 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt37593192",
+   "id": "tt35538033",
    "type": "movie",
-   "name": "Zlý deň",
-   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/354637476/s332/resident-evil-2026.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
-   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Vizionársky tvorca Zach Cregger prináša celkom nové desivé spracovanie hororovej značky Resident Evil. V príbehu inšpirovanom kultovou videohrou sledujeme Bryana, kuriéra so zdravotníckym materiálom, ktorý sa nevedomky ocitá v akčnom a neutíchajúcom boji o prežitie. Jediná osudná, hrôzostrašná noc sa pred jeho očami mení na totálny chaos.",
    "releaseInfo": "2026",
-   "imdbRating": 5.7,
+   "imdbRating": 7.4,
    "genres": [
     "Akčný",
-    "Komédia"
+    "Horor",
+    "Sci-Fi"
    ],
-   "runtime": "103 min"
+   "runtime": "94 min"
   },
   {
    "id": "tt15239678",
@@ -173,6 +140,58 @@
     "Sci-Fi"
    ],
    "runtime": "167 min"
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Zlý deň",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/bad-day-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/349103702/s1920/bad-day-2026.jpg",
+   "description": "V jeden z najhorších a najdivokejších dní svojho života sa slobodná matka Joy snaží dodržať jeden malý sľub daný svojej dcére.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.7,
+   "genres": [
+    "Akčný",
+    "Komédia"
+   ],
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt1392170",
+   "type": "movie",
+   "name": "Hry o život",
+   "poster": "https://images.justwatch.com/poster/295176450/s332/hry-o-zivot.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/335162041/s1920/hry-o-zivot.jpg",
+   "description": "V temnej, hoci nie príliš vzdialenej budúcnosti, sa na troskách Severnej Ameriky rozkladá krajina Panem s hlavným mestom Kapitolom a dvanástimi obvodmi. Každý rok sa tu konajú HRY O ŽIVOT, ktorých sa zúčastňujú mladí ľudia vylosovaní v lotérii – 1 chlapec a 1 dievča z každého obvodu. Táto televízna reality show, vysielaná po celej krajine, predstavuje zvrátenú zábavu pre obyvateľov a najmä slúži ako demonštrácia krutej nadvlády Kapitolu nad obvodmi. 24 účastníkov je nútených likvidovať súperov v snahe zachrániť si vlastný život a všetci občania sú povinní to sledovať. Šestnásťročná Katniss chce zachrániť svoju malú sestru, ktorá bola vylosovaná a ponúkne svoju účasť dobrovoľne. Môže uspieť v súboji so silnejšími protivníkmi, ktorých na toto trénovali celý život? Bude schopná zlikvidovať chlapca z jej obvodu, ktorý jej v minulosti pomohol?",
+   "releaseInfo": "2012",
+   "imdbRating": 7.2,
+   "genres": [
+    "Akčný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.justwatch.com/poster/356577653/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "141 min"
   },
   {
    "id": "tt12003946",
@@ -211,39 +230,21 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt36408401",
+   "id": "tt15047880",
    "type": "movie",
-   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "https://images.justwatch.com/poster/356577653/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "name": "Deň odhalenia",
+   "poster": "https://images.justwatch.com/poster/345861508/s332/den-odhalenia.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
-   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "background": "https://images.justwatch.com/backdrop/340235595/s1920/den-odhalenia.jpg",
+   "description": "Deň odhalenia má byť dňom, keď sa ľudstvo konečne dozvie pravdu. O čom? To zatiaľ tuší len zopár jedincov, medzi nimi aj dátový analytik Daniel, ktorý má byť tým, kto všetko zverejní. V ceste mu však stojí tím ľudí, ktorí sa nezastavia pred ničím.  Ich poslaním je tomuto úniku informácií zabrániť – za každú cenu. Majú na to celý rad dobrých aj zlých dôvodov. Medzi tie lepšie patrí fakt, že odhalenie pravdy by mohlo úplne rozvrátiť svetový poriadok a spôsobiť nenapraviteľné škody. Okrem Daniela sa do hľadáčika prenasledovateľov pod vedením Noaha Scanlona dostane aj Margaret, moderátorka počasia z malej lokálnej televízie. To, čo diváci pôvodne považovali za nervové zrútenie v priamom prenose, je však v skutočnosti… Nie, viac prezradiť nemôžeme. Deň odhalenia ešte nenastal.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 6.3,
    "genres": [
     "Akčný",
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "141 min"
-  },
-  {
-   "id": "tt10545296",
-   "type": "movie",
-   "name": "Hry o život: Balada o hadoch a vtáčatkách",
-   "poster": "https://images.justwatch.com/poster/308618396/s332/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305251909/s1920/hry-o-zivot-balada-o-hadoch-a-vtacatkach.jpg",
-   "description": "Začínajú desiate Hry o život. Osemnásťročný Coriolanus Snow čaká len na to, ako v nich zahviezdi. Tento rok bude mentorom jedného z vyvolených. Tvrdo drel, aby dokázal naplno využiť svoj šarm, vedomosti a zručnosti a doviesť svojho vyvoleného k víťazstvu. Lenže šťastena mu nepraje. Jeho vyvolenou je dievčina z chudobného dvanásteho obvodu, tej najväčšej spodiny v celom Paneme. V aréne to bude súboj na život a na smrť. Mimo arény sa v Coriolanovi však prebúdzajú city... a tak sa musí rozhodnúť, či bude dodržiavať pravidlá, aj keď mu jeho pud sebazáchovy radí niečo úplne iné. Boj o prežitie nakoniec odhalí, kto je nevinné vtáča a kto je had, čakajúci na svoju príležitosť zaútočiť.",
-   "releaseInfo": "2023",
-   "imdbRating": 6.6,
-   "genres": [
-    "Akčný",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "157 min"
+   "runtime": "146 min"
   },
   {
    "id": "tt1856101",

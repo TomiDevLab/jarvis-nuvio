@@ -24,7 +24,7 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/avengers-the-kang-dynasty.jpg",
    "description": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Thriller",
@@ -119,6 +119,23 @@
    "runtime": "94 min"
   },
   {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Igazából szerelem",
+   "poster": "https://images.justwatch.com/poster/304801674/s332/igazabol-szerelem.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8722109/s1920/igazabol-szerelem.jpg",
+   "description": "A történet mozgatórugója a szerelem, legyen az első látásra, vagy éppen beteljesületlen, rangra, életkorra és családi állapotra való tekintet nélkül. Megérinti az agglegény miniszterelnököt, az anya nélkül maradt iskolásfiút, a korosodó, kiégett rocksztárt, és nem kerüli el a szerelmében csalódott, összetört szívű írót sem. Londoni életek és szerelmek találkoznak össze és bontakoznak ki. Szenteste romantikus, fergeteges és keserédes következményekkel, mindenki számára, aki elég szerencsés (vagy szerencsétlen) ahhoz, hogy a szerelem bűvöletébe essen.",
+   "releaseInfo": "2003",
+   "imdbRating": 7.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "135 min"
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "Zsákos",
@@ -138,38 +155,21 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt7526136",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "A vadon szíve",
-   "poster": "https://images.justwatch.com/poster/354939808/s332/a-vadon-szive.jpg",
+   "name": "Dűne",
+   "poster": "https://images.justwatch.com/poster/258352170/s332/dune-2021.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/a-vadon-szive.jpg",
-   "description": "Egy volt különleges műveleti katona és nyugdíjazott harci kutyája az életben maradásért küzd, miután katasztrofális repülőgép-szerencsétlenséget szenvednek az alaszkai vadon kegyetlen mélyén. A párosnak a zord terepen kell visszatalálnia a civilizációba, miközben megküzdenek az elemekkel és saját belső démonaikkal is.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/176313583/s1920/dune-2021.jpg",
+   "description": "A távoli jövőben, a bolygóközi királyságok korában járunk. A királyságok az Arrakis bolygó feletti uralomért harcolnak, de a naprendszereken átívelő cselszövések, háborúk és politikai manőverek közepette van egy ember, aki talán békét hozhat az univerzumnak. De ehhez harcolnia kell.",
+   "releaseInfo": "2021",
+   "imdbRating": 8,
    "genres": [
     "Akčný",
     "Dráma",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0314331",
-   "type": "movie",
-   "name": "Igazából szerelem",
-   "poster": "https://images.justwatch.com/poster/304801674/s332/igazabol-szerelem.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8722109/s1920/igazabol-szerelem.jpg",
-   "description": "A történet mozgatórugója a szerelem, legyen az első látásra, vagy éppen beteljesületlen, rangra, életkorra és családi állapotra való tekintet nélkül. Megérinti az agglegény miniszterelnököt, az anya nélkül maradt iskolásfiút, a korosodó, kiégett rocksztárt, és nem kerüli el a szerelmében csalódott, összetört szívű írót sem. Londoni életek és szerelmek találkoznak össze és bontakoznak ki. Szenteste romantikus, fergeteges és keserédes következményekkel, mindenki számára, aki elég szerencsés (vagy szerencsétlen) ahhoz, hogy a szerelem bűvöletébe essen.",
-   "releaseInfo": "2003",
-   "imdbRating": 7.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "135 min"
+   "runtime": "155 min"
   }
  ]
 }

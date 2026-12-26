@@ -64,51 +64,19 @@
    "runtime": "83 min"
   },
   {
-   "id": "tt5618318",
+   "id": "tt13654780",
    "type": "movie",
-   "name": "Fiddlin'",
-   "poster": "https://images.justwatch.com/poster/141868813/s332/fiddlin.jpg",
+   "name": "The Last Tourist",
+   "poster": "https://images.justwatch.com/poster/266784496/s332/the-last-tourist.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/153881058/s1920/fiddlin.jpg",
-   "description": "Fiddlin' ist ein Dokumentarfilm aus dem Jahr 2019, der die Welt der Old-Time-Musik und des Bluegrass in den Appalachen erkundet. Der Film bietet einen intimen Einblick in die Gemeinschaften, die diese Musiktraditionen am Leben erhalten, und zeigt talentierte Musiker, die ihre Leidenschaft und ihr Können teilen.",
-   "releaseInfo": "2019",
-   "imdbRating": 8,
-   "genres": [
-    "Dokumentárny",
-    "Hudobný"
-   ],
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt39453404",
-   "type": "movie",
-   "name": "Schumacher ’94 – Die Geburt einer Legende",
-   "poster": "https://images.justwatch.com/poster/355161511/s332/schumacher-94-die-geburt-einer-legende.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354130411/s1920/schumacher-94-die-geburt-einer-legende.jpg",
-   "description": "1994 wird Michael Schumacher zum ersten Mal Formel-1-Weltmeister. Doch zwischen seinem Auftakt-Sieg in Brasilien und dem Titelgewinn in Australien liegt eine der dramatischsten Saisons der Rennsport-Geschichte. Der erst 25-jährige Michael und seine Freundin und spätere Ehefrau Corinna erleben grandiose Siege, Manipulationsvorwürfe und einschneidende Ereignisse wie die tödlichen Unfälle von Ayrton Senna und Roland Ratzenberger. Mitten in der Saison drohen sie plötzlich alles zu verlieren. Gleichzeitig erfasst eine regelrechte „Schumi Mania“ Deutschland.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
-   "genres": [
-    "Dokumentárny",
-    "Športový"
-   ],
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt43509005",
-   "type": "movie",
-   "name": "Was haben wir gelacht",
-   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
-   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/300683888/s1920/the-last-tourist.jpg",
+   "description": "Die Tourismusbranche steht am Scheideweg. Von karibischen Stränden bis hin zu abgelegenen Dörfern in Kenia enthüllen vergessene Stimmen die wahren Bedingungen und Konsequenzen einer der größten Industrien der Welt. Die Rolle des modernen Touristen steht auf dem Prüfstand.\r\n",
+   "releaseInfo": "2022",
+   "imdbRating": 7,
    "genres": [
     "Dokumentárny"
    ],
-   "runtime": "96 min"
+   "runtime": "100 min"
   },
   {
    "id": "tt38192494",
@@ -131,6 +99,71 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt39453404",
+   "type": "movie",
+   "name": "Schumacher ’94 – Die Geburt einer Legende",
+   "poster": "https://images.justwatch.com/poster/355161511/s332/schumacher-94-die-geburt-einer-legende.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354130411/s1920/schumacher-94-die-geburt-einer-legende.jpg",
+   "description": "1994 wird Michael Schumacher zum ersten Mal Formel-1-Weltmeister. Doch zwischen seinem Auftakt-Sieg in Brasilien und dem Titelgewinn in Australien liegt eine der dramatischsten Saisons der Rennsport-Geschichte. Der erst 25-jährige Michael und seine Freundin und spätere Ehefrau Corinna erleben grandiose Siege, Manipulationsvorwürfe und einschneidende Ereignisse wie die tödlichen Unfälle von Ayrton Senna und Roland Ratzenberger. Mitten in der Saison drohen sie plötzlich alles zu verlieren. Gleichzeitig erfasst eine regelrechte „Schumi Mania“ Deutschland.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny",
+    "Športový"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt5618318",
+   "type": "movie",
+   "name": "Fiddlin'",
+   "poster": "https://images.justwatch.com/poster/141868813/s332/fiddlin.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/153881058/s1920/fiddlin.jpg",
+   "description": "Fiddlin' ist ein Dokumentarfilm aus dem Jahr 2019, der die Welt der Old-Time-Musik und des Bluegrass in den Appalachen erkundet. Der Film bietet einen intimen Einblick in die Gemeinschaften, die diese Musiktraditionen am Leben erhalten, und zeigt talentierte Musiker, die ihre Leidenschaft und ihr Können teilen.",
+   "releaseInfo": "2019",
+   "imdbRating": 8,
+   "genres": [
+    "Dokumentárny",
+    "Hudobný"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt31723358",
+   "type": "movie",
+   "name": "Sag mir, was du willst",
+   "poster": "https://images.justwatch.com/poster/343976222/s332/pideme-lo-que-quieras.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/322293658/s1920/pideme-lo-que-quieras.jpg",
+   "description": "Sie ist jung, ehrgeizig und hat ihr Leben fest im Griff – bis sie eines Tages mit einem charmanten Geschäftsmann im Aufzug steckenbleibt. Er ist nicht nur attraktiv und reich, sondern auch ihr neuer Vorgesetzter. Zwischen ihnen entfacht sofort ein unwiderstehliches Knistern. Was als sinnliches Abenteuer beginnt, führt sie schon bald in eine Welt, in der keine Grenzen zu existieren scheinen. Doch je tiefer sie in diese betörende Sphäre eintaucht, desto riskanter wird das Spiel. Die leidenschaftliche Beziehung droht schließlich nicht nur ihren Ruf zu ruinieren, sondern auch ihr bisher geordnetes Leben völlig aus der Bahn zu werfen.",
+   "releaseInfo": "2024",
+   "imdbRating": 4.1,
+   "genres": [
+    "Dokumentárny",
+    "Dráma",
+    "Thriller",
+    "Romantický"
+   ],
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt43509005",
+   "type": "movie",
+   "name": "Was haben wir gelacht",
+   "poster": "https://images.justwatch.com/poster/346524464/s332/was-haben-wir-gelacht.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347237558/s1920/was-haben-wir-gelacht.jpg",
+   "description": "WAS HABEN WIR GELACHT erzählt die Geschichte des Unterhaltungsfernsehens der 90er Jahre erstmals aus Frauenperspektive. Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Gaby Köster und Esther Schweins blicken zurück auf ihr Werk und eine Zeit, in der Frauen im Fernsehen vor allem Beiwerk waren, als Pointen dienten und weiblicher Humor als Quotenkiller galt. Eine ganze Generation wurde so vor allem durch männliche Unterhalter sozialisiert – durch „Wetten, dass…?”, die „Harald Schmidt Show” und später “TV total”. Wie hat uns diese Zeit geprägt? Und was hat Witzigsein mit Macht und Gleichberechtigung zu tun? Dieser Film ist eine Zeitreise zurück zu den Lachern der 90er. ‘Was haben wir gelacht’ – oder vielleicht auch nicht?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.2,
+   "genres": [
+    "Dokumentárny"
+   ],
+   "runtime": "96 min"
+  },
+  {
    "id": "tt12361974",
    "type": "movie",
    "name": "Zack Snyders Justice League",
@@ -149,7 +182,27 @@
    "runtime": "242 min"
   },
   {
-   "id": "tt1869414",
+   "id": "tt0250223",
+   "type": "movie",
+   "name": "Asterix & Obelix - Mission Kleopatra",
+   "poster": "https://images.justwatch.com/poster/116345066/s332/Asterix-und-Obelix-Mission-Kleopatra.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8900842/s1920/Asterix-und-Obelix-Mission-Kleopatra.jpg",
+   "description": "In kürzester Zeit soll der Chaos-Architekt Numerobis seiner launischen und spitznasigen Königin einen prächtigen Palast bauen. Sollte es ihm nicht gelingen, so wird ihn Kleopatra den Krokodilen zum Fraß vorgewerfen. Der Verzweiflung nahe wendet sich Numberobis an den gallischen Druiden Miraculix. Mit dem geheimnisvollen Zaubertrank gestärkt, reisen Asterix, Obelix und Miraculix samt Hündchen Idefix kurz darauf nach Ägypten, um Numberobis zu helfen. Die Bauarbeiten werden jedoch von dem hinterhältigen Pyradonis behindert, und die Freunde müssen - um die Lieferung neuer Steine zu sichern - ins Innere des Landes reisen. So erfahren wir endlich auch, weshalb die Sphinx heute keine Nase mehr hat und wie gefährlich ein Besuch der Pyramiden sein kann. Schließlich kommt der Bau mit Hilfe von Miraculix' Zaubertrank doch noch rasch voran. Bis zu dem Moment, als Cäsar die Sabotage der Bauarbeiten selbst in die Hand nimmt...",
+   "releaseInfo": "2002",
+   "imdbRating": 6.7,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dokumentárny",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0486576",
    "type": "movie",
    "name": "Fantastic Four - Rise of the Silver Surfer",
    "poster": "https://images.justwatch.com/poster/104622233/s332/Fantastic-Four-Rise-of-the-Silver-Surfer.jpg",
@@ -167,53 +220,23 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt1152758",
+   "id": "tt3727202",
    "type": "movie",
-   "name": "Dear Zachary: A Letter to a Son About His Father",
-   "poster": "https://images.justwatch.com/poster/301815531/s332/Dear-Zachary-A-Letter-to-a-Son-About-His-Father.jpg",
+   "name": "Der Sturm - Life on the Line",
+   "poster": "https://images.justwatch.com/poster/206292954/s332/Der-Sturm-Life-on-the-Line.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334260732/s1920/Dear-Zachary-A-Letter-to-a-Son-About-His-Father.jpg",
-   "description": "Im Jahr 2001 wird Andrew Bagby, ein Assistenzarzt, kurz nach der Trennung von seiner Freundin ermordet. Als sie kurz darauf ihre Schwangerschaft bekannt gibt, beginnt einer von Andrews vielen engen Freunden, Kurt Kuenne, mit diesem Film – ein Geschenk für das Kind.\n",
-   "releaseInfo": "2008",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/10102423/s1920/Der-Sturm-Life-on-the-Line.jpg",
+   "description": "Als „Linemen“ geht Beau einem der gefährlichsten Berufe der Welt nach. Das wird ihm mit dem tragischen Tod seines jüngeren Bruders und dessen Frau einmal mehr vor Augen geführt. Seither lebt seine Nichte Bailey bei ihm. Wenn er sich nicht um ihre Erziehung kümmert, errichtet er im Arbeitsalltag noch immer Starkstrommasten und repariert die Leitungen. So hilft er dabei, das Stromnetz für das ganze Land am Laufen zu halten. Als Jahre später Baileys Freund Duncan auch in den Dienst als „Linemen“ treten will, ist Beau alles andere als erfreut über das Vorhaben. Doch er muss seine Skepisis gegenüber den Burschen – und auch seiner Mutter – erst einmal beiseitelegen, als sich ein Jahrhundertsturm ankündigt. Beau und Duncan müssen zusammenarbeiten, um die Stromversorgung aufrecht zu erhalten, denn ohne die Elektrizität stehen viele Menschenleben auf dem Spiel.",
+   "releaseInfo": "2016",
+   "imdbRating": 7.2,
    "genres": [
-    "Krimi",
+    "Akčný",
     "Dokumentárny",
-    "Dráma"
+    "Dráma",
+    "Thriller",
+    "Európsky"
    ],
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt5773986",
-   "type": "movie",
-   "name": "Studio 54 - Die legendärste Disco aller Zeiten",
-   "poster": "https://images.justwatch.com/poster/100830927/s332/Studio-54-The-Documentary.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347840978/s1920/Studio-54-The-Documentary.jpg",
-   "description": "Ende der 1970er Jahre wurde ein Nachtclub zum Paradies für Hedonismus und Toleranz, Glitzer und Glamour. Noch heute gilt das STUDIO 54 als Symbol für eine Zeit voller wilder Partys, Drogen und Sex. Zum ersten Mal erzählt einer der beiden Gründer, wie der größte Nachtclub der Welt erschaffen wurde.",
-   "releaseInfo": "2018",
-   "imdbRating": 7,
-   "genres": [
-    "Dokumentárny",
-    "Historický",
-    "Hudobný"
-   ],
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt30843675",
-   "type": "movie",
-   "name": "DIG! XX",
-   "poster": "https://images.justwatch.com/poster/337549327/s332/dig-xx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331825730/s1920/dig-xx.jpg",
-   "description": "Zwei Rockbands, The Dandy Warhols und The Brian Jonestown Massacre, begegnen Ruhm, Freundschaft und erbitterter Rivalität auf einer rauen Reise durch die Musikindustrie. Der Schnitt zum 20-jährigen Jubiläum bietet frisches Filmmaterial und neue Perspektiven.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "146 min"
+   "runtime": "97 min"
   }
  ]
 }

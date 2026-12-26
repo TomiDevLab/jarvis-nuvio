@@ -36,24 +36,6 @@
    "runtime": "150 min"
   },
   {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
-   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
-  },
-  {
    "id": "tt36408401",
    "type": "movie",
    "name": "The Further Mis-Adventures of Cliff Booth",
@@ -62,7 +44,7 @@
    "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
    "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
     "Komédia",
@@ -108,39 +90,21 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt7131622",
+   "id": "tt38973703",
    "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "name": "Im Namen der Anderen",
+   "poster": "https://images.justwatch.com/poster/359186133/s332/proxies.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "162 min"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "An Heiligabend betritt ein Mann eine Polizeiwache und legt ein Geständnis ab, doch sein Geständnis steht schon bald im Zusammenhang mit einem größeren, mysteriösen Komplott und einem früheren, unlösbaren Mordfall.",
    "releaseInfo": "2026",
-   "imdbRating": 7,
+   "imdbRating": 7.5,
    "genres": [
-    "Akčný",
+    "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "102 min"
+   "runtime": "126 min"
   },
   {
    "id": "tt18270542",
@@ -164,6 +128,41 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+   "releaseInfo": "2026",
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt32547691",
+   "type": "movie",
+   "name": "Pressure",
+   "poster": "https://images.justwatch.com/poster/358583479/s332/pressure-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346497327/s1920/pressure-2026.jpg",
+   "description": "England, Juni 1944: Unter dem Oberbefehl von US General Dwight D. Eisenhower (Brendan Fraser) steht die größte See-Invasion der Menschheitsgeschichte kurz bevor. Ob der Angriff der Alliierten in der Normandie gelingt, hängt jedoch von einer entscheidenden Bedingung ab – dem richtigen Wetter. In den letzten, entscheidenden 72 Stunden vor dem D Day muss der britische Chefmeteorologe Captain James Stagg (Andrew Scott) die folgenreichste Vorhersage seines Lebens treffen und gerät dabei in einen erbitterten Konflikt mit der alliierten Führung. Nur wenige Stunden bleiben, um den Moment zu finden, der über Erfolg oder Scheitern der Invasion – und damit den Ausgang des gesamten Krieges – entscheidet.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Thriller",
+    "Vojnový"
+   ],
+   "runtime": "101 min"
+  },
+  {
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
@@ -172,7 +171,7 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
    "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Thriller",

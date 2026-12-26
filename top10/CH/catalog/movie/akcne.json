@@ -104,23 +104,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -140,23 +123,21 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt32213169",
+   "id": "tt7526136",
    "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 7,
    "genres": [
     "Akčný",
-    "Komédia",
     "Dráma",
-    "Rodinný",
     "Thriller"
    ],
-   "runtime": "106 min"
+   "runtime": "102 min"
   },
   {
    "id": "tt16995302",
@@ -176,6 +157,25 @@
     "Rodinný"
    ],
    "runtime": "114 min"
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Warrior Kid",
+   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
+   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.4,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "106 min"
   },
   {
    "id": "tt27165187",
@@ -213,6 +213,25 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.justwatch.com/poster/358547364/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.5,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "141 min"
+  },
+  {
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
@@ -221,31 +240,13 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/Avengers-The-Kang-Dynasty.jpg",
    "description": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Thriller",
     "Sci-Fi"
    ],
    "runtime": "152 min"
-  },
-  {
-   "id": "tt28996126",
-   "type": "movie",
-   "name": "Nobody 2",
-   "poster": "https://images.justwatch.com/poster/335644952/s332/nobody-2.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
-   "description": "Vier Jahre nachdem er sich versehentlich mit der russischen Mafia angelegt hatte, arbeitet Hutch noch immer seinen Schuldenberg von 30 Millionen Dollar ab. Unzählige dreckige Jobs erledigt, zahllose Auftragsmorde vor sich: Ein Ende ist für den gestressten Killer nicht absehbar. Zunehmend leidet die Ehe mit seiner Frau Becca unter seinem zeitintensiven Job. Um mehr Zeit miteinander zu verbringen, machen sie einen Kurzurlaub mit ihren Kindern im Wild Bill’s Majestic Midway Wasserpark, wo Hutch schon als Kind glückliche Ferien verbrachte. Mit Hutchs Vater freuen sie sich auf eine entspannte Zeit in Plummerville. Doch eine Begegnung mit Vorstadtschlägern weckt die Aufmerksamkeit des korrupten Wasserparkbesitzers und seines zwielichtigen Sheriffs. Hutch steckt plötzlich in neuen Schwierigkeiten und trifft auf den härtesten Gangsterboss, dem er je gegenüberstand.",
-   "releaseInfo": "2025",
-   "imdbRating": 6.3,
-   "genres": [
-    "Akčný",
-    "Komédia",
-    "Krimi",
-    "Thriller"
-   ],
-   "runtime": "89 min"
   },
   {
    "id": "tt35538033",

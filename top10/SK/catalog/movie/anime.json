@@ -95,26 +95,6 @@
    "runtime": "36 min"
   },
   {
-   "id": "tt1067106",
-   "type": "movie",
-   "name": "Vianočná koleda",
-   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
-   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
-   "releaseInfo": "2009",
-   "imdbRating": 6.8,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Európsky"
-   ],
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0059026",
    "type": "movie",
    "name": "Vianoce Charlieho Browna",
@@ -132,6 +112,25 @@
     "Hudobný"
    ],
    "runtime": "25 min"
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
+   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.2,
+   "genres": [
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný",
+    "Európsky"
+   ],
+   "runtime": "97 min"
   },
   {
    "id": "tt1430607",
@@ -171,23 +170,24 @@
    "runtime": "26 min"
   },
   {
-   "id": "tt32565993",
+   "id": "tt1067106",
    "type": "movie",
-   "name": "Ovce na stope",
-   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
+   "name": "Vianočná koleda",
+   "poster": "https://images.justwatch.com/poster/300623666/s332/vianocna-koleda.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
-   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/359599674/s1920/vianocna-koleda.jpg",
+   "description": "Ebenezer Vydrigroš začína vianočné sviatky so svojím obvyklým opovrhnutím. Ale keď ho duchovia Vianoc minulých, prítomných a budúcich vezmú na cestu, ktorá mu otvorí oči a odkryjú mu pravdy, ktorým starý Vydrigroš nechcel uveriť, musí otvoriť svoje srdce a odčiniť zloby, skôr než bude príliš neskoro.",
+   "releaseInfo": "2009",
+   "imdbRating": 6.8,
    "genres": [
-    "Akčný",
     "Animovaný",
     "Komédia",
+    "Dráma",
+    "Fantasy",
     "Rodinný",
-    "Thriller"
+    "Európsky"
    ],
-   "runtime": "109 min"
+   "runtime": "96 min"
   },
   {
    "id": "tt0064349",
@@ -209,59 +209,23 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt3566834",
+   "id": "tt32565993",
    "type": "movie",
-   "name": "Minecraft vo Filme",
-   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "name": "Ovce na stope",
+   "poster": "https://images.justwatch.com/poster/346349266/s332/ovce-na-stope.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
-   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
-   "releaseInfo": "2025",
-   "imdbRating": 5.5,
+   "background": "https://images.justwatch.com/backdrop/344595328/s1920/ovce-na-stope.jpg",
+   "description": "Pastier George má nadovšetko rád svoje ovčie stádo. Na dobrú noc im dokonca číta knihy – no nejde o žiadne rozprávky, ale detektívne príbehy. Jedného dňa na farme odohrá tajomný zločin, ktorého obeťou sa stane samotný George a jeho ovečkám je jasné, že pri riešení tohto prípadu sa nemôžu spoliehať na neschopného miestneho policajta. Ovčí detektívi tak berú veci do vlastných rúk a s humorom im vlastným sú odhodlaní odhaliť poslednú záhadu, ktorú im ich pastier zanechal.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
    "genres": [
     "Akčný",
     "Animovaný",
     "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt4729430",
-   "type": "movie",
-   "name": "Klaus",
-   "poster": "https://images.justwatch.com/poster/157065274/s332/klaus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256720948/s1920/klaus.jpg",
-   "description": "V tomto animovanom príbehu o začiatkoch Santa Clausa nadviaže mladý poštár nepravdepodobné priateľstvo sa samotárskym výrobcom hračiek.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.2,
-   "genres": [
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
     "Rodinný",
-    "Európsky"
+    "Thriller"
    ],
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "Predvianočná nočná mora",
-   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
-   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
-   "releaseInfo": "1993",
-   "imdbRating": 7.9,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "76 min"
+   "runtime": "109 min"
   },
   {
    "id": "tt0126029",
@@ -281,6 +245,42 @@
     "Romantický"
    ],
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "Predvianočná nočná mora",
+   "poster": "https://images.justwatch.com/poster/302300251/s332/predvianocna-nocna-mora.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301429668/s1920/predvianocna-nocna-mora.jpg",
+   "description": "Jack Skellington, smutný kostlivec s tekvicovou hlavou a nekorunovaný vládca Halloweenového mestečka, sa nudí. Veď koho by už vzrušoval permanentný Sviatok Všetkých svätých, ktorý v Halloweentowne trvá celý rok? Ani jeho najmilovanejšiu prácu, strašenie detí, ktorú vykonáva svedomito a invenčne, tento rok nik neocenil. Všetkých pobláznili nové hviezdy, populárni upíri, ktorí vytvorili rekord v pití ľudskej krvi za noc. A dokonca vyhrali aj hokejový zápas na cintoríne s lebkou namiesto puku! Jedného dňa sa Jack náhodou ocitne v susednom Vianočnom meste. Celkom ho uchvátia vianočné sviatky, ktoré doteraz nepoznal – všade vládne radosť detí, Santa Claus, jeho darčeky a šťastie dospelých. Aj Jack by rád obdaroval obyvateľov Vianočného mestečka a prekvapil ich počas sviatkov čímsi, čo nikdy nevideli a nezažili, Halloweenom! Rozhodne sa im preto zinscenovať Vianoce v haloweenovom šate.",
+   "releaseInfo": "1993",
+   "imdbRating": 7.9,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt3566834",
+   "type": "movie",
+   "name": "Minecraft vo Filme",
+   "poster": "https://images.justwatch.com/poster/331414851/s332/minecraft-vo-filme-2025.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/326360675/s1920/minecraft-vo-filme-2025.jpg",
+   "description": "Vitajte vo svete Minecraftu, kde vám kreativita nielen pomáha tvoriť, ale je nevyhnutná pre prežitie! Garrett „Smetiar“ Garrison, Henry, Natalie a Dawn sú vtiahnutí cez tajomný portál do Sveta: bizarnej a kockatej krajiny zázrakov, ktorá prekvitá fantáziou. Aby sa dostali späť domov, budú musieť ovládnuť tento svet (a ochrániť ho aj pred zlými vecami, ako sú prasiatka a zombíci), a zároveň sa pustiť do magického hľadania s nekonvenčným, ale skúseným remeselníkom Steveom.",
+   "releaseInfo": "2025",
+   "imdbRating": 5.5,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "101 min"
   }
  ]
 }

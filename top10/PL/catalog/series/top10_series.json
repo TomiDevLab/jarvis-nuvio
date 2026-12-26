@@ -9,7 +9,7 @@
    "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
    "description": "Cora, zbiegła kobieta, która została łowczynią androidów, łączy siły z umierającą replikantką Olwen, by wytropić uciekiniera w odrodzonym Los Angeles. Razem odkrywają prawdę, która grozi zniszczeniem ich kruchego miasta.",
    "releaseInfo": "2026",
-   "imdbRating": 6.5,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Dráma",
@@ -133,23 +133,6 @@
    "runtime": "44 min"
   },
   {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Zmartwychwstanie",
-   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
-   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
-   "releaseInfo": "2025",
-   "imdbRating": 9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt8014982",
    "type": "series",
    "name": "Ciało",
@@ -165,6 +148,23 @@
     "Thriller"
    ],
    "runtime": "55 min"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Zmartwychwstanie",
+   "poster": "https://images.justwatch.com/poster/356994866/s332/dexter-resurrection.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321995044/s1920/dexter-resurrection.jpg",
+   "description": "Akcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go odnaleźć i naprawić błędy przeszłości, Dexter rusza do Nowego Jorku. Nie wie jednak, że jego tropem podąża detektyw Angel Batista (David Zayas) z policji Miami Metro.",
+   "releaseInfo": "2025",
+   "imdbRating": 9,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "54 min"
   }
  ]
 }

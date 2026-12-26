@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
+   "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Akčný",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "94 min"
+  },
+  {
    "id": "tt28996126",
    "type": "movie",
    "name": "Nobody 2",
@@ -17,23 +34,6 @@
     "Thriller"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.justwatch.com/poster/355092806/s332/resident-evil-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344362618/s1920/resident-evil-2026.jpg",
-   "description": "Diese Neuauflage kehrt zu den Horrorwurzeln der Reihe zurück und orientiert sich stärker an den ursprünglichen Spielen.\n",
-   "releaseInfo": "2026",
-   "imdbRating": 7.4,
-   "genres": [
-    "Akčný",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "94 min"
   },
   {
    "id": "tt7888964",
@@ -143,6 +143,23 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt0307987",
+   "type": "movie",
+   "name": "Bad Santa: Extended Version",
+   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
+   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
+   "releaseInfo": "2003",
+   "imdbRating": 7,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
    "id": "tt36586020",
    "type": "movie",
    "name": "Other Mommy",
@@ -176,38 +193,20 @@
    "runtime": "76 min"
   },
   {
-   "id": "tt0307987",
+   "id": "tt51000136",
    "type": "movie",
-   "name": "Bad Santa: Extended Version",
-   "poster": "https://images.justwatch.com/poster/309966422/s332/Bad-Santa.jpg",
+   "name": "The Chosen: Die drei Könige",
+   "poster": "https://images.justwatch.com/poster/359616884/s332/the-chosen-die-drei-koenige.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340440893/s1920/Bad-Santa.jpg",
-   "description": "Willie T. Stokes ist der verdorbenste Weihnachtsmann, den man sich vorstellen kann. Dieser Santa säuft, er flucht, er hurt herum. Er kommt regelmäßig zu spät, er beschimpft die Kinder, die sich zu ihm auf den Schoß setzen. Doch damit nicht genug: Obendrein nutzt Willie seine alljährliche Anstellung als Kaufhaus-Weihnachtsmann Tarnung, um mit seinem Kompagnon, dem kleinwüchsigen, aber nicht minder unflätigen Marcus, am Heiligen Abend nach getaner Arbeit den Safe des Kaufhauses zu knacken und sich mit der Beute aus dem Staub zu machen. Doch in diesem Jahr wird sich alles ändern: Denn diesmal haben es Willie und Marcus nicht nur mit einem argwöhnischen Einkaufszentrum-Manager und einem verschlagenen Kaufhausdetektiv zu tun, sondern auch mit dem sexy Santa-Fan Sue und einem unschuldigen Jungen, der einfach nicht aufhören will, an Santa zu glauben, auch wenn der ganz ganz schlimme Dinge tut.",
-   "releaseInfo": "2003",
-   "imdbRating": 7,
+   "background": "https://images.justwatch.com/backdrop/359616890/s1920/the-chosen-die-drei-koenige.jpg",
+   "description": "Die Geschichte erzählt die Ankunft Jesu aus der Sicht der drei Herrscher aus dem Morgenland. Geleitet von einem außergewöhnlich hellen Stern folgen Balthasar, Melchior und Caspar einer alten Prophezeiung, um dem neugeborenen König zu huldigen. Auf ihrem Weg müssen sich die drei Könige dem Zorn von König Herodes widersetzen, um das Kind zu schützen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.1,
    "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma"
+    "Dráma",
+    "Historický"
    ],
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt0089907",
-   "type": "movie",
-   "name": "Verdammt, die Zombies kommen",
-   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
-   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
-   "releaseInfo": "1985",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Horor",
-    "Sci-Fi"
-   ],
-   "runtime": "91 min"
+   "runtime": "57 min"
   },
   {
    "id": "tt4772188",
@@ -225,6 +224,23 @@
     "Rodinný"
    ],
    "runtime": "85 min"
+  },
+  {
+   "id": "tt0089907",
+   "type": "movie",
+   "name": "Verdammt, die Zombies kommen",
+   "poster": "https://images.justwatch.com/poster/334892844/s332/Verdammt-die-Zombies-kommen.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/801157/s1920/Verdammt-die-Zombies-kommen.jpg",
+   "description": "Freddy hat einen neuen Job als Hilfskraft in einem medizinischen Versandhaus. Dort gibt es Skelette, halbe Hunde und eine Leiche in einer Kühlkammer. Als er seinen Chef fragt, was das Unheimlichste sei, dem dieser hier begegnet wäre, hört er Folgendes: Der Film „Night of the Living Dead“ beruhe auf Tatsachen, und nur weil die Army Druck gemacht habe, sei die Geschichte geändert worden. Freddy glaubt’s nicht, doch sein Vorgesetzter will den Beweis antreten. Er zeigt ihm einen Keller, in dem Fässer lagern, die einige mumifizierte Leichen beherbergen. Ein unachtsamer Stoß gegen einen der Behälter lässt Gas ausströmen, wovon die beiden bewusstlos werden. Als sie wieder erwachen, ist der Teufel los. Die aufgespießten Schmetterlinge schlagen mit den Flügeln, die „halben“ Hunde hecheln und die Leichen in der Kühlkammer beginnen zu randalieren. Verzweifelt rufen sie ihren Chef zu Hilfe. Als dieser erscheint, versucht der Tote gerade die Tür zur Kammer aufzubrechen …",
+   "releaseInfo": "1985",
+   "imdbRating": 7.3,
+   "genres": [
+    "Komédia",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "91 min"
   },
   {
    "id": "tt2866360",

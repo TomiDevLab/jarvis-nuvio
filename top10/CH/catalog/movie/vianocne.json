@@ -88,6 +88,40 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "Der Grinch",
+   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
+   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+   "releaseInfo": "2000",
+   "imdbRating": 6.4,
+   "genres": [
+    "Komédia",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "Der Polarexpress",
+   "poster": "https://images.justwatch.com/poster/150148020/s332/Der-Polarexpress.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/327528407/s1920/Der-Polarexpress.jpg",
+   "description": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das ihm schon oft entgangen ist – das Klingeln der Glöckchen am Schlitten des Weihnachtsmanns. Es ist fünf Minuten vor Mitternacht als der Junge von einem donnernden Brausen aufgeschreckt. Er reibt die beschlagenen Scheiben an seinem Fenster blank und traut seinen Augen nicht: Ein glänzender schwarzer Eisenbahnzug hält vor seinem Haus, der Dampf der gewaltigen Lokomotive zischt durch die sanft fallenden Schneeflocken in den Nachthimmel. Der Junge rennt in Pyjama und Pantoffeln nach draußen, wo ihn der Zugschaffner begrüßt, der offensichtlich auf ihn gewartet hat. “Also, kommst du mit?” fragt der Schaffner. „Wohin?” “Na, zum Nordpol natürlich. Dies ist der Polarexpress!”",
+   "releaseInfo": "2004",
+   "imdbRating": 6.6,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0319343",
    "type": "movie",
    "name": "Buddy – Der Weihnachtself",
@@ -104,23 +138,6 @@
     "Romantický"
    ],
    "runtime": "97 min"
-  },
-  {
-   "id": "tt0170016",
-   "type": "movie",
-   "name": "Der Grinch",
-   "poster": "https://images.justwatch.com/poster/155205303/s332/Der-Grinch.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/8712210/s1920/Der-Grinch.jpg",
-   "description": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
-   "releaseInfo": "2000",
-   "imdbRating": 6.4,
-   "genres": [
-    "Komédia",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "105 min"
   }
  ]
 }

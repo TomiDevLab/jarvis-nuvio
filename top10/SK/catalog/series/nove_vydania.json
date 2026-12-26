@@ -25,7 +25,7 @@
    "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
    "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
    "releaseInfo": "2026",
-   "imdbRating": 6.5,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Dráma",
@@ -77,7 +77,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
    "releaseInfo": "2026",
-   "imdbRating": 5.7,
+   "imdbRating": 5.8,
    "genres": [
     "Akčný",
     "Krimi",
@@ -105,21 +105,6 @@
    "runtime": "37 min"
   },
   {
-   "id": "tt21097264",
-   "type": "series",
-   "name": "East of Eden",
-   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
-   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "59 min"
-  },
-  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -134,7 +119,22 @@
     "Krimi",
     "Dráma"
    ],
-   "runtime": "40 min"
+   "runtime": "41 min"
+  },
+  {
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
+   "poster": "https://images.justwatch.com/poster/345990721/s332/east-of-eden.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/345990726/s1920/east-of-eden.jpg",
+   "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "59 min"
   },
   {
    "id": "tt36475261",
@@ -152,23 +152,6 @@
     "Romantický"
    ],
    "runtime": "53 min"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
   },
   {
    "id": "tt27497448",
@@ -189,6 +172,39 @@
    "runtime": "35 min"
   },
   {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Sci-Fi"
+   ],
+   "runtime": "54 min"
+  },
+  {
+   "id": "tt31038430",
+   "type": "series",
+   "name": "The Hunting Wives",
+   "poster": "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/333611737/s1920/the-hunting-wives.jpg",
+   "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.8,
+   "genres": [
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt33332385",
    "type": "series",
    "name": "Vdovina zátoka",
@@ -205,23 +221,6 @@
     "Thriller"
    ],
    "runtime": "38 min"
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Má to švih",
-   "poster": "https://images.justwatch.com/poster/338620609/s332/ma-to-svih.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/326229909/s1920/ma-to-svih.jpg",
-   "description": "Pryce Cahill mal našliapnuté na večnú golfovú slávu, ale kariéru mu prekazilo mentálne zrútenie priamo na ihrisku. Aby sa udržal nad vodou, vloží všetko do Santiho, tínedžera s golfovým talentom, ktorého chce mentorovať a snáď sa tým aj zachrániť.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.3,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Športový"
-   ],
-   "runtime": "33 min"
   }
  ]
 }

@@ -120,23 +120,6 @@
    "runtime": "156 min"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Eiserne Wildnis – Heart of the Beast",
-   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
-   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-   "releaseInfo": "2026",
-   "imdbRating": 7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -156,23 +139,40 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt32213169",
+   "id": "tt7526136",
    "type": "movie",
-   "name": "Warrior Kid",
-   "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
+   "name": "Eiserne Wildnis – Heart of the Beast",
+   "poster": "https://images.justwatch.com/poster/356663981/s332/eiserne-wildnis-heart-of-the-beast.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/341457424/s1920/way-of-the-warrior-kid.jpg",
-   "description": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die Highschool kommt.",
+   "background": "https://images.justwatch.com/backdrop/346328143/s1920/eiserne-wildnis-heart-of-the-beast.jpg",
+   "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
    "releaseInfo": "2026",
-   "imdbRating": 6.4,
+   "imdbRating": 7,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "Geklaute Weihnachten",
+   "poster": "https://images.justwatch.com/poster/356486776/s332/geklaute-weihnachten.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354789763/s1920/geklaute-weihnachten.jpg",
+   "description": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
+   "releaseInfo": "2026",
+   "imdbRating": 5.6,
    "genres": [
     "Akčný",
     "Komédia",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
+    "Krimi",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "106 min"
+   "runtime": "114 min"
   }
  ]
 }

@@ -58,22 +58,23 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt5311514",
+   "id": "tt26743210",
    "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
+   "name": "Drachenzähmen leicht gemacht",
+   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
-   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
-   "releaseInfo": "2016",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
+   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
+   "releaseInfo": "2025",
+   "imdbRating": 7.7,
    "genres": [
-    "Animovaný",
+    "Akčný",
+    "Komédia",
     "Dráma",
     "Fantasy",
-    "Romantický"
+    "Rodinný"
    ],
-   "runtime": "106 min"
+   "runtime": "125 min"
   },
   {
    "id": "tt14413964",
@@ -95,23 +96,22 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt26743210",
+   "id": "tt5311514",
    "type": "movie",
-   "name": "Drachenzähmen leicht gemacht",
-   "poster": "https://images.justwatch.com/poster/333127969/s332/how-to-train-your-dragon-2025.jpg",
+   "name": "Your Name.",
+   "poster": "https://images.justwatch.com/poster/63398447/s332/Your-Name.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/331854264/s1920/how-to-train-your-dragon-2025.jpg",
-   "description": "Auf der schroffen Insel Berk, wo seit Generationen eine erbitterte Feindschaft zwischen Wikingern und Drachen wütet, erweist sich Hicks als Außenseiter. Der einfallsreiche, jedoch unterschätzte Sohn von Häuptling Haudrauf widersetzt sich jahrhundertealten Traditionen, als er sich mit dem gefürchteten Nachtschatten-Drachen Ohnezahn anfreundet. Ihre außergewöhnliche Verbindung enthüllt nicht nur die wahre Natur der Drachen – sie stellt die Werteordnung aller Wikinger infrage. Mit der ehrgeizigen und kämpferischen Astrid und dem schrulligen Waffenschmied Grobian an seiner Seite stellt sich Hicks einer Welt, die von Angst und Missverständnissen zerfressen ist. Als eine alte Bedrohung sowohl Wikinger als auch Drachen in Gefahr bringt, wird seine Freundschaft zu Ohnezahn zum Schlüssel für eine bessere Zukunft.",
-   "releaseInfo": "2025",
-   "imdbRating": 7.7,
+   "background": "https://images.justwatch.com/backdrop/56668328/s1920/Your-Name.jpg",
+   "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
+   "releaseInfo": "2016",
+   "imdbRating": 8.4,
    "genres": [
-    "Akčný",
-    "Komédia",
+    "Animovaný",
     "Dráma",
     "Fantasy",
-    "Rodinný"
+    "Romantický"
    ],
-   "runtime": "125 min"
+   "runtime": "106 min"
   },
   {
    "id": "tt0338348",
@@ -187,23 +187,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt4772188",
-   "type": "movie",
-   "name": "Flow",
-   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
-   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.8,
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Rodinný"
-   ],
-   "runtime": "85 min"
-  },
-  {
    "id": "tt1430607",
    "type": "movie",
    "name": "Arthur Weihnachtsmann",
@@ -221,6 +204,23 @@
     "Rodinný"
    ],
    "runtime": "97 min"
+  },
+  {
+   "id": "tt4772188",
+   "type": "movie",
+   "name": "Flow",
+   "poster": "https://images.justwatch.com/poster/330215533/s332/flow-2024.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/330518047/s1920/flow-2024.jpg",
+   "description": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt. Gerade noch so rettet sie sich auf ein Segelboot, wo nach und nach auch ein diebisches Äffchen, ein gutmütiger Labrador, ein schläfriges Wasserschwein und ein stolzer Sekretärvogel Zuflucht finden. Schon bald wird klar: Ihre Verschiedenheit ist ihre Stärke und gemeinsam stellen sie sich den Herausforderungen der neuen Welt.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.8,
+   "genres": [
+    "Animovaný",
+    "Fantasy",
+    "Rodinný"
+   ],
+   "runtime": "85 min"
   },
   {
    "id": "tt0094625",
@@ -243,26 +243,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt36583977",
-   "type": "movie",
-   "name": "Die vergessene Insel",
-   "poster": "https://images.justwatch.com/poster/356409974/s332/die-vergessene-insel-2026.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354519202/s1920/die-vergessene-insel-2026.jpg",
-   "description": "Jo und Raissa sind seit Kindheitstagen beste Freundinnen, doch mit dem Ende ihrer Highschool-Zeit stehen grundlegende Veränderungen an, denn eine der Freundinnen möchte nach New York ziehen und dort studieren. So erleben sie eine letzte gemeinsame Nacht, in der sie plötzlich ein Portal entdecken, das sie auf die geheimnisvolle Insel Nakali bringt. Umgeben von magischen und faszinierenden Lebewesen droht der Verlust ihrer Erinnerungen an die gemeinsame Freundschaft. Ein Wettlauf beginnt, um möglichst wenig zu vergessen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Fantasy",
-    "Rodinný",
-    "Hudobný"
-   ],
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0072424",
    "type": "movie",
    "name": "The Year Without a Santa Claus",
@@ -279,6 +259,24 @@
     "Rodinný"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt32890033",
+   "type": "movie",
+   "name": "Minions & Monster",
+   "poster": "https://images.justwatch.com/poster/348291382/s332/minions-und-monster.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346816534/s1920/minions-und-monster.jpg",
+   "description": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.",
+   "releaseInfo": "2026",
+   "imdbRating": 6.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "90 min"
   }
  ]
 }

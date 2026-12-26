@@ -141,7 +141,7 @@
   {
    "id": "tt1951266",
    "type": "movie",
-   "name": "Die Tribute von Panem - Mockingjay Teil 2",
+   "name": "Die Tribute von Panem – Mockingjay Teil 2",
    "poster": "https://images.justwatch.com/poster/178011206/s332/Die-Tribute-von-Panem-Mockingjay-Teil-2.jpg",
    "posterShape": "poster",
    "background": "https://images.justwatch.com/backdrop/185347246/s1920/Die-Tribute-von-Panem-Mockingjay-Teil-2.jpg",
@@ -172,6 +172,41 @@
     "Európsky"
    ],
    "runtime": "130 min"
+  },
+  {
+   "id": "tt10145122",
+   "type": "movie",
+   "name": "Das perfekte Geheimnis",
+   "poster": "https://images.justwatch.com/poster/175726229/s332/Das-perfekte-Geheimnis.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/175726199/s1920/Das-perfekte-Geheimnis.jpg",
+   "description": "Drei Frauen. Vier Männer. Sieben Telefone. Und die Frage: wie gut kennen wir unsere Liebsten wirklich? Bei einem Abendessen wird über Ehrlichkeit diskutiert. Spontan entschließen sich die Freunde zu einem Spiel: Alle legen ihre Smartphones auf den Tisch und alles, was ankommt, wird geteilt, Nachrichten werden vorgelesen, Telefonate mitgehört. Was als harmloser Spaß beginnt, artet bald zu einem großen Durcheinander aus – voller Überraschungen, Wendungen und Offenbarungen. Denn in dem scheinbar perfekten Freundeskreis gibt es mehr delikate Geheimnisse, als man am Anfang des Abends annehmen konnte.",
+   "releaseInfo": "2019",
+   "imdbRating": 6.5,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0112579",
+   "type": "movie",
+   "name": "Die Brücken am Fluss",
+   "poster": "https://images.justwatch.com/poster/340604593/s332/Die-Bruecken-am-Fluss.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/112084664/s1920/Die-Bruecken-am-Fluss.jpg",
+   "description": "Nach dem Tod von Francesca Johnson finden deren Kinder in den Tagebüchern ihrer Mutter den Grund für Francescas Wunsch, eingeäschert von der Roseman Bridge verstreut zu werden. In den 1960er Jahren ist die 40-jährige Farmersfrau Francesca allein zu Hause, weil ihr Mann und die Kinder für ein paar Tage zu einer Landwirtschaftsausstellung gereist sind. Zufällig lernt sie den Fotografen Robert Kincaid kennen, der in der Gegend die überdachten Holzbrücken für ein Magazin fotografiert. Francesca und Robert kommen sich rasch näher und verabreden sich für ein weiteres Treffen. Zwischen den beiden entwickeln sich Gefühle, die Francesca in einen Konflikt führen. Soll sie bei ihrem Mann und den Kindern bleiben oder der aufregenden Beziehung zu dem Fotografen eine Chance geben?",
+   "releaseInfo": "1995",
+   "imdbRating": 7.6,
+   "genres": [
+    "Dráma",
+    "Romantický",
+    "Európsky"
+   ],
+   "runtime": "135 min"
   },
   {
    "id": "tt1748179",
@@ -210,59 +245,22 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt10145122",
+   "id": "tt3829920",
    "type": "movie",
-   "name": "Das perfekte Geheimnis",
-   "poster": "https://images.justwatch.com/poster/175726229/s332/Das-perfekte-Geheimnis.jpg",
+   "name": "No Way Out - Gegen die Flammen",
+   "poster": "https://images.justwatch.com/poster/168288666/s332/No-Way-Out-Gegen-die-Flammen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/175726199/s1920/Das-perfekte-Geheimnis.jpg",
-   "description": "Drei Frauen. Vier Männer. Sieben Telefone. Und die Frage: wie gut kennen wir unsere Liebsten wirklich? Bei einem Abendessen wird über Ehrlichkeit diskutiert. Spontan entschließen sich die Freunde zu einem Spiel: Alle legen ihre Smartphones auf den Tisch und alles, was ankommt, wird geteilt, Nachrichten werden vorgelesen, Telefonate mitgehört. Was als harmloser Spaß beginnt, artet bald zu einem großen Durcheinander aus – voller Überraschungen, Wendungen und Offenbarungen. Denn in dem scheinbar perfekten Freundeskreis gibt es mehr delikate Geheimnisse, als man am Anfang des Abends annehmen konnte.",
-   "releaseInfo": "2019",
-   "imdbRating": 6.5,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický",
-    "Európsky"
-   ],
-   "runtime": "120 min"
-  },
-  {
-   "id": "tt0119167",
-   "type": "movie",
-   "name": "Funny Games",
-   "poster": "https://images.justwatch.com/poster/300636314/s332/Funny-Games.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302429294/s1920/Funny-Games.jpg",
-   "description": "Für Anna, Georg, Sohnemann und den lieben Hundi soll es ein schöner Urlaub werden. Im großen Ferienhaus will die wohlhabende Familie endlich mal ausspannen, golfen, Boot fahren und grillen. Doch die Ruhe wird durch zwei wohl erzogene junge Männer gestört, die sich als waschechte Psychopathen entpuppen. Beide rufen sich als Peter und Paul, Tom und Jerry oder auch Beavis und Butthead und terrorisieren die Familie …",
-   "releaseInfo": "1997",
-   "imdbRating": 7.5,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt0381061",
-   "type": "movie",
-   "name": "James Bond 007 - Casino Royale",
-   "poster": "https://images.justwatch.com/poster/39421213/s332/James-Bond-007-Casino-Royale.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344704101/s1920/James-Bond-007-Casino-Royale.jpg",
-   "description": "Sein erster Auftrag, nachdem er die Lizenz zum Töten erhalten hat, führt den MI6-Agenten James Bond nach Madagaskar, wo er auf den Terroristen Mollaka angesetzt wird. Zwar verläuft nicht alles nach Plan, doch als Bond auf eigene Faust weiter ermittelt, kommt er auf die Spur von Le Chiffre, dem Bankier einer weltweit operierenden Terror-Organisation. Dieser plant, das Vermögen seiner Organisation durch ein illegales Pokerspiel im „Casino Royale“ in Montenegro um ein Vielfaches zu erhöhen, wofür natürlich auch ein hoher Einsatz nötig ist. Der MI6 sieht daher die Chance, die Terroristen in den finanziellen Ruin zu treiben und beauftragt James Bond, die Pläne von Le Chiffre zunichte zu machen.",
-   "releaseInfo": "2006",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/41267619/s1920/No-Way-Out-Gegen-die-Flammen.jpg",
+   "description": "Der Feuerwehrmann Eric Marsh kennt sich in seinem Bezirk im US-Bundesstaat Arizona so gut aus, wie kein zweiter. Dennoch muss er mit seinem Team hinter den sogenannten Hotshot-Crews, auf das Bekämpfen von Waldbränden spezialisierten Feuerwehreinheiten, aufräumen. Um das zu ändern, will er für seine Heimatstadt Prescott eine eigene, 20-köpfige Hotshot-Crew zusammenstellen, in der unter anderem der heißblütige Christopher MacKenzie und der ehemalige Junkie Brendan McDonough gegen die Flammen kämpfen sollen. Nach hartem Training und einigen Rückschlägen stehen die Granite Mountain Hotshots schließlich zum Einsatz bereit. Doch dann bricht auf dem Yarnell Hill in Arizona ein Feuer aus und was zunächst wie ein Routineeinsatz wirkt, entwickelt sich bald zu einer tödlichen Gefahr für die Männer…",
+   "releaseInfo": "2017",
+   "imdbRating": 7.6,
    "genres": [
     "Akčný",
-    "Krimi",
-    "Thriller",
+    "Dráma",
+    "Historický",
     "Európsky"
    ],
-   "runtime": "144 min"
+   "runtime": "133 min"
   }
  ]
 }

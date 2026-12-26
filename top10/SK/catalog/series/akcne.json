@@ -9,7 +9,7 @@
    "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
    "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
    "releaseInfo": "2026",
-   "imdbRating": 6.5,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Dráma",
@@ -81,7 +81,7 @@
    "background": "https://images.justwatch.com/backdrop/349873036/s1920/12-12-12.jpg",
    "description": "Naplánovanie lúpeže trvá 12 mesiacov, jej vykonanie 12 hodín a ak zlodeja nechytia do 12 dní, už nikdy ho nedolapia. Agent FBI a profesionálny zločinec sa proti sebe postavia v smrteľnej hre na mačku a myš naprieč Európou v troch adrenalínových časových líniách.",
    "releaseInfo": "2026",
-   "imdbRating": 5.7,
+   "imdbRating": 5.8,
    "genres": [
     "Akčný",
     "Krimi",
@@ -177,23 +177,6 @@
    "runtime": "58 min"
   },
   {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
-   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.6,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Sci-Fi"
-   ],
-   "runtime": "54 min"
-  },
-  {
    "id": "tt27497448",
    "type": "series",
    "name": "Rytier siedmich kráľovstiev",
@@ -212,22 +195,21 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt33332385",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Vdovina zátoka",
-   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "name": "VisionQuest",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/visionquest.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
-   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "background": "https://images.justwatch.com/backdrop/359180468/s1920/visionquest.jpg",
+   "description": "Po tom, čo bol Vision znovu zmontovaný a aktivovaný, sa ukrýva pred tými, ktorí z neho chcú urobiť dokonalú zbraň. V ústraní hľadá nový zmysel svojej existencie a pritom sa radí s umelými inteligenciami ukrytými vo svojom programovaní – s Friday, Edith, Jarvisom, ale aj s neslávne známym Ultronom. Jeho pokojný život sa však skončí vo chvíli, keď je na jeho robotickú hlavu vypísaná odmena. Na úteku sa Vision spojí so záhadným mladíkom Thomasom Shepardom, ktorý by mohol byť jeho reinkarnovaným synom. Aby prežil, musí uniknúť svojim prenasledovateľom, zistiť, kým v skutočnosti je, odolať Ultronovmu vplyvu a odhaliť pravdu o svojom tajomnom mladom spojencovi.",
    "releaseInfo": "2026",
-   "imdbRating": 8,
+   "imdbRating": 7.6,
    "genres": [
-    "Komédia",
+    "Akčný",
     "Dráma",
-    "Horor",
-    "Thriller"
+    "Sci-Fi"
    ],
-   "runtime": "38 min"
+   "runtime": "54 min"
   },
   {
    "id": "tt10466872",
@@ -245,6 +227,24 @@
     "Sci-Fi"
    ],
    "runtime": "65 min"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Vdovina zátoka",
+   "poster": "https://images.justwatch.com/poster/344532069/s332/widows-bay.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/340329342/s1920/widows-bay.jpg",
+   "description": "Starosta ostrova v Novom Anglicku sa snaží o rozmach turizmu napriek upozorneniam miestnych obyvateľov, že ostrov je prekliaty.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "38 min"
   },
   {
    "id": "tt1190634",

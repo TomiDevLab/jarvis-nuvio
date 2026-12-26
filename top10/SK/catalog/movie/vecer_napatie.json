@@ -77,7 +77,7 @@
    "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
    "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
     "Komédia",
@@ -161,6 +161,23 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt6262770",
+   "type": "movie",
+   "name": "Tenzing",
+   "poster": "https://images.justwatch.com/poster/354677231/s332/tenzing.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356702528/s1920/tenzing.jpg",
+   "description": "Odhodlaný muž sa vydá na výpravu, kde ide o veľa – a dosiahne zdanlivo nemožné –, aby si splnil sen a stal sa prvým človekom na vrchole Mount Everest.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.4,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Thriller"
+   ],
+   "runtime": "125 min"
+  },
+  {
    "id": "tt7526136",
    "type": "movie",
    "name": "V srdci divočiny",
@@ -176,25 +193,6 @@
     "Thriller"
    ],
    "runtime": "102 min"
-  },
-  {
-   "id": "tt29283995",
-   "type": "movie",
-   "name": "Sliepka",
-   "poster": "https://images.justwatch.com/poster/359618034/s332/sliepka.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359185724/s1920/sliepka.jpg",
-   "description": "Maďarský provokatér György Pálfi nakrútil originálnu čiernohumornú drámu o slobode, boji proti systému a túžbe po materstve s nečakanou vtáčou hereckou hviezdou. Tam, kde sa narodila, už rozhodne nič znášať nebude. Preto sa vydá do sveta. Lenže život vonku nie je ľahký ako pierko. Po pár divokých úletoch napokon nájde to, o čom ostatné jej druhu len snívajú. Lásku aj nový domov. Netuší však, že hneď vedľa jej čerstvo znesených vajíčok sa liahne pašerácky brloh… Maďarský režisér György Pálfi (Taxidermia, Final Cut) rozpráva očami operenej hrdinky tragikomické podobenstvo o slobode, boji proti systému a túžbe po materstve. Originálna čiernohumorná dráma s nečakanou hereckou hviezdou získala Čestné uznanie na festivale v Toronte.",
-   "releaseInfo": "2026",
-   "imdbRating": 6.9,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Dráma",
-    "Rodinný",
-    "Thriller"
-   ],
-   "runtime": "97 min"
   },
   {
    "id": "tt2798920",

@@ -108,6 +108,22 @@
    "runtime": "52 min"
   },
   {
+   "id": "tt1800308",
+   "type": "movie",
+   "name": "Inside Lara Roxx",
+   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
+   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
+   "releaseInfo": "2011",
+   "imdbRating": 6.6,
+   "genres": [
+    "Dokumentárny",
+    "Dráma"
+   ],
+   "runtime": "77 min"
+  },
+  {
    "id": "tt31195136",
    "type": "movie",
    "name": "Normal",
@@ -125,22 +141,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0093748",
-   "type": "movie",
-   "name": "Lietadlom, vlakom, autom...",
-   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
-   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
-   "releaseInfo": "1987",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dráma"
-   ],
-   "runtime": "92 min"
-  },
-  {
    "id": "tt45117594",
    "type": "movie",
    "name": "The Buffalo Miracle",
@@ -155,22 +155,6 @@
     "Dokumentárny"
    ],
    "runtime": "36 min"
-  },
-  {
-   "id": "tt1800308",
-   "type": "movie",
-   "name": "Inside Lara Roxx",
-   "poster": "https://images.justwatch.com/poster/302580706/s332/inside-lara-roxx.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/354589532/s1920/inside-lara-roxx.jpg",
-   "description": "In 2004, Montreal's Lara Roxx entered LA's adult film industry. After contracting HIV during filming, she faced a media storm. The story follows her 5-year journey from a psychiatric ward as she rebuilds her life.",
-   "releaseInfo": "2011",
-   "imdbRating": 6.6,
-   "genres": [
-    "Dokumentárny",
-    "Dráma"
-   ],
-   "runtime": "77 min"
   },
   {
    "id": "tt0059026",
@@ -192,6 +176,39 @@
    "runtime": "25 min"
   },
   {
+   "id": "tt0093748",
+   "type": "movie",
+   "name": "Lietadlom, vlakom, autom...",
+   "poster": "https://images.justwatch.com/poster/302311146/s332/lietadlom-vlakom-autom.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/301803068/s1920/lietadlom-vlakom-autom.jpg",
+   "description": "Neal Page je reklamný agent, ktorý chce iba odletieť domov do Chicaga, aby strávil deň Vďakyvzdania so svojou rodinou. Od voňavého moriaka ho však zdržiava Del Griffith - hlučný, napriek tomu sympatický obchodník, ktorý zavedie Neala na nezmyselnú púť naprieč kontinentom. Neal a Del majú patent na to, ako sa zo zlej situácie da urobiť ešte horšia. Všetky nočné mory cestovateľov sa stávajú skutočnosťou.",
+   "releaseInfo": "1987",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dráma"
+   ],
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0116705",
+   "type": "movie",
+   "name": "Všade samé zvončeky",
+   "poster": "https://images.justwatch.com/poster/206714478/s332/vsade-same-zvonceky.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/177460185/s1920/vsade-same-zvonceky.jpg",
+   "description": "Úspešný obchodník Howard Langston nemá na svoju rodinu nikdy čas a aj nákup vianočného darčeka pre svojho malého syna Jamieho si nechal na poslednú chvíľu. A to nemal robiť, pretože postavička Turbo Mana, hrdinu z televízneho seriálu, po ktorej Jamie túži, je už totálne vypredaná v celom meste. Pre Howarda sa Štedrý deň zmení na ťažkú a zúfalú naháňačku za vianočným darčekom. Dokonca sa dostane omylom aj do vianočného sprievodu prezlečený práve za Turbo Mana, čo ho privádza do značných rozpakov, ale pre jeho syna, ktorý už otca odpísal, to znamená, že jeho otec je hrdina...",
+   "releaseInfo": "1996",
+   "imdbRating": 5.8,
+   "genres": [
+    "Akčný",
+    "Komédia",
+    "Rodinný"
+   ],
+   "runtime": "89 min"
+  },
+  {
    "id": "tt2872732",
    "type": "movie",
    "name": "Lucy",
@@ -208,21 +225,6 @@
     "Európsky"
    ],
    "runtime": "89 min"
-  },
-  {
-   "id": "tt10218112",
-   "type": "movie",
-   "name": "Courageous Warriors Beauty from the Ashes",
-   "poster": "https://images.justwatch.com/poster/354526450/s332/courageous-warriors-beauty-from-the-ashes.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/324323740/s1920/courageous-warriors-beauty-from-the-ashes.jpg",
-   "description": "Courageous Warriors, Beauty from the Ashes documentary explores the obstacles that women face while battling breast cancer. It is the journey of extraordinary women, young and old, who took their life altering circumstances and recovery from breast cancer, a leap beyond medical diagnosis. They created new paths of wholeness through body, mind, and spirit. Now they offer those gifts to others.",
-   "releaseInfo": "2022",
-   "imdbRating": 9.3,
-   "genres": [
-    "Dokumentárny"
-   ],
-   "runtime": "91 min"
   }
  ]
 }

@@ -92,6 +92,23 @@
    "runtime": "45 min"
   },
   {
+   "id": "tt5687612",
+   "type": "series",
+   "name": "Potvora",
+   "poster": "https://images.justwatch.com/poster/354796170/s332/fleabag.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/300654692/s1920/fleabag.jpg",
+   "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
+   "releaseInfo": "2016",
+   "imdbRating": 8.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Európsky"
+   ],
+   "runtime": "25 min"
+  },
+  {
    "id": "tt4063800",
    "type": "series",
    "name": "Úrad legiend",
@@ -127,21 +144,23 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt5687612",
+   "id": "tt6468322",
    "type": "series",
-   "name": "Potvora",
-   "poster": "https://images.justwatch.com/poster/354796170/s332/fleabag.jpg",
+   "name": "Dom z papiera",
+   "poster": "https://images.justwatch.com/poster/250844352/s332/dom-z-papiera.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300654692/s1920/fleabag.jpg",
-   "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
-   "releaseInfo": "2016",
-   "imdbRating": 8.7,
+   "background": "https://images.justwatch.com/backdrop/54582889/s1920/dom-z-papiera.jpg",
+   "description": "Záhadný muž, prezývajúci sa El Profesor, naplánoval najväčšiu lúpež v histórii Španielska. Aby mohol zrealizovať tento ambiciózny plán, najal si osem ľudí s mimoriadnymi schopnosťami, ktorí nemajú čo stratiť. Cieľom je obsadiť Španielsku kráľovskú mincovňu a vytlačiť tam 2,4 miliardy eur. Aby sa tak stalo, potrebujú jedenásť dní izolácie, počas ktorých sa budú musieť vysporiadať so šesťdesiatimi rukojemníkmi, elitnými silami polície a aj problémami vo vlastných radoch.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.2,
    "genres": [
-    "Komédia",
+    "Akčný",
+    "Krimi",
     "Dráma",
+    "Thriller",
     "Európsky"
    ],
-   "runtime": "25 min"
+   "runtime": "56 min"
   },
   {
    "id": "tt0455275",
@@ -181,44 +200,6 @@
    "runtime": "60 min"
   },
   {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rím",
-   "poster": "https://images.justwatch.com/poster/178042538/s332/rim.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/39420917/s1920/rim.jpg",
-   "description": "Rok 52 pred Kristom. Štyristo rokov po založení republiky je Rím najmocnejším mestom sveta. Kozmopolitná metropola s miliónom obyvateľov tvorí srdce obrovského impéria. Republika založená na princípoch zdieľanej moci a neľútostnej individuálnej súťaživosti nikdy nedovolí jedinému mužovi získať absolútnu moc.",
-   "releaseInfo": "2005",
-   "imdbRating": 8.7,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Romantický",
-    "Vojnový",
-    "Európsky"
-   ],
-   "runtime": "54 min"
-  },
-  {
-   "id": "tt6468322",
-   "type": "series",
-   "name": "Dom z papiera",
-   "poster": "https://images.justwatch.com/poster/250844352/s332/dom-z-papiera.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/54582889/s1920/dom-z-papiera.jpg",
-   "description": "Záhadný muž, prezývajúci sa El Profesor, naplánoval najväčšiu lúpež v histórii Španielska. Aby mohol zrealizovať tento ambiciózny plán, najal si osem ľudí s mimoriadnymi schopnosťami, ktorí nemajú čo stratiť. Cieľom je obsadiť Španielsku kráľovskú mincovňu a vytlačiť tam 2,4 miliardy eur. Aby sa tak stalo, potrebujú jedenásť dní izolácie, počas ktorých sa budú musieť vysporiadať so šesťdesiatimi rukojemníkmi, elitnými silami polície a aj problémami vo vlastných radoch.",
-   "releaseInfo": "2017",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Krimi",
-    "Dráma",
-    "Thriller",
-    "Európsky"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt1606375",
    "type": "series",
    "name": "Pánstvo Downton",
@@ -253,20 +234,42 @@
    "runtime": "22 min"
   },
   {
-   "id": "tt4082744",
+   "id": "tt0384766",
    "type": "series",
-   "name": "Lovci pokladov",
-   "poster": "https://images.justwatch.com/poster/134533532/s332/lovci-pokladov-2014.jpg",
+   "name": "Rím",
+   "poster": "https://images.justwatch.com/poster/178042538/s332/rim.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/334552650/s1920/lovci-pokladov-2014.jpg",
-   "description": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-   "releaseInfo": "2014",
-   "imdbRating": 8.6,
+   "background": "https://images.justwatch.com/backdrop/39420917/s1920/rim.jpg",
+   "description": "Rok 52 pred Kristom. Štyristo rokov po založení republiky je Rím najmocnejším mestom sveta. Kozmopolitná metropola s miliónom obyvateľov tvorí srdce obrovského impéria. Republika založená na princípoch zdieľanej moci a neľútostnej individuálnej súťaživosti nikdy nedovolí jedinému mužovi získať absolútnu moc.",
+   "releaseInfo": "2005",
+   "imdbRating": 8.7,
    "genres": [
-    "Komédia",
+    "Akčný",
+    "Dráma",
+    "Romantický",
+    "Vojnový",
     "Európsky"
    ],
-   "runtime": "29 min"
+   "runtime": "54 min"
+  },
+  {
+   "id": "tt0758790",
+   "type": "series",
+   "name": "Tudorovci",
+   "poster": "https://images.justwatch.com/poster/347850883/s332/tudorovci.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/247329115/s1920/tudorovci.jpg",
+   "description": "Rozvedená, popravená, zomrela, rozvedená, popravená, prežila. Taký je osud šiestich žien Henricha VIII., neblaho presláveného anglického kráľa (1491-1547), ktorý vládol svojej krajine štyridsať rokov a je považovaný za najkontroverznejšieho z jej panovníkov. Henrich VIII usadá na trón v devätnástich rokoch. Štátne záležitosti ho veľmi nezaujímajú, a preto ich radšej prenecháva mocnému kardinálovi Thomasovi Wolseyovi a venuje sa svojim \"dôležitejším\" záujmom. Je to veľmi zvláštna situácia pre tých, ktorí patria ku kráľovmu najbližšiemu okruhu a chcú si udržať panovníkovu priazeň. Henrich VIII. bol kráľ, ktorý hltal jedlo aj ženy s rovnakou nenásytnosťou s akou likvidoval tých, kto mu skrížili cestu. V histórii býva zobrazovaný ako tučný muž s bezohľadnými chúťkami, ako monštruózny sebec, ktorý odstránil akúkoľvek tradíciu, ak stála v ceste jeho ambíciám",
+   "releaseInfo": "2007",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma",
+    "Historický",
+    "Romantický",
+    "Vojnový",
+    "Európsky"
+   ],
+   "runtime": "53 min"
   }
  ]
 }

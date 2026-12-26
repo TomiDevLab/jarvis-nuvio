@@ -122,6 +122,24 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "150 min"
+  },
+  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Tatsächlich… Liebe",
@@ -139,22 +157,23 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt31378509",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.justwatch.com/poster/359523521/s332/dune-part-three.jpg",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.justwatch.com/poster/358547364/s332/the-further-mis-adventures-of-cliff-booth.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
-   "description": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
+   "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
    "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
+    "Komédia",
+    "Krimi",
     "Dráma",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
-   "runtime": "150 min"
+   "runtime": "141 min"
   },
   {
    "id": "tt36413910",
@@ -175,59 +194,21 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt36408401",
+   "id": "tt38973703",
    "type": "movie",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "poster": "https://images.justwatch.com/poster/358547364/s332/the-further-mis-adventures-of-cliff-booth.jpg",
+   "name": "Im Namen der Anderen",
+   "poster": "https://images.justwatch.com/poster/359186133/s332/proxies.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
-   "description": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeiten lösen kann. Wenn Cliff Booth sein Geld nicht gerade als Barkeeper oder Filmvorführer verdient, arbeitet er als Mann fürs Grobe. Er kümmert sich um heikle Angelegenheiten für die Grossen Hollywoods und manchmal auch für zwielichtige Figuren.",
+   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
+   "description": "An Heiligabend betritt ein Mann eine Polizeiwache und legt ein Geständnis ab, doch sein Geständnis steht schon bald im Zusammenhang mit einem größeren, mysteriösen Komplott und einem früheren, unlösbaren Mordfall.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 7.5,
    "genres": [
-    "Akčný",
-    "Komédia",
     "Krimi",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "141 min"
-  },
-  {
-   "id": "tt7131622",
-   "type": "movie",
-   "name": "Once Upon a Time In... Hollywood",
-   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
-   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
-   "releaseInfo": "2019",
-   "imdbRating": 7.6,
-   "genres": [
-    "Komédia",
-    "Dokumentárny",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "162 min"
-  },
-  {
-   "id": "tt1856101",
-   "type": "movie",
-   "name": "Blade Runner 2049",
-   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
-   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
-   "releaseInfo": "2017",
-   "imdbRating": 8,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "164 min"
+   "runtime": "126 min"
   },
   {
    "id": "tt32547691",
@@ -248,21 +229,40 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt38973703",
+   "id": "tt1856101",
    "type": "movie",
-   "name": "Im Namen der Anderen",
-   "poster": "https://images.justwatch.com/poster/359186133/s332/proxies.jpg",
+   "name": "Blade Runner 2049",
+   "poster": "https://images.justwatch.com/poster/8160492/s332/Blade-Runner-2049.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358514217/s1920/proxies.jpg",
-   "description": "An Heiligabend betritt ein Mann eine Polizeiwache und legt ein Geständnis ab, doch sein Geständnis steht schon bald im Zusammenhang mit einem größeren, mysteriösen Komplott und einem früheren, unlösbaren Mordfall.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.5,
+   "background": "https://images.justwatch.com/backdrop/20320762/s1920/Blade-Runner-2049.jpg",
+   "description": "Der Inhalt eines versteckten Grabs erregt das Interesse eines Wirtschaftsmagnaten und veranlasst Replikanten-Jäger Officer K zur Suche nach einer verschollenen Legende.",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
    "genres": [
-    "Krimi",
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt7131622",
+   "type": "movie",
+   "name": "Once Upon a Time In... Hollywood",
+   "poster": "https://images.justwatch.com/poster/158395059/s332/Once-Upon-a-Time-in-Hollywood.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/120055812/s1920/Once-Upon-a-Time-in-Hollywood.jpg",
+   "description": "Ein Schauspieler und sein Double wägen im Los Angeles des Umschwungs im Jahr 1969 ihre nächsten Schritte ab. Nebenan steht das heißeste Paar der Branche auf der Matte.",
+   "releaseInfo": "2019",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Dokumentárny",
     "Dráma",
     "Thriller"
    ],
-   "runtime": "126 min"
+   "runtime": "162 min"
   }
  ]
 }

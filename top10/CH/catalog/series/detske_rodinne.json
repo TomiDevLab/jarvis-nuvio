@@ -16,7 +16,7 @@
     "Rodinný",
     "Sci-Fi"
    ],
-   "runtime": "70 min"
+   "runtime": "65 min"
   },
   {
    "id": "tt12324366",
@@ -145,26 +145,6 @@
    "runtime": "21 min"
   },
   {
-   "id": "tt13443470",
-   "type": "series",
-   "name": "Wednesday",
-   "poster": "https://images.justwatch.com/poster/324989960/s332/Wednesday.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301994024/s1920/Wednesday.jpg",
-   "description": "Clever, sarkastisch und fast eiskalt will Wednesday Addams eine Mordserie aufklären. Dabei findet sie an der Nevermore Academy jedoch nicht nur Freunde.",
-   "releaseInfo": "2022",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar - Die sieben Häfen",
@@ -221,6 +201,42 @@
    "runtime": "12 min"
   },
   {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
+   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
+   "releaseInfo": "2017",
+   "imdbRating": 7.8,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Rodinný"
+   ],
+   "runtime": "19 min"
+  },
+  {
+   "id": "tt14060708",
+   "type": "series",
+   "name": "HIP: Ermittlerin mit Mords-IQ",
+   "poster": "https://images.justwatch.com/poster/305418016/s332/HIP-Ermittlerin-mit-Mords-IQ.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348250211/s1920/HIP-Ermittlerin-mit-Mords-IQ.jpg",
+   "description": "Morgane hat einen IQ von 160, aber das hat ihr in ihrem Alltag nie wirklich geholfen. Die Polizei beschließt, sie an Bord zu holen, um hochintelligente Verbrecher aufzuspüren und zu fangen.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "56 min"
+  },
+  {
    "id": "tt0414766",
    "type": "series",
    "name": "Rebelde",
@@ -238,23 +254,6 @@
     "Romantický"
    ],
    "runtime": "43 min"
-  },
-  {
-   "id": "tt6226232",
-   "type": "series",
-   "name": "Young Sheldon",
-   "poster": "https://images.justwatch.com/poster/18641530/s332/Young-Sheldon.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/256844807/s1920/Young-Sheldon.jpg",
-   "description": "Spin-off zum Sitcom-Hit „The Big Bang Theory“ über die Kindheit des genial-neurotischen Physikers Dr. Sheldon Cooper. Der neunjährige, hochintelligente, junge Sheldon, wächst wohlbehütet bei seiner äußerst konservativen und christlichen Familie in Texas auf. Mit seiner Wissenschaftsbegeisterung und seiner Besserwisserei stößt er bei seiner Familie, seinen Mitschülern und Lehrern an der Highschool und bei anderen Texanern regelmäßig auf Unverständnis und Ablehnung.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.8,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Rodinný"
-   ],
-   "runtime": "19 min"
   }
  ]
 }

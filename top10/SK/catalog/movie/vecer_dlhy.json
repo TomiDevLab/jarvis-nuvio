@@ -51,6 +51,22 @@
    "runtime": "156 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Smrtonosná pasca",
+   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
+   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
+   "releaseInfo": "1988",
+   "imdbRating": 8.2,
+   "genres": [
+    "Akčný",
+    "Thriller"
+   ],
+   "runtime": "132 min"
+  },
+  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -66,22 +82,6 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
-  },
-  {
-   "id": "tt0095016",
-   "type": "movie",
-   "name": "Smrtonosná pasca",
-   "poster": "https://images.justwatch.com/poster/302422675/s332/smrtonosna-pasca.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/244856084/s1920/smrtonosna-pasca.jpg",
-   "description": "Newyorský policajný detektív John McClane pricestuje do Los Angeles, aby tu strávil vianočné sviatky so svojou veľmi zamestnanou ženou Holly a deťmi. Holly pracuje vo vedení japonského koncernu Nakamoto a práve je na firemnom večierku v novopostavenej budove spoločnosti. Budovu obsadí skupina profesionálnych a na všetko odhodlaných teroristov pod vedením neľútostného Hansa Grubera. Žiadajú prepustenie svojich kolegov z väzníc na celom svete, čo je iba krycí manéver pre skutočný cieľ prepadnutia, ktorým sú cenné papiere\tv hodnote 640 miliónov dolárov. Gruberov dokonalý plán ráta takmer so všetkým, iba s jednou veličinou nie. A tou je John, ktorý sa, aj bez zbrane a bez topánok, pustí so zločincami do boja. On jediný dokáže zločincom účinne vzdorovať...",
-   "releaseInfo": "1988",
-   "imdbRating": 8.2,
-   "genres": [
-    "Akčný",
-    "Thriller"
-   ],
-   "runtime": "132 min"
   },
   {
    "id": "tt1856101",
@@ -119,20 +119,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt14849194",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "Zimné prázdniny",
-   "poster": "https://images.justwatch.com/poster/315872007/s332/the-holdovers.jpg",
+   "name": "Harry Potter a Kameň mudrcov",
+   "poster": "https://images.justwatch.com/poster/323402861/s332/harry-potter-a-kamen-mudrcov.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/309896367/s1920/the-holdovers.jpg",
-   "description": "Profesor Hunham je človek, ktorého by za učiteľa nechcel žiadny normálny študent. Je to postarší, mrzutý samotár, ktorý sa skôr, ako v súčasnosti, lepšie orientuje v antickej literatúre a každým, kto nezdieľa jeho svetonázor hlboko pohŕda. Mladý Angus  je študent, ktorého by žiadny normálny profesor nechcel vo svojej triede. Magnet na problémy, rebel bez príčiny, ničiteľ a narušiteľ školských pravidiel. Títo dvaja zostanú počas vianočných prázdnin na univerzitnej pôde, pretože ani jeden z nich nemá kam ísť. Učiteľ je sám a študent nezapadá do prázdninových plánov svojich rodičov. “Svätú” trojicu dopĺňa školská kuchárka Mary, ktorá nie je vianočne naladená, pretože sa práve dozvedela, že jej syn zahynul vo vojne vo Vietname. Šanca na to, že si k sebe tieto tri osamelé duše nájdu cestu je takmer nulová. Ale zázraky sa dejú a niekedy stačí len trochu dobrej vôle, aby sme videli, že ľudia môžu byť v skutočnosti iní, ako sa na prvý pohľad zdajú.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/310571689/s1920/harry-potter-a-kamen-mudrcov.jpg",
+   "description": "Harry Potter prežíva ako sirota neradostné detstvo. Blížia sa však jeho jedenáste narodeniny a vtedy mu obor Hagrid vyjaví tajomstvo jeho života: Harry je totiž čarodejník! Vzápätí v čarodejnom svete nastáva veľký rozruch - chlapec, ktorý už ako batoľa porazil mocného pána zla, ktorého meno sa každý bojí vysloviť, sa totiž konečne vydáva na cestu, ktorá mu bola predurčená.",
+   "releaseInfo": "2001",
+   "imdbRating": 7.7,
    "genres": [
-    "Komédia",
-    "Dráma"
+    "Akčný",
+    "Fantasy",
+    "Rodinný"
    ],
-   "runtime": "133 min"
+   "runtime": "152 min"
   },
   {
    "id": "tt36408401",
@@ -143,7 +144,7 @@
    "background": "https://images.justwatch.com/backdrop/333790585/s1920/the-further-mis-adventures-of-cliff-booth.jpg",
    "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
    "releaseInfo": "2026",
-   "imdbRating": 7.7,
+   "imdbRating": 7.5,
    "genres": [
     "Akčný",
     "Komédia",

@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
-   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
-   "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt9813792",
    "type": "series",
    "name": "From",
@@ -35,6 +18,23 @@
     "Sci-Fi"
    ],
    "runtime": "51 min"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body.jpg",
+   "description": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.3,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt11041332",
@@ -145,6 +145,41 @@
    "runtime": "50 min"
   },
   {
+   "id": "tt1844624",
+   "type": "series",
+   "name": "American Horror Story - Die dunkle Seite in dir",
+   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
+   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
+   "releaseInfo": "2011",
+   "imdbRating": 7.9,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "43 min"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
+   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Dráma",
+    "Horor",
+    "Sci-Fi"
+   ],
+   "runtime": "52 min"
+  },
+  {
    "id": "tt1405406",
    "type": "series",
    "name": "Vampire Diaries",
@@ -165,20 +200,20 @@
    "runtime": "42 min"
   },
   {
-   "id": "tt1844624",
+   "id": "tt2188671",
    "type": "series",
-   "name": "American Horror Story - Die dunkle Seite in dir",
-   "poster": "https://images.justwatch.com/poster/307082535/s332/American-Horror-Story.jpg",
+   "name": "Bates Motel",
+   "poster": "https://images.justwatch.com/poster/49104618/s332/Bates-Motel.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348666247/s1920/American-Horror-Story.jpg",
-   "description": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-   "releaseInfo": "2011",
-   "imdbRating": 7.9,
+   "background": "https://images.justwatch.com/backdrop/178008580/s1920/Bates-Motel.jpg",
+   "description": "Nach dem Tod seines Vaters macht Norman Bates mit seiner Mutter ein Hotel auf, doch Normans labiler Geisteszustand bringt das Unternehmen auf düstere, brutale Abwege.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.1,
    "genres": [
+    "Krimi",
     "Dráma",
     "Horor",
-    "Thriller",
-    "Sci-Fi"
+    "Thriller"
    ],
    "runtime": "43 min"
   },
@@ -202,69 +237,33 @@
    "runtime": "64 min"
   },
   {
-   "id": "tt11540908",
+   "id": "tt8103070",
    "type": "series",
-   "name": "Carrie",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/carrie.jpg",
+   "name": "Legacies",
+   "poster": "https://images.justwatch.com/poster/241113094/s332/Legacies.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/350899417/s1920/carrie.jpg",
-   "description": "Nachdem der plötzliche Tod ihres Vaters sie in das gnadenlose Ökosystem einer öffentlichen Highschool zwingt, gerät Carrie in einen viralen Mobbing-Skandal, der ihre Gemeinde erschüttert. Neben der beiläufigen Grausamkeit des Social-Media-Zeitalters muss sie sich auch mit mysteriösen telekinetischen Kräften auseinandersetzen, die parallel zu ihrer Pubertät erwachen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
+   "background": "https://images.justwatch.com/backdrop/241234409/s1920/Legacies.jpg",
+   "description": "Die Salvatore School For The Young And Gifted im kleinen Örtchen Mystic Falls ist keine normale Schule. Statt gewöhnlichen Jugendlichen werden hier nämlich junge Vampire, Werwölfe und Hexen unterrichtet. Unter diesen befindet sich auch die 17-jährige Hope Mikaelson, Nachfahrin des berüchtigten Mikaelson-Vampir-Clans. Gemeinsam mit anderen übernatürlichen Teenagern wie den Zwillingstöchtern des Schul-Gründers Alaric Saltzman wird Hope in dem Internat auf die wohl ungewöhnlichste Weise erwachsen und dazu erzogen, das Beste aus sich und ihrer düsteren Veranlagung zu machen. Doch nicht alle können ihre finsteren Impulse unterdrücken...",
+   "releaseInfo": "2018",
+   "imdbRating": 7.1,
    "genres": [
     "Dráma",
+    "Fantasy",
     "Horor",
     "Sci-Fi"
    ],
-   "runtime": "52 min"
+   "runtime": "42 min"
   },
   {
-   "id": "tt3581920",
+   "id": "tt0052520",
    "type": "series",
-   "name": "The Last of Us",
-   "poster": "https://images.justwatch.com/poster/302452281/s332/The-Last-of-Us.jpg",
+   "name": "Unwahrscheinliche Geschichten",
+   "poster": "https://images.justwatch.com/poster/79970590/s332/Unglaubliche-Geschichten.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/302127018/s1920/The-Last-of-Us.jpg",
-   "description": "Nach dem Untergang der Zivilisation kämpft sich ein hartgesottener Überlebender mit einem 14-jährigen Mädchen quer durch die USA.",
-   "releaseInfo": "2023",
-   "imdbRating": 8.4,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
-   "id": "tt2188671",
-   "type": "series",
-   "name": "Bates Motel",
-   "poster": "https://images.justwatch.com/poster/49104618/s332/Bates-Motel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/178008580/s1920/Bates-Motel.jpg",
-   "description": "Nach dem Tod seines Vaters macht Norman Bates mit seiner Mutter ein Hotel auf, doch Normans labiler Geisteszustand bringt das Unternehmen auf düstere, brutale Abwege.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.1,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Horor",
-    "Thriller"
-   ],
-   "runtime": "43 min"
-  },
-  {
-   "id": "tt2632424",
-   "type": "series",
-   "name": "The Originals",
-   "poster": "https://images.justwatch.com/poster/312160629/s332/The-Originals.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/177981189/s1920/The-Originals.jpg",
-   "description": "Eine machthungrige Vampirfamilie, die schon seit tausend Jahren besteht, möchte ihre einst erbaute Stadt wieder unter ihre Kontrolle bringen und alle bestrafen, die sich nicht ihrem Willen beugen.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.2,
+   "background": "https://images.justwatch.com/backdrop/310086042/s1920/Unglaubliche-Geschichten.jpg",
+   "description": "In 25 minütigen Episoden, alle in Schwarz-Weiß, wurden verschiedene Geschichten über die fünfte Dimension gezeigt, unerklärliche Phänomene, die auch nicht aufgelöst wurden bzw. werden konnten. Alle Geschichten waren in sich abgeschlossen, standen in keinem Zusammenhang miteinander, und wechselnde Darsteller spielten die Hauptrollen. Rod Serling führte als Moderator in die Filme ein.",
+   "releaseInfo": "1959",
+   "imdbRating": 9,
    "genres": [
     "Dráma",
     "Fantasy",
@@ -272,7 +271,7 @@
     "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "43 min"
+   "runtime": "28 min"
   }
  ]
 }

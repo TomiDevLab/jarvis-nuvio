@@ -58,7 +58,7 @@
    "background": "https://images.justwatch.com/backdrop/359267153/s1920/timberlake.jpg",
    "description": "Nach 30 Jahren beispiellosen Erfolgs und unerbittlicher öffentlicher Beobachtung blickt Justin Timberlake auf sein Leben heute und setzt sich mit dem Drama, den Schlagzeilen und dem Preis eines rastlosen Lebens auseinander.",
    "releaseInfo": "2026",
-   "imdbRating": 5.3,
+   "imdbRating": 5.5,
    "genres": [
     "Dokumentárny"
    ],
@@ -90,7 +90,7 @@
    "background": "https://images.justwatch.com/backdrop/356793549/s1920/oobah-scams-for-a-better-tomorrow.jpg",
    "description": "Oobah Butler entwickelt aufwendige und zunehmend gewagte Aktionen, um Missstände und Täuschungen in verschiedenen Branchen aufzudecken. Dabei nutzt er gezielt die Mechanismen der digitalen Welt, manipuliert Online-Bewertungen, schlüpft in erfundene Rollen und gründet Unternehmen, deren gesamte Hintergrundgeschichte frei erfunden ist. Mit seinen ungewöhnlichen Methoden stellt er etablierte Geschäftsmodelle und fragwürdige Praktiken infrage und versucht, die Wahrheit hinter scheinbar seriösen Fassaden ans Licht zu bringen.",
    "releaseInfo": "2026",
-   "imdbRating": 7.9,
+   "imdbRating": 7.8,
    "genres": [
     "Komédia",
     "Dokumentárny",
@@ -182,35 +182,39 @@
    "runtime": "52 min"
   },
   {
-   "id": "tt39656291",
+   "id": "tt0386950",
    "type": "series",
-   "name": "The Dark Wizard",
-   "poster": "https://images.justwatch.com/poster/343371724/s332/the-dark-wizard.jpg",
+   "name": "Mayday - Alarm im Cockpit",
+   "poster": "https://images.justwatch.com/poster/252681123/s332/Air-Disasters.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347477840/s1920/the-dark-wizard.jpg",
-   "description": "Ein schonungsloses Porträt von Dean Potter, einem der einflussreichsten und umstrittensten Kletterer, BASE-Jumper und Highliner der Welt.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.6,
+   "background": "https://images.justwatch.com/backdrop/240596828/s1920/Air-Disasters.jpg",
+   "description": "Mayday stellt in jeder Folge den Flug nach, wobei die Folgen jeweils am Flughafen beginnen. Die Innenaufnahmen werden mit Schauspielern gedreht, die Außenansichten sind Animationen. Der ganze Flug wird mit Unglück und Folgen realitätsnah dargestellt. Wenn möglich, werden auch Interviews mit Augenzeugen oder Passagieren in die Handlung eingebettet. Nachdem der Flug und das Unglück dargestellt wurden, werden die Untersuchungen nachgestellt. Am Ende wird ein kurzes Fazit gezogen.",
+   "releaseInfo": "2003",
+   "imdbRating": 8.8,
    "genres": [
-    "Akčný",
-    "Dokumentárny"
+    "Krimi",
+    "Dokumentárny",
+    "Dráma",
+    "Historický"
    ],
-   "runtime": "59 min"
+   "runtime": "50 min"
   },
   {
-   "id": "tt49013050",
+   "id": "tt26735683",
    "type": "series",
-   "name": "PLEIN: Family. Business. Dreams.",
-   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
+   "name": "Toxic",
+   "poster": "https://images.justwatch.com/poster/330708803/s332/toxic.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
-   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
-   "releaseInfo": "2026",
-   "imdbRating": 2.4,
+   "background": "https://images.justwatch.com/backdrop/330232504/s1920/toxic.jpg",
+   "description": "Die True-Crime-Serie untersucht Beziehungsdramen, in denen Manipulation, Kontrolle und Gewalt eskalieren. Anhand spannender Fälle zeigt Journalistin Elizabeth Chambers, wie toxische Muster entstehen - und warum sie so lange unentdeckt bleiben.",
+   "releaseInfo": "2025",
+   "imdbRating": 6.7,
    "genres": [
-    "Dokumentárny"
+    "Krimi",
+    "Dokumentárny",
+    "Reality"
    ],
-   "runtime": "36 min"
+   "runtime": "45 min"
   },
   {
    "id": "tt43659288",
@@ -229,22 +233,19 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt0386950",
+   "id": "tt49013050",
    "type": "series",
-   "name": "Mayday - Alarm im Cockpit",
-   "poster": "https://images.justwatch.com/poster/252681123/s332/Air-Disasters.jpg",
+   "name": "PLEIN: Family. Business. Dreams.",
+   "poster": "https://images.justwatch.com/poster/358108652/s332/plein.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/240596828/s1920/Air-Disasters.jpg",
-   "description": "Mayday stellt in jeder Folge den Flug nach, wobei die Folgen jeweils am Flughafen beginnen. Die Innenaufnahmen werden mit Schauspielern gedreht, die Außenansichten sind Animationen. Der ganze Flug wird mit Unglück und Folgen realitätsnah dargestellt. Wenn möglich, werden auch Interviews mit Augenzeugen oder Passagieren in die Handlung eingebettet. Nachdem der Flug und das Unglück dargestellt wurden, werden die Untersuchungen nachgestellt. Am Ende wird ein kurzes Fazit gezogen.",
-   "releaseInfo": "2003",
-   "imdbRating": 8.8,
+   "background": "https://images.justwatch.com/backdrop/358108653/s1920/plein.jpg",
+   "description": "Bei Philipp Plein gilt: Mehr ist mehr. Zwischen Cannes, New York, Mailand und L.A. treibt er sein Fashion-Imperium voran - und alle um ihn herum ans Limit. Doch während Freundin Andreea mit ihrer Gesundheit kämpft und Mutter Hanne ihm die Stirn bietet, gerät ausgerechnet das ins Wanken, was Philipp am wichtigsten ist: die Kontrolle.",
+   "releaseInfo": "2026",
+   "imdbRating": 2.4,
    "genres": [
-    "Krimi",
-    "Dokumentárny",
-    "Dráma",
-    "Historický"
+    "Dokumentárny"
    ],
-   "runtime": "50 min"
+   "runtime": "36 min"
   }
  ]
 }

@@ -51,21 +51,6 @@
    "runtime": "62 min"
   },
   {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "Pozlátený vek",
-   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
-   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
-   "releaseInfo": "2022",
-   "imdbRating": 8.1,
-   "genres": [
-    "Dráma"
-   ],
-   "runtime": "55 min"
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Kráľ Tulsy",
@@ -81,6 +66,21 @@
     "Dráma"
    ],
    "runtime": "40 min"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "Pozlátený vek",
+   "poster": "https://images.justwatch.com/poster/300732093/s332/pozlateny-vek.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/356995571/s1920/pozlateny-vek.jpg",
+   "description": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
+   "releaseInfo": "2022",
+   "imdbRating": 8.1,
+   "genres": [
+    "Dráma"
+   ],
+   "runtime": "55 min"
   },
   {
    "id": "tt9813792",

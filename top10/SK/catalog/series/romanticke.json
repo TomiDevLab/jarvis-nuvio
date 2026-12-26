@@ -18,22 +18,6 @@
    "runtime": "53 min"
   },
   {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
-  },
-  {
    "id": "tt0330251",
    "type": "series",
    "name": "Láska je láska",
@@ -48,6 +32,22 @@
     "Romantický"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
   },
   {
    "id": "tt33546863",
@@ -75,7 +75,7 @@
    "background": "https://images.justwatch.com/backdrop/358424545/s1920/sacred-jewel.jpg",
    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel.",
    "releaseInfo": "2026",
-   "imdbRating": 7.1,
+   "imdbRating": 7.2,
    "genres": [
     "Akčný",
     "Dráma",
@@ -152,23 +152,6 @@
    "runtime": "20 min"
   },
   {
-   "id": "tt26933824",
-   "type": "series",
-   "name": "Nobody Wants This",
-   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
-   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
-   "releaseInfo": "2024",
-   "imdbRating": 7.7,
-   "genres": [
-    "Komédia",
-    "Dráma",
-    "Romantický"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt26743760",
    "type": "series",
    "name": "Kusuriya no hitorigoto",
@@ -185,6 +168,23 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt26933824",
+   "type": "series",
+   "name": "Nobody Wants This",
+   "poster": "https://images.justwatch.com/poster/337837451/s332/nobody-wants-this.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/339856212/s1920/nobody-wants-this.jpg",
+   "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.7,
+   "genres": [
+    "Komédia",
+    "Dráma",
+    "Romantický"
+   ],
+   "runtime": "27 min"
   },
   {
    "id": "tt0108778",
@@ -237,21 +237,21 @@
    "runtime": "43 min"
   },
   {
-   "id": "tt37022512",
+   "id": "tt16447750",
    "type": "series",
-   "name": "The Other Bennet Sister",
-   "poster": "https://images.justwatch.com/poster/340267808/s332/the-other-bennet-sister.jpg",
+   "name": "Maestro in Blue",
+   "poster": "https://images.justwatch.com/poster/323321584/s332/maestro-in-blue.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/340267815/s1920/the-other-bennet-sister.jpg",
-   "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/307621054/s1920/maestro-in-blue.jpg",
+   "description": "A musician goes to lead a festival on a scenic island, where he begins an unexpected romance and finds himself entwined in other people's problems.",
+   "releaseInfo": "2022",
+   "imdbRating": 8,
    "genres": [
-    "Komédia",
+    "Krimi",
     "Dráma",
     "Romantický"
    ],
-   "runtime": "30 min"
+   "runtime": "64 min"
   }
  ]
 }

@@ -28,7 +28,7 @@
    "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
    "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
    "releaseInfo": "2026",
-   "imdbRating": 6.5,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Dráma",
@@ -139,21 +139,21 @@
    "runtime": "31 min"
   },
   {
-   "id": "tt8014982",
+   "id": "tt15203646",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://images.justwatch.com/poster/348311748/s332/the-body-2026.jpg",
+   "name": "Bad Monkey",
+   "poster": "https://images.justwatch.com/poster/338524770/s332/bad-monkey.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/356944736/s1920/the-body-2026.jpg",
-   "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.3,
+   "background": "https://images.justwatch.com/backdrop/317156421/s1920/bad-monkey.jpg",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024",
+   "imdbRating": 7.4,
    "genres": [
-    "Dráma",
-    "Horor",
-    "Thriller"
+    "Komédia",
+    "Krimi",
+    "Dráma"
    ],
-   "runtime": "55 min"
+   "runtime": "47 min"
   },
   {
    "id": "tt11041332",

@@ -16,20 +16,22 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt1632701",
+   "id": "tt1190634",
    "type": "series",
-   "name": "Kravaťáci",
-   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
+   "name": "The Boys",
+   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
-   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
-   "releaseInfo": "2011",
-   "imdbRating": 8.4,
+   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
+   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
+   "releaseInfo": "2019",
+   "imdbRating": 8.5,
    "genres": [
+    "Akčný",
     "Komédia",
-    "Dráma"
+    "Krimi",
+    "Sci-Fi"
    ],
-   "runtime": "44 min"
+   "runtime": "62 min"
   },
   {
    "id": "tt30422102",
@@ -51,41 +53,37 @@
    "runtime": "50 min"
   },
   {
-   "id": "tt1190634",
+   "id": "tt1632701",
    "type": "series",
-   "name": "The Boys",
-   "poster": "https://images.justwatch.com/poster/318597086/s332/the-boys.jpg",
+   "name": "Kravaťáci",
+   "poster": "https://images.justwatch.com/poster/320955433/s332/kravataci.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/109745293/s1920/the-boys.jpg",
-   "description": "Superhrdinovia už dávno nie sú tvárou spravodlivosti. Ľudské obete u svojich akcií nepovažujú za nič neobvyklé. Preto CIA poverí Billy Butchera, aby zostavil tím, ktorý sa postará o tieto problémových superhrdinov.",
-   "releaseInfo": "2019",
-   "imdbRating": 8.5,
+   "background": "https://images.justwatch.com/backdrop/300821292/s1920/kravataci.jpg",
+   "description": "Mike Ross má fotografickú pamäť a je veľmi inteligentný, no vďaka sérií 'nehôd' a 'nešťastných náhod' nikdy nedokončil vysokú školu. Vo chvíľach, ktoré trávi na úteku v dôsledku ďalšej nehody, ktorou je nevydarený drogový obchod, sa zhodou okolností pripletie na výberové konanie na post spolupracovníka Harveyho Spectora, jedného z najlepších právnikov na Manhattane. Mike je taký geniálny a očarujúci, že ho Harvey prijme za svojho asistenta aj napriek tomu, že nespĺňa základnú podmienku prijatia - nie je absolventom práva na Harvardovej univerzite. Ale takú maličkosť, akou je absolutórium Harvardu, predsa nebude preňho problém v práci hravo predstierať.",
+   "releaseInfo": "2011",
+   "imdbRating": 8.4,
    "genres": [
-    "Akčný",
     "Komédia",
-    "Krimi",
-    "Sci-Fi"
+    "Dráma"
    ],
-   "runtime": "62 min"
+   "runtime": "44 min"
   },
   {
-   "id": "tt0348913",
+   "id": "tt13210838",
    "type": "series",
-   "name": "Mŕtvi ako ja",
-   "poster": "https://images.justwatch.com/poster/354587758/s332/mrtvi-ako-ja.jpg",
+   "name": "Gentlemani",
+   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/238485155/s1920/mrtvi-ako-ja.jpg",
-   "description": "Georgina dokončila štúdium a rodičia na ňu naliehajú, nech si konečne nájde perspektívne zamestnanie. Netuší však, že tým jej vlastne podpíšu rozsudok smrti, lebo ich dcéra umiera pri raňajkách po tom, čo ju zasiahne záchodová doska z vesmírnej stanice. Jej smrť však nie je celkom obyčajná, stane sa totiž \"smrtka\", to znamená, že musí sledovať iných a potom im pomáhať nájsť ich ďalšiu cestu. Zoznamuje sa so skupinou podobne vyvolených a hlavne so svojím šéfom. Musí ďalej žiť na zemi, ale v pozmenenej podobe. Vracia sa do svojho starého zamestnania, sleduje svoju smutne pôsobiacu rodinu a hlavne sa venuje svojmu \"vedľajšiemu\" zamestnaniu, pri ktorom sa hlavne v začiatkoch nevyvaruje niekedy aj dosť fatálnych chýb ...",
-   "releaseInfo": "2003",
+   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
+   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
+   "releaseInfo": "2024",
    "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma",
-    "Fantasy",
-    "Sci-Fi"
+    "Dráma"
    ],
-   "runtime": "45 min"
+   "runtime": "53 min"
   },
   {
    "id": "tt33332385",
@@ -106,21 +104,23 @@
    "runtime": "38 min"
   },
   {
-   "id": "tt13210838",
+   "id": "tt0348913",
    "type": "series",
-   "name": "Gentlemani",
-   "poster": "https://images.justwatch.com/poster/312658395/s332/the-gentlemen.jpg",
+   "name": "Mŕtvi ako ja",
+   "poster": "https://images.justwatch.com/poster/354587758/s332/mrtvi-ako-ja.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/312658417/s1920/the-gentlemen.jpg",
-   "description": "Eddie Horniman zdedí rodinné sídlo a spočiatku netuší, že je domovom drogového impéria riadeného syndikátom, ktorý ho neplánuje opustiť.",
-   "releaseInfo": "2024",
+   "background": "https://images.justwatch.com/backdrop/238485155/s1920/mrtvi-ako-ja.jpg",
+   "description": "Georgina dokončila štúdium a rodičia na ňu naliehajú, nech si konečne nájde perspektívne zamestnanie. Netuší však, že tým jej vlastne podpíšu rozsudok smrti, lebo ich dcéra umiera pri raňajkách po tom, čo ju zasiahne záchodová doska z vesmírnej stanice. Jej smrť však nie je celkom obyčajná, stane sa totiž \"smrtka\", to znamená, že musí sledovať iných a potom im pomáhať nájsť ich ďalšiu cestu. Zoznamuje sa so skupinou podobne vyvolených a hlavne so svojím šéfom. Musí ďalej žiť na zemi, ale v pozmenenej podobe. Vracia sa do svojho starého zamestnania, sleduje svoju smutne pôsobiacu rodinu a hlavne sa venuje svojmu \"vedľajšiemu\" zamestnaniu, pri ktorom sa hlavne v začiatkoch nevyvaruje niekedy aj dosť fatálnych chýb ...",
+   "releaseInfo": "2003",
    "imdbRating": 8.1,
    "genres": [
     "Komédia",
     "Krimi",
-    "Dráma"
+    "Dráma",
+    "Fantasy",
+    "Sci-Fi"
    ],
-   "runtime": "53 min"
+   "runtime": "45 min"
   },
   {
    "id": "tt40197357",
@@ -206,7 +206,23 @@
     "Krimi",
     "Dráma"
    ],
-   "runtime": "40 min"
+   "runtime": "41 min"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Čisto platonicky",
+   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
+   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
+   "releaseInfo": "2023",
+   "imdbRating": 7.2,
+   "genres": [
+    "Komédia",
+    "Romantický"
+   ],
+   "runtime": "31 min"
   },
   {
    "id": "tt31710249",
@@ -224,22 +240,6 @@
     "Športový"
    ],
    "runtime": "33 min"
-  },
-  {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Čisto platonicky",
-   "poster": "https://images.justwatch.com/poster/336477622/s332/platonic.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/305374448/s1920/platonic.jpg",
-   "description": "Seth Rogen a Rose Byrneová stvárňujú bývalých najlepších priateľov, ktorých vzťah sa po dlhej roztržke znovu obnoví, keď vstupujú do obdobia stredného veku. Priateľstvo dvojicu pohltí a vtipným spôsobom im zmení život.",
-   "releaseInfo": "2023",
-   "imdbRating": 7.2,
-   "genres": [
-    "Komédia",
-    "Romantický"
-   ],
-   "runtime": "31 min"
   }
  ]
 }

@@ -39,24 +39,6 @@
    "runtime": "51 min"
   },
   {
-   "id": "tt18224594",
-   "type": "series",
-   "name": "Blade Runner 2099",
-   "poster": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
-   "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
-   "releaseInfo": "2026",
-   "imdbRating": 6.5,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "57 min"
-  },
-  {
    "id": "tt31510819",
    "type": "series",
    "name": "MobLand",
@@ -71,6 +53,41 @@
     "Dráma"
    ],
    "runtime": "46 min"
+  },
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/347491886/s1920/blade-runner-2099.jpg",
+   "description": "Takes place fifty years after the events of \"Blade Runner 2049.\"",
+   "releaseInfo": "2026",
+   "imdbRating": 6.6,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "57 min"
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
+   "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+   "releaseInfo": "2017",
+   "imdbRating": 8,
+   "genres": [
+    "Krimi",
+    "Dráma",
+    "Thriller"
+   ],
+   "runtime": "60 min"
   },
   {
    "id": "tt26598805",
@@ -88,23 +105,6 @@
     "Thriller"
    ],
    "runtime": "47 min"
-  },
-  {
-   "id": "tt4276618",
-   "type": "series",
-   "name": "Strike",
-   "poster": "https://images.justwatch.com/poster/342846578/s332/c-b-strike.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/359487893/s1920/c-b-strike.jpg",
-   "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-   "releaseInfo": "2017",
-   "imdbRating": 7.9,
-   "genres": [
-    "Krimi",
-    "Dráma",
-    "Thriller"
-   ],
-   "runtime": "60 min"
   },
   {
    "id": "tt21906238",
@@ -141,22 +141,6 @@
    "runtime": "35 min"
   },
   {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
-   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-   "releaseInfo": "2013",
-   "imdbRating": 8.9,
-   "genres": [
-    "Komédia",
-    "Dokumentárny"
-   ],
-   "runtime": "24 min"
-  },
-  {
    "id": "tt27995113",
    "type": "series",
    "name": "Black Doves",
@@ -172,6 +156,22 @@
     "Thriller"
    ],
    "runtime": "53 min"
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.justwatch.com/poster/83158897/s332/nathan-for-you.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/253354177/s1920/nathan-for-you.jpg",
+   "description": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
+   "releaseInfo": "2013",
+   "imdbRating": 8.9,
+   "genres": [
+    "Komédia",
+    "Dokumentárny"
+   ],
+   "runtime": "24 min"
   }
  ]
 }

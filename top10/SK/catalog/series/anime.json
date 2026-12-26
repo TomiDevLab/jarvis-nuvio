@@ -1,41 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0388629",
-   "type": "series",
-   "name": "One Piece",
-   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
-   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
-   "releaseInfo": "1999",
-   "imdbRating": 9,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "23 min"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "Simpsonovci",
-   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
-   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
-   "releaseInfo": "1989",
-   "imdbRating": 8.6,
-   "genres": [
-    "Animovaný",
-    "Komédia"
-   ],
-   "runtime": "27 min"
-  },
-  {
    "id": "tt2861424",
    "type": "series",
    "name": "Rick a Morty",
@@ -72,6 +37,25 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://images.justwatch.com/poster/354208408/s332/one-piece.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/310515850/s1920/one-piece.jpg",
+   "description": "More, biely piesok, lode, ale hlavne piráti. Mladý Luffy sa vydáva na more, aby si splnil veľký sen - stať sa kráľom všetkých pirátov. Na svojej ceste musí prekonať rôzne prekážky, ale hlavne zohnať vhodnú posádku. Má však na svojej strane veľkú výhodu, zjedením Diabolského ovocia získal zvláštnu schopnosť. Jeho telo je z gumy, so všetkými výhodami aj nevýhodami, ktoré to prináša.",
+   "releaseInfo": "1999",
+   "imdbRating": 9,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "23 min"
+  },
+  {
    "id": "tt6741278",
    "type": "series",
    "name": "Nepremožiteľný",
@@ -92,44 +76,20 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt7441658",
+   "id": "tt0096697",
    "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.justwatch.com/poster/289760864/s332/black-clover.jpg",
+   "name": "Simpsonovci",
+   "poster": "https://images.justwatch.com/poster/302449142/s332/simpsonovci.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/321485094/s1920/black-clover.jpg",
-   "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-   "releaseInfo": "2017",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Komédia",
-    "Dráma",
-    "Fantasy",
-    "Rodinný",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
-  },
-  {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
-   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-   "releaseInfo": "2026",
-   "imdbRating": 8,
+   "background": "https://images.justwatch.com/backdrop/355193249/s1920/simpsonovci.jpg",
+   "description": "Simpsonovci je animovaný komediálny seriál zo života rodiny žijúcej na predmestí amerického fiktívneho malomesta Springfield. Jednotliví rodinní príslušníci sú paródiou na tradičných členov rodiny americkej strednej vrstvy. Seriál zosmiešňuje nielen vlastnosti charakterových stereotypov, ale aj americkú kultúru, spoločnosť, politiku a média.",
+   "releaseInfo": "1989",
+   "imdbRating": 8.6,
    "genres": [
     "Animovaný",
-    "Dráma",
-    "Thriller",
-    "Sci-Fi"
+    "Komédia"
    ],
-   "runtime": "26 min"
+   "runtime": "27 min"
   },
   {
    "id": "tt2580046",
@@ -205,6 +165,28 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://images.justwatch.com/poster/289760864/s332/black-clover.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/321485094/s1920/black-clover.jpg",
+   "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+   "releaseInfo": "2017",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Komédia",
+    "Dráma",
+    "Fantasy",
+    "Rodinný",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt2560140",
    "type": "series",
    "name": "Útok na titána",
@@ -225,22 +207,21 @@
    "runtime": "25 min"
   },
   {
-   "id": "tt12637874",
+   "id": "tt7678620",
    "type": "series",
-   "name": "Fallout",
-   "poster": "https://images.justwatch.com/poster/313866771/s332/fallout.jpg",
+   "name": "Bluey",
+   "poster": "https://images.justwatch.com/poster/302896963/s332/blue.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/313866794/s1920/fallout.jpg",
-   "description": "Seriál Fallout vychádza z jednej z najúspešnejších videoherných sérií všetkých čias. Rozpráva príbeh víťazov a porazených vo svete, kde už nie je skoro nič, o čo by sa dalo hrať. Zmäkčilí obyvatelia luxusných protiatómových krytov sú po 200 rokoch od apokalypsy nútení vrátiť sa do neuveriteľne zložitého, rozkošne bizarného a ukrutne násilného sveta, ktorý na nich čaká na povrchu.",
-   "releaseInfo": "2024",
-   "imdbRating": 8.3,
+   "background": "https://images.justwatch.com/backdrop/356646879/s1920/blue.jpg",
+   "description": "Tento vtipný a úprimný pohľad na moderný rodinný život ukazuje, ako hra plná predstavivosti pomáha formovať zdravé deti. Šteniatko austrálskeho dobytkárskeho psa Bluey má bezhraničnú fantáziu a miluje premieňať každodenný život na hravé dobrodružstvo. So svojou malou sestrou Bingo sa vrhajú do skúmania sveta a pomocou hier zdolávajú svoje obavy a skúšajú si roly dospelákov. A najradšej sú, keď sa im do zábavy a hier podarí vtiahnuť aj svojich rodičov - najmä ocka. Mama Chilli sa vrátila do práce a ocko Bandita žongluje so starostlivosťou o deti a prácou z domu. No hoci si zrejme myslí, že má všetko pod kontrolou, keď ide o hru, rozhodujú jednoznačne dievčatá. A vlastne aj takmer vo všetkom ostatnom.",
+   "releaseInfo": "2018",
+   "imdbRating": 9.2,
    "genres": [
-    "Akčný",
     "Animovaný",
-    "Dráma",
-    "Sci-Fi"
+    "Komédia",
+    "Rodinný"
    ],
-   "runtime": "57 min"
+   "runtime": "7 min"
   },
   {
    "id": "tt12590266",
@@ -280,6 +261,24 @@
     "Sci-Fi"
    ],
    "runtime": "24 min"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/346650176/s1920/fool-night.jpg",
+   "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+   "releaseInfo": "2026",
+   "imdbRating": 8,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "runtime": "26 min"
   }
  ]
 }

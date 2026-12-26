@@ -127,6 +127,24 @@
    "runtime": "23 min"
   },
   {
+   "id": "tt39395275",
+   "type": "series",
+   "name": "Dragon Ball Super: Beerus",
+   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
+   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.8,
+   "genres": [
+    "Akčný",
+    "Animovaný",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "24 min"
+  },
+  {
    "id": "tt4902964",
    "type": "series",
    "name": "Rapunzel - Die Serie",
@@ -145,24 +163,6 @@
     "Rodinný"
    ],
    "runtime": "25 min"
-  },
-  {
-   "id": "tt39395275",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus",
-   "poster": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/344675827/s1920/dragon-ball-super-beerus.jpg",
-   "description": "Jahre nach dem erbitterten Kampf gegen Majin Boo herrscht auf der Erde endlich Frieden. Doch dann erwacht Beerus, der Gott der Zerstörung, aus seinem langen Schlaf. Als er von dem Saiyajin hört, der Freezer besiegt hat, taucht er unvermittelt bei Son Goku auf – und die ganze Erde gerät in Gefahr. Goku und seine Freunde stellen sich einem Kampf, der das Universum erschüttert.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.8,
-   "genres": [
-    "Akčný",
-    "Animovaný",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "24 min"
   },
   {
    "id": "tt0182576",
@@ -215,41 +215,44 @@
    "runtime": "57 min"
   },
   {
-   "id": "tt39957390",
+   "id": "tt7441658",
    "type": "series",
-   "name": "Bass X Machina",
-   "poster": "https://images.justwatch.com/poster/356919415/s332/bass-x-machina.jpg",
+   "name": "Black Clover",
+   "poster": "https://images.justwatch.com/poster/289760864/s332/Black-Clover.jpg",
    "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/343197760/s1920/bass-x-machina.jpg",
-   "description": "In einem Wilden Steampunk-Westen, in dem sich Gesetzlose, Maschinen und übernatürliche Mächte tummeln, wird ein Vater zum Richter und Henker, um seine Familie zu schützen.",
-   "releaseInfo": "2026",
-   "imdbRating": 7.2,
+   "background": "https://images.justwatch.com/backdrop/321485094/s1920/Black-Clover.jpg",
+   "description": "In einer Welt, die von Magie regiert wird, werden Asta und Yuno am selben Tag verwahrlost vor einer Kirche aufgefunden. Während Yuno unglaubliche magische Kräfte besitzt, ist Asta der einzige in dieser Welt ohne solche Macht. Im Alter von 15 Jahren erhalten beide ein Grimoire, das die Magie seines Nutzers bedeutend verstärkt. Astas Grimoire ist dabei ein seltenes mit Anti-Magie, welches die...",
+   "releaseInfo": "2017",
+   "imdbRating": 8.3,
    "genres": [
     "Akčný",
     "Animovaný",
-    "Fantasy",
-    "Sci-Fi",
-    "Western"
-   ],
-   "runtime": "35 min"
-  },
-  {
-   "id": "tt0397306",
-   "type": "series",
-   "name": "American Dad",
-   "poster": "https://images.justwatch.com/poster/270840333/s332/American-Dad.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/342812584/s1920/American-Dad.jpg",
-   "description": "Stan Smith ist ein echter Vorzeigeamerikaner. Als Waffenexperte bei der CIA immer auf den Fall eines terroristischen Anschlags vorbereitet, würde er alles dafür tun, sein geliebtes Vaterland zu beschützen. Neben seiner Tätigkeit bei der CIA ist er vor allem eins: Familienmensch. Dem Anschein nach sind die Smiths also eine ganz normale Familie, wären da neben dem pubertierenden Sohn Steve und der ultra-liberalen Tochter Hayley nicht noch die Familienmitglieder Roger und Klaus. Roger, ein Alien, wurde von Stan einst aus der Area 51 vor dem sicheren Tod gerettet, und Klaus ist ein deutsch-sprechender Goldfisch – ein missglücktes Experiment aus den CIA-Labors.",
-   "releaseInfo": "2005",
-   "imdbRating": 7.4,
-   "genres": [
-    "Animovaný",
     "Komédia",
+    "Dráma",
     "Fantasy",
+    "Rodinný",
+    "Thriller",
     "Sci-Fi"
    ],
-   "runtime": "22 min"
+   "runtime": "24 min"
+  },
+  {
+   "id": "tt39394153",
+   "type": "series",
+   "name": "Firefly Wedding",
+   "poster": "https://images.justwatch.com/poster/355036645/s332/firefly-wedding.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/355036653/s1920/firefly-wedding.jpg",
+   "description": "Satoko Kirigaya hat alles, was sich eine Edelfrau wünschen könnte – außer Zeit. Bevor sie stirbt, möchte sie gut heiraten, um ihren Vater stolz zu machen. Da wird sie vom skrupellosen Meuchelmörder Shinpei Goto entführt und macht ihm einen Heiratsantrag. Seitdem ist er wie besessen von ihr. Nun muss sie sich zwischen ihrer Pflicht und einer Liebe, an der beide zugrunde gehen könnten, entscheiden.",
+   "releaseInfo": "2026",
+   "imdbRating": 7.7,
+   "genres": [
+    "Animovaný",
+    "Dráma",
+    "Historický",
+    "Romantický"
+   ],
+   "runtime": "23 min"
   }
  ]
 }

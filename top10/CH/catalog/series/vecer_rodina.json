@@ -23,26 +23,6 @@
    "runtime": "24 min"
   },
   {
-   "id": "tt13443470",
-   "type": "series",
-   "name": "Wednesday",
-   "poster": "https://images.justwatch.com/poster/324989960/s332/Wednesday.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/301994024/s1920/Wednesday.jpg",
-   "description": "Clever, sarkastisch und fast eiskalt will Wednesday Addams eine Mordserie aufklären. Dabei findet sie an der Nevermore Academy jedoch nicht nur Freunde.",
-   "releaseInfo": "2022",
-   "imdbRating": 8,
-   "genres": [
-    "Komédia",
-    "Krimi",
-    "Fantasy",
-    "Horor",
-    "Thriller",
-    "Sci-Fi"
-   ],
-   "runtime": "53 min"
-  },
-  {
    "id": "tt35854736",
    "type": "series",
    "name": "Avatar - Die sieben Häfen",
@@ -133,6 +113,25 @@
     "Romantický"
    ],
    "runtime": "23 min"
+  },
+  {
+   "id": "tt14060708",
+   "type": "series",
+   "name": "HIP: Ermittlerin mit Mords-IQ",
+   "poster": "https://images.justwatch.com/poster/305418016/s332/HIP-Ermittlerin-mit-Mords-IQ.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348250211/s1920/HIP-Ermittlerin-mit-Mords-IQ.jpg",
+   "description": "Morgane hat einen IQ von 160, aber das hat ihr in ihrem Alltag nie wirklich geholfen. Die Polizei beschließt, sie an Bord zu holen, um hochintelligente Verbrecher aufzuspüren und zu fangen.",
+   "releaseInfo": "2021",
+   "imdbRating": 7.6,
+   "genres": [
+    "Komédia",
+    "Krimi",
+    "Dráma",
+    "Rodinný",
+    "Thriller"
+   ],
+   "runtime": "56 min"
   },
   {
    "id": "tt1122790",

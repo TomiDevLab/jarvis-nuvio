@@ -34,23 +34,6 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "Odyssea",
-   "poster": "https://images.justwatch.com/poster/346878942/s332/odyssea.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348440200/s1920/odyssea.jpg",
-   "description": "Odysseus  byl král řeckého ostrova Ithaka, který dle legend a básníka Homéra vymyslel slavného Trójského koně, jenž výraznou měrou pomohl obelstít obránce Tróji a ukončit tak vyčerpávající dobývání tohoto města. Po skončení bojů netouží Odysseus po ničem jiném než vrátit se domů, za manželkou Pénelopé a synem Télemachem. Svými odvážnými činy však dle pověstí rozhněval bohy a ti se mu rozhodli návrat co nejvíc zkomplikovat. I proto se slovo „odysea“ stalo synonymem pro cestu plnou překážek, které poutníka odvádějí od jeho cíle, místo toho, aby ho k němu přibližovaly. Zatímco Odysseus vzdoruje bohům, obrům, svůdné kouzelnici Kirké a dalším nebezpečím, jeho žena Pénelopé vzdoruje mužům, kteří chtějí uchvátit ji a s ní celé ithacké království.",
-   "releaseInfo": "2026",
-   "imdbRating": 8.3,
-   "genres": [
-    "Akčný",
-    "Dráma",
-    "Fantasy"
-   ],
-   "runtime": "173 min"
-  },
-  {
    "id": "tt0314331",
    "type": "movie",
    "name": "Láska nebeská",
@@ -84,6 +67,23 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "Odyssea",
+   "poster": "https://images.justwatch.com/poster/346878942/s332/odyssea.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348440200/s1920/odyssea.jpg",
+   "description": "Odysseus  byl král řeckého ostrova Ithaka, který dle legend a básníka Homéra vymyslel slavného Trójského koně, jenž výraznou měrou pomohl obelstít obránce Tróji a ukončit tak vyčerpávající dobývání tohoto města. Po skončení bojů netouží Odysseus po ničem jiném než vrátit se domů, za manželkou Pénelopé a synem Télemachem. Svými odvážnými činy však dle pověstí rozhněval bohy a ti se mu rozhodli návrat co nejvíc zkomplikovat. I proto se slovo „odysea“ stalo synonymem pro cestu plnou překážek, které poutníka odvádějí od jeho cíle, místo toho, aby ho k němu přibližovaly. Zatímco Odysseus vzdoruje bohům, obrům, svůdné kouzelnici Kirké a dalším nebezpečím, jeho žena Pénelopé vzdoruje mužům, kteří chtějí uchvátit ji a s ní celé ithacké království.",
+   "releaseInfo": "2026",
+   "imdbRating": 8.3,
+   "genres": [
+    "Akčný",
+    "Dráma",
+    "Fantasy"
+   ],
+   "runtime": "173 min"
+  },
+  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Duna",
@@ -99,23 +99,6 @@
     "Sci-Fi"
    ],
    "runtime": "155 min"
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Zbrusu nový den",
-   "poster": "https://images.justwatch.com/poster/354583697/s332/untitled-spider-man-sequel.jpg",
-   "posterShape": "poster",
-   "background": "https://images.justwatch.com/backdrop/348616294/s1920/untitled-spider-man-sequel.jpg",
-   "description": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
-   "releaseInfo": "2026",
-   "imdbRating": 7.8,
-   "genres": [
-    "Akčný",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "runtime": "145 min"
   },
   {
    "id": "tt21285562",
@@ -134,6 +117,23 @@
     "Sci-Fi"
    ],
    "runtime": "119 min"
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Zbrusu nový den",
+   "poster": "https://images.justwatch.com/poster/354583697/s332/untitled-spider-man-sequel.jpg",
+   "posterShape": "poster",
+   "background": "https://images.justwatch.com/backdrop/348616294/s1920/untitled-spider-man-sequel.jpg",
+   "description": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
+   "releaseInfo": "2026",
+   "imdbRating": 7.8,
+   "genres": [
+    "Akčný",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "runtime": "145 min"
   },
   {
    "id": "tt12042730",
@@ -160,7 +160,7 @@
    "background": "https://images.justwatch.com/backdrop/347550364/s1920/avengers-the-kang-dynasty.jpg",
    "description": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
    "releaseInfo": "2026",
-   "imdbRating": 6.7,
+   "imdbRating": 6.6,
    "genres": [
     "Akčný",
     "Thriller",
